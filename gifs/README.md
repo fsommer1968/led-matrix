@@ -468,6 +468,10 @@ Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit 
 Eine Dampflok mit roten Wagen fährt über ein steinernes Viadukt durchs verschneite Tal. Sie kommt aus dem einen Tunnel und verschwindet mit langer Dampffahne im anderen.  
 *A steam engine with red carriages crosses a stone viaduct over the snowy valley. It emerges from one tunnel and disappears into another, trailing a long plume of steam.*
 
+**[`schwarzwaldhof`](schwarzwaldhof_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schwarzwaldhof_64x16_vorschau.gif)  
+Vor einem Schwarzwaldhof mit verschneitem Walmdach schiebt der Hofhund mit der Nase einen Schneehaufen vor sich her und wirft ihn mit einem Kopfruck hoch. Aus dem Kamin steigt Rauch, die Fenster gehen nacheinander an.  
+*In front of a Black Forest farmhouse with a snowy hipped roof, the farm dog pushes a heap of snow along with its nose and tosses it up with a jerk of its head. Smoke rises from the chimney and the windows light up one by one.*
+
 **[`schwibbogen`](schwibbogen_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/schwibbogen_64x16_vorschau.gif)  
 Ein Schwibbogen aus dem Erzgebirge steht im dunklen Fenster. Die sieben Kerzen gehen nacheinander an, der Scherenschnitt mit Bergleuten leuchtet warm, dann gehen sie wieder aus.  
 *A candle arch from the Ore Mountains stands in the dark window. Its seven candles light up one by one, the silhouette of miners glows warmly, and then they go out again.*
