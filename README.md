@@ -365,6 +365,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`geschenk_testen`](vorschau/geschenk_testen_64x16_vorschau.gif) | Silvester | Der Hund jagt das neue Rennauto | 65.9 |
 | [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | Silvester | Batteriefeuerwerk im Schnee | 58.2 |
 | [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | Silvester | Glückspilz wächst aus dem Schnee | 59.2 |
+| [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | Mit dem Bollenhut zur Kirche | 73.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

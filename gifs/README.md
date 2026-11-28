@@ -212,6 +212,10 @@ Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die 
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  
 *Two children push off their red two-man bob, jump in and race down the ice channel at night. The bob leans into the steep curve, the chequered flag waves at the finish and everyone cheers.*
 
+**[`bollenhut`](bollenhut_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/bollenhut_64x16_vorschau.gif)  
+Eine Schwarzwälderin mit Bollenhut stapft durch den Schnee zur Dorfkirche, die roten Bollen wippen bei jedem Schritt. Am Portal klopft sie den Schnee ab, die Tür öffnet sich in warmes Licht, und die Kirchenfenster glühen auf.  
+*A Black Forest woman in her Bollenhut trudges through the snow to the village church, the red pompoms bobbing with every step. At the portal she stamps off the snow, the door opens into warm light and the church windows glow.*
+
 **[`bratapfel`](bratapfel_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/bratapfel_64x16_vorschau.gif)  
 Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert. Daneben wird Kakao eingeschenkt und bekommt Sahne, bunte Streusel und hüpfende Marshmallows.  
 *A red apple puffs up in the oven, its skin bursts and the filling bubbles. Next to it a mug of cocoa is poured and gets whipped cream, sprinkles and bouncing marshmallows.*
