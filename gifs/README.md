@@ -284,6 +284,10 @@ Ein Hermelin im weißen Winterfell ist im Schnee fast unsichtbar – man sieht n
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
 *On a snowy Black Forest slope a lumberjack in a checked jacket fells a fir. The trunk slides down to the river, where a raftsman ties it to his raft and poles away downstream.*
 
+**[`holzschnitzer`](holzschnitzer_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/holzschnitzer_64x16_vorschau.gif)  
+Ein Schnitzer mit grünem Hut schnitzt an der Werkbank Span um Span einen Kuckuck aus dem Holzklotz. Der Vogel bekommt Farbe, ruft zweimal, dass dem Schnitzer der Hut hüpft, und fliegt durchs Fenster in die Winternacht.  
+*A carver in a green hat whittles a cuckoo from a block of wood at his workbench, shaving by shaving. The bird takes on colour, calls twice so the carver's hat jumps, and flies out of the window into the winter night.*
+
 **[`hundeschlitten`](hundeschlitten_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/hundeschlitten_64x16_vorschau.gif)  
 Vier Huskys ziehen im Galopp den Schlitten durch die verschneite Nacht, hinten steht der Musher auf den Kufen. Tannen ziehen schnell vorbei, ferne Berge und der Mond langsam.  
 *Four huskies pull the sled at a gallop through the snowy night, the musher standing on the runners. Nearby firs rush past while distant mountains and the moon drift slowly.*

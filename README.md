@@ -366,6 +366,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | Silvester | Batteriefeuerwerk im Schnee | 58.2 |
 | [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | Silvester | Glückspilz wächst aus dem Schnee | 59.2 |
 | [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | Mit dem Bollenhut zur Kirche | 73.8 |
+| [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | Der Holzschnitzer | 75.6 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
