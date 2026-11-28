@@ -367,6 +367,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | to church in the Bollenhut | 73.8 |
 | [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | the woodcarver | 75.6 |
 | [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | farm dog at the Black Forest farmhouse | 74.0 |
+| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | capercaillie display at dawn | 72.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

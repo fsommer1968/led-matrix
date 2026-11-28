@@ -368,6 +368,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | Mit dem Bollenhut zur Kirche | 73.8 |
 | [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | Der Holzschnitzer | 75.6 |
 | [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Hofhund am Schwarzwaldhof | 74.0 |
+| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | Auerhahnbalz im Morgenrot | 72.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

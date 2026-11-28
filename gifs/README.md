@@ -200,6 +200,10 @@ Briefe mit Flügeln fliegen durch die Polarnacht zum roten Briefkasten am Nordpo
 
 ## Winter
 
+**[`auerhahn`](auerhahn_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
+Im Morgenrot balzt ein Auerhahn auf einem verschneiten Kiefernast: Er fächert den Schwanz, knappt und trippelt, bei einem Flattersprung rieselt Schnee vom Ast. Unten im Schnee schaut ihm eine Henne zu.  
+*At dawn a capercaillie displays on a snowy pine branch: he fans his tail, clicks and shuffles, and snow trickles down when he flutters up. Below in the snow a hen watches him.*
+
 **[`baeckerei`](baeckerei_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/baeckerei_64x16_vorschau.gif)  
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
 *Early morning in the snowy village, the lights come on in the bakery. The baker puts pretzels and a plaited loaf in the window, customers with milk cans fetch their bread, and once everything is sold the light goes out again.*
