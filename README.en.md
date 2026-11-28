@@ -4,7 +4,7 @@
 
 An alternative to the **Surplife app**: a Raspberry Pi uploads your own animations via Bluetooth
 to a Surplife LED matrix (64×16 pixels, device name `IOTBT…`), rotates them on a schedule,
-switches the display on and off by time of day and adapts the brightness to daylight. Around 100
+switches the display on and off by time of day and adapts the brightness to daylight. Around 150
 hand-drawn (procedurally generated) Christmas, winter and New Year animations are included.
 
 **Related projects** this builds on:
@@ -316,6 +316,54 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | `silvesterparty` | Silvester | New Year's Eve party | 73.4 |
 | `windlichter` | Advent | path of lanterns | 73.8 |
 | `sternschnuppen` | Winter | shooting stars over the winter forest | 69.4 |
+| `nachtwaechter` | Winter | the night watchman makes his rounds | 73.4 |
+| `eiszapfen` | Winter | icicles in the morning sun | 71.4 |
+| `schneeschippen` | Winter | grandpa shovels snow and slips himself | 66.0 |
+| `pferdeschlitten` | Winter | horse-drawn sleigh through the snowy village | 75.3 |
+| `turmblasen` | Winter | brass band on the tower above the Christmas market | 75.5 |
+| `christstollen` | Advent | Christmas stollen with butter and icing sugar | 67.7 |
+| `riesenrad` | Advent | Ferris wheel at the Christmas market | 75.5 |
+| `keksdieb` | Advent | the dog pinches a cookie | 72.5 |
+| `rentierfutter` | Winter | elves feed the reindeer | 72.8 |
+| `schlitten_beladen` | Advent | elves load the sleigh | 70.6 |
+| `skispringen` | Winter | ski jumping in the Black Forest | 74.4 |
+| `schneeburg` | Winter | children build and defend a snow fort | 75.2 |
+| `langlauf` | Winter | cross-country skiers, one overtakes | 74.8 |
+| `futterkrippe` | Winter | deer at the feeding rack | 73.2 |
+| `fuchs_mausen` | Winter | fox pouncing on a mouse | 69.5 |
+| `schwarzwaldbahn` | Winter | Black Forest Railway: steam train on the viaduct | 75.0 |
+| `uhrentraeger` | Winter | Black Forest clock peddler crosses the hill | 75.2 |
+| `spieluhr` | Advent | music box with turntable is wound up | 72.4 |
+| `modellbahn` | Advent | toy train around the Christmas tree | 75.5 |
+| `weihnachtskarte` | Advent | child writes a Christmas card | 69.8 |
+| `eisangeln` | Winter | ice fisherman and the thieving gull | 71.0 |
+| `robbe` | Winter | seal pup at the ice hole | 61.1 |
+| `lichterbaum` | Christmas | the Christmas tree lights up | 74.4 |
+| `weihnachtsmann_schlaf` | Christmas | Santa dozes by the fireplace | 74.9 |
+| `brettspiel` | New Year's Eve | board game night: knocked out! | 74.2 |
+| `feuerwerk_tal` | New Year's Eve | New Year's Eve in a Black Forest valley | 75.5 |
+| `baeckerei` | Winter | the village bakery opens | 70.9 |
+| `flockenfaenger` | Winter | child catches snowflakes on the tongue | 72.7 |
+| `drehorgel` | Advent | barrel organ at the Christmas market | 74.9 |
+| `spekulatius` | Advent | spiced biscuits from the wooden mould | 57.7 |
+| `geschenkband` | Advent | elf gets tangled in the gift ribbon | 59.7 |
+| `schlitten_test` | Winter | elf test-drives the new sleigh | 71.5 |
+| `bobfahren` | Winter | two-man bobsleigh in the ice channel | 73.6 |
+| `schneeengel` | Winter | child makes a snow angel | 68.7 |
+| `wildschweine` | Winter | wild boars root for acorns | 70.4 |
+| `schneemaus` | Winter | mouse under the snow | 65.7 |
+| `kuhstall` | Winter | milking time in the cowshed | 75.0 |
+| `schlepplift` | Winter | T-bar lift, one skier falls off | 74.2 |
+| `kranz_binden` | Advent | hands make the Advent wreath | 66.6 |
+| `vorlesen` | Advent | grandma reads aloud | 75.1 |
+| `wal` | Winter | whale between icebergs | 71.7 |
+| `engelchor` | Christmas | choir of angels on the Holy Night | 75.2 |
+| `baumkerzen` | Christmas | grandpa lights the tree candles | 72.4 |
+| `nachtrodeln` | New Year's Eve | night sledging by torchlight | 72.9 |
+| `sauna` | New Year's Eve | from the sauna into the snow | 71.4 |
+| `geschenk_testen` | New Year's Eve | the dog chases the new toy car | 65.9 |
+| `raketenbatterie` | New Year's Eve | fireworks battery in the snow | 58.2 |
+| `glueckspilz` | New Year's Eve | lucky toadstool grows out of the snow | 59.2 |
 
 
 | | | |

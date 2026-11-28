@@ -206,7 +206,20 @@ class Startzeile(unittest.TestCase):
     def test_wechselzeiten_kurz(self):
         self.assertEqual(mw.wechsel_text(["05:30", "15:00"]), "um 05:30 und 15:00")
         halb = [f"{h:02d}:{m:02d}" for h in range(24) for m in (0, 30)]
-        self.assertEqual(mw.wechsel_text(halb), "48-mal am Tag (00:00 … 23:30)")
+        self.assertEqual(mw.wechsel_text(halb), "alle 30 min")
+        self.assertEqual(mw.wechsel_text(["01:00", "02:00", "05:00", "06:00", "09:00"]),
+                         "5-mal am Tag (01:00 … 09:00)")
+
+    def test_einschaltzeiten(self):
+        import datetime as dt
+        tag = dt.date(2026, 11, 28)
+        ort = dict(breite=47.995, laenge=7.849)      # feste Beispielkoordinaten, unabhängig von der config
+        self.assertEqual(zp.an_text(tag, extra=[], morgen="06:30-08:30", abend_vor=30, abend_bis="21:30", **ort),
+                         "06:30–08:30 und 16:10–21:30")
+        silvester = dt.date(2026, 12, 31)
+        text = zp.an_text(silvester, extra=["2026-12-31T21:30/2027-01-01T01:00"], morgen="06:30-08:30",
+                          abend_vor=30, abend_bis="21:30", **ort)
+        self.assertTrue(text.endswith(" und 21:30–01.01. 01:00"), text)
 
 
 class HelligkeitOhneUpload(unittest.TestCase):

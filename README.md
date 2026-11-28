@@ -5,7 +5,7 @@
 Eine Alternative zur **Surplife-App**: Ein Raspberry Pi lädt eigene Animationen per Bluetooth
 in eine Surplife-LED-Matrix (64×16 Pixel, Gerätename `IOTBT…`), wechselt sie nach Plan, schaltet
 die Anzeige nach Zeitplan ein und aus und passt die Helligkeit dem Tageslicht an. Dazu gehören
-rund 100 selbst gezeichnete Weihnachts-, Winter- und Silvester-Animationen.
+rund 150 selbst gezeichnete Weihnachts-, Winter- und Silvester-Animationen.
 
 **Verwandte Projekte**, ohne die das hier nicht entstanden wäre:
 
@@ -317,6 +317,54 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | `silvesterparty` | Silvester | Silvesterparty hinter dem Fenster | 73.4 |
 | `windlichter` | Advent | Der Weg der Windlichter | 73.8 |
 | `sternschnuppen` | Winter | Sternschnuppen über dem Winterwald | 69.4 |
+| `nachtwaechter` | Winter | Der Nachtwächter macht seine Runde | 73.4 |
+| `eiszapfen` | Winter | Eiszapfen in der Morgensonne | 71.4 |
+| `schneeschippen` | Winter | Opa schippt Schnee und rutscht selbst | 66.0 |
+| `pferdeschlitten` | Winter | Pferdeschlitten fährt durchs verschneite Dorf | 75.3 |
+| `turmblasen` | Winter | Turmblasen über dem Weihnachtsmarkt | 75.5 |
+| `christstollen` | Advent | Christstollen mit Butter und Puderzucker | 67.7 |
+| `riesenrad` | Advent | Riesenrad auf dem Weihnachtsmarkt | 75.5 |
+| `keksdieb` | Advent | Der Hund stibitzt ein Plätzchen | 72.5 |
+| `rentierfutter` | Winter | Wichtel füttern die Rentiere | 72.8 |
+| `schlitten_beladen` | Advent | Wichtel beladen den Schlitten | 70.6 |
+| `skispringen` | Winter | Skispringen im Schwarzwald | 74.4 |
+| `schneeburg` | Winter | Kinder bauen und verteidigen eine Schneeburg | 75.2 |
+| `langlauf` | Winter | Langläufer in der Loipe, einer überholt | 74.8 |
+| `futterkrippe` | Winter | Rehe an der Futterkrippe | 73.2 |
+| `fuchs_mausen` | Winter | Fuchs beim Mäusesprung | 69.5 |
+| `schwarzwaldbahn` | Winter | Schwarzwaldbahn: Dampfzug auf dem Viadukt | 75.0 |
+| `uhrentraeger` | Winter | Uhrenträger wandert über den Berg | 75.2 |
+| `spieluhr` | Advent | Spieluhr mit Drehteller wird aufgezogen | 72.4 |
+| `modellbahn` | Advent | Spielzeug-Eisenbahn fährt um den Christbaum | 75.5 |
+| `weihnachtskarte` | Advent | Kind schreibt eine Weihnachtskarte | 69.8 |
+| `eisangeln` | Winter | Eisangler und die diebische Möwe | 71.0 |
+| `robbe` | Winter | Robbenbaby am Eisloch | 61.1 |
+| `lichterbaum` | Weihnachten | Der Christbaum leuchtet auf | 74.4 |
+| `weihnachtsmann_schlaf` | Weihnachten | Der Weihnachtsmann schläft am Kamin | 74.9 |
+| `brettspiel` | Silvester | Spieleabend: rausgeworfen! | 74.2 |
+| `feuerwerk_tal` | Silvester | Silvester im Schwarzwaldtal | 75.5 |
+| `baeckerei` | Winter | Die Dorfbäckerei öffnet | 70.9 |
+| `flockenfaenger` | Winter | Kind fängt Schneeflocken mit der Zunge | 72.7 |
+| `drehorgel` | Advent | Drehorgel auf dem Weihnachtsmarkt | 74.9 |
+| `spekulatius` | Advent | Spekulatius aus dem Holzmodel | 57.7 |
+| `geschenkband` | Advent | Wichtel verheddert sich im Geschenkband | 59.7 |
+| `schlitten_test` | Winter | Wichtel testet den neuen Schlitten | 71.5 |
+| `bobfahren` | Winter | Zweierbob im Eiskanal | 73.6 |
+| `schneeengel` | Winter | Kind macht einen Schneeengel | 68.7 |
+| `wildschweine` | Winter | Wildschweine wühlen nach Eicheln | 70.4 |
+| `schneemaus` | Winter | Maus unter der Schneedecke | 65.7 |
+| `kuhstall` | Winter | Melkzeit im Kuhstall | 75.0 |
+| `schlepplift` | Winter | Schlepplift, einer fällt aus dem Bügel | 74.2 |
+| `kranz_binden` | Advent | Hände binden den Adventskranz | 66.6 |
+| `vorlesen` | Advent | Oma liest vor | 75.1 |
+| `wal` | Winter | Wal zwischen Eisbergen | 71.7 |
+| `engelchor` | Weihnachten | Engelchor in der Heiligen Nacht | 75.2 |
+| `baumkerzen` | Weihnachten | Opa zündet die Baumkerzen an | 72.4 |
+| `nachtrodeln` | Silvester | Nachtrodeln im Fackelschein | 72.9 |
+| `sauna` | Silvester | Aus der Sauna in den Schnee | 71.4 |
+| `geschenk_testen` | Silvester | Der Hund jagt das neue Rennauto | 65.9 |
+| `raketenbatterie` | Silvester | Batteriefeuerwerk im Schnee | 58.2 |
+| `glueckspilz` | Silvester | Glückspilz wächst aus dem Schnee | 59.2 |
 
 
 | | | |

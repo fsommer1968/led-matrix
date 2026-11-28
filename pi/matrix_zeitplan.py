@@ -125,6 +125,18 @@ def fenster(datum, morgen=MORGEN, abend_vor=ABEND_VOR, abend_bis=ABEND_BIS,
     return f
 
 
+def an_text(datum, extra=None, **kw):
+    """Einschaltzeiten am `datum` für die Startzeile, z. B. "06:30–08:30 und 16:09–21:30"
+    ("96-mal am Tag" las sich, als liefe die Matrix den ganzen Tag)."""
+    teile = [f"{v:%H:%M}–{b:%H:%M}" for v, b in fenster(datum, **kw)]
+    zone = kw.get("zone", ZONE)
+    for teil in (EXTRA if extra is None else extra):
+        von, bis = (_zeitpunkt(t, zone) for t in teil.split("/"))
+        if von.date() == datum:
+            teile.append(f"{von:%H:%M}–{bis:%d.%m. %H:%M}")
+    return " und ".join(teile) or "nie"
+
+
 def soll_an(jetzt, extra=None, ende=None, **kw):
     """True, wenn die Matrix zum Zeitpunkt `jetzt` (mit Zeitzone) an sein soll."""
     zone = kw.get("zone", ZONE)

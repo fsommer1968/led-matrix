@@ -180,9 +180,14 @@ def gif_jetzt(jetzt=None, gifs=None, start=None, wechsel=None, phasen=None):
 
 
 def wechsel_text(zeiten):
-    """Für die Startzeile: wenige Zeiten einzeln, viele zusammengefasst (48 je Tag)."""
+    """Für die Startzeile: wenige Zeiten einzeln, gleichmäßige als Abstand ("alle 15 min"),
+    sonst zusammengefasst. Gewechselt (hochgeladen) wird nur, solange die Matrix an ist."""
     if len(zeiten) <= 4:
         return "um " + " und ".join(zeiten)
+    minuten = [int(z[:2]) * 60 + int(z[3:5]) for z in zeiten]
+    abstaende = {b - a for a, b in zip(minuten, minuten[1:])}
+    if len(abstaende) == 1:
+        return f"alle {abstaende.pop()} min"
     return f"{len(zeiten)}-mal am Tag ({zeiten[0]} … {zeiten[-1]})"
 
 
@@ -366,8 +371,10 @@ async def main():
                     f"Phasen, Wechsel {wechsel_text(GIF_WECHSEL)}, jetzt {os.path.basename(gif_jetzt())}")
     else:
         gif_text = GIF
-    log.info("Matrix-Wächter gestartet, %s, Tempo %d, Helligkeit %s, Steckdose %s",
-             gif_text, TEMPO, hell_text, STECKDOSE or "keine")
+    import datetime
+    an = matrix_zeitplan.an_text(datetime.datetime.now(matrix_zeitplan.ZONE).date())
+    log.info("Matrix-Wächter gestartet, Matrix heute an %s (nur dann Uploads), %s, Tempo %d, "
+             "Helligkeit %s, Steckdose %s", an, gif_text, TEMPO, hell_text, STECKDOSE or "keine")
     haengende_trennen()
     fehlversuche, letzter_neustart, gemeldet = 0, None, None
     import datetime
