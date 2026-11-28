@@ -10,7 +10,7 @@ import matrix_upload as mu  # noqa: E402
 import a2pl  # noqa: E402
 import matrix_zeitplan as zp  # noqa: E402
 
-# Aus dem Mitschnitt der iPhone-App vom 23.11.2026 (Test-GIF led/test_app_64x16.gif)
+# Aus dem Mitschnitt der iPhone-App vom 23.11.2026 (Test-GIF gifs/test_app_64x16.gif)
 APP_KOPF = "ea010100001800000000000000000000000000000000000003000000000000000000000000000000"
 APP_TABELLE = "ea020000000000140000001400180000002c0013"
 APP_BILDER = ["3f001f000100ffffffffffffffec500000000000",
@@ -253,7 +253,7 @@ class Vorrat(unittest.TestCase):
     def test_schreiben_lesen_und_anlegen(self):
         import shutil
         import tempfile
-        quelle = os.path.join(os.path.dirname(__file__), "..", "test_app_64x16.gif")
+        quelle = os.path.join(os.path.dirname(__file__), "..", "gifs", "test_app_64x16.gif")
         with tempfile.TemporaryDirectory() as d:
             gif = os.path.join(d, "x.gif")
             shutil.copy(quelle, gif)
@@ -272,7 +272,7 @@ class GifHolen(unittest.TestCase):
     def test_neu_lesen_bei_aenderung_und_fehlend(self):
         import shutil
         import tempfile
-        quelle = os.path.join(os.path.dirname(__file__), "..", "test_app_64x16.gif")
+        quelle = os.path.join(os.path.dirname(__file__), "..", "gifs", "test_app_64x16.gif")
         with tempfile.TemporaryDirectory() as d:
             pfad = os.path.join(d, "x.gif")
             cache = {}

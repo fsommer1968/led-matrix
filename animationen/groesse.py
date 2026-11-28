@@ -5,7 +5,7 @@ Die Matrix speichert höchstens 80 KB (81920 Bytes) je Animation; was darüber l
 Ende der Runde. Ziel: höchstens 76000 Bytes (Upload-Grenze im Wächter: 78000).
 
 Aufruf (vom Repo-Ordner):  python3 animationen/groesse.py kamin advent1 …
-                           python3 animationen/groesse.py          (alle GIFs im Hauptordner)
+                           python3 animationen/groesse.py          (alle GIFs in gifs/)
 """
 import glob
 import os
@@ -27,8 +27,8 @@ def groesse(pfad):
 
 if __name__ == "__main__":
     namen = sys.argv[1:]
-    pfade = ([os.path.join(LED, f"{n}_64x16.gif") for n in namen] if namen
-             else sorted(p for p in glob.glob(os.path.join(LED, "*_64x16.gif"))))
+    pfade = ([os.path.join(LED, "gifs", f"{n}_64x16.gif") for n in namen] if namen
+             else sorted(p for p in glob.glob(os.path.join(LED, "gifs", "*_64x16.gif"))))
     for p in pfade:
         n, b = groesse(p)
         zeichen = "ok" if b <= ZIEL else ("knapp" if b <= GRENZE else "ZU GROSS")

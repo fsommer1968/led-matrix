@@ -396,7 +396,7 @@ def bilder():
 ```
 
 ```bash
-python3 animationen/erzeugen.py my_motif --bogen   # GIF, preview and a contact sheet
+python3 animationen/erzeugen.py my_motif --bogen   # GIF (gifs/), preview (vorschau/) and a contact sheet
 python3 animationen/groesse.py my_motif            # check the compressed size
 ```
 
@@ -509,6 +509,8 @@ Measured on one matrix (firmware unknown):
 | `pi/*.service`, `pi/*.timer` | systemd: watchdog, schedule, Advent calendar |
 | `pi/matrix-waechter.default` | template for `/etc/default/matrix-waechter` |
 | `animationen/` | animations as Python modules; `erzeugen.py` writes the GIFs, `groesse.py` measures |
+| `gifs/` | finished GIFs (64×16) for uploading |
+| `vorschau/` | 8× enlarged preview GIFs |
 
 ## Tests
 

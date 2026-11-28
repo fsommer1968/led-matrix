@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt die Matrix-Animationen als GIF (64×16) und 8-fache Vorschau nach led/.
+"""Erzeugt die Matrix-Animationen als GIF (64×16) nach gifs/ und die 8-fache Vorschau nach vorschau/.
 
 Aufruf (vom Repo-Ordner):
   .venv/bin/python animationen/erzeugen.py            alle
@@ -133,6 +133,8 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                # Silvester (ab 27.12.) und der Gruß um 23:59
                "feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel", "neujahr_2027"]
 LED = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GIFS = os.path.join(LED, "gifs")                 # GIFs für die Matrix
+VORSCHAU = os.path.join(LED, "vorschau")         # 8-fach vergrößerte Vorschau
 
 
 def bogen(bilder, pfad, anzahl=16, faktor=5):
@@ -145,7 +147,7 @@ def bogen(bilder, pfad, anzahl=16, faktor=5):
     b.save(pfad)
 
 
-def erzeugen(modulname, mit_bogen=False, ordner=LED, vorschau=True):
+def erzeugen(modulname, mit_bogen=False, ordner=GIFS, vorschau=True):
     m = importlib.import_module(modulname)
     for name, titel, kw in getattr(m, "VARIANTEN", [(m.NAME, m.TITEL, {})]):
         _eine(m, name, titel, kw, mit_bogen, ordner, vorschau)
@@ -159,15 +161,16 @@ def _eine(m, name, titel, kw, mit_bogen, ordner, vorschau):
     n = speichern(bilder, tmp)
     os.replace(tmp, ziel)
     if vorschau:
-        speichern(bilder, os.path.join(ordner, f"{name}_64x16_vorschau.gif"), faktor=8)
+        speichern(bilder, os.path.join(VORSCHAU if ordner == GIFS else ordner, f"{name}_64x16_vorschau.gif"),
+                  faktor=8)
     if mit_bogen:
-        bogen(bilder, os.path.join(ordner, f"{name}_bogen.png"))
+        bogen(bilder, os.path.join(LED if ordner == GIFS else ordner, f"{name}_bogen.png"))
     print(f"{name}_64x16.gif: {len(bilder)} Bilder, {n} Farben – {titel}")
 
 
 if __name__ == "__main__":
     argv = sys.argv[1:]
-    ordner = LED
+    ordner = GIFS
     if "--ziel" in argv:
         i = argv.index("--ziel")
         ordner = argv[i + 1]

@@ -48,7 +48,7 @@ python3 -m venv "$ZIEL/.venv"
 "$ZIEL/.venv/bin/pip" install --upgrade pip bleak pillow
 
 abschnitt "Matrix-Wächter installieren (noch nicht eingeschaltet)"
-install -m 0644 ../*_64x16.gif "$ZIEL/gifs/"
+install -m 0644 ../gifs/*_64x16.gif "$ZIEL/gifs/"
 install -m 0755 matrix_waechter.py matrix_spieler.py matrix_upload.py matrix_zeitplan.py matrix_demo.py matrix_anzeige.py a2pl.py "$ZIEL/"
 # Einstellungen: ältere Fassungen (ohne MATRIX_HELL) durch die neue ersetzen
 if [ ! -f /etc/default/matrix-waechter ] || ! grep -q '^MATRIX_HELL=' /etc/default/matrix-waechter; then
