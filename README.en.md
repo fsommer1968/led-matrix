@@ -209,161 +209,162 @@ the interval are at the top of `plan_erzeugen.py` (`ALLGEMEIN`, `ADVENT_EXTRA`, 
 
 ## Animations
 
-All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in `vorschau/`.
+All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in `vorschau/` (click a name to see it). Short overview of all GIFs: [`gifs/README.md`](gifs/README.md).
 
 | Animation | Group | Content | KB |
 |---|---|---|---|
-| `kamin` | Winter | fireplace, stockings, snowy window, tree | 71.7 |
-| `schlittenflug` | Winter | Santa's sleigh over the village, presents drop into chimneys | 73.5 |
-| `polarlicht` | Winter | northern lights over mountains and a cabin | 72.6 |
-| `lebkuchen` | Winter | gingerbread house, icicle, gingerbread man, candy canes | 74.0 |
-| `zug` | Winter | Christmas train with steam engine, tree, presents and snowman | 73.7 |
-| `glocken` | Winter | swinging bells, notes, scrolling song title | 70.8 |
-| `pinguine` | Winter | penguins with hats, belly slide, snowball | 73.5 |
-| `rentier` | Winter | reindeer with glowing nose | 73.7 |
-| `schneeflocken` | Winter | growing, rotating ice crystals | 73.6 |
-| `eislaufen` | Winter | ice skaters, lanterns, fairy lights | 73.5 |
-| `weihnachtsmarkt` | Winter | market stalls, carousel, mulled wine, people | 73.1 |
-| `lichterhaus` | Winter | house decorated light by light, light-up reindeer | 72.5 |
-| `baum_schmuecken` | Winter | tree gets lights, baubles, tinsel, star | 73.3 |
-| `schneeballschlacht` | Winter | snowball fight, snow angels | 67.4 |
-| `rodeln` | Winter | children sledding | 73.1 |
-| `futterhaus` | Winter | birds at the feeder | 73.2 |
-| `winterwald` | Winter | deer and fox in the winter forest | 72.9 |
-| `bratapfel` | Winter | baked apple, cocoa with cream and marshmallows | 73.2 |
-| `stadt_schnee` | Winter | town turns white, windows light up | 73.5 |
-| `skifahrer` | Winter | skier in a slalom, chairlift going up | 70.1 |
-| `schneepflug` | Winter | snowplough clears the street at night | 73.4 |
-| `schneekugel` | Winter | snow globe being shaken | 72.7 |
-| `hundeschlitten` | Winter | husky team pulls the sled through the snow | 73.6 |
-| `eisbaer` | Winter | polar bear mother and cub on an ice floe | 65.4 |
-| `iglu` | Winter | igloo is built, the light goes on inside | 54.9 |
-| `eule` | Winter | snowy owl glides through the winter night | 73.7 |
-| `schneemann_bauen` | Winter | children build a snowman | 73.1 |
-| `kuckucksuhr` | Winter | Black Forest cuckoo clock | 70.8 |
-| `schwibbogen` | Winter | candle arch in the window, the lights come on | 72.5 |
-| `nussknacker` | Winter | nutcracker cracks nuts | 71.7 |
-| `schwarzwald` | Winter | winter in the Black Forest (with lettering) | 73.5 |
-| `katze_baum` | Winter | cat plays with the Christmas tree | 71.1 |
-| `pyramide` | Winter | Christmas pyramid turning in candlelight | 71.5 |
-| `raeuchermann` | Winter | incense smoker puffs smoke rings | 73.8 |
-| `gluecksschwein` | Silvester | lucky pig dances in the confetti | 70.6 |
-| `rakete` | Silvester | rockets launch from bottles | 53.9 |
-| `kirchturm` | Silvester | church clock strikes midnight | 72.3 |
-| `wunderkerzen` | Silvester | sparklers draw in the night | 57.4 |
-| `weihnachtsmann_kamin` | Winter | Santa stuck in the chimney | 70.2 |
-| `kirschtorte` | Winter | Black Forest cake | 54.4 |
-| `hermelin` | Winter | stoat in the snow | 55.7 |
-| `muehle` | Winter | Black Forest mill in winter | 73.9 |
-| `holzfaeller` | Winter | lumberjack and rafter in the Black Forest | 73.9 |
-| `pistenraupe` | Winter | snow groomer at night | 69.7 |
-| `wasserfall` | Winter | waterfall in winter | 73.6 |
-| `eishockey` | Winter | ice hockey on the village pond | 72.7 |
-| `kerze` | Winter | candlelight | 71.5 |
-| `bescherung` | Weihnachten | Christmas gift-giving | 71.9 |
-| `festessen` | Weihnachten | Christmas dinner | 71.7 |
-| `christmette` | Weihnachten | to midnight mass | 72.6 |
-| `wachsgiessen` | Silvester | wax pouring on New Year's Eve | 53.9 |
-| `spaziergang` | Silvester | winter walk between the years | 72.8 |
-| `raclette` | Silvester | raclette evening | 73.3 |
-| `weihnachtsmann_rentier` | Winter | Santa and reindeer (50 frames) | 9.0 |
-| `auspacken` | Presents | unwrapping a present: teddy, toy train, star | 47.7 |
-| `werkstatt` | Presents | elves at the conveyor belt | 71.5 |
-| `geschenkeberg` | Presents | presents pile up under the tree | 70.1 |
-| `wunschzettel` | Presents | wish letters fly to the North Pole mailbox | 70.5 |
-| `plaetzchen` | Presents | baking and decorating cookies | 68.9 |
-| `advent1` | Advent | Advent wreath, week 1 | 63.2 |
-| `advent2` | Advent | Advent wreath, week 2 | 67.7 |
-| `advent3` | Advent | Advent wreath, week 3 | 69.3 |
-| `advent4` | Advent | Advent wreath, week 4 | 65.9 |
-| `adventskalender` | Advent | calendar door with days until Christmas Eve – regenerated daily | 65.5 |
-| `nikolaus` | Advent | St Nicholas fills the boots (6 Dec) | 73.1 |
-| `krippe` | Christmas | star of Bethlehem, stable, three kings | 73.4 |
-| `hirten` | Christmas | shepherds, angel, star | 72.1 |
-| `stille_nacht` | Christmas | child in the manger, candles | 71.8 |
-| `weihnacht_bunt` | Christmas | trees, Christmas greeting, presents (from 25 Dec) | 66.1 |
-| `hohoho` | Christmas | HO HO HO, candy-cane frame (from 25 Dec) | 69.7 |
-| `schneemann` | Christmas | snowman is built, robin, greeting (from 25 Dec) | 72.8 |
-| `feuerwerk` | New Year's Eve | fireworks over the town, year made of sparks | 69.5 |
-| `countdown` | New Year's Eve | countdown 10 … 0, Happy New Year | 44.0 |
-| `sekt` | New Year's Eve | cork pops, glasses clink | 44.0 |
-| `gluecksbringer` | New Year's Eve | lucky charms | 71.9 |
-| `jahreswechsel` | New Year's Eve | old year rolls over to the new one | 68.2 |
-| `neujahr_2027` | New Year's Eve | New Year greeting with fireworks (at midnight) | 68.2 |
-| `christkind` | Advent | the Christkind rings its bell over the village | 72.0 |
-| `feuerzangenbowle` | Silvester | flaming punch | 52.4 |
-| `glasblaeser` | Winter | Black Forest glassblower | 69.5 |
-| `neujahrsbrezel` | Silvester | New Year's pretzel | 56.3 |
-| `barbarazweig` | Advent | cherry branch blossoms | 72.7 |
-| `orgel` | Weihnachten | church organ | 71.4 |
-| `krippenspiel` | Weihnachten | children's nativity play | 73.1 |
-| `schornsteinfeger` | Silvester | chimney sweep brings luck | 67.5 |
-| `eichhoernchen` | Winter | squirrel looks for its nuts | 49.7 |
-| `rentier_flugschule` | Winter | reindeer flight school | 70.5 |
-| `wichtel_teig` | Advent | elf falls into the cookie dough | 70.5 |
-| `schneesturm` | Winter | Black Forest house in a snowstorm | 72.9 |
-| `christbaumkauf` | Advent | buying the Christmas tree | 72.9 |
-| `gluehwein` | Advent | mulled wine stall | 72.8 |
-| `maronen` | Winter | roasted chestnuts | 73.1 |
-| `postbote` | Advent | the postman brings Christmas mail | 72.4 |
-| `strohsterne` | Advent | making straw stars | 51.7 |
-| `igel` | Winter | hedgehog hibernating | 73.1 |
-| `rotkehlchen` | Winter | robin in the snow | 63.3 |
-| `schneehase` | Winter | snow hares in the moonlight | 72.0 |
-| `eisstock` | Winter | ice stock sport | 67.9 |
-| `schneeschuh` | Winter | snowshoe hike to the summit | 68.0 |
-| `tischfeuerwerk` | Silvester | table fireworks | 72.8 |
-| `silvesterparty` | Silvester | New Year's Eve party | 73.4 |
-| `windlichter` | Advent | path of lanterns | 73.8 |
-| `sternschnuppen` | Winter | shooting stars over the winter forest | 69.4 |
-| `nachtwaechter` | Winter | the night watchman makes his rounds | 73.4 |
-| `eiszapfen` | Winter | icicles in the morning sun | 71.4 |
-| `schneeschippen` | Winter | grandpa shovels snow and slips himself | 66.0 |
-| `pferdeschlitten` | Winter | horse-drawn sleigh through the snowy village | 75.3 |
-| `turmblasen` | Winter | brass band on the tower above the Christmas market | 75.5 |
-| `christstollen` | Advent | Christmas stollen with butter and icing sugar | 67.7 |
-| `riesenrad` | Advent | Ferris wheel at the Christmas market | 75.5 |
-| `keksdieb` | Advent | the dog pinches a cookie | 72.5 |
-| `rentierfutter` | Winter | elves feed the reindeer | 72.8 |
-| `schlitten_beladen` | Advent | elves load the sleigh | 70.6 |
-| `skispringen` | Winter | ski jumping in the Black Forest | 74.4 |
-| `schneeburg` | Winter | children build and defend a snow fort | 75.2 |
-| `langlauf` | Winter | cross-country skiers, one overtakes | 74.8 |
-| `futterkrippe` | Winter | deer at the feeding rack | 73.2 |
-| `fuchs_mausen` | Winter | fox pouncing on a mouse | 69.5 |
-| `schwarzwaldbahn` | Winter | Black Forest Railway: steam train on the viaduct | 75.0 |
-| `uhrentraeger` | Winter | Black Forest clock peddler crosses the hill | 75.2 |
-| `spieluhr` | Advent | music box with turntable is wound up | 72.4 |
-| `modellbahn` | Advent | toy train around the Christmas tree | 75.5 |
-| `weihnachtskarte` | Advent | child writes a Christmas card | 69.8 |
-| `eisangeln` | Winter | ice fisherman and the thieving gull | 71.0 |
-| `robbe` | Winter | seal pup at the ice hole | 61.1 |
-| `lichterbaum` | Christmas | the Christmas tree lights up | 74.4 |
-| `weihnachtsmann_schlaf` | Christmas | Santa dozes by the fireplace | 74.9 |
-| `brettspiel` | New Year's Eve | board game night: knocked out! | 74.2 |
-| `feuerwerk_tal` | New Year's Eve | New Year's Eve in a Black Forest valley | 75.5 |
-| `baeckerei` | Winter | the village bakery opens | 70.9 |
-| `flockenfaenger` | Winter | child catches snowflakes on the tongue | 72.7 |
-| `drehorgel` | Advent | barrel organ at the Christmas market | 74.9 |
-| `spekulatius` | Advent | spiced biscuits from the wooden mould | 57.7 |
-| `geschenkband` | Advent | elf gets tangled in the gift ribbon | 59.7 |
-| `schlitten_test` | Winter | elf test-drives the new sleigh | 71.5 |
-| `bobfahren` | Winter | two-man bobsleigh in the ice channel | 73.6 |
-| `schneeengel` | Winter | child makes a snow angel | 68.7 |
-| `wildschweine` | Winter | wild boars root for acorns | 70.4 |
-| `schneemaus` | Winter | mouse under the snow | 65.7 |
-| `kuhstall` | Winter | milking time in the cowshed | 75.0 |
-| `schlepplift` | Winter | T-bar lift, one skier falls off | 74.2 |
-| `kranz_binden` | Advent | hands make the Advent wreath | 66.6 |
-| `vorlesen` | Advent | grandma reads aloud | 75.1 |
-| `wal` | Winter | whale between icebergs | 71.7 |
-| `engelchor` | Christmas | choir of angels on the Holy Night | 75.2 |
-| `baumkerzen` | Christmas | grandpa lights the tree candles | 72.4 |
-| `nachtrodeln` | New Year's Eve | night sledging by torchlight | 72.9 |
-| `sauna` | New Year's Eve | from the sauna into the snow | 71.4 |
-| `geschenk_testen` | New Year's Eve | the dog chases the new toy car | 65.9 |
-| `raketenbatterie` | New Year's Eve | fireworks battery in the snow | 58.2 |
-| `glueckspilz` | New Year's Eve | lucky toadstool grows out of the snow | 59.2 |
+| [`kamin`](vorschau/kamin_64x16_vorschau.gif) | Winter | fireplace, stockings, snowy window, tree | 71.7 |
+| [`schlittenflug`](vorschau/schlittenflug_64x16_vorschau.gif) | Winter | Santa's sleigh over the village, presents drop into chimneys | 73.5 |
+| [`polarlicht`](vorschau/polarlicht_64x16_vorschau.gif) | Winter | northern lights over mountains and a cabin | 72.6 |
+| [`lebkuchen`](vorschau/lebkuchen_64x16_vorschau.gif) | Winter | gingerbread house, icicle, gingerbread man, candy canes | 74.0 |
+| [`zug`](vorschau/zug_64x16_vorschau.gif) | Winter | Christmas train with steam engine, tree, presents and snowman | 73.7 |
+| [`glocken`](vorschau/glocken_64x16_vorschau.gif) | Winter | swinging bells, notes, scrolling song title | 70.8 |
+| [`pinguine`](vorschau/pinguine_64x16_vorschau.gif) | Winter | penguins with hats, belly slide, snowball | 73.5 |
+| [`rentier`](vorschau/rentier_64x16_vorschau.gif) | Winter | reindeer with glowing nose | 73.7 |
+| [`schneeflocken`](vorschau/schneeflocken_64x16_vorschau.gif) | Winter | growing, rotating ice crystals | 73.6 |
+| [`eislaufen`](vorschau/eislaufen_64x16_vorschau.gif) | Winter | ice skaters, lanterns, fairy lights | 73.5 |
+| [`weihnachtsmarkt`](vorschau/weihnachtsmarkt_64x16_vorschau.gif) | Winter | market stalls, carousel, mulled wine, people | 73.1 |
+| [`lichterhaus`](vorschau/lichterhaus_64x16_vorschau.gif) | Winter | house decorated light by light, light-up reindeer | 72.5 |
+| [`baum_schmuecken`](vorschau/baum_schmuecken_64x16_vorschau.gif) | Winter | tree gets lights, baubles, tinsel, star | 73.3 |
+| [`schneeballschlacht`](vorschau/schneeballschlacht_64x16_vorschau.gif) | Winter | snowball fight, snow angels | 67.4 |
+| [`rodeln`](vorschau/rodeln_64x16_vorschau.gif) | Winter | children sledding | 73.1 |
+| [`futterhaus`](vorschau/futterhaus_64x16_vorschau.gif) | Winter | birds at the feeder | 73.2 |
+| [`winterwald`](vorschau/winterwald_64x16_vorschau.gif) | Winter | deer and fox in the winter forest | 72.9 |
+| [`bratapfel`](vorschau/bratapfel_64x16_vorschau.gif) | Winter | baked apple, cocoa with cream and marshmallows | 73.2 |
+| [`stadt_schnee`](vorschau/stadt_schnee_64x16_vorschau.gif) | Winter | town turns white, windows light up | 73.5 |
+| [`skifahrer`](vorschau/skifahrer_64x16_vorschau.gif) | Winter | skier in a slalom, chairlift going up | 70.1 |
+| [`schneepflug`](vorschau/schneepflug_64x16_vorschau.gif) | Winter | snowplough clears the street at night | 73.4 |
+| [`schneekugel`](vorschau/schneekugel_64x16_vorschau.gif) | Winter | snow globe being shaken | 72.7 |
+| [`hundeschlitten`](vorschau/hundeschlitten_64x16_vorschau.gif) | Winter | husky team pulls the sled through the snow | 73.6 |
+| [`eisbaer`](vorschau/eisbaer_64x16_vorschau.gif) | Winter | polar bear mother and cub on an ice floe | 65.4 |
+| [`iglu`](vorschau/iglu_64x16_vorschau.gif) | Winter | igloo is built, the light goes on inside | 54.9 |
+| [`eule`](vorschau/eule_64x16_vorschau.gif) | Winter | snowy owl glides through the winter night | 73.7 |
+| [`schneemann_bauen`](vorschau/schneemann_bauen_64x16_vorschau.gif) | Winter | children build a snowman | 73.1 |
+| [`kuckucksuhr`](vorschau/kuckucksuhr_64x16_vorschau.gif) | Winter | Black Forest cuckoo clock | 70.8 |
+| [`schwibbogen`](vorschau/schwibbogen_64x16_vorschau.gif) | Winter | candle arch in the window, the lights come on | 72.5 |
+| [`nussknacker`](vorschau/nussknacker_64x16_vorschau.gif) | Winter | nutcracker cracks nuts | 71.7 |
+| [`schwarzwald`](vorschau/schwarzwald_64x16_vorschau.gif) | Winter | winter in the Black Forest (with lettering) | 73.5 |
+| [`katze_baum`](vorschau/katze_baum_64x16_vorschau.gif) | Winter | cat plays with the Christmas tree | 71.1 |
+| [`pyramide`](vorschau/pyramide_64x16_vorschau.gif) | Winter | Christmas pyramid turning in candlelight | 71.5 |
+| [`raeuchermann`](vorschau/raeuchermann_64x16_vorschau.gif) | Winter | incense smoker puffs smoke rings | 73.8 |
+| [`gluecksschwein`](vorschau/gluecksschwein_64x16_vorschau.gif) | New Year's Eve | lucky pig dances in the confetti | 70.6 |
+| [`rakete`](vorschau/rakete_64x16_vorschau.gif) | New Year's Eve | rockets launch from bottles | 53.9 |
+| [`kirchturm`](vorschau/kirchturm_64x16_vorschau.gif) | New Year's Eve | church clock strikes midnight | 72.3 |
+| [`wunderkerzen`](vorschau/wunderkerzen_64x16_vorschau.gif) | New Year's Eve | sparklers draw in the night | 57.4 |
+| [`weihnachtsmann_kamin`](vorschau/weihnachtsmann_kamin_64x16_vorschau.gif) | Winter | Santa stuck in the chimney | 70.2 |
+| [`kirschtorte`](vorschau/kirschtorte_64x16_vorschau.gif) | Winter | Black Forest cake | 54.4 |
+| [`hermelin`](vorschau/hermelin_64x16_vorschau.gif) | Winter | stoat in the snow | 55.7 |
+| [`muehle`](vorschau/muehle_64x16_vorschau.gif) | Winter | Black Forest mill in winter | 73.9 |
+| [`holzfaeller`](vorschau/holzfaeller_64x16_vorschau.gif) | Winter | lumberjack and rafter in the Black Forest | 73.9 |
+| [`pistenraupe`](vorschau/pistenraupe_64x16_vorschau.gif) | Winter | snow groomer at night | 69.7 |
+| [`wasserfall`](vorschau/wasserfall_64x16_vorschau.gif) | Winter | waterfall in winter | 73.6 |
+| [`eishockey`](vorschau/eishockey_64x16_vorschau.gif) | Winter | ice hockey on the village pond | 72.7 |
+| [`kerze`](vorschau/kerze_64x16_vorschau.gif) | Winter | candlelight | 71.5 |
+| [`bescherung`](vorschau/bescherung_64x16_vorschau.gif) | Christmas | Christmas gift-giving | 71.9 |
+| [`festessen`](vorschau/festessen_64x16_vorschau.gif) | Christmas | Christmas dinner | 71.7 |
+| [`christmette`](vorschau/christmette_64x16_vorschau.gif) | Christmas | to midnight mass | 72.6 |
+| [`wachsgiessen`](vorschau/wachsgiessen_64x16_vorschau.gif) | New Year's Eve | wax pouring on New Year's Eve | 53.9 |
+| [`spaziergang`](vorschau/spaziergang_64x16_vorschau.gif) | New Year's Eve | winter walk between the years | 72.8 |
+| [`raclette`](vorschau/raclette_64x16_vorschau.gif) | New Year's Eve | raclette evening | 73.3 |
+| [`weihnachtsmann_rentier`](vorschau/weihnachtsmann_rentier_64x16_vorschau.gif) | Winter | Santa and reindeer (50 frames) | 9.0 |
+| [`auspacken`](vorschau/auspacken_64x16_vorschau.gif) | Presents | unwrapping a present: teddy, toy train, star | 47.7 |
+| [`werkstatt`](vorschau/werkstatt_64x16_vorschau.gif) | Presents | elves at the conveyor belt | 71.5 |
+| [`geschenkeberg`](vorschau/geschenkeberg_64x16_vorschau.gif) | Presents | presents pile up under the tree | 70.1 |
+| [`wunschzettel`](vorschau/wunschzettel_64x16_vorschau.gif) | Presents | wish letters fly to the North Pole mailbox | 70.5 |
+| [`plaetzchen`](vorschau/plaetzchen_64x16_vorschau.gif) | Presents | baking and decorating cookies | 68.9 |
+| [`advent1`](vorschau/advent1_64x16_vorschau.gif) | Advent | Advent wreath, week 1 | 63.2 |
+| [`advent2`](vorschau/advent2_64x16_vorschau.gif) | Advent | Advent wreath, week 2 | 67.7 |
+| [`advent3`](vorschau/advent3_64x16_vorschau.gif) | Advent | Advent wreath, week 3 | 69.3 |
+| [`advent4`](vorschau/advent4_64x16_vorschau.gif) | Advent | Advent wreath, week 4 | 65.9 |
+| [`adventskalender`](vorschau/adventskalender_64x16_vorschau.gif) | Advent | calendar door with days until Christmas Eve – regenerated daily | 65.5 |
+| [`nikolaus`](vorschau/nikolaus_64x16_vorschau.gif) | Advent | St Nicholas fills the boots (6 Dec) | 73.1 |
+| [`krippe`](vorschau/krippe_64x16_vorschau.gif) | Christmas | star of Bethlehem, stable, three kings | 73.4 |
+| [`hirten`](vorschau/hirten_64x16_vorschau.gif) | Christmas | shepherds, angel, star | 72.1 |
+| [`stille_nacht`](vorschau/stille_nacht_64x16_vorschau.gif) | Christmas | child in the manger, candles | 71.8 |
+| [`weihnacht_bunt`](vorschau/weihnacht_bunt_64x16_vorschau.gif) | Christmas | trees, Christmas greeting, presents (from 25 Dec) | 66.1 |
+| [`hohoho`](vorschau/hohoho_64x16_vorschau.gif) | Christmas | HO HO HO, candy-cane frame (from 25 Dec) | 69.7 |
+| [`schneemann`](vorschau/schneemann_64x16_vorschau.gif) | Christmas | snowman is built, robin, greeting (from 25 Dec) | 72.8 |
+| [`feuerwerk`](vorschau/feuerwerk_64x16_vorschau.gif) | New Year's Eve | fireworks over the town, year made of sparks | 69.5 |
+| [`countdown`](vorschau/countdown_64x16_vorschau.gif) | New Year's Eve | countdown 10 … 0, Happy New Year | 44.0 |
+| [`sekt`](vorschau/sekt_64x16_vorschau.gif) | New Year's Eve | cork pops, glasses clink | 44.0 |
+| [`gluecksbringer`](vorschau/gluecksbringer_64x16_vorschau.gif) | New Year's Eve | lucky charms | 71.9 |
+| [`jahreswechsel`](vorschau/jahreswechsel_64x16_vorschau.gif) | New Year's Eve | old year rolls over to the new one | 68.2 |
+| [`neujahr_2027`](vorschau/neujahr_2027_64x16_vorschau.gif) | New Year's Eve | New Year greeting with fireworks (at midnight) | 68.2 |
+| [`christkind`](vorschau/christkind_64x16_vorschau.gif) | Advent | the Christkind rings its bell over the village | 72.0 |
+| [`feuerzangenbowle`](vorschau/feuerzangenbowle_64x16_vorschau.gif) | New Year's Eve | flaming punch | 52.4 |
+| [`glasblaeser`](vorschau/glasblaeser_64x16_vorschau.gif) | Winter | Black Forest glassblower | 69.5 |
+| [`neujahrsbrezel`](vorschau/neujahrsbrezel_64x16_vorschau.gif) | New Year's Eve | New Year's pretzel | 56.3 |
+| [`barbarazweig`](vorschau/barbarazweig_64x16_vorschau.gif) | Advent | cherry branch blossoms | 72.7 |
+| [`orgel`](vorschau/orgel_64x16_vorschau.gif) | Christmas | church organ | 71.4 |
+| [`krippenspiel`](vorschau/krippenspiel_64x16_vorschau.gif) | Christmas | children's nativity play | 73.1 |
+| [`schornsteinfeger`](vorschau/schornsteinfeger_64x16_vorschau.gif) | New Year's Eve | chimney sweep brings luck | 67.5 |
+| [`eichhoernchen`](vorschau/eichhoernchen_64x16_vorschau.gif) | Winter | squirrel looks for its nuts | 49.7 |
+| [`rentier_flugschule`](vorschau/rentier_flugschule_64x16_vorschau.gif) | Winter | reindeer flight school | 70.5 |
+| [`wichtel_teig`](vorschau/wichtel_teig_64x16_vorschau.gif) | Advent | elf falls into the cookie dough | 70.5 |
+| [`schneesturm`](vorschau/schneesturm_64x16_vorschau.gif) | Winter | Black Forest house in a snowstorm | 72.9 |
+| [`christbaumkauf`](vorschau/christbaumkauf_64x16_vorschau.gif) | Advent | buying the Christmas tree | 72.9 |
+| [`gluehwein`](vorschau/gluehwein_64x16_vorschau.gif) | Advent | mulled wine stall | 72.8 |
+| [`maronen`](vorschau/maronen_64x16_vorschau.gif) | Winter | roasted chestnuts | 73.1 |
+| [`postbote`](vorschau/postbote_64x16_vorschau.gif) | Advent | the postman brings Christmas mail | 72.4 |
+| [`strohsterne`](vorschau/strohsterne_64x16_vorschau.gif) | Advent | making straw stars | 51.7 |
+| [`igel`](vorschau/igel_64x16_vorschau.gif) | Winter | hedgehog hibernating | 73.1 |
+| [`rotkehlchen`](vorschau/rotkehlchen_64x16_vorschau.gif) | Winter | robin in the snow | 63.3 |
+| [`schneehase`](vorschau/schneehase_64x16_vorschau.gif) | Winter | snow hares in the moonlight | 72.0 |
+| [`eisstock`](vorschau/eisstock_64x16_vorschau.gif) | Winter | ice stock sport | 67.9 |
+| [`schneeschuh`](vorschau/schneeschuh_64x16_vorschau.gif) | Winter | snowshoe hike to the summit | 68.0 |
+| [`tischfeuerwerk`](vorschau/tischfeuerwerk_64x16_vorschau.gif) | New Year's Eve | table fireworks | 72.8 |
+| [`silvesterparty`](vorschau/silvesterparty_64x16_vorschau.gif) | New Year's Eve | New Year's Eve party | 73.4 |
+| [`windlichter`](vorschau/windlichter_64x16_vorschau.gif) | Advent | path of lanterns | 73.8 |
+| [`sternschnuppen`](vorschau/sternschnuppen_64x16_vorschau.gif) | Winter | shooting stars over the winter forest | 69.4 |
+| [`nachtwaechter`](vorschau/nachtwaechter_64x16_vorschau.gif) | Winter | the night watchman makes his rounds | 73.4 |
+| [`eiszapfen`](vorschau/eiszapfen_64x16_vorschau.gif) | Winter | icicles in the morning sun | 71.4 |
+| [`schneeschippen`](vorschau/schneeschippen_64x16_vorschau.gif) | Winter | grandpa shovels snow and slips himself | 66.0 |
+| [`pferdeschlitten`](vorschau/pferdeschlitten_64x16_vorschau.gif) | Winter | horse-drawn sleigh through the snowy village | 75.3 |
+| [`turmblasen`](vorschau/turmblasen_64x16_vorschau.gif) | Winter | brass band on the tower above the Christmas market | 75.5 |
+| [`christstollen`](vorschau/christstollen_64x16_vorschau.gif) | Advent | Christmas stollen with butter and icing sugar | 67.7 |
+| [`riesenrad`](vorschau/riesenrad_64x16_vorschau.gif) | Advent | Ferris wheel at the Christmas market | 75.5 |
+| [`keksdieb`](vorschau/keksdieb_64x16_vorschau.gif) | Advent | the dog pinches a cookie | 72.5 |
+| [`rentierfutter`](vorschau/rentierfutter_64x16_vorschau.gif) | Winter | elves feed the reindeer | 72.8 |
+| [`schlitten_beladen`](vorschau/schlitten_beladen_64x16_vorschau.gif) | Advent | elves load the sleigh | 70.6 |
+| [`skispringen`](vorschau/skispringen_64x16_vorschau.gif) | Winter | ski jumping in the Black Forest | 74.4 |
+| [`schneeburg`](vorschau/schneeburg_64x16_vorschau.gif) | Winter | children build and defend a snow fort | 75.2 |
+| [`langlauf`](vorschau/langlauf_64x16_vorschau.gif) | Winter | cross-country skiers, one overtakes | 74.8 |
+| [`futterkrippe`](vorschau/futterkrippe_64x16_vorschau.gif) | Winter | deer at the feeding rack | 73.2 |
+| [`fuchs_mausen`](vorschau/fuchs_mausen_64x16_vorschau.gif) | Winter | fox pouncing on a mouse | 69.5 |
+| [`schwarzwaldbahn`](vorschau/schwarzwaldbahn_64x16_vorschau.gif) | Winter | Black Forest Railway: steam train on the viaduct | 75.0 |
+| [`uhrentraeger`](vorschau/uhrentraeger_64x16_vorschau.gif) | Winter | Black Forest clock peddler crosses the hill | 75.2 |
+| [`spieluhr`](vorschau/spieluhr_64x16_vorschau.gif) | Advent | music box with turntable is wound up | 72.4 |
+| [`modellbahn`](vorschau/modellbahn_64x16_vorschau.gif) | Advent | toy train around the Christmas tree | 75.5 |
+| [`weihnachtskarte`](vorschau/weihnachtskarte_64x16_vorschau.gif) | Advent | child writes a Christmas card | 69.8 |
+| [`eisangeln`](vorschau/eisangeln_64x16_vorschau.gif) | Winter | ice fisherman and the thieving gull | 71.0 |
+| [`robbe`](vorschau/robbe_64x16_vorschau.gif) | Winter | seal pup at the ice hole | 61.1 |
+| [`lichterbaum`](vorschau/lichterbaum_64x16_vorschau.gif) | Christmas | the Christmas tree lights up | 74.4 |
+| [`weihnachtsmann_schlaf`](vorschau/weihnachtsmann_schlaf_64x16_vorschau.gif) | Christmas | Santa dozes by the fireplace | 74.9 |
+| [`brettspiel`](vorschau/brettspiel_64x16_vorschau.gif) | New Year's Eve | board game night: knocked out! | 74.2 |
+| [`feuerwerk_tal`](vorschau/feuerwerk_tal_64x16_vorschau.gif) | New Year's Eve | New Year's Eve in a Black Forest valley | 75.5 |
+| [`baeckerei`](vorschau/baeckerei_64x16_vorschau.gif) | Winter | the village bakery opens | 70.9 |
+| [`flockenfaenger`](vorschau/flockenfaenger_64x16_vorschau.gif) | Winter | child catches snowflakes on the tongue | 72.7 |
+| [`drehorgel`](vorschau/drehorgel_64x16_vorschau.gif) | Advent | barrel organ at the Christmas market | 74.9 |
+| [`spekulatius`](vorschau/spekulatius_64x16_vorschau.gif) | Advent | spiced biscuits from the wooden mould | 57.7 |
+| [`geschenkband`](vorschau/geschenkband_64x16_vorschau.gif) | Advent | elf gets tangled in the gift ribbon | 59.7 |
+| [`schlitten_test`](vorschau/schlitten_test_64x16_vorschau.gif) | Winter | elf test-drives the new sleigh | 71.5 |
+| [`bobfahren`](vorschau/bobfahren_64x16_vorschau.gif) | Winter | two-man bobsleigh in the ice channel | 73.6 |
+| [`schneeengel`](vorschau/schneeengel_64x16_vorschau.gif) | Winter | child makes a snow angel | 68.7 |
+| [`wildschweine`](vorschau/wildschweine_64x16_vorschau.gif) | Winter | wild boars root for acorns | 70.4 |
+| [`schneemaus`](vorschau/schneemaus_64x16_vorschau.gif) | Winter | mouse under the snow | 65.7 |
+| [`kuhstall`](vorschau/kuhstall_64x16_vorschau.gif) | Winter | milking time in the cowshed | 75.0 |
+| [`schlepplift`](vorschau/schlepplift_64x16_vorschau.gif) | Winter | T-bar lift, one skier falls off | 74.2 |
+| [`kranz_binden`](vorschau/kranz_binden_64x16_vorschau.gif) | Advent | hands make the Advent wreath | 66.6 |
+| [`vorlesen`](vorschau/vorlesen_64x16_vorschau.gif) | Advent | grandma reads aloud | 75.1 |
+| [`wal`](vorschau/wal_64x16_vorschau.gif) | Winter | whale between icebergs | 71.7 |
+| [`engelchor`](vorschau/engelchor_64x16_vorschau.gif) | Christmas | choir of angels on the Holy Night | 75.2 |
+| [`baumkerzen`](vorschau/baumkerzen_64x16_vorschau.gif) | Christmas | grandpa lights the tree candles | 72.4 |
+| [`nachtrodeln`](vorschau/nachtrodeln_64x16_vorschau.gif) | New Year's Eve | night sledging by torchlight | 72.9 |
+| [`sauna`](vorschau/sauna_64x16_vorschau.gif) | New Year's Eve | from the sauna into the snow | 71.4 |
+| [`geschenk_testen`](vorschau/geschenk_testen_64x16_vorschau.gif) | New Year's Eve | the dog chases the new toy car | 65.9 |
+| [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | New Year's Eve | fireworks battery in the snow | 58.2 |
+| [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | New Year's Eve | lucky toadstool grows out of the snow | 59.2 |
+| [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
 | | | |

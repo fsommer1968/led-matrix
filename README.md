@@ -210,161 +210,162 @@ Listen, feste Plätze und Takt stehen am Anfang von `plan_erzeugen.py` (`ALLGEME
 ## Animationen
 
 Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte Vorschau in
-`vorschau/`.
+`vorschau/` (ein Klick auf den Namen zeigt sie). Kurzübersicht aller GIFs: [`gifs/README.md`](gifs/README.md).
 
 | Animation | Gruppe | Inhalt | KB |
 |---|---|---|---|
-| `kamin` | Winter | Kaminfeuer, Strümpfe, Fenster mit Schnee, Tannenbaum | 71.7 |
-| `schlittenflug` | Winter | Weihnachtsmann mit Rentieren über dem Dorf, Geschenke fallen in die Kamine | 73.5 |
-| `polarlicht` | Winter | Nordlicht über Bergen und Hütte | 72.6 |
-| `lebkuchen` | Winter | Lebkuchenhaus, Eiszapfen, Lebkuchenmann, Zuckerstangen | 74.0 |
-| `zug` | Winter | Weihnachtszug mit Dampflok, Baum, Geschenken und Schneemann, „TUUT“ | 73.7 |
-| `glocken` | Winter | schwingende Glocken, Noten, „KLING GLOECKCHEN …“ | 70.8 |
-| `pinguine` | Winter | Pinguine mit Mützen, Bauchrutscher, Schneeball | 73.5 |
-| `rentier` | Winter | Rentier mit leuchtender Nase | 73.7 |
-| `schneeflocken` | Winter | wachsende, drehende Eiskristalle | 73.6 |
-| `eislaufen` | Winter | Eisläufer auf dem See, Laternen, Lichterkette | 73.5 |
-| `weihnachtsmarkt` | Winter | Buden, Karussell, Glühweinkessel, Leute | 73.1 |
-| `lichterhaus` | Winter | Haus wird Licht für Licht geschmückt, Leucht-Rentier | 72.5 |
-| `baum_schmuecken` | Winter | Lichterkette, Kugeln, Lametta, Stern, Geschenke | 73.3 |
-| `schneeballschlacht` | Winter | Schneeballschlacht, Schneeengel | 67.4 |
-| `rodeln` | Winter | Kinder rodeln und stapfen wieder hinauf | 73.1 |
-| `futterhaus` | Winter | Meise, Rotkehlchen, Gimpel, Kohlmeise am Vogelhaus | 73.2 |
-| `winterwald` | Winter | Reh und Fuchs im Winterwald | 72.9 |
-| `bratapfel` | Winter | Bratapfel im Ofen, Kakao mit Sahne und Marshmallows | 73.2 |
-| `stadt_schnee` | Winter | Stadt wird weiß, Fenster gehen an, Kirche, Baum | 73.5 |
-| `skifahrer` | Winter | Skifahrer im Slalom, Sessellift fährt hinauf | 70.1 |
-| `schneepflug` | Winter | Schneepflug räumt nachts die Straße | 73.4 |
-| `schneekugel` | Winter | Schneekugel wird geschüttelt | 72.7 |
-| `hundeschlitten` | Winter | Huskygespann zieht den Schlitten durch den Schnee | 73.6 |
-| `eisbaer` | Winter | Eisbärin mit Jungem auf der Eisscholle | 65.4 |
-| `iglu` | Winter | Iglu wird gebaut, drinnen geht das Licht an | 54.9 |
-| `eule` | Winter | Schneeeule gleitet durch die Winternacht | 73.7 |
-| `schneemann_bauen` | Winter | Kinder bauen einen Schneemann | 73.1 |
-| `kuckucksuhr` | Winter | Schwarzwälder Kuckucksuhr | 70.8 |
-| `schwibbogen` | Winter | Schwibbogen im Fenster, die Lichter gehen an | 72.5 |
-| `nussknacker` | Winter | Nussknacker knackt Nüsse | 71.7 |
-| `schwarzwald` | Winter | Winter im Schwarzwald (mit Schriftzug) | 73.5 |
-| `katze_baum` | Winter | Katze spielt mit dem Christbaum | 71.1 |
-| `pyramide` | Winter | Weihnachtspyramide dreht sich im Kerzenschein | 71.5 |
-| `raeuchermann` | Winter | Räuchermännchen pafft Rauchkringel | 73.8 |
-| `gluecksschwein` | Silvester | Glücksschwein tanzt im Konfetti | 70.6 |
-| `rakete` | Silvester | Raketen starten aus der Flasche | 53.9 |
-| `kirchturm` | Silvester | Kirchturmuhr schlägt Mitternacht | 72.3 |
-| `wunderkerzen` | Silvester | Wunderkerzen zeichnen in die Nacht | 57.4 |
-| `weihnachtsmann_kamin` | Winter | Weihnachtsmann steckt im Schornstein fest | 70.2 |
-| `kirschtorte` | Winter | Schwarzwälder Kirschtorte | 54.4 |
-| `hermelin` | Winter | Hermelin im Schnee | 55.7 |
-| `muehle` | Winter | Schwarzwaldmühle im Winter | 73.9 |
-| `holzfaeller` | Winter | Holzfäller und Flößer im Schwarzwald | 73.9 |
-| `pistenraupe` | Winter | Pistenraupe präpariert nachts den Hang | 69.7 |
-| `wasserfall` | Winter | Wasserfall im Winter | 73.6 |
-| `eishockey` | Winter | Eishockey auf dem Dorfteich | 72.7 |
-| `kerze` | Winter | Kerzenlicht | 71.5 |
-| `bescherung` | Weihnachten | Bescherung | 71.9 |
-| `festessen` | Weihnachten | Weihnachtliches Festessen | 71.7 |
-| `christmette` | Weihnachten | Zur Christmette | 72.6 |
-| `wachsgiessen` | Silvester | Wachsgießen an Silvester | 53.9 |
-| `spaziergang` | Silvester | Winterspaziergang zwischen den Jahren | 72.8 |
-| `raclette` | Silvester | Raclette-Abend | 73.3 |
-| `weihnachtsmann_rentier` | Winter | Weihnachtsmann und Rentier (50 Bilder) | 9.0 |
-| `auspacken` | Geschenke | Geschenk auspacken: Teddy, Spielzeugzug, Stern | 47.7 |
-| `werkstatt` | Geschenke | Wichtel am Fließband, Stempel | 71.5 |
-| `geschenkeberg` | Geschenke | Pakete stapeln sich unter dem Baum | 70.1 |
-| `wunschzettel` | Geschenke | Briefe fliegen zum Nordpol-Briefkasten | 70.5 |
-| `plaetzchen` | Geschenke | Plätzchen ausrollen, ausstechen, backen, verzieren | 68.9 |
-| `advent1` | Advent | Adventskranz 1. Advent: Kerzen fallen ein, eine wird angezündet | 63.2 |
-| `advent2` | Advent | Adventskranz 2. Advent (zwei Kerzen) | 67.7 |
-| `advent3` | Advent | Adventskranz 3. Advent (drei Kerzen) | 69.3 |
-| `advent4` | Advent | Adventskranz 4. Advent (vier Kerzen) | 65.9 |
-| `adventskalender` | Advent | Türchen mit Tagen bis Heiligabend, Motiv, Laufschrift – täglich neu | 65.5 |
-| `nikolaus` | Advent | Nikolaus winkt und füllt die Stiefel (6.12.) | 73.1 |
-| `krippe` | Weihnachten | Stern von Bethlehem, Stall, drei Könige | 73.4 |
-| `hirten` | Weihnachten | Hirten, Engel im Licht, Stern | 72.1 |
-| `stille_nacht` | Weihnachten | Kind in der Krippe, Kerzen, „STILLE“ / „NACHT“ | 71.8 |
-| `weihnacht_bunt` | Weihnachten | Tannen, „FROHE WEIHNACHTEN“, Geschenke, Lichterkette (ab 25.12.) | 66.1 |
-| `hohoho` | Weihnachten | HO HO HO, Zuckerstangen-Rahmen, „FROHE WEIHNACHTEN“ (ab 25.12.) | 69.7 |
-| `schneemann` | Weihnachten | Schneemann wird gebaut, Rotkehlchen, „FROHES FEST“ (ab 25.12.) | 72.8 |
-| `feuerwerk` | Silvester | Feuerwerk über der Stadt, Jahreszahl aus Funken | 69.5 |
-| `countdown` | Silvester | 10 … 0, „PROSIT NEUJAHR“ | 44.0 |
-| `sekt` | Silvester | Korken knallt, Gläser stoßen an, „PROST“ | 44.0 |
-| `gluecksbringer` | Silvester | Kleeblatt, Hufeisen, Glücksschwein, Schornsteinfeger, „VIEL GLÜCK“ | 71.9 |
-| `jahreswechsel` | Silvester | alte Jahreszahl rollt auf die neue | 68.2 |
-| `neujahr_2027` | Silvester | „ALLES GUTE“ / „FÜR“ / Jahreszahl mit Feuerwerk (31.12. um 0 Uhr) | 68.2 |
-| `christkind` | Advent | Das Christkind kommt | 72.0 |
-| `feuerzangenbowle` | Silvester | Feuerzangenbowle | 52.4 |
-| `glasblaeser` | Winter | Schwarzwälder Glasbläser | 69.5 |
-| `neujahrsbrezel` | Silvester | Neujahrsbrezel | 56.3 |
-| `barbarazweig` | Advent | Barbarazweig blüht auf | 72.7 |
-| `orgel` | Weihnachten | Kirchenorgel an Weihnachten | 71.4 |
-| `krippenspiel` | Weihnachten | Krippenspiel der Kinder | 73.1 |
-| `schornsteinfeger` | Silvester | Schornsteinfeger bringt Glück | 67.5 |
-| `eichhoernchen` | Winter | Eichhörnchen sucht seine Nüsse | 49.7 |
-| `rentier_flugschule` | Winter | Rentier-Flugschule | 70.5 |
-| `wichtel_teig` | Advent | Wichtel im Plätzchenteig | 70.5 |
-| `schneesturm` | Winter | Schwarzwaldhaus im Schneesturm | 72.9 |
-| `christbaumkauf` | Advent | Christbaumkauf | 72.9 |
-| `gluehwein` | Advent | Glühweinstand | 72.8 |
-| `maronen` | Winter | Heiße Maronen | 73.1 |
-| `postbote` | Advent | Der Postbote bringt Weihnachtspost | 72.4 |
-| `strohsterne` | Advent | Strohsterne basteln | 51.7 |
-| `igel` | Winter | Igel im Winterschlaf | 73.1 |
-| `rotkehlchen` | Winter | Rotkehlchen im Schnee | 63.3 |
-| `schneehase` | Winter | Schneehasen im Mondschein | 72.0 |
-| `eisstock` | Winter | Eisstockschießen | 67.9 |
-| `schneeschuh` | Winter | Schneeschuhwanderung zum Gipfel | 68.0 |
-| `tischfeuerwerk` | Silvester | Tischfeuerwerk | 72.8 |
-| `silvesterparty` | Silvester | Silvesterparty hinter dem Fenster | 73.4 |
-| `windlichter` | Advent | Der Weg der Windlichter | 73.8 |
-| `sternschnuppen` | Winter | Sternschnuppen über dem Winterwald | 69.4 |
-| `nachtwaechter` | Winter | Der Nachtwächter macht seine Runde | 73.4 |
-| `eiszapfen` | Winter | Eiszapfen in der Morgensonne | 71.4 |
-| `schneeschippen` | Winter | Opa schippt Schnee und rutscht selbst | 66.0 |
-| `pferdeschlitten` | Winter | Pferdeschlitten fährt durchs verschneite Dorf | 75.3 |
-| `turmblasen` | Winter | Turmblasen über dem Weihnachtsmarkt | 75.5 |
-| `christstollen` | Advent | Christstollen mit Butter und Puderzucker | 67.7 |
-| `riesenrad` | Advent | Riesenrad auf dem Weihnachtsmarkt | 75.5 |
-| `keksdieb` | Advent | Der Hund stibitzt ein Plätzchen | 72.5 |
-| `rentierfutter` | Winter | Wichtel füttern die Rentiere | 72.8 |
-| `schlitten_beladen` | Advent | Wichtel beladen den Schlitten | 70.6 |
-| `skispringen` | Winter | Skispringen im Schwarzwald | 74.4 |
-| `schneeburg` | Winter | Kinder bauen und verteidigen eine Schneeburg | 75.2 |
-| `langlauf` | Winter | Langläufer in der Loipe, einer überholt | 74.8 |
-| `futterkrippe` | Winter | Rehe an der Futterkrippe | 73.2 |
-| `fuchs_mausen` | Winter | Fuchs beim Mäusesprung | 69.5 |
-| `schwarzwaldbahn` | Winter | Schwarzwaldbahn: Dampfzug auf dem Viadukt | 75.0 |
-| `uhrentraeger` | Winter | Uhrenträger wandert über den Berg | 75.2 |
-| `spieluhr` | Advent | Spieluhr mit Drehteller wird aufgezogen | 72.4 |
-| `modellbahn` | Advent | Spielzeug-Eisenbahn fährt um den Christbaum | 75.5 |
-| `weihnachtskarte` | Advent | Kind schreibt eine Weihnachtskarte | 69.8 |
-| `eisangeln` | Winter | Eisangler und die diebische Möwe | 71.0 |
-| `robbe` | Winter | Robbenbaby am Eisloch | 61.1 |
-| `lichterbaum` | Weihnachten | Der Christbaum leuchtet auf | 74.4 |
-| `weihnachtsmann_schlaf` | Weihnachten | Der Weihnachtsmann schläft am Kamin | 74.9 |
-| `brettspiel` | Silvester | Spieleabend: rausgeworfen! | 74.2 |
-| `feuerwerk_tal` | Silvester | Silvester im Schwarzwaldtal | 75.5 |
-| `baeckerei` | Winter | Die Dorfbäckerei öffnet | 70.9 |
-| `flockenfaenger` | Winter | Kind fängt Schneeflocken mit der Zunge | 72.7 |
-| `drehorgel` | Advent | Drehorgel auf dem Weihnachtsmarkt | 74.9 |
-| `spekulatius` | Advent | Spekulatius aus dem Holzmodel | 57.7 |
-| `geschenkband` | Advent | Wichtel verheddert sich im Geschenkband | 59.7 |
-| `schlitten_test` | Winter | Wichtel testet den neuen Schlitten | 71.5 |
-| `bobfahren` | Winter | Zweierbob im Eiskanal | 73.6 |
-| `schneeengel` | Winter | Kind macht einen Schneeengel | 68.7 |
-| `wildschweine` | Winter | Wildschweine wühlen nach Eicheln | 70.4 |
-| `schneemaus` | Winter | Maus unter der Schneedecke | 65.7 |
-| `kuhstall` | Winter | Melkzeit im Kuhstall | 75.0 |
-| `schlepplift` | Winter | Schlepplift, einer fällt aus dem Bügel | 74.2 |
-| `kranz_binden` | Advent | Hände binden den Adventskranz | 66.6 |
-| `vorlesen` | Advent | Oma liest vor | 75.1 |
-| `wal` | Winter | Wal zwischen Eisbergen | 71.7 |
-| `engelchor` | Weihnachten | Engelchor in der Heiligen Nacht | 75.2 |
-| `baumkerzen` | Weihnachten | Opa zündet die Baumkerzen an | 72.4 |
-| `nachtrodeln` | Silvester | Nachtrodeln im Fackelschein | 72.9 |
-| `sauna` | Silvester | Aus der Sauna in den Schnee | 71.4 |
-| `geschenk_testen` | Silvester | Der Hund jagt das neue Rennauto | 65.9 |
-| `raketenbatterie` | Silvester | Batteriefeuerwerk im Schnee | 58.2 |
-| `glueckspilz` | Silvester | Glückspilz wächst aus dem Schnee | 59.2 |
+| [`kamin`](vorschau/kamin_64x16_vorschau.gif) | Winter | Kaminfeuer, Strümpfe, Fenster mit Schnee, Tannenbaum | 71.7 |
+| [`schlittenflug`](vorschau/schlittenflug_64x16_vorschau.gif) | Winter | Weihnachtsmann mit Rentieren über dem Dorf, Geschenke fallen in die Kamine | 73.5 |
+| [`polarlicht`](vorschau/polarlicht_64x16_vorschau.gif) | Winter | Nordlicht über Bergen und Hütte | 72.6 |
+| [`lebkuchen`](vorschau/lebkuchen_64x16_vorschau.gif) | Winter | Lebkuchenhaus, Eiszapfen, Lebkuchenmann, Zuckerstangen | 74.0 |
+| [`zug`](vorschau/zug_64x16_vorschau.gif) | Winter | Weihnachtszug mit Dampflok, Baum, Geschenken und Schneemann, „TUUT“ | 73.7 |
+| [`glocken`](vorschau/glocken_64x16_vorschau.gif) | Winter | schwingende Glocken, Noten, „KLING GLOECKCHEN …“ | 70.8 |
+| [`pinguine`](vorschau/pinguine_64x16_vorschau.gif) | Winter | Pinguine mit Mützen, Bauchrutscher, Schneeball | 73.5 |
+| [`rentier`](vorschau/rentier_64x16_vorschau.gif) | Winter | Rentier mit leuchtender Nase | 73.7 |
+| [`schneeflocken`](vorschau/schneeflocken_64x16_vorschau.gif) | Winter | wachsende, drehende Eiskristalle | 73.6 |
+| [`eislaufen`](vorschau/eislaufen_64x16_vorschau.gif) | Winter | Eisläufer auf dem See, Laternen, Lichterkette | 73.5 |
+| [`weihnachtsmarkt`](vorschau/weihnachtsmarkt_64x16_vorschau.gif) | Winter | Buden, Karussell, Glühweinkessel, Leute | 73.1 |
+| [`lichterhaus`](vorschau/lichterhaus_64x16_vorschau.gif) | Winter | Haus wird Licht für Licht geschmückt, Leucht-Rentier | 72.5 |
+| [`baum_schmuecken`](vorschau/baum_schmuecken_64x16_vorschau.gif) | Winter | Lichterkette, Kugeln, Lametta, Stern, Geschenke | 73.3 |
+| [`schneeballschlacht`](vorschau/schneeballschlacht_64x16_vorschau.gif) | Winter | Schneeballschlacht, Schneeengel | 67.4 |
+| [`rodeln`](vorschau/rodeln_64x16_vorschau.gif) | Winter | Kinder rodeln und stapfen wieder hinauf | 73.1 |
+| [`futterhaus`](vorschau/futterhaus_64x16_vorschau.gif) | Winter | Meise, Rotkehlchen, Gimpel, Kohlmeise am Vogelhaus | 73.2 |
+| [`winterwald`](vorschau/winterwald_64x16_vorschau.gif) | Winter | Reh und Fuchs im Winterwald | 72.9 |
+| [`bratapfel`](vorschau/bratapfel_64x16_vorschau.gif) | Winter | Bratapfel im Ofen, Kakao mit Sahne und Marshmallows | 73.2 |
+| [`stadt_schnee`](vorschau/stadt_schnee_64x16_vorschau.gif) | Winter | Stadt wird weiß, Fenster gehen an, Kirche, Baum | 73.5 |
+| [`skifahrer`](vorschau/skifahrer_64x16_vorschau.gif) | Winter | Skifahrer im Slalom, Sessellift fährt hinauf | 70.1 |
+| [`schneepflug`](vorschau/schneepflug_64x16_vorschau.gif) | Winter | Schneepflug räumt nachts die Straße | 73.4 |
+| [`schneekugel`](vorschau/schneekugel_64x16_vorschau.gif) | Winter | Schneekugel wird geschüttelt | 72.7 |
+| [`hundeschlitten`](vorschau/hundeschlitten_64x16_vorschau.gif) | Winter | Huskygespann zieht den Schlitten durch den Schnee | 73.6 |
+| [`eisbaer`](vorschau/eisbaer_64x16_vorschau.gif) | Winter | Eisbärin mit Jungem auf der Eisscholle | 65.4 |
+| [`iglu`](vorschau/iglu_64x16_vorschau.gif) | Winter | Iglu wird gebaut, drinnen geht das Licht an | 54.9 |
+| [`eule`](vorschau/eule_64x16_vorschau.gif) | Winter | Schneeeule gleitet durch die Winternacht | 73.7 |
+| [`schneemann_bauen`](vorschau/schneemann_bauen_64x16_vorschau.gif) | Winter | Kinder bauen einen Schneemann | 73.1 |
+| [`kuckucksuhr`](vorschau/kuckucksuhr_64x16_vorschau.gif) | Winter | Schwarzwälder Kuckucksuhr | 70.8 |
+| [`schwibbogen`](vorschau/schwibbogen_64x16_vorschau.gif) | Winter | Schwibbogen im Fenster, die Lichter gehen an | 72.5 |
+| [`nussknacker`](vorschau/nussknacker_64x16_vorschau.gif) | Winter | Nussknacker knackt Nüsse | 71.7 |
+| [`schwarzwald`](vorschau/schwarzwald_64x16_vorschau.gif) | Winter | Winter im Schwarzwald (mit Schriftzug) | 73.5 |
+| [`katze_baum`](vorschau/katze_baum_64x16_vorschau.gif) | Winter | Katze spielt mit dem Christbaum | 71.1 |
+| [`pyramide`](vorschau/pyramide_64x16_vorschau.gif) | Winter | Weihnachtspyramide dreht sich im Kerzenschein | 71.5 |
+| [`raeuchermann`](vorschau/raeuchermann_64x16_vorschau.gif) | Winter | Räuchermännchen pafft Rauchkringel | 73.8 |
+| [`gluecksschwein`](vorschau/gluecksschwein_64x16_vorschau.gif) | Silvester | Glücksschwein tanzt im Konfetti | 70.6 |
+| [`rakete`](vorschau/rakete_64x16_vorschau.gif) | Silvester | Raketen starten aus der Flasche | 53.9 |
+| [`kirchturm`](vorschau/kirchturm_64x16_vorschau.gif) | Silvester | Kirchturmuhr schlägt Mitternacht | 72.3 |
+| [`wunderkerzen`](vorschau/wunderkerzen_64x16_vorschau.gif) | Silvester | Wunderkerzen zeichnen in die Nacht | 57.4 |
+| [`weihnachtsmann_kamin`](vorschau/weihnachtsmann_kamin_64x16_vorschau.gif) | Winter | Weihnachtsmann steckt im Schornstein fest | 70.2 |
+| [`kirschtorte`](vorschau/kirschtorte_64x16_vorschau.gif) | Winter | Schwarzwälder Kirschtorte | 54.4 |
+| [`hermelin`](vorschau/hermelin_64x16_vorschau.gif) | Winter | Hermelin im Schnee | 55.7 |
+| [`muehle`](vorschau/muehle_64x16_vorschau.gif) | Winter | Schwarzwaldmühle im Winter | 73.9 |
+| [`holzfaeller`](vorschau/holzfaeller_64x16_vorschau.gif) | Winter | Holzfäller und Flößer im Schwarzwald | 73.9 |
+| [`pistenraupe`](vorschau/pistenraupe_64x16_vorschau.gif) | Winter | Pistenraupe präpariert nachts den Hang | 69.7 |
+| [`wasserfall`](vorschau/wasserfall_64x16_vorschau.gif) | Winter | Wasserfall im Winter | 73.6 |
+| [`eishockey`](vorschau/eishockey_64x16_vorschau.gif) | Winter | Eishockey auf dem Dorfteich | 72.7 |
+| [`kerze`](vorschau/kerze_64x16_vorschau.gif) | Winter | Kerzenlicht | 71.5 |
+| [`bescherung`](vorschau/bescherung_64x16_vorschau.gif) | Weihnachten | Bescherung | 71.9 |
+| [`festessen`](vorschau/festessen_64x16_vorschau.gif) | Weihnachten | Weihnachtliches Festessen | 71.7 |
+| [`christmette`](vorschau/christmette_64x16_vorschau.gif) | Weihnachten | Zur Christmette | 72.6 |
+| [`wachsgiessen`](vorschau/wachsgiessen_64x16_vorschau.gif) | Silvester | Wachsgießen an Silvester | 53.9 |
+| [`spaziergang`](vorschau/spaziergang_64x16_vorschau.gif) | Silvester | Winterspaziergang zwischen den Jahren | 72.8 |
+| [`raclette`](vorschau/raclette_64x16_vorschau.gif) | Silvester | Raclette-Abend | 73.3 |
+| [`weihnachtsmann_rentier`](vorschau/weihnachtsmann_rentier_64x16_vorschau.gif) | Winter | Weihnachtsmann und Rentier (50 Bilder) | 9.0 |
+| [`auspacken`](vorschau/auspacken_64x16_vorschau.gif) | Geschenke | Geschenk auspacken: Teddy, Spielzeugzug, Stern | 47.7 |
+| [`werkstatt`](vorschau/werkstatt_64x16_vorschau.gif) | Geschenke | Wichtel am Fließband, Stempel | 71.5 |
+| [`geschenkeberg`](vorschau/geschenkeberg_64x16_vorschau.gif) | Geschenke | Pakete stapeln sich unter dem Baum | 70.1 |
+| [`wunschzettel`](vorschau/wunschzettel_64x16_vorschau.gif) | Geschenke | Briefe fliegen zum Nordpol-Briefkasten | 70.5 |
+| [`plaetzchen`](vorschau/plaetzchen_64x16_vorschau.gif) | Geschenke | Plätzchen ausrollen, ausstechen, backen, verzieren | 68.9 |
+| [`advent1`](vorschau/advent1_64x16_vorschau.gif) | Advent | Adventskranz 1. Advent: Kerzen fallen ein, eine wird angezündet | 63.2 |
+| [`advent2`](vorschau/advent2_64x16_vorschau.gif) | Advent | Adventskranz 2. Advent (zwei Kerzen) | 67.7 |
+| [`advent3`](vorschau/advent3_64x16_vorschau.gif) | Advent | Adventskranz 3. Advent (drei Kerzen) | 69.3 |
+| [`advent4`](vorschau/advent4_64x16_vorschau.gif) | Advent | Adventskranz 4. Advent (vier Kerzen) | 65.9 |
+| [`adventskalender`](vorschau/adventskalender_64x16_vorschau.gif) | Advent | Türchen mit Tagen bis Heiligabend, Motiv, Laufschrift – täglich neu | 65.5 |
+| [`nikolaus`](vorschau/nikolaus_64x16_vorschau.gif) | Advent | Nikolaus winkt und füllt die Stiefel (6.12.) | 73.1 |
+| [`krippe`](vorschau/krippe_64x16_vorschau.gif) | Weihnachten | Stern von Bethlehem, Stall, drei Könige | 73.4 |
+| [`hirten`](vorschau/hirten_64x16_vorschau.gif) | Weihnachten | Hirten, Engel im Licht, Stern | 72.1 |
+| [`stille_nacht`](vorschau/stille_nacht_64x16_vorschau.gif) | Weihnachten | Kind in der Krippe, Kerzen, „STILLE“ / „NACHT“ | 71.8 |
+| [`weihnacht_bunt`](vorschau/weihnacht_bunt_64x16_vorschau.gif) | Weihnachten | Tannen, „FROHE WEIHNACHTEN“, Geschenke, Lichterkette (ab 25.12.) | 66.1 |
+| [`hohoho`](vorschau/hohoho_64x16_vorschau.gif) | Weihnachten | HO HO HO, Zuckerstangen-Rahmen, „FROHE WEIHNACHTEN“ (ab 25.12.) | 69.7 |
+| [`schneemann`](vorschau/schneemann_64x16_vorschau.gif) | Weihnachten | Schneemann wird gebaut, Rotkehlchen, „FROHES FEST“ (ab 25.12.) | 72.8 |
+| [`feuerwerk`](vorschau/feuerwerk_64x16_vorschau.gif) | Silvester | Feuerwerk über der Stadt, Jahreszahl aus Funken | 69.5 |
+| [`countdown`](vorschau/countdown_64x16_vorschau.gif) | Silvester | 10 … 0, „PROSIT NEUJAHR“ | 44.0 |
+| [`sekt`](vorschau/sekt_64x16_vorschau.gif) | Silvester | Korken knallt, Gläser stoßen an, „PROST“ | 44.0 |
+| [`gluecksbringer`](vorschau/gluecksbringer_64x16_vorschau.gif) | Silvester | Kleeblatt, Hufeisen, Glücksschwein, Schornsteinfeger, „VIEL GLÜCK“ | 71.9 |
+| [`jahreswechsel`](vorschau/jahreswechsel_64x16_vorschau.gif) | Silvester | alte Jahreszahl rollt auf die neue | 68.2 |
+| [`neujahr_2027`](vorschau/neujahr_2027_64x16_vorschau.gif) | Silvester | „ALLES GUTE“ / „FÜR“ / Jahreszahl mit Feuerwerk (31.12. um 0 Uhr) | 68.2 |
+| [`christkind`](vorschau/christkind_64x16_vorschau.gif) | Advent | Das Christkind kommt | 72.0 |
+| [`feuerzangenbowle`](vorschau/feuerzangenbowle_64x16_vorschau.gif) | Silvester | Feuerzangenbowle | 52.4 |
+| [`glasblaeser`](vorschau/glasblaeser_64x16_vorschau.gif) | Winter | Schwarzwälder Glasbläser | 69.5 |
+| [`neujahrsbrezel`](vorschau/neujahrsbrezel_64x16_vorschau.gif) | Silvester | Neujahrsbrezel | 56.3 |
+| [`barbarazweig`](vorschau/barbarazweig_64x16_vorschau.gif) | Advent | Barbarazweig blüht auf | 72.7 |
+| [`orgel`](vorschau/orgel_64x16_vorschau.gif) | Weihnachten | Kirchenorgel an Weihnachten | 71.4 |
+| [`krippenspiel`](vorschau/krippenspiel_64x16_vorschau.gif) | Weihnachten | Krippenspiel der Kinder | 73.1 |
+| [`schornsteinfeger`](vorschau/schornsteinfeger_64x16_vorschau.gif) | Silvester | Schornsteinfeger bringt Glück | 67.5 |
+| [`eichhoernchen`](vorschau/eichhoernchen_64x16_vorschau.gif) | Winter | Eichhörnchen sucht seine Nüsse | 49.7 |
+| [`rentier_flugschule`](vorschau/rentier_flugschule_64x16_vorschau.gif) | Winter | Rentier-Flugschule | 70.5 |
+| [`wichtel_teig`](vorschau/wichtel_teig_64x16_vorschau.gif) | Advent | Wichtel im Plätzchenteig | 70.5 |
+| [`schneesturm`](vorschau/schneesturm_64x16_vorschau.gif) | Winter | Schwarzwaldhaus im Schneesturm | 72.9 |
+| [`christbaumkauf`](vorschau/christbaumkauf_64x16_vorschau.gif) | Advent | Christbaumkauf | 72.9 |
+| [`gluehwein`](vorschau/gluehwein_64x16_vorschau.gif) | Advent | Glühweinstand | 72.8 |
+| [`maronen`](vorschau/maronen_64x16_vorschau.gif) | Winter | Heiße Maronen | 73.1 |
+| [`postbote`](vorschau/postbote_64x16_vorschau.gif) | Advent | Der Postbote bringt Weihnachtspost | 72.4 |
+| [`strohsterne`](vorschau/strohsterne_64x16_vorschau.gif) | Advent | Strohsterne basteln | 51.7 |
+| [`igel`](vorschau/igel_64x16_vorschau.gif) | Winter | Igel im Winterschlaf | 73.1 |
+| [`rotkehlchen`](vorschau/rotkehlchen_64x16_vorschau.gif) | Winter | Rotkehlchen im Schnee | 63.3 |
+| [`schneehase`](vorschau/schneehase_64x16_vorschau.gif) | Winter | Schneehasen im Mondschein | 72.0 |
+| [`eisstock`](vorschau/eisstock_64x16_vorschau.gif) | Winter | Eisstockschießen | 67.9 |
+| [`schneeschuh`](vorschau/schneeschuh_64x16_vorschau.gif) | Winter | Schneeschuhwanderung zum Gipfel | 68.0 |
+| [`tischfeuerwerk`](vorschau/tischfeuerwerk_64x16_vorschau.gif) | Silvester | Tischfeuerwerk | 72.8 |
+| [`silvesterparty`](vorschau/silvesterparty_64x16_vorschau.gif) | Silvester | Silvesterparty hinter dem Fenster | 73.4 |
+| [`windlichter`](vorschau/windlichter_64x16_vorschau.gif) | Advent | Der Weg der Windlichter | 73.8 |
+| [`sternschnuppen`](vorschau/sternschnuppen_64x16_vorschau.gif) | Winter | Sternschnuppen über dem Winterwald | 69.4 |
+| [`nachtwaechter`](vorschau/nachtwaechter_64x16_vorschau.gif) | Winter | Der Nachtwächter macht seine Runde | 73.4 |
+| [`eiszapfen`](vorschau/eiszapfen_64x16_vorschau.gif) | Winter | Eiszapfen in der Morgensonne | 71.4 |
+| [`schneeschippen`](vorschau/schneeschippen_64x16_vorschau.gif) | Winter | Opa schippt Schnee und rutscht selbst | 66.0 |
+| [`pferdeschlitten`](vorschau/pferdeschlitten_64x16_vorschau.gif) | Winter | Pferdeschlitten fährt durchs verschneite Dorf | 75.3 |
+| [`turmblasen`](vorschau/turmblasen_64x16_vorschau.gif) | Winter | Turmblasen über dem Weihnachtsmarkt | 75.5 |
+| [`christstollen`](vorschau/christstollen_64x16_vorschau.gif) | Advent | Christstollen mit Butter und Puderzucker | 67.7 |
+| [`riesenrad`](vorschau/riesenrad_64x16_vorschau.gif) | Advent | Riesenrad auf dem Weihnachtsmarkt | 75.5 |
+| [`keksdieb`](vorschau/keksdieb_64x16_vorschau.gif) | Advent | Der Hund stibitzt ein Plätzchen | 72.5 |
+| [`rentierfutter`](vorschau/rentierfutter_64x16_vorschau.gif) | Winter | Wichtel füttern die Rentiere | 72.8 |
+| [`schlitten_beladen`](vorschau/schlitten_beladen_64x16_vorschau.gif) | Advent | Wichtel beladen den Schlitten | 70.6 |
+| [`skispringen`](vorschau/skispringen_64x16_vorschau.gif) | Winter | Skispringen im Schwarzwald | 74.4 |
+| [`schneeburg`](vorschau/schneeburg_64x16_vorschau.gif) | Winter | Kinder bauen und verteidigen eine Schneeburg | 75.2 |
+| [`langlauf`](vorschau/langlauf_64x16_vorschau.gif) | Winter | Langläufer in der Loipe, einer überholt | 74.8 |
+| [`futterkrippe`](vorschau/futterkrippe_64x16_vorschau.gif) | Winter | Rehe an der Futterkrippe | 73.2 |
+| [`fuchs_mausen`](vorschau/fuchs_mausen_64x16_vorschau.gif) | Winter | Fuchs beim Mäusesprung | 69.5 |
+| [`schwarzwaldbahn`](vorschau/schwarzwaldbahn_64x16_vorschau.gif) | Winter | Schwarzwaldbahn: Dampfzug auf dem Viadukt | 75.0 |
+| [`uhrentraeger`](vorschau/uhrentraeger_64x16_vorschau.gif) | Winter | Uhrenträger wandert über den Berg | 75.2 |
+| [`spieluhr`](vorschau/spieluhr_64x16_vorschau.gif) | Advent | Spieluhr mit Drehteller wird aufgezogen | 72.4 |
+| [`modellbahn`](vorschau/modellbahn_64x16_vorschau.gif) | Advent | Spielzeug-Eisenbahn fährt um den Christbaum | 75.5 |
+| [`weihnachtskarte`](vorschau/weihnachtskarte_64x16_vorschau.gif) | Advent | Kind schreibt eine Weihnachtskarte | 69.8 |
+| [`eisangeln`](vorschau/eisangeln_64x16_vorschau.gif) | Winter | Eisangler und die diebische Möwe | 71.0 |
+| [`robbe`](vorschau/robbe_64x16_vorschau.gif) | Winter | Robbenbaby am Eisloch | 61.1 |
+| [`lichterbaum`](vorschau/lichterbaum_64x16_vorschau.gif) | Weihnachten | Der Christbaum leuchtet auf | 74.4 |
+| [`weihnachtsmann_schlaf`](vorschau/weihnachtsmann_schlaf_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann schläft am Kamin | 74.9 |
+| [`brettspiel`](vorschau/brettspiel_64x16_vorschau.gif) | Silvester | Spieleabend: rausgeworfen! | 74.2 |
+| [`feuerwerk_tal`](vorschau/feuerwerk_tal_64x16_vorschau.gif) | Silvester | Silvester im Schwarzwaldtal | 75.5 |
+| [`baeckerei`](vorschau/baeckerei_64x16_vorschau.gif) | Winter | Die Dorfbäckerei öffnet | 70.9 |
+| [`flockenfaenger`](vorschau/flockenfaenger_64x16_vorschau.gif) | Winter | Kind fängt Schneeflocken mit der Zunge | 72.7 |
+| [`drehorgel`](vorschau/drehorgel_64x16_vorschau.gif) | Advent | Drehorgel auf dem Weihnachtsmarkt | 74.9 |
+| [`spekulatius`](vorschau/spekulatius_64x16_vorschau.gif) | Advent | Spekulatius aus dem Holzmodel | 57.7 |
+| [`geschenkband`](vorschau/geschenkband_64x16_vorschau.gif) | Advent | Wichtel verheddert sich im Geschenkband | 59.7 |
+| [`schlitten_test`](vorschau/schlitten_test_64x16_vorschau.gif) | Winter | Wichtel testet den neuen Schlitten | 71.5 |
+| [`bobfahren`](vorschau/bobfahren_64x16_vorschau.gif) | Winter | Zweierbob im Eiskanal | 73.6 |
+| [`schneeengel`](vorschau/schneeengel_64x16_vorschau.gif) | Winter | Kind macht einen Schneeengel | 68.7 |
+| [`wildschweine`](vorschau/wildschweine_64x16_vorschau.gif) | Winter | Wildschweine wühlen nach Eicheln | 70.4 |
+| [`schneemaus`](vorschau/schneemaus_64x16_vorschau.gif) | Winter | Maus unter der Schneedecke | 65.7 |
+| [`kuhstall`](vorschau/kuhstall_64x16_vorschau.gif) | Winter | Melkzeit im Kuhstall | 75.0 |
+| [`schlepplift`](vorschau/schlepplift_64x16_vorschau.gif) | Winter | Schlepplift, einer fällt aus dem Bügel | 74.2 |
+| [`kranz_binden`](vorschau/kranz_binden_64x16_vorschau.gif) | Advent | Hände binden den Adventskranz | 66.6 |
+| [`vorlesen`](vorschau/vorlesen_64x16_vorschau.gif) | Advent | Oma liest vor | 75.1 |
+| [`wal`](vorschau/wal_64x16_vorschau.gif) | Winter | Wal zwischen Eisbergen | 71.7 |
+| [`engelchor`](vorschau/engelchor_64x16_vorschau.gif) | Weihnachten | Engelchor in der Heiligen Nacht | 75.2 |
+| [`baumkerzen`](vorschau/baumkerzen_64x16_vorschau.gif) | Weihnachten | Opa zündet die Baumkerzen an | 72.4 |
+| [`nachtrodeln`](vorschau/nachtrodeln_64x16_vorschau.gif) | Silvester | Nachtrodeln im Fackelschein | 72.9 |
+| [`sauna`](vorschau/sauna_64x16_vorschau.gif) | Silvester | Aus der Sauna in den Schnee | 71.4 |
+| [`geschenk_testen`](vorschau/geschenk_testen_64x16_vorschau.gif) | Silvester | Der Hund jagt das neue Rennauto | 65.9 |
+| [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | Silvester | Batteriefeuerwerk im Schnee | 58.2 |
+| [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | Silvester | Glückspilz wächst aus dem Schnee | 59.2 |
+| [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
 | | | |
