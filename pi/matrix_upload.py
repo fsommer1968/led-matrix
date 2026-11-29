@@ -107,12 +107,12 @@ def gif_bilder(pfad):
 
 # ── Bluetooth ──────────────────────────────────────────────────────
 async def senden_gross(m, befehl):
-    """Befehl senden, große in Stücken; letztes Stück bestätigt."""
+    """Befehl senden, große in Stücken, alle ohne Schreibbestätigung: Den Takt gibt die Quittung
+    der Matrix je Befehl vor (gemessen 29.11.2026: 4,2 statt 3,4 KB/s; ein kürzeres
+    Verbindungsintervall brachte nichts – die Matrix braucht ~65 ms je Bild)."""
     m.seq += 1
-    ps = pakete(m.seq, b"\x0a" + befehl)
-    for i, p in enumerate(ps):
-        await asyncio.wait_for(
-            m.client.write_gatt_char(SCHREIBEN, p, response=i == len(ps) - 1), ZEITLIMIT)
+    for p in pakete(m.seq, b"\x0a" + befehl):
+        await asyncio.wait_for(m.client.write_gatt_char(SCHREIBEN, p, response=False), ZEITLIMIT)
 
 
 async def quittung(m, praefix, zeit=10):
@@ -196,13 +196,17 @@ async def hochladen(m, bilder, tempo=75, hell=100, komprimiert=None):
                          f"etwa {MAX_BYTES} (sonst ist die Animation kaputt)")
     while not m.rx.empty():
         m.rx.get_nowait()
+    t1 = time.monotonic()                       # ab hier nur Übertragung (ohne Komprimieren)
     for b in upload_befehle(komprimiert):
         await senden_gross(m, b)
         erwartet = b"\x15" + b[:2] + (b"\x00" + b[3:4] if b[1] == 0x03 else b"")
         await quittung(m, erwartet)
     await m.senden(bytes([0xE2, 0x09, 0x01, tempo, hell, 0x00]))
-    log.info("Hochgeladen in %.1f s: %d Bilder, %d Bytes, Tempo %d, Helligkeit %d",
-             time.monotonic() - t0, len(bilder), sum(map(len, komprimiert)), tempo, hell)
+    n = sum(map(len, komprimiert))
+    rssi = getattr(m, "rssi", None)
+    log.info("Hochgeladen in %.1f s: %d Bilder, %d Bytes, %.1f KB/s, Signal %s, Tempo %d, Helligkeit %d",
+             time.monotonic() - t0, len(bilder), n, n / max(time.monotonic() - t1, 0.001) / 1000,
+             f"{rssi} dBm" if rssi is not None else "unbekannt", tempo, hell)
 
 
 async def _main():

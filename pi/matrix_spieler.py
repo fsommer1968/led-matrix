@@ -135,16 +135,22 @@ class Matrix:
         self.client = None
         self.seq = 0
         self.rx = None          # Antworten der Matrix (asyncio.Queue), ab verbinden()
+        self.rssi = None        # Signalstärke beim Suchen in dBm, ab verbinden()
 
     async def verbinden(self, timeout=45):
         from bleak import BleakClient, BleakScanner
-        if self.name:
-            dev = await BleakScanner.find_device_by_name(self.name, timeout=20)
-        else:                                       # ohne Namen: erste IOTBT*-Matrix
-            dev = await BleakScanner.find_device_by_filter(
-                lambda d, a: (d.name or "").startswith("IOTBT"), timeout=20)
-            if dev is not None:
-                self.name = dev.name
+        gefunden = {}
+
+        def passt(d, a):                            # ohne Namen: erste IOTBT*-Matrix
+            name = d.name or a.local_name or ""
+            ok = name == self.name if self.name else name.startswith("IOTBT")
+            if ok:
+                gefunden["rssi"] = a.rssi           # Signalstärke beim Suchen (fürs Journal)
+            return ok
+        dev = await BleakScanner.find_device_by_filter(passt, timeout=20)
+        self.rssi = gefunden.get("rssi")
+        if dev is not None and not self.name:
+            self.name = dev.name
         if dev is None:
             raise RuntimeError(f"{self.name} nicht gefunden")
         self.client = BleakClient(dev, timeout=timeout)
