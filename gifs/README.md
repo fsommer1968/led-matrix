@@ -340,6 +340,10 @@ Ein türkisblauer Eisvogel mit oranger Brust sitzt auf einem verschneiten Zweig 
 Morgensonne an der Dachrinne: Eiszapfen glitzern vor dem Morgenrot, Schmelzwasser tropft in den Schnee. Am großen Zapfen gefriert ein Tropfen nach dem anderen, bis er zu schwer wird und abbricht.  
 *Morning sun at the gutter: icicles glitter against the dawn and meltwater drips into the snow. On the big icicle drop after drop freezes until it grows too heavy and breaks off.*
 
+**[`elch`](elch_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/elch_64x16_vorschau.gif)  
+Ein großer Elch mit Schaufelgeweih stapft an einem klaren Tag durch tiefen Schnee und hinterlässt eine Spur. An einer Birke frisst er, schüttelt das Geweih, dass der Schnee als Wolke auseinanderstiebt, und zieht weiter.  
+*On a clear day a big moose with broad antlers trudges through deep snow, leaving a trail behind. It browses at a birch, shakes its antlers so the snow bursts apart in a cloud, and moves on.*
+
 **[`eule`](eule_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/eule_64x16_vorschau.gif)  
 Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen heran. Sie landet auf dem verschneiten Ast, dreht den Kopf, zwinkert und fliegt wieder davon.  
 *A snowy owl glides in on slow wingbeats in front of the full moon. It lands on a snowy branch, turns its head, winks and flies off again.*
