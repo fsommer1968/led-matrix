@@ -373,6 +373,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | Dachlawine trifft Passanten | 63.1 |
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | Glatteis im Dorf | 65.3 |
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | Papa entwirrt die Lichterkette | 61.6 |
+| [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | Lichterduell der Nachbarn | 75.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -66,6 +66,10 @@ Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und 
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
 *Two hands bind fir sprigs one by one around a straw ring until it becomes a thick wreath. Then four red candles and bows go in, and the first candle is lit.*
 
+**[`lichterduell`](lichterduell_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
+Zwei Nachbarn schmücken abwechselnd ihre Häuser und überbieten sich mit Lichterketten, Leucht-Rentier und Leucht-Schneemann. Als alles im Wechsel blinkt, fliegt die Sicherung raus; im Dunkeln sucht eine Taschenlampe den Sicherungskasten.  
+*Two neighbours take turns decorating their houses, outdoing each other with fairy lights, a light-up reindeer and a light-up snowman. When everything is flashing, the fuse blows; in the dark a torch searches for the fuse box.*
+
 **[`lichterkette_entwirren`](lichterkette_entwirren_64x16.gif)** · 61.6 KB · [Vorschau / preview](../vorschau/lichterkette_entwirren_64x16_vorschau.gif)  
 Papa zieht die Lichterkette aus der Kiste, dreht sich beim Entwirren immer weiter hinein, bis er eingewickelt wie ein Christbaum dasteht, mit dem Stern auf dem Kopf. Dann rutscht der Stecker in die Dose, und Papa leuchtet bunt.  
 *Dad pulls the fairy lights out of the box and turns himself deeper into them while untangling, until he stands wrapped up like a Christmas tree with the star on his head. Then the plug slips into the socket and Dad lights up in colour.*
