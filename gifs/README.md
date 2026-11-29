@@ -636,6 +636,10 @@ Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hin
 Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit über den Aufsprunghang. Er landet im Telemark, und die Zuschauer jubeln mit ihm.  
 *At night a ski jumper sets off from the Black Forest ski jump and flies far down the landing slope. He lands in telemark style and the spectators cheer with him.*
 
+**[`specht`](specht_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/specht_64x16_vorschau.gif)  
+Ein Buntspecht mit rotem Nacken landet an einem verschneiten Stamm und hämmert in schnellen Salven, Schnee und Rindenstücke fliegen. Aus dem wachsenden Loch zieht er eine Larve, verschluckt sie und hüpft den Stamm hinauf.  
+*A great spotted woodpecker with a red nape lands on a snowy trunk and hammers in rapid bursts, sending snow and bits of bark flying. From the growing hole it pulls out a grub, swallows it and hops on up the trunk.*
+
 **[`stadt_schnee`](stadt_schnee_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/stadt_schnee_64x16_vorschau.gif)  
 Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenster gehen Stockwerk für Stockwerk an, und zuletzt leuchtet der Tannenbaum auf dem Platz.  
 *Dusk falls and it snows as the town's roofs and streets turn white. The windows light up floor by floor, and finally the Christmas tree on the square comes on.*
