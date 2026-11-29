@@ -383,6 +383,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre at the market | 70.1 |
 | [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cutting out cinnamon stars | 51.2 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | children build a gingerbread house | 60.0 |
+| [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
