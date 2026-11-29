@@ -82,6 +82,10 @@ Ein kleines Karussell mit gestreiftem Dach und Lichterkante läuft an, darauf fa
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
 *Two hands bind fir sprigs one by one around a straw ring until it becomes a thick wreath. Then four red candles and bows go in, and the first candle is lit.*
 
+**[`lebkuchenhaus_bauen`](lebkuchenhaus_bauen_64x16.gif)** · 60.0 KB · [Vorschau / preview](../vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif)  
+Zwei Kinderhände stellen Lebkuchenwände auf und kleben sie mit weißem Guss, doch eine Dachplatte rutscht ab und wird mit noch mehr Guss gerettet. Bunte Bonbons fallen aufs Dach, ein Schneedach aus Guss entsteht, und im Fenster flackert ein Kerzchen.  
+*Two children's hands stand up gingerbread walls and glue them with white icing, but one roof panel slides off and is rescued with even more icing. Colourful sweets drop onto the roof, a snowy roof of icing appears and a little candle flickers in the window.*
+
 **[`lichterduell`](lichterduell_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
 Zwei Nachbarn schmücken abwechselnd ihre Häuser und überbieten sich mit Lichterketten, Leucht-Rentier und Leucht-Schneemann. Als alles im Wechsel blinkt, fliegt die Sicherung raus; im Dunkeln sucht eine Taschenlampe den Sicherungskasten.  
 *Two neighbours take turns decorating their houses, outdoing each other with fairy lights, a light-up reindeer and a light-up snowman. When everything is flashing, the fuse blows; in the dark a torch searches for the fuse box.*
