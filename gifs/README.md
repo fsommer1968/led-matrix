@@ -66,6 +66,10 @@ Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und 
 Zwei Kinder tauchen am Marktstand ihre Dochte abwechselnd in rotes, grünes und gelbes Wachs, Schicht für Schicht werden die Kerzen dicker und bunt gestreift. Am Ende brennen sie, und die Kinder halten sie stolz hoch.  
 *At the market stall two children take turns dipping their wicks into red, green and yellow wax, and layer by layer the candles grow thicker and colourfully striped. At the end they are lit and the children proudly hold them up.*
 
+**[`kinderkarussell`](kinderkarussell_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/kinderkarussell_64x16_vorschau.gif)  
+Ein kleines Karussell mit gestreiftem Dach und Lichterkante läuft an, darauf fahren ein Feuerwehrauto mit Blaulicht, ein wippendes Pferd und ein Schwan. Die Kinder winken, und die Eltern davor winken zurück, bis das Karussell wieder anhält.  
+*A small carousel with a striped roof and a rim of lights starts turning, carrying a fire engine with a flashing blue light, a bobbing horse and a swan. The children wave and their parents in front wave back until the carousel stops again.*
+
 **[`kranz_binden`](kranz_binden_64x16.gif)** · 66.6 KB · [Vorschau / preview](../vorschau/kranz_binden_64x16_vorschau.gif)  
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
 *Two hands bind fir sprigs one by one around a straw ring until it becomes a thick wreath. Then four red candles and bows go in, and the first candle is lit.*
