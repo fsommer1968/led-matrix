@@ -42,6 +42,10 @@ Am Schwenkgrill über roter Glut brutzeln die Würste, der Griller wendet sie un
 Abends auf dem Christbaummarkt: Eine Familie kommt im kleinen roten Auto und sucht sich unter den verschneiten Tannen einen Baum aus. Der Vater schüttelt ihn, dass der Schnee rieselt, und der Baum wird eingenetzt und aufs Auto geladen.  
 *An evening at the Christmas tree market: a family arrives in a little red car and picks a tree among the snowy firs. Dad shakes it so the snow falls off, then the tree is netted and loaded onto the car.*
 
+**[`christbaumkugel_spiegel`](christbaumkugel_spiegel_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/christbaumkugel_spiegel_64x16_vorschau.gif)  
+Ein Kind schaut in eine große rote Christbaumkugel, und sein Spiegelbild erscheint lustig verzerrt mit riesiger Nase und winzigen Augen. Es streckt die Zunge heraus und bläst die Backen auf, das Spiegelbild macht alles übertrieben mit, und das Kind lacht, bis die Kugel schaukelt.  
+*A child looks into a big red Christmas bauble, and its reflection appears comically distorted with a huge nose and tiny eyes. The child sticks out its tongue and puffs its cheeks, the reflection exaggerates everything, and the child laughs until the bauble swings.*
+
 **[`christkind`](christkind_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/christkind_64x16_vorschau.gif)  
 Nachts schwebt das Christkind mit goldenen Locken und kleinen Flügeln über das verschneite Dorf. Über jedem Haus läutet es sein Glöckchen, und darunter gehen die Fenster warm an.  
 *At night the Christ Child with golden curls and little wings floats over the snowy village. Above every house it rings its bell, and the windows below light up warmly.*
