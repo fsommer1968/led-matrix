@@ -922,6 +922,10 @@ Vier Raketen stecken in Sektflaschen im Schnee, eine Hand zündet sie nacheinand
 Eine Feuerwerksbatterie im Schnee schießt Salve um Salve: bunte Bögen, Kometen und zum Schluss großer Goldregen. Rauch zieht ab, und die Zuschauer klatschen und jubeln.  
 *A fireworks battery in the snow fires volley after volley: colourful arcs, comets and finally a big shower of golden rain. The smoke drifts away and the spectators clap and cheer.*
 
+**[`reste_essen`](reste_essen_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/reste_essen_64x16_vorschau.gif)  
+In der dunklen Küche öffnet Papa den hell leuchtenden Kühlschrank voller Weihnachtsreste und stapelt Braten, Klöße, Rotkohl und Dosen zu einem wackelnden Turm. Er balanciert ihn heil bis zum Tisch, nur die oberste Plätzchendose hüpft herunter und landet auf seinem Kopf.  
+*In the dark kitchen Dad opens the brightly lit fridge full of Christmas leftovers and stacks roast, dumplings, red cabbage and tins into a wobbly tower. He balances it safely to the table, only the biscuit tin on top hops off and lands on his head.*
+
 **[`sauna`](sauna_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/sauna_64x16_vorschau.gif)  
 Aus der Saunahütte dampft es, ein Saunagänger im roten Handtuch rennt hinaus und springt in den Schneehaufen. Er taucht bibbernd mit einer Schneehaube wieder auf und rennt zurück in die Wärme.  
 *Steam pours from the sauna hut as a bather in a red towel runs out and jumps into a snowdrift. He emerges shivering with a cap of snow and dashes back into the warmth.*
