@@ -52,7 +52,7 @@ WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
 SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz"]
 SILVESTER += SILVESTER_NEU
-WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen"]
+WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen", "kaminholz"]
 ALLGEMEIN += WINTER_NEU
 FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen", "plattenspieler", "kerzenziehen"]
 ALLGEMEIN += FEST_NEU
@@ -79,7 +79,7 @@ GESCHICHTEN = [
     ("Schwarzwald", ["holzfaeller", "muehle", "wasserfall", "glasblaeser", "kuckucksuhr", "schneesturm",
                      "schwarzwald", "schwarzwaldbahn", "uhrentraeger", "kuhstall", "schlepplift", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm"]),
     ("Weihnachtsstube", ["barbarazweig", "kerze", "schwibbogen", "pyramide", "nussknacker", "raeuchermann",
-                         "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen", "plattenspieler"]),
+                         "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen", "plattenspieler", "kaminholz"]),
     ("Hoher Norden", ["hundeschlitten", "eisbaer", "pinguine", "polarlicht", "eisangeln", "robbe", "wal"]),
     ("Heilige Nacht", ["hirten", "krippe", "krippenspiel", "christmette", "orgel", "stille_nacht", "engelchor"]),
     ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen"]),

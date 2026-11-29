@@ -344,6 +344,10 @@ Ein Kind baut aus Schneeblöcken Reihe für Reihe ein Iglu und kriecht hinein. D
 Ein prasselndes Kaminfeuer, Strümpfe am Sims und flackernde Kerzen. Draußen schneit es, und unter dem Tannenbaum tauchen nach und nach Geschenke auf.  
 *A crackling fire, stockings on the mantelpiece and flickering candles. It snows outside, and presents gradually appear under the Christmas tree.*
 
+**[`kaminholz`](kaminholz_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/kaminholz_64x16_vorschau.gif)  
+Opa kommt mit einem Armvoll Scheiten aus der Winternacht herein und legt im Steinkamin nach. Das Feuer lodert auf, die Stube wird warm, die Katze streckt sich, und Opa nickt im Ohrensessel ein.  
+*Grandpa comes in from the winter night with an armful of logs and feeds the stone fireplace. The fire blazes up, the room grows warm, the cat stretches and Grandpa nods off in his wing chair.*
+
 **[`katze_baum`](katze_baum_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/katze_baum_64x16_vorschau.gif)  
 Eine graue Katze schleicht zum Christbaum und schlägt nach einer roten Kugel. Dann springt sie in den Baum, der Baum schwankt, die Kugel kullert davon – und nur noch zwei gelbe Augen schauen heraus.  
 *A grey cat creeps up to the Christmas tree and swats at a red bauble. Then it leaps into the tree, the tree sways, the bauble rolls away – and only two yellow eyes peek out.*
