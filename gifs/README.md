@@ -256,6 +256,10 @@ Morgensonne an der Dachrinne: Eiszapfen glitzern vor dem Morgenrot, Schmelzwasse
 Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen heran. Sie landet auf dem verschneiten Ast, dreht den Kopf, zwinkert und fliegt wieder davon.  
 *A snowy owl glides in on slow wingbeats in front of the full moon. It lands on a snowy branch, turns its head, winks and flies off again.*
 
+**[`feldbergturm`](feldbergturm_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/feldbergturm_64x16_vorschau.gif)  
+Zwei Wanderer kämpfen sich im grauen Schneetreiben zum Gipfelturm hinauf. Oben klart es auf, die Sonne kommt durch, über den Schwarzwaldhöhen leuchtet die Alpenkette, und die beiden reißen die Arme hoch.  
+*Two hikers struggle up to the summit tower through grey driving snow. At the top the sky clears, the sun breaks through, the Alps shine beyond the Black Forest hills and the two throw up their arms.*
+
 **[`flockenfaenger`](flockenfaenger_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/flockenfaenger_64x16_vorschau.gif)  
 Ein Kind mit Bommelmütze steht abends im Schneefall und streckt die Zunge heraus. Die erste Flocke landet auf der Nase, die zweite verfehlt es, die dritte trifft – und das Kind hüpft vor Freude.  
 *A child in a bobble hat stands in the falling snow one evening with its tongue out. The first flake lands on its nose, the second misses, the third hits – and the child jumps for joy.*
