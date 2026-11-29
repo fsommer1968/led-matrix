@@ -348,6 +348,10 @@ Ein verschneites Vogelhaus in der Dämmerung. Blaumeise, Rotkehlchen, Gimpel und
 Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Futterkrippe, ein drittes Reh gesellt sich dazu. Sie rupfen Heu und kauen, während das letzte Abendrot verglimmt.  
 *Dusk at the forest edge: a doe and her fawn come to the snowy feeding rack, joined by a third deer. They pull out hay and chew while the last of the sunset fades.*
 
+**[`gaemse`](gaemse_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/gaemse_64x16_vorschau.gif)  
+Eine Gämse springt in Bögen von Felsstufe zu Felsstufe, bei jeder Landung bröselt Schnee in die Tiefe. Ihr Kitz zögert vor der breitesten Kluft, wagt dann den Sprung, und ein Schneeklumpen bricht von der Kante.  
+*A chamois leaps in arcs from rock ledge to rock ledge, and with every landing snow crumbles into the depths. Her kid hesitates at the widest gap, then dares the jump, and a lump of snow breaks off the edge.*
+
 **[`glasblaeser`](glasblaeser_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/glasblaeser_64x16_vorschau.gif)  
 In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen aus dem Ofen. Er bläst ihn zu einer Kugel auf, die abkühlt, sich färbt und an den Christbaum gehängt wird.  
 *In a Black Forest glassworks the glassblower draws a glowing gob from the furnace. He blows it into a bauble that cools, takes on colour and is hung on the Christmas tree.*
