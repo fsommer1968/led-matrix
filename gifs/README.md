@@ -292,6 +292,10 @@ Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert
 Ein Passant mit roter Pudelmütze niest vor einem verschneiten Dorfhaus, da rutscht der Dachschnee ab und begräbt ihn. Aus dem Haufen schauen zwei Augen, er steht als Schneemann auf, schüttelt sich frei und stapft weiter.  
 *A passer-by in a red bobble hat sneezes in front of a snowy village house, the snow slides off the roof and buries him. Two eyes peer out of the heap, he rises as a snowman, shakes himself free and trudges on.*
 
+**[`dachs`](dachs_64x16.gif)** · 68.3 KB · [Vorschau / preview](../vorschau/dachs_64x16_vorschau.gif)  
+Unter einer verschneiten Baumwurzel schiebt ein Dachs verschlafen den gestreiften Kopf aus dem Bau, blinzelt und gähnt. Eine Schneeflocke landet auf seiner Nase, er niest und taucht beleidigt wieder ab.  
+*Beneath a snowy tree root a sleepy badger pushes its striped head out of the sett, blinks and yawns. A snowflake lands on its nose, it sneezes and disappears back inside in a huff.*
+
 **[`eichhoernchen`](eichhoernchen_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/eichhoernchen_64x16_vorschau.gif)  
 Ein Eichhörnchen hüpft über den verschneiten Waldboden und sucht seine versteckten Nüsse. An der ersten Stelle findet es nichts und kratzt sich ratlos am Ohr, an der zweiten findet es die Nuss und knabbert sie auf.  
 *A squirrel hops across the snowy forest floor looking for its hidden nuts. At the first spot it finds nothing and scratches its ear, at the second it finds the nut and nibbles it up.*
