@@ -766,6 +766,10 @@ Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Pa
 Eine Familie stapft am späten Nachmittag durch die verschneiten Hügel, die Wintersonne sinkt. Der Hund tollt voraus, wälzt sich im Schnee und jagt einem Schneeball nach.  
 *A family trudges through the snowy hills late in the afternoon as the winter sun sets. The dog bounds ahead, rolls in the snow and chases a snowball.*
 
+**[`sternsinger`](sternsinger_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/sternsinger_64x16_vorschau.gif)  
+Drei Kinder in bunten Gewändern mit goldenen Kronen und einem Stern an der Stange ziehen durchs verschneite Dorf und singen an einer Haustür. Die Tür geht auf, eine Münze fällt klingend in die Spendendose, und über der Tür erscheint der Kreidesegen.  
+*Three children in colourful robes with golden crowns and a star on a pole walk through the snowy village and sing at a front door. The door opens, a coin drops jingling into the collection box, and the chalk blessing appears above the door.*
+
 **[`tischfeuerwerk`](tischfeuerwerk_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/tischfeuerwerk_64x16_vorschau.gif)  
 Auf dem gedeckten Silvestertisch wird die Tischbombe gezündet. Puff – Konfetti und Luftschlangen fliegen, und Hufeisen, Kleeblatt und Glücksschwein purzeln auf den Tisch.  
 *A table bomb is lit on the laid New Year's Eve table. Pop – confetti and streamers fly, and a horseshoe, a clover and a lucky pig tumble onto the table.*

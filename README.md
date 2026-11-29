@@ -404,6 +404,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | Polarfuchs im Schneesturm | 37.8 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | Rentierherde im hohen Norden | 71.7 |
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | Gedränge auf der Scholle | 59.3 |
+| [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | Silvester | Sternsinger ziehen von Tür zu Tür | 73.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

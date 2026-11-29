@@ -403,6 +403,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | arctic fox in the blizzard | 37.8 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd in the far north | 71.7 |
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | crowding on the ice floe | 59.3 |
+| [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers go from door to door | 73.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
