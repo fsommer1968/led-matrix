@@ -248,6 +248,10 @@ Heilige Nacht im verschneiten Dorf: Kleine Gestalten mit Laternen stapfen durch 
 Heilige Nacht auf der Schafweide: Eine Wolke mit drei singenden Engeln sinkt herab, goldene Noten und Sternenstaub fliegen. Der Hirte zeigt hinauf und kniet nieder, die Schafe schauen hoch, dann steigt die Wolke wieder auf.  
 *Holy Night on the sheep pasture: a cloud with three singing angels descends, golden notes and stardust drifting out. The shepherd points up and kneels, the sheep look up, and then the cloud rises again.*
 
+**[`familie_singt`](familie_singt_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/familie_singt_64x16_vorschau.gif)  
+Am leuchtenden Christbaum spielt Opa im Sessel Gitarre, Mama, Papa und Kind singen, und bunte Noten steigen auf. Der Hund hebt die Schnauze und heult mit, alle müssen lachen und singen dann weiter.  
+*By the glowing Christmas tree Grandpa plays the guitar in his armchair, Mum, Dad and child sing, and colourful notes rise. The dog lifts its nose and howls along, everyone has to laugh, and then they sing on.*
+
 **[`festessen`](festessen_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/festessen_64x16_vorschau.gif)  
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  
 *The festive table with a red cloth and candles, a golden-brown goose in the middle. It is carved slice by slice and served with dumplings and red cabbage.*
