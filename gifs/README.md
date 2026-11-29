@@ -536,6 +536,10 @@ Drei Kinder sausen nacheinander auf dem Schlitten den verschneiten Hang hinunter
 Ein Rotkehlchen sitzt auf einem verschneiten Zweig, plustert sich auf und singt. Es schüttelt den Schnee ab, fliegt eine kleine Runde und landet wieder an seinem Platz.  
 *A robin sits on a snowy branch, fluffs itself up and sings. It shakes off the snow, flies a little loop and lands back in its spot.*
 
+**[`schinken_raeuchern`](schinken_raeuchern_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/schinken_raeuchern_64x16_vorschau.gif)  
+In der dunklen Räucherkammer unter dem Dach hängen Schinken und Speck über glimmendem Tannenholz, der Rauch steigt langsam auf. Die Luke geht auf, der Bauer schnuppert, nickt zufrieden und klopft an einen Schinken.  
+*In the dark smokehouse under the roof, hams and bacon hang over smouldering fir wood as the smoke slowly rises. The hatch opens, the farmer sniffs, nods with satisfaction and taps one of the hams.*
+
 **[`schlepplift`](schlepplift_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/schlepplift_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang werden Skifahrer nacheinander vom Schlepplift hochgezogen. Einer fällt aus dem Bügel, rutscht auf dem Hosenboden zurück und schafft es beim nächsten Versuch.  
 *On a snowy Black Forest slope skiers are pulled up one after another by the T-bar lift. One falls off, slides back down on his backside and makes it on the next try.*

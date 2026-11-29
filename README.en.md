@@ -419,6 +419,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | horn sledge race | 75.0 |
 | [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | mountain rescue brings a skier down | 73.9 |
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | woodpecker finds a grub | 71.2 |
+| [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | ham in the smoke | 70.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
