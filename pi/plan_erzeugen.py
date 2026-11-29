@@ -46,18 +46,18 @@ WEIHNACHTEN = ["weihnacht_bunt", "krippe", "hohoho", "stille_nacht", "schneemann
                "hirten", "baum_schmuecken", "geschenkeberg", "rentier"]
 SILVESTER = ["feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel"]
 # Erzgebirge, Schwarzwald und Katze: im allgemeinen Wechsel und an Weihnachten
-HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_baum", "pyramide", "raeuchermann", "glasblaeser", "schneesturm", "nachtwaechter", "turmblasen", "skispringen", "schwarzwaldbahn", "uhrentraeger", "baeckerei", "schlepplift", "kuhstall"]
+HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_baum", "pyramide", "raeuchermann", "glasblaeser", "schneesturm", "nachtwaechter", "turmblasen", "skispringen", "schwarzwaldbahn", "uhrentraeger", "baeckerei", "schlepplift", "kuhstall", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern"]
 ALLGEMEIN += HEIMAT
 WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
-SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz"]
+SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz", "sternsinger", "hund_versteckt", "drei_koenige", "berliner_senf", "konfetti", "christbaum_nadelt", "fondue", "neujahrsschwimmen", "puzzle", "thermalbad", "kinoabend", "reste_essen", "silvesterlauf", "rakete_kippt", "mitternachtsglocke"]
 SILVESTER += SILVESTER_NEU
-WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal"]
+WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen", "kaminholz", "rentier_training", "schlitten_ziehen", "schneetunnel", "po_rutscher", "gaemse", "schlittschuh_lernen", "hirsch", "eisvogel", "dachs", "raben", "eisbrecher", "polarfuchs", "rentierherde", "walross", "tauwetter", "schneemann_frost", "specht", "fischotter", "spatzenbad", "schwaene", "elch", "orca", "schneemobil", "huskywelpen", "schneeballkanone", "schneefrau", "lupe_schneeflocke"]
 ALLGEMEIN += WINTER_NEU
-FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen"]
+FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen", "plattenspieler", "kerzenziehen", "kinderkarussell", "gebrannte_mandeln", "kasperle", "zimtsterne", "lebkuchenhaus_bauen", "lebkuchenherz", "vanillekipferl", "spielzeugband", "sternkarte", "wichtelpost", "weihnachtsmann_anziehen", "flammkuchen", "schmied", "bratwurststand", "springerle", "zauberer", "linzer_augen", "teig_naschen", "geschenkerutsche", "schlitten_waschanlage", "rentier_schmiede", "geschenke_verstecken", "christbaumkugel_spiegel", "katze_im_karton"]
 ALLGEMEIN += FEST_NEU
 WEIHNACHTEN += FEST_NEU
-WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor"]                                           # nur am 25./26.12.
+WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor", "glocke_bescherung", "familie_singt", "hirtenfeuer", "papierberg", "ochs_und_esel"]                                           # nur am 25./26.12.
 WEIHNACHTEN += WEIHNACHT_NEU
 
 
@@ -67,27 +67,29 @@ WEIHNACHTEN += WEIHNACHT_NEU
 # Was in keiner Geschichte steht, läuft am Ende jeder Runde.
 GESCHICHTEN = [
     ("Im verschneiten Dorf", ["stadt_schnee", "schneepflug", "postbote", "lichterhaus", "windlichter",
-                              "schneekugel", "zug", "pferdeschlitten", "nachtwaechter", "eiszapfen", "schneeschippen", "baeckerei", "flockenfaenger"]),
-    ("Weihnachtsmarkt", ["christbaumkauf", "weihnachtsmarkt", "gluehwein", "maronen", "lebkuchen", "glocken", "turmblasen", "riesenrad", "drehorgel"]),
-    ("Weihnachtsbäckerei", ["plaetzchen", "wichtel_teig", "bratapfel", "kirschtorte", "strohsterne", "christstollen", "keksdieb", "spekulatius"]),
+                              "schneekugel", "zug", "pferdeschlitten", "nachtwaechter", "eiszapfen", "schneeschippen", "baeckerei", "flockenfaenger", "dachlawine", "glatteis", "lichterduell"]),
+    ("Weihnachtsmarkt", ["christbaumkauf", "weihnachtsmarkt", "gluehwein", "maronen", "lebkuchen", "glocken", "turmblasen", "riesenrad", "drehorgel", "kerzenziehen", "kinderkarussell", "gebrannte_mandeln", "kasperle", "lebkuchenherz", "flammkuchen", "schmied", "bratwurststand", "zauberer"]),
+    ("Weihnachtsbäckerei", ["plaetzchen", "wichtel_teig", "bratapfel", "kirschtorte", "strohsterne", "christstollen", "keksdieb", "spekulatius", "zimtsterne", "lebkuchenhaus_bauen", "vanillekipferl", "springerle", "linzer_augen", "teig_naschen"]),
     ("Beim Weihnachtsmann", ["wunschzettel", "werkstatt", "geschenkeberg", "rentier_flugschule", "rentier",
-                             "weihnachtsmann_rentier", "schlittenflug", "weihnachtsmann_kamin", "rentierfutter", "schlitten_beladen", "geschenkband", "schlitten_test"]),
+                             "weihnachtsmann_rentier", "schlittenflug", "weihnachtsmann_kamin", "rentierfutter", "schlitten_beladen", "geschenkband", "schlitten_test", "spielzeugband", "sternkarte", "wichtelpost", "weihnachtsmann_anziehen", "rentier_training", "geschenkerutsche", "schlitten_waschanlage", "rentier_schmiede"]),
     ("Kinder im Schnee", ["schneemann_bauen", "schneeballschlacht", "rodeln", "iglu", "eislaufen", "eishockey",
-                          "eisstock", "skifahrer", "pistenraupe", "schneeschuh", "schneeburg", "skispringen", "langlauf", "bobfahren", "schneeengel"]),
+                          "eisstock", "skifahrer", "pistenraupe", "schneeschuh", "schneeburg", "skispringen", "langlauf", "bobfahren", "schneeengel", "schlitten_ziehen", "schneetunnel", "po_rutscher", "schlittschuh_lernen", "schneeballkanone", "schneefrau", "lupe_schneeflocke"]),
     ("Tiere im Winterwald", ["futterhaus", "rotkehlchen", "eichhoernchen", "hermelin", "winterwald",
-                             "schneehase", "igel", "eule", "sternschnuppen", "schneeflocken", "futterkrippe", "fuchs_mausen", "wildschweine", "schneemaus"]),
+                             "schneehase", "igel", "eule", "sternschnuppen", "schneeflocken", "futterkrippe", "fuchs_mausen", "wildschweine", "schneemaus", "auerhahn", "gaemse", "hirsch", "eisvogel", "dachs", "raben", "specht", "fischotter", "spatzenbad", "schwaene"]),
     ("Schwarzwald", ["holzfaeller", "muehle", "wasserfall", "glasblaeser", "kuckucksuhr", "schneesturm",
-                     "schwarzwald", "schwarzwaldbahn", "uhrentraeger", "kuhstall", "schlepplift"]),
+                     "schwarzwald", "schwarzwaldbahn", "uhrentraeger", "kuhstall", "schlepplift", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern"]),
     ("Weihnachtsstube", ["barbarazweig", "kerze", "schwibbogen", "pyramide", "nussknacker", "raeuchermann",
-                         "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen"]),
-    ("Hoher Norden", ["hundeschlitten", "eisbaer", "pinguine", "polarlicht", "eisangeln", "robbe", "wal"]),
-    ("Heilige Nacht", ["hirten", "krippe", "krippenspiel", "christmette", "orgel", "stille_nacht", "engelchor"]),
-    ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen"]),
+                         "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen", "plattenspieler", "kaminholz", "geschenke_verstecken", "christbaumkugel_spiegel", "katze_im_karton"]),
+    ("Hoher Norden", ["hundeschlitten", "eisbaer", "pinguine", "polarlicht", "eisangeln", "robbe", "wal", "eisbrecher", "polarfuchs", "rentierherde", "walross", "elch", "orca", "schneemobil", "huskywelpen"]),
+    ("Heilige Nacht", ["hirten", "krippe", "krippenspiel", "christmette", "orgel", "stille_nacht", "engelchor", "hirtenfeuer", "ochs_und_esel"]),
+    ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "glocke_bescherung", "familie_singt", "papierberg"]),
     ("Weihnachtsgrüße", ["weihnacht_bunt", "hohoho", "schneemann"]),
-    ("Zwischen den Jahren", ["spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "wachsgiessen", "brettspiel", "nachtrodeln", "sauna", "geschenk_testen"]),
+    ("Zwischen den Jahren", ["spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "wachsgiessen", "brettspiel", "nachtrodeln", "sauna", "geschenk_testen", "christbaum_nadelt", "fondue", "puzzle", "thermalbad", "kinoabend", "reste_essen"]),
     ("Silvesternacht", ["gluecksschwein", "schornsteinfeger", "gluecksbringer", "tischfeuerwerk",
                         "silvesterparty", "sekt", "kirchturm", "rakete", "wunderkerzen", "feuerwerk",
-                        "jahreswechsel", "countdown", "feuerwerk_tal", "raketenbatterie", "glueckspilz"]),
+                        "jahreswechsel", "countdown", "feuerwerk_tal", "raketenbatterie", "glueckspilz", "hund_versteckt", "berliner_senf", "konfetti", "neujahrsschwimmen", "silvesterlauf", "rakete_kippt", "mitternachtsglocke"]),
+    ("Sternsinger", ["sternsinger", "drei_koenige"]),
+    ("Tauwetter", ["tauwetter", "schneemann_frost"]),
 ]
 
 

@@ -4,7 +4,7 @@
 
 An alternative to the **Surplife app**: a Raspberry Pi uploads your own animations via Bluetooth
 to a Surplife LED matrix (64×16 pixels, device name `IOTBT…`), rotates them on a schedule,
-switches the display on and off by time of day and adapts the brightness to daylight. Around 150
+switches the display on and off by time of day and adapts the brightness to daylight. Around 240
 hand-drawn (procedurally generated) Christmas, winter and New Year animations are included.
 
 **Related projects** this builds on:
@@ -364,6 +364,96 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`geschenk_testen`](vorschau/geschenk_testen_64x16_vorschau.gif) | New Year's Eve | the dog chases the new toy car | 65.9 |
 | [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | New Year's Eve | fireworks battery in the snow | 58.2 |
 | [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | New Year's Eve | lucky toadstool grows out of the snow | 59.2 |
+| [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | woman in a Bollenhut walks to church | 73.8 |
+| [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | woodcarver's cuckoo comes to life | 75.6 |
+| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | capercaillie displays at dawn | 72.4 |
+| [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Black Forest farm with snow-shovelling dog | 74.0 |
+| [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | hikers reach the Feldberg tower | 71.9 |
+| [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | roof avalanche turns a passer-by into a snowman | 63.1 |
+| [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | slipping on black ice | 65.3 |
+| [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | dad tangled in the fairy lights | 61.6 |
+| [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | neighbours' Christmas-light duel | 75.1 |
+| [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | frost flowers and a peephole | 74.7 |
+| [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | boots for St Nicholas | 72.0 |
+| [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | record player and dancing cat | 72.3 |
+| [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | grandpa fetches firewood | 73.5 |
+| [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | candle dipping at the market | 71.1 |
+| [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | candied almonds | 74.4 |
+| [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 74.6 |
+| [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre with a little dragon | 70.1 |
+| [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
+| [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 51.2 |
+| [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | building a gingerbread house | 60.0 |
+| [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | vanilla crescents in sugar | 68.9 |
+| [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toy machine on the conveyor | 70.0 |
+| [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Santa getting dressed | 62.9 |
+| [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | elves sort the wish lists | 69.1 |
+| [`sternkarte`](vorschau/sternkarte_64x16_vorschau.gif) | Advent | Santa plans the route by the stars | 71.7 |
+| [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | reindeer warm-up | 71.8 |
+| [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | dad pulls the sledge | 63.4 |
+| [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | digging a snow tunnel | 60.1 |
+| [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | learning to skate | 50.8 |
+| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sledge pile-up | 66.2 |
+| [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | chamois on the rocks | 68.2 |
+| [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | stag in the moonlight | 71.7 |
+| [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | kingfisher at the ice hole | 65.5 |
+| [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | ravens quarrel over a nut | 45.7 |
+| [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | badger peeks out of its sett | 68.3 |
+| [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | icebreaker | 57.6 |
+| [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | arctic fox in a snowstorm | 37.8 |
+| [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | walrus slides off the floe | 59.3 |
+| [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd on the tundra | 71.7 |
+| [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers going door to door | 73.8 |
+| [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | New Year's Eve | three kings follow the star | 74.8 |
+| [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | dog hides from the fireworks | 58.4 |
+| [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | New Year's Eve | the mustard doughnut | 73.8 |
+| [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | New Year's Eve | confetti cannon | 71.0 |
+| [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's dip in the icy lake | 73.8 |
+| [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the tree drops its needles | 71.2 |
+| [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | cheese fondue | 74.0 |
+| [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 75.8 |
+| [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | thaw – an umbrella for the snowman | 71.2 |
+| [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost revives the snowman | 68.4 |
+| [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.3 |
+| [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | clockmaker assembles a movement | 74.2 |
+| [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | horn-sledge race | 75.0 |
+| [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | smoking Black Forest ham | 70.1 |
+| [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | mountain rescue with the Akja | 73.9 |
+| [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | New Year's Eve | thermal pool in the snow | 74.2 |
+| [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | woodpecker | 71.2 |
+| [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | otters sliding | 62.9 |
+| [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | swan on the ice | 74.3 |
+| [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | sparrows bathing in snow | 70.7 |
+| [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | elk in deep snow | 74.7 |
+| [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 50.8 |
+| [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 72.2 |
+| [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 75.3 |
+| [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 75.2 |
+| [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
+| [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | sausage stall and a waiting dog | 75.9 |
+| [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | magician and rabbit | 73.7 |
+| [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle cookies | 39.4 |
+| [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer cookies with faces | 69.6 |
+| [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | sneaking cookie dough | 73.2 |
+| [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | parcel slide | 70.7 |
+| [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | sleigh car wash | 73.0 |
+| [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | new horseshoes for a reindeer | 72.0 |
+| [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | snowball catapult | 74.8 |
+| [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | a snow woman for the snowman | 74.1 |
+| [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | snowflake under a magnifying glass | 74.4 |
+| [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | hiding the presents | 69.1 |
+| [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | reflection in a bauble | 74.3 |
+| [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | cat in the box | 75.9 |
+| [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Christmas | the bell rings for presents | 67.0 |
+| [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Christmas | family singing by the tree | 74.9 |
+| [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Christmas | dad buried in wrapping paper | 75.2 |
+| [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 73.9 |
+| [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Christmas | shepherds' fire and the star | 70.3 |
+| [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | New Year's Eve | movie night | 72.1 |
+| [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | late-night leftovers | 74.2 |
+| [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run | 74.1 |
+| [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | New Year's Eve | the rocket tips over | 68.4 |
+| [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | New Year's Eve | midnight bell | 74.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

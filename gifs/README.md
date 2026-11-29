@@ -34,9 +34,17 @@ Ein Adventskalender, der jeden Tag neu erzeugt wird. Das heutige Türchen zitter
 Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze, draußen schneit es. Die Knospen schwellen und gehen nacheinander in weiß-rosa Blüten auf, die Blütenblätter sinken auf die Fensterbank.  
 *A cherry branch stands in a vase on the windowsill next to a burning candle while it snows outside. The buds swell and open one by one into white and pink blossoms, and the petals drift down onto the sill.*
 
+**[`bratwurststand`](bratwurststand_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/bratwurststand_64x16_vorschau.gif)  
+Am Schwenkgrill brutzeln Würste über der Glut, der Griller wendet sie. Eine Wurst rollt herunter – und der Hund wartet schon.  
+*Sausages sizzle over the embers on the swinging grill and the cook turns them. One sausage rolls off – and the dog is already waiting.*
+
 **[`christbaumkauf`](christbaumkauf_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/christbaumkauf_64x16_vorschau.gif)  
 Abends auf dem Christbaummarkt: Eine Familie kommt im kleinen roten Auto und sucht sich unter den verschneiten Tannen einen Baum aus. Der Vater schüttelt ihn, dass der Schnee rieselt, und der Baum wird eingenetzt und aufs Auto geladen.  
 *An evening at the Christmas tree market: a family arrives in a little red car and picks a tree among the snowy firs. Dad shakes it so the snow falls off, then the tree is netted and loaded onto the car.*
+
+**[`christbaumkugel_spiegel`](christbaumkugel_spiegel_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/christbaumkugel_spiegel_64x16_vorschau.gif)  
+Ein Kind schaut in eine große rote Christbaumkugel. Sein Spiegelbild wird verzerrt wie im Zerrspiegel, und es muss lachen.  
+*A child looks into a big red Christmas bauble. Its reflection is distorted like a funhouse mirror and it bursts out laughing.*
 
 **[`christkind`](christkind_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/christkind_64x16_vorschau.gif)  
 Nachts schwebt das Christkind mit goldenen Locken und kleinen Flügeln über das verschneite Dorf. Über jedem Haus läutet es sein Glöckchen, und darunter gehen die Fenster warm an.  
@@ -50,21 +58,73 @@ Ein goldgelber Christstollen gleitet dampfend aus dem Ofen. Er wird zweimal mit 
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
 *At the snowy Christmas market an organ grinder in a top hat turns the crank of his red barrel organ, the punched tape runs and colourful notes rise. A child throws a coin into the hat and dances, and he lifts his hat in thanks.*
 
+**[`flammkuchen`](flammkuchen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/flammkuchen_64x16_vorschau.gif)  
+Am Weihnachtsmarktstand schiebt der Bäcker einen Flammkuchen in den Holzofen. Er wirft Blasen und kommt knusprig heraus.  
+*At the Christmas market stall the baker slides a tarte flambée into the wood-fired oven. It bubbles and comes out crispy.*
+
+**[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
+Im großen Kupferkessel rührt der Händler Mandeln in kochendem Zucker, bis sie glänzend karamellisieren. Eine Duftwolke steigt auf, und ein Kind bekommt eine Tüte.  
+*In a big copper pan the vendor stirs almonds in boiling sugar until they turn glossy and caramelised. A cloud of aroma rises and a child gets a bag.*
+
 **[`geschenkband`](geschenkband_64x16.gif)** · 59.7 KB · [Vorschau / preview](../vorschau/geschenkband_64x16_vorschau.gif)  
 Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge rutscht ihm über den Kopf, er wickelt sich selbst ein und kullert als Päckchen mit Schleife davon.  
 *An elf tries to tie a red ribbon around a blue parcel. The loop slips over his head, he winds himself up and rolls away as a parcel complete with bow.*
+
+**[`geschenke_verstecken`](geschenke_verstecken_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/geschenke_verstecken_64x16_vorschau.gif)  
+Mama stopft heimlich Geschenke in den Kleiderschrank und drückt die Tür mit dem Rücken zu. Die Tür springt auf, alles fällt heraus – und das Kind kommt herein.  
+*Mum secretly stuffs presents into the wardrobe and pushes the door shut with her back. The door springs open, everything tumbles out – and the child walks in.*
+
+**[`geschenkerutsche`](geschenkerutsche_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/geschenkerutsche_64x16_vorschau.gif)  
+Beim Weihnachtsmann sausen bunte Pakete über eine lange Rutsche ins Lager und landen auf dem Stapel. Nach dem fünften rutscht der Wichtel selbst hinterher.  
+*At Santa's workshop colourful parcels whizz down a long slide into the store room and land on the pile. After the fifth, the elf slides down after them.*
 
 **[`gluehwein`](gluehwein_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/gluehwein_64x16_vorschau.gif)  
 Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuferin schöpft Glühwein in Tassen, zwei Besucher nehmen sie und stoßen an.  
 *An evening at the Christmas market: the pot is steaming at the mulled-wine stall. The vendor ladles wine into mugs, and two visitors take them and clink.*
 
+**[`kasperle`](kasperle_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/kasperle_64x16_vorschau.gif)  
+Auf der Puppenbühne am Weihnachtsmarkt taucht eine Handpuppe mit Zipfelmütze auf. Ein freundliches grünes Drächlein pustet sie an, sie jagen sich, und die Kinder davor jubeln.  
+*A glove puppet in a pointy hat pops up on the puppet stage at the Christmas market. A friendly little green dragon puffs at it, they chase each other and the children in front cheer.*
+
+**[`katze_im_karton`](katze_im_karton_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/katze_im_karton_64x16_vorschau.gif)  
+Ein Kind packt ein großes Geschenk aus, das Papier fliegt. Im leeren Karton macht es sich die Katze bequem – viel lieber als mit dem Geschenk.  
+*A child unwraps a big present and the paper flies. The cat makes itself comfortable in the empty box – much happier with that than with the present.*
+
 **[`keksdieb`](keksdieb_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/keksdieb_64x16_vorschau.gif)  
 Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und stibitzt ein Plätzchen vom Blech. Da geht die Tür auf – der Hund erstarrt und tut ganz unschuldig.  
 *At night in the Christmas kitchen the dog sneaks out of its basket and pinches a cookie from the tray. Then the door opens – the dog freezes and looks completely innocent.*
 
+**[`kerzenziehen`](kerzenziehen_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/kerzenziehen_64x16_vorschau.gif)  
+Zwei Kinder ziehen am Weihnachtsmarktstand Kerzen: Docht eintauchen, abtropfen lassen, nächster Topf. Schicht für Schicht wachsen bunte Kerzen.  
+*Two children make candles at a Christmas market stall: dip the wick, let it drip, on to the next pot. Layer by layer colourful candles grow.*
+
+**[`kinderkarussell`](kinderkarussell_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/kinderkarussell_64x16_vorschau.gif)  
+Ein kleines Karussell auf dem Weihnachtsmarkt mit Feuerwehrauto, Pferd und Schwan, auf jedem sitzt ein Kind. Es läuft an, dreht sich, und die Kinder winken.  
+*A small carousel at the Christmas market with a fire engine, a horse and a swan, each carrying a child. It starts up, turns, and the children wave.*
+
 **[`kranz_binden`](kranz_binden_64x16.gif)** · 66.6 KB · [Vorschau / preview](../vorschau/kranz_binden_64x16_vorschau.gif)  
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
 *Two hands bind fir sprigs one by one around a straw ring until it becomes a thick wreath. Then four red candles and bows go in, and the first candle is lit.*
+
+**[`lebkuchenhaus_bauen`](lebkuchenhaus_bauen_64x16.gif)** · 60.0 KB · [Vorschau / preview](../vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif)  
+Kinderhände kleben die Wände eines Lebkuchenhauses mit Zuckerguss zusammen. Eine Dachplatte rutscht ab und wird gerettet, dann fallen bunte Bonbons aufs Dach.  
+*Children's hands glue the walls of a gingerbread house together with icing. One roof panel slips and is rescued, then colourful sweets rain onto the roof.*
+
+**[`lebkuchenherz`](lebkuchenherz_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/lebkuchenherz_64x16_vorschau.gif)  
+Am Marktstand verziert die Bäckerin ein großes Lebkuchenherz mit Zuckerguss-Kringeln (ohne Schrift). Die Kundin bekommt es überreicht und strahlt.  
+*At the market stall the baker decorates a big gingerbread heart with icing squiggles (no writing). She hands it to the customer, who beams.*
+
+**[`lichterduell`](lichterduell_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
+Zwei Nachbarn überbieten sich mit Weihnachtsbeleuchtung, jedes Mal mit erhobenen Armen. Am Strommast zwischen den Häusern fliegt am Ende die Sicherung raus, und alles ist dunkel.  
+*Two neighbours try to outdo each other with Christmas lights, raising their arms in triumph each time. In the end the fuse on the pole between the houses blows and everything goes dark.*
+
+**[`lichterkette_entwirren`](lichterkette_entwirren_64x16.gif)** · 61.6 KB · [Vorschau / preview](../vorschau/lichterkette_entwirren_64x16_vorschau.gif)  
+Papa holt das Kabelknäuel aus der Weihnachtskiste und will die Lichterkette entwirren. Dabei dreht er sich und wickelt sich selbst ein – und als er den Stecker einsteckt, leuchtet er wie ein Christbaum.  
+*Dad pulls the tangled cable out of the Christmas box and tries to untangle the fairy lights. He spins round and wraps himself up – and when he plugs it in, he lights up like a Christmas tree.*
+
+**[`linzer_augen`](linzer_augen_64x16.gif)** · 69.6 KB · [Vorschau / preview](../vorschau/linzer_augen_64x16_vorschau.gif)  
+Auf vier Plätzchenböden kommt ein Klecks rote Marmelade, darauf Deckel mit zwei Augen und einem Mund. Puderzucker rieselt, und die roten Gesichter leuchten.  
+*A dollop of red jam goes on four cookie bases, then lids with two eyes and a mouth on top. Icing sugar dusts down and the red faces glow.*
 
 **[`modellbahn`](modellbahn_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/modellbahn_64x16_vorschau.gif)  
 Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt sich und die Lok verschwindet im kleinen Tunnel. Die Katze tippt den letzten Wagen an und schaut dem Zug nach.  
@@ -74,9 +134,17 @@ Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt si
 Der Nikolaus mit Mitra und goldenem Stab stapft mit seinem Sack durch den Schnee. Er wirft Äpfel, Nüsse und Mandarinen in drei Stiefel und winkt zum Abschied.  
 *St Nicholas with his mitre and golden crozier trudges through the snow with his sack. He tosses apples, nuts and tangerines into three boots and waves goodbye.*
 
+**[`plattenspieler`](plattenspieler_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/plattenspieler_64x16_vorschau.gif)  
+Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen auf. Die Katze wippt erst im Takt und tanzt dann mit.  
+*On the sideboard the tone arm lowers onto a record and colourful notes rise. The cat first sways in time and then dances along.*
+
 **[`postbote`](postbote_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/postbote_64x16_vorschau.gif)  
 Der Postbote zieht seinen Paketwagen mit schwankendem Paketturm heran. Er stopft Brief um Brief in den Briefkasten, bis die Umschläge herausquellen, und bringt die Pakete zur Haustür.  
 *The postman pulls up his parcel cart with a wobbling tower of packages. He stuffs letter after letter into the mailbox until it overflows, then takes the parcels to the front door.*
+
+**[`rentier_schmiede`](rentier_schmiede_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/rentier_schmiede_64x16_vorschau.gif)  
+Ein Rentier kommt mit alten Hufen in die Werkstatt, der Wichtel-Schmied beschlägt es neu. Das Rentier probiert die Hufeisen mit einem Steptanz aus.  
+*A reindeer comes into the workshop with worn hooves and the elf blacksmith fits new shoes. The reindeer tries them out with a tap dance.*
 
 **[`riesenrad`](riesenrad_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/riesenrad_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schaukelnden Gondeln. In der roten Gondel sitzt eine Familie und winkt von oben herunter.  
@@ -86,6 +154,14 @@ Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schauk
 Zwei Wichtel werfen Geschenke auf den Schlitten des Weihnachtsmanns, der Stapel wird ein wackliger Turm. Beim letzten Päckchen schwankt er bedrohlich, bevor die Plane darüber fliegt.  
 *Two elves toss presents onto Santa's sleigh until the stack becomes a wobbly tower. With the last parcel it sways dangerously before the tarpaulin is thrown over it.*
 
+**[`schlitten_waschanlage`](schlitten_waschanlage_64x16.gif)** · 73.0 KB · [Vorschau / preview](../vorschau/schlitten_waschanlage_64x16_vorschau.gif)  
+Der schmutzige rote Schlitten fährt durch die Waschanlage im Wichteldorf. Schaum, Bürsten und Wasser – und glänzend rollt er wieder heraus.  
+*Santa's dirty red sleigh goes through the car wash in the elf village. Foam, brushes and water – and it rolls out gleaming.*
+
+**[`schmied`](schmied_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
+Am Mittelaltermarkt hält der Schmied eine Stange in die Glut und hämmert ein Hufeisen, Funken sprühen. Zum Schluss zischt es im Wasser.  
+*At the medieval market the blacksmith heats a bar in the forge and hammers out a horseshoe as sparks fly. Finally it hisses in the water.*
+
 **[`spekulatius`](spekulatius_64x16.gif)** · 57.7 KB · [Vorschau / preview](../vorschau/spekulatius_64x16_vorschau.gif)  
 Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen Windmühle und Pferd. Im Ofen backen sie von blass zu goldgelb.  
 *Dough is pressed into a dark wooden mould and tapped out onto the baking tray as a windmill and a horse. In the oven they bake from pale to golden.*
@@ -94,9 +170,33 @@ Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen 
 Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen um das Tännchen, bunte Noten steigen auf, und die Musik wird langsamer, bis sie stehen bleibt.  
 *A red music box with a turntable is wound up. Four small figures circle the little fir tree, colourful notes rise, and the music slows down until it stops.*
 
+**[`spielzeugband`](spielzeugband_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/spielzeugband_64x16_vorschau.gif)  
+Beim Weihnachtsmann laufen Holzklötze übers Fließband in die Spielzeugmaschine. Funken sprühen, heraus kommen Auto, Teddy und Lok, und ein Wichtel testet jedes Stück.  
+*At Santa's workshop wooden blocks ride the conveyor belt into the toy machine. Sparks fly, out come a car, a teddy and a train, and an elf tests each one.*
+
+**[`springerle`](springerle_64x16.gif)** · 39.4 KB · [Vorschau / preview](../vorschau/springerle_64x16_vorschau.gif)  
+Badische Springerle: Ein dunkles Holzmodel drückt Stern, Herz und Reiter in den Anisteig. Die Plätzchen trocknen und gehen im Ofen mit ihren typischen Füßchen auf.  
+*Baden Springerle cookies: a dark wooden mould presses a star, heart and horseman into the aniseed dough. The cookies dry and rise in the oven, forming their typical little feet.*
+
+**[`sternkarte`](sternkarte_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/sternkarte_64x16_vorschau.gif)  
+Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und plant die Route für Heiligabend. Mit dem goldenen Zeigestab tippt er Stern um Stern an, und eine Punktlinie leuchtet auf.  
+*Santa sits with his glasses in front of a big star chart planning the route for Christmas Eve. He taps star after star with a golden pointer and a dotted line lights up.*
+
+**[`stiefel_putzen`](stiefel_putzen_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/stiefel_putzen_64x16_vorschau.gif)  
+Am Abend vor dem Nikolaustag putzt ein Kind seine Stiefel blank und stellt sie vor die Tür. Am Morgen sind sie voller Süßigkeiten, und das Kind jubelt.  
+*On the evening before St Nicholas' Day a child polishes its boots and puts them outside the door. In the morning they are full of sweets and the child cheers.*
+
 **[`strohsterne`](strohsterne_64x16.gif)** · 51.7 KB · [Vorschau / preview](../vorschau/strohsterne_64x16_vorschau.gif)  
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
 *Two hands cross golden straws and tie them with red thread into a straw star. The finished star sparkles and hangs itself in the window.*
+
+**[`teig_naschen`](teig_naschen_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/teig_naschen_64x16_vorschau.gif)  
+Mama schiebt Plätzchen in den Ofen, das Kind steckt heimlich den Finger in den Teig. Mama dreht sich um, und das Kind pfeift ganz unschuldig.  
+*Mum slides cookies into the oven while the child secretly dips a finger into the dough. Mum turns round and the child whistles innocently.*
+
+**[`vanillekipferl`](vanillekipferl_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/vanillekipferl_64x16_vorschau.gif)  
+Die Oma kippt frisch gebackene Vanillekipferl in die Schüssel mit Zucker. Das Kind wälzt sie darin, eine Zuckerwolke steigt auf, und am Ende ist seine Nase weiß.  
+*Grandma tips freshly baked vanilla crescents into a bowl of sugar. The child rolls them around, a cloud of sugar rises, and in the end its nose is white.*
 
 **[`vorlesen`](vorlesen_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/vorlesen_64x16_vorschau.gif)  
 Die Oma liest zwei Kindern im Schlafanzug aus einem großen Buch vor. Beim Umblättern erscheinen über dem Buch ein Stern, ein Schlitten und der Mond, und die Kinder gähnen und dösen ein.  
@@ -106,13 +206,29 @@ Die Oma liest zwei Kindern im Schlafanzug aus einem großen Buch vor. Beim Umbl�
 Ein Kind schreibt bei Kerzenschein eine Weihnachtskarte (nur Kringel, kein Text) und malt einen Stern dazu. Dann kommt die Karte in den roten Umschlag, bekommt eine Briefmarke und wird verschickt.  
 *A child writes a Christmas card by candlelight (just squiggles, no text) and draws a star on it. Then the card goes into a red envelope, gets a stamp and is sent off.*
 
+**[`weihnachtsmann_anziehen`](weihnachtsmann_anziehen_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif)  
+Am Morgen des großen Tages zieht sich der Weihnachtsmann an: Stiefel, Jacke, Mütze. Der Gürtel ist zu eng, er zieht den Bauch ein – und der Knopf springt ab.  
+*On the morning of the big day Santa gets dressed: boots, coat, hat. The belt is too tight, he pulls in his belly – and the button pops off.*
+
 **[`wichtel_teig`](wichtel_teig_64x16.gif)** · 70.5 KB · [Vorschau / preview](../vorschau/wichtel_teig_64x16_vorschau.gif)  
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
 *In the Christmas kitchen an elf climbs onto the mixing bowl, slips and tumbles head first into the dough. Shortly after, a gingerbread man in an elf hat appears.*
 
+**[`wichtelpost`](wichtelpost_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/wichtelpost_64x16_vorschau.gif)  
+In der Poststube beim Weihnachtsmann sausen Kapseln durch die Rohrpost und ploppen auf. Zwei Wichtel fangen die Wunschzettel und sortieren sie in Fächer.  
+*In Santa's post room capsules whizz through the pneumatic tube and pop open. Two elves catch the wish lists and sort them into pigeonholes.*
+
 **[`windlichter`](windlichter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/windlichter_64x16_vorschau.gif)  
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
+
+**[`zauberer`](zauberer_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/zauberer_64x16_vorschau.gif)  
+Auf der kleinen Bühne tippt ein Zauberer mit dem Stab auf seinen Zylinder, Funken stieben. Er zieht ein Kaninchen heraus – und es trägt eine Weihnachtsmütze.  
+*On the little stage a magician taps his top hat with his wand and sparks fly. He pulls out a rabbit – wearing a Santa hat.*
+
+**[`zimtsterne`](zimtsterne_64x16.gif)** · 51.2 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
+Auf der Arbeitsplatte wird aus dunklem Zimtteig Stern um Stern ausgestochen. Jeder bekommt weiße Glasur und wandert aufs Blech.  
+*Star after star is cut out of dark cinnamon dough on the worktop. Each gets a white glaze and moves onto the baking tray.*
 
 ## Weihnachten / Christmas
 
@@ -132,13 +248,25 @@ Heilige Nacht im verschneiten Dorf: Kleine Gestalten mit Laternen stapfen durch 
 Heilige Nacht auf der Schafweide: Eine Wolke mit drei singenden Engeln sinkt herab, goldene Noten und Sternenstaub fliegen. Der Hirte zeigt hinauf und kniet nieder, die Schafe schauen hoch, dann steigt die Wolke wieder auf.  
 *Holy Night on the sheep pasture: a cloud with three singing angels descends, golden notes and stardust drifting out. The shepherd points up and kneels, the sheep look up, and then the cloud rises again.*
 
+**[`familie_singt`](familie_singt_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/familie_singt_64x16_vorschau.gif)  
+Heiligabend: Opa schlägt die Gitarre an, die Familie singt am leuchtenden Christbaum, Noten steigen auf. Der Hund heult mit.  
+*Christmas Eve: grandpa strums the guitar and the family sings by the glowing Christmas tree as notes rise. The dog howls along.*
+
 **[`festessen`](festessen_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/festessen_64x16_vorschau.gif)  
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  
 *The festive table with a red cloth and candles, a golden-brown goose in the middle. It is carved slice by slice and served with dumplings and red cabbage.*
 
+**[`glocke_bescherung`](glocke_bescherung_64x16.gif)** · 67.0 KB · [Vorschau / preview](../vorschau/glocke_bescherung_64x16_vorschau.gif)  
+Zwei Kinder im Schlafanzug warten vor der Wohnzimmertür, eins lauscht am Schlüsselloch. Das Glöckchen bimmelt, die Tür geht auf, und sie stürmen staunend zum Christbaum.  
+*Two children in pyjamas wait outside the living-room door, one listening at the keyhole. The little bell rings, the door opens and they rush in to the Christmas tree in wonder.*
+
 **[`hirten`](hirten_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/hirten_64x16_vorschau.gif)  
 Hirten sitzen mit ihren Schafen am Lagerfeuer, da wird es hell und ein Engel erscheint. Der Stern geht auf, und die Hirten ziehen mit den Schafen hinterher.  
 *Shepherds sit by the campfire with their sheep when it grows bright and an angel appears. The star rises and the shepherds follow it with their flock.*
+
+**[`hirtenfeuer`](hirtenfeuer_64x16.gif)** · 70.3 KB · [Vorschau / preview](../vorschau/hirtenfeuer_64x16_vorschau.gif)  
+Drei Hirten setzen sich nachts ans Lagerfeuer, die Schafe liegen im Gras. Ein heller Stern mit Schweif zieht über den Himmel, und die Hirten schauen hinauf.  
+*Three shepherds sit down by the campfire at night while the sheep lie in the grass. A bright star with a tail crosses the sky and the shepherds look up.*
 
 **[`hohoho`](hohoho_64x16.gif)** · 69.7 KB · [Vorschau / preview](../vorschau/hohoho_64x16_vorschau.gif)  
 Große Buchstaben springen herein und hüpfen im Lach-Takt „HO HO HO“, bei jeder Landung platzt Konfetti. Danach läuft „FROHE WEIHNACHTEN“ in Zuckerstangen-Streifen durch.  
@@ -156,9 +284,17 @@ Kinder spielen auf einer kleinen Bühne das Krippenspiel: Josef, Maria, ein Enge
 Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und der Baum leuchtet von unten nach oben auf. Zuletzt strahlt der Stern und die Familie jubelt.  
 *Christmas Eve in the dark living room: dad plugs in the fairy lights and the tree lights up from the bottom to the top. Finally the star shines and the family cheers.*
 
+**[`ochs_und_esel`](ochs_und_esel_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/ochs_und_esel_64x16_vorschau.gif)  
+Heilige Nacht im Stall: Ochs und Esel schauen über die Krippe und wärmen sie mit ihrem Atem. Der Stern leuchtet herein.  
+*Holy Night in the stable: the ox and the donkey look over the manger and warm it with their breath. The star shines in.*
+
 **[`orgel`](orgel_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/orgel_64x16_vorschau.gif)  
 Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. Es wird gespielt: Die Pfeifen leuchten im Takt eines Chorals und mehrerer Läufe auf.  
 *A church organ with silver pipes, a fir garland and two red candles. Music plays: the pipes light up in time with a chorale and several runs.*
+
+**[`papierberg`](papierberg_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/papierberg_64x16_vorschau.gif)  
+Nach der Bescherung werfen die Kinder das Geschenkpapier über die Schulter – genau dahin, wo Papa sitzt. Der Papierberg wächst, bis Papa ganz darin verschwindet.  
+*After the gift-giving the children throw the wrapping paper over their shoulders – right where dad is sitting. The pile grows until dad disappears completely.*
 
 **[`schneemann`](schneemann_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/schneemann_64x16_vorschau.gif)  
 Drei Schneekugeln rollen herein und stapeln sich zum Schneemann. Er bekommt Hut, Augen, Karottennase und einen bunten Schal, winkt, und daneben läuft „FROHES FEST“ durch.  
@@ -200,6 +336,10 @@ Briefe mit Flügeln fliegen durch die Polarnacht zum roten Briefkasten am Nordpo
 
 ## Winter
 
+**[`auerhahn`](auerhahn_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
+Im Morgenrot sitzt ein Auerhahn auf einem verschneiten Kiefernast. Er reckt den Hals, fächert den Schwanz zum Rad und balzt, während eine Henne zuschaut.  
+*At dawn a capercaillie sits on a snowy pine branch. It stretches its neck, fans its tail and performs its courtship display while a hen watches.*
+
 **[`baeckerei`](baeckerei_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/baeckerei_64x16_vorschau.gif)  
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
 *Early morning in the snowy village, the lights come on in the bakery. The baker puts pretzels and a plaited loaf in the window, customers with milk cans fetch their bread, and once everything is sold the light goes out again.*
@@ -208,13 +348,29 @@ Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcke
 Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die Kugeln heran und Lametta glitzert. Zum Schluss schwebt der Stern auf die Spitze und Geschenke landen unter dem Baum.  
 *A bare fir tree gets decorated: first the fairy lights, then the baubles fly in and tinsel glitters. Finally the star floats onto the top and presents land under the tree.*
 
+**[`bergwacht`](bergwacht_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/bergwacht_64x16_vorschau.gif)  
+Im Abendrot bringen zwei Bergretter einen verunglückten Skifahrer im orangen Akja ins Tal. Das Blaulicht blinkt am Hang.  
+*At sunset two mountain rescuers bring an injured skier down the slope in an orange rescue sled. A blue light flashes on the slope.*
+
 **[`bobfahren`](bobfahren_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/bobfahren_64x16_vorschau.gif)  
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  
 *Two children push off their red two-man bob, jump in and race down the ice channel at night. The bob leans into the steep curve, the chequered flag waves at the finish and everyone cheers.*
 
+**[`bollenhut`](bollenhut_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/bollenhut_64x16_vorschau.gif)  
+Eine Schwarzwälderin in Tracht mit großem Bollenhut stapft durch den Schnee zur Dorfkirche, bei jedem Schritt wippen die roten Bollen. Im Turm läutet die Glocke, und sie verschwindet durchs Portal.  
+*A Black Forest woman in traditional dress and a big Bollenhut trudges through the snow to the village church, the red pompoms bobbing with every step. The bell rings in the tower and she disappears through the door.*
+
 **[`bratapfel`](bratapfel_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/bratapfel_64x16_vorschau.gif)  
 Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert. Daneben wird Kakao eingeschenkt und bekommt Sahne, bunte Streusel und hüpfende Marshmallows.  
 *A red apple puffs up in the oven, its skin bursts and the filling bubbles. Next to it a mug of cocoa is poured and gets whipped cream, sprinkles and bouncing marshmallows.*
+
+**[`dachlawine`](dachlawine_64x16.gif)** · 63.1 KB · [Vorschau / preview](../vorschau/dachlawine_64x16_vorschau.gif)  
+Nachts bleibt ein Passant vor einem verschneiten Dorfhaus stehen und niest. Das Dach zittert, die ganze Schneelast rutscht auf ihn herunter, und er steht als Schneemann da.  
+*At night a passer-by stops in front of a snowy village house and sneezes. The roof trembles, the whole load of snow slides down on him and he is left standing as a snowman.*
+
+**[`dachs`](dachs_64x16.gif)** · 68.3 KB · [Vorschau / preview](../vorschau/dachs_64x16_vorschau.gif)  
+Aus dem dunklen Bau unter einer verschneiten Baumwurzel schaut ein Dachs verschlafen heraus. Schnee fällt ihm auf die Nase, er niest und zieht sich wieder zurück.  
+*A sleepy badger peeks out of its dark sett under a snowy tree root. Snow falls on its nose, it sneezes and retreats again.*
 
 **[`eichhoernchen`](eichhoernchen_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/eichhoernchen_64x16_vorschau.gif)  
 Ein Eichhörnchen hüpft über den verschneiten Waldboden und sucht seine versteckten Nüsse. An der ersten Stelle findet es nichts und kratzt sich ratlos am Ohr, an der zweiten findet es die Nuss und knabbert sie auf.  
@@ -228,6 +384,14 @@ Unter dem Polarlicht döst ein Angler am Eisloch, eine Möwe lässt die Pose nic
 Eine Eisbärin und ihr Junges schlafen auf einer Scholle im dunklen Polarmeer. Das Junge tapst los, rutscht aus und plumpst ins Wasser, klettert wieder hinauf und schüttelt sich.  
 *A polar bear and her cub sleep on an ice floe in the dark polar sea. The cub wanders off, slips and splashes into the water, then climbs back up and shakes itself dry.*
 
+**[`eisblumen`](eisblumen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/eisblumen_64x16_vorschau.gif)  
+Am Sprossenfenster der Weihnachtsstube wachsen Eisblumen, bis beide Flügel zugefroren sind. Ein Kind haucht ein Guckloch hinein und schaut hinaus ins verschneite Dorf.  
+*Frost flowers grow on the window of the Christmas parlour until both panes are frozen over. A child breathes a peephole into the frost and looks out at the snowy village.*
+
+**[`eisbrecher`](eisbrecher_64x16.gif)** · 57.6 KB · [Vorschau / preview](../vorschau/eisbrecher_64x16_vorschau.gif)  
+Ein roter Eisbrecher schiebt sich zur blauen Stunde durch die geschlossene Eisfläche. Sein Bug kracht aufs Eis, Schollen schieben sich weg, und Robben springen beiseite.  
+*A red icebreaker pushes through the solid ice at twilight. Its bow crashes down onto the ice, floes slide aside and seals jump out of the way.*
+
 **[`eishockey`](eishockey_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/eishockey_64x16_vorschau.gif)  
 Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken gegen eine grüne. Es gibt Pässe, Tore zwischen zwei Stiefeln, Jubel und einen Sturz auf den Hosenboden.  
 *Three children play ice hockey on the frozen village pond, two red jackets against a green one. There are passes, goals between two boots, cheering and a fall onto someone's backside.*
@@ -240,13 +404,29 @@ Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See 
 Zwei Spieler schießen beim Eisstockschießen ihre Stöcke zur gelben Daube. Der erste Stock bleibt dicht davor liegen, der zweite stößt ihn weg – Jubel und Kopfschütteln.  
 *Two players take turns at Bavarian curling, sliding their stocks towards the yellow target. The first stops right next to it, the second knocks it away – cheers and head-shaking.*
 
+**[`eisvogel`](eisvogel_64x16.gif)** · 65.5 KB · [Vorschau / preview](../vorschau/eisvogel_64x16_vorschau.gif)  
+Ein Eisvogel sitzt in der Dämmerung auf einem Zweig über dem zugefrorenen Bach. Er stößt ins Eisloch und kommt mit einem Fisch zurück.  
+*At dusk a kingfisher sits on a branch above the frozen stream. It dives into a hole in the ice and comes back with a fish.*
+
 **[`eiszapfen`](eiszapfen_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/eiszapfen_64x16_vorschau.gif)  
 Morgensonne an der Dachrinne: Eiszapfen glitzern vor dem Morgenrot, Schmelzwasser tropft in den Schnee. Am großen Zapfen gefriert ein Tropfen nach dem anderen, bis er zu schwer wird und abbricht.  
 *Morning sun at the gutter: icicles glitter against the dawn and meltwater drips into the snow. On the big icicle drop after drop freezes until it grows too heavy and breaks off.*
 
+**[`elch`](elch_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/elch_64x16_vorschau.gif)  
+Ein großer Elch stapft durch tiefen Schnee, die Läufe versinken bis über die Knie. Er schüttelt das Schaufelgeweih, und Schnee rieselt herab.  
+*A big elk trudges through deep snow, sinking in up to its knees. It shakes its broad antlers and snow trickles down.*
+
 **[`eule`](eule_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/eule_64x16_vorschau.gif)  
 Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen heran. Sie landet auf dem verschneiten Ast, dreht den Kopf, zwinkert und fliegt wieder davon.  
 *A snowy owl glides in on slow wingbeats in front of the full moon. It lands on a snowy branch, turns its head, winks and flies off again.*
+
+**[`feldbergturm`](feldbergturm_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/feldbergturm_64x16_vorschau.gif)  
+Zwei Wanderer kämpfen sich im Schneetreiben zum Gipfelturm auf dem Feldberg hinauf. Dann klart es auf, die Sonne kommt durch und die Aussicht öffnet sich.  
+*Two hikers battle through driving snow up to the summit tower on the Feldberg. Then the sky clears, the sun comes out and the view opens up.*
+
+**[`fischotter`](fischotter_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
+Nachts am Fluss rutschen zwei Fischotter bäuchlings die verschneite Böschung hinab ins Wasser. Sie klettern wieder hinauf und rutschen immer wieder.  
+*At night by the river two otters slide down the snowy bank on their bellies into the water. They climb back up and slide again and again.*
 
 **[`flockenfaenger`](flockenfaenger_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/flockenfaenger_64x16_vorschau.gif)  
 Ein Kind mit Bommelmütze steht abends im Schneefall und streckt die Zunge heraus. Die erste Flocke landet auf der Nase, die zweite verfehlt es, die dritte trifft – und das Kind hüpft vor Freude.  
@@ -264,9 +444,17 @@ Ein verschneites Vogelhaus in der Dämmerung. Blaumeise, Rotkehlchen, Gimpel und
 Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Futterkrippe, ein drittes Reh gesellt sich dazu. Sie rupfen Heu und kauen, während das letzte Abendrot verglimmt.  
 *Dusk at the forest edge: a doe and her fawn come to the snowy feeding rack, joined by a third deer. They pull out hay and chew while the last of the sunset fades.*
 
+**[`gaemse`](gaemse_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/gaemse_64x16_vorschau.gif)  
+Eine Gämse springt an einem klaren Wintertag von Fels zu Fels über die Abgründe. Bei jedem Sprung bröselt Schnee von der Kante.  
+*On a clear winter day a chamois leaps from rock to rock across the gaps. Snow crumbles off the edge with every jump.*
+
 **[`glasblaeser`](glasblaeser_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/glasblaeser_64x16_vorschau.gif)  
 In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen aus dem Ofen. Er bläst ihn zu einer Kugel auf, die abkühlt, sich färbt und an den Christbaum gehängt wird.  
 *In a Black Forest glassworks the glassblower draws a glowing gob from the furnace. He blows it into a bauble that cools, takes on colour and is hung on the Christmas tree.*
+
+**[`glatteis`](glatteis_64x16.gif)** · 65.3 KB · [Vorschau / preview](../vorschau/glatteis_64x16_vorschau.gif)  
+Ein Passant tritt abends auf eine blanke Eisfläche, rudert mit den Armen und landet platt auf dem Rücken. Gerade als er sich aufrappelt, kommt der Streumann – zu spät.  
+*One evening a passer-by steps onto a patch of black ice, windmills his arms and lands flat on his back. Just as he gets up, the gritting man arrives – too late.*
 
 **[`glocken`](glocken_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
 Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen läuft „KLING GLÖCKCHEN“ in wechselnden Farben durch.  
@@ -276,13 +464,29 @@ Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag f
 Ein Hermelin im weißen Winterfell ist im Schnee fast unsichtbar – man sieht nur Augen, Nase und die schwarze Schwanzspitze. Es taucht auf und ab, huscht umher und erschreckt dabei ein Rotkehlchen.  
 *A stoat in its white winter coat is almost invisible in the snow – only its eyes, nose and black tail tip show. It pops up and dives down, scurries about and startles a robin.*
 
+**[`hirsch`](hirsch_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/hirsch_64x16_vorschau.gif)  
+Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Atem dampft. Er schüttelt den Schnee vom Geweih und röhrt.  
+*A big red deer stag steps onto the snowy clearing in the moonlight, its breath steaming. It shakes the snow from its antlers and bellows.*
+
 **[`holzfaeller`](holzfaeller_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/holzfaeller_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
 *On a snowy Black Forest slope a lumberjack in a checked jacket fells a fir. The trunk slides down to the river, where a raftsman ties it to his raft and poles away downstream.*
 
+**[`holzschnitzer`](holzschnitzer_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/holzschnitzer_64x16_vorschau.gif)  
+An der Werkbank schnitzt ein Schwarzwälder Holzschnitzer Span um Span einen Kuckuck. Er pustet den Staub ab, da wird der Holzvogel lebendig und fliegt davon.  
+*At his workbench a Black Forest woodcarver carves a cuckoo shaving by shaving. He blows off the dust, the wooden bird comes to life and flies away.*
+
+**[`hornschlitten`](hornschlitten_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/hornschlitten_64x16_vorschau.gif)  
+Beim Hornschlittenrennen rasen vier Männer auf dem großen Holzschlitten ins Tal, die Zuschauer jubeln. In der Kurve schwenkt der Schlitten quer, und alle purzeln in den Schnee.  
+*In a Black Forest horn-sledge race four men hurtle down the valley on a big wooden sledge while spectators cheer. On the bend the sledge slews sideways and they all tumble into the snow.*
+
 **[`hundeschlitten`](hundeschlitten_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/hundeschlitten_64x16_vorschau.gif)  
 Vier Huskys ziehen im Galopp den Schlitten durch die verschneite Nacht, hinten steht der Musher auf den Kufen. Tannen ziehen schnell vorbei, ferne Berge und der Mond langsam.  
 *Four huskies pull the sled at a gallop through the snowy night, the musher standing on the runners. Nearby firs rush past while distant mountains and the moon drift slowly.*
+
+**[`huskywelpen`](huskywelpen_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/huskywelpen_64x16_vorschau.gif)  
+Vor einer Hütte schlafen drei Huskywelpen am Bauch ihrer Mutter. Sie wachen auf, balgen sich im Schnee, und einer zieht die Mutter am Schwanz.  
+*In front of a hut three husky puppies sleep against their mother's belly. They wake up, romp in the snow and one tugs its mother's tail.*
 
 **[`igel`](igel_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/igel_64x16_vorschau.gif)  
 Unter einem bunten Laubhaufen schläft ein Igel, der Haufen hebt und senkt sich im Atemtakt. Es beginnt zu schneien, der Igel schaut einmal kurz heraus, gähnt und schläft weiter.  
@@ -295,6 +499,10 @@ Ein Kind baut aus Schneeblöcken Reihe für Reihe ein Iglu und kriecht hinein. D
 **[`kamin`](kamin_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/kamin_64x16_vorschau.gif)  
 Ein prasselndes Kaminfeuer, Strümpfe am Sims und flackernde Kerzen. Draußen schneit es, und unter dem Tannenbaum tauchen nach und nach Geschenke auf.  
 *A crackling fire, stockings on the mantelpiece and flickering candles. It snows outside, and presents gradually appear under the Christmas tree.*
+
+**[`kaminholz`](kaminholz_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/kaminholz_64x16_vorschau.gif)  
+Im Kamin glimmt nur noch ein schwaches Feuer, die Katze schläft davor. Opa bringt Scheite aus der Winternacht herein, das Feuer lodert auf und die Katze streckt sich wohlig.  
+*Only a weak fire glows in the fireplace while the cat sleeps in front of it. Grandpa brings in logs from the winter night, the fire blazes up and the cat stretches contentedly.*
 
 **[`katze_baum`](katze_baum_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/katze_baum_64x16_vorschau.gif)  
 Eine graue Katze schleicht zum Christbaum und schlägt nach einer roten Kugel. Dann springt sie in den Baum, der Baum schwankt, die Kugel kullert davon – und nur noch zwei gelbe Augen schauen heraus.  
@@ -328,6 +536,10 @@ Ein Lebkuchenhaus mit Zuckerguss, bunten Bonbons und Lichterkette am Dach. Ein L
 Ein dunkles Haus wird Licht für Licht geschmückt: Dachkante, Fenster, Tür, Tanne und Leucht-Rentier. Dann blinkt und läuft alles in bunten Mustern.  
 *A dark house is decorated light by light: roof edge, windows, door, fir tree and a light-up reindeer. Then everything flashes and chases in colourful patterns.*
 
+**[`lupe_schneeflocke`](lupe_schneeflocke_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/lupe_schneeflocke_64x16_vorschau.gif)  
+Eine Schneeflocke landet auf dem Fäustling eines Kindes. Unter der großen Lupe wird sie zu einem funkelnden sechsstrahligen Eiskristall, und das Kind staunt.  
+*A snowflake lands on a child's mitten. Under the big magnifying glass it becomes a sparkling six-pointed ice crystal and the child is amazed.*
+
 **[`maronen`](maronen_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/maronen_64x16_vorschau.gif)  
 Abends auf dem verschneiten Platz röstet ein Verkäufer Maronen auf seinem Ofen, einzelne springen auf. Ein Kind bekommt eine Tüte und wärmt sich die Hände daran.  
 *One evening on the snowy square a vendor roasts chestnuts on his stove, and some pop open. A child gets a paper bag full and warms its hands on it.*
@@ -344,6 +556,10 @@ Der Nachtwächter mit Laterne und Hellebarde geht nachts durch die verschneite D
 Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreimal hüpft eine Nuss in seinen Mund, der Kiefer schnappt zu und die Schale springt weg.  
 *A nutcracker from the Ore Mountains stands next to a pile of walnuts. Three times a nut hops into his mouth, his jaw snaps shut and the shell flies off.*
 
+**[`orca`](orca_64x16.gif)** · 50.8 KB · [Vorschau / preview](../vorschau/orca_64x16_vorschau.gif)  
+Zwei Orcas ziehen zwischen den Eisschollen ihre Kreise, ein kleiner Pinguin schaut ihnen zu. Sie springen in hohem Bogen aus dem Wasser, und der Pinguin staunt.  
+*Two orcas circle between the ice floes while a little penguin watches. They leap high out of the water and the penguin is amazed.*
+
 **[`pferdeschlitten`](pferdeschlitten_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/pferdeschlitten_64x16_vorschau.gif)  
 Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite Dorf, sein Atem dampft. Am Weg stehen Kinder und winken, die Häuser ziehen vorbei.  
 *A white horse with little bells trots through the snowy village pulling a red sleigh, its breath steaming. Children by the road wave as the houses pass by.*
@@ -356,6 +572,14 @@ Zwei Pinguine mit Zipfelmützen stehen auf dem Eis, einer bekommt einen Schneeba
 Nachts schiebt sich eine rote Pistenraupe mit Rundumlicht und Scheinwerfern den Skihang hinauf. Hinter ihr bleibt die Piste frisch und glatt präpariert zurück.  
 *At night a red snow groomer with a flashing beacon and headlights crawls up the ski slope. Behind it the piste is left freshly smoothed.*
 
+**[`po_rutscher`](po_rutscher_64x16.gif)** · 66.2 KB · [Vorschau / preview](../vorschau/po_rutscher_64x16_vorschau.gif)  
+Drei Kinder sausen auf bunten Po-Rutschern den Hang hinab und drehen sich dabei immer schneller. Unten krachen sie ineinander und landen auf einem Haufen.  
+*Three children whizz down the slope on colourful bum sledges, spinning faster and faster. At the bottom they crash into each other and end up in a heap.*
+
+**[`polarfuchs`](polarfuchs_64x16.gif)** · 37.8 KB · [Vorschau / preview](../vorschau/polarfuchs_64x16_vorschau.gif)  
+Im weißen Schneesturm sind nur zwei Augen und eine schwarze Nase zu sehen. Als der Sturm nachlässt, zeigt sich der weiße Polarfuchs und springt in den Schnee.  
+*In the white snowstorm only two eyes and a black nose can be seen. As the storm eases, the white arctic fox appears and pounces into the snow.*
+
 **[`polarlicht`](polarlicht_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/polarlicht_64x16_vorschau.gif)  
 Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen und einer Hütte. Sterne funkeln, eine Sternschnuppe fällt, und aus dem Kamin steigt Rauch.  
 *Green, turquoise and violet curtains of northern lights ripple over snowy mountains and a hut. Stars twinkle, a shooting star falls and smoke rises from the chimney.*
@@ -363,6 +587,10 @@ Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen 
 **[`pyramide`](pyramide_64x16.gif)** · 71.5 KB · [Vorschau / preview](../vorschau/pyramide_64x16_vorschau.gif)  
 Eine Weihnachtspyramide aus dem Erzgebirge auf der Fensterbank: Vier Kerzen treiben das Flügelrad an. Unten ziehen Hirten und Schafe um die Krippe, oben drei Engel.  
 *A Christmas pyramid from the Ore Mountains on the windowsill: four candles drive the propeller. Below, shepherds and sheep circle the manger, and three angels turn above.*
+
+**[`raben`](raben_64x16.gif)** · 45.7 KB · [Vorschau / preview](../vorschau/raben_64x16_vorschau.gif)  
+Ein Rabe legt eine Nuss in den Schnee, ein zweiter will sie haben, und beide zerren daran. Da schnappt ein dritter sie weg und fliegt davon.  
+*A raven drops a nut in the snow, a second one wants it and both tug at it. Then a third swoops in, grabs it and flies off.*
 
 **[`raeuchermann`](raeuchermann_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/raeuchermann_64x16_vorschau.gif)  
 Ein Räuchermännchen aus dem Erzgebirge mit hohem Hut und Pfeife steht auf der Fensterbank. Immer wieder glimmt es im Bauch auf, und ein Rauchkringel steigt aus seinem Mund und zieht davon.  
@@ -376,9 +604,17 @@ Ein großes Rentier galoppiert herein und bleibt stehen, seine Nase beginnt rot 
 Das große Rentier zeigt dem jungen, wie man fliegt: Anlauf, Absprung, ein eleganter Bogen vor dem Mond. Das Junge purzelt erst in den Schnee, flattert dann zappelnd hoch und schafft es am Ende.  
 *The big reindeer shows the young one how to fly: run-up, take-off and an elegant arc past the moon. The youngster first tumbles into the snow, then flaps its way up and finally makes it.*
 
+**[`rentier_training`](rentier_training_64x16.gif)** · 71.8 KB · [Vorschau / preview](../vorschau/rentier_training_64x16_vorschau.gif)  
+Drei Rentiere mit Schals turnen im Takt der Trillerpfeife eines Wichtels: Hampelmann, Kniebeugen, Strecken. Eines stolpert, und alle lachen.  
+*Three reindeer in scarves exercise to an elf's whistle: jumping jacks, squats, stretches. One trips and they all laugh.*
+
 **[`rentierfutter`](rentierfutter_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/rentierfutter_64x16_vorschau.gif)  
 Im Stall beim Weihnachtsmann füttern zwei Wichtel die Rentiere mit Möhren und Heu. Das Heu kitzelt ein Rentier in der Nase, bis es kräftig niest.  
 *In Santa's stable two elves feed the reindeer carrots and hay. The hay tickles one reindeer's nose until it sneezes loudly.*
+
+**[`rentierherde`](rentierherde_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/rentierherde_64x16_vorschau.gif)  
+Unter dem Nordlicht zieht eine Rentierherde im Gänsemarsch über die verschneite Tundra. Hinterher gleitet der Hirte auf Skiern, sein Hund läuft nebenher.  
+*Under the northern lights a herd of reindeer walks in single file across the snowy tundra. The herder follows on skis with his dog running alongside.*
 
 **[`robbe`](robbe_64x16.gif)** · 61.1 KB · [Vorschau / preview](../vorschau/robbe_64x16_vorschau.gif)  
 Ein Robbenbaby und seine Mutter schlafen auf dem Packeis, die Mutter geht fischen. Das Kleine rollt sich, taucht ins Eisloch und jagt einen Fisch, dann kommt die Mutter zurück und beide legen sich wieder schlafen.  
@@ -392,6 +628,10 @@ Drei Kinder sausen nacheinander auf dem Schlitten den verschneiten Hang hinunter
 Ein Rotkehlchen sitzt auf einem verschneiten Zweig, plustert sich auf und singt. Es schüttelt den Schnee ab, fliegt eine kleine Runde und landet wieder an seinem Platz.  
 *A robin sits on a snowy branch, fluffs itself up and sings. It shakes off the snow, flies a little loop and lands back in its spot.*
 
+**[`schinken_raeuchern`](schinken_raeuchern_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/schinken_raeuchern_64x16_vorschau.gif)  
+In der dunklen Räucherkammer unter dem Dach hängen Schwarzwälder Schinken im Rauch über der Glut. Der Bauer kommt mit der Laterne und schaut nach.  
+*In the dark smoking chamber under the roof, Black Forest hams hang in the smoke above the embers. The farmer comes in with a lantern to check on them.*
+
 **[`schlepplift`](schlepplift_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/schlepplift_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang werden Skifahrer nacheinander vom Schlepplift hochgezogen. Einer fällt aus dem Bügel, rutscht auf dem Hosenboden zurück und schafft es beim nächsten Versuch.  
 *On a snowy Black Forest slope skiers are pulled up one after another by the T-bar lift. One falls off, slides back down on his backside and makes it on the next try.*
@@ -400,9 +640,21 @@ Am verschneiten Schwarzwaldhang werden Skifahrer nacheinander vom Schlepplift ho
 Ein Wichtel testet den neuen Schlitten: Startampel, das Rentier zieht an und das Gespann saust los. Die Kurve ist zu schnell, der Wichtel fliegt im Salto in den Schneehaufen und zeigt Daumen hoch.  
 *An elf test-drives the new sleigh: a starting light, the reindeer pulls and off they go. The bend is taken too fast, the elf somersaults into a snowdrift and gives a thumbs-up.*
 
+**[`schlitten_ziehen`](schlitten_ziehen_64x16.gif)** · 63.4 KB · [Vorschau / preview](../vorschau/schlitten_ziehen_64x16_vorschau.gif)  
+Papa zieht seine zwei Kinder auf dem Holzschlitten den Waldweg entlang und wird immer langsamer. Schließlich bleibt er schnaufend stehen, und die Kinder schieben ihn an.  
+*Dad pulls his two children on a wooden sledge along the forest path, getting slower and slower. Finally he stops, out of breath, and the children push him along.*
+
 **[`schlittenflug`](schlittenflug_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schlittenflug_64x16_vorschau.gif)  
 Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wirft Geschenke in die Kamine, und die Fenster leuchten bunt auf.  
 *Santa flies over the village at night with his reindeer. He drops presents down the chimneys and the windows light up in colour.*
+
+**[`schlittschuh_lernen`](schlittschuh_lernen_64x16.gif)** · 50.8 KB · [Vorschau / preview](../vorschau/schlittschuh_lernen_64x16_vorschau.gif)  
+Ein Kind schiebt auf der Eisbahn einen Plastikpinguin als Lauflernhilfe und wackelt bei jedem Schritt. Es fällt hin, steht wieder auf und gleitet am Ende frei.  
+*On the ice rink a child pushes a plastic penguin skating aid, wobbling with every step. It falls, gets up again and finally glides on its own.*
+
+**[`schneeballkanone`](schneeballkanone_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/schneeballkanone_64x16_vorschau.gif)  
+Zwei Kinder bauen aus Brett und Eimer eine Wippe und legen einen Schneeball darauf. Eins springt aufs andere Ende, und der Schneeball trifft den Schneemann genau am Hut.  
+*Two children build a seesaw from a plank and a bucket and put a snowball on one end. One jumps on the other end and the snowball hits the snowman right on his hat.*
 
 **[`schneeballschlacht`](schneeballschlacht_64x16.gif)** · 67.4 KB · [Vorschau / preview](../vorschau/schneeballschlacht_64x16_vorschau.gif)  
 Zwei Kinder werfen sich hinter ihren Schneewällen Schneebälle zu: ausholen, werfen, ducken, jubeln. Am Ende lassen sich beide in den Schnee fallen und machen Schneeengel.  
@@ -420,6 +672,10 @@ Ein Kind lässt sich abends rücklings in den Schnee fallen und rudert mit Armen
 Vier große Eiskristalle wachsen aus der Mitte heraus, drehen sich und schmelzen. Danach wachsen sie in neuer Form und Farbe nach, im Hintergrund rieselt feiner Schnee.  
 *Four large ice crystals grow out from the centre, rotate and melt. Then they grow back in new shapes and colours while fine snow falls in the background.*
 
+**[`schneefrau`](schneefrau_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/schneefrau_64x16_vorschau.gif)  
+Ein Schneemann steht allein im Abendschnee und schaut ernst. Zwei Kinder bauen ihm eine Schneefrau mit Hütchen, beide bekommen Schals, und zwischen ihnen erscheint ein Herz.  
+*A snowman stands alone in the evening snow looking serious. Two children build him a snow woman with a little hat, both get scarves, and a heart appears between them.*
+
 **[`schneehase`](schneehase_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/schneehase_64x16_vorschau.gif)  
 Zwei Schneehasen hoppeln im Mondschein auf eine Waldlichtung. Sie machen Männchen, knabbern an einem Zweig, jagen sich im Kreis und kuscheln sich in eine Schneemulde.  
 *Two snow hares hop onto a forest clearing in the moonlight. They sit up on their hind legs, nibble a twig, chase each other in circles and snuggle into a hollow in the snow.*
@@ -432,9 +688,17 @@ Eine große Schneekugel mit einem Haus und einer Tanne wird geschüttelt. Der Sc
 Zwei Kinder rollen im Garten Schneekugeln, die beim Rollen wachsen, und bauen einen Schneemann mit Hut, Schal und Besen. Er zwinkert, die Kinder laufen weg, und in der Sonne schmilzt er langsam.  
 *Two children roll snowballs in the garden that grow as they roll, and build a snowman with a hat, scarf and broom. He winks, the children run off and he slowly melts in the sun.*
 
+**[`schneemann_frost`](schneemann_frost_64x16.gif)** · 68.4 KB · [Vorschau / preview](../vorschau/schneemann_frost_64x16_vorschau.gif)  
+Nach dem Tauwetter steht ein halb zerlaufener Schneemann in Pfützen. Nachts friert alles, der Schneemann richtet sich wieder auf, und am Morgen schlittern die Kinder über die Eisflächen.  
+*After the thaw a half-melted snowman stands in puddles. At night everything freezes, the snowman straightens up again, and in the morning the children slide across the ice.*
+
 **[`schneemaus`](schneemaus_64x16.gif)** · 65.7 KB · [Vorschau / preview](../vorschau/schneemaus_64x16_vorschau.gif)  
 Unter der Schneedecke gräbt eine Maus einen Gang, das Hügelchen wandert mit. Sie schaut heraus, knabbert ein Samenkorn und taucht ab, als eine Eule vorbeifliegt.  
 *A mouse burrows a tunnel under the snow, the little bump moving along with it. It peeks out, nibbles a seed and dives back down as an owl flies past.*
+
+**[`schneemobil`](schneemobil_64x16.gif)** · 72.2 KB · [Vorschau / preview](../vorschau/schneemobil_64x16_vorschau.gif)  
+Ein gelbes Schneemobil saust über die weite verschneite Ebene im hohen Norden. Es springt über eine Schneewelle und zieht eine lange Schneefahne hinter sich her.  
+*A yellow snowmobile races across the wide snowy plain of the far north. It jumps over a snow ridge, trailing a long plume of snow.*
 
 **[`schneepflug`](schneepflug_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/schneepflug_64x16_vorschau.gif)  
 Nachts fährt ein orangefarbener Schneepflug mit Blinklicht die Dorfstraße entlang. Er schiebt den Schnee zu einem Wall zur Seite, dahinter ist die Straße frei.  
@@ -452,6 +716,14 @@ Ein Wanderer mit Schneeschuhen stapft am späten Nachmittag den verschneiten Han
 Ein Schwarzwaldhaus mit warmen Fenstern steht im Schneesturm, die Tannen biegen sich und ein Fensterladen klappert. Dann legt sich der Sturm und es wird still.  
 *A Black Forest farmhouse with warm windows stands in a snowstorm while the firs bend and a shutter rattles. Then the storm dies down and everything goes quiet.*
 
+**[`schneetunnel`](schneetunnel_64x16.gif)** · 60.1 KB · [Vorschau / preview](../vorschau/schneetunnel_64x16_vorschau.gif)  
+Zwei Kinder graben von beiden Seiten einen Tunnel durch eine dicke Schneewand. In der Mitte treffen sie sich und jubeln.  
+*Two children dig a tunnel through a thick snow wall from both sides. They meet in the middle and cheer.*
+
+**[`schwaene`](schwaene_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/schwaene_64x16_vorschau.gif)  
+Zwei Schwäne gleiten über das offene Wasser des Sees. Einer stemmt sich aufs Eis, schlittert unelegant und landet auf dem Bauch.  
+*Two swans glide across the open water of the lake. One heaves itself onto the ice, skids clumsily and lands on its belly.*
+
 **[`schwarzwald`](schwarzwald_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schwarzwald_64x16_vorschau.gif)  
 Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit Bollenhut kommt mit der Laterne heim. Darüber erscheint Buchstabe für Buchstabe „SCHWARZWALD“ in Bollenhut-Rot.  
 *A Black Forest farmhouse with a deep hipped roof in front of dark firs, and a girl in a Bollenhut comes home with her lantern. Above, “SCHWARZWALD” appears letter by letter in Bollenhut red.*
@@ -459,6 +731,10 @@ Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit 
 **[`schwarzwaldbahn`](schwarzwaldbahn_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/schwarzwaldbahn_64x16_vorschau.gif)  
 Eine Dampflok mit roten Wagen fährt über ein steinernes Viadukt durchs verschneite Tal. Sie kommt aus dem einen Tunnel und verschwindet mit langer Dampffahne im anderen.  
 *A steam engine with red carriages crosses a stone viaduct over the snowy valley. It emerges from one tunnel and disappears into another, trailing a long plume of steam.*
+
+**[`schwarzwaldhof`](schwarzwaldhof_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schwarzwaldhof_64x16_vorschau.gif)  
+Ein Schwarzwaldhof mit mächtigem verschneitem Walmdach, aus dem Kamin steigt Rauch. Der Hofhund schiebt mit der Nase Schnee zusammen und wirft ihn hoch, drinnen gehen die Fenster an.  
+*A Black Forest farmhouse with a huge snowy hipped roof and smoke rising from the chimney. The farm dog pushes snow together with its nose and tosses it up while the windows light up inside.*
 
 **[`schwibbogen`](schwibbogen_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/schwibbogen_64x16_vorschau.gif)  
 Ein Schwibbogen aus dem Erzgebirge steht im dunklen Fenster. Die sieben Kerzen gehen nacheinander an, der Scherenschnitt mit Bergleuten leuchtet warm, dann gehen sie wieder aus.  
@@ -472,6 +748,14 @@ Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hin
 Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit über den Aufsprunghang. Er landet im Telemark, und die Zuschauer jubeln mit ihm.  
 *At night a ski jumper sets off from the Black Forest ski jump and flies far down the landing slope. He lands in telemark style and the spectators cheer with him.*
 
+**[`spatzenbad`](spatzenbad_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/spatzenbad_64x16_vorschau.gif)  
+Vier kleine Spatzen hüpfen in den Pulverschnee und baden darin. Sie plustern sich und schlagen mit den Flügeln, dass kleine Schneewolken stieben.  
+*Four little sparrows hop into the powder snow and bathe in it. They fluff up and flap their wings, sending up little clouds of snow.*
+
+**[`specht`](specht_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/specht_64x16_vorschau.gif)  
+Ein Buntspecht krallt sich an einen dunklen Baumstamm und hämmert, dass die Rinde fliegt. Er findet eine Larve und fliegt im Wellenflug davon.  
+*A great spotted woodpecker clings to a dark tree trunk and hammers so hard the bark flies. It finds a grub and flies off in a bouncing flight.*
+
 **[`stadt_schnee`](stadt_schnee_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/stadt_schnee_64x16_vorschau.gif)  
 Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenster gehen Stockwerk für Stockwerk an, und zuletzt leuchtet der Tannenbaum auf dem Platz.  
 *Dusk falls and it snows as the town's roofs and streets turn white. The windows light up floor by floor, and finally the Christmas tree on the square comes on.*
@@ -479,6 +763,14 @@ Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenste
 **[`sternschnuppen`](sternschnuppen_64x16.gif)** · 69.4 KB · [Vorschau / preview](../vorschau/sternschnuppen_64x16_vorschau.gif)  
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
 *A clear winter night over the forest: stars twinkle and the crescent moon crosses the sky. Shooting stars streak past while a fox trots through the snow.*
+
+**[`tauwetter`](tauwetter_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
+Es regnet, und der Schneemann sackt traurig in sich zusammen, unter ihm wächst eine Pfütze. Zwei Kinder halten ihm schnell einen roten Schirm hin.  
+*It's raining and the snowman sags sadly while a puddle grows beneath him. Two children quickly hold a red umbrella over him.*
+
+**[`trachtenkapelle`](trachtenkapelle_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/trachtenkapelle_64x16_vorschau.gif)  
+Vor einem verschneiten Schwarzwaldhaus spielt eine kleine Blaskapelle in Tracht. Die Tuba bläst den Schnee vom Dach, und bunte Noten steigen auf.  
+*A small brass band in traditional dress plays in front of a snowy Black Forest house. The tuba blows the snow off the roof and colourful notes rise.*
 
 **[`turmblasen`](turmblasen_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/turmblasen_64x16_vorschau.gif)  
 Auf dem Balkon des Kirchturms über dem Weihnachtsmarkt spielen ein Trompeter und ein Posaunist. Ihre Noten schweben abwechselnd und dann gemeinsam über Buden und Christbaum.  
@@ -488,9 +780,17 @@ Auf dem Balkon des Kirchturms über dem Weihnachtsmarkt spielen ein Trompeter un
 Ein Schwarzwälder Uhrenträger mit Filzhut und Wanderstock stapft im Mondschein über die verschneite Bergkuppe. Auf dem Rücken trägt er eine hohe Kraxe mit drei Kuckucksuhren.  
 *A Black Forest clock peddler with a felt hat and walking stick trudges over the snowy hilltop in the moonlight. On his back he carries a tall frame with three cuckoo clocks.*
 
+**[`uhrmacher`](uhrmacher_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/uhrmacher_64x16_vorschau.gif)  
+Ein Uhrmacher mit Lupe im Auge setzt ein Uhrwerk zusammen, Zahnrad um Zahnrad. Zum Schluss greifen alle ineinander, das Pendel schwingt los, und das Glöckchen schlägt.  
+*A clockmaker with a loupe in his eye assembles a clock movement gear by gear. Finally they all mesh, the pendulum starts to swing and the little bell strikes.*
+
 **[`wal`](wal_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/wal_64x16_vorschau.gif)  
 Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fontäne. Er zeigt seine Schwanzflosse und taucht wieder ab, während Möwen kreisen.  
 *A whale surfaces between two icebergs in the polar sea and blows a tall spout. It shows its tail fin and dives again while gulls circle.*
+
+**[`walross`](walross_64x16.gif)** · 59.3 KB · [Vorschau / preview](../vorschau/walross_64x16_vorschau.gif)  
+Drei dicke Walrosse liegen auf einer Eisscholle, das hinterste wird ins Wasser gedrückt. Es will wieder hinauf, rutscht ab und schafft es erst beim zweiten Versuch.  
+*Three fat walruses lie on an ice floe and the one at the back gets pushed into the water. It tries to climb back up, slides off and only makes it on the second attempt.*
 
 **[`wasserfall`](wasserfall_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/wasserfall_64x16_vorschau.gif)  
 In einer verschneiten Felsschlucht stürzt ein Schwarzwald-Wasserfall über drei Stufen. Nachts wachsen Eiszapfen an der Felskante, dann färbt das Morgenrot den Himmel.  
@@ -522,13 +822,25 @@ Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die
 
 ## Silvester / New Year's Eve
 
+**[`berliner_senf`](berliner_senf_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/berliner_senf_64x16_vorschau.gif)  
+Am Silvestertisch beißen vier Leute nacheinander in Berliner, rote Marmelade spritzt. Einer erwischt den mit Senf – sein Gesicht verzieht sich, und alle lachen.  
+*At the New Year's Eve table four people take turns biting into doughnuts and red jam squirts out. One gets the mustard-filled one – his face screws up and everyone laughs.*
+
 **[`brettspiel`](brettspiel_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/brettspiel_64x16_vorschau.gif)  
 Spieleabend zwischen den Jahren: Vater, Mutter und Tochter würfeln am Tisch. Die Tochter wirft den Kegel des Vaters vom Brett und jubelt, der Vater läuft rot an und dampft – und rächt sich in der nächsten Runde.  
 *Board-game night between Christmas and New Year: dad, mum and daughter roll the dice at the table. The daughter knocks dad's piece off the board and cheers, dad turns red and fumes – and gets his revenge next round.*
 
+**[`christbaum_nadelt`](christbaum_nadelt_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/christbaum_nadelt_64x16_vorschau.gif)  
+Zwischen den Jahren rieseln die Nadeln vom Christbaum. Die Katze springt in das Häufchen und verteilt sie über den Teppich, dann kommt der Staubsauger.  
+*Between Christmas and New Year the needles trickle off the Christmas tree. The cat jumps into the pile and scatters them over the carpet, then the vacuum cleaner arrives.*
+
 **[`countdown`](countdown_64x16.gif)** · 44.0 KB · [Vorschau / preview](../vorschau/countdown_64x16_vorschau.gif)  
 Große Ziffern zählen von 10 bis 0 herunter, die Farbe wandert von Blau nach Rot. Die Null zerplatzt in ein Feuerwerk, dann erscheinen „PROSIT“ und „NEUJAHR“.  
 *Big digits count down from 10 to 0 while the colour shifts from blue to red. The zero bursts into fireworks, followed by “PROSIT” and “NEUJAHR” (Happy New Year).*
+
+**[`drei_koenige`](drei_koenige_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/drei_koenige_64x16_vorschau.gif)  
+Die drei Könige reiten nachts auf ihren Kamelen durch die Wüste. Über ihnen zieht ein großer Stern mit langem Schweif voran.  
+*The three kings ride their camels through the desert at night. A big star with a long tail leads the way above them.*
 
 **[`feuerwerk`](feuerwerk_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/feuerwerk_64x16_vorschau.gif)  
 Über der Stadt steigen Raketen auf und platzen als Kugeln, Ringe, Goldregen und Herzen. In der Mitte ordnen sich die Funken zur neuen Jahreszahl.  
@@ -541,6 +853,10 @@ Silvesternacht im Schwarzwaldtal: Um Mitternacht schwingt die Kirchenglocke, aus
 **[`feuerzangenbowle`](feuerzangenbowle_64x16.gif)** · 52.4 KB · [Vorschau / preview](../vorschau/feuerzangenbowle_64x16_vorschau.gif)  
 Über dem Kupferkessel mit roter Bowle liegt der Zuckerhut auf der Feuerzange. Rum wird angezündet, blaue Flammen tanzen, der Zucker tropft in den Kessel, und dann werden die Gläser gefüllt.  
 *A sugarloaf rests on tongs over a copper pot of red punch. Rum is set alight, blue flames dance, the sugar drips into the pot, and then the glasses are filled.*
+
+**[`fondue`](fondue_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/fondue_64x16_vorschau.gif)  
+Auf dem Tisch blubbert der Käse im Fonduetopf, vier Gabeln tauchen Brot hinein. Ein Stück fällt ab, und alle fischen danach.  
+*Cheese bubbles in the fondue pot and four forks dip bread into it. One piece falls off and everyone fishes for it.*
 
 **[`geschenk_testen`](geschenk_testen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/geschenk_testen_64x16_vorschau.gif)  
 Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-weiße Hund jagt hinterher. Das Auto überschlägt sich an der Schanze, der Hund verbellt es, und am Ende jagt das Auto den Hund heim.  
@@ -558,13 +874,29 @@ Aus dem Schnee wächst ein fröhlicher Fliegenpilz und schlägt die Augen auf. E
 Ein rosa Glücksschwein mit Zylinder und Kleeblatt im Maul hüpft in großen Sätzen über die Matrix. Bei jeder Landung springen Goldtaler auf, Luftschlangen regnen, und am Ende tanzt es.  
 *A pink lucky pig in a top hat, with a clover in its mouth, bounds across the matrix. Gold coins jump up at every landing, streamers rain down, and at the end it dances.*
 
+**[`hund_versteckt`](hund_versteckt_64x16.gif)** · 58.4 KB · [Vorschau / preview](../vorschau/hund_versteckt_64x16_vorschau.gif)  
+In der Silvesternacht blitzt Feuerwerk durchs Fenster, der Hund kriecht zitternd unters Sofa. Ein Kind legt ihm eine Decke hin und tröstet ihn.  
+*On New Year's Eve fireworks flash through the window and the dog crawls trembling under the sofa. A child lays a blanket down and comforts it.*
+
 **[`jahreswechsel`](jahreswechsel_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/jahreswechsel_64x16_vorschau.gif)  
 Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zum neuen Jahr, Funken sprühen und die neue Zahl leuchtet im Konfetti.  
 *The year number sits in the windows of a counter. The last wheel rolls over to the new year, sparks fly and the new number shines amid confetti.*
 
+**[`kinoabend`](kinoabend_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/kinoabend_64x16_vorschau.gif)  
+Zwischen den Jahren sitzt die Familie mit Popcorn auf dem Sofa. Das Licht des Fernsehers flackert in Blau, Grün und Rot über die Gesichter.  
+*Between Christmas and New Year the family sits on the sofa with popcorn. The TV light flickers blue, green and red over their faces.*
+
 **[`kirchturm`](kirchturm_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/kirchturm_64x16_vorschau.gif)  
 Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glocke schlägt zwölfmal, und hinter den Dächern steigen Raketen auf.  
 *In the snowy village the church clock's hand moves to midnight. The bell strikes twelve, and rockets rise behind the rooftops.*
+
+**[`konfetti`](konfetti_64x16.gif)** · 71.0 KB · [Vorschau / preview](../vorschau/konfetti_64x16_vorschau.gif)  
+Drei Partygäste mit Hütchen: Einer zieht an der Konfettikanone, die anderen halten sich die Ohren zu. PENG – Konfetti und Luftschlangen regnen auf alle herab.  
+*Three party guests in hats: one pulls the confetti cannon while the others cover their ears. BANG – confetti and streamers rain down on everyone.*
+
+**[`mitternachtsglocke`](mitternachtsglocke_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/mitternachtsglocke_64x16_vorschau.gif)  
+Am verschneiten Kirchturm springt der Zeiger Minute für Minute auf Mitternacht. Die große Glocke schwingt, unten umarmen sich die Leute, und Raketen steigen auf.  
+*On the snowy church tower the hand jumps minute by minute to midnight. The big bell swings, people below hug each other and rockets go up.*
 
 **[`nachtrodeln`](nachtrodeln_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/nachtrodeln_64x16_vorschau.gif)  
 Auf der beleuchteten Rodelbahn flackern Fackeln, drei Rodler mit Stirnlampen sausen nacheinander herab. Unten bremsen sie vor der Hütte, jubeln und kehren ins warme Licht ein.  
@@ -578,6 +910,14 @@ Der Neujahrsgruß, der am 31.12. kurz vor Mitternacht startet. Nacheinander ersc
 Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem Bauch. Im Ofen geht sie auf und bräunt goldgelb.  
 *Two hands twist a strand of dough into a New Year's pretzel with a braided belly. In the oven it rises and turns golden brown.*
 
+**[`neujahrsschwimmen`](neujahrsschwimmen_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/neujahrsschwimmen_64x16_vorschau.gif)  
+Am Neujahrsmorgen stehen Badegäste in Decken am verschneiten See. Sie rennen ins eisige Wasser und sofort bibbernd wieder heraus.  
+*On New Year's morning bathers wrapped in blankets stand by the snowy lake. They run into the icy water and straight back out again, shivering.*
+
+**[`puzzle`](puzzle_64x16.gif)** · 75.8 KB · [Vorschau / preview](../vorschau/puzzle_64x16_vorschau.gif)  
+Von oben gesehen puzzelt eine Familie einen bunten Winterwald. Das letzte Teil fehlt – bis die Katze aufsteht, die darauf gelegen hat.  
+*Seen from above, a family puts together a colourful winter-forest jigsaw. The last piece is missing – until the cat that was lying on it gets up.*
+
 **[`raclette`](raclette_64x16.gif)** · 73.3 KB · [Vorschau / preview](../vorschau/raclette_64x16_vorschau.gif)  
 Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wird der Käse in vier bunten Pfännchen gelb und blubbert. Reihum wird ein Pfännchen herausgezogen und der Käse auf die Kartoffel geschoben.  
 *Raclette night: sausages and vegetables sizzle on the grill plate while cheese melts and bubbles in four colourful pans below. One by one a pan is pulled out and the cheese is scraped onto a potato.*
@@ -586,9 +926,17 @@ Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wi
 Vier Raketen stecken in Sektflaschen im Schnee, eine Hand zündet sie nacheinander an. Jede zischt hoch und platzt als Stern, Kugel, Goldregen oder Doppelring.  
 *Four rockets stand in champagne bottles in the snow, and a hand lights them one after another. Each one whooshes up and bursts as a star, a sphere, golden rain or a double ring.*
 
+**[`rakete_kippt`](rakete_kippt_64x16.gif)** · 68.4 KB · [Vorschau / preview](../vorschau/rakete_kippt_64x16_vorschau.gif)  
+Papa zündet eine Rakete in der Sektflasche an, alle halten sich die Ohren zu. Die Flasche kippt, die Rakete zischt waagerecht davon, und alle springen zur Seite.  
+*Dad lights a rocket in a champagne bottle and everyone covers their ears. The bottle tips over, the rocket whizzes off sideways and everyone jumps aside.*
+
 **[`raketenbatterie`](raketenbatterie_64x16.gif)** · 58.2 KB · [Vorschau / preview](../vorschau/raketenbatterie_64x16_vorschau.gif)  
 Eine Feuerwerksbatterie im Schnee schießt Salve um Salve: bunte Bögen, Kometen und zum Schluss großer Goldregen. Rauch zieht ab, und die Zuschauer klatschen und jubeln.  
 *A fireworks battery in the snow fires volley after volley: colourful arcs, comets and finally a big shower of golden rain. The smoke drifts away and the spectators clap and cheer.*
+
+**[`reste_essen`](reste_essen_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/reste_essen_64x16_vorschau.gif)  
+Nachts öffnet Papa den Kühlschrank voller Reste vom Fest. Er stapelt alles zu einem wackligen Turm und balanciert ihn zum Tisch.  
+*At night dad opens the fridge full of leftovers from the feast. He stacks everything into a wobbly tower and balances it to the table.*
 
 **[`sauna`](sauna_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/sauna_64x16_vorschau.gif)  
 Aus der Saunahütte dampft es, ein Saunagänger im roten Handtuch rennt hinaus und springt in den Schneehaufen. Er taucht bibbernd mit einer Schneehaube wieder auf und rennt zurück in die Wärme.  
@@ -602,6 +950,10 @@ Ein Schornsteinfeger mit Zylinder und Leiter klettert über die verschneiten Dä
 Eine Sektflasche wird geschüttelt, der Korken knallt und Schaum spritzt. Zwei Gläser werden gefüllt, stoßen an, und groß erscheint „PROST“.  
 *A bottle of sparkling wine is shaken, the cork pops and foam sprays. Two glasses are filled and clink, and “PROST” (cheers) appears in large letters.*
 
+**[`silvesterlauf`](silvesterlauf_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/silvesterlauf_64x16_vorschau.gif)  
+Läufer mit Bommelmützen und Stirnlampen laufen in der Silvesternacht durch den Schnee. Sie kommen durch den beleuchteten Zielbogen und jubeln.  
+*Runners in bobble hats and head torches run through the snow on New Year's Eve. They pass under the lit finishing arch and cheer.*
+
 **[`silvesterparty`](silvesterparty_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/silvesterparty_64x16_vorschau.gif)  
 Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Partyhüten. Eine Discokugel glitzert, sie tanzen, heben die Gläser und stoßen an.  
 *From outside you see three warmly lit windows with people in party hats celebrating behind them. A disco ball glitters as they dance, raise their glasses and clink.*
@@ -609,6 +961,14 @@ Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Pa
 **[`spaziergang`](spaziergang_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/spaziergang_64x16_vorschau.gif)  
 Eine Familie stapft am späten Nachmittag durch die verschneiten Hügel, die Wintersonne sinkt. Der Hund tollt voraus, wälzt sich im Schnee und jagt einem Schneeball nach.  
 *A family trudges through the snowy hills late in the afternoon as the winter sun sets. The dog bounds ahead, rolls in the snow and chases a snowball.*
+
+**[`sternsinger`](sternsinger_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/sternsinger_64x16_vorschau.gif)  
+Drei Kinder mit goldenen Kronen und einem drehenden Stern ziehen die verschneite Dorfstraße entlang. Vor einer Tür singen sie, die Tür geht auf, und eine Münze fällt in die Dose.  
+*Three children with golden crowns and a spinning star walk along the snowy village street. They sing at a door, it opens and a coin drops into their tin.*
+
+**[`thermalbad`](thermalbad_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/thermalbad_64x16_vorschau.gif)  
+Zwischen den Jahren dampft ein türkis leuchtendes Außenbecken im verschneiten Garten. Badende mit Schneemützen genießen die Wärme, und eine Flocke landet auf einer Nase.  
+*Between Christmas and New Year a glowing turquoise outdoor pool steams in the snowy garden. Bathers in snow-capped hats enjoy the warmth and a snowflake lands on a nose.*
 
 **[`tischfeuerwerk`](tischfeuerwerk_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/tischfeuerwerk_64x16_vorschau.gif)  
 Auf dem gedeckten Silvestertisch wird die Tischbombe gezündet. Puff – Konfetti und Luftschlangen fliegen, und Hufeisen, Kleeblatt und Glücksschwein purzeln auf den Tisch.  
