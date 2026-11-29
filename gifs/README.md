@@ -50,6 +50,10 @@ Ein goldgelber Christstollen gleitet dampfend aus dem Ofen. Er wird zweimal mit 
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
 *At the snowy Christmas market an organ grinder in a top hat turns the crank of his red barrel organ, the punched tape runs and colourful notes rise. A child throws a coin into the hat and dances, and he lifts his hat in thanks.*
 
+**[`flammkuchen`](flammkuchen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/flammkuchen_64x16_vorschau.gif)  
+Am Marktstand belegt der Bäcker einen dünnen Fladen mit Schmand, Speck und Zwiebeln und schießt ihn in den lodernden Holzofen. Blasen werfen sich, die Ränder werden knusprig, er holt ihn dampfend heraus, schneidet ihn, und die Kunden greifen zu.  
+*At the market stall the baker tops a thin base with crème fraîche, bacon and onions and slides it into the blazing wood oven. Bubbles rise, the edges turn crisp, he pulls it out steaming, cuts it up and the customers help themselves.*
+
 **[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
 Im großen Kupferkessel rührt der Händler die Mandeln, der Zucker wird erst weiß, dann glänzend rotes Karamell. Ein Kind folgt der Duftwolke, bekommt eine spitze Tüte gereicht und hüpft glücklich davon.  
 *In a big copper kettle the stallholder stirs the almonds as the sugar turns first white, then glossy red caramel. A child follows the cloud of scent, is handed a paper cone and hops away happily.*

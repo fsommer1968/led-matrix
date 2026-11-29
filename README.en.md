@@ -428,6 +428,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas between the ice floes | 50.8 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile in the far north | 72.2 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies romp in the snow | 75.3 |
+| [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
