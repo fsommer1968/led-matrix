@@ -180,6 +180,7 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "schneemann_frost",
                "puzzle",
                "trachtenkapelle",
+               "uhrmacher",
                # HEIMAT
                # Silvester (ab 27.12.) und der Gruß um 23:59
                "feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel", "neujahr_2027"]

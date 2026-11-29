@@ -652,6 +652,10 @@ Auf dem Balkon des Kirchturms über dem Weihnachtsmarkt spielen ein Trompeter un
 Ein Schwarzwälder Uhrenträger mit Filzhut und Wanderstock stapft im Mondschein über die verschneite Bergkuppe. Auf dem Rücken trägt er eine hohe Kraxe mit drei Kuckucksuhren.  
 *A Black Forest clock peddler with a felt hat and walking stick trudges over the snowy hilltop in the moonlight. On his back he carries a tall frame with three cuckoo clocks.*
 
+**[`uhrmacher`](uhrmacher_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/uhrmacher_64x16_vorschau.gif)  
+Ein Uhrmacher mit der Lupe im Auge setzt mit der Pinzette goldene Zahnräder in ein Uhrwerk, bis sie ineinandergreifen und sich drehen. Dann hängt er das Pendel ein, gibt ihm einen Stups, das Glöckchen schlägt, und er lächelt.  
+*A clockmaker with a loupe in his eye uses tweezers to set golden gears into a movement until they mesh and turn. Then he hangs the pendulum, gives it a nudge, the little bell strikes, and he smiles.*
+
 **[`wal`](wal_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/wal_64x16_vorschau.gif)  
 Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fontäne. Er zeigt seine Schwanzflosse und taucht wieder ab, während Möwen kreisen.  
 *A whale surfaces between two icebergs in the polar sea and blows a tall spout. It shows its tail fin and dives again while gulls circle.*
