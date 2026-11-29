@@ -440,6 +440,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | new horseshoes for the reindeer | 72.0 |
 | [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | the snowball cannon | 74.8 |
 | [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | the snowman gets a snow-woman | 74.1 |
+| [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | snowflake under the magnifying glass | 74.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

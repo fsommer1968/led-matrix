@@ -504,6 +504,10 @@ Ein Lebkuchenhaus mit Zuckerguss, bunten Bonbons und Lichterkette am Dach. Ein L
 Ein dunkles Haus wird Licht für Licht geschmückt: Dachkante, Fenster, Tür, Tanne und Leucht-Rentier. Dann blinkt und läuft alles in bunten Mustern.  
 *A dark house is decorated light by light: roof edge, windows, door, fir tree and a light-up reindeer. Then everything flashes and chases in colourful patterns.*
 
+**[`lupe_schneeflocke`](lupe_schneeflocke_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/lupe_schneeflocke_64x16_vorschau.gif)  
+Ein Kind mit roter Mütze fängt eine Schneeflocke auf dem Fäustling und hält eine große Lupe darüber. Im goldenen Kreis wächst die Flocke zu einem funkelnden sechsstrahligen Eiskristall, dann schmilzt sie zu einem Tropfen, und die nächste Flocke schwebt heran.  
+*A child in a red hat catches a snowflake on a mitten and holds a big magnifying glass over it. In the golden circle the flake grows into a sparkling six-pointed ice crystal, then melts into a drop, and the next flake drifts down.*
+
 **[`maronen`](maronen_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/maronen_64x16_vorschau.gif)  
 Abends auf dem verschneiten Platz röstet ein Verkäufer Maronen auf seinem Ofen, einzelne springen auf. Ein Kind bekommt eine Tüte und wärmt sich die Hände daran.  
 *One evening on the snowy square a vendor roasts chestnuts on his stove, and some pop open. A child gets a paper bag full and warms its hands on it.*

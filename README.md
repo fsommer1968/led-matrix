@@ -441,6 +441,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | Neue Hufeisen fürs Rentier | 72.0 |
 | [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | Die Schneeballkanone | 74.8 |
 | [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | Schneemann bekommt eine Schneefrau | 74.1 |
+| [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | Schneeflocke unter der Lupe | 74.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
