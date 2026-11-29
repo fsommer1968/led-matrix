@@ -166,6 +166,10 @@ Am Abend putzt ein Kind seine Stiefel blank und stellt sie vor die Haustür. In 
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
 *Two hands cross golden straws and tie them with red thread into a straw star. The finished star sparkles and hangs itself in the window.*
 
+**[`teig_naschen`](teig_naschen_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/teig_naschen_64x16_vorschau.gif)  
+Während Mama Plätzchen in den Ofen schiebt, steckt das Kind heimlich den Finger in den Teig und schleckt ihn genüsslich ab. Dreht sich Mama um, schaut das Kind zur Decke und pfeift unschuldig, mit Teig am Mundwinkel, und Mama schmunzelt.  
+*While Mum slides biscuits into the oven, the child secretly dips a finger in the dough and licks it with relish. When Mum turns round, the child gazes at the ceiling and whistles innocently with dough at the corner of the mouth, and Mum smiles.*
+
 **[`vanillekipferl`](vanillekipferl_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/vanillekipferl_64x16_vorschau.gif)  
 Oma bringt ein Blech goldgelber Kipferl, und das Kind wälzt sie in der Schüssel mit Vanillezucker, bis sie weiß sind. Eine Zuckerwolke landet auf der Nase, das Kind niest, und der Zucker stiebt erst recht.  
 *Grandma brings a tray of golden crescent biscuits and the child rolls them in a bowl of vanilla sugar until they are white. A puff of sugar lands on the child's nose, the child sneezes and the sugar flies even more.*
