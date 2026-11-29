@@ -370,6 +370,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | capercaillie display at dawn | 72.4 |
 | [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | climb to the Feldberg tower | 71.9 |
 | [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | roof avalanche hits a passer-by | 63.1 |
+| [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | black ice in the village | 65.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

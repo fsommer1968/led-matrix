@@ -284,6 +284,10 @@ Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Fut
 In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen aus dem Ofen. Er bläst ihn zu einer Kugel auf, die abkühlt, sich färbt und an den Christbaum gehängt wird.  
 *In a Black Forest glassworks the glassblower draws a glowing gob from the furnace. He blows it into a bauble that cools, takes on colour and is hung on the Christmas tree.*
 
+**[`glatteis`](glatteis_64x16.gif)** · 65.3 KB · [Vorschau / preview](../vorschau/glatteis_64x16_vorschau.gif)  
+Ein Passant mit roter Mütze gerät im Dorf auf blankes Eis, rudert mit den Armen und landet auf dem Rücken, die Mütze fliegt davon. Erst danach kommt der Streumann mit dem Eimer und streut Splitt, auch über den Gestürzten.  
+*A passer-by in a red hat steps onto black ice in the village, windmills his arms and lands on his back while his hat flies off. Only then does the gritter arrive with his bucket and scatter grit, over the fallen man too.*
+
 **[`glocken`](glocken_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
 Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen läuft „KLING GLÖCKCHEN“ in wechselnden Farben durch.  
 *Two golden bells with a bow swing on a fir branch, sending out a colourful note with each ring. In between, “KLING GLÖCKCHEN” (a German carol) scrolls past in changing colours.*
