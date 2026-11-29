@@ -57,7 +57,7 @@ ALLGEMEIN += WINTER_NEU
 FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen", "plattenspieler", "kerzenziehen", "kinderkarussell", "gebrannte_mandeln", "kasperle", "zimtsterne", "lebkuchenhaus_bauen", "lebkuchenherz", "vanillekipferl", "spielzeugband", "sternkarte", "wichtelpost", "weihnachtsmann_anziehen", "flammkuchen", "schmied", "bratwurststand", "springerle", "zauberer", "linzer_augen", "teig_naschen", "geschenkerutsche", "schlitten_waschanlage", "rentier_schmiede", "geschenke_verstecken", "christbaumkugel_spiegel"]
 ALLGEMEIN += FEST_NEU
 WEIHNACHTEN += FEST_NEU
-WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor"]                                           # nur am 25./26.12.
+WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor", "glocke_bescherung"]                                           # nur am 25./26.12.
 WEIHNACHTEN += WEIHNACHT_NEU
 
 
@@ -82,7 +82,7 @@ GESCHICHTEN = [
                          "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen", "plattenspieler", "kaminholz", "geschenke_verstecken", "christbaumkugel_spiegel"]),
     ("Hoher Norden", ["hundeschlitten", "eisbaer", "pinguine", "polarlicht", "eisangeln", "robbe", "wal", "eisbrecher", "polarfuchs", "rentierherde", "walross", "elch", "orca", "schneemobil", "huskywelpen"]),
     ("Heilige Nacht", ["hirten", "krippe", "krippenspiel", "christmette", "orgel", "stille_nacht", "engelchor"]),
-    ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen"]),
+    ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "glocke_bescherung"]),
     ("Weihnachtsgrüße", ["weihnacht_bunt", "hohoho", "schneemann"]),
     ("Zwischen den Jahren", ["spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "wachsgiessen", "brettspiel", "nachtrodeln", "sauna", "geschenk_testen", "christbaum_nadelt", "fondue", "puzzle", "thermalbad"]),
     ("Silvesternacht", ["gluecksschwein", "schornsteinfeger", "gluecksbringer", "tischfeuerwerk",

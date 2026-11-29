@@ -248,6 +248,10 @@ Heilige Nacht auf der Schafweide: Eine Wolke mit drei singenden Engeln sinkt her
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  
 *The festive table with a red cloth and candles, a golden-brown goose in the middle. It is carved slice by slice and served with dumplings and red cabbage.*
 
+**[`glocke_bescherung`](glocke_bescherung_64x16.gif)** · 67.0 KB · [Vorschau / preview](../vorschau/glocke_bescherung_64x16_vorschau.gif)  
+Zwei Kinder im Schlafanzug warten zappelnd vor der geschlossenen Wohnzimmertür und lauschen am Schlüsselloch. Da bimmelt das goldene Glöckchen, die Flügeltür schwingt auf, warmes Licht und der leuchtende Christbaum mit Geschenken erscheinen, und die Kinder stürmen jubelnd hinein.  
+*Two children in pyjamas wait fidgeting at the closed living-room door and listen at the keyhole. Then the golden bell rings, the double door swings open, warm light and the glowing Christmas tree with presents appear, and the children rush in cheering.*
+
 **[`hirten`](hirten_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/hirten_64x16_vorschau.gif)  
 Hirten sitzen mit ihren Schafen am Lagerfeuer, da wird es hell und ein Engel erscheint. Der Stern geht auf, und die Hirten ziehen mit den Schafen hinterher.  
 *Shepherds sit by the campfire with their sheep when it grows bright and an angel appears. The star rises and the shepherds follow it with their flock.*
