@@ -644,6 +644,10 @@ Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hin
 Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit über den Aufsprunghang. Er landet im Telemark, und die Zuschauer jubeln mit ihm.  
 *At night a ski jumper sets off from the Black Forest ski jump and flies far down the landing slope. He lands in telemark style and the spectators cheer with him.*
 
+**[`spatzenbad`](spatzenbad_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/spatzenbad_64x16_vorschau.gif)  
+Vier runde Spatzen hüpfen auf eine sonnige Pulverschneefläche, wühlen sich hinein und schlagen mit den Flügeln, dass der Schnee stiebt. Sie plustern sich kugelrund auf, einer purzelt, und zum Schluss fliegen alle auf einen verschneiten Zweig.  
+*Four round sparrows hop onto a sunny patch of powder snow, burrow in and beat their wings so the snow flies. They puff themselves up into balls, one tumbles over, and finally they all fly up to a snowy twig.*
+
 **[`specht`](specht_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/specht_64x16_vorschau.gif)  
 Ein Buntspecht mit rotem Nacken landet an einem verschneiten Stamm und hämmert in schnellen Salven, Schnee und Rindenstücke fliegen. Aus dem wachsenden Loch zieht er eine Larve, verschluckt sie und hüpft den Stamm hinauf.  
 *A great spotted woodpecker with a red nape lands on a snowy trunk and hammers in rapid bursts, sending snow and bits of bark flying. From the growing hole it pulls out a grub, swallows it and hops on up the trunk.*
