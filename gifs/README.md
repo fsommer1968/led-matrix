@@ -102,6 +102,10 @@ Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen 
 Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen um das Tännchen, bunte Noten steigen auf, und die Musik wird langsamer, bis sie stehen bleibt.  
 *A red music box with a turntable is wound up. Four small figures circle the little fir tree, colourful notes rise, and the music slows down until it stops.*
 
+**[`stiefel_putzen`](stiefel_putzen_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/stiefel_putzen_64x16_vorschau.gif)  
+Am Abend putzt ein Kind seine Stiefel blank und stellt sie vor die Haustür. In der Nacht füllt sie der Nikolaus, nur als Schatten mit goldenem Stab zu sehen, mit Mandarinen, Nüssen und Schokolade, und am Morgen springt das Kind jubelnd im Schlafanzug heraus.  
+*In the evening a child polishes their boots until they shine and sets them outside the front door. At night St Nicholas, seen only as a shadow with a golden staff, fills them with tangerines, nuts and chocolate, and in the morning the child leaps out in pyjamas, cheering.*
+
 **[`strohsterne`](strohsterne_64x16.gif)** · 51.7 KB · [Vorschau / preview](../vorschau/strohsterne_64x16_vorschau.gif)  
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
 *Two hands cross golden straws and tie them with red thread into a straw star. The finished star sparkles and hangs itself in the window.*
