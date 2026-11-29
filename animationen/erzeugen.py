@@ -209,6 +209,7 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "geschenke_verstecken",
                "christbaumkugel_spiegel",
                "glocke_bescherung",
+               "katze_im_karton",
                # HEIMAT
                # Silvester (ab 27.12.) und der Gruß um 23:59
                "feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel", "neujahr_2027"]

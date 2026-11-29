@@ -86,6 +86,10 @@ Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuf
 Auf einer kleinen Puppenbühne mit rotem Vorhang jagt eine Handpuppe mit Zipfelmütze ein grünes Drächlein hin und her, das ihr Rauchwölkchen entgegenpustet. Zum Schluss versöhnen sich beide und verbeugen sich, und die Kinder davor hüpfen jubelnd hoch.  
 *On a little puppet stage with a red curtain, a hand puppet in a pointed cap chases a green baby dragon back and forth as it puffs little smoke clouds at her. In the end the two make friends and bow, and the children in front jump up cheering.*
 
+**[`katze_im_karton`](katze_im_karton_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/katze_im_karton_64x16_vorschau.gif)  
+Ein Kind reißt ein großes Paket auf und stellt stolz einen neuen Kratzbaum für die Katze auf. Die Katze schnuppert kurz daran, springt dann aber lieber in den leeren Karton, und nur Ohren und Augen schauen heraus, während das Kind lachend mit den Schultern zuckt.  
+*A child tears open a big parcel and proudly sets up a new scratching post for the cat. The cat sniffs it briefly but then jumps into the empty box instead, with only its ears and eyes peeping out, while the child shrugs and laughs.*
+
 **[`keksdieb`](keksdieb_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/keksdieb_64x16_vorschau.gif)  
 Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und stibitzt ein Plätzchen vom Blech. Da geht die Tür auf – der Hund erstarrt und tut ganz unschuldig.  
 *At night in the Christmas kitchen the dog sneaks out of its basket and pinches a cookie from the tray. Then the door opens – the dog freezes and looks completely innocent.*
