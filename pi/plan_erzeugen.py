@@ -54,7 +54,7 @@ SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachs
 SILVESTER += SILVESTER_NEU
 WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen"]
 ALLGEMEIN += WINTER_NEU
-FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen"]
+FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen", "plattenspieler"]
 ALLGEMEIN += FEST_NEU
 WEIHNACHTEN += FEST_NEU
 WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor"]                                           # nur am 25./26.12.
@@ -79,7 +79,7 @@ GESCHICHTEN = [
     ("Schwarzwald", ["holzfaeller", "muehle", "wasserfall", "glasblaeser", "kuckucksuhr", "schneesturm",
                      "schwarzwald", "schwarzwaldbahn", "uhrentraeger", "kuhstall", "schlepplift", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm"]),
     ("Weihnachtsstube", ["barbarazweig", "kerze", "schwibbogen", "pyramide", "nussknacker", "raeuchermann",
-                         "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen"]),
+                         "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen", "plattenspieler"]),
     ("Hoher Norden", ["hundeschlitten", "eisbaer", "pinguine", "polarlicht", "eisangeln", "robbe", "wal"]),
     ("Heilige Nacht", ["hirten", "krippe", "krippenspiel", "christmette", "orgel", "stille_nacht", "engelchor"]),
     ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen"]),

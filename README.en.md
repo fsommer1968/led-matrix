@@ -375,6 +375,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | the neighbours' lights duel | 75.1 |
 | [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | a peephole in the frost flowers | 74.7 |
 | [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | polishing boots for St Nicholas | 72.0 |
+| [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | record player and dancing cat | 72.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

@@ -82,6 +82,10 @@ Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt si
 Der Nikolaus mit Mitra und goldenem Stab stapft mit seinem Sack durch den Schnee. Er wirft Äpfel, Nüsse und Mandarinen in drei Stiefel und winkt zum Abschied.  
 *St Nicholas with his mitre and golden crozier trudges through the snow with his sack. He tosses apples, nuts and tangerines into three boots and waves goodbye.*
 
+**[`plattenspieler`](plattenspieler_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/plattenspieler_64x16_vorschau.gif)  
+In der Weihnachtsstube senkt sich der Tonarm auf die Schallplatte, bunte Noten steigen auf. Die Katze wippt erst im Takt, steht dann auf zwei Beinen, tanzt und dreht sich, bis die Platte ausläuft.  
+*In the Christmas parlour the tone arm lowers onto the record and colourful notes rise up. The cat first bobs to the beat, then stands on two legs, dances and spins until the record runs out.*
+
 **[`postbote`](postbote_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/postbote_64x16_vorschau.gif)  
 Der Postbote zieht seinen Paketwagen mit schwankendem Paketturm heran. Er stopft Brief um Brief in den Briefkasten, bis die Umschläge herausquellen, und bringt die Pakete zur Haustür.  
 *The postman pulls up his parcel cart with a wobbling tower of packages. He stuffs letter after letter into the mailbox until it overflows, then takes the parcels to the front door.*
