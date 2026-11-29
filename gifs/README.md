@@ -894,6 +894,10 @@ Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glo
 Drei Partygäste mit Hütchen, einer zieht an der Konfettikanone: Peng, eine bunte Wolke spritzt hoch, Luftschlangen ringeln sich durchs Bild. Das Konfetti rieselt herab und bleibt auf Köpfen und Schultern liegen, alle lachen, und einer niest es wieder davon.  
 *Three party guests in party hats; one pulls the confetti cannon: bang, a colourful cloud shoots up and streamers curl across the picture. The confetti drifts down and settles on heads and shoulders, everyone laughs, and one of them sneezes it away again.*
 
+**[`mitternachtsglocke`](mitternachtsglocke_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/mitternachtsglocke_64x16_vorschau.gif)  
+Am verschneiten Kirchturm springt der große Zeiger in vier Sprüngen auf zwölf, dann schwingt im Schallfenster die Glocke, und Schallringe ziehen über die Mauer. Auf dem Platz umarmen sich die Paare, stoßen mit Sekt an, und links und rechts platzen bunte Raketen.  
+*On the snowy church tower the big hand jumps to twelve in four steps, then the bell swings in the belfry and rings of sound spread over the wall. On the square couples hug and clink glasses of sparkling wine, and colourful rockets burst left and right.*
+
 **[`nachtrodeln`](nachtrodeln_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/nachtrodeln_64x16_vorschau.gif)  
 Auf der beleuchteten Rodelbahn flackern Fackeln, drei Rodler mit Stirnlampen sausen nacheinander herab. Unten bremsen sie vor der Hütte, jubeln und kehren ins warme Licht ein.  
 *Torches flicker along the floodlit toboggan run as three sledgers with head torches race down one after another. At the bottom they brake by the hut, cheer and head into the warm light.*
