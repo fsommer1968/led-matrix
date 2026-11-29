@@ -138,6 +138,10 @@ Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schauk
 Zwei Wichtel werfen Geschenke auf den Schlitten des Weihnachtsmanns, der Stapel wird ein wackliger Turm. Beim letzten Päckchen schwankt er bedrohlich, bevor die Plane darüber fliegt.  
 *Two elves toss presents onto Santa's sleigh until the stack becomes a wobbly tower. With the last parcel it sways dangerously before the tarpaulin is thrown over it.*
 
+**[`schlitten_waschanlage`](schlitten_waschanlage_64x16.gif)** · 73.0 KB · [Vorschau / preview](../vorschau/schlitten_waschanlage_64x16_vorschau.gif)  
+Ein matter, fleckiger Schlitten rollt in die Waschhalle im Wichteldorf, Schaum quillt, blaue und grüne Bürsten schrubben, Wasser spült und das Gebläse trocknet. Leuchtend rot und funkelnd rollt er wieder heraus, und ein Wichtel hält den Daumen hoch.  
+*A dull, stained sleigh rolls into the wash hall in the elf village; foam bubbles up, blue and green brushes scrub, water rinses and the dryer blows. It rolls out bright red and sparkling, and an elf gives a thumbs-up.*
+
 **[`schmied`](schmied_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
 Am Marktstand pumpt der Schmied mit dem Blasebalg, bis das Eisen in der Esse gelb glüht, und hämmert es auf dem Amboss zum Hufeisen, dass die Funken fliegen. Im Wassereimer zischt eine Dampfwolke auf, und ein staunendes Kind bekommt das fertige Hufeisen geschenkt.  
 *At the market stall the smith works the bellows until the iron in the forge glows yellow, then hammers it into a horseshoe on the anvil as sparks fly. A cloud of steam hisses up from the water bucket, and an amazed child is given the finished horseshoe.*
