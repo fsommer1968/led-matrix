@@ -602,6 +602,8 @@ Measured on one matrix (firmware unknown):
 | `animationen/` | animations as Python modules; `erzeugen.py` writes the GIFs, `groesse.py` measures |
 | `gifs/` | finished GIFs (64×16) for uploading |
 | `vorschau/` | 8× enlarged preview GIFs |
+| `werkzeug/` | helpers for new animations: `eintragen.py` (list, story, plan), `pruefbogen.py`, `einspielen.sh` (to the Pi; private values in `lokal/matrix.env`, not versioned) |
+| `ideen/` | idea list (`IDEEN.md`), brief for a new animation (`AUFTRAG.md`), workflow (`UEBERGABE.md`) – in German |
 
 ## Tests
 

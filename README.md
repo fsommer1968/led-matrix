@@ -605,6 +605,8 @@ Gemessen an einer Matrix (Firmware unbekannt):
 | `animationen/` | Animationen als Python-Module; `erzeugen.py` schreibt die GIFs, `groesse.py` misst |
 | `gifs/` | fertige GIFs (64×16) zum Hochladen |
 | `vorschau/` | 8-fach vergrößerte Vorschau-GIFs |
+| `werkzeug/` | Helfer für neue Animationen: `eintragen.py` (Liste, Geschichte, Plan), `pruefbogen.py`, `einspielen.sh` (auf den Pi; private Werte in `lokal/matrix.env`, nicht versioniert) |
+| `ideen/` | Ideenliste (`IDEEN.md`), Vorgaben für eine neue Animation (`AUFTRAG.md`), Arbeitsweise (`UEBERGABE.md`) |
 
 ## Tests
 
