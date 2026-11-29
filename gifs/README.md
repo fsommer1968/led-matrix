@@ -62,6 +62,10 @@ Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge ruts
 Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuferin schöpft Glühwein in Tassen, zwei Besucher nehmen sie und stoßen an.  
 *An evening at the Christmas market: the pot is steaming at the mulled-wine stall. The vendor ladles wine into mugs, and two visitors take them and clink.*
 
+**[`kasperle`](kasperle_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/kasperle_64x16_vorschau.gif)  
+Auf einer kleinen Puppenbühne mit rotem Vorhang jagt eine Handpuppe mit Zipfelmütze ein grünes Drächlein hin und her, das ihr Rauchwölkchen entgegenpustet. Zum Schluss versöhnen sich beide und verbeugen sich, und die Kinder davor hüpfen jubelnd hoch.  
+*On a little puppet stage with a red curtain, a hand puppet in a pointed cap chases a green baby dragon back and forth as it puffs little smoke clouds at her. In the end the two make friends and bow, and the children in front jump up cheering.*
+
 **[`keksdieb`](keksdieb_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/keksdieb_64x16_vorschau.gif)  
 Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und stibitzt ein Plätzchen vom Blech. Da geht die Tür auf – der Hund erstarrt und tut ganz unschuldig.  
 *At night in the Christmas kitchen the dog sneaks out of its basket and pinches a cookie from the tray. Then the door opens – the dog freezes and looks completely innocent.*

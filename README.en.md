@@ -380,6 +380,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | Grandpa puts more wood on the fire | 73.5 |
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 74.6 |
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | candied almonds | 74.4 |
+| [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre at the market | 70.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
