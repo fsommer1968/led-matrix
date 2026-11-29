@@ -512,6 +512,10 @@ Vor dem Blockhaus des Weihnachtsmanns turnen drei Rentiere mit bunten Schals im 
 Im Stall beim Weihnachtsmann füttern zwei Wichtel die Rentiere mit Möhren und Heu. Das Heu kitzelt ein Rentier in der Nase, bis es kräftig niest.  
 *In Santa's stable two elves feed the reindeer carrots and hay. The hay tickles one reindeer's nose until it sneezes loudly.*
 
+**[`rentierherde`](rentierherde_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/rentierherde_64x16_vorschau.gif)  
+Unter einem ruhigen Nordlicht zieht eine Rentierherde mit Kalb im Gänsemarsch über die verschneite Tundra. Dahinter folgt der Hirte in bunter Tracht auf Skiern, und ein Hund läuft nebenher.  
+*Beneath gentle northern lights a herd of reindeer with a calf moves in single file across the snowy tundra. Behind them comes the herder in colourful dress on skis, with a dog running alongside.*
+
 **[`robbe`](robbe_64x16.gif)** · 61.1 KB · [Vorschau / preview](../vorschau/robbe_64x16_vorschau.gif)  
 Ein Robbenbaby und seine Mutter schlafen auf dem Packeis, die Mutter geht fischen. Das Kleine rollt sich, taucht ins Eisloch und jagt einen Fisch, dann kommt die Mutter zurück und beide legen sich wieder schlafen.  
 *A seal pup and its mother sleep on the pack ice until the mother goes fishing. The pup rolls around, dives into the ice hole and chases a fish, then the mother returns and both settle down to sleep again.*
