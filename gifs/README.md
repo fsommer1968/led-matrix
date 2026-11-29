@@ -476,6 +476,10 @@ Der Nachtwächter mit Laterne und Hellebarde geht nachts durch die verschneite D
 Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreimal hüpft eine Nuss in seinen Mund, der Kiefer schnappt zu und die Schale springt weg.  
 *A nutcracker from the Ore Mountains stands next to a pile of walnuts. Three times a nut hops into his mouth, his jaw snaps shut and the shell flies off.*
 
+**[`orca`](orca_64x16.gif)** · 50.8 KB · [Vorschau / preview](../vorschau/orca_64x16_vorschau.gif)  
+In der Dämmerung ziehen zwei Rückenflossen ihre Kreise zwischen den Eisschollen, dann springen zwei Orcas nacheinander in hohem Bogen aus dem Wasser. Ein kleiner Pinguin auf seiner Scholle schaut verdutzt hin und her und wankt, als die Welle ihn schaukelt.  
+*At dusk two dorsal fins circle between the ice floes, then two orcas leap one after the other in high arcs out of the water. A little penguin on its floe looks back and forth in surprise and wobbles as the wave rocks it.*
+
 **[`pferdeschlitten`](pferdeschlitten_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/pferdeschlitten_64x16_vorschau.gif)  
 Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite Dorf, sein Atem dampft. Am Weg stehen Kinder und winken, die Häuser ziehen vorbei.  
 *A white horse with little bells trots through the snowy village pulling a red sleigh, its breath steaming. Children by the road wave as the houses pass by.*
