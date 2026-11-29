@@ -433,6 +433,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | Der Hufschmied | 75.2 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | Bratwurst für den Dackel | 75.9 |
 | [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle aus dem Model | 39.4 |
+| [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | Der Zauberer und das Kaninchen | 73.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

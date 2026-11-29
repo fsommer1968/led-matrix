@@ -432,6 +432,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | the farrier | 75.2 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | a sausage for the dachshund | 75.9 |
 | [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle from the mould | 39.4 |
+| [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | the magician and the rabbit | 73.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
