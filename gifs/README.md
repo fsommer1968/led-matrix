@@ -146,6 +146,10 @@ Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen u
 Auf dem Fließband der Weihnachtswerkstatt kommen bunte Holzklötze unter die Maschine, Funken sprühen, und heraus kommen nacheinander ein rotes Auto, ein Teddy und eine kleine Lok. Ein Wichtel testet alles: Das Auto flitzt, der Teddy brummt Herzchen, die Lok tutet.  
 *On the conveyor belt of the Christmas workshop colourful wooden blocks go under the machine, sparks fly and out come a red car, a teddy bear and a little locomotive in turn. An elf tests everything: the car zooms, the teddy hums little hearts and the engine toots.*
 
+**[`springerle`](springerle_64x16.gif)** · 39.4 KB · [Vorschau / preview](../vorschau/springerle_64x16_vorschau.gif)  
+Der helle Teig wird ausgerollt, das dunkle Holzmodel drückt Stern, Herz und Reiter hinein, und ein Rädchen schneidet die Plätzchen aus. Über Nacht trocknen sie auf dem Blech, am Morgen gehen sie im Ofen auf und bekommen gelbe Füßchen.  
+*The pale dough is rolled out, the dark wooden mould presses in a star, a heart and a rider, and a little wheel cuts out the biscuits. They dry overnight on the tray, and in the morning they rise in the oven and grow their golden little feet.*
+
 **[`sternkarte`](sternkarte_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/sternkarte_64x16_vorschau.gif)  
 Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und tippt Stern um Stern an, eine goldene Punktlinie wächst zur Route, und unten gehen in den Häuschen die Fenster an. Dann fliegt ein kleiner Schlitten die Linie entlang.  
 *Wearing his glasses, Santa sits in front of a big sky chart and taps star after star; a golden dotted line grows into his route and the windows light up in the little houses below. Then a tiny sleigh flies along the line.*

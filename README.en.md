@@ -431,6 +431,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | the farrier | 75.2 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | a sausage for the dachshund | 75.9 |
+| [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle from the mould | 39.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
