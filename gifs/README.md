@@ -106,6 +106,10 @@ Zwei Nachbarn schmücken abwechselnd ihre Häuser und überbieten sich mit Licht
 Papa zieht die Lichterkette aus der Kiste, dreht sich beim Entwirren immer weiter hinein, bis er eingewickelt wie ein Christbaum dasteht, mit dem Stern auf dem Kopf. Dann rutscht der Stecker in die Dose, und Papa leuchtet bunt.  
 *Dad pulls the fairy lights out of the box and turns himself deeper into them while untangling, until he stands wrapped up like a Christmas tree with the star on his head. Then the plug slips into the socket and Dad lights up in colour.*
 
+**[`linzer_augen`](linzer_augen_64x16.gif)** · 69.6 KB · [Vorschau / preview](../vorschau/linzer_augen_64x16_vorschau.gif)  
+Ein Löffel tupft rote Marmelade auf vier goldgelbe Plätzchen, eine Hand setzt Deckel mit drei Löchern auf, und das Sieb stäubt Puderzucker darüber. Dann leuchten die roten Augen auf, und die Plätzchen zwinkern und grinsen wie kleine Gesichter.  
+*A spoon dabs red jam onto four golden biscuits, a hand sets lids with three holes on top and a sieve dusts them with icing sugar. Then the red eyes light up and the biscuits wink and grin like little faces.*
+
 **[`modellbahn`](modellbahn_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/modellbahn_64x16_vorschau.gif)  
 Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt sich und die Lok verschwindet im kleinen Tunnel. Die Katze tippt den letzten Wagen an und schaut dem Zug nach.  
 *A toy train runs in an oval around the Christmas tree; the barrier lowers and the engine disappears into a little tunnel. The cat taps the last wagon and watches the train go.*
