@@ -686,6 +686,10 @@ In der Silvesternacht greifen vier Leute am Tisch nacheinander nach den gezucker
 Spieleabend zwischen den Jahren: Vater, Mutter und Tochter würfeln am Tisch. Die Tochter wirft den Kegel des Vaters vom Brett und jubelt, der Vater läuft rot an und dampft – und rächt sich in der nächsten Runde.  
 *Board-game night between Christmas and New Year: dad, mum and daughter roll the dice at the table. The daughter knocks dad's piece off the board and cheers, dad turns red and fumes – and gets his revenge next round.*
 
+**[`christbaum_nadelt`](christbaum_nadelt_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/christbaum_nadelt_64x16_vorschau.gif)  
+Zwischen den Jahren lässt der Christbaum in Schüben Nadeln rieseln, und die rote Katze springt mitten in das Häufchen. Dann kommt Papa mit dem Staubsauger, die Katze flüchtet, und kaum ist alles weg, rieseln schon wieder die nächsten Nadeln.  
+*Between Christmas and New Year the tree sheds its needles in bursts, and the ginger cat leaps right into the little heap. Then Dad comes with the vacuum cleaner, the cat flees, and as soon as everything is gone the next needles are already trickling down.*
+
 **[`countdown`](countdown_64x16.gif)** · 44.0 KB · [Vorschau / preview](../vorschau/countdown_64x16_vorschau.gif)  
 Große Ziffern zählen von 10 bis 0 herunter, die Farbe wandert von Blau nach Rot. Die Null zerplatzt in ein Feuerwerk, dann erscheinen „PROSIT“ und „NEUJAHR“.  
 *Big digits count down from 10 to 0 while the colour shifts from blue to red. The zero bursts into fireworks, followed by “PROSIT” and “NEUJAHR” (Happy New Year).*
