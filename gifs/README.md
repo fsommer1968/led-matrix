@@ -472,6 +472,10 @@ Ein großes Rentier galoppiert herein und bleibt stehen, seine Nase beginnt rot 
 Das große Rentier zeigt dem jungen, wie man fliegt: Anlauf, Absprung, ein eleganter Bogen vor dem Mond. Das Junge purzelt erst in den Schnee, flattert dann zappelnd hoch und schafft es am Ende.  
 *The big reindeer shows the young one how to fly: run-up, take-off and an elegant arc past the moon. The youngster first tumbles into the snow, then flaps its way up and finally makes it.*
 
+**[`rentier_training`](rentier_training_64x16.gif)** · 71.8 KB · [Vorschau / preview](../vorschau/rentier_training_64x16_vorschau.gif)  
+Vor dem Blockhaus des Weihnachtsmanns turnen drei Rentiere mit bunten Schals im Takt der Trillerpfeife: Hampelmann, Kniebeugen, Strecken. Das gelbe verheddert sich mit den Hufen und kippt in den Schnee, und alle lachen mit.  
+*In front of Santa's log cabin three reindeer in colourful scarves exercise to the beat of a whistle: jumping jacks, squats, stretches. The yellow one gets its hooves tangled and topples into the snow, and everyone laughs along.*
+
 **[`rentierfutter`](rentierfutter_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/rentierfutter_64x16_vorschau.gif)  
 Im Stall beim Weihnachtsmann füttern zwei Wichtel die Rentiere mit Möhren und Heu. Das Heu kitzelt ein Rentier in der Nase, bis es kräftig niest.  
 *In Santa's stable two elves feed the reindeer carrots and hay. The hay tickles one reindeer's nose until it sneezes loudly.*
