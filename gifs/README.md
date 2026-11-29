@@ -734,6 +734,10 @@ Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zu
 Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glocke schlägt zwölfmal, und hinter den Dächern steigen Raketen auf.  
 *In the snowy village the church clock's hand moves to midnight. The bell strikes twelve, and rockets rise behind the rooftops.*
 
+**[`konfetti`](konfetti_64x16.gif)** · 71.0 KB · [Vorschau / preview](../vorschau/konfetti_64x16_vorschau.gif)  
+Drei Partygäste mit Hütchen, einer zieht an der Konfettikanone: Peng, eine bunte Wolke spritzt hoch, Luftschlangen ringeln sich durchs Bild. Das Konfetti rieselt herab und bleibt auf Köpfen und Schultern liegen, alle lachen, und einer niest es wieder davon.  
+*Three party guests in party hats; one pulls the confetti cannon: bang, a colourful cloud shoots up and streamers curl across the picture. The confetti drifts down and settles on heads and shoulders, everyone laughs, and one of them sneezes it away again.*
+
 **[`nachtrodeln`](nachtrodeln_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/nachtrodeln_64x16_vorschau.gif)  
 Auf der beleuchteten Rodelbahn flackern Fackeln, drei Rodler mit Stirnlampen sausen nacheinander herab. Unten bremsen sie vor der Hütte, jubeln und kehren ins warme Licht ein.  
 *Torches flicker along the floodlit toboggan run as three sledgers with head torches race down one after another. At the bottom they brake by the hut, cheer and head into the warm light.*
