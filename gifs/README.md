@@ -616,6 +616,10 @@ Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wi
 Ein Kind schiebt einen Plastikpinguin als Stütze wackelnd über die Eisbahn, rutscht fast aus und fängt sich wieder, während Mama an der Bande mitbangt. Dann lässt es los, gleitet mit ausgebreiteten Armen allein eine Runde, und beide jubeln.  
 *A child wobbles across the ice rink pushing a plastic penguin as a support, nearly slips and catches themself while Mum watches anxiously at the barrier. Then the child lets go, glides a whole lap alone with arms spread wide, and both of them cheer.*
 
+**[`schneeballkanone`](schneeballkanone_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/schneeballkanone_64x16_vorschau.gif)  
+Zwei Kinder bauen aus Eimer und Brett eine Wippe, legen einen großen Schneeball darauf, und eines springt aufs andere Ende. Der Ball fliegt in hohem Bogen und trifft den Schneemann genau am Hut, der hochwirbelt und schief wieder landet, die Kinder jubeln.  
+*Two children build a seesaw from a bucket and a plank, put a big snowball on it and one jumps on the other end. The ball flies in a high arc and hits the snowman right on the hat, which whirls up and lands again askew while the children cheer.*
+
 **[`schneeballschlacht`](schneeballschlacht_64x16.gif)** · 67.4 KB · [Vorschau / preview](../vorschau/schneeballschlacht_64x16_vorschau.gif)  
 Zwei Kinder werfen sich hinter ihren Schneewällen Schneebälle zu: ausholen, werfen, ducken, jubeln. Am Ende lassen sich beide in den Schnee fallen und machen Schneeengel.  
 *Two children throw snowballs at each other from behind their snow walls: wind up, throw, duck, cheer. At the end both drop into the snow and make snow angels.*

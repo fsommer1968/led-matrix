@@ -439,6 +439,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | Die Geschenkerutsche | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | Schlitten in der Waschanlage | 73.0 |
 | [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | Neue Hufeisen fürs Rentier | 72.0 |
+| [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | Die Schneeballkanone | 74.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
