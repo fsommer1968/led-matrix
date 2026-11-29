@@ -714,6 +714,10 @@ Aus dem Schnee wächst ein fröhlicher Fliegenpilz und schlägt die Augen auf. E
 Ein rosa Glücksschwein mit Zylinder und Kleeblatt im Maul hüpft in großen Sätzen über die Matrix. Bei jeder Landung springen Goldtaler auf, Luftschlangen regnen, und am Ende tanzt es.  
 *A pink lucky pig in a top hat, with a clover in its mouth, bounds across the matrix. Gold coins jump up at every landing, streamers rain down, and at the end it dances.*
 
+**[`hund_versteckt`](hund_versteckt_64x16.gif)** · 58.4 KB · [Vorschau / preview](../vorschau/hund_versteckt_64x16_vorschau.gif)  
+Bei jeder Rakete leuchtet das Wohnzimmerfenster bunt auf, der gefleckte Hund zittert und kriecht unters Sofa, bis nur noch Augen und Schwanz herausschauen. Ein Kind im Schlafanzug legt sich mit einer Decke davor, der Hund kuschelt sich darunter, und beide schlafen ein.  
+*With every rocket the living-room window flashes with colour; the spotted dog trembles and crawls under the sofa until only its eyes and tail peep out. A child in pyjamas lies down in front of it with a blanket, the dog snuggles underneath and both fall asleep.*
+
 **[`jahreswechsel`](jahreswechsel_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/jahreswechsel_64x16_vorschau.gif)  
 Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zum neuen Jahr, Funken sprühen und die neue Zahl leuchtet im Konfetti.  
 *The year number sits in the windows of a counter. The last wheel rolls over to the new year, sparks fly and the new number shines amid confetti.*

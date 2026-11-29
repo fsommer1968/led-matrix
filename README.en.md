@@ -404,6 +404,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd in the far north | 71.7 |
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | crowding on the ice floe | 59.3 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers go from door to door | 73.8 |
+| [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | the dog is scared of the fireworks | 58.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
