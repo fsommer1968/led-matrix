@@ -834,6 +834,10 @@ Eine Familie stapft am späten Nachmittag durch die verschneiten Hügel, die Win
 Drei Kinder in bunten Gewändern mit goldenen Kronen und einem Stern an der Stange ziehen durchs verschneite Dorf und singen an einer Haustür. Die Tür geht auf, eine Münze fällt klingend in die Spendendose, und über der Tür erscheint der Kreidesegen.  
 *Three children in colourful robes with golden crowns and a star on a pole walk through the snowy village and sing at a front door. The door opens, a coin drops jingling into the collection box, and the chalk blessing appears above the door.*
 
+**[`thermalbad`](thermalbad_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/thermalbad_64x16_vorschau.gif)  
+Aus einem türkis leuchtenden Außenbecken im verschneiten Garten steigt Dampf, drei Köpfe mit Wollmützen schauen aus dem Wasser. Eine große Flocke landet auf einer Nase, er schielt und pustet sie weg, und die anderen lachen.  
+*Steam rises from a glowing turquoise outdoor pool in the snowy garden, and three heads in woolly hats peep out of the water. A big snowflake lands on one nose; he squints and blows it away, and the others laugh.*
+
 **[`tischfeuerwerk`](tischfeuerwerk_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/tischfeuerwerk_64x16_vorschau.gif)  
 Auf dem gedeckten Silvestertisch wird die Tischbombe gezündet. Puff – Konfetti und Luftschlangen fliegen, und Hufeisen, Kleeblatt und Glücksschwein purzeln auf den Tisch.  
 *A table bomb is lit on the laid New Year's Eve table. Pop – confetti and streamers fly, and a horseshoe, a clover and a lucky pig tumble onto the table.*
