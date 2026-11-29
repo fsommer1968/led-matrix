@@ -414,6 +414,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 73.8 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | Schirm für den Schneemann | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 68.4 |
+| [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 75.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

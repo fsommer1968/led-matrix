@@ -770,6 +770,10 @@ Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem 
 Am Neujahrsmorgen lassen vier Badegäste mit Mützen ihre Decken fallen und rennen jubelnd in den eisigen See. Bis zum Bauch im Wasser laufen sie blau an, schreien und rennen sofort wieder heraus, wo ein Zuschauer schon heißen Tee bereithält.  
 *On New Year's morning four bathers in hats drop their blankets and run cheering into the icy lake. Waist-deep in the water they turn blue, shriek and dash straight out again, where an onlooker is waiting with hot tea.*
 
+**[`puzzle`](puzzle_64x16.gif)** · 75.8 KB · [Vorschau / preview](../vorschau/puzzle_64x16_vorschau.gif)  
+Eine Familie puzzelt am Tisch ein Winterbild mit Tanne und rotem Haus, doch genau das Fensterteil fehlt, und alle suchen. Da steht die Katze aus der Schachtel auf, das Teil klebt an ihrem Bauch, und die Tochter legt es jubelnd ein.  
+*A family does a jigsaw of a winter scene with a fir tree and a red house at the table, but the window piece is missing and everyone searches. Then the cat gets up out of the box with the piece stuck to its belly, and the daughter fits it in with a cheer.*
+
 **[`raclette`](raclette_64x16.gif)** · 73.3 KB · [Vorschau / preview](../vorschau/raclette_64x16_vorschau.gif)  
 Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wird der Käse in vier bunten Pfännchen gelb und blubbert. Reihum wird ein Pfännchen herausgezogen und der Käse auf die Kartoffel geschoben.  
 *Raclette night: sausages and vegetables sizzle on the grill plate while cheese melts and bubbles in four colourful pans below. One by one a pan is pulled out and the cheese is scraped onto a potato.*
