@@ -130,6 +130,10 @@ In der Weihnachtsstube senkt sich der Tonarm auf die Schallplatte, bunte Noten s
 Der Postbote zieht seinen Paketwagen mit schwankendem Paketturm heran. Er stopft Brief um Brief in den Briefkasten, bis die Umschläge herausquellen, und bringt die Pakete zur Haustür.  
 *The postman pulls up his parcel cart with a wobbling tower of packages. He stuffs letter after letter into the mailbox until it overflows, then takes the parcels to the front door.*
 
+**[`rentier_schmiede`](rentier_schmiede_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/rentier_schmiede_64x16_vorschau.gif)  
+In der Werkstatt beim Weihnachtsmann nagelt ein Wichtel-Schmied einem Rentier mit rotem Schal neue Hufeisen an, kleine Funken sprühen. Dann probiert das Rentier sie mit einem klickenden Steptanz aus, dreht eine Pirouette, verbeugt sich und trabt hinaus.  
+*In Santa's workshop an elf smith nails new horseshoes onto a reindeer in a red scarf as little sparks fly. Then the reindeer tries them out with a clicking tap dance, spins a pirouette, bows and trots out.*
+
 **[`riesenrad`](riesenrad_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/riesenrad_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schaukelnden Gondeln. In der roten Gondel sitzt eine Familie und winkt von oben herunter.  
 *A small Ferris wheel with lights and swinging gondolas turns at the Christmas market. A family sits in the red gondola and waves down from the top.*

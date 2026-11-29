@@ -437,6 +437,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | secretly nibbling the dough | 73.2 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | the present slide | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | sleigh in the car wash | 73.0 |
+| [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | new horseshoes for the reindeer | 72.0 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
