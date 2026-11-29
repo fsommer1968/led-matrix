@@ -516,6 +516,10 @@ Papa zieht seine beiden Kinder auf dem Schlitten über den verschneiten Weg, wir
 Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wirft Geschenke in die Kamine, und die Fenster leuchten bunt auf.  
 *Santa flies over the village at night with his reindeer. He drops presents down the chimneys and the windows light up in colour.*
 
+**[`schlittschuh_lernen`](schlittschuh_lernen_64x16.gif)** · 50.8 KB · [Vorschau / preview](../vorschau/schlittschuh_lernen_64x16_vorschau.gif)  
+Ein Kind schiebt einen Plastikpinguin als Stütze wackelnd über die Eisbahn, rutscht fast aus und fängt sich wieder, während Mama an der Bande mitbangt. Dann lässt es los, gleitet mit ausgebreiteten Armen allein eine Runde, und beide jubeln.  
+*A child wobbles across the ice rink pushing a plastic penguin as a support, nearly slips and catches themself while Mum watches anxiously at the barrier. Then the child lets go, glides a whole lap alone with arms spread wide, and both of them cheer.*
+
 **[`schneeballschlacht`](schneeballschlacht_64x16.gif)** · 67.4 KB · [Vorschau / preview](../vorschau/schneeballschlacht_64x16_vorschau.gif)  
 Zwei Kinder werfen sich hinter ihren Schneewällen Schneebälle zu: ausholen, werfen, ducken, jubeln. Am Ende lassen sich beide in den Schnee fallen und machen Schneeengel.  
 *Two children throw snowballs at each other from behind their snow walls: wind up, throw, duck, cheer. At the end both drop into the snow and make snow angels.*

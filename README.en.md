@@ -394,6 +394,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | children dig a snow tunnel | 60.1 |
 | [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sled pile-up | 66.2 |
 | [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | chamois on the rocks | 68.2 |
+| [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | learning to skate | 50.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
