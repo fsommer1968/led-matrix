@@ -284,6 +284,10 @@ Kinder spielen auf einer kleinen Bühne das Krippenspiel: Josef, Maria, ein Enge
 Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und der Baum leuchtet von unten nach oben auf. Zuletzt strahlt der Stern und die Familie jubelt.  
 *Christmas Eve in the dark living room: dad plugs in the fairy lights and the tree lights up from the bottom to the top. Finally the star shines and the family cheers.*
 
+**[`ochs_und_esel`](ochs_und_esel_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/ochs_und_esel_64x16_vorschau.gif)  
+Im nächtlichen Stall wärmen ein Ochse und ein Esel mit ihrem Atem die Krippe, die Atemwölkchen ziehen golden über das Stroh. Durch die Dachlücke fällt der Strahl des Sterns herein und lässt die Krippe hell aufleuchten.  
+*In the stable at night an ox and a donkey warm the manger with their breath, the little clouds drifting golden over the straw. The beam of the star falls in through a gap in the roof and makes the manger glow brightly.*
+
 **[`orgel`](orgel_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/orgel_64x16_vorschau.gif)  
 Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. Es wird gespielt: Die Pfeifen leuchten im Takt eines Chorals und mehrerer Läufe auf.  
 *A church organ with silver pipes, a fir garland and two red candles. Music plays: the pipes light up in time with a chorale and several runs.*

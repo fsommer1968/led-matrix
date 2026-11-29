@@ -451,6 +451,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | Silvester | Kinoabend auf dem Sofa | 72.1 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Weihnachten | Papa im Papierberg | 75.2 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | Silvester | Reste essen | 74.2 |
+| [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Weihnachten | Ochs und Esel an der Krippe | 73.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
