@@ -276,6 +276,10 @@ Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcke
 Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die Kugeln heran und Lametta glitzert. Zum Schluss schwebt der Stern auf die Spitze und Geschenke landen unter dem Baum.  
 *A bare fir tree gets decorated: first the fairy lights, then the baubles fly in and tinsel glitters. Finally the star floats onto the top and presents land under the tree.*
 
+**[`bergwacht`](bergwacht_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/bergwacht_64x16_vorschau.gif)  
+In der Abenddämmerung bringen zwei Bergretter in roten Jacken einen winkenden Skifahrer im orangen Akja kontrolliert den Hang hinab. Unten wartet das Fahrzeug der Bergwacht mit kreisendem Blaulicht, der Skifahrer hebt den Daumen, und alle steigen ein.  
+*At dusk two mountain rescuers in red jackets carefully bring a waving skier down the slope in an orange rescue sled. At the bottom the rescue vehicle waits with its blue light turning, the skier gives a thumbs-up and everyone climbs in.*
+
 **[`bobfahren`](bobfahren_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/bobfahren_64x16_vorschau.gif)  
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  
 *Two children push off their red two-man bob, jump in and race down the ice channel at night. The bob leans into the steep curve, the chequered flag waves at the finish and everyone cheers.*

@@ -418,6 +418,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | Trachtenkapelle im Schnee | 74.3 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | Der Uhrmacher | 74.2 |
 | [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | Hornschlittenrennen | 75.0 |
+| [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | Bergwacht bringt Skifahrer ins Tal | 73.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
