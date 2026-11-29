@@ -644,6 +644,10 @@ Ein Schwarzwälder Uhrenträger mit Filzhut und Wanderstock stapft im Mondschein
 Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fontäne. Er zeigt seine Schwanzflosse und taucht wieder ab, während Möwen kreisen.  
 *A whale surfaces between two icebergs in the polar sea and blows a tall spout. It shows its tail fin and dives again while gulls circle.*
 
+**[`walross`](walross_64x16.gif)** · 59.3 KB · [Vorschau / preview](../vorschau/walross_64x16_vorschau.gif)  
+Drei Walrosse liegen eng auf einer Eisscholle, eines rutscht ins Wasser und will wieder hinauf. Es hakt die Stoßzähne in die Kante, rutscht platschend zurück, schafft es beim zweiten Versuch und quetscht sich zwischen die anderen.  
+*Three walruses lie squashed together on an ice floe; one slides into the water and wants to get back up. It hooks its tusks over the edge, slips back with a splash, makes it on the second try and squeezes in between the others.*
+
 **[`wasserfall`](wasserfall_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/wasserfall_64x16_vorschau.gif)  
 In einer verschneiten Felsschlucht stürzt ein Schwarzwald-Wasserfall über drei Stufen. Nachts wachsen Eiszapfen an der Felskante, dann färbt das Morgenrot den Himmel.  
 *A Black Forest waterfall tumbles over three rock steps in a snowy gorge. At night icicles grow on the rock edge, then the dawn colours the sky.*
