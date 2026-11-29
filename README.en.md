@@ -406,6 +406,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers go from door to door | 73.8 |
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | the dog is scared of the fireworks | 58.4 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | New Year's Eve | three kings follow the star | 74.8 |
+| [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | New Year's Eve | doughnut with mustard | 73.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

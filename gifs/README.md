@@ -678,6 +678,10 @@ Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die
 
 ## Silvester / New Year's Eve
 
+**[`berliner_senf`](berliner_senf_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/berliner_senf_64x16_vorschau.gif)  
+In der Silvesternacht greifen vier Leute am Tisch nacheinander nach den gezuckerten Berlinern, Marmelade spritzt, alle lächeln. Dann erwischt einer den Senfberliner, sein Gesicht wird grün, aus den Ohren steigt Rauch, und die anderen lachen, während draußen die Raketen steigen.  
+*On New Year's Eve four people at the table take turns reaching for the sugared doughnuts, jam squirts out and everyone smiles. Then one of them gets the mustard doughnut, his face turns green, smoke comes out of his ears and the others laugh while rockets rise outside.*
+
 **[`brettspiel`](brettspiel_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/brettspiel_64x16_vorschau.gif)  
 Spieleabend zwischen den Jahren: Vater, Mutter und Tochter würfeln am Tisch. Die Tochter wirft den Kegel des Vaters vom Brett und jubelt, der Vater läuft rot an und dampft – und rächt sich in der nächsten Runde.  
 *Board-game night between Christmas and New Year: dad, mum and daughter roll the dice at the table. The daughter knocks dad's piece off the board and cheers, dad turns red and fumes – and gets his revenge next round.*
