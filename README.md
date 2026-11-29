@@ -397,6 +397,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | Gämsen im Fels | 68.2 |
 | [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | Schlittschuh lernen | 50.8 |
 | [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | Hirsch auf der Lichtung | 71.7 |
+| [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | Eisvogel am Eisloch | 65.5 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

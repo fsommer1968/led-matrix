@@ -320,6 +320,10 @@ Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See 
 Zwei Spieler schießen beim Eisstockschießen ihre Stöcke zur gelben Daube. Der erste Stock bleibt dicht davor liegen, der zweite stößt ihn weg – Jubel und Kopfschütteln.  
 *Two players take turns at Bavarian curling, sliding their stocks towards the yellow target. The first stops right next to it, the second knocks it away – cheers and head-shaking.*
 
+**[`eisvogel`](eisvogel_64x16.gif)** · 65.5 KB · [Vorschau / preview](../vorschau/eisvogel_64x16_vorschau.gif)  
+Ein türkisblauer Eisvogel mit oranger Brust sitzt auf einem verschneiten Zweig über dem zugefrorenen Bach. Er stürzt sich kopfüber ins Eisloch, kommt mit einem silbernen Fischchen heraus, schlägt es auf den Ast und schluckt es.  
+*A turquoise kingfisher with an orange breast perches on a snowy twig above the frozen stream. It plunges headfirst into the ice hole, comes out with a little silver fish, beats it against the branch and swallows it.*
+
 **[`eiszapfen`](eiszapfen_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/eiszapfen_64x16_vorschau.gif)  
 Morgensonne an der Dachrinne: Eiszapfen glitzern vor dem Morgenrot, Schmelzwasser tropft in den Schnee. Am großen Zapfen gefriert ein Tropfen nach dem anderen, bis er zu schwer wird und abbricht.  
 *Morning sun at the gutter: icicles glitter against the dawn and meltwater drips into the snow. On the big icicle drop after drop freezes until it grows too heavy and breaks off.*
