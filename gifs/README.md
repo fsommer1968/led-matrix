@@ -636,6 +636,10 @@ Ein Kind lässt sich abends rücklings in den Schnee fallen und rudert mit Armen
 Vier große Eiskristalle wachsen aus der Mitte heraus, drehen sich und schmelzen. Danach wachsen sie in neuer Form und Farbe nach, im Hintergrund rieselt feiner Schnee.  
 *Four large ice crystals grow out from the centre, rotate and melt. Then they grow back in new shapes and colours while fine snow falls in the background.*
 
+**[`schneefrau`](schneefrau_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/schneefrau_64x16_vorschau.gif)  
+Zwei Kinder rollen Kugeln und bauen dem einsamen Schneemann eine Schneefrau mit rotem Hütchen und langen Wimpern. Beide bekommen bunte Schals, die Kinder drehen ihnen die Köpfe zueinander, und zwischen ihnen steigt ein rotes Herz auf.  
+*Two children roll snowballs and build the lonely snowman a snow-woman with a little red hat and long eyelashes. Both get colourful scarves, the children turn their heads towards each other, and a red heart rises between them.*
+
 **[`schneehase`](schneehase_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/schneehase_64x16_vorschau.gif)  
 Zwei Schneehasen hoppeln im Mondschein auf eine Waldlichtung. Sie machen Männchen, knabbern an einem Zweig, jagen sich im Kreis und kuscheln sich in eine Schneemulde.  
 *Two snow hares hop onto a forest clearing in the moonlight. They sit up on their hind legs, nibble a twig, chase each other in circles and snuggle into a hollow in the snow.*
