@@ -50,6 +50,10 @@ Ein goldgelber Christstollen gleitet dampfend aus dem Ofen. Er wird zweimal mit 
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
 *At the snowy Christmas market an organ grinder in a top hat turns the crank of his red barrel organ, the punched tape runs and colourful notes rise. A child throws a coin into the hat and dances, and he lifts his hat in thanks.*
 
+**[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
+Im großen Kupferkessel rührt der Händler die Mandeln, der Zucker wird erst weiß, dann glänzend rotes Karamell. Ein Kind folgt der Duftwolke, bekommt eine spitze Tüte gereicht und hüpft glücklich davon.  
+*In a big copper kettle the stallholder stirs the almonds as the sugar turns first white, then glossy red caramel. A child follows the cloud of scent, is handed a paper cone and hops away happily.*
+
 **[`geschenkband`](geschenkband_64x16.gif)** · 59.7 KB · [Vorschau / preview](../vorschau/geschenkband_64x16_vorschau.gif)  
 Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge rutscht ihm über den Kopf, er wickelt sich selbst ein und kullert als Päckchen mit Schleife davon.  
 *An elf tries to tie a red ribbon around a blue parcel. The loop slips over his head, he winds himself up and rolls away as a parcel complete with bow.*
