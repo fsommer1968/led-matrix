@@ -922,6 +922,10 @@ Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wi
 Vier Raketen stecken in Sektflaschen im Schnee, eine Hand zündet sie nacheinander an. Jede zischt hoch und platzt als Stern, Kugel, Goldregen oder Doppelring.  
 *Four rockets stand in champagne bottles in the snow, and a hand lights them one after another. Each one whooshes up and bursts as a star, a sphere, golden rain or a double ring.*
 
+**[`rakete_kippt`](rakete_kippt_64x16.gif)** · 68.4 KB · [Vorschau / preview](../vorschau/rakete_kippt_64x16_vorschau.gif)  
+Papa zündet die Rakete in der Sektflasche, alle halten sich die Ohren zu, doch die Flasche kippt um. Die Rakete zischt waagerecht knapp über den Schnee, alle hüpfen zur Seite, und sie platzt bunt im Nachbargarten, dann schauen sich alle an und lachen.  
+*Dad lights the rocket in the champagne bottle and everyone covers their ears, but the bottle tips over. The rocket hisses horizontally just above the snow, everyone hops aside, and it bursts in colour in the neighbour's garden; then they all look at each other and laugh.*
+
 **[`raketenbatterie`](raketenbatterie_64x16.gif)** · 58.2 KB · [Vorschau / preview](../vorschau/raketenbatterie_64x16_vorschau.gif)  
 Eine Feuerwerksbatterie im Schnee schießt Salve um Salve: bunte Bögen, Kometen und zum Schluss großer Goldregen. Rauch zieht ab, und die Zuschauer klatschen und jubeln.  
 *A fireworks battery in the snow fires volley after volley: colourful arcs, comets and finally a big shower of golden rain. The smoke drifts away and the spectators clap and cheer.*
