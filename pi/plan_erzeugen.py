@@ -54,7 +54,7 @@ SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachs
 SILVESTER += SILVESTER_NEU
 WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen", "kaminholz"]
 ALLGEMEIN += WINTER_NEU
-FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen", "plattenspieler", "kerzenziehen", "kinderkarussell", "gebrannte_mandeln", "kasperle", "zimtsterne", "lebkuchenhaus_bauen", "lebkuchenherz", "vanillekipferl"]
+FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen", "lichterkette_entwirren", "lichterduell", "stiefel_putzen", "plattenspieler", "kerzenziehen", "kinderkarussell", "gebrannte_mandeln", "kasperle", "zimtsterne", "lebkuchenhaus_bauen", "lebkuchenherz", "vanillekipferl", "spielzeugband"]
 ALLGEMEIN += FEST_NEU
 WEIHNACHTEN += FEST_NEU
 WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor"]                                           # nur am 25./26.12.
@@ -71,7 +71,7 @@ GESCHICHTEN = [
     ("Weihnachtsmarkt", ["christbaumkauf", "weihnachtsmarkt", "gluehwein", "maronen", "lebkuchen", "glocken", "turmblasen", "riesenrad", "drehorgel", "kerzenziehen", "kinderkarussell", "gebrannte_mandeln", "kasperle", "lebkuchenherz"]),
     ("Weihnachtsbäckerei", ["plaetzchen", "wichtel_teig", "bratapfel", "kirschtorte", "strohsterne", "christstollen", "keksdieb", "spekulatius", "zimtsterne", "lebkuchenhaus_bauen", "vanillekipferl"]),
     ("Beim Weihnachtsmann", ["wunschzettel", "werkstatt", "geschenkeberg", "rentier_flugschule", "rentier",
-                             "weihnachtsmann_rentier", "schlittenflug", "weihnachtsmann_kamin", "rentierfutter", "schlitten_beladen", "geschenkband", "schlitten_test"]),
+                             "weihnachtsmann_rentier", "schlittenflug", "weihnachtsmann_kamin", "rentierfutter", "schlitten_beladen", "geschenkband", "schlitten_test", "spielzeugband"]),
     ("Kinder im Schnee", ["schneemann_bauen", "schneeballschlacht", "rodeln", "iglu", "eislaufen", "eishockey",
                           "eisstock", "skifahrer", "pistenraupe", "schneeschuh", "schneeburg", "skispringen", "langlauf", "bobfahren", "schneeengel"]),
     ("Tiere im Winterwald", ["futterhaus", "rotkehlchen", "eichhoernchen", "hermelin", "winterwald",

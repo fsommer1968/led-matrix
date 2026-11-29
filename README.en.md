@@ -385,6 +385,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | children build a gingerbread house | 60.0 |
 | [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
 | [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | rolling vanilla crescents | 68.9 |
+| [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toys off the conveyor belt | 70.0 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

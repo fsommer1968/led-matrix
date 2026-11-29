@@ -130,6 +130,10 @@ Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen 
 Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen um das Tännchen, bunte Noten steigen auf, und die Musik wird langsamer, bis sie stehen bleibt.  
 *A red music box with a turntable is wound up. Four small figures circle the little fir tree, colourful notes rise, and the music slows down until it stops.*
 
+**[`spielzeugband`](spielzeugband_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/spielzeugband_64x16_vorschau.gif)  
+Auf dem Fließband der Weihnachtswerkstatt kommen bunte Holzklötze unter die Maschine, Funken sprühen, und heraus kommen nacheinander ein rotes Auto, ein Teddy und eine kleine Lok. Ein Wichtel testet alles: Das Auto flitzt, der Teddy brummt Herzchen, die Lok tutet.  
+*On the conveyor belt of the Christmas workshop colourful wooden blocks go under the machine, sparks fly and out come a red car, a teddy bear and a little locomotive in turn. An elf tests everything: the car zooms, the teddy hums little hearts and the engine toots.*
+
 **[`stiefel_putzen`](stiefel_putzen_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/stiefel_putzen_64x16_vorschau.gif)  
 Am Abend putzt ein Kind seine Stiefel blank und stellt sie vor die Haustür. In der Nacht füllt sie der Nikolaus, nur als Schatten mit goldenem Stab zu sehen, mit Mandarinen, Nüssen und Schokolade, und am Morgen springt das Kind jubelnd im Schlafanzug heraus.  
 *In the evening a child polishes their boots until they shine and sets them outside the front door. At night St Nicholas, seen only as a shadow with a golden staff, fills them with tangerines, nuts and chocolate, and in the morning the child leaps out in pyjamas, cheering.*
