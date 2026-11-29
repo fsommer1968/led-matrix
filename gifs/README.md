@@ -146,6 +146,10 @@ Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht a
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
 
+**[`zimtsterne`](zimtsterne_64x16.gif)** · 51.2 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
+Eine Hand sticht aus dunklem Zimtteig Stern um Stern aus, ein Löffel streicht weiße Glasur darauf, und der Stern wandert aufs Blech. Zum Schluss glänzen sechs weiße Sterne in zwei Reihen.  
+*A hand cuts star after star out of dark cinnamon dough, a spoon spreads white icing on top and each star moves onto the baking tray. At the end six white stars shine in two rows.*
+
 ## Weihnachten / Christmas
 
 **[`baumkerzen`](baumkerzen_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/baumkerzen_64x16_vorschau.gif)  
