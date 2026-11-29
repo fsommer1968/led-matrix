@@ -288,6 +288,10 @@ Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und de
 Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. Es wird gespielt: Die Pfeifen leuchten im Takt eines Chorals und mehrerer Läufe auf.  
 *A church organ with silver pipes, a fir garland and two red candles. Music plays: the pipes light up in time with a chorale and several runs.*
 
+**[`papierberg`](papierberg_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/papierberg_64x16_vorschau.gif)  
+Nach der Bescherung reißen zwei Kinder ihre Pakete auf und werfen das bunte Papier hinter sich, wo es sich um Papa im Sessel zu einem Berg türmt. Bald schaut nur noch seine Hand mit erhobenem Daumen heraus, dann springt er prustend heraus, und alle lachen.  
+*After the presents are handed out, two children tear open their parcels and throw the colourful paper behind them, where it piles up around Dad in his armchair. Soon only his hand with a raised thumb sticks out, then he bursts out spluttering and everyone laughs.*
+
 **[`schneemann`](schneemann_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/schneemann_64x16_vorschau.gif)  
 Drei Schneekugeln rollen herein und stapeln sich zum Schneemann. Er bekommt Hut, Augen, Karottennase und einen bunten Schal, winkt, und daneben läuft „FROHES FEST“ durch.  
 *Three snowballs roll in and stack up into a snowman. He gets a hat, eyes, a carrot nose and a colourful scarf, waves, and “FROHES FEST” (happy holidays) scrolls past beside him.*
