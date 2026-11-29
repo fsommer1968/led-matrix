@@ -556,6 +556,10 @@ Ein Wanderer mit Schneeschuhen stapft am späten Nachmittag den verschneiten Han
 Ein Schwarzwaldhaus mit warmen Fenstern steht im Schneesturm, die Tannen biegen sich und ein Fensterladen klappert. Dann legt sich der Sturm und es wird still.  
 *A Black Forest farmhouse with warm windows stands in a snowstorm while the firs bend and a shutter rattles. Then the storm dies down and everything goes quiet.*
 
+**[`schneetunnel`](schneetunnel_64x16.gif)** · 60.1 KB · [Vorschau / preview](../vorschau/schneetunnel_64x16_vorschau.gif)  
+Zwei Kinder graben von beiden Seiten mit Schaufeln einen Tunnel durch eine dicke Schneewand, der Schnee fliegt über die Schulter. In der Mitte bricht die letzte Wand, die Handschuhe treffen sich, und beide jubeln.  
+*Two children dig a tunnel with shovels from both sides through a thick wall of snow, tossing the snow over their shoulders. In the middle the last wall breaks, their mittens meet and both cheer.*
+
 **[`schwarzwald`](schwarzwald_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schwarzwald_64x16_vorschau.gif)  
 Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit Bollenhut kommt mit der Laterne heim. Darüber erscheint Buchstabe für Buchstabe „SCHWARZWALD“ in Bollenhut-Rot.  
 *A Black Forest farmhouse with a deep hipped roof in front of dark firs, and a girl in a Bollenhut comes home with her lantern. Above, “SCHWARZWALD” appears letter by letter in Bollenhut red.*
