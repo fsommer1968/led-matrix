@@ -500,6 +500,10 @@ Am verschneiten Schwarzwaldhang werden Skifahrer nacheinander vom Schlepplift ho
 Ein Wichtel testet den neuen Schlitten: Startampel, das Rentier zieht an und das Gespann saust los. Die Kurve ist zu schnell, der Wichtel fliegt im Salto in den Schneehaufen und zeigt Daumen hoch.  
 *An elf test-drives the new sleigh: a starting light, the reindeer pulls and off they go. The bend is taken too fast, the elf somersaults into a snowdrift and gives a thumbs-up.*
 
+**[`schlitten_ziehen`](schlitten_ziehen_64x16.gif)** · 63.4 KB · [Vorschau / preview](../vorschau/schlitten_ziehen_64x16_vorschau.gif)  
+Papa zieht seine beiden Kinder auf dem Schlitten über den verschneiten Weg, wird immer langsamer und schnauft. Erschöpft plumpst er selbst auf den Schlitten, und die Kinder schieben ihn lachend weiter.  
+*Dad pulls his two children along the snowy path on the sledge, getting slower and slower and puffing hard. Exhausted, he flops onto the sledge himself and the children push him on, laughing.*
+
 **[`schlittenflug`](schlittenflug_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schlittenflug_64x16_vorschau.gif)  
 Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wirft Geschenke in die Kamine, und die Fenster leuchten bunt auf.  
 *Santa flies over the village at night with his reindeer. He drops presents down the chimneys and the windows light up in colour.*

@@ -390,6 +390,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | elf mail by pneumatic tube | 69.1 |
 | [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Santa gets dressed | 62.9 |
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | reindeer morning workout | 71.8 |
+| [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Dad pulls the sledge | 63.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

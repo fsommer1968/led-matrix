@@ -391,6 +391,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | Wichtelpost per Rohrpost | 69.1 |
 | [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Der Weihnachtsmann zieht sich an | 62.9 |
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | Rentier-Morgensport | 71.8 |
+| [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Papa zieht den Schlitten | 63.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
