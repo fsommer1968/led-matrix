@@ -248,6 +248,10 @@ Unter dem Polarlicht döst ein Angler am Eisloch, eine Möwe lässt die Pose nic
 Eine Eisbärin und ihr Junges schlafen auf einer Scholle im dunklen Polarmeer. Das Junge tapst los, rutscht aus und plumpst ins Wasser, klettert wieder hinauf und schüttelt sich.  
 *A polar bear and her cub sleep on an ice floe in the dark polar sea. The cub wanders off, slips and splashes into the water, then climbs back up and shakes itself dry.*
 
+**[`eisblumen`](eisblumen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/eisblumen_64x16_vorschau.gif)  
+Von den Ecken her wachsen Eisblumen über das Stubenfenster, bis das verschneite Dorf dahinter verschwindet. Ein Kind mit roter Mütze haucht ein rundes Guckloch in das Eis und staunt über Mond und Sternschnuppe, dann friert es wieder zu.  
+*Frost flowers creep across the parlour window from the corners until the snowy village behind disappears. A child in a red hat breathes a round peephole into the ice and marvels at the moon and a shooting star, then it freezes over again.*
+
 **[`eishockey`](eishockey_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/eishockey_64x16_vorschau.gif)  
 Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken gegen eine grüne. Es gibt Pässe, Tore zwischen zwei Stiefeln, Jubel und einen Sturz auf den Hosenboden.  
 *Three children play ice hockey on the frozen village pond, two red jackets against a green one. There are passes, goals between two boots, cheering and a fall onto someone's backside.*

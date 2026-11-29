@@ -373,6 +373,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | black ice in the village | 65.3 |
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | Dad untangles the fairy lights | 61.6 |
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | the neighbours' lights duel | 75.1 |
+| [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | a peephole in the frost flowers | 74.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
