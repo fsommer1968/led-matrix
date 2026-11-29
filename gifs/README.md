@@ -412,6 +412,10 @@ Vier Männer in bunten Trikots rasen auf einem großen Hornschlitten die Piste h
 Vier Huskys ziehen im Galopp den Schlitten durch die verschneite Nacht, hinten steht der Musher auf den Kufen. Tannen ziehen schnell vorbei, ferne Berge und der Mond langsam.  
 *Four huskies pull the sled at a gallop through the snowy night, the musher standing on the runners. Nearby firs rush past while distant mountains and the moon drift slowly.*
 
+**[`huskywelpen`](huskywelpen_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/huskywelpen_64x16_vorschau.gif)  
+Vor einer Blockhütte liegt eine Husky-Mutter im Schnee, ihre drei Welpen wachen auf, balgen, purzeln und springen in einen Schneehaufen. Einer zieht an ihrem buschigen Schwanz, sie stupst ihn mit der Nase um, und am Ende kuscheln sich alle wieder an.  
+*In front of a log cabin a husky mother lies in the snow; her three puppies wake up, tussle, tumble and leap into a snowdrift. One tugs at her bushy tail, she nudges it over with her nose, and in the end they all snuggle up to her again.*
+
 **[`igel`](igel_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/igel_64x16_vorschau.gif)  
 Unter einem bunten Laubhaufen schläft ein Igel, der Haufen hebt und senkt sich im Atemtakt. Es beginnt zu schneien, der Igel schaut einmal kurz heraus, gähnt und schläft weiter.  
 *A hedgehog sleeps under a colourful pile of leaves that rises and falls with its breathing. It starts to snow, the hedgehog peeks out once, yawns and goes back to sleep.*
