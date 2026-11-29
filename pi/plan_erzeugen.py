@@ -50,7 +50,7 @@ HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_bau
 ALLGEMEIN += HEIMAT
 WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
-SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz", "sternsinger", "hund_versteckt", "drei_koenige", "berliner_senf", "konfetti", "christbaum_nadelt", "fondue"]
+SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz", "sternsinger", "hund_versteckt", "drei_koenige", "berliner_senf", "konfetti", "christbaum_nadelt", "fondue", "neujahrsschwimmen"]
 SILVESTER += SILVESTER_NEU
 WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen", "kaminholz", "rentier_training", "schlitten_ziehen", "schneetunnel", "po_rutscher", "gaemse", "schlittschuh_lernen", "hirsch", "eisvogel", "dachs", "raben", "eisbrecher", "polarfuchs", "rentierherde", "walross"]
 ALLGEMEIN += WINTER_NEU
@@ -87,7 +87,7 @@ GESCHICHTEN = [
     ("Zwischen den Jahren", ["spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "wachsgiessen", "brettspiel", "nachtrodeln", "sauna", "geschenk_testen", "christbaum_nadelt", "fondue"]),
     ("Silvesternacht", ["gluecksschwein", "schornsteinfeger", "gluecksbringer", "tischfeuerwerk",
                         "silvesterparty", "sekt", "kirchturm", "rakete", "wunderkerzen", "feuerwerk",
-                        "jahreswechsel", "countdown", "feuerwerk_tal", "raketenbatterie", "glueckspilz", "hund_versteckt", "berliner_senf", "konfetti"]),
+                        "jahreswechsel", "countdown", "feuerwerk_tal", "raketenbatterie", "glueckspilz", "hund_versteckt", "berliner_senf", "konfetti", "neujahrsschwimmen"]),
     ("Sternsinger", ["sternsinger", "drei_koenige"]),
 ]
 

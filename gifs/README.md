@@ -758,6 +758,10 @@ Der Neujahrsgruß, der am 31.12. kurz vor Mitternacht startet. Nacheinander ersc
 Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem Bauch. Im Ofen geht sie auf und bräunt goldgelb.  
 *Two hands twist a strand of dough into a New Year's pretzel with a braided belly. In the oven it rises and turns golden brown.*
 
+**[`neujahrsschwimmen`](neujahrsschwimmen_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/neujahrsschwimmen_64x16_vorschau.gif)  
+Am Neujahrsmorgen lassen vier Badegäste mit Mützen ihre Decken fallen und rennen jubelnd in den eisigen See. Bis zum Bauch im Wasser laufen sie blau an, schreien und rennen sofort wieder heraus, wo ein Zuschauer schon heißen Tee bereithält.  
+*On New Year's morning four bathers in hats drop their blankets and run cheering into the icy lake. Waist-deep in the water they turn blue, shriek and dash straight out again, where an onlooker is waiting with hot tea.*
+
 **[`raclette`](raclette_64x16.gif)** · 73.3 KB · [Vorschau / preview](../vorschau/raclette_64x16_vorschau.gif)  
 Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wird der Käse in vier bunten Pfännchen gelb und blubbert. Reihum wird ein Pfännchen herausgezogen und der Käse auf die Kartoffel geschoben.  
 *Raclette night: sausages and vegetables sizzle on the grill plate while cheese melts and bubbles in four colourful pans below. One by one a pan is pulled out and the cheese is scraped onto a potato.*
