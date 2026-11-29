@@ -431,6 +431,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | Huskywelpen toben im Schnee | 75.3 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | Flammkuchen aus dem Holzofen | 74.7 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | Der Hufschmied | 75.2 |
+| [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | Bratwurst für den Dackel | 75.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

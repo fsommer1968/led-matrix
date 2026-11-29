@@ -34,6 +34,10 @@ Ein Adventskalender, der jeden Tag neu erzeugt wird. Das heutige Türchen zitter
 Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze, draußen schneit es. Die Knospen schwellen und gehen nacheinander in weiß-rosa Blüten auf, die Blütenblätter sinken auf die Fensterbank.  
 *A cherry branch stands in a vase on the windowsill next to a burning candle while it snows outside. The buds swell and open one by one into white and pink blossoms, and the petals drift down onto the sill.*
 
+**[`bratwurststand`](bratwurststand_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/bratwurststand_64x16_vorschau.gif)  
+Am Schwenkgrill über roter Glut brutzeln die Würste, der Griller wendet sie und gibt dem Rost einen Schubs. Der Rost kippt, eine Wurst rollt herunter, und der wartende Dackel schnappt sie im Flug und trottet zufrieden davon.  
+*Sausages sizzle on the swinging grill over red embers; the cook turns them and gives the grate a push. The grate tips, a sausage rolls off, and the waiting dachshund snaps it out of the air and trots off happily.*
+
 **[`christbaumkauf`](christbaumkauf_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/christbaumkauf_64x16_vorschau.gif)  
 Abends auf dem Christbaummarkt: Eine Familie kommt im kleinen roten Auto und sucht sich unter den verschneiten Tannen einen Baum aus. Der Vater schüttelt ihn, dass der Schnee rieselt, und der Baum wird eingenetzt und aufs Auto geladen.  
 *An evening at the Christmas tree market: a family arrives in a little red car and picks a tree among the snowy firs. Dad shakes it so the snow falls off, then the tree is netted and loaded onto the car.*
