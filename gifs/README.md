@@ -686,6 +686,10 @@ Spieleabend zwischen den Jahren: Vater, Mutter und Tochter würfeln am Tisch. Di
 Große Ziffern zählen von 10 bis 0 herunter, die Farbe wandert von Blau nach Rot. Die Null zerplatzt in ein Feuerwerk, dann erscheinen „PROSIT“ und „NEUJAHR“.  
 *Big digits count down from 10 to 0 while the colour shifts from blue to red. The zero bursts into fireworks, followed by “PROSIT” and “NEUJAHR” (Happy New Year).*
 
+**[`drei_koenige`](drei_koenige_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/drei_koenige_64x16_vorschau.gif)  
+Drei Könige in Rot, Grün und Blau mit goldenen Kronen reiten auf Kamelen im wiegenden Gang über die nächtlichen Dünen. Vor ihnen zieht ein großer heller Stern mit leuchtendem Schweif voran.  
+*Three kings in red, green and blue with golden crowns ride camels with a swaying gait across the dunes at night. Ahead of them a great bright star with a glowing tail leads the way.*
+
 **[`feuerwerk`](feuerwerk_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/feuerwerk_64x16_vorschau.gif)  
 Über der Stadt steigen Raketen auf und platzen als Kugeln, Ringe, Goldregen und Herzen. In der Mitte ordnen sich die Funken zur neuen Jahreszahl.  
 *Rockets rise over the town and burst into spheres, rings, golden rain and hearts. In the middle the sparks arrange themselves into the new year's number.*
