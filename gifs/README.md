@@ -632,6 +632,10 @@ Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenste
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
 *A clear winter night over the forest: stars twinkle and the crescent moon crosses the sky. Shooting stars streak past while a fox trots through the snow.*
 
+**[`tauwetter`](tauwetter_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
+An einem grauen Tauwetter-Tag sackt der Schneemann im Regen zusammen, sein Hut rutscht schief, und er schaut traurig. Zwei Kinder rennen herbei, halten ihm einen roten Schirm über den Kopf und rücken den Hut zurecht, und der Schneemann lächelt wieder.  
+*On a grey day of thaw the snowman slumps in the rain, his hat slipping askew and his face sad. Two children run up, hold a red umbrella over his head and straighten his hat, and the snowman smiles again.*
+
 **[`turmblasen`](turmblasen_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/turmblasen_64x16_vorschau.gif)  
 Auf dem Balkon des Kirchturms über dem Weihnachtsmarkt spielen ein Trompeter und ein Posaunist. Ihre Noten schweben abwechselnd und dann gemeinsam über Buden und Christbaum.  
 *A trumpeter and a trombonist play on the church tower balcony above the Christmas market. Their notes float over the stalls and the Christmas tree, first in turn and then together.*

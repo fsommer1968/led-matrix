@@ -411,6 +411,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the Christmas tree sheds its needles | 71.2 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | fondue evening | 74.0 |
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's swim in the icy lake | 73.8 |
+| [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | an umbrella for the snowman | 71.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
