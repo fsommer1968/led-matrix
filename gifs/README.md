@@ -942,6 +942,10 @@ Ein Schornsteinfeger mit Zylinder und Leiter klettert über die verschneiten Dä
 Eine Sektflasche wird geschüttelt, der Korken knallt und Schaum spritzt. Zwei Gläser werden gefüllt, stoßen an, und groß erscheint „PROST“.  
 *A bottle of sparkling wine is shaken, the cork pops and foam sprays. Two glasses are filled and clink, and “PROST” (cheers) appears in large letters.*
 
+**[`silvesterlauf`](silvesterlauf_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/silvesterlauf_64x16_vorschau.gif)  
+In der Silvesternacht laufen fünf Läufer in bunten Jacken mit Bommelmützen und Stirnlampen über die verschneite Strecke. Am Zielbogen mit Lichterkette reißen sie die Arme hoch, Wunderkerzen sprühen, die Zuschauer klatschen, und über dem Wald steigen Raketen.  
+*On New Year's Eve five runners in colourful jackets with bobble hats and head torches run along the snowy course. At the finish arch with its fairy lights they throw up their arms, sparklers fizz, spectators clap, and rockets rise over the forest.*
+
 **[`silvesterparty`](silvesterparty_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/silvesterparty_64x16_vorschau.gif)  
 Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Partyhüten. Eine Discokugel glitzert, sie tanzen, heben die Gläser und stoßen an.  
 *From outside you see three warmly lit windows with people in party hats celebrating behind them. A disco ball glitters as they dance, raise their glasses and clink.*

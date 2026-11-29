@@ -451,6 +451,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Christmas | Dad in the mountain of paper | 75.2 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | eating the leftovers | 74.2 |
 | [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 73.9 |
+| [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run with head torches | 74.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
