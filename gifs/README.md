@@ -576,6 +576,10 @@ Eine große Schneekugel mit einem Haus und einer Tanne wird geschüttelt. Der Sc
 Zwei Kinder rollen im Garten Schneekugeln, die beim Rollen wachsen, und bauen einen Schneemann mit Hut, Schal und Besen. Er zwinkert, die Kinder laufen weg, und in der Sonne schmilzt er langsam.  
 *Two children roll snowballs in the garden that grow as they roll, and build a snowman with a hat, scarf and broom. He winks, the children run off and he slowly melts in the sun.*
 
+**[`schneemann_frost`](schneemann_frost_64x16.gif)** · 68.4 KB · [Vorschau / preview](../vorschau/schneemann_frost_64x16_vorschau.gif)  
+Nach dem Tauwetter steht ein eingesackter Schneemann in Pfützen. In der Nacht frieren sie zu glitzerndem Eis, und der Schneemann richtet sich knirschend auf. Am Morgen schlittern drei Kinder jubelnd über die Eisflächen, eines plumpst hin, und der Schneemann grinst.  
+*After the thaw a slumped snowman stands in puddles. During the night they freeze into glittering ice and the snowman straightens up with a crunch. In the morning three children slide cheering across the ice, one tumbles over, and the snowman grins.*
+
 **[`schneemaus`](schneemaus_64x16.gif)** · 65.7 KB · [Vorschau / preview](../vorschau/schneemaus_64x16_vorschau.gif)  
 Unter der Schneedecke gräbt eine Maus einen Gang, das Hügelchen wandert mit. Sie schaut heraus, knabbert ein Samenkorn und taucht ab, als eine Eule vorbeifliegt.  
 *A mouse burrows a tunnel under the snow, the little bump moving along with it. It peeks out, nibbles a seed and dives back down as an owl flies past.*

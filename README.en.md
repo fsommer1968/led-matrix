@@ -412,6 +412,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | fondue evening | 74.0 |
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's swim in the icy lake | 73.8 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | an umbrella for the snowman | 71.2 |
+| [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost at the snowman | 68.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
