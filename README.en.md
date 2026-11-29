@@ -388,6 +388,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toys off the conveyor belt | 70.0 |
 | [`sternkarte`](vorschau/sternkarte_64x16_vorschau.gif) | Advent | Santa plans his route | 71.7 |
 | [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | elf mail by pneumatic tube | 69.1 |
+| [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Santa gets dressed | 62.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

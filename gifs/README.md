@@ -158,6 +158,10 @@ Die Oma liest zwei Kindern im Schlafanzug aus einem großen Buch vor. Beim Umbl�
 Ein Kind schreibt bei Kerzenschein eine Weihnachtskarte (nur Kringel, kein Text) und malt einen Stern dazu. Dann kommt die Karte in den roten Umschlag, bekommt eine Briefmarke und wird verschickt.  
 *A child writes a Christmas card by candlelight (just squiggles, no text) and draws a star on it. Then the card goes into a red envelope, gets a stamp and is sent off.*
 
+**[`weihnachtsmann_anziehen`](weihnachtsmann_anziehen_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif)  
+Im Ankleidezimmer zieht der Weihnachtsmann ächzend die Stiefel an und hüpft dabei auf einem Bein. Dann zurrt er den Gürtel so eng, dass der Knopf abspringt und durchs Zimmer fliegt, ein Wichtel fängt ihn, und mit Mütze auf zeigt der Weihnachtsmann den Daumen hoch.  
+*In his dressing room Santa groans as he pulls on his boots, hopping on one leg. Then he cinches his belt so tight that a button pops off and flies across the room, an elf catches it, and with his hat on Santa gives a thumbs-up.*
+
 **[`wichtel_teig`](wichtel_teig_64x16.gif)** · 70.5 KB · [Vorschau / preview](../vorschau/wichtel_teig_64x16_vorschau.gif)  
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
 *In the Christmas kitchen an elf climbs onto the mixing bowl, slips and tumbles head first into the dough. Shortly after, a gingerbread man in an elf hat appears.*
