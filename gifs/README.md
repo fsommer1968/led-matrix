@@ -480,6 +480,10 @@ Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen 
 Eine Weihnachtspyramide aus dem Erzgebirge auf der Fensterbank: Vier Kerzen treiben das Flügelrad an. Unten ziehen Hirten und Schafe um die Krippe, oben drei Engel.  
 *A Christmas pyramid from the Ore Mountains on the windowsill: four candles drive the propeller. Below, shepherds and sheep circle the manger, and three angels turn above.*
 
+**[`raben`](raben_64x16.gif)** · 45.7 KB · [Vorschau / preview](../vorschau/raben_64x16_vorschau.gif)  
+Zwei schwarze Raben zerren krächzend und flügelschlagend an einer Nuss im Schnee, bis sie zur Seite fliegt. Während die beiden weiterstreiten, stößt ein dritter herab, schnappt die Nuss und fliegt davon.  
+*Two black ravens tug at a nut in the snow, cawing and flapping, until it flies off to the side. While the two keep squabbling, a third swoops down, snatches the nut and flies away.*
+
 **[`raeuchermann`](raeuchermann_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/raeuchermann_64x16_vorschau.gif)  
 Ein Räuchermännchen aus dem Erzgebirge mit hohem Hut und Pfeife steht auf der Fensterbank. Immer wieder glimmt es im Bauch auf, und ein Rauchkringel steigt aus seinem Mund und zieht davon.  
 *An incense smoker figure from the Ore Mountains with a tall hat and a pipe stands on the windowsill. Every so often it glows in its belly and a smoke ring rises from its mouth and drifts away.*
