@@ -197,16 +197,28 @@ async def hochladen(m, bilder, tempo=75, hell=100, komprimiert=None):
     while not m.rx.empty():
         m.rx.get_nowait()
     t1 = time.monotonic()                       # ab hier nur Übertragung (ohne Komprimieren)
+    je_bild = []                                # Senden bis Quittung je Bild (ea 03), in s
     for b in upload_befehle(komprimiert):
+        ts = time.monotonic()
         await senden_gross(m, b)
         erwartet = b"\x15" + b[:2] + (b"\x00" + b[3:4] if b[1] == 0x03 else b"")
         await quittung(m, erwartet)
+        if b[1] == 0x03:
+            je_bild.append(time.monotonic() - ts)
     await m.senden(bytes([0xE2, 0x09, 0x01, tempo, hell, 0x00]))
-    n = sum(map(len, komprimiert))
-    rssi = getattr(m, "rssi", None)
-    log.info("Hochgeladen in %.1f s: %d Bilder, %d Bytes, %.1f KB/s, Signal %s, Tempo %d, Helligkeit %d",
-             time.monotonic() - t0, len(bilder), n, n / max(time.monotonic() - t1, 0.001) / 1000,
-             f"{rssi} dBm" if rssi is not None else "unbekannt", tempo, hell)
+    log.info("Hochgeladen in %.1f s: %s", time.monotonic() - t0,
+             upload_zeile(len(bilder), sum(map(len, komprimiert)), time.monotonic() - t1, je_bild,
+                          getattr(m, "rssi", None), tempo, hell))
+
+
+def upload_zeile(bilder, n, dauer, je_bild, rssi, tempo, hell):
+    """Rest der Journalzeile: Rate, Zeit je Bild (Ø/max; gleichbleibend ~65–70 ms = Grenze der
+    Matrix, stark schwankend = eher Funk) und RSSI – nur eine Momentaufnahme beim Suchen."""
+    zeit = (f"je Bild Ø {1000 * sum(je_bild) / len(je_bild):.0f} ms / max {1000 * max(je_bild):.0f} ms, "
+            if je_bild else "")
+    return (f"{bilder} Bilder, {n} Bytes, {n / max(dauer, 0.001) / 1000:.1f} KB/s, {zeit}"
+            f"RSSI beim Suchen {f'{rssi} dBm' if rssi is not None else 'unbekannt'}, "
+            f"Tempo {tempo}, Helligkeit {hell}")
 
 
 async def _main():

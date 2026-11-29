@@ -202,6 +202,14 @@ class StromlosNachZeitplan(unittest.TestCase):
         self.assertFalse(mw.stromlos_nach_zeitplan(mittags, steckdose=""))   # ohne Steckdose: BLE
 
 
+class UploadZeile(unittest.TestCase):
+    def test_journalzeile(self):
+        z = mu.upload_zeile(255, 71668, 17.0, [0.066, 0.064, 0.074], -54, 75, 100)
+        self.assertEqual(z, "255 Bilder, 71668 Bytes, 4.2 KB/s, je Bild Ø 68 ms / max 74 ms, "
+                            "RSSI beim Suchen -54 dBm, Tempo 75, Helligkeit 100")
+        self.assertIn("RSSI beim Suchen unbekannt", mu.upload_zeile(1, 10, 1.0, [], None, 75, 50))
+
+
 class Startzeile(unittest.TestCase):
     def test_wechselzeiten_kurz(self):
         self.assertEqual(mw.wechsel_text(["05:30", "15:00"]), "um 05:30 und 15:00")
