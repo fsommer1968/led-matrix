@@ -312,6 +312,10 @@ Eine Eisbärin und ihr Junges schlafen auf einer Scholle im dunklen Polarmeer. D
 Von den Ecken her wachsen Eisblumen über das Stubenfenster, bis das verschneite Dorf dahinter verschwindet. Ein Kind mit roter Mütze haucht ein rundes Guckloch in das Eis und staunt über Mond und Sternschnuppe, dann friert es wieder zu.  
 *Frost flowers creep across the parlour window from the corners until the snowy village behind disappears. A child in a red hat breathes a round peephole into the ice and marvels at the moon and a shooting star, then it freezes over again.*
 
+**[`eisbrecher`](eisbrecher_64x16.gif)** · 57.6 KB · [Vorschau / preview](../vorschau/eisbrecher_64x16_vorschau.gif)  
+Ein roter Eisbrecher bricht zur blauen Stunde durch die geschlossene Eisfläche, der Bug hebt sich und kracht aufs Eis, Schollen kippen zur Seite. Zwei Robben hüpfen erschrocken ins Wasser, tauchen hinter dem Heck wieder auf, und die Rinne friert langsam wieder zu.  
+*At blue hour a red icebreaker smashes through the solid ice, its bow rising and crashing down as floes tip aside. Two startled seals hop into the water, pop up again behind the stern, and the channel slowly freezes over again.*
+
 **[`eishockey`](eishockey_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/eishockey_64x16_vorschau.gif)  
 Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken gegen eine grüne. Es gibt Pässe, Tore zwischen zwei Stiefeln, Jubel und einen Sturz auf den Hosenboden.  
 *Three children play ice hockey on the frozen village pond, two red jackets against a green one. There are passes, goals between two boots, cheering and a fall onto someone's backside.*

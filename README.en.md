@@ -399,6 +399,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | kingfisher at the ice hole | 65.5 |
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | badger peeks out of its sett | 68.3 |
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | ravens squabble over a nut | 45.7 |
+| [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | icebreaker in the pack ice | 57.6 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
