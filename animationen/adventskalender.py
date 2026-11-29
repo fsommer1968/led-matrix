@@ -1,6 +1,7 @@
 """Adventskalender mit Countdown – ändert sich jeden Tag (wird auf dem Pi täglich neu erzeugt).
 
-Teil 1  Kalender mit Türchen; das heutige (große fette Zahl = Tage bis Heiligabend) zittert,
+Teil 1  Kalender mit Türchen; das heutige (große fette Zahl: vom 1. bis 24. Dezember der Tag, also
+        1 am 1.12., 6 an Nikolaus, 24 an Heiligabend; vorher die Tage bis Heiligabend) zittert,
         schwingt auf, warmes Licht fällt heraus und zeigt groß das Motiv des Tages (Stern, Baum,
         Kerze, Glocke, Geschenk, Herz, Mond, Schneemann – je nach Datum), Funken ringsum
 Teil 2  "NOCH 29 TAGE BIS WEIHNACHTEN" läuft durch (am 24.12. "HEUTE IST HEILIGABEND",
@@ -126,6 +127,15 @@ def tage_bis_heiligabend(datum):
     return (datetime.date(datum.year, 12, 24) - datum).days
 
 
+def tuerzahl(datum):
+    """Zahl auf dem heutigen Türchen: vom 1. bis 24. Dezember der Tag wie bei
+    einem echten Adventskalender; vor dem 1. Dezember die Tage bis Heiligabend, danach 24."""
+    if datum.month == 12 and datum.day <= 24:
+        return datum.day
+    n = tage_bis_heiligabend(datum)
+    return n if n >= 0 else 24
+
+
 def laufschrift(datum):
     n = tage_bis_heiligabend(datum)
     if n > 1:
@@ -195,9 +205,10 @@ def fett(bild, x, y, text, farbe, schatten=None):
 
 def kleine_tuerchen(bild, datum, hell):
     """Acht kleine Türchen; treten sie zurück (hell unter 0,55), verschwinden ihre Zahlen – die
-    Ziffern machen jede Spalte anders und kosten in jedem Bild rund 130 Bytes."""
+    Ziffern machen jede Spalte anders und kosten in jedem Bild rund 130 Bytes. Die Zahl des
+    großen Türchens kommt unter den kleinen nicht vor."""
     z = random.Random(datum.toordinal())
-    zahlen = z.sample(range(1, 25), 8)
+    zahlen = z.sample([k for k in range(1, 25) if k != tuerzahl(datum)], 8)
     for i, (x, y) in enumerate(((1, 1), (11, 1), (1, 9), (11, 9), (44, 1), (54, 1), (44, 9), (54, 9))):
         gruen = (i + (i // 2) % 2) % 2 == 0                       # Schachbrett rot/grün
         bild.rechteck(x, y, 9, 6, dimmen((0, 100, 35) if gruen else (150, 10, 25), hell))
@@ -208,7 +219,6 @@ def kleine_tuerchen(bild, datum, hell):
 
 
 def kalender(bild, datum, t, f):
-    n = tage_bis_heiligabend(datum)
     art = datum.toordinal() % 8
     # 0–14 ruhig, 15–29 zittert, 30–45 schwingt auf, danach Motiv
     offen = 0.0 if t < 30 else min(1.0, (t - 30) / 15)
@@ -235,7 +245,7 @@ def kalender(bild, datum, t, f):
         bild.rechteck(TUER_X + zittern, 1, breite, 1, mischen(TUER_HELL, TUER_DUNKEL, offen * 0.6))
         bild.rechteck(TUER_X + zittern + breite - 1, 1, 1, 14, TUER_HELL if offen else tuer)
         if offen == 0:
-            zahl = str(n) if n >= 0 else "24"
+            zahl = str(tuerzahl(datum))
             x = TUER_X + (TUER_B - (len(zahl) * 8 - 2)) // 2 + zittern
             fett(bild, x, 4, zahl, GELB if 15 <= t < 30 and (t // 4) % 2 else GOLD,
                  TUER_DUNKEL if len(zahl) < 3 else None)          # dreistellig (ab Januar): ohne Schatten
