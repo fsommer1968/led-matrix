@@ -264,6 +264,10 @@ Zwei Kinder im Schlafanzug warten zappelnd vor der geschlossenen Wohnzimmertür 
 Hirten sitzen mit ihren Schafen am Lagerfeuer, da wird es hell und ein Engel erscheint. Der Stern geht auf, und die Hirten ziehen mit den Schafen hinterher.  
 *Shepherds sit by the campfire with their sheep when it grows bright and an angel appears. The star rises and the shepherds follow it with their flock.*
 
+**[`hirtenfeuer`](hirtenfeuer_64x16.gif)** · 70.3 KB · [Vorschau / preview](../vorschau/hirtenfeuer_64x16_vorschau.gif)  
+Drei Hirten setzen sich nachts auf dem Feld ans Lagerfeuer, die Schafe schlafen davor, Funken steigen. Ein heller Stern mit goldenem Schweif zieht über den Himmel, die Hirten zeigen hinauf, stehen auf und folgen ihm.  
+*At night three shepherds sit down by the campfire in the field, the sheep sleeping in front of them as sparks rise. A bright star with a golden tail moves across the sky; the shepherds point up, get to their feet and follow it.*
+
 **[`hohoho`](hohoho_64x16.gif)** · 69.7 KB · [Vorschau / preview](../vorschau/hohoho_64x16_vorschau.gif)  
 Große Buchstaben springen herein und hüpfen im Lach-Takt „HO HO HO“, bei jeder Landung platzt Konfetti. Danach läuft „FROHE WEIHNACHTEN“ in Zuckerstangen-Streifen durch.  
 *Big letters bounce in to the rhythm of a laughing “HO HO HO”, with confetti bursting at each landing. Then “FROHE WEIHNACHTEN” (Merry Christmas) scrolls past in candy-cane stripes.*
