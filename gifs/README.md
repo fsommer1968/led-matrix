@@ -138,6 +138,10 @@ Am Abend putzt ein Kind seine Stiefel blank und stellt sie vor die Haustür. In 
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
 *Two hands cross golden straws and tie them with red thread into a straw star. The finished star sparkles and hangs itself in the window.*
 
+**[`vanillekipferl`](vanillekipferl_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/vanillekipferl_64x16_vorschau.gif)  
+Oma bringt ein Blech goldgelber Kipferl, und das Kind wälzt sie in der Schüssel mit Vanillezucker, bis sie weiß sind. Eine Zuckerwolke landet auf der Nase, das Kind niest, und der Zucker stiebt erst recht.  
+*Grandma brings a tray of golden crescent biscuits and the child rolls them in a bowl of vanilla sugar until they are white. A puff of sugar lands on the child's nose, the child sneezes and the sugar flies even more.*
+
 **[`vorlesen`](vorlesen_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/vorlesen_64x16_vorschau.gif)  
 Die Oma liest zwei Kindern im Schlafanzug aus einem großen Buch vor. Beim Umblättern erscheinen über dem Buch ein Stern, ein Schlitten und der Mond, und die Kinder gähnen und dösen ein.  
 *Grandma reads to two children in pyjamas from a big book. As she turns the pages a star, a sleigh and the moon appear above the book, and the children yawn and nod off.*
