@@ -392,6 +392,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | reindeer morning workout | 71.8 |
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Dad pulls the sledge | 63.4 |
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | children dig a snow tunnel | 60.1 |
+| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sled pile-up | 66.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

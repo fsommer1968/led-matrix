@@ -393,6 +393,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | Rentier-Morgensport | 71.8 |
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Papa zieht den Schlitten | 63.4 |
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | Kinder graben einen Schneetunnel | 60.1 |
+| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | Po-Rutscher-Knäuel | 66.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
