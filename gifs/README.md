@@ -66,6 +66,10 @@ Im großen Kupferkessel rührt der Händler die Mandeln, der Zucker wird erst we
 Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge rutscht ihm über den Kopf, er wickelt sich selbst ein und kullert als Päckchen mit Schleife davon.  
 *An elf tries to tie a red ribbon around a blue parcel. The loop slips over his head, he winds himself up and rolls away as a parcel complete with bow.*
 
+**[`geschenke_verstecken`](geschenke_verstecken_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/geschenke_verstecken_64x16_vorschau.gif)  
+Mama schleicht mit einem Turm bunter Pakete zum Kleiderschrank, stopft sie hinein und drückt die Tür mit dem Rücken zu. Kaum ist sie weg, springt die Tür auf, alle Pakete purzeln heraus, und genau da kommt das Kind um die Ecke, Mama stellt sich breit davor und hält ihm die Augen zu.  
+*Mum sneaks to the wardrobe with a tower of colourful parcels, stuffs them in and pushes the door shut with her back. As soon as she leaves, the door springs open, all the parcels tumble out, and just then the child comes round the corner; Mum spreads herself in front and covers the child's eyes.*
+
 **[`geschenkerutsche`](geschenkerutsche_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/geschenkerutsche_64x16_vorschau.gif)  
 Ein Wichtel schubst bunte Pakete auf eine lange, geschwungene Rutsche, sie sausen hinab und landen auf einem wachsenden Stapel im Lager. Dann rutscht er jubelnd selbst hinterher, landet oben auf dem Stapel, und das letzte Paket fällt auf ihn.  
 *An elf pushes colourful parcels onto a long, winding slide; they whizz down and land on a growing pile in the store. Then he slides down after them, cheering, lands on top of the pile, and the last parcel drops onto him.*
