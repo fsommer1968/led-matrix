@@ -348,6 +348,10 @@ Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen he
 Zwei Wanderer kämpfen sich im grauen Schneetreiben zum Gipfelturm hinauf. Oben klart es auf, die Sonne kommt durch, über den Schwarzwaldhöhen leuchtet die Alpenkette, und die beiden reißen die Arme hoch.  
 *Two hikers struggle up to the summit tower through grey driving snow. At the top the sky clears, the sun breaks through, the Alps shine beyond the Black Forest hills and the two throw up their arms.*
 
+**[`fischotter`](fischotter_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
+Zwei Fischotter rutschen nachts bäuchlings eine verschneite Böschung hinab und platschen in den dunklen Fluss. Sie tauchen auf, klettern wieder hinauf und rutschen erneut, einer beim zweiten Mal auf dem Rücken.  
+*At night two otters slide belly-first down a snowy bank and splash into the dark river. They surface, climb back up and slide again, one of them on its back the second time.*
+
 **[`flockenfaenger`](flockenfaenger_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/flockenfaenger_64x16_vorschau.gif)  
 Ein Kind mit Bommelmütze steht abends im Schneefall und streckt die Zunge heraus. Die erste Flocke landet auf der Nase, die zweite verfehlt es, die dritte trifft – und das Kind hüpft vor Freude.  
 *A child in a bobble hat stands in the falling snow one evening with its tongue out. The first flake lands on its nose, the second misses, the third hits – and the child jumps for joy.*

@@ -422,6 +422,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | Buntspecht findet eine Larve | 71.2 |
 | [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | Schinken im Rauch | 70.1 |
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | Silvester | Abends im Thermalbad | 74.2 |
+| [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | Otter auf der Schneerutsche | 62.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
