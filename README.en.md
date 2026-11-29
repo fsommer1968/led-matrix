@@ -426,6 +426,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | swan on the ice | 74.3 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | moose in deep snow | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas between the ice floes | 50.8 |
+| [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile in the far north | 72.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

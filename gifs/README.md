@@ -608,6 +608,10 @@ Nach dem Tauwetter steht ein eingesackter Schneemann in Pfützen. In der Nacht f
 Unter der Schneedecke gräbt eine Maus einen Gang, das Hügelchen wandert mit. Sie schaut heraus, knabbert ein Samenkorn und taucht ab, als eine Eule vorbeifliegt.  
 *A mouse burrows a tunnel under the snow, the little bump moving along with it. It peeks out, nibbles a seed and dives back down as an owl flies past.*
 
+**[`schneemobil`](schneemobil_64x16.gif)** · 72.2 KB · [Vorschau / preview](../vorschau/schneemobil_64x16_vorschau.gif)  
+Ein gelbes Schneemobil saust mit langer Schneefahne über die weite Ebene im Norden, springt über eine Schneewelle und landet federnd. Hinter ihm bleibt eine Spur, die der Wind langsam verweht.  
+*A yellow snowmobile races across the wide northern plain trailing a long plume of snow, jumps over a snow wave and lands with a bounce. It leaves a track behind that the wind slowly blows away.*
+
 **[`schneepflug`](schneepflug_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/schneepflug_64x16_vorschau.gif)  
 Nachts fährt ein orangefarbener Schneepflug mit Blinklicht die Dorfstraße entlang. Er schiebt den Schnee zu einem Wall zur Seite, dahinter ist die Straße frei.  
 *At night an orange snowplough with a flashing light drives down the village street. It pushes the snow aside into a bank, leaving the road clear behind it.*
