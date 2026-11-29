@@ -52,7 +52,7 @@ WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
 SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz"]
 SILVESTER += SILVESTER_NEU
-WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn"]
+WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine"]
 ALLGEMEIN += WINTER_NEU
 FEST_NEU = ["weihnachtsmann_kamin", "kerze", "christkind", "barbarazweig", "wichtel_teig", "christbaumkauf", "postbote", "gluehwein", "strohsterne", "windlichter", "christstollen", "riesenrad", "keksdieb", "schlitten_beladen", "spieluhr", "modellbahn", "weihnachtskarte", "drehorgel", "spekulatius", "geschenkband", "kranz_binden", "vorlesen"]
 ALLGEMEIN += FEST_NEU
@@ -67,7 +67,7 @@ WEIHNACHTEN += WEIHNACHT_NEU
 # Was in keiner Geschichte steht, läuft am Ende jeder Runde.
 GESCHICHTEN = [
     ("Im verschneiten Dorf", ["stadt_schnee", "schneepflug", "postbote", "lichterhaus", "windlichter",
-                              "schneekugel", "zug", "pferdeschlitten", "nachtwaechter", "eiszapfen", "schneeschippen", "baeckerei", "flockenfaenger"]),
+                              "schneekugel", "zug", "pferdeschlitten", "nachtwaechter", "eiszapfen", "schneeschippen", "baeckerei", "flockenfaenger", "dachlawine"]),
     ("Weihnachtsmarkt", ["christbaumkauf", "weihnachtsmarkt", "gluehwein", "maronen", "lebkuchen", "glocken", "turmblasen", "riesenrad", "drehorgel"]),
     ("Weihnachtsbäckerei", ["plaetzchen", "wichtel_teig", "bratapfel", "kirschtorte", "strohsterne", "christstollen", "keksdieb", "spekulatius"]),
     ("Beim Weihnachtsmann", ["wunschzettel", "werkstatt", "geschenkeberg", "rentier_flugschule", "rentier",

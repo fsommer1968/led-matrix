@@ -370,6 +370,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Hofhund am Schwarzwaldhof | 74.0 |
 | [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | Auerhahnbalz im Morgenrot | 72.4 |
 | [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | Aufstieg zum Feldbergturm | 71.9 |
+| [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | Dachlawine trifft Passanten | 63.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

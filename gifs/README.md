@@ -224,6 +224,10 @@ Eine Schwarzwälderin mit Bollenhut stapft durch den Schnee zur Dorfkirche, die 
 Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert. Daneben wird Kakao eingeschenkt und bekommt Sahne, bunte Streusel und hüpfende Marshmallows.  
 *A red apple puffs up in the oven, its skin bursts and the filling bubbles. Next to it a mug of cocoa is poured and gets whipped cream, sprinkles and bouncing marshmallows.*
 
+**[`dachlawine`](dachlawine_64x16.gif)** · 63.1 KB · [Vorschau / preview](../vorschau/dachlawine_64x16_vorschau.gif)  
+Ein Passant mit roter Pudelmütze niest vor einem verschneiten Dorfhaus, da rutscht der Dachschnee ab und begräbt ihn. Aus dem Haufen schauen zwei Augen, er steht als Schneemann auf, schüttelt sich frei und stapft weiter.  
+*A passer-by in a red bobble hat sneezes in front of a snowy village house, the snow slides off the roof and buries him. Two eyes peer out of the heap, he rises as a snowman, shakes himself free and trudges on.*
+
 **[`eichhoernchen`](eichhoernchen_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/eichhoernchen_64x16_vorschau.gif)  
 Ein Eichhörnchen hüpft über den verschneiten Waldboden und sucht seine versteckten Nüsse. An der ersten Stelle findet es nichts und kratzt sich ratlos am Ohr, an der zweiten findet es die Nuss und knabbert sie auf.  
 *A squirrel hops across the snowy forest floor looking for its hidden nuts. At the first spot it finds nothing and scratches its ear, at the second it finds the nut and nibbles it up.*
