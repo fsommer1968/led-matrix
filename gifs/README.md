@@ -476,6 +476,10 @@ Nachts schiebt sich eine rote Pistenraupe mit Rundumlicht und Scheinwerfern den 
 Drei Kinder sausen nacheinander auf bunten Po-Rutschern den Hang hinab und drehen sich dabei immer schneller. Unten krachen sie ineinander, die Mützen fliegen, und alle lachen als Knäuel aus Armen, Beinen und Tellern.  
 *Three children whizz down the slope one after another on colourful plastic bum sleds, spinning faster and faster. At the bottom they crash into each other, hats fly, and all of them laugh in a tangle of arms, legs and sleds.*
 
+**[`polarfuchs`](polarfuchs_64x16.gif)** · 37.8 KB · [Vorschau / preview](../vorschau/polarfuchs_64x16_vorschau.gif)  
+Im weißen Schneesturm sind nur zwei Augen und eine schwarze Nase zu sehen. Als der Sturm sich legt und das Nordlicht erscheint, zeichnet sich der weiße Fuchs ab, lauscht, springt kopfüber in den Schnee und taucht mit einer Maus wieder auf.  
+*In the white blizzard only two eyes and a black nose can be seen. As the storm dies down and the northern lights appear, the white fox takes shape, listens, dives headfirst into the snow and comes up with a mouse.*
+
 **[`polarlicht`](polarlicht_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/polarlicht_64x16_vorschau.gif)  
 Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen und einer Hütte. Sterne funkeln, eine Sternschnuppe fällt, und aus dem Kamin steigt Rauch.  
 *Green, turquoise and violet curtains of northern lights ripple over snowy mountains and a hut. Stars twinkle, a shooting star falls and smoke rises from the chimney.*

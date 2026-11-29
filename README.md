@@ -401,6 +401,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | Dachs schaut aus dem Bau | 68.3 |
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | Raben streiten um die Nuss | 45.7 |
 | [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | Eisbrecher im Packeis | 57.6 |
+| [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | Polarfuchs im Schneesturm | 37.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
