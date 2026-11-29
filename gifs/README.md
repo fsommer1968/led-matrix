@@ -368,6 +368,10 @@ Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag f
 Ein Hermelin im weißen Winterfell ist im Schnee fast unsichtbar – man sieht nur Augen, Nase und die schwarze Schwanzspitze. Es taucht auf und ab, huscht umher und erschreckt dabei ein Rotkehlchen.  
 *A stoat in its white winter coat is almost invisible in the snow – only its eyes, nose and black tail tip show. It pops up and dives down, scurries about and startles a robin.*
 
+**[`hirsch`](hirsch_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/hirsch_64x16_vorschau.gif)  
+In einer Mondnacht tritt ein großer Rothirsch zwischen den Tannen auf die verschneite Lichtung. Sein Atem dampft, er schüttelt den Schnee vom Geweih und röhrt, dann zieht er gemächlich weiter.  
+*On a moonlit night a great red stag steps out between the firs into the snowy clearing. His breath steams, he shakes the snow from his antlers and bellows, then moves slowly on.*
+
 **[`holzfaeller`](holzfaeller_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/holzfaeller_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
 *On a snowy Black Forest slope a lumberjack in a checked jacket fells a fir. The trunk slides down to the river, where a raftsman ties it to his raft and poles away downstream.*
