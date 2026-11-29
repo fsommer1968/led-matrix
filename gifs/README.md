@@ -620,6 +620,10 @@ Ein Schwarzwaldhaus mit warmen Fenstern steht im Schneesturm, die Tannen biegen 
 Zwei Kinder graben von beiden Seiten mit Schaufeln einen Tunnel durch eine dicke Schneewand, der Schnee fliegt über die Schulter. In der Mitte bricht die letzte Wand, die Handschuhe treffen sich, und beide jubeln.  
 *Two children dig a tunnel with shovels from both sides through a thick wall of snow, tossing the snow over their shoulders. In the middle the last wall breaks, their mittens meet and both cheer.*
 
+**[`schwaene`](schwaene_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/schwaene_64x16_vorschau.gif)  
+Zwei weiße Schwäne gleiten nachts über den halb zugefrorenen See. Einer stemmt sich aufs Eis, rutscht mit gespreizten Flügeln, plumpst auf den Bauch und schlittert kopfüber zurück ins Wasser, während der andere würdevoll wegschaut.  
+*Two white swans glide across the half-frozen lake at night. One heaves itself onto the ice, slips with wings spread, flops onto its belly and slides headfirst back into the water while the other looks away with dignity.*
+
 **[`schwarzwald`](schwarzwald_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schwarzwald_64x16_vorschau.gif)  
 Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit Bollenhut kommt mit der Laterne heim. Darüber erscheint Buchstabe für Buchstabe „SCHWARZWALD“ in Bollenhut-Rot.  
 *A Black Forest farmhouse with a deep hipped roof in front of dark firs, and a girl in a Bollenhut comes home with her lantern. Above, “SCHWARZWALD” appears letter by letter in Bollenhut red.*
