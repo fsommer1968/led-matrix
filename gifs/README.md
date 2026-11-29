@@ -640,6 +640,10 @@ Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert �
 An einem grauen Tauwetter-Tag sackt der Schneemann im Regen zusammen, sein Hut rutscht schief, und er schaut traurig. Zwei Kinder rennen herbei, halten ihm einen roten Schirm über den Kopf und rücken den Hut zurecht, und der Schneemann lächelt wieder.  
 *On a grey day of thaw the snowman slumps in the rain, his hat slipping askew and his face sad. Two children run up, hold a red umbrella over his head and straighten his hat, and the snowman smiles again.*
 
+**[`trachtenkapelle`](trachtenkapelle_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/trachtenkapelle_64x16_vorschau.gif)  
+Vor einem verschneiten Schwarzwaldhaus spielt eine Blaskapelle in Tracht mit goldenen Instrumenten, eine Musikantin trägt den Bollenhut, bunte Noten steigen. Beim großen Tuba-Stoß rutscht der Schnee vom Dach auf den Tubisten, alle lachen, und er spielt einfach weiter.  
+*In front of a snowy Black Forest house a brass band in traditional dress plays golden instruments, one musician wearing the Bollenhut, and colourful notes rise. At a big blast from the tuba the snow slides off the roof onto the tuba player, everyone laughs, and he simply plays on.*
+
 **[`turmblasen`](turmblasen_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/turmblasen_64x16_vorschau.gif)  
 Auf dem Balkon des Kirchturms über dem Weihnachtsmarkt spielen ein Trompeter und ein Posaunist. Ihre Noten schweben abwechselnd und dann gemeinsam über Buden und Christbaum.  
 *A trumpeter and a trombonist play on the church tower balcony above the Christmas market. Their notes float over the stalls and the Christmas tree, first in turn and then together.*

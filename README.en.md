@@ -414,6 +414,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | an umbrella for the snowman | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost at the snowman | 68.4 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | the last jigsaw piece | 75.8 |
+| [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
