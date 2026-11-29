@@ -162,6 +162,10 @@ Ein Kind schreibt bei Kerzenschein eine Weihnachtskarte (nur Kringel, kein Text)
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
 *In the Christmas kitchen an elf climbs onto the mixing bowl, slips and tumbles head first into the dough. Shortly after, a gingerbread man in an elf hat appears.*
 
+**[`wichtelpost`](wichtelpost_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/wichtelpost_64x16_vorschau.gif)  
+Durch eine Rohrpost-Röhre sausen Kapseln herein, ploppen auf, und Wunschzettel flattern herab. Zwei Wichtel fangen sie und sortieren sie in ein buntes Regal, bis der letzte Zettel einem Wichtel auf dem Kopf landet.  
+*Capsules shoot in through a pneumatic tube, pop open and wish lists flutter down. Two elves catch them and sort them into a colourful shelf until the last note lands on one elf's head.*
+
 **[`windlichter`](windlichter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/windlichter_64x16_vorschau.gif)  
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
