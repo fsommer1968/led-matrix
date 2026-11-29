@@ -409,6 +409,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | New Year's Eve | doughnut with mustard | 73.8 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | New Year's Eve | confetti cannon | 71.0 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the Christmas tree sheds its needles | 71.2 |
+| [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | fondue evening | 74.0 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

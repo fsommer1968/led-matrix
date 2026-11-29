@@ -710,6 +710,10 @@ Silvesternacht im Schwarzwaldtal: Um Mitternacht schwingt die Kirchenglocke, aus
 Über dem Kupferkessel mit roter Bowle liegt der Zuckerhut auf der Feuerzange. Rum wird angezündet, blaue Flammen tanzen, der Zucker tropft in den Kessel, und dann werden die Gläser gefüllt.  
 *A sugarloaf rests on tongs over a copper pot of red punch. Rum is set alight, blue flames dance, the sugar drips into the pot, and then the glasses are filled.*
 
+**[`fondue`](fondue_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/fondue_64x16_vorschau.gif)  
+Vier lange Gabeln tauchen reihum Brotwürfel in den blubbernden Käse, lange Käsefäden ziehen sich. Einer Gabel rutscht das Brot in den Topf, alle stochern danach, bis eine es triumphierend mit einem riesigen Käsefaden herauszieht.  
+*Four long forks take turns dipping cubes of bread into the bubbling cheese, pulling long strings of cheese. One fork loses its bread in the pot, everyone fishes for it, until one pulls it out triumphantly with a huge string of cheese.*
+
 **[`geschenk_testen`](geschenk_testen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/geschenk_testen_64x16_vorschau.gif)  
 Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-weiße Hund jagt hinterher. Das Auto überschlägt sich an der Schanze, der Hund verbellt es, und am Ende jagt das Auto den Hund heim.  
 *A child tries out a new remote-control car in the snow while the black-and-white dog gives chase. The car flips over at the jump, the dog barks at it, and in the end the car chases the dog home.*
