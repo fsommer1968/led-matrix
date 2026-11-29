@@ -874,6 +874,10 @@ Bei jeder Rakete leuchtet das Wohnzimmerfenster bunt auf, der gefleckte Hund zit
 Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zum neuen Jahr, Funken sprühen und die neue Zahl leuchtet im Konfetti.  
 *The year number sits in the windows of a counter. The last wheel rolls over to the new year, sparks fly and the new number shines amid confetti.*
 
+**[`kinoabend`](kinoabend_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/kinoabend_64x16_vorschau.gif)  
+Die Familie sitzt mit einer großen Popcornschüssel auf dem Sofa, und das Fernsehlicht färbt alles abwechselnd blau, grün und rot. Bei einer spannenden Stelle zucken alle zusammen, Popcorn fliegt hoch, ein Kind versteckt sich hinter dem Kissen, und dann lachen alle.  
+*The family sits on the sofa with a big bowl of popcorn while the light from the TV turns everything blue, green and red in turn. At a tense moment everyone jumps, popcorn flies up, a child hides behind a cushion, and then they all laugh.*
+
 **[`kirchturm`](kirchturm_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/kirchturm_64x16_vorschau.gif)  
 Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glocke schlägt zwölfmal, und hinter den Dächern steigen Raketen auf.  
 *In the snowy village the church clock's hand moves to midnight. The bell strikes twelve, and rockets rise behind the rooftops.*

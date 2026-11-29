@@ -447,6 +447,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | the cat prefers the box | 75.9 |
 | [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Christmas | the family sings by the tree | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Christmas | shepherds by the fire see the star | 70.3 |
+| [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | New Year's Eve | movie night on the sofa | 72.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
