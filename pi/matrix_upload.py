@@ -223,6 +223,9 @@ def upload_zeile(bilder, n, dauer, je_bild, rssi, tempo, hell):
     lahm = [str(i + 1) for i, t in enumerate(je_bild) if t > LAHM]
     if lahm:                                    # regelmäßige Stellen → wohl Flash-Löschen in der Matrix
         zeit += f"über {LAHM * 1000:.0f} ms: Bild {' '.join(lahm)}, "
+    if len(je_bild) > 1:                        # die fünf langsamsten mit Zeit
+        top = sorted(range(len(je_bild)), key=je_bild.__getitem__, reverse=True)[:5]
+        zeit += "langsamste: " + ", ".join(f"Bild {i + 1} {1000 * je_bild[i]:.0f} ms" for i in top) + ", "
     return (f"{bilder} Bilder, {n} Bytes, {n / max(dauer, 0.001) / 1000:.1f} KB/s, {zeit}"
             f"RSSI beim Suchen {f'{rssi} dBm' if rssi is not None else 'unbekannt'}, "
             f"Tempo {tempo}, Helligkeit {hell}")
