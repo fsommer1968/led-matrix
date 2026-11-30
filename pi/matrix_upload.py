@@ -211,11 +211,18 @@ async def hochladen(m, bilder, tempo=75, hell=100, komprimiert=None):
                           getattr(m, "rssi", None), tempo, hell))
 
 
+LAHM = 0.2      # s: Bilder, die länger brauchen, werden mit Nummer im Journal genannt
+
+
 def upload_zeile(bilder, n, dauer, je_bild, rssi, tempo, hell):
     """Rest der Journalzeile: Rate, Zeit je Bild (Ø/max; gleichbleibend ~65–70 ms = Grenze der
     Matrix, stark schwankend = eher Funk) und RSSI – nur eine Momentaufnahme beim Suchen."""
-    zeit = (f"je Bild Ø {1000 * sum(je_bild) / len(je_bild):.0f} ms / max {1000 * max(je_bild):.0f} ms, "
-            if je_bild else "")
+    langsam = max(range(len(je_bild)), key=je_bild.__getitem__) if je_bild else 0
+    zeit = (f"je Bild Ø {1000 * sum(je_bild) / len(je_bild):.0f} ms / max {1000 * je_bild[langsam]:.0f} ms "
+            f"(Bild {langsam + 1}), " if je_bild else "")
+    lahm = [str(i + 1) for i, t in enumerate(je_bild) if t > LAHM]
+    if lahm:                                    # regelmäßige Stellen → wohl Flash-Löschen in der Matrix
+        zeit += f"über {LAHM * 1000:.0f} ms: Bild {' '.join(lahm)}, "
     return (f"{bilder} Bilder, {n} Bytes, {n / max(dauer, 0.001) / 1000:.1f} KB/s, {zeit}"
             f"RSSI beim Suchen {f'{rssi} dBm' if rssi is not None else 'unbekannt'}, "
             f"Tempo {tempo}, Helligkeit {hell}")
