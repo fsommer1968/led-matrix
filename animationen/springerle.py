@@ -1,316 +1,211 @@
-"""Springerle, die badischen Bildplätzchen. Zuerst von oben auf den Backtisch gesehen: Ein
-Nudelholz rollt den weißen Anisteig zu einer Platte aus, ein sehr dunkles Holzmodel senkt sich darauf,
-zwei Hände drücken es fest und heben es ab – in drei Feldern stehen Stern, Herz und Reiter als helle
-Linien im Teig. Das Teigrädchen fährt den Rand ab und trennt die drei viereckigen Plätzchen.
-Dann die Küche von der Seite: Die Springerle liegen auf dem Blech, im Fenster zieht der Mond vorbei,
-über Nacht trocknet ihre Oberfläche weiß. Am Morgen wird der Himmel hell, der Ofen heizt vor, der
-Topflappen schiebt das Blech hinein; in der Hitze heben sich die Plätzchen und bekommen gelbliche
-„Füßchen“, die Oberseite bleibt weiß. Die Runde blendet aus und wieder ein, ohne Sprung – 255 Bilder.
+"""Springerle, die badischen Bildplätzchen, in vier Schritten mit drei großen Plätzchen.
+1. Model: Auf dem Tisch liegt der ausgerollte Anisteig. Zwei Hände senken das dunkle Holzmodel mit
+   den drei geschnitzten Bildern (Herz, Stern, Tanne) darauf, drücken zweimal und heben es wieder ab –
+   die Bilder stehen hell im Teig.
+2. Schneiden: Ein Messer trennt den Streifen an zwei Stellen, die drei Stücke rücken auseinander.
+3. Trocknen: Es wird Nacht, die Mondsichel zieht über die Plätzchen, ihre Oberfläche wird Stufe um
+   Stufe weiß.
+4. Backen: Ofenwände, Blech und der glühende Heizstab erscheinen. Ein Springerle nach dem anderen
+   geht auf: Das weiße Bild hebt sich, darunter wächst das goldgelbe „Füßchen“.
+Zum Schluss dampfen sie kurz, das Blech wird nach rechts herausgezogen, dahinter rollt das
+Nudelholz schon den nächsten Teig aus – damit ist die Runde wieder am Anfang, ohne Sprung. 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum schwarzer Tisch und schwarze Wand, Teig, Model, Blech und
-Ofen als glatte Flächen, Bildmotive aus wenigen Linien, kleiner Mond. Holz sehr dunkel (Braun
-leuchtet auf den LEDs sonst orange), der Teig gedämpft elfenbein, das Relief hell. Kein Text.
+Sparsam gezeichnet: schwarzer Tisch, die Plätzchen als glatte Flächen mit einem Bild aus wenigen
+Punkten, Model, Ofen und Blech aus waagerechten Streifen (gleiche Nachbarspalten), drei Sterne.
+Holz sehr dunkel (Braun leuchtet auf den LEDs sonst orange), der Teig gedämpft, das Bild hell.
+Kein Text.
 """
 import math
 
-from basis import HAUT, HELLBRAUN, Bild, dimmen, mischen
+from basis import HAUT, Bild, dimmen, mischen
 
 NAME = "springerle"
 TITEL = "Springerle aus dem Model"
-MODELL = "Opus 5.5 hoch"
-
-RUNDE = 255
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-TEIG = (150, 142, 112)                         # große Fläche: gedämpft elfenbein
-RELIEF = (255, 250, 225)                       # helle Bildlinien
-RILLE = (60, 56, 42)                           # Rand des Bildfelds (Schatten)
-HOLZ = HELLBRAUN                               # Model und Nudelholz: sehr dunkel
-HOLZKANTE = (62, 25, 0)                        # Kante, eine Spur heller
-AERMEL = (170, 180, 215)
-STAHL = (205, 205, 225)
-# Seitenansicht
-OBERSEITE = [(170, 165, 140), (230, 228, 210), (255, 255, 245)]   # nass → getrocknet weiß
-SEITE = (130, 124, 98)
-FUSS = (235, 190, 60)                          # gelbliche Füßchen
-BLECH = (110, 115, 145)
-ARBEIT = (100, 100, 120)                       # Arbeitsplatte, Kante
-ARBEIT_UNTEN = (30, 30, 40)
-OFEN = (70, 70, 88)
-GRIFF = (170, 170, 190)
-STAB_KALT = (50, 8, 0)
-STAB = [(200, 45, 0), (255, 100, 0)]           # Heizstab glüht
-GLUT = (45, 8, 0)                              # Ofeninneres in der Hitze
-RAHMEN = (130, 140, 180)                       # Fensterrahmen
-HIMMEL = [(0, 0, 34), (70, 30, 90), (40, 80, 160), (110, 160, 230)]   # Nacht, Morgenrot, Morgen
+TEIG_ROH, TEIG_TROCKEN = (125, 112, 68), (135, 135, 150)        # Fläche des Plätzchens (gedämpft)
+BILD_ROH, BILD_TROCKEN = (250, 225, 140), (255, 255, 255)      # das erhabene Bild (hell)
+FUSS = (255, 185, 25)                                          # das Füßchen: goldgelb
+HOLZ = (49, 19, 0)                                             # Model und Nudelholz
+KERBE = (125, 55, 0)                                           # geschnitzte Bilder im Model
+HOLZ_HELL = (95, 42, 0)
+AERMEL = (0, 80, 220)
+KLINGE = (200, 215, 245)
+GRIFF = (200, 0, 0)
+NACHT = (0, 0, 40)
 MOND = (240, 230, 170)
-SONNE = (255, 200, 40)
 STERN = (255, 240, 200)
-LAPPEN = (220, 0, 30)                          # Topflappen
+STERNE = [(21, 1, 0, 26), (41, 3, 9, 34), (60, 2, 17, 30)]     # x, y, Phase, Periode
+WAND = (70, 70, 85)
+BLECH = (120, 125, 150)
+DAMPF = (95, 95, 110)
+GLUT = (55, 0, 0)                                              # Schein im Ofen
+STAB = [(0, 0, 0), (90, 0, 0), (200, 30, 0), (255, 90, 0)]     # Heizstab: aus, warm, heiß, glüht
 
-# ── Draufsicht: drei Bildfelder 9 × 9, Platte mit einem Pixel Rand ──
-FELD_X = [18, 28, 38]
-FELD_Y = 3
-PLATTE = (17, 2, 47, 12)                       # x0, y0, x1, y1
-MITTE_X = 32
+# ── Bilder im Model (9 breit, 7 hoch) ──────────────────────────────
+HERZ = [".XX...XX.", "XXXX.XXXX", "XXXXXXXXX", ".XXXXXXX.", "..XXXXX..", "...XXX...", "....X...."]
+STERNBILD = ["....X....", "...XXX...", "XXXXXXXXX", ".XXXXXXX.", "..XXXXX..", ".XXX.XXX.", ".X.....X."]
+TANNE = ["....X....", "...XXX...", "..XXXXX..", "...XXX...", "..XXXXX..", ".XXXXXXX.", "....X...."]
+MOTIVE = [HERZ, STERNBILD, TANNE]
+SICHEL = [".XXX", "XX..", "XX..", "XX..", ".XXX"]
 
-STERNBILD = ["x..x..x",
-             ".x.x.x.",
-             "..xxx..",
-             "xxx.xxx",
-             "..xxx..",
-             ".x.x.x.",
-             "x..x..x"]
-HERZ = [".xx.xx.",
-        "x..x..x",
-        "x.....x",
-        "x.....x",
-        ".x...x.",
-        "..x.x..",
-        "...x..."]
-REITER = ["..x....",
-          ".xxx..x",
-          "..x..xx",
-          "xxxxxx.",
-          "x.xxxx.",
-          "..x..x.",
-          ".x....x"]
-MOTIVE = [STERNBILD, HERZ, REITER]
+# ── Maße ───────────────────────────────────────────────────────────
+BREIT, HOCH = 13, 9                            # ein Springerle
+OBEN = 6                                       # Oberkante auf dem Tisch (Zeilen 6 bis 14)
+FELD_X = [11, 25, 39]                          # im Teigstreifen (dazwischen je eine Spalte für den Schnitt)
+ZIEL_X = [6, 25, 45]                           # nach dem Auseinanderrücken
+SCHNITT_X = [24, 38]
+STREIFEN = (11, 51)                            # Teigstreifen von bis
+MODEL = (9, 45, 11)                            # x, Breite, Höhe; sitzt gedrückt auf Zeilen 5 bis 15
+HAENDE = (17, 42)                              # linke Kante der beiden Hände
 
-# ── Seitenansicht ──
-S_X = [2, 11, 20]                              # linke Kante der Plätzchen auf dem Blech (7 breit)
-S_BREIT = 7
-BLECH_BREIT = 29
-OFEN_X0 = 33
-X_NACHT, X_OFEN = 1, 34                        # Lage des Blechs (linke Kante)
-BLECH_Y = 11
-FENSTER = (3, 1, 18, 8)
-
-# ── Ablauf ──
-A_EIN, A_ROLL, A_MODEL, A_DRUCK, A_HEBEN, A_BILD, A_RAD, A_RUHE, A_AUS = 0, 4, 30, 38, 50, 58, 70, 96, 105
-B_EIN, B_NACHT, B_MORGEN, B_HEIZ, B_REIN, B_BACK, B_FERTIG, B_AUS = 109, 113, 166, 182, 192, 206, 238, 251
+# ── Ablauf ─────────────────────────────────────────────────────────
+SENKEN_BIS, DRUCK_BIS, HEBEN_BIS = 12, 34, 47
+DRUCK = ((16, 21), (26, 31))                   # in diesen Bildern drücken die Hände das Model nieder
+# Messer: (Bild, x, Zeile der Spitze)
+MESSER = [(53, 24, -2), (57, 24, 5), (63, 24, 14), (65, 24, 14), (69, 24, 4), (73, 38, 4),
+          (79, 38, 14), (81, 38, 14), (87, 38, -2)]
+RUECKEN, RUECKEN_BIS = 89, 97
+NACHT_AN, MOND_AB, MOND_BIS, NACHT_AUS = 98, 101, 148, 150
+OFEN_AN = 152
+AUFGEHEN = (166, 180, 194)                     # Beginn je Plätzchen, alle 5 Bilder eine Zeile höher
+OFEN_AUS = 214
+RAUS = 232                                     # Blech fährt hinaus, das Nudelholz rollt den neuen Teig aus
+TEMPO = 3
 
 
 def weich(a):
     a = max(0.0, min(1.0, a))
-    return 0.5 - 0.5 * math.cos(math.pi * a)
+    return a * a * (3 - 2 * a)
 
 
-def blende(bild, f):
-    """Ganzes Bild abdunkeln (deutliche Stufen)."""
-    if f >= 1:
-        return
-    for zeile in bild.px:
-        for x, c in enumerate(zeile):
-            zeile[x] = dimmen(c, f)
+def motiv(bild, x, y, zeilen, farbe):
+    for dy, zeile in enumerate(zeilen):
+        for dx, c in enumerate(zeile):
+            if c == "X":
+                bild.setze(x + dx, y + dy, farbe)
 
 
-# ── Draufsicht ─────────────────────────────────────────────────────
-def platte(bild, a):
-    """Teig: a = 0 Klumpen, a = 1 fertig ausgerollte Platte."""
-    x0, y0, x1, y1 = PLATTE
-    hb = 4 + (x1 - x0) / 2 * a - 4 * a
-    hh = 2 + (y1 - y0) / 2 * a - 2 * a
-    hb, hh = round(max(4, hb)), round(max(2, hh))
-    cy = (y0 + y1) / 2
-    for y in range(round(cy - hh), round(cy + hh) + 1):
-        ecke = 1 if abs(y - cy) >= hh - 0.5 and a < 0.95 else 0     # runde Ecken, solange es rollt
-        bild.rechteck(MITTE_X - hb + ecke, y, 2 * hb + 1 - 2 * ecke, 1, TEIG)
-    return MITTE_X - hb, MITTE_X + hb
+def springerle(bild, x, nr, trocken, hub=0, mit_bild=True):
+    """Ein Plätzchen: Fläche mit Bild; hub Zeilen angehoben steht es auf dem Füßchen."""
+    t = trocken / 3
+    bild.rechteck(x, OBEN - hub, BREIT, HOCH, mischen(TEIG_ROH, TEIG_TROCKEN, t))
+    if mit_bild:
+        motiv(bild, x + 2, OBEN - hub + 1, MOTIVE[nr], mischen(BILD_ROH, BILD_TROCKEN, t))
+    if hub:
+        bild.rechteck(x + 1, OBEN + HOCH - hub, BREIT - 2, hub, FUSS)
+
+
+def model(bild, dy):
+    """Holzmodel mit den drei geschnitzten Bildern, darauf die beiden Hände; dy 0 = fest gedrückt."""
+    x, b, h = MODEL
+    bild.rechteck(x, 5 + dy, b, h, HOLZ)
+    for nr, fx in enumerate(FELD_X):
+        motiv(bild, fx + 2, 7 + dy, MOTIVE[nr], KERBE)
+    for hx in HAENDE:
+        bild.rechteck(hx, 0, 5, max(0, dy + 2), AERMEL)
+        bild.rechteck(hx, dy + 2, 5, 3, HAUT)
+
+
+def messer_lage(f):
+    for (f0, x0, y0), (f1, x1, y1) in zip(MESSER, MESSER[1:]):
+        if f0 <= f <= f1:
+            a = (f - f0) / (f1 - f0)
+            return round(x0 + (x1 - x0) * a), round(y0 + (y1 - y0) * a)
+    return None
+
+
+def messer(bild, x, spitze):
+    """Klinge zwei Spalten breit mit schräger Spitze (die Schneide sitzt im Schnitt), roter Griff."""
+    bild.rechteck(x, spitze - 6, 1, 7, KLINGE)
+    bild.rechteck(x + 1, spitze - 6, 1, 5, KLINGE)
+    bild.rechteck(x, spitze - 10, 2, 4, GRIFF)
 
 
 def nudelholz(bild, x):
-    x = round(x)
-    bild.rechteck(x, 1, 3, 14, HOLZ)
-    bild.rechteck(x + 1, 1, 1, 14, HOLZKANTE)
-    bild.rechteck(x, 0, 3, 1, HAUT)                                  # Hände an den Griffen
-    bild.rechteck(x, 15, 3, 1, HAUT)
-
-
-def model(bild, dy, druck=0):
-    """Holzmodel von oben (Rückseite), zwei Hände drücken darauf."""
-    x0, y0, x1, y1 = PLATTE
-    bild.rechteck(x0, y0 + dy, x1 - x0 + 1, y1 - y0 + 1, HOLZKANTE)
-    bild.rechteck(x0 + 1, y0 + 1 + dy, x1 - x0 - 1, y1 - y0 - 1, HOLZ)
-    for hx in (21, 40):
-        hy = 5 + dy + druck
-        bild.rechteck(hx, hy, 4, 3, HAUT)
-        bild.rechteck(hx, 0, 4, max(0, hy), AERMEL)
-
-
-def bildfelder(bild, glanz=-1):
-    for k, (fx, motiv) in enumerate(zip(FELD_X, MOTIVE)):
-        bild.rechteck(fx, FELD_Y, 9, 9, RILLE)
-        bild.rechteck(fx + 1, FELD_Y + 1, 7, 7, TEIG)
-        for y, zeile in enumerate(motiv):
-            for x, c in enumerate(zeile):
-                if c == "x":
-                    farbe = RELIEF if k != glanz else (255, 255, 255)
-                    bild.setze(fx + 1 + x, FELD_Y + 1 + y, farbe)
-
-
-# Weg des Teigrädchens: um den Rand, dann durch die beiden Lücken
-def _rad_weg():
-    x0, y0, x1, y1 = PLATTE
-    punkte = [(x, y0) for x in range(x0, x1 + 1)]
-    punkte += [(x1, y) for y in range(y0 + 1, y1 + 1)]
-    punkte += [(x, y1) for x in range(x1 - 1, x0 - 1, -1)]
-    punkte += [(x0, y) for y in range(y1 - 1, y0, -1)]
-    punkte += [(27, y) for y in range(y0, y1 + 1)]
-    punkte += [(37, y) for y in range(y1, y0 - 1, -1)]
-    return punkte
-
-
-RAD_WEG = _rad_weg()
-RAD_TEMPO = len(RAD_WEG) / (A_RUHE - A_RAD - 2)
-
-
-def teigrad(bild, x, y):
-    for dx, dy in ((0, 0), (-1, 0), (1, 0), (0, -1), (0, 1)):
-        bild.setze(x + dx, y + dy, STAHL)
-    bild.setze(x + 2, y - 2, STAHL)
-    bild.rechteck(x + 3, y - 4, 3, 2, HAUT)                           # Hand am Griff
-    bild.rechteck(x + 3, 0, 3, max(0, y - 4), AERMEL)
-
-
-def draufsicht(bild, f):
-    if f < A_ROLL:                                                    # Klumpen
-        platte(bild, 0)
-    elif f < A_MODEL:                                                 # ausrollen: hin, her, hin
-        t = (f - A_ROLL) / (A_MODEL - A_ROLL - 2)
-        a = weich(t)
-        links, rechts = platte(bild, a)
-        zug = (t * 3) % 2
-        zug = zug if zug <= 1 else 2 - zug
-        nudelholz(bild, links - 1 + (rechts - links) * weich(zug))
-    elif f < A_BILD:
-        platte(bild, 1)
-        if f < A_DRUCK:                                               # Model senkt sich von oben
-            model(bild, -round(14 * (1 - weich((f - A_MODEL + 1) / (A_DRUCK - A_MODEL)))))
-        elif f < A_HEBEN:                                             # zweimal fest drücken
-            t = f - A_DRUCK
-            model(bild, 0, 1 if (t // 3) % 2 else 0)
-        else:                                                         # abheben
-            bildfelder(bild)
-            model(bild, -round(15 * weich((f - A_HEBEN + 1) / (A_BILD - A_HEBEN))))
-    else:
-        if f < A_RAD + 2:
-            platte(bild, 1)
-            bildfelder(bild, (f - A_BILD) // 4 if f < A_BILD + 12 else -1)
-        else:                                                         # Rädchen schneidet den Rand ab
-            n = min(len(RAD_WEG), int((f - A_RAD - 1) * RAD_TEMPO))
-            platte(bild, 1)
-            for x, y in RAD_WEG[:n]:
-                bild.setze(x, y, (0, 0, 0))
-            bildfelder(bild, (f - A_RUHE) // 3 if f >= A_RUHE else -1)
-            if n < len(RAD_WEG):
-                teigrad(bild, *RAD_WEG[n])
-
-
-# ── Seitenansicht ──────────────────────────────────────────────────
-def himmel_stufe(f):
-    if f < B_MORGEN:
-        return 0
-    return min(3, (f - B_MORGEN) // 5 + 1)
-
-
-def kueche(bild, f, glut):
-    x0, y0, x1, y1 = FENSTER
-    stufe = himmel_stufe(f)
-    bild.rechteck(x0, y0, x1 - x0 + 1, y1 - y0 + 1, RAHMEN)
-    bild.rechteck(x0 + 1, y0 + 1, x1 - x0 - 1, y1 - y0 - 1, HIMMEL[stufe])
-    if stufe == 0:                                                    # Nacht: Sterne, Mond zieht vorbei
-        bild.setze(8, 3, dimmen(STERN, 1 if f % 24 < 16 else 0.5))
-        bild.setze(6, 6, dimmen(STERN, 1 if (f + 9) % 32 < 20 else 0.5))
-        mx = 4 + 14 * (f - B_EIN) / (B_MORGEN - B_EIN)
-        for dy, zeile in enumerate([".xx.", "xxxx", "xxxx", ".xx."]):
-            for dx, c in enumerate(zeile):
-                x = round(mx) - 1 + dx
-                if c == "x" and x0 < x < x1:                          # nur in der Scheibe
-                    bild.setze(x, 2 + dy, MOND)
-    elif stufe >= 2:                                                  # Sonne geht unten rechts auf
-        bild.kreis(15, 8 - stufe, 1.2, SONNE)
-    bild.rechteck(10, y0, 2, y1 - y0, RAHMEN)                         # Mittelpfosten
-    bild.rechteck(x0 - 1, y1 + 1, x1 - x0 + 3, 1, RAHMEN)             # Fensterbank
-    # Arbeitsplatte
-    bild.rechteck(0, 12, OFEN_X0, 1, ARBEIT)
-    bild.rechteck(0, 13, OFEN_X0, 3, ARBEIT_UNTEN)
-    # Ofen: Rahmen, Griff, Heizstäbe, Inneres
-    bild.rechteck(OFEN_X0, 0, 64 - OFEN_X0, 16, OFEN)
-    bild.rechteck(OFEN_X0 + 1, 2, 64 - OFEN_X0 - 2, 12, GLUT if glut else (0, 0, 0))
-    bild.rechteck(OFEN_X0 + 3, 0, 64 - OFEN_X0 - 6, 1, GRIFF)
-    stab = STAB[(f // 6) % 2] if glut == 2 else (STAB[0] if glut == 1 else STAB_KALT)
-    bild.rechteck(OFEN_X0 + 2, 3, 64 - OFEN_X0 - 4, 1, stab)
-    bild.rechteck(OFEN_X0 + 2, 13, 64 - OFEN_X0 - 4, 1, stab)
-
-
-def springerle_seite(bild, x, trocken, hub):
-    """Ein Plätzchen von der Seite: Oberseite, darunter Teig; hub hebt es auf Füßchen."""
-    boden = BLECH_Y - 1
-    if hub:
-        hinten = bild.hole(x, boden)                                  # Grund (schwarz oder Glut)
-        bild.rechteck(x, boden - hub + 1, S_BREIT, hub, FUSS)
-        if hub == 2:                                                  # Sockel: unten schmaler
-            bild.setze(x, boden, hinten)
-            bild.setze(x + S_BREIT - 1, boden, hinten)
-    oben = boden - hub - 1
-    bild.rechteck(x, oben, S_BREIT, 1, OBERSEITE[trocken])
-    bild.rechteck(x, oben + 1, S_BREIT, 1, SEITE if not hub else OBERSEITE[trocken])
-
-
-def seitenansicht(bild, f):
-    if f < B_HEIZ:
-        glut = 0
-    elif f < B_BACK:
-        glut = 1
-    elif f < B_FERTIG + 4:
-        glut = 2
-    else:
-        glut = 1 if f < B_FERTIG + 10 else 0
-    kueche(bild, f, glut)
-    if f < B_REIN:
-        bx = X_NACHT
-    else:
-        bx = round(X_NACHT + (X_OFEN - X_NACHT) * weich((f - B_REIN) / (B_BACK - B_REIN - 2)))
-    if f < B_NACHT + 15:
-        trocken = 0
-    elif f < B_NACHT + 35:
-        trocken = 1
-    else:
-        trocken = 2
-    hub = 0 if f < B_BACK + 8 else (1 if f < B_BACK + 20 else 2)
-    bild.rechteck(bx, BLECH_Y, BLECH_BREIT, 1, BLECH)
-    bild.setze(bx, BLECH_Y - 1, BLECH)
-    bild.setze(bx + BLECH_BREIT - 1, BLECH_Y - 1, BLECH)
-    for sx in S_X:
-        springerle_seite(bild, bx + sx, trocken, hub)
-    if B_REIN - 4 <= f < B_BACK + 4:                                  # Topflappen schiebt
-        if f < B_REIN:
-            lx = bx - 4 - (B_REIN - f)
-        elif f < B_BACK:
-            lx = bx - 4
-        else:
-            lx = bx - 4 - (f - B_BACK + 1) * 4
-        bild.rechteck(lx, BLECH_Y - 2, 4, 3, LAPPEN)
-        bild.rechteck(lx - 6, BLECH_Y - 1, 6, 2, AERMEL)
+    """Von oben gesehen: senkrechte Walze, fünf Spalten breit mit hellem Streifen, oben der Griff."""
+    bild.rechteck(x, 3, 5, 13, HOLZ_HELL)
+    bild.rechteck(x + 2, 3, 1, 13, KERBE)
+    bild.rechteck(x + 2, 0, 1, 3, HOLZ_HELL)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        bild = Bild()
-        if f < B_EIN:
-            draufsicht(bild, f)
-            if f < A_ROLL:
-                blende(bild, (f + 1) / 4)
-            elif f >= A_AUS:
-                blende(bild, (B_EIN - 1 - f) / 4)
-        else:
-            seitenansicht(bild, f)
-            if f < B_NACHT:
-                blende(bild, (f - B_EIN + 1) / 4)
-            elif f >= B_AUS:
-                blende(bild, (RUNDE - 1 - f) / 4)
+    for f in range(255):
+        # ── Hintergrund: Tisch, Nacht oder Ofen ──
+        nacht = NACHT_AN <= f < NACHT_AUS
+        ofen = 0                                                     # 0 aus … 3 glüht
+        if OFEN_AN <= f < OFEN_AUS:
+            ofen = min(3, (f - OFEN_AN) // 3 + 1)
+        elif OFEN_AUS <= f < OFEN_AUS + 6:
+            ofen = 2 - (f - OFEN_AUS) // 3
+        bild = Bild(NACHT if nacht else dimmen(GLUT, ofen / 3))
+        if nacht:
+            for x, y, phase, periode in STERNE:
+                bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+            if MOND_AB <= f < MOND_BIS:
+                a = (f - MOND_AB) / (MOND_BIS - MOND_AB)
+                motiv(bild, round(-5 + 70 * a), 1 - round(math.sin(math.pi * a)), SICHEL, MOND)
+        schub = TEMPO * (f - RAUS) if f >= RAUS else 0               # Blech fährt nach rechts hinaus
+        if ofen:
+            bild.rechteck(0, 0, 2, 16, dimmen(WAND, ofen / 3))
+            bild.rechteck(62, 0, 2, 16, dimmen(WAND, ofen / 3))
+            farbe = STAB[ofen]
+            if ofen == 3 and (f // 6) % 2:
+                farbe = (255, 50, 0)                                 # der Stab glüht ruhig pulsierend
+            bild.rechteck(4, 0, 56, 2, farbe)
+        if f >= OFEN_AN:
+            bild.rechteck(2 + schub, 15, 60, 1, BLECH if f >= OFEN_AN + 3 else dimmen(BLECH, 0.5))
+
+        # ── Teig und Plätzchen ──
+        if f < MESSER[0][0] or f >= RAUS:                            # Teigstreifen (glatt oder geprägt)
+            rechts = STREIFEN[1]
+            if f >= RAUS:
+                walze = -5 + schub                                   # das Nudelholz rollt ihn aus
+                rechts = min(rechts, walze - 1)
+                nudelholz(bild, walze)
+            bild.rechteck(STREIFEN[0], OBEN, rechts - STREIFEN[0] + 1, HOCH, TEIG_ROH)
+            if DRUCK[0][0] <= f < RAUS:
+                for nr, fx in enumerate(FELD_X):
+                    motiv(bild, fx + 2, OBEN + 1, MOTIVE[nr], BILD_ROH)
+        if MESSER[0][0] <= f < RUECKEN:                              # geprägter Streifen wird zerschnitten
+            bild.rechteck(STREIFEN[0], OBEN, STREIFEN[1] - STREIFEN[0] + 1, HOCH, TEIG_ROH)
+            for nr, fx in enumerate(FELD_X):
+                motiv(bild, fx + 2, OBEN + 1, MOTIVE[nr], BILD_ROH)
+            lage = messer_lage(f)
+            for k, sx in enumerate(SCHNITT_X):
+                tief = 0                                             # so weit ist der Schnitt schon
+                if f >= MESSER[2 + 4 * k][0]:
+                    tief = 14
+                elif lage and lage[0] == sx and f >= MESSER[1 + 4 * k][0]:
+                    tief = lage[1]
+                if tief >= OBEN:
+                    bild.rechteck(sx, OBEN, 1, tief - OBEN + 1, (0, 0, 0))
+            if lage:
+                messer(bild, *lage)
+        if RUECKEN <= f:                                             # drei einzelne Springerle
+            a = weich((f - RUECKEN) / (RUECKEN_BIS - RUECKEN))
+            trocken = 0
+            if f >= MOND_AB:
+                trocken = min(3, int((f - MOND_AB) / (MOND_BIS - MOND_AB) * 4.2))
+            for nr in range(3):
+                x = round(FELD_X[nr] + (ZIEL_X[nr] - FELD_X[nr]) * a) + schub
+                hub = max(0, min(3, (f - AUFGEHEN[nr]) // 5 + 1)) if f >= AUFGEHEN[nr] else 0
+                springerle(bild, x, nr, trocken, hub)
+                if OFEN_AUS + 4 <= f < RAUS:                         # frisch gebacken: ein Dampffähnchen
+                    k = ((f + 3 * nr) // 4) % 2 * 2 - 1
+                    for y, dx in ((2, 0), (1, k), (0, 0)):
+                        bild.setze(x + 6 + dx, y, DAMPF)
+
+        # ── Model mit den Händen ──
+        if f < HEBEN_BIS:
+            if f < SENKEN_BIS:
+                dy = -16 + round(15 * weich(f / SENKEN_BIS))
+            elif f < DRUCK_BIS:
+                dy = 0 if any(a <= f < b for a, b in DRUCK) else -1
+            else:
+                dy = -1 - round(15 * weich((f - DRUCK_BIS) / (HEBEN_BIS - DRUCK_BIS)))
+            model(bild, dy)
         liste.append(bild)
     return liste

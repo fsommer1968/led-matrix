@@ -426,14 +426,14 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | Schwan auf dem Eis | 74.3 |
 | [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | Spatzen baden im Schnee | 70.7 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | Elch im tiefen Schnee | 74.7 |
-| [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | Orcas zwischen den Schollen | 50.8 |
+| [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | Orcas zwischen den Schollen | 59.5 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | Schneemobil im hohen Norden | 72.2 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | Huskywelpen toben im Schnee | 75.3 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | Der Hufschmied | 75.2 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | Flammkuchen aus dem Holzofen | 74.7 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | Bratwurst für den Dackel | 75.9 |
 | [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | Der Zauberer und das Kaninchen | 73.7 |
-| [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle aus dem Model | 39.4 |
+| [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle aus dem Model | 45.8 |
 | [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer Augen leuchten | 69.6 |
 | [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | Heimlich Teig naschen | 73.2 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | Die Geschenkerutsche | 70.7 |

@@ -425,14 +425,14 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | swan on the ice | 74.3 |
 | [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | sparrows bathing in snow | 70.7 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | elk in deep snow | 74.7 |
-| [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 50.8 |
+| [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 59.5 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 72.2 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 75.3 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 75.2 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | sausage stall and a waiting dog | 75.9 |
 | [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | magician and rabbit | 73.7 |
-| [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle cookies | 39.4 |
+| [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle cookies | 45.8 |
 | [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer cookies with faces | 69.6 |
 | [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | sneaking cookie dough | 73.2 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | parcel slide | 70.7 |

@@ -174,9 +174,9 @@ Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen u
 Beim Weihnachtsmann laufen Holzklötze übers Fließband in die Spielzeugmaschine. Funken sprühen, heraus kommen Auto, Teddy und Lok, und ein Wichtel testet jedes Stück.  
 *At Santa's workshop wooden blocks ride the conveyor belt into the toy machine. Sparks fly, out come a car, a teddy and a train, and an elf tests each one.*
 
-**[`springerle`](springerle_64x16.gif)** · 39.4 KB · [Vorschau / preview](../vorschau/springerle_64x16_vorschau.gif)  
-Badische Springerle: Ein dunkles Holzmodel drückt Stern, Herz und Reiter in den Anisteig. Die Plätzchen trocknen und gehen im Ofen mit ihren typischen Füßchen auf.  
-*Baden Springerle cookies: a dark wooden mould presses a star, heart and horseman into the aniseed dough. The cookies dry and rise in the oven, forming their typical little feet.*
+**[`springerle`](springerle_64x16.gif)** · 45.8 KB · [Vorschau / preview](../vorschau/springerle_64x16_vorschau.gif)  
+Zwei Hände drücken ein dunkles Holzmodel mit Herz, Stern und Tanne auf den Teigstreifen, ein Messer schneidet ihn in drei große Springerle. Über Nacht zieht die Mondsichel darüber und die Plätzchen trocknen weiß; im glühenden Ofen geht eins nach dem anderen auf und hebt sich auf sein goldgelbes Füßchen. Zum Schluss dampfen sie, das Blech fährt hinaus und das Nudelholz rollt den nächsten Teig aus.  
+*Two hands press a dark wooden mould with a heart, a star and a fir tree onto the strip of dough, and a knife cuts it into three large Springerle biscuits. Overnight the crescent moon passes above and the biscuits dry white; in the glowing oven they rise one after another, each lifting onto its golden foot. At the end they steam, the tray slides out and the rolling pin rolls out the next dough.*
 
 **[`sternkarte`](sternkarte_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/sternkarte_64x16_vorschau.gif)  
 Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und plant die Route für Heiligabend. Mit dem goldenen Zeigestab tippt er Stern um Stern an, und eine Punktlinie leuchtet auf.  
@@ -556,9 +556,9 @@ Der Nachtwächter mit Laterne und Hellebarde geht nachts durch die verschneite D
 Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreimal hüpft eine Nuss in seinen Mund, der Kiefer schnappt zu und die Schale springt weg.  
 *A nutcracker from the Ore Mountains stands next to a pile of walnuts. Three times a nut hops into his mouth, his jaw snaps shut and the shell flies off.*
 
-**[`orca`](orca_64x16.gif)** · 50.8 KB · [Vorschau / preview](../vorschau/orca_64x16_vorschau.gif)  
-Zwei Orcas ziehen zwischen den Eisschollen ihre Kreise, ein kleiner Pinguin schaut ihnen zu. Sie springen in hohem Bogen aus dem Wasser, und der Pinguin staunt.  
-*Two orcas circle between the ice floes while a little penguin watches. They leap high out of the water and the penguin is amazed.*
+**[`orca`](orca_64x16.gif)** · 59.5 KB · [Vorschau / preview](../vorschau/orca_64x16_vorschau.gif)  
+Polarmeer in der blau-rosa Dämmerung mit drei Eisschollen: Zwei hohe Rückenflossen ziehen in den Lücken, dann springt ein großer Orca mit weißem Bauch und Augenfleck im Bogen über die mittlere Scholle, der Pinguin links reißt die Flügel hoch und schaut ihm verdutzt nach. Der zweite Orca springt zurück und platscht direkt neben dem Pinguin ins Wasser, die Scholle schaukelt, der Pinguin schüttelt sich und hebt ratlos die Flügel.  
+*Polar sea in blue and pink twilight with three ice floes: two tall dorsal fins cruise in the gaps, then a large orca with white belly and eye patch leaps in an arc over the middle floe while the penguin on the left throws up its flippers and stares after it, baffled. The second orca leaps back and splashes down right beside the penguin, the floe rocks, the penguin shakes itself and raises its flippers in a shrug.*
 
 **[`pferdeschlitten`](pferdeschlitten_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/pferdeschlitten_64x16_vorschau.gif)  
 Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite Dorf, sein Atem dampft. Am Weg stehen Kinder und winken, die Häuser ziehen vorbei.  

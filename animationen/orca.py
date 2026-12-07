@@ -1,21 +1,22 @@
-"""Orca: Dunkles Polarmeer in der rosa-violetten Dämmerung des hohen Nordens, drei Eisschollen
-liegen nebeneinander auf dem Wasser, hinten am Horizont treiben zwei kleine Schollen langsam vorbei.
-Vorn ziehen zwei hohe schwarze Rückenflossen ihre Kreise. Ein kleiner Pinguin auf der linken
-Scholle dreht den Kopf hin und her. Links taucht eine Flosse ab, und der erste Orca (schwarz,
-weißer Augenfleck, weißer Bauch) springt in hohem Bogen aus der Lücke über die mittlere Scholle in
-die rechte Lücke (Spritzer); der Pinguin reißt die Flügel hoch und schaut verdutzt hin und her.
-Dann springt der zweite von rechts zurück und taucht direkt neben dem Pinguin ein; die Welle
-schaukelt die Scholle, der Pinguin wankt, kippt fast um und fängt sich wieder. Danach kreisen die
-Flossen wieder. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Orca: Polarmeer in der Dämmerung des hohen Nordens, der Himmel in vier Bändern von Blau nach
+Rosa, davor drei Eisschollen mit zwei Lücken. Links auf der Scholle steht ein Pinguin (acht Pixel
+hoch) und schaut aufs Wasser, in den Lücken ziehen zwei hohe schwarze Rückenflossen. Die linke
+Flosse taucht ab, und der erste Orca springt groß im Bogen aus der linken Lücke über die mittlere
+Scholle in die rechte: schwarzer Rücken mit hoher Finne vor dem hellen Himmel, weißer Bauch, weißer
+Augenfleck, Brustflosse, Fluke. Der Pinguin reißt die Flügel hoch, hüpft und schaut dem Sprung nach,
+dann dreht er sich nach vorn, blinzelt und hebt ratlos die Flügel. Der zweite Orca springt von
+rechts zurück und taucht direkt neben dem Pinguin ein: Gischt fliegt, die Scholle schaukelt, der
+Pinguin schüttelt sich und schaut wieder verdutzt. Danach tauchen beide Flossen wieder auf – die
+Runde geht ohne Sprung in sich über, 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum waagerechte Bänder (Himmel, Meer – alle Spalten
-gleich), Schollen aus zwei Zeilen, kein Schnee, ein Stern, wenige Spritzer. Das Orca-Schwarz
-liegt vor dem hellen Dämmerhimmel und den hellen Schollen, das Wasser ist gedämpft dunkelblau.
-Anders als Wal (türkise Dämmerung, Eisberge, Fontäne), Pinguine (Mond, Lichterkette) und
-Eisbrecher (geschlossenes Eis, Schiff): offenes Wasser zwischen Schollen, zwei Sprünge im Bogen.
-Alles, was sich wiederholt (Flossenkreise, treibende Schollen, Wellen), hat eine Periode, die in
-255 aufgeht.
+Sparsam gezeichnet (07.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum Himmel und Meer als waagerechte Bänder (alle Spalten
+gleich), flache Schollen, kein Schnee, ein kleiner Mond; die Bytes gehen in den Orca. Schwarz ist
+auf den LEDs aus: Orca, Flossen und Pinguin stehen deshalb als Schattenriss vor dem hellen Himmel,
+nie vor dem dunklen Wasser (unter der Wasserlinie wird nichts von ihnen gezeichnet).
+Der Orca ist kein festes Bildchen: Sein Körper liegt auf der Sprungbahn (Parabel) und biegt sich
+mit ihr, jedes Pixel bekommt seine Farbe aus Lage längs (u, Fluke → Schnauze) und quer (d, Bauch →
+Rücken) zum Körper. Der zweite Sprung ist der erste, gespiegelt.
 """
 import math
 
@@ -23,128 +24,228 @@ from basis import B, Bild
 
 NAME = "orca"
 TITEL = "Orcas zwischen den Schollen"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# Himmel in Bändern: oben dunkel, zum Horizont hin rosa-violett heller (dahinter die Orcas)
-HIMMEL = [(0, 2, (14, 20, 70)), (2, 3, (34, 34, 108)), (5, 2, (74, 48, 124)), (7, 2, (116, 58, 112))]
-STERN = (255, 240, 200)
-FERNE = (40, 50, 112)                          # fernes Wasser am Horizont
-MEER = (0, 20, 62)                             # große Fläche: gedämpft dunkelblau
-WELLE = (30, 70, 140)
-KANTE = (205, 222, 250)                        # Oberseite der Schollen
-EIS = (62, 102, 178)                           # Seite der Schollen
-FERN_EIS = (120, 145, 205)                     # kleine Schollen am Horizont
-GISCHT = (200, 225, 255)
+# Himmel in Bändern (Zeile, Höhe, Farbe): hell genug, dass Schwarz davor als Schattenriss steht
+HIMMEL = [(0, 3, (30, 44, 124)), (3, 3, (62, 54, 146)), (6, 3, (112, 62, 150)), (9, 3, (176, 78, 130))]
+MOND = (240, 230, 170)
+MEER = (0, 22, 66)                             # große Fläche: gedämpft dunkelblau
+WELLE = (24, 70, 150)
+KANTE = (215, 228, 250)                        # Oberseite der Schollen
+EIS = (70, 120, 200)                           # Seite der Schollen
+GISCHT = (215, 235, 255)
 SCHWARZ = (0, 0, 0)
 WEISS = (255, 255, 255)
+BAUCH = (235, 240, 255)
 SCHNABEL = (255, 120, 0)
+BRUST = (255, 200, 40)
 
-HORIZONT, EIS_Y, WASSER_Y = 9, 10, 12          # Horizontzeile, Oberseite der Schollen, Wasserfläche
-SCHOLLEN = [(0, 18), (29, 10), (51, 13)]       # links (Pinguin), Mitte, rechts: x, Breite
-LUECKE_L, LUECKE_R = 23, 46                    # Mitte der beiden Lücken
-HOEHE = 10                                     # so hoch springen sie (über die mittlere Scholle)
-FERN = [(6, 5), (37, 3)]                       # kleine Schollen am Horizont: Start-x, Breite
+WASSER = 12                                    # erste Wasserzeile; Schollen-Oberseite in Zeile 11
+SCHOLLEN = [(0, 13), (28, 41), (56, 63)]       # von–bis; dazwischen die Lücken 14–27 und 42–55
+WELLEN = [(3, 14, 0, 51), (19, 13, 20, 85), (33, 14, 30, 51), (47, 13, 60, 85), (59, 14, 10, 51),
+          (24, 15, 40, 85), (51, 15, 5, 51)]   # x, Zeile, Phase, Periode (teilt 255)
 
-# Orca im Sprung (Blick nach rechts), 13 breit: k schwarz, w weiß (Augenfleck, Bauch)
-ORCA = ["......k......",
-        ".....kk......",
-        "k..kkkkkkkk..",
-        "kkkkkkkkkwkk.",
-        "k...kwwwwwwkk"]
-# Rückenflosse beim Kreisen (Blick nach rechts): hoch und schmal, darunter der Rücken
-FLOSSE = ["..k..",
-          ".kk..",
-          ".kk..",
-          "kkkkk"]
-# Pinguin, 7 breit (außen nur die hochgerissenen Flügel): k schwarz, w weiß, o Schnabel und Füße
-PING_VORN = ["..kkk..", "..kok..", ".kwwwk.", ".kwwwk.", "..o.o.."]
-PING_RECHTS = ["..kkk..", "..kkwo.", "..kww..", "..kww..", "...oo.."]
-PING_LINKS = [z[::-1] for z in PING_RECHTS]
-PING_STAUNT = ["..kkk..", "k.kok.k", ".kwwwk.", "..www..", "..o.o.."]    # Flügel hoch, verdutzt
-PING_X = 6
-FARBEN = {"k": SCHWARZ, "w": WEISS, "o": SCHNABEL}
-
-# Ablauf (Bildnummern)
-SPRUNG = 32                                    # Dauer eines Sprungs
-A_TAUCHT, A_SPRINGT = 30, 40                   # links taucht die Flosse ab, der erste springt nach rechts
-B_TAUCHT, B_SPRINGT = 58, 100                  # rechts taucht die Flosse ab, der zweite springt nach links
-SCHAUKELT = B_SPRINGT + SPRUNG                 # seine Welle schaukelt die Scholle
-L_WIEDER, R_WIEDER = 146, 156                  # die Flossen tauchen wieder auf
-KREIS = 85                                     # Flossen kreisen (teilt 255)
+# ── Sprungbahn: Parabel von der linken in die rechte Lücke ─────────
+MITTE, HALB, SCHEITEL, LINIE = 34.5, 14.0, 5.5, 11.5     # Scheitel bei x 34,5; Wasserlinie bei y 11,5
+SPIEGEL = 69                                   # zweiter Sprung: x → 69 − x
+LAENGE = 23.0                                  # Körper von der Schwanzwurzel (u = 0) bis zur Schnauze
+TEMPO = 1.5                                    # Pixel je Bild längs der Bahn
+SPRUNG = 42                                    # Bilder, bis auch die Fluke wieder im Wasser ist
+EINTAUCHEN = 24                                # so viele Bilder nach dem Start trifft die Schnauze das Wasser
+SPRUNG_1, SPRUNG_2 = 36, 132
 
 
-def flosse(bild, f, mitte, phase, von, bis):
-    """Rückenflosse auf einem flachen Kreis vor den Schollen; wächst beim Auftauchen, schrumpft beim
-    Abtauchen (von/bis: sichtbare Bilder, über das Rundenende hinweg)."""
-    if not (von <= f < bis):
+def _bahn():
+    """Punkte der Bahn im Abstand 0,2 längs des Bogens: (s, x, y, tx, ty); s = 0 an der Wasserlinie links."""
+    k = (LINIE - SCHEITEL) / HALB ** 2
+    punkte, s, naechst = [], 0.0, 0.0
+    x, dx = MITTE - HALB - 14, 0.01
+    roh = []
+    while x < MITTE + HALB + 14:
+        steig = 2 * k * (x - MITTE)
+        roh.append((s, x, SCHEITEL + k * (x - MITTE) ** 2, steig))
+        s += math.hypot(1, steig) * dx
+        x += dx
+    s0 = min(roh, key=lambda p: abs(p[1] - (MITTE - HALB)))[0]
+    for s, x, y, steig in roh:
+        if s >= naechst:
+            n = math.hypot(1, steig)
+            punkte.append((s - s0, x, y, 1 / n, steig / n))
+            naechst = s + 0.2
+    return punkte
+
+
+BAHN = _bahn()
+
+
+def _dicke(u):
+    """Halbe Körperdicke: dünne Schwanzwurzel, dickste Stelle hinter dem Kopf, runde Schnauze."""
+    if u < 0 or u > LAENGE:
+        return 0.0
+    if u < 3:
+        return 1.1
+    if u < 12:
+        return 1.1 + 1.7 * (u - 3) / 9
+    if u <= 18:
+        return 2.8
+    return 2.8 * math.sqrt(max(0.0, 1 - ((u - 18) / 5) ** 2))
+
+
+def _orca_farbe(u, d):
+    """Farbe an der Stelle u längs (0 Schwanzwurzel … 23 Schnauze), d quer (+ Rücken, − Bauch)."""
+    r = _dicke(u)
+    if 0 <= u <= LAENGE and abs(d) <= r:
+        if 16.8 <= u <= 19.6 and 0.45 <= d <= 1.6:                   # Augenfleck
+            return WEISS
+        if 7 <= u <= 22.3 and d <= -0.35 * r:                        # Bauch und Kinn; der Schwanz bleibt schwarz
+            return WEISS
+        if 7.5 <= u <= 10.5 and d <= 0.2 * r:                        # Flankenfleck hinter der Finne
+            return WEISS
+        return SCHWARZ
+    if 10.3 <= u <= 14.8 and d > 0:                                  # Rückenfinne, hoch und leicht nach hinten
+        hoch = 3.7 * (14.8 - u) / 3.3 if u >= 11.5 else 3.7 * (u - 10.3) / 1.2
+        if d <= r + hoch:
+            return SCHWARZ
+    if d < 0:                                                        # Brustflosse: Paddel nach hinten unten
+        ax, ay, bx, by = 16.6, -2.3, 13.4, -4.9
+        t = max(0.0, min(1.0, ((u - ax) * (bx - ax) + (d - ay) * (by - ay)) / ((bx - ax) ** 2 + (by - ay) ** 2)))
+        if math.hypot(u - ax - t * (bx - ax), d - ay - t * (by - ay)) <= 0.95:
+            return SCHWARZ
+    if -2.4 <= u < 1.5:                                              # Fluke: Fächer mit Kerbe
+        if abs(d) <= 0.9 + (1.5 - u) * 0.5 and not (u < -1.3 and abs(d) < 0.5):
+            return SCHWARZ
+    return None
+
+
+def orca(bild, t, spiegeln):
+    """Zeichnet den springenden Orca t Bilder nach dem Start, nur über der Wasserlinie."""
+    kopf = -1.0 + TEMPO * t
+    punkte = [p for p in BAHN if kopf - LAENGE - 3.2 <= p[0] <= kopf + 0.4]
+    if not punkte:
         return
-    hoch = min(4, f - von + 1, bis - f)
-    w = 2 * math.pi * (f + phase) / KREIS
-    x = round(mitte + 9 * math.cos(w))
-    y = 14 + round(math.sin(w))                # vorn tiefer, hinten höher
-    rechts = math.sin(w) < 0                   # Laufrichtung
-    zeilen = FLOSSE[4 - hoch:]
-    bild.figur(x - 2, y - hoch + 1, zeilen, FARBEN, spiegeln=not rechts)
-    bild.setze(x + (3 if rechts else -3), y, GISCHT)                  # Bugwelle
+    x_von = min(p[1] for p in punkte) - 7
+    x_bis = max(p[1] for p in punkte) + 7
+    for py in range(WASSER):
+        for px in range(B):
+            x = SPIEGEL - px if spiegeln else px
+            if not x_von <= x <= x_bis:
+                continue
+            s, cx, cy, tx, ty = min(punkte, key=lambda p: (x - p[1]) ** 2 + (py - p[2]) ** 2)
+            farbe = _orca_farbe(s - (kopf - LAENGE), (x - cx) * ty - (py - cy) * tx)
+            if farbe is not None:
+                bild.setze(px, py, farbe)
 
 
-def orca_sprung(bild, t, xa, xb):
-    """Orca springt in hohem Bogen von xa nach xb; t von 0 bis 1. Er wird in Flugrichtung gedreht
-    (jedes Bildpixel holt sich seinen Punkt aus der Figur, so bleibt er geschlossen); unter der
-    Wasserfläche verschwindet er."""
-    x = xa + (xb - xa) * t
-    yc = 13 - HOEHE * 4 * t * (1 - t)
-    steigung = -HOEHE * 4 * (1 - 2 * t) / abs(xb - xa)               # in Blickrichtung
-    w = max(-1.0, min(1.0, math.atan(steigung)))
-    c, s = math.cos(w), math.sin(w)
-    links = xb < xa
-    for sy in range(max(0, math.floor(yc - 8)), min(WASSER_Y, math.ceil(yc + 8))):
-        for sx in range(math.floor(x - 8), math.ceil(x + 9)):
-            rx, ry = sx - x, sy - yc
-            if links:
-                rx = -rx
-            u, v = c * rx + s * ry, -s * rx + c * ry
-            spalte, zeile = round(u + 6), round(v + 2)
-            if 0 <= spalte < 13 and 0 <= zeile < 5 and ORCA[zeile][spalte] != ".":
-                bild.setze(sx, sy, FARBEN[ORCA[zeile][spalte]])
+# ── Gischt ─────────────────────────────────────────────────────────
+# Tropfen: (Versatz x, vx, vy, Verzug) – steigen aus der Wasserlinie und fallen zurück
+ABSPRUNG = [(-3, -0.45, 1.0, 0), (3, 0.3, 1.1, 1), (-4, -0.7, 0.8, 3), (4, 0.5, 0.9, 5), (-3, -0.3, 1.2, 7),
+            (2, 0.25, 0.9, 10)]
+PLATSCH = [(-3, -0.7, 1.5, 0), (3, 0.6, 1.6, 1), (-2, -0.35, 1.8, 2), (2, 0.3, 1.75, 4), (-4, -1.0, 1.15, 3),
+           (4, 0.9, 1.2, 5), (-1, -0.15, 1.5, 8), (1, 0.2, 1.6, 10), (-3, -0.5, 1.2, 12), (3, 0.55, 1.1, 14),
+           (-2, -0.25, 1.3, 16), (2, 0.3, 1.0, 18)]
 
 
-def spritzer(bild, t, x):
-    """Wenige Tropfen und ein kurzer heller Ring an der Eintauch-/Auftauchstelle (t Bilder danach)."""
-    if 0 <= t < 8:
-        h = [1, 2, 3, 3, 2, 1, 0, 0][t]
-        for dx in (-2, 2):
-            if h:
-                bild.setze(x + dx * (1 + t // 4), WASSER_Y - h, GISCHT)
-        if t < 6:
-            bild.setze(x - 3 - t // 2, WASSER_Y, WELLE)
-            bild.setze(x + 3 + t // 2, WASSER_Y, WELLE)
+KRONE = [2, 3, 5, 6, 6, 5, 5, 4, 3, 3, 2, 2, 1, 1]              # Höhe der Schaumkrone je Bild
 
 
-def kippen(f):
-    """Neigung der mittleren Scholle: nach jeder Landung schaukelt sie und beruhigt sich."""
-    n = 0.0
-    for start, stark in ((A_SPRINGT + SPRUNG, 0.7), (SCHAUKELT, 1.6)):
-        t = f - start
-        if 0 <= t < 40:
-            n += stark * math.exp(-t / 14) * math.sin(2 * math.pi * t / 14)
-    return n
+def gischt(bild, k, x0, tropfen, spiegeln, schaum):
+    """Tropfen k Bilder nach dem Aufschlag um x0; dazu Schaum auf der Wasserlinie, der auseinanderläuft."""
+    for dx, vx, vy, verzug in tropfen:
+        j = k - verzug
+        if j < 0:
+            continue
+        y = LINIE - (vy * j - 0.11 * j * j)
+        x = x0 + dx + vx * j
+        if y < LINIE:
+            bild.setze(SPIEGEL - x if spiegeln else x, y, GISCHT)
+    if schaum and 0 <= k < 34:
+        mitte = SPIEGEL - x0 if spiegeln else x0
+        if k < len(KRONE):                                           # Krone: zwei Säulen, die auseinandergehen
+            for seite in (-1, 1):
+                x = round(mitte) + seite * (2 + k // 4)
+                bild.rechteck(x, WASSER - KRONE[k], 1, KRONE[k], GISCHT)
+                bild.rechteck(x - seite, WASSER - KRONE[k] + 2, 1, max(0, KRONE[k] - 2), GISCHT)
+        if k < 18:                                                   # Schaumteppich an der Eintauchstelle
+            for x in range(round(mitte) - 4, round(mitte) + 5):
+                bild.setze(x, WASSER, GISCHT)
+        else:                                                        # zwei Wellen laufen nach außen
+            weg = 3 + (k - 18) // 3
+            for seite in (-1, 1):
+                x = round(mitte) + seite * weg
+                if all(not a <= x <= b for a, b in SCHOLLEN):
+                    bild.rechteck(x, WASSER, 2, 1, WELLE)
 
 
-def pinguin(f, n):
-    """Welche Haltung der Pinguin hat."""
-    if abs(n) > 0.6:
-        return PING_STAUNT
-    for start in (A_SPRINGT, B_SPRINGT):       # beide Sprünge sieht er rechts von sich
-        t = f - start
-        if -6 <= t < SPRUNG + 16:
-            if SPRUNG * 0.3 <= t < SPRUNG * 0.6:
-                return PING_STAUNT             # hoch über ihm: Flügel hoch
-            if t < SPRUNG + 2:
-                return PING_RECHTS
-            return (PING_VORN, PING_LINKS, PING_VORN, PING_RECHTS)[(t // 3) % 4]   # verdutzt: hin und her
-    u = f % 51                                 # sonst: Kopf hin und her
-    return PING_LINKS if u < 17 else (PING_VORN if u < 25 else PING_RECHTS if u < 43 else PING_VORN)
+# ── Rückenflossen in den Lücken ────────────────────────────────────
+FLOSSE = ["...k...", "...k...", "..kk...", "..kkk..", ".kkkkk."]
+# (Mitte, Phase, [(auf ab Bild, ab ab Bild), …]) – auftauchen 6 Bilder, abtauchen 8 Bilder
+FLOSSEN = [(20.5, 0.0, [(196, 279)]), (48.5, 2.2, [(216, 303), (100, 120)])]
+
+
+def flossen(bild, f):
+    for mitte, phase, zeiten in FLOSSEN:
+        for auf, ab in zeiten:
+            g = f if f >= auf else f + 255                           # Fenster dürfen über das Rundenende laufen
+            if not auf <= g < ab + 8:
+                continue
+            tief = max(0, 5 - (g - auf)) if g < ab else min(5, (g - ab + 1) * 5 // 8 + 1)
+            w = 2 * math.pi * f / 85 + phase
+            x = round(mitte + 3 * math.sin(w))
+            rechts = math.cos(w) >= 0
+            for dy, zeile in enumerate(FLOSSE):
+                y = 7 + dy + tief
+                if y < WASSER:
+                    bild.figur(x - 3, y, [zeile], {"k": SCHWARZ}, spiegeln=rechts)
+            if tief < 4:                                             # Kielwasser hinter der Flosse
+                bild.rechteck(x - (5 if rechts else -3), WASSER, 3, 1, WELLE)
+
+
+# ── Pinguin ────────────────────────────────────────────────────────
+RUMPF_S = [".kkyw..", ".kkwww.", ".kkwww.", "..kww..", "..o.o.."]          # von der Seite, Blick nach rechts
+RUMPF_V = [".kwywk.", ".kwwwk.", ".kwwwk.", "..www..", "..o.o.."]          # von vorn
+SEITE = ["..kkk..", "..kkeo.", "..kkk.."] + RUMPF_S
+HOCH = ["..kkko.", "..kke..", "..kkk.."] + RUMPF_S                         # schaut dem Sprung nach
+VORN = ["..kkk..", "..eke..", "..kok.."] + RUMPF_V
+VORN_ZU = ["..kkk..", "..kkk..", "..kok.."] + RUMPF_V                      # blinzelt
+ACHSEL = ["..kkk..", "..eke..", "..kok..", "kkwywkk", "..www..", "..www..", "..www..", "..o.o.."]
+SCHRECK = ["k.kkk.k", "k.eke.k", ".kkokk.", "..wow..", "..www..", "..www..", "..www..", "..o.o.."]
+P_FARBEN = {"k": SCHWARZ, "e": WEISS, "o": SCHNABEL, "w": BAUCH, "y": BRUST}
+P_X = 4
+
+
+def pinguin_pose(f):
+    """Liefert (Zeilen, gespiegelt, dx, dy) für Bild f."""
+    if f < SPRUNG_1 + 2:                                             # schaut aufs Wasser, blinzelt nach vorn
+        return (VORN if 8 <= f < 20 else SEITE), False, 0, 0
+    if f < SPRUNG_1 + 12:                                            # Schreck: der Orca schießt heraus
+        return SCHRECK, False, 0, -1 if f < SPRUNG_1 + 8 else 0
+    if f < SPRUNG_1 + 27:
+        return HOCH, False, 0, 0
+    if f < 84:
+        return SEITE, False, 0, 0
+    if f < 120:                                                      # verdutzt: nach vorn, blinzeln, Flügel heben
+        if f in (90, 91, 98, 99):
+            return VORN_ZU, False, 0, 0
+        return (ACHSEL if 104 <= f < 114 else VORN), False, 0, 0
+    if f < SPRUNG_2 + 4:
+        return SEITE, False, 0, 0
+    if f < SPRUNG_2 + EINTAUCHEN - 3:                                # der zweite kommt auf ihn zu
+        return HOCH, False, 0, 0
+    if f < SPRUNG_2 + EINTAUCHEN + 16:                               # Platsch direkt nebenan: zurückweichen
+        return SCHRECK, False, -1, -1 if f < SPRUNG_2 + EINTAUCHEN + 5 else 0
+    if f < 196:                                                      # schüttelt sich
+        return SEITE, (f // 3) % 2 == 0, 0, 0
+    if f < 226:
+        if f in (201, 202, 209, 210):
+            return VORN_ZU, False, 0, 0
+        return (ACHSEL if 214 <= f < 224 else VORN), False, 0, 0
+    return SEITE, False, 0, 0
+
+
+def schaukeln(f):
+    """Die linke Scholle schaukelt nach dem zweiten Platsch: +1 = tiefer."""
+    k = f - (SPRUNG_2 + EINTAUCHEN + 3)
+    return (1, 0, -1, 0, 1, 0)[k // 6] if 0 <= k < 36 else 0
 
 
 def bilder():
@@ -153,40 +254,29 @@ def bilder():
         bild = Bild(MEER)
         for y0, h, farbe in HIMMEL:
             bild.rechteck(0, y0, B, h, farbe)
-        bild.setze(57, 1, STERN)
-        bild.rechteck(0, HORIZONT, B, 1, FERNE)
-        for x0, b in FERN:                     # kleine Schollen treiben einmal je Runde durchs Bild
-            for k in range(b):
-                bild.setze((x0 + k + f * B // 255) % B, HORIZONT, FERN_EIS)
-        schub = f * 17 // 255                  # Wellen im Vordergrund
-        for x in range(B):
-            if (x + schub) % 17 < 2:
-                bild.setze(x, 15, WELLE)
-        # Sprünge (hinter den Schollen)
-        if A_SPRINGT <= f < A_SPRINGT + SPRUNG:
-            orca_sprung(bild, (f - A_SPRINGT) / (SPRUNG - 1), LUECKE_L, LUECKE_R)
-        if B_SPRINGT <= f < B_SPRINGT + SPRUNG:
-            orca_sprung(bild, (f - B_SPRINGT) / (SPRUNG - 1), LUECKE_R, LUECKE_L)
-        # Schollen; die mittlere schaukelt
-        n = kippen(f)
-        for i, (x0, b) in enumerate(SCHOLLEN):
-            for x in range(x0, x0 + b):
-                d = round(n * (x - (x0 + b / 2 - 0.5)) / (b / 2)) if i == 0 else 0
-                bild.setze(x, EIS_Y + d, KANTE)
-                bild.setze(x, EIS_Y + 1 + d, EIS)
-                if d < 0:
-                    bild.setze(x, EIS_Y + 2 + d, EIS)
-        # Pinguin: lehnt sich mit der Scholle
-        lehnt = n * 1.4
-        for dy, zeile in enumerate(pinguin(f, n)):
-            bild.figur(round(PING_X + lehnt * (4 - dy) / 4), EIS_Y - 5 + dy, [zeile], FARBEN)
-        for t0, x in ((A_SPRINGT, LUECKE_L), (A_SPRINGT + SPRUNG - 3, LUECKE_R),
-                      (B_SPRINGT, LUECKE_R), (B_SPRINGT + SPRUNG - 3, LUECKE_L)):
-            spritzer(bild, f - t0, x)
-        # Rückenflossen vorn: links und rechts je ein Kreis
-        flosse(bild, f, 14, 8, -999, A_TAUCHT)
-        flosse(bild, f, 14, 8, L_WIEDER, 999)
-        flosse(bild, f, 48, 50, -999, B_TAUCHT)
-        flosse(bild, f, 48, 50, R_WIEDER, 999)
+        bild.rechteck(57, 1, 2, 4, MOND)                             # kleiner runder Mond rechts oben
+        bild.rechteck(56, 2, 4, 2, MOND)
+        for x, y, phase, periode in WELLEN:                          # ruhige Wellenstriche
+            if (f + phase) % periode < periode * 0.55:
+                bild.rechteck(x + ((f + phase) % periode > periode * 0.27), y, 3, 1, WELLE)
+        flossen(bild, f)
+        for start, spiegeln in ((SPRUNG_1, False), (SPRUNG_2, True)):
+            t = f - start
+            if 0 <= t < SPRUNG:
+                orca(bild, t, spiegeln)
+            if 0 <= t < 30:
+                gischt(bild, t, MITTE - HALB, ABSPRUNG, spiegeln, False)
+            if 0 <= t - EINTAUCHEN < 40:
+                gischt(bild, t - EINTAUCHEN, MITTE + HALB, PLATSCH, spiegeln, True)
+        tief = schaukeln(f)
+        for nr, (a, b) in enumerate(SCHOLLEN):
+            dy = tief if nr == 0 else 0
+            for y in (WASSER - 1, WASSER, WASSER + 1):               # Platz der Scholle erst leeren
+                if nr == 0:
+                    bild.rechteck(a, y, b - a + 1, 1, HIMMEL[3][2] if y < WASSER else MEER)
+            bild.rechteck(a, WASSER - 1 + dy, b - a + 1, 1, KANTE)
+            bild.rechteck(a, WASSER + dy, b - a + 1, 1, EIS)
+        zeilen, gespiegelt, dx, dy = pinguin_pose(f)
+        bild.figur(P_X + dx, 3 + dy + tief, zeilen, P_FARBEN, spiegeln=gespiegelt)
         liste.append(bild)
     return liste

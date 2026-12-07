@@ -165,14 +165,14 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 133 | schwaene | WINTER_NEU | Tiere im Winterwald | Schwäne auf dem eisfreien Seeufer, einer schlittert aufs Eis und landet unelegant | Opus 5.5 hoch | eingespielt |
 | 134 | spatzenbad | WINTER_NEU | Tiere im Winterwald | Spatzen baden im Pulverschnee, plustern sich, Schneewolken | Opus 5.5 hoch | eingespielt |
 | 135 | elch | WINTER_NEU | Hoher Norden | Elch stapft durch tiefen Schnee, schüttelt das Geweih, Schnee rieselt | Opus 5.5 hoch | eingespielt |
-| 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Opus 5.5 hoch | eingespielt |
+| 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Fable xhigh | gebaut |
 | 137 | schneemobil | WINTER_NEU | Hoher Norden | Schneemobil saust über die Ebene, springt über eine Welle, Schneefahne | Opus 5.5 hoch | eingespielt |
 | 138 | huskywelpen | WINTER_NEU | Hoher Norden | Huskywelpen tollen im Schnee, einer zieht am Schwanz der Mutter | Opus 5.5 hoch | eingespielt |
 | 139 | schmied | FEST_NEU | Weihnachtsmarkt | Schmied am Mittelaltermarkt hämmert ein Hufeisen, Funken sprühen, es zischt im Wasser | Opus 5.5 hoch | eingespielt |
 | 140 | flammkuchen | FEST_NEU | Weihnachtsmarkt | Holzofen, Flammkuchen wird eingeschossen, Blasen werfen, kommt knusprig heraus | Opus 5.5 hoch | eingespielt |
 | 141 | bratwurststand | FEST_NEU | Weihnachtsmarkt | Grill mit Würsten, Rauch, eine Wurst rollt herunter, der Hund wartet schon | Opus 5.5 hoch | eingespielt |
 | 142 | zauberer | FEST_NEU | Weihnachtsmarkt | Zauberer zieht ein Kaninchen aus dem Zylinder, es hat eine Weihnachtsmütze auf | Opus 5.5 hoch | eingespielt |
-| 143 | springerle | FEST_NEU | Weihnachtsbäckerei | Badische Springerle: Teig ins Bildmodel, über Nacht trocknen, im Ofen gehen sie auf (Füßchen) | Opus 5.5 hoch | eingespielt |
+| 143 | springerle | FEST_NEU | Weihnachtsbäckerei | Badische Springerle: Teig ins Bildmodel, über Nacht trocknen, im Ofen gehen sie auf (Füßchen) | Fable xhigh | gebaut |
 | 144 | linzer_augen | FEST_NEU | Weihnachtsbäckerei | Marmelade auf Plätzchen, Deckel mit Loch drauf, Puderzucker, rote Augen leuchten | Opus 5.5 hoch | eingespielt |
 | 145 | teig_naschen | FEST_NEU | Weihnachtsbäckerei | Kind nascht heimlich Teig, Mama dreht sich um, Kind pfeift unschuldig | Opus 5.5 hoch | eingespielt |
 | 146 | geschenkerutsche | FEST_NEU | Beim Weihnachtsmann | Pakete sausen über eine lange Rutsche ins Lager, ein Wichtel rutscht mit | Opus 5.5 hoch | eingespielt |
