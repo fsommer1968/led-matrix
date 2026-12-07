@@ -123,7 +123,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 91 | kasperle | FEST_NEU | Weihnachtsmarkt | Puppentheater: eine Handpuppe jagt ein Drächlein, die Kinder jubeln | Opus 5.5 hoch | eingespielt |
 | 92 | lebkuchenherz | FEST_NEU | Weihnachtsmarkt | Herz wird mit Zuckerguss-Kringeln verziert (ohne Text) und überreicht | Opus 5.5 hoch | eingespielt |
 | 93 | zimtsterne | FEST_NEU | Weihnachtsbäckerei | Ausstechen, weiß glasieren, Stern für Stern aufs Blech | Opus 5.5 hoch | eingespielt |
-| 94 | lebkuchenhaus_bauen | FEST_NEU | Weihnachtsbäckerei | Wände werden geklebt, das Dach rutscht, mit Zuckerguss gerettet, Süßigkeiten drauf | Opus 5.5 hoch | eingespielt |
+| 94 | lebkuchenhaus_bauen | FEST_NEU | Weihnachtsbäckerei | Wände werden geklebt, das Dach rutscht, mit Zuckerguss gerettet, Süßigkeiten drauf | Fable xhigh | gebaut |
 | 95 | vanillekipferl | FEST_NEU | Weihnachtsbäckerei | Kipferl werden in Zucker gewälzt, Zuckerwolke, die Nase wird weiß | Fable xhigh | gebaut |
 | 96 | spielzeugband | FEST_NEU | Beim Weihnachtsmann | Fließband: aus Klötzen werden Auto, Teddy, Eisenbahn, Wichtel testen | Opus 5.5 hoch | eingespielt |
 | 97 | weihnachtsmann_anziehen | FEST_NEU | Beim Weihnachtsmann | Stiefel an, Gürtel zu eng, der Knopf springt ab | Opus 5.5 hoch | eingespielt |
@@ -161,7 +161,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 129 | bergwacht | HEIMAT | Schwarzwald | Bergwacht bringt einen Skifahrer mit dem Akja ins Tal, Blaulicht am Hang | Opus 5.5 hoch | eingespielt |
 | 130 | thermalbad | SILVESTER_NEU | Zwischen den Jahren | Dampfendes Thermalbecken im Schnee, Badende mit Schneemützen, eine Flocke landet auf der Nase | Opus 5.5 hoch | eingespielt |
 | 131 | specht | WINTER_NEU | Tiere im Winterwald | Buntspecht hämmert am Stamm, Rinde fliegt, er findet eine Larve | Opus 5.5 hoch | eingespielt |
-| 132 | fischotter | WINTER_NEU | Tiere im Winterwald | Fischotter rutschen bäuchlings die Schneeböschung hinab ins Wasser, immer wieder | Opus 5.5 hoch | eingespielt |
+| 132 | fischotter | WINTER_NEU | Tiere im Winterwald | Fischotter rutschen bäuchlings die Schneeböschung hinab ins Wasser, immer wieder | Fable xhigh | gebaut |
 | 133 | schwaene | WINTER_NEU | Tiere im Winterwald | Schwäne auf dem eisfreien Seeufer, einer schlittert aufs Eis und landet unelegant | Opus 5.5 hoch | eingespielt |
 | 134 | spatzenbad | WINTER_NEU | Tiere im Winterwald | Spatzen baden im Pulverschnee, plustern sich, Schneewolken | Opus 5.5 hoch | eingespielt |
 | 135 | elch | WINTER_NEU | Hoher Norden | Elch stapft durch tiefen Schnee, schüttelt das Geweih, Schnee rieselt | Opus 5.5 hoch | eingespielt |

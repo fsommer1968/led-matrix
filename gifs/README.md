@@ -106,9 +106,9 @@ Ein kleines Karussell auf dem Weihnachtsmarkt mit Feuerwehrauto, Pferd und Schwa
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
 *Two hands bind fir sprigs one by one around a straw ring until it becomes a thick wreath. Then four red candles and bows go in, and the first candle is lit.*
 
-**[`lebkuchenhaus_bauen`](lebkuchenhaus_bauen_64x16.gif)** · 60.0 KB · [Vorschau / preview](../vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif)  
-Kinderhände kleben die Wände eines Lebkuchenhauses mit Zuckerguss zusammen. Eine Dachplatte rutscht ab und wird gerettet, dann fallen bunte Bonbons aufs Dach.  
-*Children's hands glue the walls of a gingerbread house together with icing. One roof panel slips and is rescued, then colourful sweets rain onto the roof.*
+**[`lebkuchenhaus_bauen`](lebkuchenhaus_bauen_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif)  
+Auf dem Küchentisch schieben zwei Kinderhände die Hälften einer großen Lebkuchen-Giebelwand zusammen, die Spritztüte klebt die Fuge mit weißem Zuckerguss, dann werden zwei Dachplatten aufgelegt. Die rechte Platte rutscht hinunter und lehnt schief am Haus, eine Hand schiebt sie zurück, ein dicker Gussklecks am First läuft über beide Dachseiten und hält sie fest. Zum Schluss fallen bunte Süßigkeiten aufs Dach, in den Fenstern geht Licht an und das fertige Haus wird zur Seite weggezogen.  
+*On the kitchen table two children's hands push the halves of a large gingerbread gable wall together, a piping bag glues the seam with white icing, then two roof slabs are laid on. The right slab slides down and leans crooked against the house, a hand pushes it back up, and a thick blob of icing on the ridge runs down both sides of the roof and holds it in place. Finally colourful sweets drop onto the roof, the windows light up and the finished house is pulled away to the side.*
 
 **[`lebkuchenherz`](lebkuchenherz_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/lebkuchenherz_64x16_vorschau.gif)  
 Am Marktstand verziert die Bäckerin ein großes Lebkuchenherz mit Zuckerguss-Kringeln (ohne Schrift). Die Kundin bekommt es überreicht und strahlt.  
@@ -424,9 +424,9 @@ Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen he
 Zwei Wanderer stemmen sich im dunklen Schneetreiben vornübergebeugt den Hang zum Gipfelturm hinauf, der Wind treibt Schneefahnen heran, vom Turm sieht man nur Schattenriss und Lichter. Dann zieht die Wolkenkante ab: blauer Himmel, Sonne, der Turm steht hell da und in der Ferne erscheinen die Berge. Die beiden richten sich auf, reißen am Turm die Arme hoch und gehen hinein, während schon die nächste Schneewand heranzieht.  
 *Two hikers lean into the dark driving snow on their way up the slope to the summit tower; the wind drives streaks of snow, and only the tower's outline and lights can be seen. Then the edge of the cloud moves off: blue sky, sun, the tower stands bright and distant mountains appear. The two straighten up, throw up their arms at the tower and go inside while the next wall of snow is already approaching.*
 
-**[`fischotter`](fischotter_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
-Nachts am Fluss rutschen zwei Fischotter bäuchlings die verschneite Böschung hinab ins Wasser. Sie klettern wieder hinauf und rutschen immer wieder.  
-*At night by the river two otters slide down the snowy bank on their bellies into the water. They climb back up and slide again and again.*
+**[`fischotter`](fischotter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
+Zwei Fischotter rutschen nacheinander bäuchlings eine hellblaue Eisbahn im verschneiten Hang hinunter und platschen mit aufspritzender Gischt in den Teich. Ihre Köpfe mit hellen Schnauzen tauchen auf, schauen und blinzeln, dann steigen beide ans Ufer und hoppeln mit krummem Rücken die Bahn wieder hinauf aus dem Bild. Vorn stehen zwei kleine Tannen, über dem Wasser der Mond.  
+*Two otters slide belly-down one after the other along a pale blue ice chute on a snowy slope and plunge into the pond with a burst of spray. Their heads with pale muzzles pop up, look around and blink, then both climb ashore and bound back up the chute with arched backs and out of the picture. Two small firs stand in the foreground, the moon hangs above the water.*
 
 **[`flockenfaenger`](flockenfaenger_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/flockenfaenger_64x16_vorschau.gif)  
 Ein Kind mit Bommelmütze steht abends im Schneefall und streckt die Zunge heraus. Die erste Flocke landet auf der Nase, die zweite verfehlt es, die dritte trifft – und das Kind hüpft vor Freude.  
