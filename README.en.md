@@ -392,9 +392,9 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | reindeer warm-up | 71.8 |
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | dad pulls the sledge | 63.4 |
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | digging a snow tunnel | 60.1 |
-| [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | learning to skate | 50.8 |
+| [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | learning to skate | 55.3 |
 | [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sledge pile-up | 66.2 |
-| [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | chamois on the rocks | 68.2 |
+| [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | chamois on the rocks | 72.6 |
 | [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | stag in the moonlight | 71.7 |
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | kingfisher at the ice hole | 65.5 |
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | ravens quarrel over a nut | 45.7 |
@@ -416,7 +416,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost revives the snowman | 68.4 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.3 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | clockmaker assembles a movement | 74.2 |
-| [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | horn-sledge race | 75.0 |
+| [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | horn-sledge race | 71.7 |
 | [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | smoking Black Forest ham | 70.1 |
 | [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | mountain rescue with the Akja | 73.9 |
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | New Year's Eve | thermal pool in the snow | 74.2 |

@@ -1,200 +1,253 @@
-"""Gämsen im Fels: klarer Wintertag im Gebirge, hinten blasse Gipfel, vorn vier verschneite
-Felsstufen mit Abgründen dazwischen. Eine Gämse (sehr dunkles Winterfell, helles Gesicht mit
-schwarzem Streifen durchs Auge, kleine nach hinten gebogene Hörner) kommt von links, schaut sich
-um und springt in Bögen von Fels zu Fels; bei jedem Absprung und jeder Landung bröselt Schnee von
-der Kante und rieselt in die Tiefe. Ihr Kitz lugt erst hinter ihr hervor und folgt dann Sprung für
-Sprung, zögert vor der breitesten Kluft, tritt vor und wieder zurück, während die Mutter sich
-umdreht und es lockt – dann wagt es den Satz, und ein dicker Klumpen Schnee bricht von der
-Kante. Zusammen springen beide rechts aus dem Bild. Anfang und Ende zeigen dieselben leeren
-Felsen – 255 Bilder.
+"""Gämse im Fels: Abend im Gebirge, hinten ein blasser Grat, vorn drei verschneite Felsen mit
+zwei dunklen Klüften dazwischen, links und rechts je eine Zinne. Eine Gämse (dunkles Winterfell,
+helles Gesicht mit dunklem Zügel, zwei nach hinten gebogene Krickel, heller Spiegel) steht links,
+ihr Atem dampft, sie äugt in die Kluft, duckt sich und setzt hinüber auf den mittleren Fels,
+dann hinauf auf den rechten. Dort steht sie eine Weile, wendet, atmet aus und springt denselben
+Weg zurück. Bei jedem Absprung und jeder Landung stiebt Schnee unter den Hufen auf und bröselt
+von den Kanten in die Tiefe. Links senkt sie den Kopf an die Zinne, dreht sich um und steht
+wieder wie am Anfang – 255 Bilder, die Runde schließt ohne Sprung.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Himmel in waagerechten Streifen, Felsen mit glatten
-Flanken (gleiche Nachbarspalten), Gipfel in langen Stufen, kein Schneefall – nur die Brösel.
-Das braune Fell ist sehr dunkel gehalten (leuchtet auf den LEDs sonst orange) und steht immer
-vor hellem Himmel oder Schnee.
+Sparsam gezeichnet (07.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum Himmel in zwei Streifen, ein Grat in langen Stufen,
+Felsen mit senkrechten Wänden (gleiche Nachbarspalten), ein Stern, kein Schneefall – nur die
+Brösel. Das Fell ist sehr dunkles Braun (leuchtet auf den LEDs sonst orange) und steht immer vor
+dem helleren Abendhimmel; die schwarzen Krickel sind dort als Schattenriss zu sehen.
 """
-import math
-
-from basis import B, H, Bild
+from basis import B, H, Bild, dimmen
 
 NAME = "gaemse"
 TITEL = "Gämsen im Fels"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# Wintertag: oben kräftiges Blau, zum Horizont heller (je Zeile eine Farbe)
-HIMMEL = [(30, 62, 150)] * 3 + [(52, 86, 170)] * 3 + [(80, 112, 188)] * 4 + [(104, 132, 198)] * 6
-BERG = (128, 138, 186)                         # ferne Gipfel, blass
-BERG_SCHNEE = (190, 200, 238)
-TAL = (78, 92, 148)                            # Dunst in der Tiefe
-FELS = (74, 74, 92)
-FELS_DUNKEL = (44, 44, 58)                     # Schattenseite
-KANTE = (215, 225, 250)                        # Schneehaube der Felsen
-FLECK = (170, 180, 222)                        # Schneeflecken in der Flanke
-BROESEL = (235, 240, 255)
+HIMMEL_OBEN = (12, 30, 104)                    # Abendhimmel, Zeilen 0–5
+HIMMEL_UNTEN = (22, 50, 140)
+FERN = (58, 76, 150)                           # ferner Grat, blass
+TIEFE = (6, 12, 44)                            # die Klüfte: dunkel ab Zeile 12
+ATEM = (150, 160, 200)
+FELS = (72, 74, 98)
+FELS_SCHATTEN = (38, 40, 60)                   # Schattenseite (rechts)
+KANTE = (215, 225, 250)                        # Schneekappe
+BROESEL = (240, 244, 255)
+STERN = (255, 240, 200)
+STERNE = [(43, 2, 13, 40)]                     # x, y, Phase, Periode (jeder Stern kostet ~2 KB)
 
-# Gämse (Blick nach rechts): f Fell, d Läufe, h Horn, g helles Gesicht, s schwarzer Streifen
-FELL = (33, 15, 4)                             # Helligkeitsstufe 4: auf der Matrix dunkles Braun
-LAUF = (14, 8, 4)
+FELL = (58, 24, 4)                             # Helligkeitsstufe 7: auf der Matrix dunkles Braun
+LAUF = (33, 11, 0)                             # abgewandte Läufe, Stufe 4
 HORN = (0, 0, 0)
-GESICHT = (215, 210, 195)
-STREIFEN = (0, 0, 0)
-FARBEN = {"f": FELL, "d": LAUF, "h": HORN, "g": GESICHT, "s": STREIFEN}
+HELL = (232, 222, 190)                         # Gesicht, Kehle, Spiegel
+ZUEGEL = (20, 8, 2)                            # dunkler Streifen durchs Auge bis zur Nase
+FARBEN = {"f": FELL, "d": LAUF, "h": HORN, "g": HELL, "s": ZUEGEL}
 
-MUTTER = {
-    "steht": ["......hh.", ".......h.", ".......gg", ".ffffffsg", "fffffff..", "fffffff..",
-              ".dd..dd.."],
-    "geht": ["......hh.", ".......h.", ".......gg", ".ffffffsg", "fffffff..", "fffffff..",
-             "d..dd..d."],
-    "schaut": ["..........", "......hh..", ".......h..", ".ffffffgg.", "ffffffffsg", "fffffff...",
-               ".dd..dd..."],                     # Kopf gesenkt, äugt in die Tiefe
-    "duckt": ["......hh.", ".......h.", ".......gg", ".ffffffsg", "fffffff..", "fffffff.."],
-    "streckt": ["......hh.", ".......h.", ".......gg", ".ffffffsg", "fffffff..", "dffffffd.",
-                "d.......d"],                     # im Flug gestreckt: Hinterläufe zurück, Vorderläufe vor
-    "zieht": ["......hh.", ".......h.", ".......gg", ".ffffffsg", "fffffff..", "fffffff..",
-              "..d...d.d"],                       # Vorderläufe greifen nach dem Fels
-}
-KITZ = {
-    "steht": ["....h.", "....gg", "fffffs", "fffff.", ".d..d."],
-    "geht": ["....h.", "....gg", "fffffs", "fffff.", "d.dd.d"],
-    "duckt": ["....h.", "....gg", "fffffs", "fffff."],
-    "streckt": [".....h", "....gg", "fffffs", "fffff.", "d....d"],
-    "zieht": ["....h.", "....gg", "fffffs", "fffff.", ".dddd."],
-}
+# ferner Grat: (ab Spalte, Oberkante), lange Stufen
+GRAT = [(0, 9), (11, 7), (17, 5), (25, 7), (31, 9), (45, 7), (57, 9)]
 
-# Felsstufen: (von x, bis x einschließlich, Oberkante)
-FELSEN = [(0, 12, 12), (18, 27, 9), (34, 42, 11), (49, 63, 8)]
-# Schneebänder auf den Absätzen in der Flanke (x, Zeile, Länge) – über die ganze Breite (billig)
-FLECKEN = [(0, 14, 11), (18, 12, 8), (34, 14, 7), (49, 11, 13)]
-# ferne Gipfel: (Mitte x, Spitze); die Flanken fallen alle vier Spalten um eine Zeile
-GIPFEL = [(12, 3), (40, 2), (58, 5)]
+# Felsen: Oberkante je Spalte (None = Kluft), Kanten zur Kluft abgerundet, Wände senkrecht
+# (schräge Flanken kosteten 6,6 KB). Links und rechts ragt je eine Zinne auf.
+OBEN = [None] * B
+for _x, _y in zip(range(0, 17), [7, 6, 8, 10] + [12] * 11 + [13, 13]):
+    OBEN[_x] = _y
+for _x, _y in zip(range(25, 40), [14] + [13] * 13 + [14]):
+    OBEN[_x] = _y
+for _x, _y in zip(range(48, 64), [12] + [11] * 11 + [8, 5, 3, 4]):
+    OBEN[_x] = _y
+SCHATTEN = [3, 15, 16, 38, 39, 63]             # Spalten auf der Schattenseite (kosten 4 KB)
+# Kanten zur Kluft je Fels: (Spalte neben dem Fels, Zeile, Richtung vom Fels weg)
+KANTEN = {"L": [(17, 13, 1)], "M": [(24, 13, -1), (40, 13, 1)], "R": [(47, 11, -1)]}
 
-# Drehbuch: je Tier eine Folge von Abschnitten (bis Bild, Art, Daten)
-#   ("geh", x0, x1, boden)          laufen     ("steh", x, boden, pose, spiegeln)
-#   ("sprung", x0, boden0, x1, boden1, hoehe)
-WEG_MUTTER = [
-    (26, "geh", -10, 2, 12), (34, "steh", 2, 12, "steht", False), (44, "steh", 2, 12, "schaut", False),
-    (48, "steh", 2, 12, "steht", False),
-    (60, "sprung", 2, 12, 18, 9, 3.5), (88, "steh", 18, 9, "steht", False),
-    (100, "sprung", 18, 9, 34, 11, 2.5), (126, "steh", 34, 11, "steht", False),
-    (138, "sprung", 34, 11, 50, 8, 3.0), (150, "geh", 50, 55, 8),
-    (158, "steh", 55, 8, "steht", True), (170, "steh", 55, 8, "schaut", True),   # dreht sich um, lockt
-    (204, "steh", 55, 8, "steht", True), (214, "steh", 55, 8, "steht", False),
-    (226, "sprung", 55, 8, 74, 4, 3.0), (255, "weg",),
-]
-WEG_KITZ = [
-    (14, "steh", -8, 12, "steht", False), (26, "geh", -8, -4, 12),    # lugt hinter der Mutter hervor
-    (52, "steh", -4, 12, "steht", False), (66, "geh", -4, 4, 12), (84, "steh", 4, 12, "steht", False),
-    (96, "sprung", 4, 12, 20, 9, 3.0), (130, "steh", 20, 9, "steht", False),
-    (140, "sprung", 20, 9, 35, 11, 2.5), (146, "steh", 35, 11, "steht", False),
-    (152, "geh", 35, 37, 11), (160, "steh", 37, 11, "steht", False),   # tritt an die Kante, zögert
-    (166, "geh", 37, 34, 11), (172, "steh", 34, 11, "steht", False),   # weicht zurück
-    (178, "geh", 34, 37, 11),
-    (192, "sprung", 37, 11, 49, 8, 3.5), (226, "steh", 49, 8, "steht", False),
-    (240, "sprung", 49, 8, 70, 4, 3.0), (255, "weg",),
-]
+# Standplätze: Mitte des Rumpfs (Spalte), Oberkante des Felsens
+ORT = {"L": (10, 12), "M": (32, 13), "R": (53, 11)}
 
-# Schnee bröselt: (Bild, x, Zeile, Anzahl) – fällt in die Kluft neben der Kante
-BROESEL_EREIGNISSE = [
-    (49, 13, 12, 2), (61, 17, 9, 3), (89, 28, 9, 2), (101, 33, 11, 3), (127, 43, 11, 2),
-    (139, 48, 8, 3),                                                   # Mutter: Absprung, Landung
-    (85, 13, 12, 2), (97, 17, 9, 2), (131, 28, 9, 2), (141, 33, 11, 2), (153, 43, 11, 2),
-    (179, 43, 11, 3), (193, 48, 8, 3),                                 # Kitz
-]
-# ein Klumpen Schnee bricht beim Absprung des Kitzes von der dritten Stufe ab
-WECHTE_BRICHT = 179
+# Gämse, Blick nach rechts, 17 breit; Rumpfmitte in Spalte 5.
+# f Fell, d abgewandte Läufe, h Krickel, g hell, s Zügel
+STEHT = ["........h.h......",
+         ".........h.h.....",
+         ".........h.h.....",
+         "........fgsg.....",
+         "........fggss....",
+         ".fffffffffg......",
+         "gffffffffff......",
+         ".fffffffff.......",
+         ".f.d...d.f.......",
+         ".f.d...d.f.......",
+         ".f.d...d.f......."]
+SENKT = [".................",
+         ".................",
+         ".................",
+         ".................",
+         "..........h.h....",
+         ".ffffffffffh.h...",
+         "gffffffffffgsg...",
+         ".fffffffff.ggss..",
+         ".f.d...d.f.......",
+         ".f.d...d.f.......",
+         ".f.d...d.f......."]
+DUCKT = [".................",
+         "........h.h......",
+         ".........h.h.....",
+         ".........h.h.....",
+         "........fgsg.....",
+         "........fggss....",
+         ".fffffffffg......",
+         "gffffffffff......",
+         ".fffffffff.......",
+         "ff.d...d.ff......",
+         ".f.d...d.f......."]
+AUF = [".................",                    # Absprung: vorn hoch, Hinterläufe strecken sich
+       ".........h.h.....",
+       "..........h.h....",
+       "..........h.h....",
+       ".....fffffgsg....",
+       ".ffffffffffggss..",
+       "gffffffffffg.....",
+       ".fffff..d.ff.....",
+       ".f.d.......ff....",
+       "f.d..............",
+       "f.d.............."]
+FLUG = [".................",                   # gestreckt über der Kluft
+        ".........h.h.....",
+        "..........h.h....",
+        "..........h.h....",
+        ".........fgsg....",
+        "..fffffffffggss..",
+        ".gffffffffffg....",
+        ".ffffffffffff....",
+        ".f.d......d.ff...",
+        "f.d........d..ff."]
+AB = [".................",                     # Landung: Vorderläufe greifen nach unten
+      ".........h.h.....",
+      "..........h.h....",
+      "..........h.h....",
+      ".ffff....fgsg....",
+      "gffffffffffggss..",
+      ".fffffffffffg....",
+      "ff.d..ffffff.....",
+      "........d.f......",
+      ".........d.f.....",
+      ".........d.f....."]
+LAUSCHT = STEHT[:3] + [".......ffgsg....."] + STEHT[4:]     # Lauscher zuckt nach hinten
+RUECKEN = {id(STEHT): 5, id(LAUSCHT): 5, id(SENKT): 5, id(DUCKT): 6, id(AUF): 5, id(FLUG): 5, id(AB): 5}
+LUFT = 14                                      # Bilder je Sprung
 
-
-def felsen_y(x):
-    for von, bis, oben in FELSEN:
-        if von <= x <= bis:
-            return oben
-    return None
-
-
-def lage(weg, f, figuren):
-    """Liefert (x, Zeile unter den Füßen, Sprite-Zeilen, spiegeln, Staub bei der Landung) oder None."""
-    start = 0
-    for i, (bis, art, *d) in enumerate(weg):
-        if f < bis:
-            t = f - start
-            n = bis - start
-            if art == "weg":
-                return None
-            if art == "geh":
-                x0, x1, boden = d
-                x = x0 + (x1 - x0) * t / n
-                return round(x), boden, figuren["geht" if (f // 3) % 2 else "steht"], x1 < x0, False
-            if art == "steh":
-                x, boden, pose, spiegeln = d
-                nach = weg[i + 1] if i + 1 < len(weg) else None
-                if nach and nach[1] == "sprung" and n - t <= 2:              # holt Schwung
-                    pose = "duckt"
-                elif i > 0 and weg[i - 1][1] == "sprung" and t < 2:          # federt die Landung ab
-                    pose = "duckt"
-                staub = i > 0 and weg[i - 1][1] == "sprung" and t < 3
-                return x, boden + (pose == "duckt"), figuren[pose], spiegeln, staub
-            x0, b0, x1, b1, hoehe = d
-            s = (t + 0.5) / n
-            x = x0 + (x1 - x0) * s
-            boden = b0 + (b1 - b0) * s - hoehe * 4 * s * (1 - s)
-            zeilen = figuren["streckt" if s < 0.55 else "zieht"]
-            return round(x), round(boden), zeilen, False, False
-        start = bis
-    return None
-
-
-def hintergrund(bild):
-    for y in range(H):
-        bild.rechteck(0, y, B, 1, HIMMEL[y])
-    for x in range(B):                                                  # ferne Gipfel, oben verschneit
-        oben = min(spitze + (abs(x - mitte) + 2) // 4 for mitte, spitze in GIPFEL)
-        bild.rechteck(x, oben, 1, 2, BERG_SCHNEE)
-        bild.rechteck(x, oben + 2, 1, 11 - oben, BERG)
-    bild.rechteck(0, 13, B, 3, TAL)
-    for von, bis, oben in FELSEN:                                        # Felsstufen bis zum Boden
-        bild.rechteck(von, oben, bis - von + 1, H - oben, FELS)
-        bild.rechteck(bis - 1, oben + 1, 2, H - oben, FELS_DUNKEL)       # Schattenseite
-        bild.rechteck(von, oben, bis - von + 1, 1, KANTE)
-    for x, y, n in FLECKEN:
-        bild.rechteck(x, y, n, 1, FLECK)
+# Ablauf: (Bilder, Art, Ort bzw. von, Blick nach links bzw. nach)
+ABLAUF = [(22, "steht", "L", False), (14, "senkt", "L", False), (6, "steht", "L", False),
+          (5, "duckt", "L", False), (LUFT, "sprung", "L", "M"), (4, "duckt", "M", False),
+          (14, "steht", "M", False),
+          (5, "duckt", "M", False), (LUFT, "sprung", "M", "R"), (4, "duckt", "R", False),
+          (20, "steht", "R", False), (18, "steht", "R", True),
+          (5, "duckt", "R", True), (LUFT, "sprung", "R", "M"), (4, "duckt", "M", True),
+          (12, "steht", "M", True),
+          (5, "duckt", "M", True), (LUFT, "sprung", "M", "L"), (4, "duckt", "L", True),
+          (17, "steht", "L", True), (18, "senkt", "L", True), (6, "steht", "L", True),
+          (16, "steht", "L", False)]
+assert sum(a[0] for a in ABLAUF) == 255
 
 
-def broesel(bild, f):
-    for start, x0, y0, anzahl in BROESEL_EREIGNISSE:
-        for k in range(anzahl):
-            t = f - start - k * 2
-            if t < 0:
-                continue
-            richtung = 1 if felsen_y(x0 + 1) is None else -1                # weg vom Fels
-            x = x0 + richtung * (k % 2) + round(math.sin(t / 4 + k) * 0.6)
-            y = y0 + 0.03 * t * t + 0.25 * t
-            if y < H:
-                bild.setze(x, y, BROESEL)
-    # die Wechte: ein Klumpen aus drei Spalten, fällt und zerfällt
-    t = f - WECHTE_BRICHT
-    if t >= 0:
-        y = 11 + 0.04 * t * t
-        if y < H + 1:
-            for k in range(3 if t < 6 else 2):
-                bild.setze(43 + k + (t >= 6) * (k == 1), y + (k == 1 and t >= 6), BROESEL)
+def grund():
+    """Himmel, Grat, Klüfte und Felsen – in jedem Bild gleich."""
+    bild = Bild(HIMMEL_UNTEN)
+    bild.rechteck(0, 0, B, 6, HIMMEL_OBEN)
+    for k, (x0, y0) in enumerate(GRAT):
+        x1 = GRAT[k + 1][0] if k + 1 < len(GRAT) else B
+        bild.rechteck(x0, y0, x1 - x0, H - y0, FERN)
+    bild.rechteck(0, 12, B, 4, TIEFE)
+    for x in range(B):
+        if OBEN[x] is not None:
+            bild.rechteck(x, OBEN[x], 1, H - OBEN[x], FELS_SCHATTEN if x in SCHATTEN else FELS)
+            bild.setze(x, OBEN[x], KANTE)
+    return bild.px
+
+
+def broesel(bild, t, x, y, richtung, anzahl):
+    """Schnee bröselt von der Kante in die Kluft: Körnchen um Körnchen, abwechselnd in zwei
+    Spalten ab (x, y); t = Bilder seit dem Stoß."""
+    for k in range(anzahl):
+        u = t - 2 * k
+        if u < 0:
+            continue
+        py = y + int(u * 0.35 + u * u * 0.012)
+        if py < H:
+            bild.setze(x + richtung * (k % 2), py, BROESEL if u < 5 else dimmen(BROESEL, 0.6))
+
+
+def stieben(bild, t, x, y, richtung):
+    """Schnee stiebt unter den Hufen auf: drei Körnchen im flachen Bogen von (x, y) weg."""
+    if t > 4:
+        return
+    for k in range(3):
+        px = x + richtung * (1 + k + t * 0.4)
+        py = y - k % 2 - (0.9 * t - 0.2 * t * t)
+        bild.setze(px, min(round(py), y), BROESEL if t < 3 else dimmen(BROESEL, 0.6))
+
+
+def atem(bild, t, x, y, richtung):
+    """Atemwölkchen vor dem Äser (x, y): steigt auf und vergeht."""
+    if 0 <= t < 2:
+        bild.setze(x + richtung, y, ATEM)
+    elif 2 <= t < 5:
+        bild.rechteck(min(x + richtung, x + 2 * richtung), y - 1, 2, 1, dimmen(ATEM, 0.75))
+    elif 5 <= t < 7:
+        bild.setze(x + 2 * richtung, y - 2, dimmen(ATEM, 0.5))
+
+
+def lage(f):
+    """Liefert für Bild f: (Figur, Rumpfmitte x, Rücken y, Blick nach links) und die Stöße
+    (Bild, x, y, Richtung, Anzahl), bei denen Schnee bröselt."""
+    t0 = 0
+    for dauer, art, a, b in ABLAUF:
+        if f < t0 + dauer:
+            break
+        t0 += dauer
+    t = f - t0
+    if art == "sprung":
+        (xa, ta), (xb, tb) = ORT[a], ORT[b]
+        s = (t + 0.5) / dauer
+        x = xa + (xb - xa) * s
+        y = (ta - 6) + (tb - ta) * s - 8 * s * (1 - s)               # Bogen, zwei Pixel hoch
+        figur = AUF if t < 4 else (FLUG if t < dauer - 4 else AB)
+        return figur, round(x), round(y), xb < xa
+    x, oben = ORT[a]
+    figur = {"steht": STEHT, "senkt": SENKT, "duckt": DUCKT}[art]
+    if art == "steht" and dauer >= 12 and t % 9 in (5, 6):           # Lauscher zuckt ab und zu
+        figur = LAUSCHT
+    return figur, x, oben - 11 + RUECKEN[id(figur)], b
+
+
+def stoesse():
+    """Absprung: Schnee bröselt von der Kante, über die es geht, und stiebt hinter den
+    Hinterläufen auf; Landung: bröselt von beiden Kanten des Ziels, stiebt vor den Vorderläufen.
+    Liefert (Bild, Art, x, y, Richtung, Anzahl)."""
+    liste, t0 = [], 0
+    for dauer, art, a, b in ABLAUF:
+        if art == "sprung":
+            r = 1 if ORT[b][0] > ORT[a][0] else -1
+            liste.append((t0, "fall", *KANTEN[a][-1 if r > 0 else 0], 6))
+            liste.append((t0, "stieb", ORT[a][0] - 4 * r, ORT[a][1] - 1, -r, 0))
+            for kante in KANTEN[b]:
+                liste.append((t0 + dauer, "fall", *kante, 5 if kante[2] == -r else 3))
+            liste.append((t0 + dauer, "stieb", ORT[b][0] + 4 * r, ORT[b][1] - 1, r, 0))
+        t0 += dauer
+    return liste
 
 
 def bilder():
+    px = grund()
+    stoss = stoesse()
     liste = []
     for f in range(255):
         bild = Bild()
-        hintergrund(bild)
-        broesel(bild, f)
-        for weg, figuren in ((WEG_KITZ, KITZ), (WEG_MUTTER, MUTTER)):
-            ort = lage(weg, f, figuren)
-            if ort:
-                x, boden, zeilen, spiegeln, staub = ort
-                bild.figur(x, boden - len(zeilen), zeilen, FARBEN, spiegeln=spiegeln)
-                if staub:                                                # Schnee stiebt beim Aufsetzen
-                    for sx in (x - 1, x + len(zeilen[0])):
-                        sy = boden - 1 - (f % 2)
-                        if bild.hole(sx, sy) not in FARBEN.values():        # nicht auf ein Tier
-                            bild.setze(sx, sy, BROESEL)
+        bild.px = [zeile[:] for zeile in px]
+        for x, y, phase, periode in STERNE:                          # ein Stern, funkelt langsam
+            bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+        for start, art, x, y, richtung, anzahl in stoss:
+            if 0 <= f - start < 24:
+                if art == "fall":
+                    broesel(bild, f - start, x, y, richtung, anzahl)
+                else:
+                    stieben(bild, f - start, x, y, richtung)
+        figur, x, y, links = lage(f)
+        bild.figur(x - (11 if links else 5), y - RUECKEN[id(figur)], figur, FARBEN, spiegeln=links)
+        atem(bild, f - 8, 17, 5, 1)                                   # links, vor dem Blick in die Kluft
+        atem(bild, f - 126, 46, 4, -1)                                # oben rechts, nach dem Wenden
+        atem(bild, f - 133, 46, 4, -1)
         liste.append(bild)
     return liste

@@ -1,288 +1,207 @@
-"""Schlittschuh lernen: Abends auf der kleinen Eisbahn. Ein Kind (rote Mütze mit Bommel, gelbe
-Jacke) schiebt einen großen Plastikpinguin mit Griff als Lauflernhilfe übers Eis. Es wackelt bei
-jedem Schritt, vorn in der Mitte rutschen ihm die Füße weg: Die Arme fliegen hoch, der Pinguin
-rollt allein ein Stück weiter, das Kind sitzt fast im Spagat, rudert, rappelt sich auf und packt
-den Griff wieder. Mama hinter der Bande schlägt erschrocken die Hände an die Wangen und klatscht
-dann. Nach einer ganzen Runde lässt das Kind am Start los, breitet die Arme aus, zieht frei und
-schnell eine große Runde außen herum (am Pinguin vorbei) und jubelt mit hochgerissenen Armen,
-als es an Mama vorbeikommt; Mama hüpft und jubelt mit. Zum Schluss gleitet es wieder hinter
-den Pinguin und fasst den Griff.
+"""Schlittschuh lernen: Ein Kind (rote Bommelmütze, gelbe Jacke, grüner Schal) schiebt einen großen
+Stützpinguin – die Lernhilfe mit Griff – von links aufs Eis. Es wackelt bei jedem Schritt, einmal
+rutschen ihm die Füße weg und es hängt strampelnd am Griff. In der Bildmitte richtet es sich auf,
+nimmt erst eine Hand weg, gibt dem Pinguin einen Schubs und steht mit ausgebreiteten Armen frei.
+Dann gleitet es allein los: lange Schritte, eine Standwaage quer übers Eis, zwei Jubelsprünge.
+Zum Schluss holt es den Pinguin im Vorbeigleiten ab und zieht ihn winkend nach links hinaus –
+dort wendet es, und die nächste Runde kommt herein.
 
-0–40     schieben, ängstlich und wacklig (kleine Schritte)
-40–62    Beinahe-Sturz vorn in der Mitte, der Pinguin rollt zwei Pixel weiter
-62–136   schieben, mutiger, eine ganze Runde (hinten klein vor der Bande)
-136–150  am Start: loslassen, balancieren
-150–244  frei: große Runde außen, Arme ausgebreitet, Storchenschritt, Jubel bei Mama und vorn
-244–255  zurück hinter den Pinguin, Griff fassen – Bild 0 schiebt weiter
+0–43     schieben, wacklig (Oberkörper pendelt, Füße rutschen vor und zurück)
+44–61    die Füße rutschen weg: das Kind hängt am Griff und strampelt, zieht sich wieder hoch
+62–83    weiter schieben bis zur Bildmitte
+84–113   loslassen: aufrichten, eine Hand weg, Schubs (Pinguin rollt fünf Pixel weiter), Arme
+         ausgebreitet, erst pendelnd, dann ruhig
+114–166  frei nach rechts am Pinguin vorbei: drei Schritte, dann Standwaage mit Gleitspur
+167–180  Jubel: zwei Sprünge mit hochgerissenen Armen, dabei umdrehen
+181–212  frei zurück nach links
+213–254  Pinguin am Griff mitnehmen und winkend links hinaus, bis nur noch Bauch und Schnabel
+         am Rand zu sehen sind; dort wird gewendet, Bild 0 schiebt ihn wieder herein – die Runde
+         schließt ohne Sprung
 
-Die Runde schließt ohne Sprung: Am Ende steht das Kind genau dort, wo es in Bild 0 losschiebt,
-der Pinguin hat sich seit Bild 136 nicht bewegt; Sterne funkeln im Takt von 51 und 85 Bildern.
-
-Bahn: zwei Spuren in Stadionform (gerade vorn und hinten, halbe Ellipsen an den Enden). Die
-innere (vorn Zeile 14, hinten 11) fährt das Kind mit dem Pinguin, die äußere (15 und 10) allein.
-Gemessen wird in Pixeln entlang der Spur ab der Mitte vorn; auf der Geraden vorn sind beide Spuren
-gleich gezählt, darum kann das Kind dort ohne Ruck die Spur wechseln.
-
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Himmel, Bande und Eis als waagerechte Bänder, drei
-Sterne, kein Schneefall, keine Kufenspuren; Bande aus sehr dunklem Holz unter einer Schneekante
-(Braun leuchtet sonst orange), Eis gedämpft, Figuren kräftig.
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum nur Nachthimmel und zwei Eiszeilen als waagerechte Bänder, drei
+Sterne, ein Mond mit Spiegelung auf dem Eis; die Bytes gehen in die beiden großen Figuren (Kind 12, Pinguin 9 Pixel hoch).
+Der Pinguin ist kräftig blau statt schwarz – Schwarz wäre auf den LEDs aus.
 """
-import math
-
-from basis import B, GELB, HAUT, NACHTBLAU, ORANGE, PINK, ROT, WEISS, Bild, dimmen
+from basis import B, GELB, HAUT, NACHTBLAU, ORANGE, ROT, WEISS, Bild, dimmen
 
 NAME = "schlittschuh_lernen"
 TITEL = "Schlittschuh lernen"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
-
-# ── Farben ─────────────────────────────────────────────────────────
-KANTE = (190, 200, 235)                        # Schnee auf der Bande
-BANDE = (49, 19, 0)                            # dunkles Holz (wie HELLBRAUN)
-EIS_OBEN = (85, 105, 160)                      # Eis: gedämpft, oben ein wenig heller
-EIS = (58, 78, 130)
+EIS_KANTE = (90, 130, 220)                     # Eisfläche: helle Kante, darunter gedämpft
+EIS = (25, 50, 120)
+SPUR = WEISS                                   # frische Gleitspur
+MOND = (240, 230, 170)
+MOND_EIS = (190, 200, 210)
 STERN = (255, 240, 200)
-STERNE = [(9, 1, 0, 51), (27, 0, 30, 85), (44, 2, 17, 51)]          # x, y, Phase, Periode (teilen 255)
-MOND = (240, 230, 175)
+STERNE = [(5, 1, 0), (27, 0, 17), (38, 1, 34)]                      # x, y, Phase (Takt 51 Bilder)
 
-KIND = {"p": WEISS, "m": ROT, "h": HAUT, "a": (50, 25, 10), "j": GELB, "g": (0, 230, 140),
-        "b": PINK, "k": WEISS}
-PINGUIN = {"f": (8, 10, 30), "w": WEISS, "e": WEISS, "o": ORANGE, "r": ROT}
-MAMA = {"m": (0, 190, 60), "h": HAUT, "a": (50, 25, 10), "j": (0, 90, 255), "g": GELB}
+FARBEN = {"o": WEISS, "m": ROT, "h": HAUT, "a": (50, 25, 10), "s": (0, 210, 70), "j": GELB,
+          "g": (0, 210, 70), "b": (170, 30, 255), "k": WEISS,
+          "p": (0, 50, 210), "w": WEISS, "e": ORANGE, "r": ROT}
 
-# ── Bahn ───────────────────────────────────────────────────────────
-MITTE = 30
+# Stützpinguin, Blick nach rechts, Zeilen 5–13; Spalte 0 ist der Griff (r) in Schulterhöhe des Kindes
+PINGUIN = ["..pppp..",
+           ".pppwpee",
+           ".pppppp.",
+           "rppwwww.",
+           ".ppwwwww",
+           ".ppwwwww",
+           ".ppwwwww",
+           "..pwwww.",
+           "..ee.ee."]
 
-
-def spur(w):
-    """Spur zwischen innen (w=0) und außen (w=1): halbe Gerade, Kurvenradien, Zeilen vorn/hinten."""
-    hs = 14 + 4 * w
-    rx = 3 + 0.5 * w
-    vorn, hinten = 14 + w, 11 - w
-    ry = (vorn - hinten) / 2
-    kurve = math.pi * math.sqrt((rx * rx + ry * ry) / 2)
-    return hs, rx, ry, vorn, hinten, kurve, 4 * hs + 2 * kurve
-
-
-def punkt(d, w=0.0):
-    """Ort (x, y) auf der Spur, d Pixel ab der Mitte vorn (nach rechts gezählt)."""
-    hs, rx, ry, vorn, hinten, kurve, laenge = spur(w)
-    d = (d + laenge / 2) % laenge - laenge / 2              # -L/2 … L/2
-    if d < 0:
-        d += laenge
-    ym = (vorn + hinten) / 2
-    if d <= hs:                                             # vorn rechts
-        return MITTE + d, vorn
-    d -= hs
-    if d <= kurve:                                          # rechte Kurve nach hinten
-        a = -math.pi / 2 + math.pi * d / kurve
-        return MITTE + hs + rx * math.cos(a), ym - ry * math.sin(a)
-    d -= kurve
-    if d <= 2 * hs:                                         # hinten nach links
-        return MITTE + hs - d, hinten
-    d -= 2 * hs
-    if d <= kurve:                                          # linke Kurve nach vorn
-        a = math.pi / 2 + math.pi * d / kurve
-        return MITTE - hs + rx * math.cos(a), ym - ry * math.sin(a)
-    d -= kurve
-    return MITTE - hs + d, vorn                             # vorn links zurück zur Mitte
-
-
-def richtung(d, w=0.0):
-    """Fahrtrichtung (tx, ty), Länge 1; die Tiefe (y) zählt dreifach, weil die Bahn flach gezeichnet ist."""
-    (x0, y0), (x1, y1) = punkt(d - 0.3, w), punkt(d + 0.3, w)
-    tx, ty = x1 - x0, 3 * (y1 - y0)
-    n = math.hypot(tx, ty) or 1
-    return tx / n, ty / n
-
-
-def nach_rechts(d, w=0.0):
-    return richtung(d, w)[0] >= 0
-
-
-L_INNEN = spur(0)[6]
-L_AUSSEN = spur(1)[6]
-START = -12                                    # hier steht das Kind in Bild 0 (x = 18)
-ABSTAND = 5                                    # Pinguin-Mitte vor der Kind-Mitte
-FAST, AUF, GRIFF = 40, 62, 136                 # Beinahe-Sturz, wieder auf den Beinen, Runde geschafft
-FREI, ZURUECK = 150, 244                       # frei fahren, wieder am Pinguin
-
-
-def schritte(tau, k, a=0.8):
-    """0 → 1 in k Schritten (jeder Schritt erst langsam, dann Schwung)."""
-    return tau - a * math.sin(2 * math.pi * k * tau) / (2 * math.pi * k)
-
-
-# ── Kind (Punkte relativ zur linken Körperspalte und zur Kufenzeile, Blick nach rechts) ──
+# Beine des Kindes (Zeilen 11–13, Blick nach rechts); Spalte 5 ist die linke Rumpfspalte
 BEINE = {
-    "steh": [(0, -1, "b"), (2, -1, "b"), (0, 0, "k"), (1, 0, "k"), (2, 0, "k")],
-    "x": [(1, -1, "b"), (0, 0, "k"), (2, 0, "k")],                             # Knie zusammen
-    "schritt": [(0, -1, "b"), (2, -1, "b"), (-1, 0, "k"), (1, 0, "k"), (2, 0, "k"), (3, 0, "k")],
-    "storch": [(1, -1, "b"), (0, 0, "k"), (1, 0, "k"), (2, 0, "k"), (-1, -2, "b"), (-2, -2, "k")],
-    "spagat": [(-1, 0, "b"), (3, 0, "b"), (-2, 0, "k"), (4, 0, "k")],         # mit abgesacktem Körper
+    "zu":    [".....bbbb....", "......bb.....", "......kkkk..."],      # steht / gleitet
+    "weit":  [".....bbbb....", "....bb..bb...", "....kk...kk.."],      # Füße auseinander
+    "vor":   ["......bbbb...", "........bbb..", ".........kkkk"],      # Füße rutschen nach vorn
+    "rueck": ["....bbbb.....", "...bbb.......", "..kkkk......."],      # Füße rutschen nach hinten
+    "schub": ["....bbbbb....", "..bb...bb....", ".kk....kkkk.."],      # Abstoß mit dem hinteren Bein
+    "flug":  ["kkbbbbbbb....", ".......bb....", ".......kkkk.."],      # Standwaage
 }
+
+# Arme (Spalte ab linker Rumpfspalte, Zeile, Zeichen); Schulter in Zeile 8
 ARME = {
-    "schieben": [(3, -4, "g")],
-    "breit": [(-1, -4, "j"), (-2, -5, "g"), (3, -4, "j"), (4, -5, "g")],
-    "tief": [(-1, -3, "g"), (3, -3, "g")],
-    "hoch": [(-1, -5, "j"), (-2, -6, "g"), (3, -5, "j"), (4, -6, "g")],
-    "ruder_a": [(-1, -5, "j"), (-2, -6, "g"), (3, -3, "j"), (4, -2, "g")],
-    "ruder_b": [(-1, -3, "j"), (-2, -2, "g"), (3, -5, "j"), (4, -6, "g")],
-}
-KOERPER = [(1, -7, "p"), (0, -6, "m"), (1, -6, "m"), (2, -6, "m"), (0, -5, "h"), (1, -5, "h"),
-           (2, -5, "a"), (0, -4, "j"), (1, -4, "j"), (2, -4, "j"), (0, -3, "j"), (1, -3, "j"),
-           (2, -3, "j"), (0, -2, "b"), (1, -2, "b"), (2, -2, "b")]
-
-
-def kind(bild, mx, fuss, rechts, beine="steh", arme="schieben", lehne=0):
-    """lehne verschiebt Kopf und Schultern um eine Spalte (Wackeln); spagat lässt den Körper sacken."""
-    sack = 1 if beine == "spagat" else 0
-    punkte = []
-    for dx, dy, c in KOERPER + ARME[arme]:
-        punkte.append((dx + (lehne if dy <= -4 else 0), dy + sack, c))
-    punkte += BEINE[beine]
-    for dx, dy, c in punkte:
-        bild.setze(mx - 1 + (dx if rechts else 2 - dx), fuss + dy, KIND[c])
-
-
-PINGUIN_FIGUR = ["r.ff.", "rffeo", ".ffww", ".ffww", ".ffww", ".oo.."]
-
-
-def pinguin(bild, mx, fuss, rechts):
-    bild.figur(mx - 2, fuss - 5, PINGUIN_FIGUR, PINGUIN, spiegeln=not rechts)
-
-
-# ── Mama hinter der Bande (von vorn) ───────────────────────────────
-MAMA_X = 60
-MAMA_ARME = {
-    "ruhig": [(-1, 4, "j"), (3, 4, "j"), (-1, 5, "g"), (3, 5, "g")],
-    "auf": [(-1, 4, "j"), (3, 4, "j"), (-1, 3, "g"), (3, 3, "g")],
-    "zu": [(1, 4, "g")],
-    "sorge": [(-1, 3, "j"), (3, 3, "j"), (-1, 2, "g"), (3, 2, "g")],
-    "jubel": [(-1, 2, "j"), (3, 2, "j"), (-1, 1, "g"), (3, 1, "g")],
+    "seit":   [(-1, 8, "j"), (-2, 8, "j"), (-3, 8, "g"), (4, 8, "j"), (5, 8, "j"), (6, 8, "g")],
+    "kipp_a": [(-1, 8, "j"), (-2, 7, "j"), (-3, 7, "g"), (4, 8, "j"), (5, 9, "j"), (6, 9, "g")],
+    "kipp_b": [(-1, 8, "j"), (-2, 9, "j"), (-3, 9, "g"), (4, 8, "j"), (5, 7, "j"), (6, 7, "g")],
+    "hoch":   [(-1, 8, "j"), (-2, 7, "j"), (-2, 6, "j"), (-2, 5, "g"),
+               (4, 8, "j"), (5, 7, "j"), (5, 6, "j"), (5, 5, "g")],
+    "vor":    [(4, 8, "j"), (5, 8, "j"), (6, 8, "j"), (7, 8, "g")],                       # am Griff
+    "eine":   [(4, 8, "j"), (5, 8, "j"), (6, 8, "j"), (7, 8, "g"), (-1, 8, "j"), (-2, 7, "j"), (-3, 6, "g")],
+    "zieh_a": [(-1, 8, "j"), (-2, 8, "j"), (-3, 8, "j"), (-4, 8, "g"), (4, 8, "j"), (5, 7, "j"), (6, 6, "g")],
+    "zieh_b": [(-1, 8, "j"), (-2, 8, "j"), (-3, 8, "j"), (-4, 8, "g"), (4, 8, "j"), (5, 7, "j"), (5, 6, "j"), (5, 5, "g")],
 }
 
+# die Füße sind weggerutscht: das Kind hängt am Griff (Spalte 3 = linke Rumpfspalte, Zeilen 2–13)
+HAENGEN = [["...........", "...........", "..o........", ".mmmm......", ".mmmm......", ".hhah......",
+            ".hhhhjjjjjg", "..ssjjjj...", "....jjjjj..", ".....jjbbb.", ".......bbbb", ".........kk"],
+           ["...........", "...........", "..o........", ".mmmm......", ".mmmm......", ".hhah......",
+            ".hhhhjjjjjg", "..ssjjjj...", "....jjjjj..", ".....jjbbbk", ".......bbbk", "..........."]]
 
-def mama(bild, arme, hopp=0):
-    zeilen = ["mmm", "hah", "jjj", "jjj", "jjj", "jjj", "jjj", "jjj"]       # ab Zeile 1, unten verdeckt
-    for dy, zeile in enumerate(zeilen):
-        for dx, c in enumerate(zeile):
-            bild.setze(MAMA_X + dx, 1 + dy - hopp, MAMA[c])
-    for dx, dy, c in MAMA_ARME[arme]:
-        bild.setze(MAMA_X + dx, dy - hopp, MAMA[c])
+# Wackeln beim Schieben: Neigung des Oberkörpers, Beine – je vier Bilder
+WACKELN = [(0, "zu"), (1, "rueck"), (0, "weit"), (-1, "vor"), (0, "zu"), (-1, "weit"), (1, "rueck"), (0, "weit")]
 
 
-# ── Ablauf ─────────────────────────────────────────────────────────
-def zustand(f):
-    """Kind: (d, w, beine, arme, lehne); Pinguin: d; Mama: (arme, hopp); Eissplitter."""
-    wackel = math.sin(2 * math.pi * f / 13)
-    mama_arme, hopp = "ruhig", 0
-    splitter = []
-    if f < FAST:                                            # ängstlich, kleine Schritte
-        tau = f / FAST
-        d = START + (0 - START) * schritte(tau, 4)
-        phase = (4 * tau) % 1
-        beine = "schritt" if phase < 0.35 else ("x" if phase > 0.7 else "steh")
-        k = (d, 0, beine, "schieben", round(0.9 * wackel))
-        p = d + ABSTAND
-    elif f < AUF:                                           # Beinahe-Sturz
-        t = f - FAST
-        p = 0 + ABSTAND + 2 * min(1, t / 4)                 # Pinguin rollt allein weiter
-        if t < 3:
-            k = (0, 0, "x", "hoch", -1)
-        elif t < 15:
-            k = (0, 0, "spagat", "ruder_a" if (t // 3) % 2 else "ruder_b", 0)
-            if t < 7:                                       # Eis stäubt unter den Kufen
-                splitter = [(32 + t // 2, 13 - t % 2), (27 - t // 2, 14 - (t + 1) % 2)]
-        elif t < 18:
-            k = (0, 0, "steh", "tief", 1)
+def weich(u):
+    """Sanft anfahren und abbremsen (0 → 1)."""
+    return u * u * (3 - 2 * u)
+
+
+def pinguin(bild, x):
+    bild.figur(x, 5, PINGUIN, FARBEN)
+
+
+def kind(bild, x, blick=1, neig=0, arme="seit", beine="zu", hoch=0, schal=0):
+    """Kind mit dem Rumpf in den Spalten x…x+3. neig schiebt Kopf und Schal nach vorn (+) oder
+    hinten (−), ab 2 werden auch die Schultern breiter; hoch hebt die ganze Figur (Sprung); schal: 0 hängt,
+    1/2 flattert nach hinten. blick −1 spiegelt die Figur um den Rumpf."""
+    s = (neig > 1) - (neig < -1)
+    p = [(c - 5, 11 + k, z) for k, zeile in enumerate(BEINE[beine]) for c, z in enumerate(zeile) if z != "."]
+    p += [(dx, 8, "j") for dx in range(min(0, s), 4 + max(0, s))]
+    for dx in range(4):
+        p += [(dx, 9, "j"), (dx, 10, "j")]
+        p += [(dx + neig, 3, "m"), (dx + neig, 4, "m"), (dx + neig, 5, "h"), (dx + neig, 6, "h"),
+              (dx + neig, 7, "s")]
+    p += [(neig + 1, 2, "o"), (neig + 2, 5, "a")]
+    if schal == 0:
+        p += [(neig - 1, 7, "s"), (neig - 1, 8, "s")]
+    else:
+        p += [(neig - 1, 7, "s"), (neig - 2, 7, "s"), (neig - 3, 6 if schal == 1 else 7, "s")]
+    for dx, r, z in p + ARME[arme]:
+        bild.setze(x + (dx if blick > 0 else 3 - dx), r - hoch, FARBEN[z])
+
+
+def spur(bild, x, richtung, laenge):
+    """Gleitspur auf der Eiskante, von x aus entgegen der Fahrtrichtung."""
+    for i in range(laenge):
+        bild.setze(x - richtung * i, 14, SPUR if i < laenge - 2 else dimmen(SPUR, 0.75))
+
+
+def szene(bild, f):
+    if f < 44 or 62 <= f < 84:                                       # schieben und wackeln
+        kx = -13 + (f * 17 + 22) // 44 if f < 44 else 4 + (f - 61) * 9 // 22
+        neig, beine = WACKELN[(f // 4) % len(WACKELN)]
+        pinguin(bild, kx + 8)
+        kind(bild, kx, neig=neig, arme="vor", beine=beine)
+    elif f < 62:                                                     # die Füße rutschen weg
+        t, kx = f - 44, 4
+        pinguin(bild, kx + 8)
+        if t < 2:
+            kind(bild, kx, neig=-2, arme="vor", beine="vor")
+        elif t < 11:
+            bild.figur(kx - 3, 2, HAENGEN[(t // 2) % 2], FARBEN)
+        elif t < 14:
+            kind(bild, kx, neig=-1, arme="vor", beine="weit")
         else:
-            k = (2 * (t - 18) / 4, 0, "steh", "schieben", 1)
-        mama_arme = "sorge" if 1 <= t < 19 else "ruhig"
-    elif f < GRIFF:                                         # mutiger, eine ganze Runde
-        tau = (f - AUF) / (GRIFF - AUF)
-        d = 2 + (START + L_INNEN - 2) * schritte(tau, 7)
-        phase = (7 * tau) % 1
-        beine = "schritt" if phase < 0.3 else "steh"
-        k = (d, 0, beine, "schieben", round(0.6 * wackel))
-        p = d + ABSTAND
-        if f < AUF + 30:
-            mama_arme = "zu" if (f // 2) % 2 else "auf"
-    elif f < FREI:                                          # loslassen und balancieren
-        t = f - GRIFF
-        arme = "schieben" if t < 4 else ("tief" if t < 9 else "breit")
-        k = (START, 0, "steh", arme, round(0.9 * wackel) if t >= 4 else 0)
-        p = START + ABSTAND
-        mama_arme = "zu" if (f // 2) % 2 else "auf"
-    elif f < ZURUECK:                                       # frei: große Runde außen
-        tau = (f - FREI) / (ZURUECK - FREI)
-        anlauf = 0.16
-        if tau < anlauf:                                    # anschieben
-            s = 0.5 * anlauf * (tau / anlauf) ** 2
-        elif tau > 1 - anlauf:                              # ausrollen
-            s = 1 - anlauf - 0.5 * anlauf * ((1 - tau) / anlauf) ** 2
+            kind(bild, kx, neig=1, arme="vor", beine="rueck")
+    elif f < 114:                                                    # loslassen
+        t, kx = f - 84, 13
+        pinguin(bild, kx + 8 + max(0, min(5, t - 10)))
+        if t < 5:
+            kind(bild, kx, arme="vor")
+        elif t < 11:
+            kind(bild, kx, neig=-1 if t < 8 else 0, arme="eine")
+        elif t < 14:
+            kind(bild, kx, arme="vor")
+        elif t < 26:
+            a = ((t - 14) // 3) % 2 == 0
+            kind(bild, kx, neig=-1 if a else 1, arme="kipp_a" if a else "kipp_b", beine="weit" if a else "zu")
         else:
-            s = 0.5 * anlauf + (tau - anlauf)
-        s /= 1 - anlauf                                     # 0 … 1
-        d = START + L_AUSSEN * s
-        t = f - FREI
-        w = min(1, t / 5, (ZURUECK - f) / 6)
-        beine = "storch" if (t // 9) % 3 else "schritt"
-        x = punkt((d + L_AUSSEN / 2) % L_AUSSEN - L_AUSSEN / 2, w)[0]
-        arme = "hoch" if x >= 44 or 76 <= t < 86 else "breit"       # Jubel bei Mama und vorn
-        if t < 3 or ZURUECK - f <= 4:
-            beine = "steh"
-        k = (d, w, beine, arme, 0)
-        p = START + ABSTAND
-        if 4 <= t < 90:
-            mama_arme, hopp = "jubel", (t // 4) % 2
-    else:                                                   # zurück am Pinguin: Griff fassen
-        t = f - ZURUECK
-        k = (START, 0, "steh", "tief" if t < 5 else "schieben", 0)
-        p = START + ABSTAND
-    return k, p, mama_arme, hopp, splitter
-
-
-def kulisse(bild, f):
-    for x, y, phase, periode in STERNE:                     # wenige Sterne, funkeln langsam
-        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.45))
-    bild.kreis(4, 2, 1.6, MOND)
-
-
-def bande(bild):
-    bild.rechteck(0, 7, B, 1, KANTE)
-    bild.rechteck(0, 8, B, 1, BANDE)
-    bild.rechteck(0, 9, B, 1, EIS_OBEN)
-    bild.rechteck(0, 10, B, 6, EIS)
+            kind(bild, kx)
+    elif f < 167:                                                    # frei nach rechts
+        t = f - 114
+        kx = 13 + round(32 * weich(t / 52))
+        pinguin(bild, 26)
+        flattern = 1 + (f // 3) % 2 if t > 5 else 0
+        if t < 30:
+            schritt = (t // 6) % 2 == 0
+            arme = "seit" if t >= 18 else ("kipp_a" if schritt else "kipp_b")
+            kind(bild, kx, arme=arme, beine="schub" if schritt else "zu", schal=flattern)
+        elif t < 47:
+            spur(bild, kx, 1, min(9, t - 28))
+            kind(bild, kx, neig=2, beine="flug", schal=flattern)
+        else:
+            kind(bild, kx, schal=flattern)
+    elif f < 181:                                                    # Jubel, dabei umdrehen
+        t, kx = f - 167, 45
+        pinguin(bild, 26)
+        blick = 1 if t < 7 else -1
+        if 2 <= t < 7 or 8 <= t < 13:
+            kind(bild, kx, blick, arme="hoch", hoch=[1, 2, 2, 1, 0][(t - 2) % 6])
+        else:
+            kind(bild, kx, blick)
+    elif f < 213:                                                    # frei zurück nach links
+        t = f - 181
+        kx = 45 - round(27 * weich(t / 31))
+        pinguin(bild, 26)
+        if 8 <= t < 28:
+            spur(bild, kx + 5, -1, min(7, t - 6))
+        kind(bild, kx, -1, arme="seit" if t < 28 else "zieh_a",
+             beine="schub" if t < 6 or 12 <= t < 18 else "zu", schal=1 + (f // 3) % 2)
+    else:                                                            # mit dem Pinguin links hinaus
+        t = f - 213
+        kx = 18 - round(32 * weich(t / 41))
+        pinguin(bild, kx + 8)
+        if t > 8:
+            spur(bild, kx + 16, -1, min(6, 254 - f))        # verschwindet mit dem Pinguin
+        kind(bild, kx, -1, arme="zieh_a" if (t // 5) % 2 == 0 else "zieh_b",
+             beine="schub" if (t // 6) % 2 else "zu", schal=1 + (f // 3) % 2)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(NACHTBLAU)
-        kulisse(bild, f)
-        (d, w, beine, arme, lehne), p, mama_arme, hopp, splitter = zustand(f)
-        mama(bild, mama_arme, hopp)
-        bande(bild)
-        if w == 0:
-            dd = d
-        else:
-            dd = (d + L_AUSSEN / 2) % L_AUSSEN - L_AUSSEN / 2   # auf der Geraden vorn gleich gezählt
-        kx, ky = punkt(dd, w)
-        if f < GRIFF:                                       # geschoben: fest vor dem Kind, dreht mit
-            tx, ty = richtung(dd)
-            px, py = kx + (p - d) * tx, ky + (p - d) * 0.5 * ty
-            p_rechts = tx >= 0
-        else:                                               # steht allein am Start
-            (px, py), p_rechts = punkt(p), True
-        figuren = [(round(py), 0, lambda: pinguin(bild, round(px), round(py), p_rechts)),
-                   (round(ky), 1, lambda: kind(bild, round(kx), round(ky), nach_rechts(dd, w),
-                                               beine, arme, lehne))]
-        for _, _, zeichnen in sorted(figuren, key=lambda z: (z[0], z[1])):
-            zeichnen()
-        for x, y in splitter:
-            bild.setze(x, y, WEISS)
+        for x, y, phase in STERNE:                                   # wenige Sterne, funkeln langsam
+            bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % 51 < 34 else 0.5))
+        bild.kreis(58, 3, 2.2, MOND)
+        bild.rechteck(0, 14, B, 1, EIS_KANTE)
+        bild.rechteck(0, 15, B, 1, EIS)
+        bild.rechteck(56, 14, 5, 1, MOND_EIS)                         # der Mond spiegelt sich im Eis
+        bild.rechteck(57, 15, 3, 1, dimmen(MOND_EIS, 0.5))
+        szene(bild, f)
         liste.append(bild)
     return liste

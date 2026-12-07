@@ -132,9 +132,9 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 100 | rentier_training | WINTER_NEU | Beim Weihnachtsmann | Rentiere machen Aufwärmübungen, eines stolpert, alle lachen | Opus 5.5 hoch | eingespielt |
 | 101 | schlitten_ziehen | WINTER_NEU | Kinder im Schnee | Papa zieht zwei Kinder auf dem Schlitten, wird müde, die Kinder schieben ihn | Opus 5.5 hoch | eingespielt |
 | 102 | schneetunnel | WINTER_NEU | Kinder im Schnee | Kinder graben einen Tunnel durch die Schneewand und treffen sich in der Mitte | Opus 5.5 hoch | eingespielt |
-| 103 | schlittschuh_lernen | WINTER_NEU | Kinder im Schnee | Kind mit Stützpinguin auf dem Eis, wackelt, gleitet am Ende frei | Opus 5.5 hoch | eingespielt |
+| 103 | schlittschuh_lernen | WINTER_NEU | Kinder im Schnee | Kind mit Stützpinguin auf dem Eis, wackelt, gleitet am Ende frei | Fable xhigh | gebaut |
 | 104 | po_rutscher | WINTER_NEU | Kinder im Schnee | Kinder rasen auf Po-Rutschern den Hang hinab und landen auf einem Haufen | Opus 5.5 hoch | eingespielt |
-| 105 | gaemse | WINTER_NEU | Tiere im Winterwald | Gämse springt von Fels zu Fels, Schnee bröselt | Opus 5.5 hoch | eingespielt |
+| 105 | gaemse | WINTER_NEU | Tiere im Winterwald | Gämse springt von Fels zu Fels, Schnee bröselt | Fable xhigh | gebaut |
 | 106 | hirsch | WINTER_NEU | Tiere im Winterwald | Hirsch mit Geweih tritt aus dem Wald, Atem dampft, Schnee fällt vom Geweih | Opus 5.5 hoch | eingespielt |
 | 107 | eisvogel | WINTER_NEU | Tiere im Winterwald | Eisvogel am gefrorenen Bach taucht ins Eisloch und kommt mit Fisch zurück | Opus 5.5 hoch | eingespielt |
 | 108 | raben | WINTER_NEU | Tiere im Winterwald | Zwei Raben streiten um eine Nuss, ein dritter schnappt sie weg | Opus 5.5 hoch | eingespielt |
@@ -156,7 +156,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 124 | schneemann_frost | WINTER_NEU | Tauwetter (neu) | Nachtfrost: Pfützen frieren, der Schneemann steht wieder fest, alle schlittern | Opus 5.5 hoch | eingespielt |
 | 125 | trachtenkapelle | HEIMAT | Schwarzwald | Blaskapelle in Tracht spielt im Schnee, Tuba bläst Schnee vom Dach, Noten steigen | Opus 5.5 hoch | eingespielt |
 | 126 | uhrmacher | HEIMAT | Schwarzwald | Uhrmacher setzt ein Uhrwerk zusammen, Zahnräder greifen, das Pendel schwingt los | Opus 5.5 hoch | eingespielt |
-| 127 | hornschlitten | HEIMAT | Schwarzwald | Hornschlittenrennen: vier Männer lenken den Holzschlitten ins Tal, Kurve, Sturz in den Schnee | Opus 5.5 hoch | eingespielt |
+| 127 | hornschlitten | HEIMAT | Schwarzwald | Hornschlittenrennen: vier Männer lenken den Holzschlitten ins Tal, Kurve, Sturz in den Schnee | Fable xhigh | gebaut |
 | 128 | schinken_raeuchern | HEIMAT | Schwarzwald | Räucherkammer im Schwarzwaldhaus, Schinken hängen im Rauch, der Bauer schaut nach | Opus 5.5 hoch | eingespielt |
 | 129 | bergwacht | HEIMAT | Schwarzwald | Bergwacht bringt einen Skifahrer mit dem Akja ins Tal, Blaulicht am Hang | Opus 5.5 hoch | eingespielt |
 | 130 | thermalbad | SILVESTER_NEU | Zwischen den Jahren | Dampfendes Thermalbecken im Schnee, Badende mit Schneemützen, eine Flocke landet auf der Nase | Opus 5.5 hoch | eingespielt |

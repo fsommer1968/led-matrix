@@ -393,9 +393,9 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | Rentier-Morgensport | 71.8 |
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Papa zieht den Schlitten | 63.4 |
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | Kinder graben einen Schneetunnel | 60.1 |
-| [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | Schlittschuh lernen | 50.8 |
+| [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | Schlittschuh lernen | 55.3 |
 | [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | Po-Rutscher-Knäuel | 66.2 |
-| [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | Gämsen im Fels | 68.2 |
+| [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | Gämsen im Fels | 72.6 |
 | [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | Hirsch auf der Lichtung | 71.7 |
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | Eisvogel am Eisloch | 65.5 |
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | Raben streiten um die Nuss | 45.7 |
@@ -417,7 +417,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 68.4 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | Trachtenkapelle im Schnee | 74.3 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | Der Uhrmacher | 74.2 |
-| [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | Hornschlittenrennen | 75.0 |
+| [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | Hornschlittenrennen | 71.7 |
 | [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | Schinken im Rauch | 70.1 |
 | [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | Bergwacht bringt Skifahrer ins Tal | 73.9 |
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | Silvester | Abends im Thermalbad | 74.2 |

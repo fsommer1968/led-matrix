@@ -444,9 +444,9 @@ Ein verschneites Vogelhaus in der Dämmerung. Blaumeise, Rotkehlchen, Gimpel und
 Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Futterkrippe, ein drittes Reh gesellt sich dazu. Sie rupfen Heu und kauen, während das letzte Abendrot verglimmt.  
 *Dusk at the forest edge: a doe and her fawn come to the snowy feeding rack, joined by a third deer. They pull out hay and chew while the last of the sunset fades.*
 
-**[`gaemse`](gaemse_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/gaemse_64x16_vorschau.gif)  
-Eine Gämse springt an einem klaren Wintertag von Fels zu Fels über die Abgründe. Bei jedem Sprung bröselt Schnee von der Kante.  
-*On a clear winter day a chamois leaps from rock to rock across the gaps. Snow crumbles off the edge with every jump.*
+**[`gaemse`](gaemse_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/gaemse_64x16_vorschau.gif)  
+Abend im Gebirge: Eine große Gämse mit gebogenen Krickeln, hellem Gesicht und dunklem Fell steht auf einem verschneiten Fels, ihr Atem dampft. Sie duckt sich, springt gestreckt auf den mittleren Fels und weiter auf den rechten, wendet und springt denselben Weg zurück. Bei jedem Absprung und jeder Landung stiebt Schnee unter den Hufen auf und bröselt in die Kluft.  
+*Evening in the mountains: a large chamois with hooked horns, a pale face and dark coat stands on a snow-capped rock, its breath steaming. It crouches, leaps at full stretch onto the middle rock and on to the right one, turns and leaps back the same way. At every take-off and landing snow sprays up under its hooves and crumbles into the cleft.*
 
 **[`glasblaeser`](glasblaeser_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/glasblaeser_64x16_vorschau.gif)  
 In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen aus dem Ofen. Er bläst ihn zu einer Kugel auf, die abkühlt, sich färbt und an den Christbaum gehängt wird.  
@@ -476,9 +476,9 @@ Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine T
 Ein alter Schnitzer mit grünem Hut, weißem Bart und roter Jacke sitzt an der Werkbank und schnitzt aus einem dunklen Holzklotz Schnitt für Schnitt einen Vogel; helle Späne fliegen und sammeln sich zu einem Haufen. Es funkelt, der Holzvogel wird blau und lebendig, hüpft, zwitschert und fliegt in die Kuckucksuhr an der Wand. Aus dem Türchen ruft er dreimal, der Schnitzer zieht den Hut und holt den nächsten Klotz.  
 *An old woodcarver with a green hat, white beard and red jacket sits at his workbench and carves a bird out of a dark block of wood, cut by cut; pale shavings fly and gather into a pile. Sparkles appear, the wooden bird turns blue and comes alive, hops, chirps and flies into the cuckoo clock on the wall. It calls three times from the little door, the carver lifts his hat and fetches the next block.*
 
-**[`hornschlitten`](hornschlitten_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/hornschlitten_64x16_vorschau.gif)  
-Beim Hornschlittenrennen rasen vier Männer auf dem großen Holzschlitten ins Tal, die Zuschauer jubeln. In der Kurve schwenkt der Schlitten quer, und alle purzeln in den Schnee.  
-*In a Black Forest horn-sledge race four men hurtle down the valley on a big wooden sledge while spectators cheer. On the bend the sledge slews sideways and they all tumble into the snow.*
+**[`hornschlitten`](hornschlitten_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/hornschlitten_64x16_vorschau.gif)  
+Vier Männer mit verschiedenfarbigen Bommelmützen sitzen hintereinander auf einem langen Holzschlitten mit hochgebogenen Hörnern und sausen den verschneiten Hang hinab, Tannen und rote Fähnchen ziehen vorbei. An einem Schneehaufen bockt der Schlitten, und die vier fliegen einer nach dem anderen kopfüber in den Schnee, nur die strampelnden Beine schauen heraus. Dann tauchen sie mit Schnee auf der Mütze auf, jubeln, stapfen zum Schlitten zurück und fahren weiter.  
+*Four men in differently coloured bobble hats sit in a row on a long wooden sled with upturned horns and race down the snowy slope, fir trees and red flags sliding past. At a snow pile the sled bucks and the four are thrown off one after another, head first into the snow with only their kicking legs sticking out. Then they pop up with snow on their hats, cheer, trudge back to the sled and ride on.*
 
 **[`hundeschlitten`](hundeschlitten_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/hundeschlitten_64x16_vorschau.gif)  
 Vier Huskys ziehen im Galopp den Schlitten durch die verschneite Nacht, hinten steht der Musher auf den Kufen. Tannen ziehen schnell vorbei, ferne Berge und der Mond langsam.  
@@ -648,9 +648,9 @@ Papa zieht seine zwei Kinder auf dem Holzschlitten den Waldweg entlang und wird 
 Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wirft Geschenke in die Kamine, und die Fenster leuchten bunt auf.  
 *Santa flies over the village at night with his reindeer. He drops presents down the chimneys and the windows light up in colour.*
 
-**[`schlittschuh_lernen`](schlittschuh_lernen_64x16.gif)** · 50.8 KB · [Vorschau / preview](../vorschau/schlittschuh_lernen_64x16_vorschau.gif)  
-Ein Kind schiebt auf der Eisbahn einen Plastikpinguin als Lauflernhilfe und wackelt bei jedem Schritt. Es fällt hin, steht wieder auf und gleitet am Ende frei.  
-*On the ice rink a child pushes a plastic penguin skating aid, wobbling with every step. It falls, gets up again and finally glides on its own.*
+**[`schlittschuh_lernen`](schlittschuh_lernen_64x16.gif)** · 55.3 KB · [Vorschau / preview](../vorschau/schlittschuh_lernen_64x16_vorschau.gif)  
+Ein Kind mit roter Bommelmütze und gelber Jacke schiebt einen großen blau-weißen Stützpinguin aufs Eis, wackelt dabei und hängt einmal mit weggerutschten Füßen strampelnd am Griff. In der Bildmitte richtet es sich auf, gibt dem Pinguin einen Schubs und steht mit ausgebreiteten Armen frei; dann gleitet es allein, fährt eine Standwaage und springt jubelnd in die Luft. Zum Schluss nimmt es den Pinguin am Griff und zieht ihn winkend hinaus.  
+*A child with a red bobble hat and a yellow jacket pushes a large blue-and-white support penguin onto the ice, wobbling, and once its feet slip away and it hangs kicking from the handle. In the middle of the picture it straightens up, gives the penguin a push and stands free with arms spread; then it glides on its own, holds an arabesque and jumps for joy. Finally it takes the penguin by the handle and pulls it away, waving.*
 
 **[`schneeballkanone`](schneeballkanone_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/schneeballkanone_64x16_vorschau.gif)  
 Zwei Kinder bauen aus Brett und Eimer eine Wippe und legen einen Schneeball darauf. Eins springt aufs andere Ende, und der Schneeball trifft den Schneemann genau am Hut.  
