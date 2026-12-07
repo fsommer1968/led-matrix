@@ -366,10 +366,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | Silvester | Batteriefeuerwerk im Schnee | 58.2 |
 | [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | Silvester | Glückspilz wächst aus dem Schnee | 59.2 |
 | [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | Mit dem Bollenhut zur Kirche | 73.8 |
-| [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | Der Holzschnitzer | 75.6 |
-| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | Auerhahnbalz im Morgenrot | 72.4 |
-| [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Hofhund am Schwarzwaldhof | 74.0 |
-| [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | Aufstieg zum Feldbergturm | 71.9 |
+| [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | Der Holzschnitzer | 74.6 |
+| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | Auerhahnbalz im Morgenrot | 75.4 |
+| [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Hofhund am Schwarzwaldhof | 75.0 |
+| [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | Aufstieg zum Feldbergturm | 73.9 |
 | [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | Dachlawine trifft Passanten | 63.1 |
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | Glatteis im Dorf | 65.3 |
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | Papa entwirrt die Lichterkette | 61.6 |
@@ -378,17 +378,17 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | Stiefel putzen für den Nikolaus | 72.0 |
 | [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | Plattenspieler und tanzende Katze | 72.3 |
 | [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | Opa legt Holz nach | 73.5 |
-| [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | Kerzenziehen am Markt | 71.1 |
+| [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | Kerzenziehen am Markt | 65.9 |
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | Gebrannte Mandeln | 74.4 |
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | Kinderkarussell | 74.6 |
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | Puppentheater am Markt | 70.1 |
 | [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | Lebkuchenherz verzieren | 73.2 |
 | [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | Zimtsterne ausstechen | 51.2 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | Kinder bauen ein Lebkuchenhaus | 60.0 |
-| [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | Vanillekipferl wälzen | 68.9 |
+| [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | Vanillekipferl wälzen | 73.7 |
 | [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | Spielzeug vom Fließband | 70.0 |
 | [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Der Weihnachtsmann zieht sich an | 62.9 |
-| [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | Wichtelpost per Rohrpost | 69.1 |
+| [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | Wichtelpost per Rohrpost | 72.5 |
 | [`sternkarte`](vorschau/sternkarte_64x16_vorschau.gif) | Advent | Der Weihnachtsmann plant die Route | 71.7 |
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | Rentier-Morgensport | 71.8 |
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Papa zieht den Schlitten | 63.4 |

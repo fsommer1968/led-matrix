@@ -1,312 +1,273 @@
-"""Vanillekipferl: Am Küchentisch wartet ein Kind (rote Haare, grüner Pulli) vor einer roten Schüssel
-voll Vanillezucker, links steht die offene Keksdose. Die Oma kommt von rechts mit dem Blech, drei
-hell goldgelbe Kipferl darauf, setzt es ab und kippt es an: Die Kipferl hüpfen über den Rand in den
-Zucker. Das Kind wälzt sie mit beiden Händen, sie werden heller und heller, bis eine Zuckerwolke
-hochpufft und auf der Nase landet – die Nase ist weiß. Ha… ha… hatschi! Der Zucker stiebt erst
-recht, die Kipferl sind schneeweiß, das Kind hat Zucker im Gesicht und in den Haaren, die Oma lacht
-sich schief. Dann dreht sich das Kind dreimal zur Dose und legt ein Kipferl nach dem anderen hinein,
-wischt sich mit dem Ärmel die Nase sauber, und die Oma trägt das leere Blech wieder hinaus, das Kind
-winkt ihr nach – die Runde geht ohne Sprung in sich über, 255 Bilder.
+"""Vanillekipferl: Ein Kind mit roter Mütze (Gesicht groß, von vorn) nimmt ein goldgelbes Kipferl vom
+oberen Blech, hält es hoch und legt es in den Vanillezucker auf dem blauen Teller. Dann wälzt es das
+Kipferl hin und her – der Halbmond überschlägt sich und wird Zug um Zug weiß. Beim letzten Zug pufft
+eine Zuckerwolke hoch und hüllt das Gesicht ein; als sie sich verzieht, ist die Nase weiß. Das Kind
+merkt es nicht gleich, schiebt das fertige Kipferl zu den anderen aufs untere Blech (die Reihe rückt
+eins weiter, oben rückt ein goldenes nach), schielt dann auf seine Nase, wischt sie mit dem Ärmel
+sauber und greift nach dem nächsten Kipferl – die Runde geht ohne Sprung in sich über, 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum eine einfarbige dunkle Wand, Tisch, Dose und Schüssel
-aus waagerechten Streifen, Figuren vier Spalten breit, die Zuckerwolke aus wenigen Körnern; ein
-Küchenfenster mit drei Flocken hätte 12 KB gekostet und fehlt darum. Holz
-sehr dunkel (Braun leuchtet auf den LEDs sonst orange), die Kipferl hell goldgelb statt braun.
+Sparsam gezeichnet (07.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum eine einfarbige dunkle Wand, das Gesicht spiegelgleich
+(die rechte Hälfte kostet fast nichts), der Arm beim Wälzen waagerecht, die Kipferl auf den Blechen
+als gleiche Kopien im selben Abstand oben wie unten (die zweite Reihe kostet nur 24 Bytes je Bild),
+die Wolke aus wenigen runden Ballen statt aus Körnern. Kipferl hell goldgelb statt braun (Braun
+leuchtet auf den LEDs orange), der Tisch sehr dunkel; Weiß im Gesicht hat nur die gezuckerte Nase.
 """
 import math
-import random
 
-from basis import B, HAUT, WEISS, Bild
+from basis import B, HAUT, HELLBRAUN, WEISS, Bild
 
 NAME = "vanillekipferl"
 TITEL = "Vanillekipferl wälzen"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
+WAND = (6, 6, 24)                              # Küchenwand: dunkel, kühl
+TISCH = HELLBRAUN
+TELLER = (0, 70, 190)
+ZUCKER = (150, 160, 200)                       # Zuckerbett: große Fläche, gedämpft
+BLECH = (95, 100, 125)
+GOLD = (255, 175, 30)                          # Kipferl frisch gebacken
+SCHATTEN = (200, 100, 0)                       # Innenkante des Kipferls
+CREME = (255, 215, 150)                        # Innenkante unter dem Zucker
+MUETZE = (230, 0, 20)
+BUND = (150, 0, 15)
+PULLI = (0, 140, 50)
+AUGE = (40, 20, 10)
+MUND = (170, 0, 30)
+NASE = (240, 100, 90)
+WANGE = (245, 135, 125)
+WOLKE = (225, 230, 255)                        # Zuckerwolke: hell
+WOLKE_RAND = (130, 140, 185)                   # ihr Schatten rechts unten, Körner
 
-# ── Farben ─────────────────────────────────────────────────────────
-WAND = (6, 8, 30)                              # Küchenwand: dunkel, kühl
-TISCHKANTE = (49, 19, 0)                       # HELLBRAUN
-TISCH = (33, 11, 0)                            # BRAUN
-DOSE = (150, 0, 25)
-DOSE_GOLD = (200, 140, 0)
-SCHUESSEL = (130, 8, 20)
-SCHUESSEL_RAND = (225, 60, 70)
-SCHUESSEL_FUSS = (80, 4, 12)
-ZUCKER = (140, 140, 165)                       # Zucker in der Schüssel, gedämpft
-BLECH = (95, 95, 115)
-BLECH_RAND = (150, 150, 170)
-# Kipferl: hell goldgelb → bezuckert
-KIPFERL = [(255, 200, 50), (255, 222, 130), (245, 238, 200), (240, 240, 252)]
-DAMPF = [(110, 110, 130), (70, 70, 90), (40, 40, 56)]
-STAUB = [(240, 240, 252), (150, 150, 175), (80, 80, 100)]           # Zuckerkörner: frisch → verweht
+KX = 1                                         # linke Spalte des Kindes
+KIND = ["..mmmmmmmm..",                        # Mütze
+        "bbbbbbbbbbbb",                        # ihr Bund
+        "hhhhhhhhhhhh",                        # Stirn
+        "hhhhhhhhhhhh",                        # Augen (Zeilen 3 und 4)
+        "hhhhhhhhhhhh",
+        "hhhhhhhhhhhh",                        # Nase (Zeilen 5 und 6)
+        "hhhhhhhhhhhh",
+        "hhhhhhhhhhhh",
+        ".hhhhhhhhhh.",                        # Mund
+        "..hhhhhhhh..",
+        "....hhhh....",
+        ".pppppppppp.",                        # Pulli
+        "pppppppppppp",
+        "pppppppppppp",
+        "pppppppppppp"]
+AUGEN = {"vorn": [(3, 3), (3, 4), (8, 3), (8, 4)],
+         "rechts": [(4, 3), (4, 4), (9, 3), (9, 4)],
+         "nase": [(4, 3), (4, 4), (7, 3), (7, 4)],                   # schielt auf die Nase
+         "zu": [(2, 4), (3, 4), (8, 4), (9, 4)]}
+MUENDER = {"lacht": [(3, 7), (8, 7), (4, 8), (5, 8), (6, 8), (7, 8)],
+           "zu": [(4, 8), (5, 8), (6, 8), (7, 8)],
+           "o": [(5, 8), (6, 8), (5, 9), (6, 9)]}
+NASE_XY = [(5, 5), (6, 5), (5, 6), (6, 6)]
+SCHULTER = (KX + 12, 12)                       # hier setzt der Ärmel an (untere Zeile)
 
-HAAR = (210, 50, 0)
-PULLI = (0, 150, 50)
-AUGE = (50, 25, 10)
-ZU = (150, 100, 80)                            # Auge zugekniffen
-OMA_HAAR = (170, 170, 190)
-BRILLE = (40, 40, 60)
-STRICKJACKE = (120, 0, 170)
-SCHUERZE = (255, 70, 140)
-
-# ── Figuren ────────────────────────────────────────────────────────
-# Kind (Blick nach rechts), Spalten 13–17, Kopf ab Zeile 2: r Haar, h Haut, a Auge, w Backe vor der Nase
-# (wird mit der Nase weiß), n Nase, j Pulli
-KIND = ["rrrr.", "rhhh.", "rhawn", "rhhh.", ".jjj.", "jjjj.", "jjjj.", "jjjj.", "jjjj.", "jjjj."]
-K_X, K_Y = 13, 2
-NASE = (17, 4)
-# Oma (Blick nach links), 5 breit: g Haar mit Dutt, b Brille, h Haut, n Nase, k Strickjacke, s Schürze
-OMA = ["...gg", ".gggg", ".bhhg", "nhhhg", ".hhh.", ".kkkk", ".sskk", ".sskk", ".sskk", ".sskk",
-       ".sskk", ".sskk"]
-O_Y = 0
-O_DA = 56                                      # hier steht die Oma (Spalte der Nase)
-
-# Kipferl als kleiner Bogen, 5 breit
-BOGEN = [".xxx.", "x...x"]
-AUF_BLECH = [1, 7, 13]                         # Abstand zur linken Blechkante
-BLECH_B = 19
-IN_SCHUESSEL = [29, 25, 21]                    # linke Kante in der Schüssel (Zeilen 4–5)
-
-# ── Ablauf ─────────────────────────────────────────────────────────
-T_DA, T_AB, T_KIPP, T_KIPP_ENDE = 32, 36, 38, 66   # Oma kommt, setzt ab, kippt, stellt hin
-T_WAELZEN, T_WOLKE, T_NASE = 68, 100, 114
-T_HATSCHI, T_FERTIG_NIESEN = 132, 140
-T_DOSE, JE_KIPFERL = 158, 18                   # drei Kipferl in die Dose
-T_WISCHEN, T_SAUBER = 214, 226
-T_GEHT = 228                                   # Oma geht mit dem leeren Blech
-X_WEG = 83                                     # so weit rechts ist die Oma ganz draußen
-
-
-def oma_x(f):
-    if f < T_DA:
-        return round(X_WEG + (O_DA - X_WEG) * f / T_DA)
-    if f < T_GEHT:
-        return O_DA
-    return round(O_DA + (X_WEG - O_DA) * (f - T_GEHT) / (RUNDE - 1 - T_GEHT))
+# Kipferl: Bogen nach oben, 9 breit; 1 Außenkante (wird zuerst weiß), 2 Mitte, 3 Innenkante
+GERADE = ["..11111..",
+          ".1222221.",
+          "123...321",
+          "13.....31",
+          "1.......1"]
+# um 45° im Uhrzeigersinn gedreht (Bogen nach rechts oben)
+SCHRAEG = [".1111..",
+           "133221.",
+           "...3221",
+           "....321",
+           ".....31",
+           ".....31",
+           ".....1."]
 
 
-def kippung(f):
-    """Wie weit das rechte Blechende angehoben ist (Zeilen)."""
-    if T_KIPP <= f < T_KIPP_ENDE:
-        return min(2, (f - T_KIPP) // 3, (T_KIPP_ENDE - f) // 3)
-    return 0
+def drehen(zeilen):
+    """Sprite um 90° im Uhrzeigersinn."""
+    h, b = len(zeilen), len(zeilen[0])
+    return ["".join(zeilen[h - 1 - c][r] for c in range(h)) for r in range(b)]
 
 
-def kipferl_stufe(f):
-    if f < T_WAELZEN + 8:
-        return 0
-    if f < T_WAELZEN + 18:
-        return 1
-    if f < T_HATSCHI:
-        return 2
-    return 3
+LAGEN = [GERADE, SCHRAEG]
+for _ in range(6):
+    LAGEN.append(drehen(LAGEN[-2]))            # acht Lagen in 45°-Schritten
+
+TELLER_X0, TELLER_X1 = 15, 33
+BLECH_X = 35                                   # ab hier die beiden Bleche
+REIHE = (36, 46, 56)                           # linke Spalte der Kipferl auf den Blechen
+ABSTAND = 10
+OBEN, UNTEN = 7, 14                            # unterste Zeile der Kipferl oben (gold) und unten (weiß)
+IM_ZUCKER = 12                                 # unterste Zeile des Kipferls auf dem Teller
+RUHE_X = 17                                    # linke Spalte des Kipferls vor dem Wälzen
+
+# Ablauf (Bildnummern)
+GREIFEN, NEHMEN, ZEIGEN, LEGEN, WAELZEN = 6, 16, 30, 38, 44
+ZUG = 16                                       # Bilder je Zug, vier Züge
+WOLKE_AB = WAELZEN + 4 * ZUG                   # 108
+WOLKE_BIS = WOLKE_AB + 38
+SCHIEBEN, SCHIEBEN_BIS, ZURUECK_BIS = 156, 192, 202
+SCHIELEN, WISCHEN, WISCHEN_BIS = 204, 220, 240
 
 
-def kipferl(bild, x, y, farbe):
-    bild.figur(x, y, BOGEN, {"x": farbe})
+def weich(t):
+    """0…1 weich an- und auslaufend."""
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
 
 
-def tisch(bild):
-    bild.rechteck(0, 12, B, 1, TISCHKANTE)
-    bild.rechteck(0, 13, B, 3, TISCH)
+def kipferl(bild, links, boden, lage, stufe):
+    """Kipferl mit der linken Spalte `links`, unterste Zeile `boden`; stufe 0 gold … 3 weiß."""
+    zeilen = LAGEN[lage % 8]
+    farben = {"1": WEISS if stufe >= 1 else GOLD, "2": WEISS if stufe >= 2 else GOLD,
+              "3": CREME if stufe >= 3 else SCHATTEN}
+    bild.figur(links, boden - len(zeilen) + 1, zeilen, farben)
 
 
-def dose(bild):
-    """Offene Keksdose links, der Deckel lehnt daneben."""
-    bild.rechteck(2, 7, 10, 1, DOSE_GOLD)
-    bild.rechteck(2, 8, 10, 4, DOSE)
-    bild.rechteck(2, 10, 10, 1, DOSE_GOLD)
-    bild.rechteck(0, 6, 1, 6, DOSE_GOLD)
+def kind(bild, augen, mund, nase):
+    bild.figur(KX, 0, KIND, {"m": MUETZE, "b": BUND, "h": HAUT, "p": PULLI})
+    for x in (1, 10):
+        bild.setze(KX + x, 6, WANGE)
+    for x, y in AUGEN[augen]:
+        bild.setze(KX + x, y, AUGE)
+    for x, y in MUENDER[mund]:
+        bild.setze(KX + x, y, MUND)
+    for x, y in NASE_XY:
+        bild.setze(KX + x, y, nase)
 
 
-def schuessel(bild):
-    bild.rechteck(23, 5, 9, 1, ZUCKER)                               # Zuckerberg
-    bild.rechteck(21, 6, 13, 1, ZUCKER)
-    bild.rechteck(20, 7, 15, 1, SCHUESSEL_RAND)
-    bild.rechteck(21, 8, 13, 2, SCHUESSEL)
-    bild.rechteck(22, 10, 11, 1, SCHUESSEL)
-    bild.rechteck(24, 11, 7, 1, SCHUESSEL_FUSS)
+def arm(bild, hx, hy):
+    """Ärmel von der Schulter zur Hand (2×2, rechte untere Ecke hx+1, hy)."""
+    sx, sy = SCHULTER
+    n = max(hx - 1 - sx, abs(hy - sy), 1)
+    flach = hx - 1 - sx >= abs(hy - sy)
+    for i in range(n + 1):
+        x, y = round(sx + (hx - 1 - sx) * i / n), round(sy + (hy - sy) * i / n)
+        bild.setze(x, y, PULLI)
+        if flach:
+            bild.setze(x, y - 1, PULLI)
+        else:
+            bild.setze(x + 1, y, PULLI)
+    bild.rechteck(hx, hy - 1, 2, 2, HAUT)
 
 
-def blech(bild, x0, y0, kipp):
-    """Blech mit linker Kante x0, Unterkante y0; rechts um kipp Zeilen angehoben."""
-    for dx in range(BLECH_B):
-        y = y0 - round(kipp * dx / (BLECH_B - 1))
-        bild.setze(x0 + dx, y, BLECH)
-    bild.setze(x0, y0 - 1, BLECH_RAND)
-    bild.setze(x0 + BLECH_B - 1, y0 - 1 - kipp, BLECH_RAND)
+def aermel_wischt(bild, s, ab=0):
+    """Unterarm quer übers Gesicht, das Ärmelende auf der Nase (s = Versatz beim Wischen,
+    ab = so viele Zeilen fehlen oben noch: der Arm kommt herauf oder geht hinunter)."""
+    for i in range(ab, 7):
+        bild.rechteck(KX + 4 + s + i, 5 + i, 3, 1, PULLI)
 
 
-def blech_y(x0, kipp, dx):
-    return -round(kipp * dx / (BLECH_B - 1))
-
-
-def flug(t, von, nach, hoehe):
-    """Punkt auf einem Bogen von → nach, t von 0 bis 1."""
-    x = von[0] + (nach[0] - von[0]) * t
-    y = von[1] + (nach[1] - von[1]) * t - hoehe * 4 * t * (1 - t)
-    return round(x), round(y)
-
-
-# Niesen: Körner fliegen von der Nase und aus der Schüssel nach rechts oben
-_z = random.Random(95)
-KOERNER = [((17, 4) if k % 2 else (22 + k % 10, 5), _z.uniform(0.6, 1.6), _z.uniform(-0.9, -0.1),
-            _z.randrange(14, 26)) for k in range(24)]
-
-
-def niesen(bild, t):
-    for (x0, y0), vx, vy, leben in KOERNER:
-        if t < leben:
-            x = x0 + vx * t
-            y = y0 + vy * t + 0.035 * t * t
-            farbe = STAUB[0] if t < leben * 0.5 else (STAUB[1] if t < leben * 0.8 else STAUB[2])
-            bild.setze(x, y, farbe)
-
-
-WOLKE = [[(0, 0), (1, 0)],
-         [(0, -1), (1, -1), (-1, 0), (2, 0)],
-         [(-1, -1), (2, -1), (0, -2), (1, -2), (0, 1), (1, 1)]]
+BALLEN = [(0, 0, 4.6), (-1.4, -0.5, 3.2), (1.5, -0.3, 3.2), (0.3, -1.2, 2.8), (-0.8, 0.9, 2.6),
+          (1.1, 0.9, 2.6), (2.4, -1.0, 2.0)]                         # Richtung x, y und größter Radius
 
 
 def wolke(bild, t):
-    """Zuckerwolke pufft aus der Schüssel hoch und zieht zur Nase (t von 0 bis 14)."""
-    cx, cy = flug(t / 14, (25, 4), (18, 4), 5)
-    groesse = 1 + (t > 2) + (t > 6) - (t > 12)
-    for ring, punkte in enumerate(WOLKE[:groesse]):
-        for dx, dy in punkte:
-            bild.setze(cx + dx, cy + dy, STAUB[0] if ring < groesse - 1 or ring == 0 else STAUB[1])
+    """Zuckerwolke, t Bilder nach dem Puff: wächst, zieht vors Gesicht, zerfällt in Ballen."""
+    dauer = WOLKE_BIS - WOLKE_AB
+    groesse = weich(t / 8) * (1 - weich((t - 20) / (dauer - 20)))
+    weg = weich(t / 14)
+    mx, my = 20 - 9 * weg, 10 - 4 * weg - max(0, t - 14) * 0.08
+    streuen = 2.2 * weich(t / 10) + 5 * weich((t - 18) / (dauer - 18))
+    ballen = [(mx + dx * streuen, my + dy * streuen, r * groesse) for dx, dy, r in BALLEN]
+    for x, y, r in ballen:                                           # erst der Schatten …
+        if r >= 0.5:
+            bild.kreis(x + 0.7, y + 0.7, r, WOLKE_RAND)
+    for x, y, r in ballen:                                           # … dann die hellen Ballen
+        if r >= 1.2:
+            bild.kreis(x, y, r, WOLKE)
 
 
-def kind(bild, f):
-    """Kind mit Armen; liefert nichts, zeichnet alles selbst."""
-    gedreht = False
-    kopf_dy = kopf_dx = 0
-    hand = None                                                      # Ruhe: Hände unter dem Tisch
-    traegt = None
-    zu = False
-    hopst = 1 if 16 <= f < 36 and (f // 3) % 2 else 0               # freut sich aufs Blech
-    if T_WAELZEN <= f < T_WOLKE + 10:                                # wälzen: Hände kreisen im Zucker
-        w = (f - T_WAELZEN) / 6 * math.pi
-        hand = (26 + round(3 * math.sin(w)), 5 + round(0.6 + 0.6 * math.cos(w)))
-    elif T_WOLKE + 10 <= f < T_HATSCHI:                              # erstarrt, Nase kitzelt
-        hand = (22, 6)
-        zu = f >= T_NASE + 4
-        u = f - (T_NASE + 4)
-        if zu and (u % 6 < 3 or u > 12):
-            kopf_dy = -1                                             # Ha… ha…
-    elif T_HATSCHI <= f < T_FERTIG_NIESEN:                           # hatschi!
-        kopf_dy, kopf_dx = 1, 1
-        zu = True
-        hand = (22, 7)
-    elif T_DOSE <= f < T_DOSE + 3 * JE_KIPFERL:                      # Kipferl in die Dose
-        k, u = divmod(f - T_DOSE, JE_KIPFERL)
-        slot = IN_SCHUESSEL[2 - k]
-        if u < 5:
-            hand = flug(u / 5, (19, 9), (slot + 2, 4), 2)
-        elif u < 7:
-            hand = (slot + 2, 4)
-            traegt = hand
-        elif u < 15:
-            gedreht = True
-            hand = flug((u - 7) / 8, (11, 4), (7, 6), 2)
-            traegt = hand if u < 13 else None
-        else:
-            hand = (19, 9)
-    elif T_WISCHEN <= f < T_SAUBER:                                  # Nase am Ärmel abwischen
-        u = f - T_WISCHEN
-        hand = (18, 4 + (u // 2) % 2)
-    elif T_GEHT + 4 <= f < T_GEHT + 22:                              # winkt der Oma nach
-        hand = (19, 2 + (f // 3) % 2)
-
-    farben = {"r": HAAR, "h": HAUT, "a": ZU if zu else AUGE, "w": HAUT, "n": HAUT, "j": PULLI}
-    if T_NASE <= f < T_SAUBER:
-        farben["n"] = farben["w"] = WEISS
-    x0 = K_X + kopf_dx
-    kopf = KIND[:4]
-    koerper = KIND[4:]
-    kopf_dy -= hopst
-    bild.figur(K_X, K_Y + 4, koerper, farben, spiegeln=gedreht)
-    bild.figur(K_X, K_Y + 4 - hopst, koerper, farben, spiegeln=gedreht)
-    bild.figur(x0, K_Y + kopf_dy, kopf, farben, spiegeln=gedreht)
-    if T_HATSCHI <= f < T_SAUBER:                                    # Zucker im Gesicht und im Haar
-        for dx, dy in ((1, 0), (3, 0), (2, 3)) if not gedreht else ((3, 0), (1, 0), (2, 3)):
-            bild.setze(x0 + dx, K_Y + kopf_dy + dy, STAUB[0])
-    if hand:
-        schulter = (14, 7) if gedreht else (16, 7)
-        bild.linie(schulter[0], schulter[1], hand[0], hand[1], PULLI)
-        bild.setze(hand[0], hand[1], HAUT)
-    if traegt:
-        kipferl(bild, traegt[0] - 2, traegt[1] - 1, KIPFERL[3])
-
-
-def oma(bild, f):
-    x = oma_x(f)
-    if x > B + 1:
-        return
-    geht = f < T_DA or f >= T_GEHT
-    dy = (f // 4) % 2 if geht else 0
-    if T_HATSCHI + 4 <= f < T_HATSCHI + 34:                          # lacht sich schief
-        dy = (f // 3) % 2
-    farben = {"g": OMA_HAAR, "b": BRILLE, "h": HAUT, "n": HAUT, "k": STRICKJACKE, "s": SCHUERZE}
-    bild.figur(x, O_Y + dy, OMA, farben, spiegeln=f >= T_GEHT)
-    # Blech: links neben der Oma, beim Tragen eine Zeile höher
-    kipp = kippung(f)
-    getragen = geht
-    bx = x - BLECH_B
-    by = 10 if getragen else 11
-    bild.linie(x + 1, 6 + dy, x - 1, by - 1 - kipp, STRICKJACKE)
-    bild.setze(x - 1, by - 1 - kipp, HAUT)
-    blech(bild, bx, by, kipp)
-    if f < T_KIPP:                                                   # frisch aus dem Ofen: es dampft
-        for i, ab in enumerate(AUF_BLECH):
-            h = (f // 3 + i * 2) % 4
-            if h < 3:
-                bild.setze(bx + ab + 2 + (h == 1), by - 4 - h, DAMPF[h])
-    # Kipferl auf dem Blech, solange sie noch nicht hinübergehüpft sind
-    for i, ab in enumerate(AUF_BLECH):
-        if f < T_KIPP + 6 + i * 6:
-            kipferl(bild, bx + ab, by - 2 + blech_y(bx, kipp, ab + 2), KIPFERL[0])
+def staub(bild, x, y, alter, anzahl, richtung):
+    """Ein paar Zuckerkörner stieben vom Kipferl weg (nach jedem Zug mehr)."""
+    for i in range(anzahl):
+        bild.setze(x + richtung * (i * 0.7 + alter * 0.25), y - i % 2 - alter * (0.5 + 0.15 * i),
+                   ZUCKER if alter < 4 else WOLKE_RAND)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(WAND)
-        dose(bild)
-        schuessel(bild)
-        stufe = kipferl_stufe(f)
-        # Kipferl in der Schüssel (hüpfen nacheinander hinein, werden gewälzt, dann in die Dose)
-        for i in range(3):
-            start = T_KIPP + 6 + i * 6
-            raus = T_DOSE + (2 - i) * JE_KIPFERL + 5                  # wird gegriffen
-            if start <= f < start + 8:                               # hüpft vom Blech herüber
-                von = (O_DA - BLECH_B + AUF_BLECH[i], 7)
-                x, y = flug((f - start) / 8, von, (IN_SCHUESSEL[i], 4), 4)
-                kipferl(bild, x, y, KIPFERL[0])
-                if f >= start + 7:
-                    for dx in (0, 4):
-                        bild.setze(IN_SCHUESSEL[i] + dx, 3, STAUB[1])
-            elif start + 8 <= f < raus:
-                x = IN_SCHUESSEL[i]
-                y = 4
-                if T_WAELZEN <= f < T_WOLKE + 10:                    # werden gewälzt
-                    x += round(math.sin((f - T_WAELZEN) / 6 * math.pi + i * 2))
-                kipferl(bild, x, y, KIPFERL[stufe])
-        # kleine Zuckerstäubchen beim Wälzen
-        if T_WAELZEN <= f < T_WOLKE and (f - T_WAELZEN) % 6 < 3:
-            k = (f - T_WAELZEN) // 6
-            bild.setze(22 + (k * 5) % 11, 3 - (f % 6), STAUB[1])
-        kind(bild, f)
-        oma(bild, f)
-        if T_WOLKE <= f < T_NASE + 1:
-            wolke(bild, f - T_WOLKE)
-        if T_NASE <= f < T_NASE + 4:                                 # Wolke zerstäubt an der Nase
-            for dx, dy in ((1, -1), (0, -2), (2, 0)):
-                bild.setze(NASE[0] + dx, NASE[1] + dy, STAUB[f - T_NASE > 1])
-        if T_HATSCHI <= f < T_HATSCHI + 26:
-            niesen(bild, f - T_HATSCHI)
-        tisch(bild)                                                  # zuletzt: verdeckt Beine und Körner
+        bild.rechteck(0, 15, B, 1, TISCH)
+        breite = TELLER_X1 - TELLER_X0 + 1                           # Teller mit Zuckerbett
+        bild.rechteck(TELLER_X0, 15, breite, 1, TELLER)
+        bild.setze(TELLER_X0, 14, TELLER)
+        bild.setze(TELLER_X1, 14, TELLER)
+        bild.rechteck(TELLER_X0 + 1, 14, breite - 2, 1, ZUCKER)
+        bild.rechteck(TELLER_X0 + 2, 13, breite - 4, 1, ZUCKER)
+        bild.rechteck(TELLER_X0 + 6, 12, breite - 12, 1, ZUCKER)     # kleiner Hügel in der Mitte
+        bild.rechteck(BLECH_X, OBEN + 1, B - BLECH_X, 1, BLECH)      # oberes und unteres Blech
+        bild.rechteck(BLECH_X, UNTEN + 1, B - BLECH_X, 1, BLECH)
+
+        # ── Gesicht ──
+        if f < GREIFEN or f >= WISCHEN_BIS:
+            augen, mund = "vorn", "lacht"
+        elif f < WOLKE_AB + 3:
+            augen, mund = "rechts", "lacht"
+        elif f < WOLKE_BIS - 4:
+            augen, mund = "zu", "zu"
+        elif f < SCHIEBEN - 4:                  # die Wolke ist weg: schaut verdutzt
+            augen, mund = "vorn", "zu"
+        elif f < SCHIELEN:
+            augen, mund = "rechts", "lacht"
+        elif f < WISCHEN + 3:
+            augen, mund = "nase", "o"
+        else:
+            augen, mund = "zu", "zu"
+        if f in (147, 148, 249, 250):           # blinzelt
+            augen = "zu"
+        gezuckert = WOLKE_AB + 14 <= f < WISCHEN + 8
+        kind(bild, augen, mund, WEISS if gezuckert else NASE)
+
+        # ── Hand und Kipferl ──
+        hand = None                             # (hx, hy)
+        k = None                                # (linke Spalte, Boden, Lage, Stufe)
+        schub = 0                               # so weit ist die untere Reihe schon weitergerückt
+        if GREIFEN <= f < NEHMEN:               # greift zum oberen Blech
+            u = weich((f - GREIFEN) / (NEHMEN - 1 - GREIFEN))
+            hand = (round(13 + 21 * u), round(13 - 6 * u))
+        elif NEHMEN <= f < LEGEN:               # nimmt das Kipferl herunter und hält es hoch
+            u = weich((f - NEHMEN) / (ZEIGEN - NEHMEN))
+            k = (round(REIHE[0] + (RUHE_X - REIHE[0]) * u), round(OBEN + u - 2 * math.sin(math.pi * u)), 0, 0)
+        elif LEGEN <= f < WAELZEN:              # legt es in den Zucker
+            u = weich((f - LEGEN) / (WAELZEN - 2 - LEGEN))
+            k = (RUHE_X, round(OBEN + 1 + (IM_ZUCKER - OBEN - 1) * u), 0, 0)
+        elif WAELZEN <= f < WOLKE_AB:           # wälzt: vier Züge, je eine halbe Drehung
+            zug, i = divmod(f - WAELZEN, ZUG)
+            p = max(0.0, min(1.0, (i - 1) / (ZUG - 3)))              # Fortschritt im Zug, an den Enden kurz Ruhe
+            u = p if zug % 2 == 0 else 1 - p                         # 0 links … 1 rechts
+            lage = round(4 * u)
+            stufe = (0 if p < 0.5 else 1, 1, 1 if p < 0.5 else 2, 2 if p < 1 else 3)[zug]
+            k = (round(RUHE_X + 4.5 + 6 * u - len(LAGEN[lage][0]) / 2), IM_ZUCKER, lage, stufe)
+        elif WOLKE_AB <= f < SCHIEBEN:
+            k = (RUHE_X, IM_ZUCKER, 0, 3)
+        elif SCHIEBEN <= f < SCHIEBEN_BIS:      # schiebt es aufs untere Blech, die Reihe rückt weiter
+            links = round(RUHE_X + (REIHE[0] - RUHE_X) * weich((f - SCHIEBEN) / (SCHIEBEN_BIS - 1 - SCHIEBEN)))
+            boden = IM_ZUCKER if links < 26 else (IM_ZUCKER + 1 if links < 29 else UNTEN)
+            schub = max(0, links + ABSTAND - REIHE[0])
+            k = (links, boden, 0, 3)
+        elif SCHIEBEN_BIS <= f < ZURUECK_BIS:   # Arm zurück
+            hand = (round(34 - 22 * weich((f - SCHIEBEN_BIS) / (ZURUECK_BIS - SCHIEBEN_BIS))), 12)
+
+        # oberes Blech: ist das linke Kipferl genommen, rücken die anderen nach (von rechts kommt eins dazu)
+        nach = round(ABSTAND * (1 - weich((f - NEHMEN - 6) / 22))) if f >= NEHMEN else 0
+        for x in REIHE:
+            kipferl(bild, x + nach, OBEN, 0, 0)
+            kipferl(bild, x + schub, UNTEN, 0, 3)                    # unteres Blech
+        if k:
+            kipferl(bild, *k)
+            if hand is None:
+                hand = (k[0] - 2, min(k[1], 12))
+        if hand and hand[0] > SCHULTER[0] + 1:
+            arm(bild, *hand)
+        if WISCHEN <= f < WISCHEN_BIS:          # wischt die Nase mit dem Ärmel
+            i = f - WISCHEN
+            ab = max(0, 5 - 2 * i, 2 * (i - (WISCHEN_BIS - WISCHEN - 1)) + 5)
+            aermel_wischt(bild, (1, 1, 1, 0, -1, -1, 0, 1, 1, 0, -1, -1, 0, 1, 1, 0, 0, 0, 0, 0)[i], ab)
+        for zug in range(3):                    # nach jedem Zug stiebt etwas Zucker
+            alter = f - (WAELZEN + (zug + 1) * ZUG - 3)
+            if 0 <= alter < 7:
+                staub(bild, 15 if zug % 2 else 32, 10, alter, zug + 2, -1 if zug % 2 else 1)
+        if WOLKE_AB <= f < WOLKE_BIS:
+            wolke(bild, f - WOLKE_AB)
         liste.append(bild)
     return liste

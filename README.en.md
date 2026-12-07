@@ -365,10 +365,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`raketenbatterie`](vorschau/raketenbatterie_64x16_vorschau.gif) | New Year's Eve | fireworks battery in the snow | 58.2 |
 | [`glueckspilz`](vorschau/glueckspilz_64x16_vorschau.gif) | New Year's Eve | lucky toadstool grows out of the snow | 59.2 |
 | [`bollenhut`](vorschau/bollenhut_64x16_vorschau.gif) | Winter | woman in a Bollenhut walks to church | 73.8 |
-| [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | woodcarver's cuckoo comes to life | 75.6 |
-| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | capercaillie displays at dawn | 72.4 |
-| [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Black Forest farm with snow-shovelling dog | 74.0 |
-| [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | hikers reach the Feldberg tower | 71.9 |
+| [`holzschnitzer`](vorschau/holzschnitzer_64x16_vorschau.gif) | Winter | woodcarver's cuckoo comes to life | 74.6 |
+| [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | capercaillie displays at dawn | 75.4 |
+| [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Black Forest farm with snow-shovelling dog | 75.0 |
+| [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | hikers reach the Feldberg tower | 73.9 |
 | [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | roof avalanche turns a passer-by into a snowman | 63.1 |
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | slipping on black ice | 65.3 |
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | dad tangled in the fairy lights | 61.6 |
@@ -377,17 +377,17 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | boots for St Nicholas | 72.0 |
 | [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | record player and dancing cat | 72.3 |
 | [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | grandpa fetches firewood | 73.5 |
-| [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | candle dipping at the market | 71.1 |
+| [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | candle dipping at the market | 65.9 |
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | candied almonds | 74.4 |
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 74.6 |
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre with a little dragon | 70.1 |
 | [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
 | [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 51.2 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | building a gingerbread house | 60.0 |
-| [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | vanilla crescents in sugar | 68.9 |
+| [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | vanilla crescents in sugar | 73.7 |
 | [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toy machine on the conveyor | 70.0 |
 | [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Santa getting dressed | 62.9 |
-| [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | elves sort the wish lists | 69.1 |
+| [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | elves sort the wish lists | 72.5 |
 | [`sternkarte`](vorschau/sternkarte_64x16_vorschau.gif) | Advent | Santa plans the route by the stars | 71.7 |
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | reindeer warm-up | 71.8 |
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | dad pulls the sledge | 63.4 |

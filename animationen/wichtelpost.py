@@ -1,305 +1,185 @@
-"""Wichtelpost: In der Poststube beim Weihnachtsmann läuft oben quer eine gläserne Rohrpost-Röhre
-mit Messingmündung. Kapsel um Kapsel saust durch die Röhre herein, schießt aus der Mündung und
-ploppt in der Luft auf; ein weißer Wunschzettel flattert heraus. Zwei Wichtel mit grünen Mützen
-(einer im roten, einer im blauen Gewand) fangen die Zettel abwechselnd mit hochgereckten Armen,
-lesen am farbigen Siegel ab, wohin er gehört, flitzen zum Regal mit sechs bunten Fächern und
-stopfen ihn ins passende Fach. Das Regal füllt sich; der letzte Zettel findet keinen Platz mehr und
-landet dem blauen Wichtel auf dem Kopf, der rote lacht. Dann schiebt der rote das volle Regal auf
-seinen Rollen hinaus und zieht ein leeres herein, und der blaue nimmt sich den Zettel vom Kopf und
-stopft ihn als ersten ins neue Regal. Die Runde schließt ohne Sprung – 255 Bilder.
+"""Wichtelpost: In der Poststube beim Weihnachtsmann endet oben links eine dicke gläserne
+Rohrpost-Röhre mit Messingmündung. Ein Wunschzettel saust durch die Röhre herein, fällt aus der
+Mündung, und der Wichtel (rote Zipfelmütze, grüner Kittel) fängt ihn mit ausgestreckten Armen auf.
+Er trägt ihn unter das Wandregal mit den fünf Fächern, hüpft und steckt ihn in das Fach, dessen
+Schild die Farbe des Siegels hat, dann läuft er zurück zur Röhre. Drei Zettel je Runde; hinten
+holt der Weihnachtsmann die Post ab (das Fach leuchtet kurz warm auf, der Zettel ist weg) –
+255 Bilder, die Runde schließt ohne Sprung.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbige Wand und Boden, die Röhre aus waagerecht
-durchgehenden Zeilen, das Regal aus Brettern und einfarbigen Fächern (die Zettel darin als gerade
-Striche), kleine Figuren und kein Fenster. Kein Text auf den Zetteln, nur ein farbiges Siegel.
+Neu gezeichnet (07.12.2026): ein großer Wichtel (9 Zeilen hoch, 5 breit) statt zwei winziger,
+die Röhre fünf Zeilen dick mit Mündung nach unten, das Regal als helle Holzfächer an der Wand über
+dem Laufweg, sodass der Wichtel nie etwas verdeckt. Sparsam: dunkle Wand in einer Fläche, eine
+Bodenzeile, Röhre und Fächer aus gleichen Nachbarspalten.
 """
-import math
-
-from basis import B, HAUT, WEISS, Bild, dimmen
+from basis import HAUT, ROT, SCHWARZ, WEISS, Bild
 
 NAME = "wichtelpost"
 TITEL = "Wichtelpost per Rohrpost"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-WAND = (16, 22, 62)
-BODEN = (60, 60, 92)
-GLAS = (90, 125, 150)                          # Rand der Röhre
-ROHR = (0, 26, 38)                             # Innenraum der Röhre (gedämpft)
-MESSING = (230, 160, 0)
-MESSING_DUNKEL = (150, 90, 0)
-KAPPE = (220, 0, 0)
-HOLZ = (49, 19, 0)                             # HELLBRAUN: Holz leuchtet orange, darum sehr dunkel
-RAD = (120, 120, 135)
-ZETTEL = (235, 235, 240)
-ZETTEL_FACH = (200, 200, 212)                  # Zettel im Fach etwas matter
-FUNKE = (255, 230, 80)
-MUETZE = (0, 200, 40)
-AUGE = (40, 20, 10)
-STIEFEL = (49, 19, 0)
-GEWAND_A = (225, 0, 0)                         # roter Wichtel
-GEWAND_B = (0, 90, 255)                        # blauer Wichtel
+WAND = (0, 4, 30)
+BODEN = (49, 19, 0)
+GLAS = (70, 130, 170)                          # Rand der Röhre
+GLANZ = (20, 60, 85)                           # Lichtstreifen im Glas
+INNEN = (0, 22, 34)                            # Innenraum der Röhre
+MESSING = (230, 150, 0)
+HOLZ = (82, 40, 4)                             # Bretter des Regals
+POST = (165, 170, 190)                         # Zettel, die schon im Fach liegen
+SCHEIN = (230, 160, 20)                        # Licht von hinten, wenn abgeholt wird
+SCHIMMER = (120, 70, 0)                        # … beim Auf- und Zugehen der Klappe
+KITTEL = (0, 170, 0)
+BEIN = (150, 0, 20)
+AUGE = (50, 25, 10)
+SIEGEL = [(0, 60, 255), ROT, (255, 150, 0), (0, 200, 60), (170, 0, 255)]     # Schild je Fach
 
-# Fächer 0–2 oben, 3–5 unten (von links): Rückwand gedämpft, Siegel kräftig
-SIEGEL = [(255, 0, 0), (255, 210, 0), (0, 110, 255), (0, 220, 60), (190, 0, 255), (0, 230, 200)]
-RUECKWAND = [dimmen(c, 0.42) for c in SIEGEL]
+# ── Aufbau ─────────────────────────────────────────────────────────
+MUND_X = 11                                    # Mündung der Röhre, innen 5 breit (Spalten 11..15)
+REGAL_X, TEILUNG, FAECHER = 22, 8, 5           # Regal: Spalten 22..62, je Fach innen 7 breit, 4 hoch
+WARTE_X = MUND_X - 6                           # hier steht der Wichtel unter der Röhre
+ZIELE = (1, 3, 0)                              # in diese Fächer kommen die drei Zettel der Runde
+FEST = (2, 4)                                  # hier liegt immer Post
 
-# ── Lage ───────────────────────────────────────────────────────────
-ROHR_ENDE = 30                                 # Röhre Zeilen 0–3 von Spalte 0 bis hier
-RING = 31                                      # Messingring an der Mündung (Zeilen 0–3)
-RX = 44                                        # Regal: linkes Brett; Bretter 44, 50, 56, 62
-FACH_X = [45, 51, 57]                          # linke Spalte der Fächer (je 5 breit)
-FACH_ZEILE = [7, 11]                           # unterste Zeile der oberen bzw. unteren Fächer
-FUSS = 14                                      # Füße der Wichtel; Boden Zeile 15
-HEIM_A, HEIM_B = 30, 37                        # Plätze der Wichtel (linke Spalte des Sprites)
-
-# ── Ablauf ─────────────────────────────────────────────────────────
-TAKT = 14                                      # alle 14 Bilder kommt eine Kapsel
-ZIEL_FACH = [1, 5, 3, 2, 0, 4, 4, 5, 1, 2, 0]  # Fach je Zettel (abwechselnd rot, blau)
-ERSTES = 3                                     # dieses Fach hat zu Beginn schon einen Zettel
-UEBER = len(ZIEL_FACH)                         # Kapsel Nr. 11: kein Platz mehr, landet auf dem Kopf
-FANG = 23                                      # Bilder vom Einschuss bis in die Hände
-POP = 14                                       # … bis zum Aufploppen
-SCHRITT = 2                                    # Spalten je Bild beim Gehen
-
-# ── Figuren ────────────────────────────────────────────────────────
-# Wichtel, 5 breit, 7 Zeilen (Zeilen 8–14): w Bommel, m Mütze, h Haut, a Auge, j Gewand, s Stiefel
-# von der Seite (Blick nach rechts)
-STEHT = ["w....", ".mm..", ".mmm.", ".hah.", ".jjj.", ".jjj.", ".s.s."]
-GEHT = ["w....", ".mm..", ".mmm.", ".hah.", ".jjj.", ".jjj.", "..s.."]
-TRAEGT = ["w.....", ".mm...", ".mmmZc", ".hahZZ", ".jjjh.", ".jjj..", ".s.s.."]
-TRAEGT_GEHT = ["w.....", ".mm...", ".mmmZc", ".hahZZ", ".jjjh.", ".jjj..", "..s..."]
-STOPFT = ["w....", ".mm..", ".mmm.", ".hah.", ".jjjj", ".jjj.", ".s.s."]     # Arm wird eigens gezeichnet
-SCHIEBT = ["w....", ".mm..", ".mmm.", ".hahh", ".jjjj", ".jjj.", ".s.s."]
-SCHIEBT_GEHT = ["w....", ".mm..", ".mmm.", ".hahh", ".jjjj", ".jjj.", "..s.."]
-ZIEHT = ["w....", ".mm..", ".mmm.", ".hah.", "hjjj.", ".jjj.", ".s.s."]      # Hand hinten (gespiegelt)
-ZIEHT_GEHT = ["w....", ".mm..", ".mmm.", ".hah.", "hjjj.", ".jjj.", "..s.."]
-# von vorn
-VORN = ["..w..", ".mmm.", ".mmm.", ".aha.", "jjjjj", ".jjj.", ".s.s."]
-ARME_HOCH = ["h...h", "j.w.j", "jmmmj", ".aha.", ".jjj.", ".jjj.", ".s.s."]
-LACHT = ["..w..", ".mmm.", ".mmm.", ".aha.", "hjjjh", ".jjj.", "s...s"]       # hüpft vor Lachen
-POSEN = {"steht": STEHT, "geht": GEHT, "traegt": TRAEGT, "traegt_geht": TRAEGT_GEHT,
-         "stopft": STOPFT, "schiebt": SCHIEBT, "schiebt_geht": SCHIEBT_GEHT, "zieht": ZIEHT,
-         "zieht_geht": ZIEHT_GEHT, "vorn": VORN, "arme_hoch": ARME_HOCH, "lacht": LACHT}
-
-# Zettel im Flug, 3 breit: flach, gekippt, andersherum gekippt (c = Siegel)
-FLATTERN = [["ZZc", "ZZZ"], ["ZZ.", ".cZ"], [".ZZ", "Zc."], ["ZZZ", "cZZ"]]
+# Wichtel (Blick nach rechts): m Mütze, h Haut, a Auge, j Kittel, b Bein
+KOPF = ["..m....",
+        ".mmm...",
+        "mmmmm..",
+        ".hhah..",
+        ".hhhh.."]
+RUMPF = [".jjjj..",
+         ".jjjj.."]
+BEINE = {"weit": [".b..b..", ".b..b.."], "eng": ["..bb...", "..bb..."], "hocke": [".b..b.."]}
+# Arme: (Spalte, Zeile, Zeichen) über dem Grundbild
+ARME = {"ab": [],
+        "schwung_vor": [(5, 6, "h")],
+        "schwung_rueck": [(0, 6, "h")],
+        "vor": [(5, 6, "j"), (6, 6, "h")],
+        "halb": [(5, 5, "j"), (6, 5, "h")],
+        "schraeg": [(5, 5, "j"), (6, 4, "h")],
+        "hoch": [(5, 4, "j"), (5, 3, "j")],
+        "gestreckt": [(5, 4, "j"), (5, 3, "j"), (5, 2, "h")]}
+FARBEN = {"m": ROT, "h": HAUT, "a": AUGE, "j": KITTEL, "b": BEIN}
 
 
-def einschuss(k):
-    return k * TAKT
+def fach_mitte(i):
+    return REGAL_X + TEILUNG * i + 4
 
 
-class Ablauf:
-    """Bild für Bild: Lage, Pose, Blickrichtung und Beiwerk eines Wichtels."""
-
-    def __init__(self, x):
-        self.x, self.links, self.bilder = x, False, []
-
-    def halte(self, n, pose, **beiwerk):
-        for _ in range(n):
-            self.bilder.append((self.x, pose, self.links, beiwerk))
-
-    def bis(self, f, pose, **beiwerk):
-        assert len(self.bilder) <= f, (len(self.bilder), f)
-        self.halte(f - len(self.bilder), pose, **beiwerk)
-
-    def gehe(self, ziel, posen=("steht", "geht"), links=None, schritt=SCHRITT, **beiwerk):
-        self.links = ziel < self.x if links is None else links
-        k = 0
-        while self.x != ziel:
-            self.x += max(-schritt, min(schritt, ziel - self.x))
-            self.bilder.append((self.x, posen[k % 2 == 0], self.links, beiwerk))
-            k += 1
-
-    def fange(self, k):
-        """Arme hoch, der Zettel aus Kapsel k kommt in die Hände."""
-        self.links = False
-        self.bis(einschuss(k) + FANG - 3, "steht")
-        self.halte(3, "arme_hoch")
-        self.halte(2, "arme_hoch", oben=SIEGEL[ziel(k)])
-
-    def stopfe(self, fach, nr, siegel):
-        """Zum Fach gehen, Zettel Nr. nr (0 unten, 1 darüber) hineinschieben, heimkehren."""
-        heim = self.x
-        sx = FACH_X[fach % 3] - 5
-        self.gehe(sx, ("traegt", "traegt_geht"), siegel=siegel)
-        zeile = FACH_ZEILE[fach // 3] - nr
-        for d in (-2, -1, 0):
-            self.halte(1, "stopft", arm=(sx + 4, zeile), schiebt=(FACH_X[fach % 3] + nr + d, zeile))
-        ereignisse.append((len(self.bilder) - 1, fach))
-        self.halte(1, "steht")
-        self.gehe(heim)
-        self.links = False
-
-
-def ziel(k):
-    return ZIEL_FACH[k] if k < UEBER else ERSTES
-
-
-# ── Ablauf beider Wichtel und des Regals ───────────────────────────
-ereignisse = []                                # (Bild, Fach): ab hier liegt ein Zettel mehr im Fach
-A, Bw = Ablauf(HEIM_A), Ablauf(HEIM_B)
-belegt = {ERSTES: 1}
-for k, fach in enumerate(ZIEL_FACH):
-    w = A if k % 2 == 0 else Bw
-    w.fange(k)
-    w.stopfe(fach, belegt.get(fach, 0), SIEGEL[fach])
-    belegt[fach] = belegt.get(fach, 0) + 1
-assert all(belegt[f] == 2 for f in range(6))
-
-T_KOPF = einschuss(UEBER) + FANG               # der letzte Zettel landet auf dem blauen Kopf
-Bw.bis(T_KOPF, "steht")
-Bw.halte(3, "steht", kopf=True)
-Bw.halte(4, "vorn", kopf=True)                 # schaut verdutzt nach vorn
-# der Rote lacht, dann schiebt er das volle Regal hinaus und zieht ein leeres herein
-A.bis(max(len(A.bilder), T_KOPF + 1), "steht")
-for i in range(6):
-    A.halte(1, "lacht" if i % 2 == 0 else "vorn", dy=-1 if i % 2 == 0 else 0)
-A.gehe(RX - 5)
-T_SCHIEBEN = len(A.bilder)
-A.gehe(64, ("schiebt", "schiebt_geht"), links=False, schritt=1)    # schwer: langsam
-T_DRAUSSEN = len(A.bilder)
-A.halte(2, "steht")
-A.x = 64
-A.links = True
-T_ZURUECK = len(A.bilder)
-A.gehe(RX - 5, ("zieht", "zieht_geht"), links=True, schritt=1)
-T_DRIN = len(A.bilder)
-A.gehe(HEIM_A)
-A.links = False
-A.bis(255, "steht")
-
-for j, i in enumerate(range(T_KOPF + 7, T_ZURUECK + 8, 6)):          # schaut sich ratlos um
-    Bw.links = j % 4 == 1
-    Bw.bis(min(i + 6, T_ZURUECK + 8), "vorn" if j % 2 == 0 else "steht", kopf=True)
-Bw.halte(3, "arme_hoch", oben=SIEGEL[ERSTES])  # nimmt den Zettel vom Kopf …
-Bw.links = False
-Bw.bis(T_DRIN, "traegt", siegel=SIEGEL[ERSTES])                      # … und wartet aufs leere Regal
-Bw.stopfe(ERSTES, 0, SIEGEL[ERSTES])
-T_ERSTES = ereignisse.pop()[0]                  # dieser Zettel ist schon der Anfangszustand
-Bw.bis(255, "steht")
-assert len(A.bilder) == len(Bw.bilder) == 255, (len(A.bilder), len(Bw.bilder))
-
-
-def regal_versatz(f):
-    """Wie weit das Regal nach rechts geschoben ist (0 = an seinem Platz)."""
-    if T_SCHIEBEN <= f < T_DRAUSSEN:
-        return min(64 - RX, A.bilder[f][0] - (RX - 5))
-    if T_DRAUSSEN <= f < T_ZURUECK:
-        return 64 - RX
-    if T_ZURUECK <= f < T_DRIN:
-        return A.bilder[f][0] - (RX - 5)
-    return 0
-
-
-def fuellung(f):
-    """Zettel je Fach im Bild f."""
-    if T_DRAUSSEN <= f:                        # leeres Regal (bis der Kopf-Zettel hineinkommt)
-        voll = [0] * 6
-        if f >= T_ERSTES:
-            voll[ERSTES] = 1
-        return voll
-    voll = [0] * 6
-    voll[ERSTES] = 1
-    for t, fach in ereignisse:
-        if t <= f:
-            voll[fach] += 1
-    return voll
-
-
-# ── Zeichnen ───────────────────────────────────────────────────────
-def regal(bild, f):
-    dx = regal_versatz(f)
-    voll = fuellung(f)
-    for x in (RX, RX + 6, RX + 12, RX + 18):                         # senkrechte Bretter
-        bild.rechteck(x + dx, 4, 1, 9, HOLZ)
-    for y in (4, 8, 12):                                             # Böden
-        bild.rechteck(RX + dx, y, 19, 1, HOLZ)
-    for fach in range(6):
-        x0 = FACH_X[fach % 3] + dx
-        unten = FACH_ZEILE[fach // 3]
-        bild.rechteck(x0, unten - 2, 5, 3, RUECKWAND[fach])
-        for nr in range(voll[fach]):
-            bild.rechteck(x0 + nr, unten - nr, 4, 1, ZETTEL_FACH)
-    for x in (RX + 1, RX + 17):                                      # Beine mit Rollen
-        bild.setze(x + dx, 13, HOLZ)
-        bild.rechteck(x - 1 + dx, 14, 3, 1, RAD)
+def brief(bild, x, y, siegel, farbe=WEISS, hoch=3):
+    """Wunschzettel: Umschlag 5×3 mit farbigem Siegel in der Mitte (in der Röhre nur 2 hoch)."""
+    bild.rechteck(x, y, 5, hoch, farbe)
+    bild.setze(x + 2, y + hoch - 2, siegel)
 
 
 def roehre(bild):
-    bild.rechteck(0, 0, ROHR_ENDE + 1, 1, GLAS)
-    bild.rechteck(0, 1, ROHR_ENDE + 1, 2, ROHR)
-    bild.rechteck(0, 3, ROHR_ENDE + 1, 1, GLAS)
-    bild.rechteck(RING, 0, 2, 4, MESSING)
-    for x in (8, 20):                                                # Schellen
-        bild.rechteck(x, 0, 1, 4, MESSING_DUNKEL)
+    """Glasröhre von links, vier Zeilen dick; rechts biegt sie nach unten zur Messingmündung."""
+    bild.rechteck(0, 0, MUND_X + 5, 1, GLAS)
+    bild.rechteck(0, 1, MUND_X + 5, 1, GLANZ)
+    bild.rechteck(0, 2, MUND_X + 5, 1, INNEN)
+    bild.rechteck(0, 3, MUND_X - 1, 1, GLAS)
+    bild.rechteck(MUND_X, 3, 5, 3, INNEN)                            # Bogen nach unten
+    bild.rechteck(MUND_X - 1, 3, 1, 2, GLAS)
+    bild.rechteck(MUND_X + 5, 1, 1, 4, GLAS)
+    bild.rechteck(3, 0, 1, 4, MESSING)                               # Muffe
+    bild.rechteck(MUND_X - 2, 5, 2, 1, MESSING)                      # Flansch der Mündung
+    bild.rechteck(MUND_X + 5, 5, 2, 1, MESSING)
 
 
-def kapsel(bild, f, k):
-    """Kapsel k: saust durch die Röhre, schießt heraus, ploppt auf; dann flattert der Zettel."""
-    t = f - einschuss(k)
-    siegel = SIEGEL[ziel(k)]
-    if 0 <= t < 12:                                                  # in der Röhre
-        x = -4 + 3 * t
-        bild.rechteck(x, 1, 3, 2, MESSING)
-        bild.rechteck(x + 3, 1, 1, 2, KAPPE)
-    elif 12 <= t < POP:                                              # aus der Mündung heraus
-        x, y = 33 + 2 * (t - 12), 1 + (t - 12)
-        bild.rechteck(x, y, 3, 2, MESSING)
-        bild.rechteck(x + 3, y, 1, 2, KAPPE)
-    elif t == POP:                                                   # Plopp!
-        for sx, sy in ((35, 1), (40, 1), (35, 5), (40, 5)):
-            bild.setze(sx, sy, FUNKE)
-        bild.rechteck(36, 2, 4, 2, ZETTEL)
-        bild.setze(39, 2, siegel)
-    elif POP < t < FANG:                                             # Hälften fliegen weg, Zettel flattert
-        if t <= POP + 2:
-            s = t - POP
-            bild.rechteck(35 - 2 * s, 2 + s, 2, 1, MESSING_DUNKEL)
-            bild.rechteck(40 + 2 * s, 2 + s, 1, 1, KAPPE)
-            bild.setze(40 + 2 * s - 1, 2 + s, MESSING_DUNKEL)
-        a = (t - POP) / (FANG - POP)
-        if k == UEBER:                                               # landet auf dem blauen Kopf
-            zx, zy = HEIM_B + 1, 6
-        else:
-            w = A if k % 2 == 0 else Bw
-            zx, zy = w.bilder[einschuss(k) + FANG][0] + 1, 6
-        x = round(36 + (zx - 36) * a + 1.4 * math.sin(a * math.pi * 3))
-        y = round(3 + (zy - 3) * a)
-        bild.figur(x, y, FLATTERN[t % 4], {"Z": ZETTEL, "c": siegel})
+def regal(bild, inhalt):
+    """Wandregal; inhalt[i] = None (leer), 0 (Zettel liegt da) oder 1.. (Schritt beim Abholen)."""
+    bild.rechteck(REGAL_X, 0, TEILUNG * FAECHER + 1, 6, HOLZ)
+    for i in range(FAECHER):
+        x0 = REGAL_X + TEILUNG * i + 1
+        schritt = inhalt[i]
+        if not schritt:
+            bild.rechteck(x0, 1, 7, 4, SCHWARZ)
+            if schritt == 0:
+                brief(bild, x0 + 1, 2, SIEGEL[i], POST)
+        else:                                                        # hinten geht die Klappe auf
+            bild.rechteck(x0, 1, 7, 4, SCHEIN if 1 < schritt < 8 else SCHIMMER)
+            if schritt < 4:
+                brief(bild, x0 + 1, 2, SIEGEL[i])
+            elif schritt < 6:                                        # der Zettel wird nach hinten gezogen
+                bild.rechteck(x0 + 2, 3, 3, 2, WEISS)
+        bild.rechteck(x0 + 2, 5, 3, 1, SIEGEL[i])                    # Schild am Brett
 
 
-def wichtel(bild, f, ablauf, gewand):
-    x, pose, links, beiwerk = ablauf.bilder[f]
-    dy = beiwerk.get("dy", 0)
-    farben = {"w": WEISS, "m": MUETZE, "h": HAUT, "a": AUGE, "j": gewand, "s": STIEFEL,
-              "Z": ZETTEL, "c": beiwerk.get("siegel", ZETTEL)}
-    zeilen = POSEN[pose]
-    bild.figur(x, FUSS - len(zeilen) + 1 + dy, zeilen, farben, spiegeln=links)
-    if "oben" in beiwerk:                                            # Zettel über den Händen
-        bild.figur(x + 1, 6, ["ZZc", "ZZZ"], {"Z": ZETTEL, "c": beiwerk["oben"]})
-    if beiwerk.get("kopf"):                                          # Zettel auf dem Kopf
-        bild.figur(x + 1, 6, ["..cZ", "ZZZ."], {"Z": ZETTEL, "c": SIEGEL[ERSTES]})
-    if "arm" in beiwerk:                                             # Arm zum Fach hinauf
-        hx, hy = beiwerk["arm"]
-        sx, sy = beiwerk["schiebt"]
-        bild.rechteck(sx, sy, 4, 1, ZETTEL)
-        for y in range(hy + 1, 12):
-            bild.setze(hx, y, gewand)
-        bild.setze(hx, hy, HAUT)
+def wichtel(bild, x, y, arm="ab", beine="weit", links=False, zipfel=0):
+    """x = linke Spalte des Körpers, y = Mützenspitze (im Stand 6); zipfel -1 = Spitze weht nach."""
+    zeilen = [list(z) for z in KOPF + RUMPF + BEINE[beine]]
+    if zipfel:
+        zeilen[0] = list(".m....." if zipfel < 0 else "...m...")
+    for dx, dy, c in ARME[arm]:
+        zeilen[dy][dx] = c
+    if beine == "hocke":
+        y += 1
+    bild.figur(x - (2 if links else 0), y, ["".join(z) for z in zeilen], FARBEN, spiegeln=links)
+
+
+def drehbuch():
+    """Je Bild: (x, hoch, Arm, Beine, links, Zipfel, Brief) mit Brief = None oder (x, y, Fach).
+    Dazu die Bilder, in denen ein Zettel ins Fach kommt: {Fach: Bild}."""
+    szenen, abgelegt = [], {}
+    pausen = [2, 2, 2]
+    for nr, fach in enumerate(ZIELE):
+        ziel = fach_mitte(fach) - 7
+        weg = ziel - WARTE_X
+        for _ in range(pausen[nr]):                                  # wartet mit ausgestreckten Armen
+            szenen.append((WARTE_X, 0, "vor", "weit", False, 0, None))
+        for y in range(2, 10):                                       # der Zettel fällt aus der Mündung
+            szenen.append((WARTE_X, 0, "vor", "weit", False, 0, (MUND_X, y, fach)))
+        for hocke in (True, True, False):                            # gefangen: federt in den Knien
+            szenen.append((WARTE_X, 0, "vor", "hocke" if hocke else "weit", False, 1 if hocke else 0,
+                           (MUND_X, 10 if hocke else 9, fach)))
+        schritte = -(-weg * 4 // 3)
+        for i in range(schritte):                                    # trägt ihn unter das Fach
+            x = WARTE_X + min(weg, (3 * i + 5) // 4)                 # drei Spalten in vier Bildern
+            szenen.append((x, 0, "vor", "eng" if (i // 4) % 2 else "weit", False, -1, (x + 6, 9, fach)))
+        for hoch, arm, dx, by in ((0, "halb", 6, 8), (0, "schraeg", 6, 7), (0, "hoch", 5, 6),
+                                  (-1, "hoch", 5, 7), (1, "hoch", 5, 5), (2, "gestreckt", 5, 3)):
+            szenen.append((ziel, max(hoch, 0), arm, "hocke" if hoch < 0 else "weit", False, 0,
+                           (ziel + dx, by, fach)))                   # hebt ihn, holt Schwung, hüpft
+        abgelegt[fach] = len(szenen)                                 # ab hier liegt er im Fach
+        for hoch, arm, links, zipfel in ((2, "gestreckt", False, 0), (2, "gestreckt", False, 0),
+                                         (1, "hoch", False, 1), (0, "vor", False, 1), (0, "ab", False, 0),
+                                         (0, "ab", False, 0), (0, "ab", True, 0)):
+            szenen.append((ziel, hoch, arm, "weit", links, zipfel, None))
+        for i in range(weg):                                         # läuft zurück zur Röhre
+            eng = (i // 3) % 2
+            x = ziel - i - 1
+            szenen.append((x, 0, "schwung_vor" if eng else "schwung_rueck",
+                           "eng" if eng else "weit", True, -eng, None))                 # der Zipfel wippt
+        szenen.append((WARTE_X, 0, "ab", "weit", False, 0, None))    # dreht sich um
+    assert len(szenen) == 255, len(szenen)
+    return szenen, abgelegt
+
+
+ROHR_WEG = [-4, -1, 2, 5, 8, 10, 11]           # der Zettel in der Röhre (linke Spalte), dann fällt er
+ABHOLEN = {1: 182, 3: 24, 0: 134}              # Fach: Bild, in dem hinten abgeholt wird (9 Bilder lang)
 
 
 def bilder():
+    szenen, abgelegt = drehbuch()
+    fall_ab = [f for f in range(255) if szenen[f][6] and not szenen[f - 1][6]]
     liste = []
     for f in range(255):
+        x, hoch, arm, beine, links, zipfel, post = szenen[f]
         bild = Bild(WAND)
-        bild.rechteck(0, 15, B, 1, BODEN)
-        regal(bild, f)
+        bild.rechteck(0, 15, 64, 1, BODEN)
         roehre(bild)
-        for k in range(UEBER + 1):
-            kapsel(bild, f, k)
-        wichtel(bild, f, Bw, GEWAND_B)
-        wichtel(bild, f, A, GEWAND_A)
+        inhalt = [0 if i in FEST else None for i in range(FAECHER)]
+        for fach in ZIELE:
+            seit = (f - abgelegt[fach]) % 255
+            dauer = (ABHOLEN[fach] - abgelegt[fach]) % 255
+            if seit < dauer + 9:
+                inhalt[fach] = max(0, seit - dauer + 1)
+        regal(bild, inhalt)
+        for nr, start in enumerate(fall_ab):                         # der nächste Zettel saust durch die Röhre
+            vor = (start - f) % 255
+            if 1 <= vor <= len(ROHR_WEG):
+                brief(bild, ROHR_WEG[-vor], 1, SIEGEL[ZIELE[nr]], hoch=3 if vor == 1 else 2)
+        wichtel(bild, x, 6 - hoch, arm, beine, links, zipfel)
+        if post:
+            brief(bild, post[0], post[1], SIEGEL[post[2]])
         liste.append(bild)
     return liste

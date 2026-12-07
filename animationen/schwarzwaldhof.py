@@ -1,191 +1,259 @@
-"""Schwarzwaldhof: Groß und nah steht der Hof mit dem mächtigen, verschneiten Walmdach vor dem
-Schneehang, aus dem Kamin steigt Rauch. Davor arbeitet der Hofhund: Er schiebt mit der Nase den
-Schnee zu einem Häufchen zusammen und wirft ihn mit einem Ruck hoch, dass es stiebt; drinnen gehen
-die Fenster nacheinander an. Zum Schluss trottet er zurück und setzt sich, die Lichter gehen aus –
-255 Bilder, die Runde geht ohne Sprung in sich über.
+"""Schwarzwaldhof: links der Hof unter dem großen, verschneiten Walmdach, aus dem Kamin steigt Rauch
+und zieht nach rechts, am Himmel Mond und zwei Sterne. Der Hofhund schläft neben dem Haus. Das erste
+Fenster wird hell, er wacht auf, steckt die Nase in den Schnee und schaufelt eine Furche über den
+Hof: schieben, bis vor der Nase ein Haufen liegt, Kopf hoch, der Schnee fliegt – viermal, beim
+letzten Mal im hohen Bogen. Inzwischen sind alle fünf Fenster hell. Er schnappt nach den fallenden
+Flocken, schüttelt den Schnee vom Rücken, trabt zurück und legt sich hin; die Lichter gehen aus,
+der Wind weht die Furche zu – 255 Bilder, die Runde schließt.
 
-Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
-spaltenweise komprimiert. Darum ein glatter Hang hinter dem Hof, eine Holzwand mit fünf gleichen
-Fenstern (gleiche Spalten kosten fast nichts), wenige Rauchwölkchen über dem Walm, zwei Sterne, kein Schneefall.
-Holz und Fell sehr dunkel (auf den LEDs leuchtet Braun sonst orange), der Hund immer vor dem
-hellen Hang, nie vor der dunklen Wand.
+Sparsam gezeichnet: Himmel, Dach, Wand und Schnee in wenigen Flächen, das Dach mit steilen Walmen
+(nur drei verschiedene Spalten je Seite, rechts gespiegelt), fünf gleiche Fenster im festen
+Abstand, das jüngste Rauchwölkchen in den Spalten des Kamins, kein Wald dahinter (der Hund steht
+frei vor dem dunklen Himmel); die Bytes gehen an den Hund.
 """
-from basis import NACHTBLAU, Bild, dimmen, mischen
+from basis import B, NACHTBLAU, Bild, dimmen
 
 NAME = "schwarzwaldhof"
 TITEL = "Hofhund am Schwarzwaldhof"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
+KANTE = (215, 225, 250)                        # Schnee, helle Oberkante
+HANG = (78, 90, 140)                           # Schnee in der Fläche (gedämpft)
+WAND = (49, 19, 0)                             # Holzwand, auf den LEDs dunkles Braun
+GLAS = (8, 12, 48)                             # dunkles Fenster
+LICHT = (255, 185, 30)                         # helles Fenster
+SCHEIN = (255, 215, 140)                       # Lichtschein auf dem Schnee
+KAMIN = (120, 32, 16)                          # Ziegelrot
+RAUCH = [(130, 130, 146), (96, 96, 112), (64, 64, 80), (40, 40, 54)]   # jung … alt
 STERN = (255, 240, 200)
-# x, y, Phase, Periode (teilt 255); links über dem Walm, dort kosten sie wenig
-STERNE = [(2, 2, 0, 51), (6, 0, 20, 85)]
-KANTE = (215, 225, 250)                        # Schneekanten
-HANG = (90, 102, 150)                          # Schneehang, gedämpft (große Fläche)
-FURCHE = (50, 58, 100)                         # wo der Hund den Schnee weggeschoben hat
-DACH = (120, 132, 180)                         # verschneites Dach
-WALM = (75, 85, 130)                           # der rechte Walm liegt im Schatten
-WAND = (33, 13, 2)                             # Holzwand, sehr dunkel
-FENSTER_AUS = (18, 22, 50)
-FENSTER_AN = (255, 185, 40)
-SCHEIN = mischen(HANG, FENSTER_AN, 0.45)       # Licht fällt auf den Schnee
-KAMIN = (70, 55, 62)
-RAUCH = (150, 150, 165)
-FELL = (49, 19, 0)                             # wie HELLBRAUN
-FELL_DUNKEL = (33, 11, 0)                      # wie BRAUN: Ohren, Rute, Läufe
-BRUST = (200, 200, 215)
-HALSBAND = (220, 0, 0)
-NASE = (0, 0, 0)
+STERNE = [(3, 1, 0), (36, 2, 25)]              # x, y, Phase; der linke in der Spalte der Firstecke (kostet dort nichts)
+MOND = (240, 230, 170)
+MOND_XY = (60, 3)
+FELL = (155, 46, 0)                            # rotbraun, mit Absicht kräftig: die Hauptfigur vor dunklem Himmel
+FELL_D = (96, 26, 0)                           # abgewandte Läufe
+OHR = (60, 14, 0)
+AUGE = (20, 8, 0)                              # Auge und Nase: auf den LEDs schwarz
+WEISS = (255, 255, 255)
+FARBEN = {"f": FELL, "s": FELL_D, "d": OHR, "a": AUGE, "n": AUGE, "w": WEISS, "t": WEISS}
 
-# ── Hof ────────────────────────────────────────────────────────────
-FIRST, FIRST_X0, FIRST_X1 = 4, 9, 24           # First in Zeile 4; je Zeile tiefer eine Spalte breiter
-TRAUFE = 10                                    # unterste Dachzeile
-WAND_X0, WAND_X1 = 5, 28                       # Holzwand, Zeilen 11 bis 14
-FENSTER = [7, 11, 15, 19, 23]                  # Fensterband: fünf Fenster, je drei Spalten, Zeilen 12 und 13
-FENSTER_AN_AB = [14, 26, 38, 50, 62]           # gehen nacheinander an …
-FENSTER_AUS_AB = [246, 242, 250, 238, 234]     # … und zum Schluss wieder aus
-KAMIN_X = 27                                   # auf dem rechten Walm, zwei Spalten breit, Zeilen 4 bis 7
-RAUCH_TAKT = 17                                # alle 17 Bilder ein Wölkchen (17 teilt 255)
-RAUCH_DAUER = 51                               # drei Wölkchen zugleich
+# Haus: First in Zeile 4, Traufe in Zeile 9, Wand bis Zeile 12
+FIRST_Y = 4
+DACH = [3, 3, 2, 2, 1, 0]                      # linke Dachkante je Zeile (rechts gespiegelt): steiler Walm
+HAUS_B = 24
+WAND_X0, WAND_X1 = 2, 21
+FENSTER = [3, 7, 11, 15, 19]                   # linke Spalte, je zwei breit, Zeilen 10–11
+AN = [80, 54, 8, 104, 128]                     # ab diesem Bild hell
+AUS = [244, 238, 250, 241, 247]                # ab diesem Bild wieder dunkel
+KAMIN_X = 15
+
+# Hund (Blick nach rechts), Zeile 0 = y 4, Pfoten in Zeile 8 = y 12
+STEHT = ["................",
+         "...........fff..",
+         ".t........dfaw..",
+         ".f........dffw..",
+         "..fffffffffww...",
+         "..fffffffffw....",
+         "..fffffffff.....",
+         "..f.s...s.f.....",
+         "..w.s...s.w....."]
+TRAB = STEHT[:8] + [".w...s.s...w...."]
+BESCHNEIT = STEHT[:3] + [".f..w.ww..dffw.."] + STEHT[4:]        # Schnee auf dem Rücken
+PFLUG = [".................",                                   # Nase im Schnee, Hinterteil hoch
+         ".t...............",
+         ".f...............",
+         "..fffff..........",
+         "..fffffff........",
+         "..fffffffff......",
+         "..f.s.ffffffdf...",
+         "..f.s...fff.dfaw.",
+         "..w.s...s.w..wwwn"]
+PFLUG_B = PFLUG[:7] + ["..f..s..fff.dfaw.",
+                       ".w...s..s.w..wwwn"]
+WURF = ["............fw...",                                     # Kopf hochgerissen
+        "...........ffaw.",
+        ".t........dfff..",
+        ".f........dff...",
+        "..fffffffffw....",
+        "..fffffffffw....",
+        "..fffffffff.....",
+        "..f.s...s.f.....",
+        "..w.s...s.w....."]
+WACH = ["................",                                     # liegt, Kopf oben
+        "................",
+        "................",
+        "...........fff..",
+        "..........dfaw..",
+        "...ffffff.dffw..",
+        "..fffffffffww...",
+        "..fffffffffw....",
+        "tfffw.....ww...."]
+LIEGT = ["................",                                    # schläft, Kopf auf den Pfoten
+         "................",
+         "................",
+         "................",
+         "................",
+         "...ffffffff.....",
+         "..fffffffffdff..",
+         "..fffffffffdffw.",
+         "tfffw.....wwwww."]
+
+X_HAUS = 23                                    # hier liegt der Hund
+NASE = 16                                      # Spalte der Nase im Bild PFLUG
+FURCHE_X0 = X_HAUS + NASE + 1
+T_WACH, T_AUF, T_NASE = 20, 32, 42
+# viermal schieben und werfen: Beginn, Ende des Schiebens, Ende des Wurfs, Weg in Spalten
+SCHUEBE = [(46, 62, 69, 5), (69, 85, 92, 5), (92, 106, 113, 4), (113, 131, 141, 5)]
+X_FERN = X_HAUS + sum(s[3] for s in SCHUEBE)
+HUEPFER = (144, 152)                           # schnappt nach den fallenden Flocken: Beginn der Hüpfer
+HUPF = [1, 2, 2, 1]                            # Höhe je Bild
+T_SCHNEE, T_SCHUETTELT, T_KEHRT, T_TRAB, T_HEIM, T_DREHT, T_LEGT, T_SCHLAF, T_ZU = 157, 163, 173, 175, 217, 220, 226, 234, 235
+# Schneewurf: Start vx, vy je Flocke (klein für die ersten Würfe, groß für den letzten)
+WURF_KLEIN = [(-0.5, 1.3), (-0.3, 1.0), (-0.1, 1.4), (0.2, 1.15)]
+WURF_GROSS = [(-0.85, 1.4), (-0.7, 1.75), (-0.58, 1.15), (-0.46, 1.55), (-0.34, 1.85), (-0.24, 1.3),
+              (-0.14, 1.65), (-0.04, 1.1), (0.05, 1.8), (0.12, 1.4), (0.2, 1.2), (0.28, 1.6)]
+SCHUETTELN = [(4, -0.5, 0.7), (6, 0.15, 0.9), (7, 0.55, 0.6)]        # Spalte im Hund, vx, vy
+SCHWERE = 0.12
+HAUFEN = [(1, 0), (2, 0), (1, 1), (3, 0), (2, 1), (4, 0)]             # wächst in dieser Reihenfolge (dx, Höhe)
 
 
-def hang_y(x):
-    """Oberkante des Schneehangs hinter dem Hof: links flach, rechts steigt er an."""
-    return 8 if x < 31 else 7 if x < 48 else 6 if x < 56 else 5
+def himmel(bild, f):
+    for x, y, phase in STERNE:                                       # funkeln langsam
+        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % 51 < 34 else 0.55))
+    bild.kreis(*MOND_XY, 2.2, MOND)
 
 
-def hof(bild, f):
-    for x in range(64):                                              # Hang
-        y0 = hang_y(x)
-        bild.setze(x, y0, KANTE)
-        bild.rechteck(x, y0 + 1, 1, 15 - y0, HANG)
-    bild.rechteck(KAMIN_X, 4, 2, 4, KAMIN)                           # Kamin, unten vom Dach verdeckt
-    bild.rechteck(KAMIN_X, 4, 2, 1, KANTE)
-    for y in range(FIRST, TRAUFE + 1):                               # Walmdach
-        k = y - FIRST
-        x0, x1 = FIRST_X0 - k, FIRST_X1 + k
-        bild.rechteck(x0, y, x1 - x0 + 1, 1, KANTE if y in (FIRST, TRAUFE) else DACH)
-        bild.rechteck(FIRST_X1 + (k + 1) // 2, y, k - (k + 1) // 2 + 1, 1, WALM)   # rechter Walm im Schatten
-        bild.setze(x0, y, KANTE)
-    bild.rechteck(WAND_X0, 11, WAND_X1 - WAND_X0 + 1, 4, WAND)
-    for i, fx in enumerate(FENSTER):
-        an = FENSTER_AN_AB[i] <= f < FENSTER_AUS_AB[i]
-        bild.rechteck(fx, 12, 3, 2, FENSTER_AN if an else FENSTER_AUS)
-        if an:
-            bild.rechteck(fx, 15, 3, 1, SCHEIN)
+def haus(bild, f):
+    for k, x0 in enumerate(DACH):                                    # Walmdach, First und Walmkanten hell
+        bild.rechteck(x0, FIRST_Y + k, HAUS_B - 2 * x0, 1, HANG if k else KANTE)
+        bild.setze(x0, FIRST_Y + k, KANTE)
+        bild.setze(HAUS_B - 1 - x0, FIRST_Y + k, KANTE)
+    bild.rechteck(WAND_X0, 10, WAND_X1 - WAND_X0 + 1, 3, WAND)
+    bild.rechteck(KAMIN_X, FIRST_Y - 1, 2, 2, KAMIN)
+    for x, an, aus in zip(FENSTER, AN, AUS):
+        hell = an <= f < aus
+        bild.rechteck(x, 10, 2, 2, LICHT if hell else GLAS)
+        if hell:
+            bild.rechteck(x, 13, 2, 1, SCHEIN)
 
 
 def rauch(bild, f):
-    """Wölkchen steigen aus dem Kamin, treiben langsam nach rechts, werden größer und blasser.
-    Sie bleiben meist über dem Walm: Dessen Spalten sind ohnehin alle verschieden, dort kostet
-    der Rauch wenig."""
-    for k in range(RAUCH_DAUER // RAUCH_TAKT):
-        t = (f % RAUCH_TAKT) + k * RAUCH_TAKT
-        y = 3 - t // 10
-        x = KAMIN_X + t // 9
-        farbe = dimmen(RAUCH, 1.0 if t < 20 else 0.6 if t < 38 else 0.35)
-        bild.rechteck(x, y, 2 if t >= 5 else 1, 2 if t >= 18 else 1, farbe)
+    """Alle 17 Bilder ein Wölkchen: steigt über dem Kamin auf, zieht dann nach rechts und verblasst."""
+    for k in range(4):
+        t = f % 17 + 17 * k
+        x = KAMIN_X + round(max(0, t - 17) * 0.29)
+        if k == 0:
+            bild.rechteck(x, 2, 2, 1, RAUCH[0])
+            if t >= 7:
+                bild.rechteck(x, 1, 2, 1, RAUCH[0])
+        elif k == 1:
+            bild.rechteck(x, 0, 2, 2, RAUCH[1])
+        else:
+            bild.rechteck(x, 0, 3, 1, RAUCH[k])
 
 
-# ── Hund (Blick nach rechts): b Fell, d dunkles Fell (Ohr, Rute, Läufe), w Brust und Schnauze,
-#    c Halsband, n Nase; sieben Zeilen, die Pfoten stehen in Zeile 15 ──
-STEHT = [["...........", ".......d...", "t.....bbbw.", ".t...cbbwwn", ".bbbbbww...", ".bbbbbw....", ".d.d..d.d.."],
-         ["...........", ".......d...", ".t....bbbw.", "t....cbbwwn", ".bbbbbww...", ".bbbbbw....", ".d.d..d.d.."]]
-# Nase am Boden, schiebt: zwei Schritte
-SCHIEBT = [["...........", "...........", "t..........", ".t.........", ".bbbbbbd...", ".bbbbbcbbw.", ".d.d..d.bwn"],
-           ["...........", "...........", "t..........", ".t.........", ".bbbbbbd...", ".bbbbbcbbw.", "..d.d.d.bwn"]]
-WIRFT = ["........n..", ".......ww..", "t.....dbb..", ".t...cbb...", ".bbbbbbw...", ".bbbbbw....", ".d.d..d.d.."]
-# sitzt (Blick nach rechts, wird gespiegelt): Rute liegt im Schnee
-SITZT = [["............", ".......d....", "......bbb...", "t....cbbwwn.", ".t..bbbw....", "..bbbbbw....", ".bbbbd.d...."],
-         ["............", ".......d....", "......bbb...", ".....cbbwwn.", "t...bbbw....", ".tbbbbbw....", ".bbbbd.d...."]]
-GEHT = [STEHT[0], STEHT[1][:-1] + ["..dd...dd.."]]
-HUND_FARBEN = {"b": FELL, "d": FELL_DUNKEL, "t": FELL_DUNKEL, "w": BRUST, "c": HALSBAND, "n": NASE}
-HUND_Y = 9
-
-# ── Ablauf des Hundes ───────────────────────────────────────────────
-SITZ_X = 34                                    # hier sitzt er am Anfang und am Ende (Blick zum Hof)
-# Schieben: (Start, Ende, von x, bis x); danach wirft er den Haufen hoch
-SCHUBE = [(24, 72, 33, 41), (104, 152, 41, 49)]
-WURF_DAUER = 26
-HOPSEN = (180, 192)                            # hopst nach dem zweiten Wurf
-ZURUECK = (196, 232)                           # trottet zurück zum Sitzplatz
+def wedeln(zeilen, f):
+    """Rute: jedes zweite Mal kippt die Spitze nach hinten (im Liegen hebt sie sich)."""
+    if (f // 3) % 2 == 0:
+        return zeilen
+    zeilen = list(zeilen)
+    for i, z in enumerate(zeilen):
+        if z[1] == "t":
+            zeilen[i] = "t." + z[2:]
+            break
+        if z[0] == "t":
+            zeilen[i] = "." + z[1:]
+            zeilen[i - 1] = "t" + zeilen[i - 1][1:]
+            break
+    return zeilen
 
 
-def haufen_groesse(n):
-    """Schnee vor der Nase je nach geschobenem Weg: Liste (dx, dy) relativ zur Nasenspitze."""
-    stufen = [(0, 0)], [(0, 0), (1, 0)], [(0, 0), (1, 0), (0, -1)], [(0, 0), (1, 0), (0, -1), (2, 0), (1, -1)]
-    return stufen[min(3, n // 2)]
+def flocken(f):
+    """Schnee in der Luft: von der Nase hochgeworfen, später vom Rücken geschüttelt."""
+    liste = []
+    x0 = FURCHE_X0
+    for von, bis, ende, weg in SCHUEBE:
+        x0 += weg
+        t = f - bis
+        if 0 <= t < 40:
+            for vx, vy in (WURF_GROSS if ende == SCHUEBE[-1][2] else WURF_KLEIN):
+                x, y = x0 + vx * t, 11 - vy * t + SCHWERE / 2 * t * t
+                if y < 12.5:
+                    liste.append((x, y))
+    t = f - T_SCHUETTELT
+    if 0 < t < 30:
+        for spalte, vx, vy in SCHUETTELN:
+            x, y = X_FERN + spalte + vx * t, 7 - vy * t + SCHWERE / 2 * t * t
+            if y < 12.5:
+                liste.append((x, y))
+    return liste
 
 
-def wurf_flocken(x0, n):
-    """Flugbahnen der hochgeworfenen Flocken: Liste von (Start-x, Tempo nach rechts, Tempo nach oben)."""
-    bahnen = []
-    for k in range(n):
-        vx = (-1.2, -0.8, -0.45, -0.1, 0.3)[k % 5]               # meist zurück über den Hund
-        vy = (1.4, 1.65, 1.8, 1.55, 1.3)[k % 5]
-        bahnen.append((x0 + k % 2, vx, vy))
-    return bahnen
-
-
-def hund(bild, f, furche):
-    """Zeichnet den Hund und seinen Schnee; pflegt die Furche (Menge von x in Zeile 15)."""
-    for i, (s0, s1, xa, xb) in enumerate(SCHUBE):
-        if s0 <= f < s1:                                             # schiebt
-            x = xa + (xb - xa) * (f - s0) // (s1 - s0)
-            bild.figur(x, HUND_Y, SCHIEBT[(f // 3) % 2], HUND_FARBEN)
-            for fx in range(xa + 8, x + 9):
-                furche.add(fx)
-            for dx, dy in haufen_groesse(x - xa):
-                bild.setze(x + 11 + dx, 15 + dy, KANTE)
-            return
-        if s1 <= f < s1 + WURF_DAUER:                               # wirft hoch
-            t = f - s1
-            bild.figur(xb, HUND_Y, WIRFT if 2 <= t < 12 else STEHT[0], HUND_FARBEN)
-            if t < 2:
-                for dx, dy in haufen_groesse(xb - xa):
-                    bild.setze(xb + 11 + dx, 15 + dy, KANTE)
-            g = 0.22
-            for x0, vx, vy in wurf_flocken(xb + 9, len(haufen_groesse(xb - xa)) + 2):
-                tt = t - 2
-                if tt < 0:
-                    continue
-                y = 9 - vy * tt + g * tt * tt / 2
-                x = x0 + vx * tt
-                if y < 15:
-                    bild.setze(x, y, KANTE)
-                else:
-                    furche.difference_update(range(round(x) - 3, round(x) + 4))
-            if t == WURF_DAUER - 1:
-                furche.clear()
-            return
-    a, b = ZURUECK
-    if a <= f < b:                                                   # trottet zurück (Blick zum Hof)
-        x = SCHUBE[-1][3] + (SITZ_X - SCHUBE[-1][3]) * (f - a) / (b - a)
-        bild.figur(round(x), HUND_Y, GEHT[(f // 3) % 2], HUND_FARBEN, spiegeln=True)
-        return
-    if f < SCHUBE[0][0] - 6 or f >= b + 4:                           # sitzt, Rute wedelt
-        bild.figur(SITZ_X, HUND_Y, SITZT[(f // 4) % 2], HUND_FARBEN, spiegeln=True)
-    elif f < SCHUBE[0][0]:                                           # steht auf, dreht sich um
-        bild.figur(SITZ_X - 1, HUND_Y, STEHT[(f // 3) % 2], HUND_FARBEN)
-    elif f < b:                                                      # zwischen den Würfen: schaut, wedelt;
-        hopst = HOPSEN[0] <= f < HOPSEN[1] and (f - HOPSEN[0]) // 3 % 2  # nach dem zweiten hopst er vor Freude
-        bild.figur(SCHUBE[-1][3] if f >= SCHUBE[-1][1] else SCHUBE[0][3], HUND_Y - hopst,
-                   STEHT[(f // 3) % 2], HUND_FARBEN)
-    else:
-        bild.figur(SITZ_X, HUND_Y, STEHT[0], HUND_FARBEN, spiegeln=True)
+def hund(f):
+    """Liefert (Zeilen, x, Höhe über dem Boden, gespiegelt, Nasenspalte beim Schieben, Größe des Haufens)."""
+    if f < T_WACH or f >= T_SCHLAF:                                  # schläft, atmet
+        zeilen = list(LIEGT)
+        if (f // 9) % 2:
+            zeilen[5] = "....ffffff......"
+        return zeilen, X_HAUS, 0, False, None, 0
+    if f < T_AUF or f >= T_LEGT:                                     # hebt den Kopf
+        return wedeln(WACH, f), X_HAUS, 0, False, None, 0
+    if f < T_NASE:                                                   # steht auf
+        return wedeln(STEHT, f), X_HAUS, 0, False, None, 0
+    if f < SCHUEBE[0][0]:                                            # Nase in den Schnee
+        return wedeln(PFLUG, f), X_HAUS, 0, False, None, 0
+    x = X_HAUS
+    for von, bis, ende, weg in SCHUEBE:
+        if f < bis:                                                  # schiebt
+            a = (f - von) / (bis - von)
+            x += round(weg * a)
+            haufen = 1 + int(a * (5.99 if ende == SCHUEBE[-1][2] else 3.99))    # der letzte Haufen wird der größte
+            return wedeln(PFLUG_B if (f // 4) % 2 else PFLUG, f), x, 0, False, x + NASE, haufen
+        x += weg
+        if f < ende:                                                 # wirft
+            return wedeln(WURF if f < bis + 5 else STEHT, f), x, 0, False, x + NASE, 0
+    if f < T_KEHRT:                                                  # schnappt nach den Flocken, schüttelt sich
+        for start in HUEPFER:
+            if start <= f < start + len(HUPF):
+                return wedeln(WURF, f), X_FERN, HUPF[f - start], False, None, 0
+        if T_SCHNEE <= f < T_SCHUETTELT:
+            return wedeln(BESCHNEIT, f), X_FERN, 0, False, None, 0
+        ruck = 1 if T_SCHUETTELT <= f < T_SCHUETTELT + 8 and (f // 2) % 2 else 0
+        return wedeln(STEHT, f), X_FERN + ruck, 0, False, None, 0
+    if f < T_HEIM:                                                   # trabt zurück
+        a = min(1.0, max(0.0, (f - T_TRAB) / (T_HEIM - T_TRAB - 2)))
+        x = X_FERN + round((X_HAUS - X_FERN) * a) - 3
+        geht = 0 < a < 1 and (f // 3) % 2
+        return wedeln(TRAB if geht else STEHT, f), x, 0, True, None, 0
+    if f < T_DREHT:
+        return STEHT, X_HAUS - 3, 0, True, None, 0
+    return wedeln(STEHT, f), X_HAUS, 0, False, None, 0               # dreht sich um
 
 
 def bilder():
     liste = []
-    furche = set()
+    furche = FURCHE_X0 - 1                                           # bis hierhin reicht die Furche
     for f in range(255):
         bild = Bild(NACHTBLAU)
-        for x, y, phase, periode in STERNE:                          # wenige Sterne, funkeln langsam
-            bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-        hof(bild, f)
+        himmel(bild, f)
         rauch(bild, f)
-        for x in furche:
-            if bild.hole(x, 15) == HANG:
-                bild.setze(x, 15, FURCHE)
-        hund(bild, f, furche)
+        bild.rechteck(0, 13, B, 1, KANTE)
+        bild.rechteck(0, 14, B, 2, HANG)
+        haus(bild, f)
+        zeilen, x, hoch, gespiegelt, nase, haufen = hund(f)
+        if nase is not None:
+            furche = max(furche, nase)
+        zu = FURCHE_X0 + (f - T_ZU + 1) * 2 if f >= T_ZU else FURCHE_X0   # der Wind weht die Furche zu
+        for fx in range(zu, furche + 1):
+            bild.setze(fx, 13, HANG)
+        if f >= T_ZU and zu <= furche:
+            bild.setze(zu, 12, WEISS)
+        bild.figur(x, 4 - hoch, zeilen, FARBEN, spiegeln=gespiegelt)
+        if haufen:                                                   # Haufen vor der Nase, obenauf hüpft ein Krümel
+            for dx, dy in HAUFEN[:haufen]:
+                bild.setze(nase + dx, 12 - dy, WEISS)
+            if f % 4 < 2:
+                bild.setze(nase + 2, 9 if haufen > 4 else 10, WEISS)
+        for fx, fy in flocken(f):
+            bild.setze(fx, fy, WEISS)
         liste.append(bild)
     return liste

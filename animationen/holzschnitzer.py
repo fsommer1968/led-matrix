@@ -1,299 +1,459 @@
-"""Schwarzwälder Holzschnitzer: An der Werkbank sitzt der Schnitzer (grüner Hut, weißer Bart, rote
-Weste) und schnitzt aus einem Holzklotz Span um Span einen Kuckuck; die Späne fliegen im Bogen und
-wachsen auf der Bank zu einem Häufchen. Er legt das Messer weg und pustet den Staub ab – da
-glitzert es, der hölzerne Vogel bekommt von unten nach oben Farbe, blinzelt und ruft zweimal
-Kuckuck (der Schnitzer erschrickt, der Hut hüpft). Dann schlägt er mit den Flügeln, der Wind fegt
-die Späne von der Bank, und er fliegt durchs offene Fenster hinaus in die verschneite Nacht. Der
-Schnitzer hebt den nächsten Klotz auf die Bank und nimmt das Messer wieder auf. Die Runde geht
-ohne Sprung in sich über – 255 Bilder.
+"""Der Holzschnitzer: Der alte Schnitzer mit grünem Hut und weißem Bart sitzt an der Werkbank und
+schnitzt aus einem Klotz den Vogel für die Kuckucksuhr an der Wand. Schnitt für Schnitt fliegen die
+Späne auf einen Haufen, in der Mitte dreht er das Stück um. Dann funkelt es, der Vogel bekommt
+Farbe, hüpft, zwitschert seinen Meister an und fliegt in die Uhr; die Späne wirbeln davon. Aus dem
+Türchen ruft er dreimal, der Schnitzer zieht den Hut und holt den nächsten Klotz – 255 Bilder, die
+Runde schließt ohne Sprung.
 
-Sparsam gezeichnet (28.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum schwarze Stube ohne Boden, eine Bank aus gleichen
-Spalten, ein Werkzeugbrett mit vier gleichen Eisen, ein Fenster ohne Sprossen mit einer Flocke,
-Späne, die zu einem geschlossenen Häufchen landen, und Holz in wenigen sehr dunklen Brauntönen
-(Braun leuchtet auf den LEDs sonst orange).
+Neu gezeichnet (07.12.2026): Der Schnitzer ist als Brustbild groß im Bild (13 Zeilen), der Vogel
+9×8 Pixel. KARTE legt fest, welches Stück Holz bei welchem Schnitt fällt; das Messer setzt dort an,
+je Schnitt fliegen drei Späne. Sparsam: schwarze Wand, Werkbank als zwei Flächen, eine kleine Uhr
+mit Giebel, rundem Zifferblatt und Pendel, der Arm nur zu sehen, wenn die Hand etwas tut. Holz in
+den dunklen Brauntönen, die auf der Matrix braun bleiben (Stufe 4 bis 10); der lebendige Vogel
+trägt die kräftigen Farben.
 """
 import math
 
-from basis import GELB, GOLD, HAUT, ORANGE, WEISS, Bild
+from basis import HAUT, SCHWARZ, WEISS, Bild
 
 NAME = "holzschnitzer"
 TITEL = "Der Holzschnitzer"
-MODELL = "Opus 5.5 hoch"
-
-RUNDE = 255
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-HOLZ = (49, 19, 0)                             # Klotz und geschnitzter Vogel (wie HELLBRAUN)
-KERBE = (33, 11, 0)                            # Flügel und Auge im Holz (wie BRAUN)
-SPAN = (74, 40, 10)                            # frische Späne, etwas heller
-BANK = (58, 30, 8)                             # Oberkante der Werkbank und Werkzeugbrett
-BANK_DUNKEL = (33, 15, 3)                      # Zarge, Beine, Schemel
-RAHMEN = (49, 26, 9)
-HIMMEL = (0, 0, 45)
-SCHNEE = (150, 160, 200)
-FLOCKE = (170, 180, 215)
-MOND = (240, 225, 150)
-EISEN = (110, 110, 125)
-HUT = (0, 110, 40)
-BART = (200, 200, 210)
-WESTE = (200, 0, 20)
-AERMEL = (190, 190, 200)
-HOSE = (40, 40, 70)
+TISCH = (82, 40, 4)                            # Tischplatte
+BANK = (33, 11, 0)                             # Front der Werkbank
+HUT = (0, 120, 40)
+HUTSCHNUR = (140, 95, 0)
+BART = (200, 200, 215)
+JACKE = (200, 15, 15)
 AUGE = (50, 25, 10)
-KLINGE = (170, 175, 190)
-PUSTE = (110, 110, 120)
+KLINGE = (190, 205, 235)
+ROH = (49, 19, 0)                              # Klotz
+FRISCH = (82, 40, 4)                           # der fertig geschliffene Vogel
+KERBE = (33, 11, 0)
+SPAN = (255, 215, 130)
+HAUFEN = (150, 126, 76)
+GEFIEDER = (0, 90, 255)
+FLUEGEL = (0, 40, 190)
+BRUST = (215, 230, 255)
+SCHNABEL = (255, 170, 0)
+FUNKE = (255, 230, 140)
+NOTE = (255, 200, 0)
+DACH = (82, 40, 4)
+GEHAEUSE = (49, 19, 0)
+TUER = (0, 80, 30)
+ZIFFERBLATT = (165, 150, 110)
+ZEIGER = (40, 12, 0)
+PENDEL = (200, 125, 0)
+STANGE = (50, 50, 60)
 
-# der lebendige Kuckuck
-KOERPER = (40, 110, 255)
-FLUEGEL = (0, 45, 170)
-BAUCH = (200, 210, 255)
+# ── Aufbau ─────────────────────────────────────────────────────────
+SX = 1                                         # Schnitzer: linke Spalte
+SCHULTER = (8, 8)
+HUT_AUF = (SX + 1, 0)                          # Hut auf dem Kopf
+KX, KY = 17, 5                                 # Klotz, 9 breit und 8 hoch, steht auf der Bank
+HAUFEN_X = 34                                  # Mitte des Spänehaufens
+TISCH_Y, TISCH_BIS = 13, 45
+UX, UY = 50, 1                                 # Uhr, 11 breit
+TUER_X, TUER_Y = UX + 4, UY + 1                # Türchen, 3 breit und 3 hoch
 
-# ── Lage ───────────────────────────────────────────────────────────
-KLOTZ_X, KLOTZ_Y = 22, 4                       # linke obere Ecke des Klotzes (8 × 7)
-BANK_Y, BANK_L, BANK_R = 11, 20, 47
-SCHULTER = (15, 8)
-FENSTER_L, FENSTER_R = 50, 61
-RUHE = (21, 9)                                 # Messerspitze, wenn er nicht schnitzt
-LIEGT = [(20, 10), (21, 10)]                   # Messer auf der Bank, Hand daneben
-HAND_LIEGT = (19, 10)
+KOPF_M = ["..........",
+          "..........",
+          "..wwwww...",
+          "..wwhhhh..",
+          "..wwhhah..",
+          "..wwhhhhh.",
+          "..wwbbbb.."]                         # Kopf ohne Hut
+RUMPF = [".jjjbbbb..",
+         ".jjjjbbj..",
+         ".jjjjjjj..",
+         ".jjjjjjj..",
+         ".jjjjjjj..",
+         ".jjjjjjj.."]
+HUT_FORM = ["..ggggg..",
+            "..sssss..",
+            "ggggggggg"]                       # mit Hutschnur
+MENSCH = {"g": HUT, "s": HUTSCHNUR, "w": BART, "b": BART, "h": HAUT, "a": AUGE, "j": JACKE}
 
-# Kuckuck auf der Bank (Blick nach rechts): k Körper, t Schwanz, f Flügel, w Bauch, a Auge,
-# s Schnabel, b Füße. '.' fällt beim Schnitzen weg.
-STEHT = [".....kk.",
-         "....kkas",
-         "t...kkw.",
-         "ttkkkkw.",
-         ".tffffw.",
-         "...kww..",
-         "...b.b.."]
-RUFT = [".....kks",                                # Schnabel auf
-        "....kka.",
-        "t...kkws",
-        "ttkkkkw.",
-        ".tffffw.",
-        "...kww..",
-        "...b.b.."]
-FLUEGEL_HOCH = ["..ff....",
-                "...ff.kk",
-                "ttkkkkas",
-                "..kwww.."]
-FLUEGEL_TIEF = ["......kk",
-                "ttkkkkas",
-                "..fffw..",
-                "...ff..."]
-KLEIN_HOCH = ["f.f", "kks"]                    # draußen vor dem Fenster, schon weit weg
-KLEIN_TIEF = ["kks", "f.f"]
-NOTE = [".nn", ".n.", "nn."]
-HOLZFARBEN = {"k": HOLZ, "t": HOLZ, "w": HOLZ, "s": HOLZ, "b": HOLZ, "f": KERBE, "a": KERBE}
-LEBEND = {"k": KOERPER, "t": FLUEGEL, "f": FLUEGEL, "w": BAUCH, "a": WEISS, "s": GOLD, "b": ORANGE}
+# Der Vogel im Klotz (Blick nach links): # bleibt stehen, die Buchstaben fallen Schnitt für Schnitt
+KARTE = ["m###ccbaa",
+         "#####cdba",
+         "n####ddd#",
+         "n########",
+         "o#######e",
+         "oo#####ee",
+         "ppp###gff",
+         "qqq#g#gff"]
+LEBT = [".hhh.....",
+        "khehh....",
+        ".whhh...t",
+        ".wwhhhhtt",
+        ".wwfffht.",
+        "..wwffh..",
+        "...whh...",
+        "...u.u..."]
+HUEPFT = [".hhh..f..",
+          "khehhff..",
+          ".whhhf..t",
+          ".wwhhhhtt",
+          ".wwhhhht.",
+          "..wwhhh..",
+          "...whh...",
+          "...u.u..."]                         # im Hüpfer hebt er die Flügel
+FLUG_AUF = ["....ff...",
+            "....fff..",
+            ".hhhffh.t",
+            "khehhhhtt",
+            ".wwwwhh..",
+            "..www...."]
+FLUG_MITTE = [".........",
+              ".hhh....t",
+              "khehhhhtt",
+              ".wwffffh.",
+              "..www....",
+              "........."]
+FLUG_AB = [".........",
+           ".hhh....t",
+           "khehhhhtt",
+           ".wwfffhh.",
+           "..wfff...",
+           "...ff...."]
+KOPF = [".hhh.",
+        "khehh",
+        ".whhh"]
+VOGEL = {"h": GEFIEDER, "t": FLUEGEL, "f": FLUEGEL, "w": BRUST, "k": SCHNABEL, "e": SCHWARZ,
+         "u": SCHNABEL}
+HOLZVOGEL = {"h": FRISCH, "t": FRISCH, "f": ROH, "w": FRISCH, "k": FRISCH, "e": KERBE, "u": FRISCH}
 
-# ── Zeitplan (Bild in der Runde) ───────────────────────────────────
-SCHNITT0, HIEB = 10, 4                         # ab hier alle vier Bilder ein Span (28 Späne)
-STOSS = [(-2, -1), (-1, 0), (0, 0), (1, 1)]    # Messerspitze je Bild eines Hiebs, im dritten fällt der Span
-AUSHOLEN = 6                                   # so lange hebt er vorher das Messer zum ersten Schnitt
-PUSTEN = 134                                   # Messer weg, Staub abpusten
-ZAUBER = 146                                   # Glitzern, Farbe steigt von unten auf (4 Bilder je Zeile)
-BLINZELN = 174
-RUFE = (180, 194)                              # zwei Rufe, Schnabel je 7 Bilder offen
-FLATTERN, ABFLUG, DRAUSSEN = 208, 216, 236     # flattert auf der Bank, fliegt los, ist fort
-HEBEN, DA = 238, 249                           # nächster Klotz kommt von unten auf die Bank
-GREIFT = 251                                   # nimmt das Messer wieder auf
+UHR = ["....ddd....",
+       "..ddtttdd..",
+       "ddddtttdddd",
+       "..kktttkk..",
+       "..kkzzzkk..",
+       "..kzzczzk..",
+       "..kzzcczk..",
+       "..kzzzzzk..",
+       "..kkzzzkk..",
+       "..kkkkkkk.."]
+UHR_FARBEN = {"d": DACH, "k": GEHAEUSE, "t": TUER, "z": ZIFFERBLATT, "c": ZEIGER}
+PENDEL_FORM = [".p.",
+               "ppp",
+               ".p."]
+NOTE_FORM = [".nn",
+             ".n.",
+             "nn."]
 
-# Späne: in dieser Reihenfolge fällt das Holz weg (von oben nach unten, Zeile um Zeile hin und her)
-WEG = []
-for _r, _zeile in enumerate(STEHT):
-    _spalten = [c for c, z in enumerate(_zeile) if z == "."]
-    WEG += [(c, _r) for c in (_spalten if _r % 2 == 0 else _spalten[::-1])]
-SCHNITT1 = SCHNITT0 + len(WEG) * HIEB
+# ── Zeitplan ───────────────────────────────────────────────────────
+TAKT = 7                                       # Bilder je Schnitt
+REIHE = "abcdefg" + "mnopq" + "r"              # erst die Schwanzseite, dann wenden, dann der Kopf; r = das Auge
+VOR_WENDEN = 7                                 # so viele Schnitte vor dem Wenden
+WENDE_BREITE = (9, 7, 5, 1, 1, 5, 7, 9)        # so breit ist das Stück beim Umdrehen zu sehen
+T_WENDEN = VOR_WENDEN * TAKT                   # 49
+T_WEITER = T_WENDEN + len(WENDE_BREITE)        # 57
+T_FERTIG = T_WEITER + (len(REIHE) - VOR_WENDEN) * TAKT      # 99
+T_FUNKELN = 106
+T_FARBE = 118                                  # Farbe läuft vom Kopf zum Schwanz (18 Bilder)
+T_LEBT = 136
+T_DREHT = 160                                  # dreht sich zur Uhr
+T_ABHEBEN = 162                                # flattert auf der Stelle, dann los
+T_WIRBEL = 164                                 # die Späne wirbeln davon
+T_TUER_AUF = 182
+T_DRIN = 196
+RUFE = (201, 210, 219)                         # drei Rufe, die Uhr zeigt drei
+T_WEG = 229
+T_TUER_ZU = 231
+T_HOLEN = 233
+T_MESSER = 250                                 # nimmt das Messer wieder auf
+RUNDE = 255
+BLINZELT = (33, 34, 75, 76, 109, 110, 152, 153, 221, 222, 245, 246)     # der Schnitzer blinzelt
 
-# Häufchen auf der Bank: die Späne landen der Reihe nach auf diesen Plätzen (wächst von der Mitte)
-_plaetze = [(x, y) for y in (8, 9, 10) for x in range(30, 45) if abs(x - 37) + 2.2 * (10 - y) < 8]
-HAUFEN = sorted(_plaetze, key=lambda p: (abs(p[0] - 36.5) + 2.2 * (10 - p[1]), p[0]))[:len(WEG)]
-FLUGZEIT, SCHWERE = 8, 0.4
-# je Span: Abflug (Bild), Start, Landeplatz
-SPAENE = [(SCHNITT0 + i * HIEB + 2, (KLOTZ_X + c, KLOTZ_Y + r), HAUFEN[i]) for i, (c, r) in enumerate(WEG)]
-
-EISEN_X = (2, 4, 6, 8)                         # Werkzeugbrett links: vier gleiche Eisen
-FLOCKEN = [(53, 5, 1.0)]                       # im Fenster: Spalte, Durchläufe je Runde, Anfangshöhe
-GLITZER = [(21, 3, 0), (31, 2, 2), (31, 8, 4), (20, 6, 1), (26, 1, 3)]   # x, y, Phase
+# Späne bleiben liegen: erst auf dem Haufen (x zur Mitte, Zeile über der Bank), einzelne daneben
+HAUFEN_PLATZ = [(0, 0), (-1, 0), (1, 0), (-2, 0), (0, 1), (2, 0), (-1, 1), (-3, 0), (1, 1), (3, 0),
+                (0, 2), (-2, 1), (2, 1)]
+STREU = [28, 40, 27, 41, 29, 39, 30, 42, 28, 43, 38, 40, 30]         # dorthin fliegt der zweite Span …
+STREU_BLEIBT = (0, 5, 7)                                             # … und bleibt bei diesen Schnitten liegen
+HUT_WEG = [(3, -1), (7, 1), (10, 4)]           # der Hut auf dem Weg vom Kopf in die Hand
+HUT_UNTEN = (10, 6)
 
 
-def _span(bild, f, abflug, start, platz):
-    """Fliegt im Bogen aufs Häufchen, liegt dort, bis der Flügelwind ihn von der Bank fegt."""
-    k = f - abflug
-    if k < 0:
-        return
-    (x0, y0), (x1, y1) = start, platz
-    if k < FLUGZEIT:
-        vy = (y0 - y1 + SCHWERE * FLUGZEIT ** 2 / 2) / FLUGZEIT
-        bild.setze(x0 + (x1 - x0) * k / FLUGZEIT, y0 - vy * k + SCHWERE * k * k / 2, SPAN)
-    elif f < FLATTERN:
-        bild.setze(x1, y1, SPAN)
+def schnitt_stand(f):
+    """→ (fertige Schnitte, laufender Schnitt oder None, Bild im Takt)."""
+    if f < T_WENDEN:
+        k, u = divmod(f, TAKT)
+    elif f < T_WEITER:
+        return VOR_WENDEN, None, 0
+    elif f < T_FERTIG:
+        k, u = divmod(f - T_WEITER, TAKT)
+        k += VOR_WENDEN
     else:
-        x = x1 + 2 * (f - FLATTERN)                                  # weggefegt, über die Kante hinab
-        y = y1 + max(0, x - BANK_R) * 0.7
-        if y < 16:
-            bild.setze(x, y, SPAN)
+        return len(REIHE), None, 0
+    return k + (1 if u >= 3 else 0), k, u
 
 
-def _stube(bild, f):
-    bild.rechteck(1, 3, 9, 1, BANK)                                  # Werkzeugbrett mit Eisen
-    for x in EISEN_X:
-        bild.setze(x, 4, BANK_DUNKEL)
-        bild.rechteck(x, 5, 1, 3, EISEN)
-    bild.rechteck(FENSTER_L, 1, FENSTER_R - FENSTER_L + 1, 11, RAHMEN)   # offenes Fenster
-    bild.rechteck(FENSTER_L + 1, 2, FENSTER_R - FENSTER_L - 1, 7, HIMMEL)
-    bild.rechteck(FENSTER_L + 1, 9, FENSTER_R - FENSTER_L - 1, 2, SCHNEE)
-    bild.rechteck(57, 3, 2, 2, MOND)
-    for x, runden, hoehe in FLOCKEN:
-        y = 2 + int(hoehe + f * runden * 7 / RUNDE) % 7
-        if bild.hole(x, y) == HIMMEL:
-            bild.setze(x, y, FLOCKE)
-    bild.rechteck(BANK_L, BANK_Y, BANK_R - BANK_L + 1, 1, BANK)      # Werkbank
-    bild.rechteck(BANK_L, BANK_Y + 1, BANK_R - BANK_L + 1, 1, BANK_DUNKEL)
-    for x in (BANK_L + 1, BANK_R - 1):
-        bild.rechteck(x, BANK_Y + 2, 1, 3, BANK_DUNKEL)
-
-
-def _schnitzer(bild, hut_hoch=0):
-    """Sitzt links auf dem Schemel an der Bank, Blick nach rechts."""
-    bild.rechteck(10, 13, 5, 1, BANK_DUNKEL)
-    bild.rechteck(10, 14, 1, 2, BANK_DUNKEL)
-    bild.rechteck(14, 14, 1, 2, BANK_DUNKEL)
-    y = 2 - hut_hoch
-    bild.rechteck(13, y, 3, 1, HUT)
-    bild.rechteck(12, y + 1, 5, 1, HUT)
-    bild.rechteck(13, 4, 3, 2, HAUT)
-    bild.setze(15, 4, AUGE)
-    bild.setze(16, 5, HAUT)                                          # Nase
-    bild.rechteck(13, 6, 3, 1, BART)
-    bild.rechteck(12, 7, 4, 5, WESTE)
-    bild.rechteck(12, 12, 7, 1, HOSE)                                # Oberschenkel unter die Bank
-    bild.rechteck(17, 13, 2, 3, HOSE)
-
-
-def _arm(bild, hand):
-    bild.linie(SCHULTER[0], SCHULTER[1], hand[0] - 1, hand[1], AERMEL)
-    bild.setze(hand[0], hand[1], HAUT)
-
-
-def _messer(bild, spitze):
-    """Hand mit Messer, die Klinge zwei Pixel nach rechts bis zur Spitze."""
-    _arm(bild, (spitze[0] - 2, spitze[1]))
-    bild.rechteck(spitze[0] - 1, spitze[1], 2, 1, KLINGE)
-
-
-def _tiefer(f):
-    """So viele Zeilen steckt der neue Klotz noch unter der Bank."""
-    return max(0, 7 - (f - HEBEN) * 7 // (DA - HEBEN))
-
-
-def _figur(bild, x0, y0, zeilen, farben):
-    for dy, zeile in enumerate(zeilen):
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                bild.setze(x0 + dx, y0 + dy, farben[c])
-
-
-def _klotz(bild, weg, tiefer=0):
-    """Klotz, aus dem schon `weg` Späne heraus sind; die Kerben kommen erst ganz zum Schluss.
-    `tiefer`: noch so viele Zeilen unter der Bank (wird gerade heraufgehoben)."""
-    fort = set(WEG[:weg])
-    for r, zeile in enumerate(STEHT):
+def klotz_pixel(n, gespiegelt):
+    """Pixel des Klotzes nach n Schnitten: {(Spalte, Zeile): Farbe}."""
+    px = {}
+    for r, zeile in enumerate(KARTE):
         for c, z in enumerate(zeile):
-            y = KLOTZ_Y + r + tiefer
-            if (c, r) not in fort and y < BANK_Y:
-                kerbe = z in "fa" and weg == len(WEG)
-                bild.setze(KLOTZ_X + c, y, KERBE if kerbe else HOLZ)
+            if z == "#":
+                farbe = HOLZVOGEL[LEBT[r][c]] if n >= len(REIHE) else ROH
+            elif REIHE.index(z) >= n:
+                farbe = ROH
+            else:
+                continue
+            px[(8 - c if gespiegelt else c, r)] = farbe
+    return px
 
 
-def _vogel_lebt(bild, f):
-    """Der geschnitzte Vogel auf der Bank: Farbe steigt auf, er blinzelt und ruft."""
-    ruft = any(r <= f < r + 7 for r in RUFE)
-    zeilen = RUFT if ruft else STEHT
-    farbig = max(0, (f - ZAUBER) // 4)                               # so viele Zeilen von unten
+def schnitt_ziel(k):
+    """Wo das Messer beim Schnitt k ankommt (Spalte, Zeile im Bild)."""
+    if REIHE[k] == "r":                                             # zuletzt sticht er das Auge
+        return KX + 1, KY + 1
+    stellen = [(8 - c if k < VOR_WENDEN else c, r) for r, zeile in enumerate(KARTE)
+               for c, z in enumerate(zeile) if z == REIHE[k]]
+    return (KX + round(sum(c for c, _ in stellen) / len(stellen)),
+            KY + round(sum(r for _, r in stellen) / len(stellen)))
+
+
+def messer_spitze(k, u):
+    """Messerspitze im Takt: ansetzen (links oben), schräg hinunterschneiden, abheben, zum nächsten Schnitt."""
+    x, y = schnitt_ziel(k)
+    if u <= 4:
+        dx, dy = ((-1, -2), (-1, -2), (-1, -1), (0, 0), (0, 0))[u]
+        return x + dx, y + dy
+    if k + 1 < len(REIHE) and k + 1 != VOR_WENDEN:
+        nx, ny = schnitt_ziel(k + 1)
+        nx, ny = nx - 1, ny - 2
+    else:
+        nx, ny = x - 1, y - 2
+    a = 0.4 if u == 5 else 0.8
+    return round(x + (nx - x) * a), round(y - 1 + (ny - y + 1) * a)
+
+
+# Späne je Schnitt: einer auf den Haufen, einer im hohen Bogen daneben, einer fällt gleich herunter
+# (Startbild, Start x, y, Ziel x, y, Dauer, Bogenhöhe, bleibt liegen)
+SPAENE = []
+for _k in range(len(REIHE)):
+    _start = (_k * TAKT if _k < VOR_WENDEN else T_WEITER + (_k - VOR_WENDEN) * TAKT) + 3
+    _x, _y = schnitt_ziel(_k)
+    _dx, _dy = HAUFEN_PLATZ[_k]
+    SPAENE.append((_start, _x, _y, HAUFEN_X + _dx, TISCH_Y - 1 - _dy, 9, 3, True))
+    SPAENE.append((_start + 1, _x, _y, STREU[_k], TISCH_Y - 1, 8, 4, _k in STREU_BLEIBT))
+    SPAENE.append((_start + 2, _x, _y, _x - 2 + _k % 3, TISCH_Y - 1, 4, 1, False))
+LIEGEN = [(s[0] + s[5], s[3], s[4]) for s in SPAENE if s[7]]         # ab Bild, x, y
+
+
+def arm(bild, hand, dy=0):
+    """Ärmel von der Schulter gerade zur Hand (am Oberarm zwei Pixel dick), Hand in Hautfarbe;
+    was hinter der Bank läge, bleibt verdeckt."""
+    (x0, y0), (x1, y1) = (SCHULTER[0], SCHULTER[1] + dy), hand
+    n = max(abs(x1 - x0), abs(y1 - y0), 1)
+    for i in range(n + 1):
+        x, y = round(x0 + (x1 - x0) * i / n), round(y0 + (y1 - y0) * i / n)
+        if y < TISCH_Y:
+            bild.setze(x, y, HAUT if i == n else JACKE)
+        if i < n * 0.6 and y + 1 < TISCH_Y:
+            bild.setze(x, y + 1, JACKE)
+
+
+def schnitzer(bild, dy=0, hut=HUT_AUF, mund=False, vor=0, zu=False):
+    """Kopf (beugt sich um `vor` Spalten vor, Auge `zu`), Rumpf und Hut (auf dem Kopf oder an der Stelle `hut`)."""
+    bild.figur(SX + vor, dy, KOPF_M, {**MENSCH, "a": HAUT} if zu else MENSCH)
+    bild.figur(SX, dy + len(KOPF_M), RUMPF, MENSCH)
+    if mund:
+        bild.setze(SX + vor + 6, dy + 6, AUGE)
+    if hut == HUT_AUF:
+        hut = (hut[0] + vor, hut[1] + dy)
+    bild.figur(hut[0], hut[1], HUT_FORM, MENSCH)
+
+
+def uhr(bild, f, tuer_offen):
+    bild.figur(UX, UY, UHR, UHR_FARBEN)
+    if tuer_offen:
+        bild.rechteck(TUER_X, TUER_Y, 3, 3, SCHWARZ)
+    mitte, y = UX + 5, UY + len(UHR)
+    d = round(2 * math.sin(2 * math.pi * f / 17))                   # Pendel
+    bild.setze(mitte, y, STANGE)
+    bild.setze(mitte + round(d / 2), y + 1, STANGE)
+    bild.figur(mitte + d - 1, y + 2, PENDEL_FORM, {"p": PENDEL})
+
+
+def vogel_klipp(bild, x0, y0, zeilen, farben, spiegeln):
+    """Vogel zeichnen; was rechts vom Türrahmen nicht im Türchen läge, verschwindet in der Uhr."""
+    breite = len(zeilen[0])
     for dy, zeile in enumerate(zeilen):
-        farben = LEBEND if dy >= len(zeilen) - farbig else HOLZFARBEN
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                farbe = farben[c]
-                if c == "a" and BLINZELN <= f < BLINZELN + 3:        # Lid zu
-                    farbe = KOERPER
-                bild.setze(KLOTZ_X + dx, KLOTZ_Y + dy, farbe)
-    if f < BLINZELN:
-        for x, y, phase in GLITZER:
-            if (f + phase) % 5 < 2:
-                bild.setze(x, y, GELB)
-    for r in RUFE:                                                   # je Ruf zwei Noten
-        for n in range(2):
-            k = f - r - n * 5
-            if 0 <= k < 10:
-                _figur(bild, KLOTZ_X + 8 + k // 2, KLOTZ_Y - 2 - k // 3, NOTE, {"n": GELB})
+        for dx, z in enumerate(zeile):
+            if z == ".":
+                continue
+            x, y = x0 + (breite - 1 - dx if spiegeln else dx), y0 + dy
+            if x >= TUER_X and not (x <= TUER_X + 2 and TUER_Y <= y <= TUER_Y + 2):
+                continue
+            bild.setze(x, y, farben[z])
 
 
-def _vogel_fliegt(bild, f):
-    hoch = (f // 2) % 2 == 0
-    if f < ABFLUG:                                                   # flattert auf der Stelle, hebt ab
-        x, y = KLOTZ_X, KLOTZ_Y + 3 - (f - FLATTERN) // 3
-    else:
-        a = (f - ABFLUG) / (DRAUSSEN - ABFLUG)
-        x = round(KLOTZ_X + (54 - KLOTZ_X) * a)
-        y = round(KLOTZ_Y + 1 - 3 * math.sin(math.pi * a) + a)
-    if x < 46:
-        _figur(bild, x, y, FLUEGEL_HOCH if hoch else FLUEGEL_TIEF, LEBEND)
-    elif x < 53:
-        _figur(bild, x + 2, y + 1, KLEIN_HOCH if hoch else KLEIN_TIEF, LEBEND)
-    else:
-        bild.setze(x + 2, y + 2, KOERPER)
+def note(bild, x, y):
+    bild.figur(x, y, NOTE_FORM, {"n": NOTE})
 
 
 def bilder():
     liste = []
     for f in range(RUNDE):
-        bild = Bild()
-        _stube(bild, f)
-        _schnitzer(bild, 1 if RUFE[0] + 2 <= f < RUFE[0] + 8 else 0)
-        for abflug, start, platz in SPAENE:
-            _span(bild, f, abflug, start, platz)
+        bild = Bild(SCHWARZ)
+        n, k, u = schnitt_stand(f)
 
-        if f < SCHNITT0:                                             # Klotz liegt bereit, er holt aus
-            _klotz(bild, 0)
-            a = max(0, f - SCHNITT0 + AUSHOLEN) / AUSHOLEN
-            c, r = WEG[0]
-            ziel = (KLOTZ_X + c + STOSS[0][0], KLOTZ_Y + r + STOSS[0][1])
-            _messer(bild, (round(RUHE[0] + (ziel[0] - RUHE[0]) * a), round(RUHE[1] + (ziel[1] - RUHE[1]) * a)))
-        elif f < PUSTEN:                                             # schnitzen: je Hieb ein Span
-            i, k = divmod(f - SCHNITT0, HIEB)
-            if f < SCHNITT1:
-                _klotz(bild, i + (k >= 2))
-                c, r = WEG[i]
-                dx, dy = STOSS[k]
-                _messer(bild, (KLOTZ_X + c + dx, KLOTZ_Y + r + dy))
+        # ── Uhr an der Wand ──
+        uhr(bild, f, T_TUER_AUF <= f < T_TUER_ZU)
+
+        # ── Schnitzer ──
+        dy, vor, hut, mund = 0, 0, HUT_AUF, False
+        hand, messer = None, None
+        if k is not None:                                           # schnitzt
+            messer = messer_spitze(k, u)
+            hand = (messer[0] - 2, messer[1] - 2)
+            vor = 1 if 2 <= u <= 4 else 0
+        elif f < T_WEITER:                                          # wendet das Stück, Messer in der Faust
+            hand = (KX - 1 + (9 - WENDE_BREITE[f - T_WENDEN]) // 2, KY + 3)
+            messer = (hand[0] - 2, hand[1] - 2)
+            if f == T_WEITER - 1:                                   # setzt wieder an
+                hand, messer = (15, 4), (17, 6)
+        elif f < T_FERTIG + 4:                                      # steckt das Messer weg
+            hand = ((16, 6), (15, 8), (14, 10), (13, 12))[f - T_FERTIG]
+            messer = (hand[0] + 2, hand[1] + 2)
+        elif f < T_FARBE:                                           # beugt sich vor und besieht sein Werk
+            vor = 1 if T_FERTIG + 6 <= f < T_FARBE else 0
+        elif f < T_LEBT:                                            # fährt zurück, als die Farbe kommt
+            mund = True
+            vor = -1 if f < T_FARBE + 8 else 0
+        elif f < T_ABHEBEN + 4:                                     # staunt, die Hand erhoben
+            mund = True
+            hand = (12, 6)
+        elif f < T_DRIN - 4:                                        # winkt dem Vogel nach
+            mund = True
+            hand = (12, 4) if (f // 3) % 2 else (13, 5)
+        elif f < RUFE[0] - 3:
+            hand = (12, 8) if f < T_DRIN - 2 else None
+        elif RUFE[0] - 3 <= f < T_WEG + 3:                          # zieht den Hut
+            t = min(f - (RUFE[0] - 3), T_WEG + 2 - f)
+            hut = HUT_WEG[t] if t < 3 else HUT_UNTEN
+            hand = (max(11, hut[0] + 2), hut[1] + 3)
+            mund = t >= 3 and (f // 3) % 2 == 0                     # lacht
+        elif T_HOLEN <= f < T_MESSER:                               # holt den nächsten Klotz
+            t = f - T_HOLEN
+            dy = min(3, t, max(0, 11 - t))
+            if 4 <= t < 14:
+                hand = (KX - 1, KY + 4 + max(0, 11 - t))
+            elif t == 14:
+                hand = (14, 11)
+        elif f >= T_MESSER:                                         # nimmt das Messer wieder auf
+            hand = ((12, 11), (12, 9), (13, 7), (13, 5), (14, 3))[f - T_MESSER]
+            messer = (hand[0] + 2, hand[1] + 2)
+        schnitzer(bild, dy, hut, mund, vor, f in BLINZELT)
+        if hand:
+            arm(bild, hand, dy)
+
+        # ── Werkbank ──
+        bild.rechteck(0, TISCH_Y, TISCH_BIS, 1, TISCH)
+        bild.rechteck(0, TISCH_Y + 1, TISCH_BIS, 2, BANK)
+
+        # ── Spänehaufen ──
+        for i, (ab, x, y) in enumerate(LIEGEN):
+            if f < ab:
+                continue
+            t = f - T_WIRBEL - i % 4                                # vom Flügelschlag davongewirbelt
+            if t > 0:
+                x += t * (0.8 + 0.25 * (i % 3))
+                y += -1.3 * t + 0.13 * t * t
+            if y < 16 and (y < TISCH_Y or x >= TISCH_BIS):
+                bild.setze(x, y, HAUFEN)
+
+        # ── Klotz und Holzvogel ──
+        if f < T_LEBT:
+            if T_WENDEN <= f < T_WEITER:                            # wenden: schmal werden, gespiegelt wieder breit
+                j = f - T_WENDEN
+                breite = WENDE_BREITE[j]
+                px = klotz_pixel(n, j < 4)
+                for i in range(breite):
+                    quelle = round(i * 8 / (breite - 1)) if breite > 1 else 4
+                    for r in range(8):
+                        if (quelle, r) in px:
+                            bild.setze(KX + (9 - breite) // 2 + i, KY + r, px[(quelle, r)])
             else:
-                _klotz(bild, len(WEG))
-                _messer(bild, RUHE)
-        else:
-            if f < GREIFT:
-                for x, y in LIEGT:
+                px = klotz_pixel(n, f < T_WENDEN)
+                front = (f - T_FARBE) // 2                          # Farbe läuft über den Vogel
+                for (c, r), farbe in px.items():
+                    if f >= T_FARBE and c < front:
+                        farbe = VOGEL[LEBT[r][c]]
+                    elif f >= T_FARBE and c == front:
+                        farbe = WEISS
+                    bild.setze(KX + c, KY + r, farbe)
+        if T_FUNKELN <= f < T_LEBT:                                 # es funkelt um den Vogel
+            for i, (x, y) in enumerate(((KX - 2, KY + 2), (KX + 6, KY - 2), (KX + 10, KY + 4), (KX + 2, KY - 2))):
+                if (f + i * 3) % 8 < 3:
+                    bild.setze(x, y, FUNKE)
+
+        # ── der lebendige Vogel ──
+        if T_LEBT <= f < T_DREHT:                                   # schaut den Schnitzer an, hüpft, zwitschert
+            t = f - T_LEBT
+            hupf = 1 if t in (6, 7, 8, 12, 13, 14) else 0
+            bild.figur(KX, KY - hupf, HUEPFT if hupf else LEBT, VOGEL)
+            if t in (9, 10, 19, 20):                                # wippt mit dem Schwanz
+                bild.setze(KX + 8, KY + 2, SCHWARZ)
+                bild.setze(KX + 8, KY + 4, FLUEGEL)
+            if t < 4:                                               # Funken stieben auseinander
+                for i in range(6):
+                    w = math.radians(30 + 60 * i)
+                    bild.setze(KX + 4 + (5 + 1.5 * t) * math.cos(w), KY + 3 - (4 + 1.2 * t) * math.sin(w), FUNKE)
+            if t in (1, 2):
+                bild.setze(KX + 2, KY + 1, GEFIEDER)                # blinzelt
+            if 16 <= t < 23:
+                bild.setze(KX, KY + 2, SCHNABEL)                    # Schnabel auf
+                note(bild, KX - 1, KY - 4 - (t - 16) // 3)
+        elif T_DREHT <= f < T_ABHEBEN:
+            bild.figur(KX, KY, LEBT, VOGEL, spiegeln=True)
+        elif T_ABHEBEN <= f < T_DRIN:                               # flattert auf, fliegt in die Uhr
+            s = f - T_ABHEBEN
+            a = max(0.0, (s - 6) / (T_DRIN - T_ABHEBEN - 6))
+            x0 = KX + (TUER_X + 3 - KX) * a ** 1.15
+            auge_y = 7 - s / 6 if s < 6 else 6 - 3 * math.sin(min(1.0, a / 0.45) * math.pi / 2)
+            if a > 0.45:                                            # kleiner Bogen nach unten, wie Singvögel fliegen
+                auge_y += 1.4 * math.sin(math.pi * (a - 0.45) / 0.55)
+            form = (FLUG_AUF, FLUG_AUF, FLUG_MITTE, FLUG_AB, FLUG_AB, FLUG_MITTE)[s % 6]
+            vogel_klipp(bild, round(x0), round(auge_y) - (3 if form is FLUG_AUF else 2), form, VOGEL, True)
+        elif T_DRIN + 2 <= f < T_WEG:                               # ruft aus dem Türchen
+            raus, offen = 0, False
+            for ruf in RUFE:
+                t = f - ruf
+                if 0 <= t < 9:                                      # „Kuck“ hoch, „uck“ tiefer
+                    raus = (1, 2, 3, 3, 3, 3, 3, 2, 1)[t]
+                    offen = 2 <= t < 7
+                    if 2 <= t < 7:
+                        note(bild, UX - 5, UY + 1)
+                    if 4 <= t < 9:
+                        note(bild, UX - 9, UY + 4)
+            for dy_, zeile in enumerate(KOPF):                      # was hinter dem Türrahmen läge, bleibt verdeckt
+                for dx_, z in enumerate(zeile):
+                    if z != "." and TUER_X - raus + dx_ <= TUER_X + 2:
+                        bild.setze(TUER_X - raus + dx_, TUER_Y + dy_, VOGEL[z])
+            if offen:
+                bild.setze(TUER_X - raus, TUER_Y + 2, SCHNABEL)
+
+        # ── neuer Klotz ──
+        if f >= T_HOLEN + 4:
+            hoch = max(0, 11 - (f - T_HOLEN))
+            bild.rechteck(KX, KY + hoch, 9, 8 - hoch, ROH)
+
+        # ── Messer ──
+        if messer:
+            for x, y in (((messer[0] + hand[0]) // 2, (messer[1] + hand[1]) // 2), messer):
+                if y < TISCH_Y:
                     bild.setze(x, y, KLINGE)
-                if HEBEN <= f < DA:                                  # greift unter die Bank nach dem Klotz
-                    _arm(bild, (KLOTZ_X - 1, min(BANK_Y - 1, KLOTZ_Y + 3 + _tiefer(f))))
-                else:
-                    _arm(bild, HAND_LIEGT)
-            if f < ZAUBER:                                           # Staub abpusten
-                _klotz(bild, len(WEG))
-                k = f - PUSTEN - 2
-                if 0 <= k < 8:
-                    for j in range(2):
-                        bild.setze(17 + k + j * 2, 5 + (j + k // 3) % 2, PUSTE)
-            elif f < FLATTERN:
-                _vogel_lebt(bild, f)
-            elif f < DRAUSSEN:
-                _vogel_fliegt(bild, f)
-            elif f >= HEBEN:                                         # neuer Klotz kommt von unten
-                _klotz(bild, 0, _tiefer(f))
-            if f >= GREIFT:
-                _messer(bild, RUHE)
+
+        # ── Späne in der Luft ──
+        for start, x0, y0, x1, y1, dauer, bogen, _ in SPAENE:
+            t = f - start
+            if 0 <= t < dauer:
+                a = t / dauer
+                bild.setze(x0 + (x1 - x0) * a, y0 + (y1 - y0) * a - 4 * bogen * a * (1 - a), SPAN)
         liste.append(bild)
     return liste

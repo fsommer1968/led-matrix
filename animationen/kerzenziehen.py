@@ -1,238 +1,225 @@
-"""Kerzenziehen am Weihnachtsmarkt: Hinter der Theke eines Marktstands dampfen drei Töpfe mit
-flüssigem Wachs (rot, grün, gelb), unter dem Dach leuchtet eine Lichterkette. Zwei Kinder (gelbe
-und pinke Mütze) halten je einen Docht, tauchen ihn ein, ziehen ihn heraus, lassen ihn abtropfen
-und gehen zum nächsten Topf; Schicht für Schicht wird die Kerze länger und dicker und bekommt
-bunte Streifen (die Kinder tauchen verschieden tief, darum sind ihre Kerzen anders gestreift).
-Nach sechs Bädern stellen sie sich in die Mitte, die Kerzen werden angezündet, und beide halten
-sie stolz hoch und hüpfen. Dann pusten sie aus, bücken sich, legen die Kerze unter die Theke und
-kommen mit einem neuen Docht wieder hoch. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Kerzenziehen am Weihnachtsmarkt: In einer Bude mit Lichterkette stehen drei große Wachsbäder, rot,
+gelb und blau. Ein Kind mit grüner Bommelmütze kommt mit einem dünnen weißen Docht, hält ihn hoch
+über das erste Bad und senkt ihn langsam ganz hinein. Heraus kommt eine dünne rote Kerze, frisch
+glänzend, und es tropft zurück ins Bad. Am gelben Bad taucht das Kind weniger tief, am blauen noch
+weniger: Die Kerze wird Schicht für Schicht dicker und bekommt drei bunte Bänder. Dann nimmt das
+Kind sie unten in die Hand, die Flamme springt an, es hüpft vor Freude und läuft mit der brennenden
+Kerze davon – 255 Bilder, die Runde schließt ohne Sprung.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbiger Nachthimmel, eine Theke und ein Dach aus
-gleichen Spalten, drei gleich gebaute Töpfe, Kinder drei Spalten breit, wenig Dampf, und Holz in
-sehr dunklen Brauntönen (Braun leuchtet auf den LEDs sonst orange).
+Neu gezeichnet (07.12.2026): ein Kind, eine Kerze, beide groß, damit man das Eintauchen und das
+Wachsen verfolgen kann. Sparsam: schwarzer Grund, drei gleich gebaute Bäder aus gleichen Spalten,
+das Kind sieben Spalten breit mit langen senkrechten Läufen, die Bewegung sitzt in Arm und Kerze.
+Das Holz der Bude in dem dunklen Braun, das auf der Matrix braun bleibt.
 """
-from basis import B, GELB, HAUT, PINK, WEISS, Bild, dimmen
+from basis import B, H, HAUT, HELLBRAUN, SCHWARZ, WEISS, Bild
 
 NAME = "kerzenziehen"
 TITEL = "Kerzenziehen am Markt"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 RUNDE = 255
 
 # ── Farben ─────────────────────────────────────────────────────────
-HIMMEL = (0, 0, 26)
-DACH_SCHNEE = (160, 170, 210)
-BALKEN = (49, 19, 0)                           # Dachbalken und Pfosten (wie HELLBRAUN)
-THEKE_KANTE = (58, 26, 4)
-THEKE = (33, 11, 0)                            # wie BRAUN
-TOPF = (75, 75, 95)
-TOPF_RAND = (140, 140, 165)
-DOCHT = (210, 210, 190)
-DAMPF = (95, 95, 120)
-DAMPF_OBEN = (55, 55, 75)
-RAUCH = (110, 110, 130)
+WACHS = [(255, 0, 0), (255, 190, 0), (0, 70, 255)]                   # rot, gelb, blau
+TOPF = [(90, 0, 0), (100, 70, 0), (0, 20, 110)]                      # Wand des Bads, gedämpft
+GLANZ = [(255, 120, 100), (255, 240, 160), (130, 180, 255)]          # Wellen, Tropfen, frisches Wachs
+DOCHT = (230, 230, 210)
+MUETZE = (0, 170, 30)
+JACKE = (120, 0, 190)
+SCHAL = (255, 0, 160)
+HOSE = (30, 36, 55)
 AUGE = (50, 25, 10)
-FLAMME_KERN = (255, 235, 150)
-FLAMME = (255, 160, 0)
-FUNKE = (255, 240, 180)
+MUND = (190, 40, 40)
+FLAMME = (255, 200, 0)
+FLAMME_SPITZE = (255, 80, 0)
+HOLZ = HELLBRAUN                               # Pfosten und Dachbalken der Bude
+LICHT = ((60, 42, 14), (255, 200, 110))        # Lichterkette: matt und hell
 
-WACHS = {"A": (230, 0, 20), "B": (0, 190, 40), "C": (255, 185, 0)}       # rot, grün, gelb
-HELLER = {k: tuple(min(255, c + 110) for c in v) for k, v in WACHS.items()}   # Welle beim Eintauchen
-TOEPFE = {"A": 17, "B": 32, "C": 47}           # Mitte der Töpfe (neun Spalten breit)
-LICHTER = [GELB, (255, 0, 0), (0, 160, 255), PINK]
+# ── Aufbau ─────────────────────────────────────────────────────────
+TOPF_X = (15, 35, 55)                          # Mitte der Bäder, je 13 Spalten breit
+SPIEGEL = 11                                   # Wachsspiegel: Zeilen 11 und 12
+ABSTAND = 13                                   # die Kerze hängt so weit rechts vom linken Rand des Kinds
+OBEN = 1                                       # Zeile der Hand, wenn sie die Kerze hochhält
+LICHTER = (8, 18, 28, 38, 48, 58)              # Lichterkette am Dachbalken (Zeile 0)
 
-# Kinder: Mütze, Jacke, Richtung (+1 links vom Topf, Blick nach rechts; -1 rechts, Blick nach links),
-# Versatz beim Tauchen, Kerze nach jedem Bad (Länge, Breite, Tiefe der neuen Schicht)
-KINDER = [
-    (GELB, (170, 0, 255), 1, 0, [(2, 1, 2), (3, 1, 2), (3, 1, 1), (4, 2, 2), (4, 2, 1), (4, 3, 1)]),
-    (PINK, (0, 150, 255), -1, 6, [(2, 1, 2), (3, 1, 1), (3, 2, 2), (4, 2, 1), (4, 2, 2), (4, 3, 1)]),
-]
+KOPF = ["...w...",
+        "..ggg..",
+        ".ggggg.",
+        ".wwwww.",
+        ".hhhhh.",
+        ".hhhhh.",
+        ".hhhhh.",
+        ".sssss."]
+RUMPF = ["jjjjjjj"] * 4
+BEINE = ([".bb.bb."] * 4, ["..bbb.."] * 4)     # steht, im Schritt
+KIND_FARBEN = {"w": WEISS, "g": MUETZE, "h": HAUT, "s": SCHAL, "j": JACKE, "b": HOSE}
 
-# ── Zeitplan ───────────────────────────────────────────────────────
-TAUCHEN, GEHEN = 22, 15
-PLAN = ([("warten", 4, "B")] + [("tauchen", TAUCHEN, "B"), ("gehen", GEHEN, "BC"),
-        ("tauchen", TAUCHEN, "C"), ("tauchen", TAUCHEN, "C"), ("gehen", GEHEN, "CB"),
-        ("tauchen", TAUCHEN, "B"), ("gehen", GEHEN, "BA"), ("tauchen", TAUCHEN, "A"),
-        ("tauchen", TAUCHEN, "A"), ("gehen", GEHEN, "AB")]
-        + [("zuenden", 10, "B"), ("halten", 30, "B"), ("auspusten", 6, "B"), ("weglegen", 13, "B")])
-assert sum(p[1] for p in PLAN) == RUNDE
-BAEDER = [p[2] for p in PLAN if p[0] == "tauchen"]
+# Die Kerze nach 0 bis 3 Bädern: je Zeile (Farbe, halbe Breite); Farbe -1 ist der blanke Docht
+KERZE = [[(-1, 0)] * 7,
+         [(0, 1)] * 6 + [(0, 0)],
+         [(0, 1)] * 3 + [(1, 2)] * 3 + [(1, 1)],
+         [(0, 1)] * 3 + [(1, 2)] * 2 + [(2, 3), (2, 2)]]
 
-SCHWEBE, TIEF = 4, 8                           # Hand über dem Topf und beim Eintauchen
-HOCH = 6                                       # Hand, die die Kerze aufrecht hochhält
-
-
-def kerzen(baeder):
-    """Kerze nach jedem Bad: (Breite, Farben der Zeilen von oben)."""
-    zeilen, liste = [], []
-    for (laenge, breite, tiefe), topf in zip(baeder, BAEDER):
-        farbe = WACHS[topf]
-        zeilen = zeilen + [farbe] * (laenge - len(zeilen))
-        zeilen = zeilen[:laenge - tiefe] + [farbe] * tiefe
-        liste.append((breite, zeilen))
-    return liste
+# ── Zeitplan (t läuft von 0 bis 254; bei t = 0 kommt das Kind von links) ──
+TAUCH = (9, 6, 4)                              # so viele Zeilen sinkt die Hand am Bad
+JE_ZEILE = 2                                   # Bilder je Zeile beim Senken und Heben
+WARTEN, BAD, TROPFEN, GEHEN = 5, 7, 12, 20
+T_DA = 15                                      # steht am ersten Bad
+VERSATZ = T_DA + 4                             # Bild 0: das Kind steht mit dem Docht am ersten Bad
 
 
-def zustand(t, versatz, stufen):
-    """Was ein Kind im Bild t der Runde tut."""
-    z = {"topf": TOEPFE["B"], "hand": SCHWEBE, "kerze": None, "aufrecht": False, "flamme": 0,
-         "bueckt": 0, "tropfen": None, "welle": None, "funke": False, "rauch": None}
-    anfang, bad = 0, 0
-    for art, dauer, wo in PLAN:
-        if t < anfang + dauer:
-            u = t - anfang
-            break
-        anfang += dauer
-        bad += art == "tauchen"
-    z["kerze"] = stufen[bad - 1] if bad else None
-    if art in ("warten", "tauchen"):
-        z["topf"] = TOEPFE[wo]
-    if art == "tauchen":
-        a = u - versatz
-        if 0 <= a < 4:
-            z["hand"] = SCHWEBE + a
-        elif 4 <= a < 8:
-            z["hand"] = TIEF
-            z["welle"] = HELLER[wo]
-        elif 8 <= a < 12:
-            z["hand"] = TIEF - (a - 7)
-        if a >= 6:
-            z["kerze"] = stufen[bad]
-        if 12 <= a < 15:
-            z["tropfen"] = (wo, a - 12)
-    elif art == "gehen":
-        x0, x1 = TOEPFE[wo[0]], TOEPFE[wo[1]]
-        z["topf"] = x0 + (x1 - x0) * (u + 1) / dauer
-        z["bueckt"] = (u // 2) % 2
-    elif art == "zuenden":
-        z["aufrecht"] = True
-        z["hand"] = HOCH + (1 if u < 2 else 0)
-        z["funke"] = 2 <= u < 6
-        z["flamme"] = 2 if u >= 5 else 0
-    elif art == "halten":
-        z["aufrecht"] = True
-        z["hand"] = HOCH
-        z["flamme"] = 2
-        z["huepft"] = True
-        z["u"] = u
-    elif art == "auspusten":
-        z["aufrecht"] = True
-        z["hand"] = HOCH
-        z["flamme"] = 1 if u < 2 else 0
-        z["rauch"] = u - 2 if u >= 2 else None
-    elif art == "weglegen":
-        z["aufrecht"] = u < 8
-        if u < 5:
-            z["hand"], z["bueckt"] = HOCH + 2 * u, min(3, u)
-        elif u < 8:
-            z["hand"], z["bueckt"] = 15, 3
-        else:
-            z["hand"], z["bueckt"] = 13 - 2 * (u - 8), max(0, 3 - (u - 8))
-            z["kerze"] = None
-    return z
+def _plan():
+    """Zeiten je Bad: (kommt an, senkt ab, ist unten, hebt ab, ist oben, geht weiter)."""
+    plan, t = [], T_DA
+    for k in range(3):
+        ab = t + WARTEN
+        unten = ab + TAUCH[k] * JE_ZEILE
+        auf = unten + BAD
+        oben = auf + TAUCH[k] * JE_ZEILE
+        weiter = oben + TROPFEN
+        plan.append((t, ab, unten, auf, oben, weiter))
+        t = weiter + GEHEN
+    return plan
 
 
-def kind(bild, f, muetze, jacke, d, z, huepf_phase):
-    """Zeichnet Kind, Arm, Docht und Kerze; d = +1 steht links vom Topf, -1 rechts."""
-    p = round(z["topf"])
-    dy = z["bueckt"]
-    if z.get("huepft") and ((z["u"] + huepf_phase) // 5) % 2:
-        dy -= 1
-    koerper = p - 6 * d                        # mittlere Spalte des Körpers
-    for x in (koerper - 1, koerper, koerper + 1):
-        bild.setze(x, 5 + dy, muetze)
-        bild.setze(x, 6 + dy, HAUT)
-        for y in range(7 + dy, 13):
-            bild.setze(x, y, jacke)
-    bild.setze(koerper + d, 6 + dy, AUGE)
-    bild.setze(koerper, 4 + dy, WEISS)         # Bommel
-    hand_y = z["hand"] + (z["bueckt"] if z["aufrecht"] else 0)      # beim Hüpfen bleibt die Kerze ruhig
-    hand_x = p - 2 * d
-    schulter = (koerper + 2 * d, 8 + dy)
-    bild.linie(schulter[0], schulter[1], hand_x - d, hand_y, jacke)
-    bild.setze(hand_x, hand_y, HAUT)
-    if z["kerze"] is None:
-        if not z["aufrecht"]:
-            bild.linie(hand_x, hand_y + 1, hand_x, hand_y + 3, DOCHT)
-        return
-    breite, zeilen = z["kerze"]
-    spalten = [hand_x, hand_x + d, hand_x - d][:breite]
-    if z["aufrecht"]:
-        oben = hand_y - len(zeilen)
-        bild.setze(hand_x, oben - 1, DOCHT)
-        for i, farbe in enumerate(zeilen):
-            for x in spalten:
-                bild.setze(x, oben + i, farbe)
-        if z["flamme"] == 2:
-            bild.setze(hand_x, oben - 1, FLAMME_KERN)
-            bild.setze(hand_x + (d if (f // 3) % 2 else 0), oben - 2, FLAMME)
-        elif z["flamme"] == 1:
-            bild.setze(hand_x, oben - 1, FLAMME)
-        if z["funke"]:
-            for k, (fx, fy) in enumerate([(0, -2), (1, -1), (-1, -1), (0, -3)]):
-                if (f + k) % 2:
-                    bild.setze(hand_x + fx, oben - 1 + fy, FUNKE)
-        if z["rauch"] is not None:
-            bild.setze(hand_x + (z["rauch"] // 2) % 2 * d, oben - 2 - z["rauch"], RAUCH)
-    else:
-        bild.setze(hand_x, hand_y + 1, DOCHT)
-        for i, farbe in enumerate(zeilen):
-            for x in spalten:
-                bild.setze(x, hand_y + 2 + i, farbe)
+PLAN = _plan()
+T_FEST = PLAN[2][5]                            # die Kerze ist fertig
+T_GRIFF = T_FEST + 4                           # fasst sie unten
+T_LOS = T_FEST + 7                             # lässt oben los
+T_FUNKE = T_FEST + 9
+T_BRENNT = T_FEST + 11
+T_FREUT = T_FEST + 13                          # schaut heraus und lacht
+HUEPFER = (T_FEST + 16, T_FEST + 22, T_FEST + 28)                    # drei Hüpfer, je drei Bilder
+T_GEHT = RUNDE - 13                            # läuft mit der brennenden Kerze nach rechts davon
+BLINZELT = (8, 9, PLAN[0][5] - 5, PLAN[0][5] - 4, PLAN[1][0] - 8, PLAN[1][0] - 7,
+            PLAN[1][5] - 5, PLAN[1][5] - 4, T_FEST + 1, T_FEST + 2)
 
 
-def topf(bild, wo):
-    """Topf auf der Theke: oben das Wachs zwischen zwei hellen Randpixeln, davor Blech."""
-    p = TOEPFE[wo]
-    bild.rechteck(p - 4, 10, 9, 3, TOPF)
-    bild.rechteck(p - 3, 10, 7, 1, WACHS[wo])
-    bild.setze(p - 4, 10, TOPF_RAND)
-    bild.setze(p + 4, 10, TOPF_RAND)
+def stand(t):
+    """→ (linke Spalte des Kinds, Zeilen unter OBEN, Bäder bisher, Bad in dem die Kerze steckt oder None,
+    Bild im Abtropfen oder None, geht, Kerze pendelt um so viele Spalten)."""
+    x_bad = [x - ABSTAND for x in TOPF_X]
+    if t < T_DA:                                                     # kommt von links
+        return x_bad[0] - T_DA + t, 0, 0, None, None, True, -1
+    for k, (da, ab, unten, auf, oben, weiter) in enumerate(PLAN):
+        if t < ab:                                                   # die Kerze pendelt aus
+            return x_bad[k], 0, k, None, None, False, 1 if 1 <= t - da <= 2 else 0
+        if t < unten:
+            return x_bad[k], (t - ab) // JE_ZEILE + 1, k, k, None, False, 0
+        if t < auf:
+            return x_bad[k], TAUCH[k], k + 1, k, None, False, 0
+        if t < oben:
+            return x_bad[k], TAUCH[k] - (t - auf) // JE_ZEILE - 1, k + 1, k, None, False, 0
+        if t < weiter:
+            return x_bad[k], 0, k + 1, None, t - oben, False, 0
+        if k < 2 and t < weiter + GEHEN:
+            return x_bad[k] + t - weiter, 0, k + 1, None, None, True, -1 if t - weiter >= 2 else 0
+    if t < T_GEHT:
+        return x_bad[2], 0, 3, None, None, False, 0
+    return x_bad[2] + round((t - T_GEHT) * 1.5), 0, 3, None, None, True, 0
 
 
-def dampf(bild, p, f, phase):
-    """Zwei Wölkchen steigen auf (Takt 15, geht in 255 auf)."""
-    for k in range(2):
-        u = (f + phase + k * 7) % 15
-        if u < 10:
-            y = 9 - u // 2
-            x = p + (k * 2 - 1) + ((u // 3) % 2) * (1 - 2 * k)
-            bild.setze(x, y, DAMPF if u < 6 else DAMPF_OBEN)
+def bad(bild, k, x):
+    """Ein Wachsbad: heller Spiegel (zwei Zeilen), darunter die gedämpfte Wand, unten gerundet."""
+    bild.rechteck(x - 5, SPIEGEL, 11, 1, WACHS[k])
+    bild.rechteck(x - 6, SPIEGEL + 1, 13, 1, WACHS[k])
+    bild.rechteck(x - 6, SPIEGEL + 2, 13, 2, TOPF[k])
+    bild.rechteck(x - 5, SPIEGEL + 4, 11, 1, TOPF[k])
+
+
+def kerze(bild, x, oben, stufe, bis, frisch=None, schief=0):
+    """Docht und Kerze, Docht in Zeile `oben`; gezeichnet wird nur bis Zeile `bis` (darunter steckt
+    sie im Bad). `frisch`: die Schicht aus diesem Bad glänzt noch nass. `schief`: sie pendelt."""
+    if oben <= bis:
+        bild.setze(x, oben, DOCHT)
+    for i, (farbe, halb) in enumerate(KERZE[stufe]):
+        y = oben + 1 + i
+        mitte = x + (schief if stufe or i >= 3 else 0)
+        if y <= bis:
+            bild.rechteck(mitte - halb, y, 2 * halb + 1, 1, DOCHT if farbe < 0 else WACHS[farbe])
+            if farbe == frisch and halb:
+                bild.setze(mitte - halb + 1, y, GLANZ[farbe])
+
+
+def arm(bild, x0, y0, x1, y1):
+    """Ärmel von der Schulter zur Hand, zwei Pixel dick."""
+    n = max(abs(x1 - x0), abs(y1 - y0), 1)
+    for i in range(n + 1):
+        x, y = round(x0 + (x1 - x0) * i / n), round(y0 + (y1 - y0) * i / n)
+        bild.setze(x, y, JACKE)
+        if i:
+            bild.setze(x, y + 1, JACKE)
 
 
 def bilder():
     liste = []
-    stufen = [kerzen(k[4]) for k in KINDER]
     for f in range(RUNDE):
-        bild = Bild(HIMMEL)
-        bild.rechteck(0, 0, B, 1, DACH_SCHNEE)                  # Dach mit Schnee
-        bild.rechteck(0, 1, B, 1, BALKEN)
-        for i, x in enumerate(range(4, B - 2, 8)):               # Lichterkette, ganz ruhig
-            bild.setze(x, 2, LICHTER[i % 4])
-        bild.rechteck(0, 2, 2, 11, BALKEN)                       # Pfosten
-        bild.rechteck(B - 2, 2, 2, 11, BALKEN)
-        for i, p in enumerate(TOEPFE.values()):
-            dampf(bild, p, f, i * 5)
-        zustaende = []
-        for i, (muetze, jacke, d, versatz, _) in enumerate(KINDER):
-            z = zustand(f, versatz, stufen[i])
-            zustaende.append((z, d))
-            kind(bild, f, muetze, jacke, d, z, i * 5)
-        for wo in TOEPFE:
-            topf(bild, wo)
-        for z, d in zustaende:                                   # Welle und Tropfen vor dem Topf
-            p = round(z["topf"])
-            if z["welle"]:
-                bild.setze(p - 2 * d + ((f // 2) % 2) * 2 - 1, 10, z["welle"])
-            if z["tropfen"] and z["kerze"]:
-                wo, k = z["tropfen"]
-                unten = z["hand"] + 2 + len(z["kerze"][1])             # unter der Kerze
-                if unten + k < 10:
-                    bild.setze(p - 2 * d, unten + k, WACHS[wo])
-                elif k == 2:                                     # fällt ins Bad: kurzer heller Punkt
-                    bild.setze(p - 2 * d, 10, HELLER[wo])
-        bild.rechteck(0, 13, B, 1, THEKE_KANTE)                  # Theke
-        bild.rechteck(0, 14, B, 2, THEKE)
+        t = (f + VERSATZ) % RUNDE
+        bild = Bild(SCHWARZ)
+        kx, tief, stufe, im_bad, tropft, geht, schief = stand(t)
+        x = kx + ABSTAND                                             # Spalte des Dochts
+        hupf = any(h <= t < h + 3 for h in HUEPFER)
+        schritt = geht and (t // 3) % 2 == 1
+        ky = 1 - hupf + schritt                                      # oberste Zeile des Kinds (Bommel)
+        hand = OBEN + tief - hupf
+
+        # ── Dachbalken mit Lichterkette ──
+        bild.rechteck(0, 0, B, 1, HOLZ)
+        for i, lx in enumerate(LICHTER):
+            bild.setze(lx, 0, LICHT[(t + i * 22) % 51 < 17])
+
+        # ── Kind ──
+        bild.figur(kx, ky, KOPF, KIND_FARBEN)
+        bild.figur(kx, ky + 8, RUMPF, KIND_FARBEN)
+        bild.figur(kx, ky + 12, BEINE[schritt], KIND_FARBEN)
+        freut = T_FREUT <= t < T_GEHT
+        if t not in BLINZELT:
+            for ax in ((2, 4) if freut else (3, 5)):
+                bild.setze(kx + ax, ky + (6 if tief >= 4 else 5), AUGE)
+        if t >= T_FREUT:                                             # lacht
+            bild.setze(kx + (3 if freut else 4), ky + 6, MUND)
+        if hupf:                                                     # reißt den freien Arm hoch
+            bild.linie(kx, ky + 8, kx - 2, ky + 6, JACKE)
+            bild.setze(kx - 2, ky + 5, MUETZE)
+
+        # ── Bäder ──
+        for k, tx in enumerate(TOPF_X):
+            bad(bild, k, tx)
+
+        # ── Kerze ──
+        frisch = None
+        if stufe and t < PLAN[stufe - 1][5] + 6:                     # glänzt, bis sie abgetropft ist
+            frisch = stufe - 1
+        kerze(bild, x, hand + 1, stufe, SPIEGEL if im_bad is not None else H, frisch, schief)
+        if im_bad is not None and hand + 8 > SPIEGEL:                # Welle um die Kerze
+            halb = KERZE[stufe][-2][1] + 1 + (t // 3) % 2
+            bild.rechteck(x - halb, SPIEGEL + 1, 2 * halb + 1, 1, GLANZ[im_bad])
+        if tropft is not None:                                       # zwei Tropfen fallen zurück ins Bad
+            u = tropft % 6
+            if u < 3:
+                bild.setze(x, hand + 9, WACHS[stufe - 1])
+            elif u < 5:
+                bild.rechteck(x - (u - 3), SPIEGEL, 2 * (u - 3) + 1, 1, GLANZ[stufe - 1])
+
+        # ── Arme ──
+        if t < T_LOS:                                                # hält den Docht oben
+            arm(bild, kx + 6, ky + 8, x - 2, hand)
+            bild.rechteck(x - 1, hand, 2, 1, MUETZE)
+        if t >= T_GRIFF:                                             # fasst die Kerze unten
+            bild.rechteck(kx + 7, hand + 8, 2, 1, JACKE)
+            bild.rechteck(x - 4, hand + 8, 2, 1, MUETZE)
+
+        # ── Flamme ──
+        if T_FUNKE <= t < T_BRENNT:
+            for dx, dy in ((0, 0), (-1, 0), (1, 0), (0, -1)):
+                bild.setze(x + dx, hand + dy, WEISS)
+        elif t >= T_BRENNT:
+            bild.setze(x, hand, FLAMME)
+            if t % 3:
+                bild.setze(x - (1 if geht else 0), hand - 1, FLAMME_SPITZE)
+
+        # ── Pfosten der Bude (davor) ──
+        bild.rechteck(0, 0, 2, H, HOLZ)
+        bild.rechteck(B - 2, 0, 2, H, HOLZ)
         liste.append(bild)
     return liste

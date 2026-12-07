@@ -1,248 +1,186 @@
-"""Auerhahnbalz im Morgenrot: Am rechten Rand steht eine Kiefer, ihr langer verschneiter Ast reicht
-weit ins Bild, dahinter dämmert der Morgen in deutlichen Stufen von Nachtblau über Violett zum
-Morgenrot. Auf dem Ast sitzt ein Auerhahn (schwarzgrau, grün schimmernde Brust, rote Rose über dem
-Auge). Er reckt den Hals, stellt den Schwanz zum großen Fächer mit weißen Flecken auf, die Rose
-schwillt, und er balzt: knappt mit dem Schnabel (kleine Atemwölkchen in der kalten Luft), macht den
-Hauptschlag, wetzt mit offenem Schnabel und zitterndem Fächer, trippelt auf dem Ast vor und zurück,
-macht einen Flattersprung (der Ast wippt, Schnee rieselt) und balzt weiter; zum Schluss legt er den
-Fächer wieder zusammen. Unten im Schnee pickt eine braun gesprenkelte Henne, schaut zu, kommt ein
-paar Schritte näher, hüpft bei seiner Landung vor Schreck, wendet sich dann ab und geht an ihren
-Platz zurück. Anfang und Ende zeigen dasselbe Bild – 255 Bilder.
+"""Auerhahn: Morgenrot über dem Wald, rechts ein verschneiter Stamm, von dem ein langer Ast mit Schnee
+ins Bild reicht. Darauf steht ein Auerhahn (schwarz, grüne Brust, rote Rose über dem Auge, heller
+Schnabel), links am Astende pickt eine braune Henne im Schnee. Der Hahn reckt den Hals und stellt
+den Schwanz Feder um Feder zum Rad auf. Er balzt: knappt mit dem Schnabel (Atemwölkchen), immer
+schneller bis zum Hauptschlag, und wetzt mit zitterndem Rad. Die Henne hebt den Kopf, dreht sich um,
+schaut mit gerecktem Hals zu und hüpft näher; nach seinem Flattersprung (Schnee stiebt vom Ast)
+kommt sie noch einen Hüpfer heran, er trippelt ihr entgegen. Nach der zweiten Strophe wendet sie
+sich ab und hüpft an ihren Platz zurück, der Hahn schaut ihr nach und legt das Rad zusammen – 255
+Bilder, das letzte gleicht dem ersten.
 
-Sparsam gezeichnet (28.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Himmel in waagerechten Streifen (gleiche Spalten), Ast
-und Boden waagerecht, keine Sterne, kein Schneefall – nur ein paar Krümel nach dem Sprung; der
-Hahn blockig mit möglichst gleichen Nachbarspalten, der Fächer aus Spaltenpaaren. Das dunkle
-Gefieder steht vor dem helleren Morgenhimmel, die sehr dunkel gehaltene braune Henne vor dem
-Morgenrot (Braun leuchtet auf den LEDs sonst orange).
+Sparsam gezeichnet (07.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln
+und spaltenweise komprimiert. Darum besteht der Himmel aus waagerechten Streifen (jede Spalte
+gleich), Ast und Stamm sind gerade, es gibt weder Sterne noch Schneefall; jedes Schneepolster auf
+dem Ast kostet in jedem Bild Bytes, darum nur eines in der Astgabel. Die Bytes gehen an den Hahn:
+Das Rad ist gestreift (blaugraue Federn, dazwischen schwarz), erst so liest man es als Fächer; eine
+glatte schwarze Scheibe sah wie ein Buckel aus. Der Hahn steht als schwarze Gestalt vor dem hellen
+Himmel (auf den LEDs dunkel), Farbe tragen Rad, Hals, Brust, Rose und Schnabel. Die Henne ist sehr
+dunkel braun mit rostroter Brust (helleres Braun leuchtet auf den LEDs orange).
 """
 import math
 
-from basis import B, BRAUN, HELLBRAUN, Bild, dimmen
+from basis import B, BRAUN, H, HELLBRAUN, ROT, SCHWARZ, WEISS, Bild
 
 NAME = "auerhahn"
 TITEL = "Auerhahnbalz im Morgenrot"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# Morgenhimmel: je Zeile eine Farbe, in deutlichen Stufen; unten Morgenrot
-HIMMEL = ([(22, 30, 92)] * 3 + [(48, 46, 120)] * 3 + [(84, 62, 136)] * 3
-          + [(130, 72, 112)] * 3 + [(170, 88, 96)] * 2)
-KANTE = (215, 225, 250)                        # Schneedecke oben
-BODEN = (120, 132, 180)                        # darunter gedämpft
-AST_SCHNEE = (170, 182, 228)
-HOLZ = HELLBRAUN                               # Kiefernrinde, sehr dunkel (auf den LEDs Holzbraun)
-KRUEMEL = (235, 240, 255)
-HAUCH = (150, 160, 200)                        # Atemwölkchen
+# Himmel von oben nach unten, je Zeile eine Farbe (deutliche Stufen); unten der Wald am Horizont
+HIMMEL = ([(24, 12, 60)] * 3 + [(60, 14, 70)] * 3 + [(96, 18, 60)] * 3 + [(130, 30, 36)] * 5
+          + [(180, 100, 16)] + [(0, 40, 18)])
+AST_Y = 11                                     # Schneezeile auf dem Ast, darunter zwei Zeilen Holz
+AST_VON, STAMM_X = 4, 58
+SCHNEE = (170, 178, 225)
+SCHNEE_STAMM = (84, 90, 130)                   # am Stamm im Schatten
+HAUCH = [(150, 150, 190), (90, 80, 130)]       # Atemwölkchen: frisch, verweht
 
-# Auerhahn: k schwarzgrau, g grüne Brust, G Schimmer, r Rose, b Schnabel, w Flügel, s weißer
-# Schulterfleck, f Füße; F Schwanzfedern (noch dunkler), W weiße Flecken im Fächer
-HAHN = {"k": (46, 46, 56), "g": (0, 120, 70), "G": (0, 190, 120), "r": (255, 0, 0), "b": (215, 210, 170),
-        "w": (72, 66, 70), "s": (200, 205, 215), "f": (110, 110, 122), "F": (22, 22, 30),
-        "W": (225, 230, 240)}
-# Henne: h Braun, d dunkle Bänderung, s helle Sprenkel, k Schnabel, f Füße
-HENNE = {"h": HELLBRAUN, "d": BRAUN, "s": (125, 116, 104), "k": (160, 150, 120), "f": (95, 90, 90)}
+# Hahn (Blick nach links): K schwarz, D Federn im Rad, N Hals graublau, G Brust grün, R Rose,
+# S Schnabel, B Flügel braun, F Flügelunterseite hell, W Schulterfleck, L Läufe
+HAHN_FARBEN = {"K": SCHWARZ, "D": (40, 92, 124), "N": (60, 80, 130), "G": (0, 150, 80), "g": (0, 230, 120),
+               "R": ROT, "S": (255, 225, 140), "B": HELLBRAUN, "F": (130, 130, 150), "W": WEISS, "L": (120, 120, 135)}
+HALS_RUHE = [".....", ".....", "..RN.", "SSNN.", "..NNN"]
+HALS_HOCH = ["S....", ".SRN.", ".KNN.", "..NNN", "..NNN"]
+HALS_RUF = [".S...", "SSRN.", ".KNN.", "..NNN", "..NNN"]
+RUMPF = ["..GGKKKKK....", ".GGGKWBBBKK..", ".GGGKBBBBKKKK", ".GGGKKKKKKKK.", "..KKKKKKKKK.."]
+RUMPF_BALZ = ["..GGKKKKK....", ".GGGKKKKKKK..", ".GGGKWBBBKKKK", ".GGGKBBBBKKK.", "..KKKKKKKKK.."]          # Flügel hängen
+# Flattersprung: Flügel oben (helle Unterseite an der Schulter) und Flügel unten (Spitze unter dem Bauch)
+RUMPF_AUF = [".......FF....", "......FF.....", ".....FF......", "..GGWFKKK....", ".GGGKKKKKKK..", ".GGGKKKKKKKKK",
+             ".GGGKKKKKKKK.", "..KKKKKKKKK..", "....L...L...."]
+RUMPF_AB = ["..GGKKKKK....", ".GGGKWKKKKK..", ".GGGKBBKKKKKK", ".GGGKKBBKKKK.", "..KKKKKBBKK..", "....L...BB..."]
+BEINE = ["....L...L", "...L.....L", "........."]
+# Rad: Ausschnitt einer Scheibe um den Bürzel, blaugraue Federn strahlen von dort aus; RAD_B ist um
+# eine Winzigkeit verdreht (beim Wetzen wechseln beide, das Rad zittert)
+RAD_A = [".KKKDD.....", "DDKKDDKK...", "DDKKDKKKD..", "KDKKDKKDDD.", ".DDKDKDDKK.", "..DKKDDKKKK", "...KKKKKDDD",
+         "...KKKDDDDD"]
+RAD_B = [".DKKDD.....", "DDKKDDKK...", "DDKKDDKKD..", "KDDKDKKDDD.", ".KDKDKDDDK.", "..DKKDDKKKK", "...KKKKKKDD",
+         "...KKKDDDDD"]
+RAD_XY, BUERZEL = (8, 1), (3, 7)               # linke obere Ecke des Rads in der Figur, Drehpunkt im Rad
+HAHN_X = 30
 
-AST_Y = 11                                     # Schnee auf dem Ast, Holz in Zeile 12
-AST_VON, STAMM_X = 24, 60                      # Astspitze, Stamm am rechten Rand
-BODEN_Y = 14                                   # Schneedecke ab Zeile 14
-HAHN_X = 32                                    # linke Spalte des Hahns (Schnabel)
-HAHN_Y = AST_Y - 10                            # oberste Zeile des Hahns
-HENNE_X = 6                                    # Stammplatz der Henne
+# Henne (Blick nach rechts): h braun, d dunkler Rücken, r rostrote Brust, w helle Kehle, a Auge, S Schnabel
+HENNE_FARBEN = {"h": (64, 26, 0), "d": BRAUN, "r": (180, 62, 0), "w": (150, 120, 90), "a": SCHWARZ,
+                "S": (200, 180, 110), "l": (120, 120, 135)}
+HENNE_STEHT = ["........", ".....hh.", "d....haS", "dddddhw.", ".hhhhrr.", ".hhhhhr.", "..hhhh..", "..l.l..."]
+HENNE_GUCKT = [".....hh.", ".....haS", "d....hw.", "dddddh..", ".hhhhrr.", ".hhhhhr.", "..hhhh..", "..l.l..."]
+HENNE_PICKT = ["........", "d.......", "dd......", ".dddd...", ".hhhhhh.", ".hhhhhhh", "..hhhrha", "..l.l..S"]
+HENNE_HUPFT = HENNE_STEHT[:7] + ["........"]
+HENNE_X = (10, 14, 18)                         # Platz am Astende, nach dem ersten und dem zweiten Hüpfer
 
-# Hahn (Blick nach links), 10 Zeilen, Füße in Zeile AST_Y - 1. Blockig gezeichnet: Nachbarspalten
-# möglichst gleich (spart Speicher), der Fächer aus Spaltenpaaren
-RUHE = [".............",
-        ".............",
-        ".rk..........",
-        "bkk..........",
-        ".gkkkkkkk....",
-        ".ggkkkkkkkk..",
-        "..gswwwwkkk..",
-        "...kwwwwkk...",
-        "....kkkkk....",
-        ".....f..f...."]
-BALZ = [".rr..........",                        # Hals gereckt, Kopf hoch, Rose geschwollen
-        "bkk..........",
-        ".kk..........",
-        "kkg..........",
-        ".ggkkkkkk....",
-        ".ggkkkkkkkk..",
-        "..gswwwwwkk..",
-        "...wwwwwwk...",
-        "...wwwwww....",
-        "...w..f..f..."]
-OFFEN = {(0, 0): "b", (0, 1): ".", (0, 2): "b"}    # Schnabel offen: (Spalte, Zeile) → Zeichen
-# Schwanz: F Federn, W weiße Flecken; angelegt, halb aufgestellt, Fächer (zweimal: er zittert)
-SCHWANZ_ZU = ["", "", "", "", "",
-              "...........FF",
-              "...........FFF",
-              "..........FFF."]
-SCHWANZ_HALB = ["",
-                ".............FF",
-                "............FFFF",
-                "..........FFWWFF",
-                ".........FFFFFF.",
-                "..........WW...."]
-FAECHER_1 = ["......FF..FF....",
-             "....FFFFFFFFFF..",
-             "....FFWWFFFFWWFF",
-             "..FFFFFFFFFFFFFF",
-             "..FFWWFFWWFFFFFF",
-             "..........FFFF..",
-             "..........WW...."]
-FAECHER_2 = ["....FF..FF..FF..",
-             "....FFFFFFFFFFFF",
-             "....FFFFWWFFFFFF",
-             "..FFFFFFFFFFWWFF",
-             "..FFFFWWFFFFFFFF",
-             "..........FFFF..",
-             "..........WW...."]
-# Flattersprung: Kopf eingezogen, die Flügel schlagen (oben / unten hängend wie in BALZ)
-SPRUNG_FIGUR = ["", "", ".rr", "bkk"] + BALZ[4:]
-FLUEGEL_HOCH = [(3, 3, 5), (4, 2, 5), (5, 1, 4), (6, 0, 3), (7, -1, 2), (8, -1, 1)]   # Spalte, oben, unten
-
-# Henne (Blick nach rechts), Füße in Zeile BODEN_Y - 1
-STEHT = ["......hh.",
-         "......hhk",
-         "d....hh..",
-         "hh..hhhh.",
-         "hhhshhshh",
-         ".hhhhhhh.",
-         "..hhhhh..",
-         "...f..f.."]
-GEHT = STEHT[:-1] + ["..f...f.."]
-PICKT = [".........",
-         ".........",
-         "d........",
-         "hh.......",
-         "hhhshhhh.",
-         ".hshhhhhh",
-         "..hhhhhhh",
-         "...f..f.k"]
-
-# Ablauf (Bildnummern)
-AUF, BALZ_AB = 18, 40                          # Fächer stellt sich auf
-SPRUNG, LANDET = 148, 162                      # Flattersprung
-ZU, ZU_ENDE = 214, 234                         # Fächer legt sich zusammen
-ZYKLUS = 36                                    # ein Balzgesang: Knappen, Hauptschlag, Wetzen
+# Ablauf
+AUF_VON, AUF_BIS = 18, 48                      # Rad geht auf
+ZU_VON, ZU_BIS = 214, 240                      # Rad geht zu
+KNAPPEN = [50, 62, 72, 80, 86, 91, 95, 98, 146, 156, 164, 170, 175, 179, 182]
+HAUPTSCHLAG = [102, 186]                       # je vier Bilder, danach das Wetzen
+WETZEN = [(106, 122), (190, 204)]
+SPRUNG = 124                                   # Flattersprung: ducken, zwei Pixel hoch, landen
+SPRUNG_Y = [1, 1, -1, -2, -2, -2, -2, -1, 0, 1, 1, 0]
+SCHRITTE = [(146, -1), (164, -1), (222, 1), (232, 1)]                # trippelt zur Henne hin und zurück
+PICKEN = [6, 18, 30, 42, 232, 244]             # die Henne pickt je vier Bilder lang
+HORCHT, DREHT_HIN, DREHT_WEG = 52, 60, 204     # Henne hebt den Kopf, dreht sich zum Hahn, wendet sich ab
+SCHAUT_NACH = 206                              # der Hahn senkt den Kopf und schaut ihr nach
+HUEPFER = [(100, 0, 1), (138, 1, 2), (208, 2, 1), (219, 1, 0)]       # Beginn, von Platz, nach Platz (je acht Bilder)
 
 
-def himmel(bild):
+def weich(t):
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
+
+
+def kulisse(bild):
+    """Himmelsstreifen mit dem Wald am Horizont, Stamm und verschneiter Ast."""
     for y, farbe in enumerate(HIMMEL):
         bild.rechteck(0, y, B, 1, farbe)
+    bild.rechteck(AST_VON, AST_Y, STAMM_X - AST_VON, 1, SCHNEE)
+    bild.rechteck(AST_VON, AST_Y + 1, STAMM_X - AST_VON, 1, HELLBRAUN)
+    bild.rechteck(AST_VON + 2, AST_Y + 2, STAMM_X - AST_VON - 2, 1, BRAUN)      # zur Spitze hin dünner
+    bild.rechteck(STAMM_X, 0, B - STAMM_X, H, BRAUN)
+    bild.rechteck(STAMM_X, 0, 1, AST_Y, SCHNEE_STAMM)                # Schnee klebt an der Wetterseite …
+    bild.rechteck(STAMM_X - 4, AST_Y - 1, 4, 1, SCHNEE)              # … und liegt in der Astgabel
 
 
-def hahn(bild, x0, y0, figur, schwanz, schnabel_auf=False, schimmer=0, fluegel=None):
-    """Hahn mit oberer linker Ecke (x0, y0): erst der Schwanz, davor der Körper; fluegel = Liste
-    (Spalte, oben, unten) für den Flattersprung."""
-    bild.figur(x0, y0, schwanz, HAHN)
-    zeilen = [list(z) for z in figur]
-    if schnabel_auf:
-        for (sx, sy), z in OFFEN.items():
-            zeilen[sy][sx] = z
-    if schimmer:                                                     # Lichtschimmer auf der Brust
-        for sy in range(len(zeilen)):
-            for sx in range(len(zeilen[sy])):
-                if zeilen[sy][sx] == "g" and sy == 3 + schimmer % 4:
-                    zeilen[sy][sx] = "G"
-    bild.figur(x0, y0, ["".join(z) for z in zeilen], HAHN)
-    if fluegel:
-        for sx, oben, unten in fluegel:
-            bild.rechteck(x0 + sx, y0 + oben, 1, unten - oben + 1, HAHN["w"])
-        bild.setze(x0 + fluegel[0][0], y0 + fluegel[0][1], HAHN["s"])
+def rad(bild, x0, y0, offen, zittern):
+    """Schwanz: Vom Rad ist zu sehen, was vom Bürzel aus unter dem Winkel `grenze` liegt (0° = nach
+    hinten, 90° = nach oben). offen 0 = zusammengelegt (schmaler Keil nach hinten), 1 = ganzes Rad."""
+    grenze = 22 + 108 * offen
+    for dy, zeile in enumerate(RAD_B if zittern else RAD_A):
+        for dx, c in enumerate(zeile):
+            if c != "." and math.degrees(math.atan2(BUERZEL[1] - dy, dx - BUERZEL[0])) <= grenze + 0.5:
+                bild.setze(x0 + dx, y0 + dy, HAHN_FARBEN[c])
 
 
-def baum(bild, wippt=0):
-    """Kiefer am rechten Rand (Schnee an der Wetterseite), langer verschneiter Ast nach links."""
-    bild.rechteck(STAMM_X, 0, 1, BODEN_Y, AST_SCHNEE)
-    bild.rechteck(STAMM_X + 1, 0, B - STAMM_X - 1, BODEN_Y, HOLZ)
-    bild.rechteck(30, AST_Y, STAMM_X - 30, 1, AST_SCHNEE)            # Ast, die Spitze wippt
-    bild.rechteck(30, AST_Y + 1, STAMM_X - 30, 1, HOLZ)
-    bild.rechteck(AST_VON, AST_Y + wippt, 30 - AST_VON, 1, AST_SCHNEE)
-    bild.rechteck(AST_VON, AST_Y + 1 + wippt, 30 - AST_VON, 1, HOLZ)
+def hahn(bild, f):
+    """Hahn mit Rad, Atemwölkchen und dem Schnee, der bei der Landung vom Ast stiebt."""
+    offen = weich((f - AUF_VON) / (AUF_BIS - AUF_VON)) if f < ZU_VON else 1 - weich((f - ZU_VON) / (ZU_BIS - ZU_VON))
+    wetzt = any(a <= f < b for a, b in WETZEN)
+    schlag = any(a <= f < a + 4 for a in HAUPTSCHLAG)
+    knappt = any(a <= f < a + 2 for a in KNAPPEN)
+    ruft = knappt or schlag or (wetzt and f % 4 < 2)
+    springt = SPRUNG <= f < SPRUNG + len(SPRUNG_Y)
+    dy = SPRUNG_Y[f - SPRUNG] if springt else 0
+    x0 = HAHN_X + sum(d for a, d in SCHRITTE if f >= a)
+    schritt = any(a <= f < a + 3 for a, _ in SCHRITTE)
+
+    if f < AUF_VON + 6 or springt or f >= SCHAUT_NACH:
+        hals = HALS_RUHE
+    else:
+        hals = HALS_RUF if ruft else HALS_HOCH
+    rad(bild, x0 + RAD_XY[0], RAD_XY[1] + dy, offen, wetzt and f % 4 >= 2)
+    if dy < 0 and (f - SPRUNG) % 2:                                  # in der Luft: Flügel oben …
+        bild.figur(x0, dy + 2, RUMPF_AUF, HAHN_FARBEN)
+    elif dy < 0:                                                     # … und unten im Wechsel
+        bild.figur(x0, dy + 5, RUMPF_AB, HAHN_FARBEN)
+    else:
+        beine = BEINE[2] if dy > 0 else BEINE[1 if schritt else 0]
+        bild.figur(x0, dy + 5, (RUMPF_BALZ if offen > 0.5 else RUMPF) + [beine], HAHN_FARBEN)
+    bild.figur(x0, dy, hals, HAHN_FARBEN)
+    if wetzt and f % 4 >= 2:                                         # die Brust schimmert
+        bild.setze(x0 + 2, 7 + dy, HAHN_FARBEN["g"])
+
+    # Atemwölkchen vor dem Schnabel
+    for a in KNAPPEN:
+        if 0 <= f - a < 4:
+            bild.setze(x0 - 1 - (f - a) // 2, 0, HAUCH[(f - a) // 2])
+    for a in HAUPTSCHLAG:
+        t = f - a
+        if 0 <= t < 8:
+            bild.setze(x0 - 1 - t // 2, 0, HAUCH[t // 4])
+            bild.setze(x0 - 2 - t // 2, 1, HAUCH[t // 4])
+    # Landung: Schnee stiebt und zwei Brocken fallen vom Ast
+    t = f - (SPRUNG + 8)
+    if 0 <= t < 5:
+        bild.setze(x0 + 1 - t, AST_Y - 1 - (0 < t < 4), SCHNEE)
+        bild.setze(x0 + 11 + t, AST_Y - 1 - (0 < t < 4), SCHNEE)
+    if 0 <= t < 10:
+        bild.setze(x0 + 2, AST_Y + 1 + t // 2, WEISS)
+        bild.setze(x0 + 13, AST_Y + (t + 1) // 2, WEISS)
 
 
 def henne(bild, f):
-    """Henne: pickt, schaut zu, kommt näher, wendet sich ab und geht zurück."""
-    links, hoch = False, 0
-    if f < 40:                                                       # pickt im Schnee
-        x, figur = HENNE_X, PICKT if 4 <= f < 36 and f % 10 >= 6 else STEHT
-    elif f < 132:                                                    # schaut zu
-        x, figur = HENNE_X, STEHT
-    elif f < 148:                                                    # kommt vier Schritte näher
-        t = f - 132
-        x, figur = HENNE_X + t // 4, GEHT if t % 4 < 2 else STEHT
-    elif f < 200:                                                    # staunt über den Sprung
-        x, figur = HENNE_X + 4, STEHT
-        if LANDET <= f < LANDET + 3:                                 # hüpft vor Schreck
-            hoch = 1
-    elif f < 244:                                                    # wendet sich ab und geht zurück
-        t = f - 200
-        links = True
-        x = HENNE_X + 4 - max(0, min(4, (t - 8) // 6))
-        figur = GEHT if 8 <= t < 32 and (t // 3) % 2 else STEHT
+    """Henne: pickt, horcht auf, schaut zu, hüpft in zwei Sätzen heran und später wieder zurück."""
+    links = f < DREHT_HIN or f >= DREHT_WEG                          # schaut vom Hahn weg
+    versatz = -2 if links else 0                                     # gespiegelt bleibt der Rumpf an seinem Platz
+    for start, von, nach in HUEPFER:                                 # hüpft in flachem Bogen
+        if start <= f < start + 8:
+            t = (f - start + 1) / 9
+            x = round(HENNE_X[von] + (HENNE_X[nach] - HENNE_X[von]) * t)
+            bild.figur(x + versatz, 3 - round(2 * math.sin(math.pi * t)), HENNE_HUPFT, HENNE_FARBEN, spiegeln=links)
+            return
+    platz = sum(nach - von for start, von, nach in HUEPFER if f >= start)
+    if any(a <= f < a + 4 for a in PICKEN):
+        figur = HENNE_PICKT
+    elif HORCHT <= f < DREHT_WEG and not SPRUNG <= f < SPRUNG + 12 and not any(a + 2 <= f < a + 5 for a in KNAPPEN):
+        figur = HENNE_GUCKT                                          # reckt den Hals, nickt nach jedem Knappen
     else:
-        x, figur = HENNE_X, STEHT
-    bild.figur(x, BODEN_Y - len(figur) - hoch, figur, HENNE, spiegeln=links)
+        figur = HENNE_STEHT
+    bild.figur(HENNE_X[platz] + versatz, 3, figur, HENNE_FARBEN, spiegeln=links)
 
 
 def bilder():
     liste = []
     for f in range(255):
         bild = Bild()
-        himmel(bild)
-        wippt = 1 if 0 <= f - LANDET < 4 or 7 <= f - LANDET < 9 else 0
-        baum(bild, wippt)
-        bild.rechteck(0, BODEN_Y, B, 1, KANTE)
-        bild.rechteck(0, BODEN_Y + 1, B, 1, BODEN)
-
-        # Hahn
-        if f < AUF or f >= ZU_ENDE:                                  # sitzt ruhig
-            hahn(bild, HAHN_X, HAHN_Y, RUHE, SCHWANZ_ZU)
-        elif f < BALZ_AB or f >= ZU:                                 # Fächer auf- bzw. zuklappen
-            t = f - AUF if f < BALZ_AB else ZU_ENDE - 1 - f
-            stufe = min(3, t * 4 // (BALZ_AB - AUF))
-            figur = BALZ if stufe >= 2 else RUHE
-            schwanz = [SCHWANZ_ZU, SCHWANZ_HALB, SCHWANZ_HALB, FAECHER_1][stufe]
-            hahn(bild, HAHN_X, HAHN_Y, figur, schwanz)
-        elif SPRUNG <= f < LANDET:                                   # Flattersprung
-            t = (f - SPRUNG) / (LANDET - SPRUNG)
-            hoch = round(3 * math.sin(math.pi * t))
-            fl = FLUEGEL_HOCH if (f // 2) % 2 == 0 and hoch else None
-            hahn(bild, HAHN_X, HAHN_Y - hoch, SPRUNG_FIGUR, FAECHER_1, fluegel=fl)
-        else:                                                        # Balz
-            u = (f - BALZ_AB) % ZYKLUS if f < SPRUNG else (f - LANDET) % ZYKLUS
-            x = HAHN_X
-            if f < SPRUNG and 76 <= f - BALZ_AB < 108:               # trippelt zwei Schritte vor und zurück
-                s = f - BALZ_AB - 76
-                x = HAHN_X - min(2, s // 4, (31 - s) // 4)
-            auf, schwanz, dy = False, FAECHER_1, 0
-            if u < 16:                                               # Knappen
-                auf = u % 4 == 0 and u > 0
-            elif u < 20:                                             # Hauptschlag: Kopf zuckt
-                auf, dy = True, -1 if u < 18 else 0
-            else:                                                    # Wetzen: Schnabel offen, Fächer zittert
-                auf, schwanz = True, FAECHER_2 if f % 4 < 2 else FAECHER_1
-            hahn(bild, x, HAHN_Y + dy, BALZ, schwanz, auf, schimmer=f // 6)
-            if dy:                                                   # Füße bleiben auf dem Ast
-                for sx in (3, 6, 9):
-                    bild.setze(x + sx, AST_Y - 1, HAHN["w" if sx == 3 else "f"])
-            # Atemwölkchen nach jedem Knapp und beim Wetzen
-            for k in range(1, 4):
-                a = u - 4 * k
-                if 0 <= a < 6:
-                    bild.setze(x - 1 - a // 2, HAHN_Y - a // 2, dimmen(HAUCH, 1 - a / 8))
-            if 20 <= u < 34:
-                a = (u - 20) % 7
-                bild.setze(x - 1 - a // 2, HAHN_Y - a // 3, dimmen(HAUCH, 1 - a / 9))
-
-        # Schnee rieselt nach der Landung vom Ast
-        for sx, spaet in ((HAHN_X + 4, 0), (HAHN_X + 9, 2), (AST_VON + 3, 4)):
-            t = f - LANDET - spaet
-            y = AST_Y + 2 + t // 2
-            if t >= 0 and y < BODEN_Y:
-                bild.setze(sx, y, KRUEMEL)
-
+        kulisse(bild)
+        hahn(bild, f)
         henne(bild, f)
         liste.append(bild)
     return liste

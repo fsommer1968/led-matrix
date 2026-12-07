@@ -94,9 +94,9 @@ Ein Kind packt ein großes Geschenk aus, das Papier fliegt. Im leeren Karton mac
 Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und stibitzt ein Plätzchen vom Blech. Da geht die Tür auf – der Hund erstarrt und tut ganz unschuldig.  
 *At night in the Christmas kitchen the dog sneaks out of its basket and pinches a cookie from the tray. Then the door opens – the dog freezes and looks completely innocent.*
 
-**[`kerzenziehen`](kerzenziehen_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/kerzenziehen_64x16_vorschau.gif)  
-Zwei Kinder ziehen am Weihnachtsmarktstand Kerzen: Docht eintauchen, abtropfen lassen, nächster Topf. Schicht für Schicht wachsen bunte Kerzen.  
-*Two children make candles at a Christmas market stall: dip the wick, let it drip, on to the next pot. Layer by layer colourful candles grow.*
+**[`kerzenziehen`](kerzenziehen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/kerzenziehen_64x16_vorschau.gif)  
+In einer Bude mit Lichterkette stehen drei große Wachsbäder, rot, gelb und blau. Ein Kind mit grüner Bommelmütze taucht einen dünnen Docht erst ins rote, dann weniger tief ins gelbe und ins blaue Bad; die Kerze wird Schicht für Schicht dicker und bekommt drei bunte Bänder. Zum Schluss brennt sie, das Kind hüpft vor Freude und läuft mit ihr davon.  
+*In a stall with a string of lights stand three large wax baths, red, yellow and blue. A child in a green bobble hat dips a thin wick first into the red bath, then less deeply into the yellow and the blue; layer by layer the candle grows thicker and gets three coloured bands. Finally it is lit, the child hops for joy and runs off with it.*
 
 **[`kinderkarussell`](kinderkarussell_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/kinderkarussell_64x16_vorschau.gif)  
 Ein kleines Karussell auf dem Weihnachtsmarkt mit Feuerwehrauto, Pferd und Schwan, auf jedem sitzt ein Kind. Es läuft an, dreht sich, und die Kinder winken.  
@@ -194,9 +194,9 @@ Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu ei
 Mama schiebt Plätzchen in den Ofen, das Kind steckt heimlich den Finger in den Teig. Mama dreht sich um, und das Kind pfeift ganz unschuldig.  
 *Mum slides cookies into the oven while the child secretly dips a finger into the dough. Mum turns round and the child whistles innocently.*
 
-**[`vanillekipferl`](vanillekipferl_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/vanillekipferl_64x16_vorschau.gif)  
-Die Oma kippt frisch gebackene Vanillekipferl in die Schüssel mit Zucker. Das Kind wälzt sie darin, eine Zuckerwolke steigt auf, und am Ende ist seine Nase weiß.  
-*Grandma tips freshly baked vanilla crescents into a bowl of sugar. The child rolls them around, a cloud of sugar rises, and in the end its nose is white.*
+**[`vanillekipferl`](vanillekipferl_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/vanillekipferl_64x16_vorschau.gif)  
+Ein Kind mit roter Mütze nimmt ein goldgelbes Kipferl vom Blech und wälzt es im Vanillezucker auf dem blauen Teller, bis der Halbmond weiß ist. Beim letzten Zug pufft eine Zuckerwolke hoch, und als sie sich verzieht, ist die Nase weiß. Das Kind legt das Kipferl zu den anderen, schielt auf seine Nase, wischt sie ab und greift nach dem nächsten.  
+*A child in a red hat takes a golden crescent biscuit from the tray and rolls it in vanilla sugar on the blue plate until the crescent is white. On the last turn a cloud of sugar puffs up, and when it clears the child's nose is white. The child puts the biscuit with the others, squints at its nose, wipes it clean and reaches for the next one.*
 
 **[`vorlesen`](vorlesen_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/vorlesen_64x16_vorschau.gif)  
 Die Oma liest zwei Kindern im Schlafanzug aus einem großen Buch vor. Beim Umblättern erscheinen über dem Buch ein Stern, ein Schlitten und der Mond, und die Kinder gähnen und dösen ein.  
@@ -214,9 +214,9 @@ Am Morgen des großen Tages zieht sich der Weihnachtsmann an: Stiefel, Jacke, M�
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
 *In the Christmas kitchen an elf climbs onto the mixing bowl, slips and tumbles head first into the dough. Shortly after, a gingerbread man in an elf hat appears.*
 
-**[`wichtelpost`](wichtelpost_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/wichtelpost_64x16_vorschau.gif)  
-In der Poststube beim Weihnachtsmann sausen Kapseln durch die Rohrpost und ploppen auf. Zwei Wichtel fangen die Wunschzettel und sortieren sie in Fächer.  
-*In Santa's post room capsules whizz through the pneumatic tube and pop open. Two elves catch the wish lists and sort them into pigeonholes.*
+**[`wichtelpost`](wichtelpost_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/wichtelpost_64x16_vorschau.gif)  
+In der Poststube endet oben links eine dicke Rohrpost-Röhre. Ein Wunschzettel saust herein und fällt aus der Mündung, der Wichtel mit roter Zipfelmütze fängt ihn auf, trägt ihn zum Wandregal und steckt ihn hüpfend in das Fach mit der passenden Farbe. Drei Zettel kommen je Runde, und ab und zu leuchtet ein Fach auf, wenn die Post abgeholt wird.  
+*In the post room a thick pneumatic tube ends at the top left. A wish list whizzes in and drops out of the mouth, the elf in the red pointed hat catches it, carries it to the wall shelf and, with a hop, puts it into the pigeonhole of the matching colour. Three letters arrive per round, and now and then a pigeonhole lights up when the post is collected.*
 
 **[`windlichter`](windlichter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/windlichter_64x16_vorschau.gif)  
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
@@ -336,9 +336,9 @@ Briefe mit Flügeln fliegen durch die Polarnacht zum roten Briefkasten am Nordpo
 
 ## Winter
 
-**[`auerhahn`](auerhahn_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
-Im Morgenrot sitzt ein Auerhahn auf einem verschneiten Kiefernast. Er reckt den Hals, fächert den Schwanz zum Rad und balzt, während eine Henne zuschaut.  
-*At dawn a capercaillie sits on a snowy pine branch. It stretches its neck, fans its tail and performs its courtship display while a hen watches.*
+**[`auerhahn`](auerhahn_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
+Im Morgenrot steht ein Auerhahn auf einem verschneiten Ast, links pickt eine braune Henne im Schnee. Er reckt den Hals, stellt den Schwanz Feder um Feder zum blaugrauen Rad auf und balzt mit klappendem Schnabel, Atemwölkchen und einem Flattersprung; die Henne dreht sich um, schaut zu und hüpft näher. Dann wendet sie sich ab, der Hahn schaut ihr nach und legt das Rad zusammen.  
+*At dawn a capercaillie stands on a snow-covered branch while a brown hen pecks in the snow to the left. He stretches his neck, raises his tail feather by feather into a blue-grey fan and displays with a clicking beak, puffs of breath and a flutter jump; the hen turns round, watches and hops closer. Then she turns away, and he looks after her and folds his fan.*
 
 **[`baeckerei`](baeckerei_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/baeckerei_64x16_vorschau.gif)  
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
@@ -357,8 +357,8 @@ Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch 
 *Two children push off their red two-man bob, jump in and race down the ice channel at night. The bob leans into the steep curve, the chequered flag waves at the finish and everyone cheers.*
 
 **[`bollenhut`](bollenhut_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/bollenhut_64x16_vorschau.gif)  
-Eine Schwarzwälderin in Tracht mit großem Bollenhut stapft durch den Schnee zur Dorfkirche, bei jedem Schritt wippen die roten Bollen. Im Turm läutet die Glocke, und sie verschwindet durchs Portal.  
-*A Black Forest woman in traditional dress and a big Bollenhut trudges through the snow to the village church, the red pompoms bobbing with every step. The bell rings in the tower and she disappears through the door.*
+Es schneit leise. Eine Frau in Schwarzwälder Tracht mit dem Bollenhut stapft an zwei verschneiten Tannen vorbei durch den Schnee zur Kirche; bei jedem Schritt wippen die drei roten Bollen, hinter ihr bleiben die Tritte im Schnee. Vor der Kirche klopft sie den Schnee von den Schuhen, das Portal geht auf, sie tritt ins warme Licht, und die bunten Kirchenfenster leuchten auf.  
+*Snow is falling gently. A woman in Black Forest costume with the Bollenhut trudges past two snowy firs through the snow to the church; with every step the three red pompoms bob, and her footprints stay behind her in the snow. In front of the church she stamps the snow off her shoes, the portal opens, she steps into the warm light, and the stained-glass windows light up.*
 
 **[`bratapfel`](bratapfel_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/bratapfel_64x16_vorschau.gif)  
 Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert. Daneben wird Kakao eingeschenkt und bekommt Sahne, bunte Streusel und hüpfende Marshmallows.  
@@ -420,9 +420,9 @@ Ein großer Elch stapft durch tiefen Schnee, die Läufe versinken bis über die 
 Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen heran. Sie landet auf dem verschneiten Ast, dreht den Kopf, zwinkert und fliegt wieder davon.  
 *A snowy owl glides in on slow wingbeats in front of the full moon. It lands on a snowy branch, turns its head, winks and flies off again.*
 
-**[`feldbergturm`](feldbergturm_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/feldbergturm_64x16_vorschau.gif)  
-Zwei Wanderer kämpfen sich im Schneetreiben zum Gipfelturm auf dem Feldberg hinauf. Dann klart es auf, die Sonne kommt durch und die Aussicht öffnet sich.  
-*Two hikers battle through driving snow up to the summit tower on the Feldberg. Then the sky clears, the sun comes out and the view opens up.*
+**[`feldbergturm`](feldbergturm_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/feldbergturm_64x16_vorschau.gif)  
+Zwei Wanderer stemmen sich im dunklen Schneetreiben vornübergebeugt den Hang zum Gipfelturm hinauf, der Wind treibt Schneefahnen heran, vom Turm sieht man nur Schattenriss und Lichter. Dann zieht die Wolkenkante ab: blauer Himmel, Sonne, der Turm steht hell da und in der Ferne erscheinen die Berge. Die beiden richten sich auf, reißen am Turm die Arme hoch und gehen hinein, während schon die nächste Schneewand heranzieht.  
+*Two hikers lean into the dark driving snow on their way up the slope to the summit tower; the wind drives streaks of snow, and only the tower's outline and lights can be seen. Then the edge of the cloud moves off: blue sky, sun, the tower stands bright and distant mountains appear. The two straighten up, throw up their arms at the tower and go inside while the next wall of snow is already approaching.*
 
 **[`fischotter`](fischotter_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
 Nachts am Fluss rutschen zwei Fischotter bäuchlings die verschneite Böschung hinab ins Wasser. Sie klettern wieder hinauf und rutschen immer wieder.  
@@ -472,9 +472,9 @@ Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Ate
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
 *On a snowy Black Forest slope a lumberjack in a checked jacket fells a fir. The trunk slides down to the river, where a raftsman ties it to his raft and poles away downstream.*
 
-**[`holzschnitzer`](holzschnitzer_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/holzschnitzer_64x16_vorschau.gif)  
-An der Werkbank schnitzt ein Schwarzwälder Holzschnitzer Span um Span einen Kuckuck. Er pustet den Staub ab, da wird der Holzvogel lebendig und fliegt davon.  
-*At his workbench a Black Forest woodcarver carves a cuckoo shaving by shaving. He blows off the dust, the wooden bird comes to life and flies away.*
+**[`holzschnitzer`](holzschnitzer_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/holzschnitzer_64x16_vorschau.gif)  
+Ein alter Schnitzer mit grünem Hut, weißem Bart und roter Jacke sitzt an der Werkbank und schnitzt aus einem dunklen Holzklotz Schnitt für Schnitt einen Vogel; helle Späne fliegen und sammeln sich zu einem Haufen. Es funkelt, der Holzvogel wird blau und lebendig, hüpft, zwitschert und fliegt in die Kuckucksuhr an der Wand. Aus dem Türchen ruft er dreimal, der Schnitzer zieht den Hut und holt den nächsten Klotz.  
+*An old woodcarver with a green hat, white beard and red jacket sits at his workbench and carves a bird out of a dark block of wood, cut by cut; pale shavings fly and gather into a pile. Sparkles appear, the wooden bird turns blue and comes alive, hops, chirps and flies into the cuckoo clock on the wall. It calls three times from the little door, the carver lifts his hat and fetches the next block.*
 
 **[`hornschlitten`](hornschlitten_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/hornschlitten_64x16_vorschau.gif)  
 Beim Hornschlittenrennen rasen vier Männer auf dem großen Holzschlitten ins Tal, die Zuschauer jubeln. In der Kurve schwenkt der Schlitten quer, und alle purzeln in den Schnee.  
@@ -732,9 +732,9 @@ Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit 
 Eine Dampflok mit roten Wagen fährt über ein steinernes Viadukt durchs verschneite Tal. Sie kommt aus dem einen Tunnel und verschwindet mit langer Dampffahne im anderen.  
 *A steam engine with red carriages crosses a stone viaduct over the snowy valley. It emerges from one tunnel and disappears into another, trailing a long plume of steam.*
 
-**[`schwarzwaldhof`](schwarzwaldhof_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schwarzwaldhof_64x16_vorschau.gif)  
-Ein Schwarzwaldhof mit mächtigem verschneitem Walmdach, aus dem Kamin steigt Rauch. Der Hofhund schiebt mit der Nase Schnee zusammen und wirft ihn hoch, drinnen gehen die Fenster an.  
-*A Black Forest farmhouse with a huge snowy hipped roof and smoke rising from the chimney. The farm dog pushes snow together with its nose and tosses it up while the windows light up inside.*
+**[`schwarzwaldhof`](schwarzwaldhof_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/schwarzwaldhof_64x16_vorschau.gif)  
+Links steht der Hof unter einem großen, verschneiten Walmdach, aus dem Kamin zieht Rauch, am Nachthimmel stehen Mond und Sterne. Der rotbraun-weiße Hofhund wacht auf, als das erste Fenster hell wird, schaufelt mit der Nase eine Furche durch den Schnee und wirft ihn hoch, während nach und nach alle Fenster angehen. Dann schüttelt er sich, trabt zurück und legt sich hin, die Lichter gehen aus und der Wind weht die Furche zu.  
+*On the left stands the farmhouse under a large snow-covered hipped roof, smoke drifts from the chimney, and a moon and stars hang in the night sky. The red-brown and white farm dog wakes when the first window lights up, shovels a furrow through the snow with his nose and tosses it up while the windows light up one by one. Then he shakes himself, trots back and lies down, the lights go out and the wind fills the furrow.*
 
 **[`schwibbogen`](schwibbogen_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/schwibbogen_64x16_vorschau.gif)  
 Ein Schwibbogen aus dem Erzgebirge steht im dunklen Fenster. Die sieben Kerzen gehen nacheinander an, der Scherenschnitt mit Bergleuten leuchtet warm, dann gehen sie wieder aus.  

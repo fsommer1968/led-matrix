@@ -97,16 +97,18 @@ Einspielen eingereiht wird.
 Gebaut mit **Opus 5.5 (high)** statt Fable, weil das Fable-Budget knapp war. Jede so gebaute Animation
 trägt im Modul `MODELL = "Opus 5.5 hoch"`; die Spalte „Modell“ füllt das Einspielen aus dieser Konstante.
 Später ggf. mit Fable neu bauen: `grep -l '^MODELL = "Opus' animationen/*.py` listet sie.
+Seit 07.12.2026 werden die schwächsten davon mit Fable (xhigh) neu gebaut, die bessere Fassung bleibt.
+Neu gebaute tragen `MODELL = "Fable xhigh"` und den Stand „gebaut“, bis sie eingespielt sind.
 Aus der zweiten Welle hat Opus nur fertige Fable-Fassungen übernommen: sauna und raketenbatterie
 unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Raketen) überarbeitet.
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 75 | bollenhut | HEIMAT | Schwarzwald | Frau mit Bollenhut geht durch den Schnee zur Kirche, die roten Bollen wippen | Opus 5.5 hoch | eingespielt |
-| 76 | holzschnitzer | HEIMAT | Schwarzwald | Holzschnitzer schnitzt einen Kuckucksuhr-Vogel, Späne fliegen, der Vogel wird lebendig | Opus 5.5 hoch | eingespielt |
-| 77 | auerhahn | WINTER_NEU | Tiere im Winterwald | Auerhahn balzt auf verschneitem Ast, fächert den Schwanz, eine Henne schaut zu | Opus 5.5 hoch | eingespielt |
-| 78 | schwarzwaldhof | HEIMAT | Schwarzwald | Hof mit großem Walmdach, Rauch, der Hofhund schaufelt mit der Nase, Lichter gehen an | Opus 5.5 hoch | eingespielt |
-| 79 | feldbergturm | HEIMAT | Schwarzwald | Wanderer kämpfen sich im Schneetreiben zum Gipfelturm, die Sicht klart auf, Sonne | Opus 5.5 hoch | eingespielt |
+| 75 | bollenhut | HEIMAT | Schwarzwald | Frau mit Bollenhut geht durch den Schnee zur Kirche, die roten Bollen wippen | Fable xhigh | gebaut |
+| 76 | holzschnitzer | HEIMAT | Schwarzwald | Holzschnitzer schnitzt einen Kuckucksuhr-Vogel, Späne fliegen, der Vogel wird lebendig | Fable xhigh | gebaut |
+| 77 | auerhahn | WINTER_NEU | Tiere im Winterwald | Auerhahn balzt auf verschneitem Ast, fächert den Schwanz, eine Henne schaut zu | Fable xhigh | gebaut |
+| 78 | schwarzwaldhof | HEIMAT | Schwarzwald | Hof mit großem Walmdach, Rauch, der Hofhund schaufelt mit der Nase, Lichter gehen an | Fable xhigh | gebaut |
+| 79 | feldbergturm | HEIMAT | Schwarzwald | Wanderer kämpfen sich im Schneetreiben zum Gipfelturm, die Sicht klart auf, Sonne | Fable xhigh | gebaut |
 | 80 | dachlawine | WINTER_NEU | Im verschneiten Dorf | Schnee rutscht vom Dach auf einen Passanten, der als Schneemann wieder auftaucht | Opus 5.5 hoch | eingespielt |
 | 81 | glatteis | WINTER_NEU | Im verschneiten Dorf | Passant schlittert komisch über Glatteis, der Streumann kommt zu spät | Opus 5.5 hoch | eingespielt |
 | 82 | lichterkette_entwirren | FEST_NEU | Weihnachtsstube | Papa entwirrt die Lichterkette, verheddert sich selbst, am Ende leuchtet alles | Opus 5.5 hoch | eingespielt |
@@ -115,17 +117,17 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 85 | stiefel_putzen | FEST_NEU | Weihnachtsstube | Kind putzt am Abend vor dem 6.12. die Stiefel, morgens sind sie voller Süßigkeiten | Opus 5.5 hoch | eingespielt |
 | 86 | plattenspieler | FEST_NEU | Weihnachtsstube | Schallplatte dreht sich, Noten steigen auf, die Katze tanzt mit | Opus 5.5 hoch | eingespielt |
 | 87 | kaminholz | WINTER_NEU | Weihnachtsstube | Opa trägt Scheite herein, das Feuer lodert auf, die Katze streckt sich | Opus 5.5 hoch | eingespielt |
-| 88 | kerzenziehen | FEST_NEU | Weihnachtsmarkt | Kinder tauchen am Stand Kerzen in bunte Wachsbäder, Schicht für Schicht | Opus 5.5 hoch | eingespielt |
+| 88 | kerzenziehen | FEST_NEU | Weihnachtsmarkt | Kinder tauchen am Stand Kerzen in bunte Wachsbäder, Schicht für Schicht | Fable xhigh | gebaut |
 | 89 | gebrannte_mandeln | FEST_NEU | Weihnachtsmarkt | Kupferpfanne, der Händler rührt, Duftwolke, die Tüte wird gefüllt | Opus 5.5 hoch | eingespielt |
 | 90 | kinderkarussell | FEST_NEU | Weihnachtsmarkt | Kleines Karussell mit Feuerwehrauto, Pferd und Schwan, Kinder winken | Opus 5.5 hoch | eingespielt |
 | 91 | kasperle | FEST_NEU | Weihnachtsmarkt | Puppentheater: eine Handpuppe jagt ein Drächlein, die Kinder jubeln | Opus 5.5 hoch | eingespielt |
 | 92 | lebkuchenherz | FEST_NEU | Weihnachtsmarkt | Herz wird mit Zuckerguss-Kringeln verziert (ohne Text) und überreicht | Opus 5.5 hoch | eingespielt |
 | 93 | zimtsterne | FEST_NEU | Weihnachtsbäckerei | Ausstechen, weiß glasieren, Stern für Stern aufs Blech | Opus 5.5 hoch | eingespielt |
 | 94 | lebkuchenhaus_bauen | FEST_NEU | Weihnachtsbäckerei | Wände werden geklebt, das Dach rutscht, mit Zuckerguss gerettet, Süßigkeiten drauf | Opus 5.5 hoch | eingespielt |
-| 95 | vanillekipferl | FEST_NEU | Weihnachtsbäckerei | Kipferl werden in Zucker gewälzt, Zuckerwolke, die Nase wird weiß | Opus 5.5 hoch | eingespielt |
+| 95 | vanillekipferl | FEST_NEU | Weihnachtsbäckerei | Kipferl werden in Zucker gewälzt, Zuckerwolke, die Nase wird weiß | Fable xhigh | gebaut |
 | 96 | spielzeugband | FEST_NEU | Beim Weihnachtsmann | Fließband: aus Klötzen werden Auto, Teddy, Eisenbahn, Wichtel testen | Opus 5.5 hoch | eingespielt |
 | 97 | weihnachtsmann_anziehen | FEST_NEU | Beim Weihnachtsmann | Stiefel an, Gürtel zu eng, der Knopf springt ab | Opus 5.5 hoch | eingespielt |
-| 98 | wichtelpost | FEST_NEU | Beim Weihnachtsmann | Wunschzettel fliegen per Rohrpost herein, Wichtel sortieren in Fächer | Opus 5.5 hoch | eingespielt |
+| 98 | wichtelpost | FEST_NEU | Beim Weihnachtsmann | Wunschzettel fliegen per Rohrpost herein, Wichtel sortieren in Fächer | Fable xhigh | gebaut |
 | 99 | sternkarte | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann plant die Route nach den Sternen, eine Punktlinie leuchtet auf | Opus 5.5 hoch | eingespielt |
 | 100 | rentier_training | WINTER_NEU | Beim Weihnachtsmann | Rentiere machen Aufwärmübungen, eines stolpert, alle lachen | Opus 5.5 hoch | eingespielt |
 | 101 | schlitten_ziehen | WINTER_NEU | Kinder im Schnee | Papa zieht zwei Kinder auf dem Schlitten, wird müde, die Kinder schieben ihn | Opus 5.5 hoch | eingespielt |
