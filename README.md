@@ -394,7 +394,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | Papa zieht den Schlitten | 63.4 |
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | Kinder graben einen Schneetunnel | 60.1 |
 | [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | Schlittschuh lernen | 55.3 |
-| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | Po-Rutscher-Knäuel | 66.2 |
+| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | Po-Rutscher-Knäuel | 68.9 |
 | [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | Gämsen im Fels | 72.6 |
 | [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | Hirsch auf der Lichtung | 71.7 |
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | Eisvogel am Eisloch | 65.5 |
@@ -412,7 +412,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 73.8 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 71.2 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | Silvester | Fondue-Abend | 74.9 |
-| [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 75.8 |
+| [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 73.2 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | Schirm für den Schneemann | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 68.4 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | Trachtenkapelle im Schnee | 74.3 |

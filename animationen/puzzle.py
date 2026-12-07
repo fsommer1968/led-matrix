@@ -1,323 +1,282 @@
-"""Puzzle zwischen den Jahren: Blick von oben auf den Wohnzimmertisch. Links sitzen Vater (blau,
-graue Haare) und Mutter (lila, rote Haare), rechts die Tochter (pink, blond); von oben sieht man
-Schultern, Hinterkopf und vorn das Gesicht. Teil für Teil entsteht auf dem Tisch ein bunter
-Winterwald – Tanne, rotes Haus mit Schneedach und gelbem Fenster, Mond, Schnee. Die Hände holen
-die Teile von den Häufchen vor sich und legen sie ein. Daneben schläft die Katze in der blauen
-Puzzleschachtel. Am Ende fehlt genau ein Teil, das mit dem Fenster: Alle suchen, die Köpfe drehen
-sich nach allen Seiten, die Eltern tasten den Tisch ab, und im Loch erscheint ein Fragezeichen aus
-Pünktchen. Da wacht die Katze auf, steht auf – das Teil klebt an ihrem Bauch, rutscht ein Stück mit
-und fällt ab – und springt aus der Schachtel. Die Tochter greift es und legt es ein: Jubel, alle
-winken, das Fenster leuchtet. Dann schiebt die Mutter das Puzzle spaltenweise wieder auf die
-Häufchen, die Katze rollt sich in der Schachtel zusammen, und alles beginnt von vorn – 255 Bilder.
+"""Puzzle: Auf dem Tisch liegt ein großes, fast fertiges Puzzle (Winterbild mit Tanne, Haus und
+Sonne) – mitten im Bild fehlt ein Teil, genau das mit der Sonne. Eine Hand tippt in die Lücke, zwei
+andere tasten den Tisch ab. Rechts schläft die rote Katze. Die Hand stupst sie an: Die Katze wacht
+auf, macht einen Buckel – darunter liegt das Teil – und trollt sich zur Seite. Die Hand holt das
+Teil und setzt es ein, ein Glanz zieht über das Bild, drei Hände winken. Kaum sind sie weg, holt
+sich die Katze das Teil wieder, trägt es an ihren Platz und legt sich darauf. Die Runde geht ohne
+Sprung in sich über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum sind im Puzzlebild je zwei Nachbarspalten gleich,
-Tisch und Schachtel sind einfarbig (ohne Rand und ohne Puzzlematte, das sparte 5 KB), die Köpfe
-liegen vor den Schultern statt darauf (gleiche Schulterspalten), die Arme gehen erst kurz schräg
-und dann waagerecht, die Häufchen sind übereinandergestapelt, und die Katze ist ein schlichtes
-Knäuel mit Ohren und weißer Schwanzspitze. Tisch und Katzenfell sind sehr dunkles Braun (leuchtet
-sonst orange); die Katze liegt darum auf der blauen Schachtel und nicht auf dem Holz.
+Sparsam gezeichnet: Tisch und Puzzle stehen still, die Arme sind gerade Streifen vom Rand (gleiche
+Nachbarspalten oder -zeilen), nur die Katze ist aufwendig. Das Bild auf dem Puzzle besteht aus
+Bändern und schmalen Dingen neben den Teilgrenzen (jede eigene Spalte kostet rund 16 Bytes je Bild);
+die Teilgrenzen sind abgedunkelte gerade Linien, nur die Lücke und das lose Teil haben Nasen und
+Kerben.
 """
-import math
-
-from basis import HAUT, Bild
+from basis import HAUT, WEISS, Bild, dimmen, mischen
 
 NAME = "puzzle"
 TITEL = "Das letzte Puzzleteil"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-TISCH = (33, 11, 0)                            # Holz von oben, sehr dunkel
-SCHACHTEL = (0, 28, 90)                        # Puzzleschachtel (ohne Rand: der kostet 3,6 KB)
-FELL = (49, 19, 0)                             # Katze: sehr dunkles Braun (wie HELLBRAUN)
-FELL_WEISS = (190, 190, 200)
-OHR = (120, 40, 60)
-KATZENAUGE = (120, 255, 0)
-AUGE = (0, 0, 0)
-FUNKE = (255, 230, 120)
-FRAGE = (255, 255, 255)
+TISCH = (0, 34, 8)                             # dunkelgrüne Tischdecke
+HIMMEL = (0, 60, 190)
+SONNE = (255, 200, 0)
+GIPFEL = (215, 225, 250)
+HAUS = (215, 0, 0)
+SCHNEE = (140, 150, 190)
+TANNE = (0, 150, 30)
+STAMM = (49, 19, 0)
+AERMEL_L = (0, 220, 150)                       # Arm von links
+AERMEL_O = (255, 0, 160)                       # Arm von oben
+AERMEL_U = (150, 0, 255)                       # Arm von unten rechts
+KATZE = {"o": (255, 96, 0), "s": (150, 40, 0), "w": (235, 235, 245), "e": (60, 255, 60),
+         "d": (60, 16, 0)}
 
-# Puzzlebild 16×12 (vier mal drei Teile zu je 4×4); die Spalten sind paarweise gleich, das
-# halbiert ihren Preis: Tanne, rotes Haus mit Schneedach und gelbem Fenster, Mond, Schnee
-BILD = [
-    "HHHHHHHHHHHHMMHH",
-    "HHHHHHHHHHHHMMHH",
-    "HHggHHHHHHHHHHHH",
-    "HHggHHHHddddHHHH",
-    "ggggggddddddddHH",
-    "ggggggrrrrrrrrgg",
-    "ggggggrryyrrrrgg",
-    "ggggggrryyrrrrgg",
-    "HHssHHrrrrrrrrss",
-    "SSSSSSSSSSSSSSSS",
-    "SSSSSSSSSSSSSSSS",
-    "SSSSSSSSSSSSSSSS",
-]
-FARBE = {"H": (0, 35, 110), "M": (240, 220, 90), "g": (0, 150, 40), "d": (210, 220, 250),
-         "r": (200, 0, 0), "y": (255, 200, 0), "s": (60, 25, 5),
-         "S": (110, 120, 170)}
-FENSTER_HELL = (255, 255, 170)
-PX, PY = 17, 2                                 # linke obere Ecke des Puzzles
-SPALTEN, ZEILEN = 4, 3
-LOCH = (2, 1)                                  # das letzte Teil: Dach und Fenster
-BOX_X, BOX_Y, BOX_B, BOX_H = 37, 6, 12, 10     # Schachtel (bis zur Unterkante des Bildes)
-TEIL_BOX = (42, 10)                            # dort liegt das letzte Teil unter der Katze
-
-# ── Personen ───────────────────────────────────────────────────────
-# Schultern (x, y, b, h), Kopf (x, y), Haar, Pulli, Arm-Ansatz, Hand in Ruhe, Blick in Ruhe
-VATER = dict(schulter=(0, 0, 3, 7), kopf=(3, 1), haar=(100, 100, 115), pulli=(0, 70, 255),
-             ansatz=(3, 6), ruhe=(8, 6), blick="r")
-MUTTER = dict(schulter=(0, 9, 3, 7), kopf=(3, 10), haar=(160, 52, 0), pulli=(170, 0, 255),
-              ansatz=(3, 9), ruhe=(8, 9), blick="r")
-KIND = dict(schulter=(61, 4, 3, 8), kopf=(56, 6), haar=(255, 200, 40), pulli=(255, 0, 160),
-            ansatz=(60, 11), ruhe=(54, 11), blick="l")
-LEUTE = {"v": VATER, "m": MUTTER, "k": KIND}
-
-# Kopf von oben, Blick nach rechts: hinten Haar, vorn Gesicht mit zwei Augen
-KOPF_R = ["hhhh.", "hhhsa", "hhhss", "hhhsa", "hhhh."]
+# ── Puzzle: 5 × 3 Teile zu 6 × 5 Pixeln ────────────────────────────
+X0, Y0 = 7, 1
+TB, TH, SP, ZL = 6, 5, 5, 3
+FEHLT = (2, 1)                                 # das Teil in der Mitte
+BODEN = 15                                     # unterste Zeile: Pfoten der Katze, loses Teil
 
 
-def drehen(zeilen):
-    """Sprite um 90° gegen den Uhrzeiger (rechts → oben)."""
-    n = len(zeilen)
-    return ["".join(zeilen[c][n - 1 - r] for c in range(n)) for r in range(n)]
+def besitzer(u, v, nasen=True):
+    """Zu welchem Teil ein Pixel gehört: das gerade Raster; mit nasen hat das fehlende Teil links
+    und rechts eine Nase und oben und unten eine Kerbe (so sieht man Lücke und Teil als Puzzleform)."""
+    c, r = u // TB, v // TH
+    lu, lv = u % TB, v % TH
+    if nasen and r == FEHLT[1]:
+        if lv == 2 and ((c == FEHLT[0] - 1 and lu == TB - 1) or (c == FEHLT[0] + 1 and lu == 0)):
+            return FEHLT
+        if c == FEHLT[0] and lu in (2, 3) and lv in (0, TH - 1):
+            return (c, r - 1 if lv == 0 else r + 1)
+    return (c, r)
 
 
-KOPF = {"r": KOPF_R}
-KOPF["o"] = drehen(KOPF["r"])
-KOPF["l"] = drehen(KOPF["o"])
-KOPF["u"] = drehen(KOPF["l"])
-
-# Häufchen loser Teile (2×2, in der Farbe ihres Bildes)
-HAUFEN_L = [((11, 8), "r"), ((11, 6), "g"), ((11, 10), "S")]
-HAUFEN_K = [((51, 12), "r")]
-HAUFEN_PUNKT = {"v": (12, 7), "m": (12, 9), "k": (52, 12)}      # dorthin greift die Hand
-
-# ── Ablauf ─────────────────────────────────────────────────────────
-TAKT = 8                                       # alle acht Bilder greift jemand zu
-GREIF, TRAG, ZURUECK = 4, 8, 5                 # Hand zum Häufchen, Teil zum Platz, Hand zurück
-REIHE = [("v", (0, 0)), ("m", (0, 2)), ("k", (3, 0)), ("v", (0, 1)), ("m", (1, 2)),
-         ("k", (3, 1)), ("v", (1, 0)), ("m", (2, 2)), ("k", (2, 0)), ("v", (1, 1)),
-         ("m", (3, 2))]
-LEGEN = [(wer, platz, 4 + i * TAKT) for i, (wer, platz) in enumerate(REIHE)]
-FERTIG = LEGEN[-1][2] + GREIF + TRAG + ZURUECK   # alle Hände wieder in Ruhe
-SUCHE = FERTIG + 2                             # Suche beginnt
-WACH = SUCHE + 44                              # Katze wacht auf
-STEHT = WACH + 10                              # steht auf
-GEHT = STEHT + 6                               # geht nach links, das Teil klebt am Bauch
-FAELLT = GEHT + 6                              # Teil fällt ab
-SPRUNG = FAELLT + 2                            # springt hinaus nach oben
-OBEN = SPRUNG + 8                              # sitzt oben auf dem Tisch
-GREIFT = OBEN + 4                              # Tochter greift nach dem Teil
-EINGELEGT = GREIFT + GREIF + TRAG              # Teil liegt im Loch
-JUBEL_BIS = EINGELEGT + 26
-ABBAU = JUBEL_BIS                              # Puzzle wird spaltenweise auseinandergeschoben
-ABBAU_TAKT = 3
-ZURUECK_KATZE = ABBAU + 8                      # Katze springt zurück in die Schachtel
-LIEGT = ZURUECK_KATZE + 12                     # liegt wieder zusammengerollt
-assert ABBAU + SPALTEN * ABBAU_TAKT <= 250 and LIEGT <= 250, (ABBAU, LIEGT)
-
-# Katze (Kopf links): schläft eingerollt / wach / steht
-KATZE_SCHLAEFT = ["e.e.....", "fffffff.", "ffffffff", "ffffffww"]     # Spalten 3–5 gleich
-KATZE_WACH = ["e.e.....", "afafff..", "ffffffff", "ffffffww"]
-KATZE_STEHT = ["e.e.......", "afafffffft", "ffffffff.w"]
-KATZE_SITZT = ["e...e", "fafaf", "fffff", "fffff", "ffffw"]
+def motiv(u, v):
+    """Das Bild auf dem Puzzle: blauer Himmel, Sonne in der Mitte, links eine schlanke Tanne, rechts ein
+    rotes Haus mit Schnee auf dem Dach, unten Schnee."""
+    if (v in (5, 9) and u in (14, 15)) or (6 <= v <= 8 and 13 <= u <= 16):
+        return SONNE
+    if v == 12 and u == 2:
+        return STAMM
+    if 3 <= v <= 11 and abs(u - 2) <= (0 if v <= 5 else 1):          # schlanke Tanne
+        return TANNE
+    if 24 <= u <= 28 and 8 <= v <= 12:                               # Haus mit hellem Fenster
+        return SONNE if u == 26 and v in (10, 11) else HAUS
+    if (v == 7 and 24 <= u <= 28) or (v == 6 and 25 <= u <= 27):     # Schnee auf dem Dach
+        return GIPFEL
+    return SCHNEE if v >= 10 else HIMMEL
 
 
-def weich(s):
-    s = max(0.0, min(1.0, s))
-    return s * s * (3 - 2 * s)
+def _puzzle_tafel(nasen):
+    """Je Pixel: Teil, Farbe (an der rechten und unteren Teilkante abgedunkelt), Farbe ohne Kante."""
+    tafel = {}
+    for v in range(TH * ZL):
+        for u in range(TB * SP):
+            wer = besitzer(u, v, nasen)
+            kante = ((u + 1 < TB * SP and besitzer(u + 1, v, nasen) != wer)
+                     or (v + 1 < TH * ZL and besitzer(u, v + 1, nasen) != wer))
+            farbe = motiv(u, v)
+            tafel[u, v] = (wer, dimmen(farbe, 0.45) if kante else farbe, farbe)
+    return tafel
 
 
-def zwischen(a, b, s):
-    s = weich(s)
-    return (round(a[0] + (b[0] - a[0]) * s), round(a[1] + (b[1] - a[1]) * s))
+LUECKIG = _puzzle_tafel(True)                  # solange das Teil fehlt: Lücke in Puzzleform
+FERTIG = _puzzle_tafel(False)                  # fertiges Puzzle: gerades Raster (spart Speicher)
+TEIL = [(u - FEHLT[0] * TB, v - FEHLT[1] * TH, farbe)
+        for (u, v), (wer, _, farbe) in LUECKIG.items() if wer == FEHLT]
+LUECKE_X, LUECKE_Y = X0 + FEHLT[0] * TB, Y0 + FEHLT[1] * TH          # 19, 6
 
 
-def platz_xy(platz):
-    return PX + 4 * platz[0], PY + 4 * platz[1]
+def puzzle(bild, komplett, glanz=None):
+    """Das Puzzle; glanz = linke Spalte eines hellen Streifens, der über das fertige Bild zieht."""
+    for (u, v), (wer, farbe, _) in (FERTIG if komplett else LUECKIG).items():
+        if wer == FEHLT and not komplett:
+            continue
+        if glanz is not None and glanz <= u < glanz + 2:
+            farbe = mischen(farbe, WEISS, 0.6)
+        bild.setze(X0 + u, Y0 + v, farbe)
 
 
-def teil(bild, x0, y0, platz, hell=False):
-    """Zeichnet das Teil `platz` mit linker oberer Ecke (x0, y0)."""
-    for dy in range(4):
-        for dx in range(4):
-            c = BILD[4 * platz[1] + dy][4 * platz[0] + dx]
-            farbe = FENSTER_HELL if (hell and c == "y") else FARBE[c]
-            bild.setze(x0 + dx, y0 + dy, farbe)
+def teil(bild, x, y, hell=False):
+    for du, dv, farbe in TEIL:
+        bild.setze(x + du, y + dv, mischen(farbe, WEISS, 0.5) if hell else farbe)
 
 
-def arm(bild, wer, hand):
-    p = LEUTE[wer]
-    ax, ay = p["ansatz"]
-    if wer == "k" and hand[1] < 8:
-        ax, ay = 60, 5
-    hx, hy = hand
-    schritte = min(abs(hy - ay), abs(hx - ax))                       # erst schräg vom Körper weg,
-    sx = 1 if hx > ax else -1                                        # dann waagerecht (billig)
-    sy = 1 if hy > ay else -1
-    for i in range(schritte + 1):
-        bild.setze(ax + sx * i, ay + sy * i, p["pulli"])
-    bild.linie(ax + sx * schritte, hy, hx, hy, p["pulli"])
-    bild.setze(hx, hy, HAUT)
+# ── Katze (17 breit, Blick nach rechts; unterste Zeile auf BODEN) ──
+SCHLAEFT = ["...ooooooooo.....",
+            "..ooooosoosoo....",
+            ".oooooosoosoo...o",
+            "soooooosoosoooooo",
+            "soooooooooooododo",
+            "ssoooooooooooowoo",
+            ".sssssswooowwooo."]
+LIEGT = ["............o...o",
+         "...oooooooooooooo",
+         "..ooooosoosooeoeo",
+         ".oooooosoosooowoo",
+         "soooooosoosooooo.",
+         "soooooooooooooo..",
+         "ssoooooooooooww..",
+         ".sssssswooooooww."]
+STEHT = [["s................",
+          "s...........o...o",
+          ".s..........ooooo",
+          "..oooosoosoooeoeo",
+          "..oooosoosoooowoo",
+          "..oooosoosoo.ooo.",
+          "..oooooooooo.....",
+          "..oo......oo.....",
+          "..oo......oo.....",
+          "..ww......ww....."],
+         ["s................",
+          "s...........o...o",
+          ".s..........ooooo",
+          "..oooosoosoooeoeo",
+          "..oooosoosoooowoo",
+          "..oooosoosoo.ooo.",
+          "..oooooooooo.....",
+          "...oo....oo......",
+          "...oo....oo......",
+          "...ww....ww......"]]
+BUCKEL = [".....ooooo.......",
+          "s..ooosoosoo.....",
+          "s.oooosoosooo...o",
+          ".sooo......oooooo",
+          "..oo.......ooeoeo",
+          "..oo.......ooowoo",
+          "..oo.......ooooo.",
+          "..oo.......oo....",
+          "..oo.......oo....",
+          "..oo.......oo....",
+          "..ww.......ww...."]
+# sitzend, 8 breit, Blick nach links (zum Puzzle); zwei Fassungen für die Schwanzspitze
+SITZT = [["o...o...", "ooooo...", "oeoeo...", "oowoo...", ".oooo...", ".wwooo..", ".wwoooo.",
+          ".owooooo", ".owooooo", ".wwoosss"],
+         ["o...o...", "ooooo...", "oeoeo...", "oowoo...", ".oooo...", ".wwooo..", ".wwoooo.",
+          ".owooooo", ".owoooos", ".wwoooss"]]
+
+CX_LIEGT, CX_SEITE, CX_PUZZLE, CX_ABLEGEN, SITZ_X = 38, 47, 23, 27, 56
+TEIL_X, TEIL_Y = CX_LIEGT + 4, BODEN - 4       # das Teil unter der Katze: 42, 11
+
+# ── Ablauf (Bildnummern) ───────────────────────────────────────────
+WACH, AUFSTEHEN, BUCKEL0, BUCKEL1, WEG0, WEG1 = 56, 64, 66, 80, 82, 100
+GREIFEN, EINSETZEN, DRIN, JUBEL1, HAENDE_WEG = 111, 141, 143, 165, 171
+KLAU0, HIN0, HIN1, RAUS, WENDE, AB0, AB1, HEIM0, HEIM1, SCHLAF = 170, 173, 209, 213, 217, 223, 227, 228, 241, 247
 
 
-def kopf(bild, wer, blick, dy=0):
-    p = LEUTE[wer]
-    x, y = p["kopf"]
-    bild.figur(x, y + dy, KOPF[blick], {"h": p["haar"], "s": HAUT, "a": AUGE})
+def weg(f, punkte):
+    """Stückweise gerade Bahn durch (Bild, Wert)-Punkte, gerundet."""
+    if f <= punkte[0][0]:
+        return punkte[0][1]
+    for (f0, a), (f1, b) in zip(punkte, punkte[1:]):
+        if f <= f1:
+            return round(a + (b - a) * (f - f0) / (f1 - f0))
+    return punkte[-1][1]
 
 
-def blick_suche(wer, f):
-    """Blickrichtung beim Suchen: jeder in seinem eigenen Takt."""
-    folge = {"v": "roruro", "m": "rurorl", "k": "louloo"}[wer]
-    takt = {"v": 7, "m": 9, "k": 8}[wer]
-    return folge[(f - SUCHE) // takt % len(folge)]
-
-
-def tasten(wer, f):
-    """Hand tastet beim Suchen über den Tisch (eine Folge von Stellen)."""
-    stellen = {"v": [(8, 6), (14, 6), (10, 6), (15, 6), (11, 6)],     # in der Zeile des Arms: billig
-               "m": [(8, 9), (13, 9), (15, 9), (9, 9), (12, 9)]}[wer]
-    t = (f - SUCHE - 8) / {"v": 6, "m": 7}[wer]
-    i = int(t)
-    a, b = stellen[i % len(stellen)], stellen[(i + 1) % len(stellen)]
-    return zwischen(a, b, t - i)
+def katze(bild, x, zeilen, rechts=True):
+    bild.figur(x, BODEN - len(zeilen) + 1, zeilen, KATZE, spiegeln=not rechts)
 
 
 def bilder():
     liste = []
     for f in range(255):
         bild = Bild(TISCH)
+        komplett = DRIN <= f < RAUS
+        glanz = (f - DRIN - 3) * 2 if DRIN + 3 <= f < DRIN + 19 else None
+        puzzle(bild, komplett, glanz)
 
-        # gelegte Teile (direkt auf dem Tisch: eine Matte kostete 1,8 KB)
-        gelegt = {platz for _, platz, t0 in LEGEN if f >= t0 + GREIF + TRAG}
-        if f >= EINGELEGT:
-            gelegt.add(LOCH)
-        if f >= ABBAU:                                               # spaltenweise von rechts zurück
-            weg = (f - ABBAU) // ABBAU_TAKT + 1
-            gelegt = {p for p in gelegt if p[0] < SPALTEN - weg}
-        jubel = EINGELEGT <= f < JUBEL_BIS
-        for platz in gelegt:
-            teil(bild, *platz_xy(platz), platz, hell=jubel and f // 3 % 2 == 0)
+        # ── das lose Teil ──────────────────────────────────────────
+        if GREIFEN <= f < DRIN:                                      # die Hand trägt es zur Lücke
+            px = weg(f, [(GREIFEN + 3, TEIL_X), (EINSETZEN - 3, LUECKE_X)])
+            py = weg(f, [(GREIFEN, TEIL_Y), (GREIFEN + 3, TEIL_Y - 3), (EINSETZEN - 3, LUECKE_Y - 1),
+                         (EINSETZEN, LUECKE_Y - 1), (DRIN, LUECKE_Y)])
+            teil(bild, px, py)
+        elif RAUS <= f < WENDE:                                      # im Maul, Blick nach links
+            px, py = CX_PUZZLE - 5, LUECKE_Y + 2
+            teil(bild, px, py)
+        elif WENDE <= f < AB1:                                       # im Maul nach rechts, dann fallen lassen
+            cx = weg(f, [(WENDE, CX_PUZZLE), (AB0, CX_ABLEGEN)])
+            px, py = cx + 15, weg(f, [(AB0, LUECKE_Y + 2), (AB1, TEIL_Y)])
+            teil(bild, px, py)
+        elif not komplett:
+            px, py = TEIL_X, TEIL_Y
+            teil(bild, px, py)
+        if DRIN <= f < DRIN + 3:                                     # eingerastet: blitzt kurz auf
+            teil(bild, LUECKE_X, LUECKE_Y, hell=True)
 
-        # Häufchen (schrumpfen beim Legen, wachsen beim Abbau)
-        for haufen, leute in ((HAUFEN_L, "vm"), (HAUFEN_K, "k")):
-            gesamt = sum(1 for w, _, _ in LEGEN if w in leute)
-            rest = gesamt - sum(1 for w, _, t0 in LEGEN if w in leute and f >= t0 + GREIF)
-            if f >= ABBAU:
-                rest = round(gesamt * min(1, (f - ABBAU + 1) / (SPALTEN * ABBAU_TAKT)))
-            n = math.ceil(rest * len(haufen) / gesamt)
-            for (x, y), c in haufen[:n]:
-                bild.rechteck(x, y, 2, 2, FARBE[c])
+        # ── Katze ──────────────────────────────────────────────────
+        schritt = (f // 3) % 2
+        if f < WACH or f >= SCHLAF:                                  # schläft auf dem Teil, atmet
+            zeilen = list(SCHLAEFT)
+            if ((f + 8) % 255 // 16) % 2:
+                zeilen[0] = "....ooooooo......"
+            katze(bild, CX_LIEGT, zeilen)
+        elif f < AUFSTEHEN:
+            katze(bild, CX_LIEGT, LIEGT)
+        elif f < BUCKEL0 or BUCKEL1 <= f < WEG0:
+            katze(bild, CX_LIEGT, STEHT[0])
+        elif f < BUCKEL1:                                            # Buckel: darunter liegt das Teil
+            katze(bild, CX_LIEGT, BUCKEL)
+        elif f < WEG1:                                               # trollt sich nach rechts
+            katze(bild, weg(f, [(WEG0, CX_LIEGT), (WEG1, CX_SEITE)]), STEHT[schritt])
+        elif f < KLAU0:                                              # sitzt und sieht zu
+            katze(bild, SITZ_X, SITZT[1 if (f // 9) % 3 == 0 else 0])
+        elif f < HIN0:
+            katze(bild, CX_SEITE, STEHT[0], rechts=False)
+        elif f < HIN1:                                               # schleicht über das Puzzle zur Mitte
+            katze(bild, weg(f, [(HIN0, CX_SEITE), (HIN1, CX_PUZZLE)]), STEHT[schritt], rechts=False)
+        elif f < WENDE:                                              # packt das Teil
+            katze(bild, CX_PUZZLE, STEHT[0], rechts=False)
+        elif f < AB0:                                                # trägt es zurück
+            katze(bild, weg(f, [(WENDE, CX_PUZZLE), (AB0, CX_ABLEGEN)]), STEHT[schritt])
+        elif f < HEIM0:
+            katze(bild, CX_ABLEGEN, STEHT[0])
+        elif f < HEIM1:                                              # steigt über das Teil
+            katze(bild, weg(f, [(HEIM0, CX_ABLEGEN), (HEIM1, CX_LIEGT)]), STEHT[schritt])
+        else:
+            katze(bild, CX_LIEGT, LIEGT)
 
-        # Schachtel, letztes Teil, Katze
-        bild.rechteck(BOX_X, BOX_Y, BOX_B, BOX_H, SCHACHTEL)
-        katze = {"f": FELL, "w": FELL_WEISS, "e": OHR, "a": KATZENAUGE, "t": FELL}
-        tx, ty = TEIL_BOX
-        if GEHT <= f < FAELLT:                                       # klebt am Bauch und rutscht mit
-            tx -= (f - GEHT) // 2
-        elif FAELLT <= f:
-            tx -= (FAELLT - GEHT) // 2
-        if f < GREIFT + GREIF and f >= STEHT:
-            teil(bild, tx, ty, LOCH)
-        if f < WACH or f >= LIEGT:                                   # schläft, atmet
-            atem = f // 10 % 2
-            bild.figur(BOX_X + 2, BOX_Y + 2 - atem, KATZE_SCHLAEFT[:1], katze)
-            bild.figur(BOX_X + 2, BOX_Y + 3, KATZE_SCHLAEFT[1:], katze)
-        elif f < STEHT:                                              # wacht auf, Ohren zucken
-            sprite = KATZE_WACH if f >= WACH + 4 else KATZE_SCHLAEFT
-            bild.figur(BOX_X + 2, BOX_Y + 2 - (f // 2 % 2 if f < WACH + 6 else 0), sprite[:1], katze)
-            bild.figur(BOX_X + 2, BOX_Y + 3, sprite[1:], katze)
-        elif f < SPRUNG:                                             # steht und geht ein Stück
-            dx = -min(f - GEHT, 4) // 2 if f >= GEHT else 0
-            bild.figur(BOX_X + 1 + dx, BOX_Y + 3, KATZE_STEHT, katze)
-        elif f < OBEN:                                               # springt nach oben hinaus
-            y = round(BOX_Y + 3 - (f - SPRUNG + 1) * (BOX_Y + 3) / (OBEN - SPRUNG))
-            bild.figur(BOX_X - 1, y, KATZE_STEHT, katze)
-        elif f < ZURUECK_KATZE:                                      # sitzt oben und schaut zu
-            bild.figur(BOX_X + 3, 0, KATZE_SITZT, {**katze, "t": FELL if f // 6 % 2 else None,
-                                                   "w": FELL_WEISS})
-        else:                                                        # springt zurück und rollt sich ein
-            y = round((f - ZURUECK_KATZE) * (BOX_Y + 3) / (LIEGT - ZURUECK_KATZE))
-            bild.figur(BOX_X + 1, y, KATZE_STEHT, katze)
+        # ── Arm von links: tastet den Tisch ab ─────────────────────
+        lx = weg(f, [(4, -3), (8, 3), (62, 3), (66, -3), (DRIN - 3, -3), (DRIN + 1, 3), (JUBEL1, 3),
+                     (HAENDE_WEG, -3)])
+        ly = weg(f, [(20, 3), (26, 10), (40, 10), (46, 6)])
+        if 8 <= f < 62:
+            lx -= (f // 4) % 2                                       # tastet
+        elif DRIN + 3 <= f < JUBEL1:
+            ly += (0, -1, 0, 1)[(f // 3) % 4]                        # winkt
+        if lx > -3:
+            bild.rechteck(0, ly, lx, 3, AERMEL_L)
+            bild.rechteck(lx, ly, 3, 3, HAUT)
 
-        # Personen: Schultern, Arme, Köpfe
-        haende = {}
-        for wer, platz, t0 in LEGEN:
-            t = f - t0
-            ziel = platz_xy(platz)
-            griff = (ziel[0] + (3 if wer == "k" else 0), ziel[1] + 1)
-            if 0 <= t < GREIF:
-                haende[wer] = (zwischen(LEUTE[wer]["ruhe"], HAUFEN_PUNKT[wer], (t + 1) / GREIF), None)
-            elif GREIF <= t < GREIF + TRAG:
-                h = zwischen(HAUFEN_PUNKT[wer], griff, (t - GREIF + 1) / TRAG)
-                haende[wer] = (h, (h[0] - griff[0] + ziel[0], h[1] - griff[1] + ziel[1], platz))
-            elif GREIF + TRAG <= t < GREIF + TRAG + ZURUECK:
-                haende[wer] = (zwischen(griff, LEUTE[wer]["ruhe"], (t - GREIF - TRAG + 1) / ZURUECK), None)
-        suche = SUCHE <= f < GREIFT
-        if SUCHE + 8 <= f < WACH:                                    # Eltern tasten den Tisch ab
-            for wer in "vm":
-                haende[wer] = (tasten(wer, f), None)
-        t = f - GREIFT                                               # Tochter holt das letzte Teil
-        ziel = platz_xy(LOCH)
-        griff = (ziel[0] + 3, ziel[1] + 1)
-        von = (tx + 3, ty + 1)
-        if 0 <= t < GREIF:
-            haende["k"] = (zwischen(KIND["ruhe"], von, (t + 1) / GREIF), None)
-        elif GREIF <= t < GREIF + TRAG:
-            h = zwischen(von, griff, (t - GREIF + 1) / TRAG)
-            haende["k"] = (h, (h[0] - 3, h[1] - 1, LOCH))
-        elif GREIF + TRAG <= t < GREIF + TRAG + ZURUECK:
-            haende["k"] = (zwischen(griff, KIND["ruhe"], (t - GREIF - TRAG + 1) / ZURUECK), None)
-        if ABBAU <= f < ABBAU + SPALTEN * ABBAU_TAKT:                # Mutter schiebt zusammen
-            spalte = SPALTEN - 1 - (f - ABBAU) // ABBAU_TAKT
-            haende["m"] = ((PX + 4 * spalte + 2, PY + 6 + (f % 3) - 1), None)
+        # ── Arm von oben: zeigt in die Lücke, stupst die Katze, setzt das Teil ein ──
+        if GREIFEN <= f < DRIN:
+            tx, ty = px + 2, py - 2
+        else:
+            tx = weg(f, [(31, 21), (46, 44), (GREIFEN, 44), (GREIFEN + 1, 21)])
+            ty = weg(f, [(6, -3), (11, 2), (13, 4), (16, 2), (19, 4), (22, 2), (25, 4), (28, 2), (31, 0),
+                         (46, 0), (50, 5), (52, 7), (54, 5), (56, 7), (58, 5), (62, 0),
+                         (100, 0), (108, TEIL_Y - 2), (GREIFEN, TEIL_Y - 2),
+                         (DRIN, LUECKE_Y - 2), (DRIN + 3, 1), (JUBEL1, 1), (HAENDE_WEG, -3)])
+            if DRIN + 3 <= f < JUBEL1:
+                tx += (0, 1, 0, -1)[(f // 3) % 4]                    # winkt
+        if ty > -3:
+            bild.rechteck(tx, 0, 3, ty, AERMEL_O)
+            bild.rechteck(tx, ty, 3, 2, HAUT)
+            if f < 62:                                               # Zeigefinger
+                bild.setze(tx + 1, ty + 2, HAUT)
+            else:
+                bild.rechteck(tx, ty + 2, 3, 1, HAUT)
 
-        for wer, p in LEUTE.items():
-            bild.rechteck(*p["schulter"], p["pulli"])
-        for wer, p in LEUTE.items():
-            x, y = p["kopf"]
-            hoch = f // 3 % 2
-            if jubel and wer == "k":                                 # Tochter winkt mit beiden Armen
-                for dy in (-2 - hoch, 6 + hoch):
-                    hand = (x + 2 - (3 + hoch), y + dy)
-                    bild.linie(x + 3, y + (0 if dy < 0 else 4), hand[0], hand[1], p["pulli"])
-                    bild.setze(*hand, HAUT)
-                continue
-            if jubel:                                                # Eltern winken mit dem äußeren Arm
-                aussen = (y - 1) if wer == "v" else (y + 5)
-                hand = (x + 6 + hoch, aussen)
-                bild.linie(x + 4, y + (0 if wer == "v" else 4), hand[0], hand[1], p["pulli"])
-                bild.setze(*hand, HAUT)
-            hand, getragen = haende.get(wer, (p["ruhe"], None))
-            arm(bild, wer, hand)
-            if getragen:
-                teil(bild, getragen[0], getragen[1], getragen[2])
-                bild.setze(hand[0], hand[1], HAUT)
-        for wer, p in LEUTE.items():
-            blick = p["blick"]
-            if suche:
-                blick = blick_suche(wer, f)
-            if wer == "k" and STEHT + 6 <= f < GREIFT:
-                blick = "l" if f >= FAELLT else "o"
-            kopf(bild, wer, blick, (f // 3 % 2) if jubel else 0)
-
-        # Fragezeichen aus Pünktchen im Loch
-        if SUCHE + 6 <= f < GREIFT + GREIF:
-            x, y = platz_xy(LOCH)
-            punkte = [(1, -1), (2, -1), (3, 0), (2, 1), (1, 2), (1, 4)]
-            n = min(len(punkte), (f - SUCHE - 6) // 2 + 1)
-            if f < STEHT or f // 4 % 2:
-                for dx, dy in punkte[:n]:
-                    bild.setze(x + dx, y + dy, FRAGE)
-
-        # Funkeln: Teil entdeckt, Puzzle fertig
-        if FAELLT <= f < GREIFT:
-            for dx, dy in ((-1, -1), (4, -1), (-1, 4), (4, 4))[f // 2 % 4:][:1]:
-                bild.setze(tx + dx, ty + dy, FUNKE)
-        if jubel:
-            for k in range(2):
-                x = PX - 1 + (k * 9 + f) % (4 * SPALTEN + 2)
-                bild.setze(x, PY - 1 if k % 2 else PY + 4 * ZEILEN, FUNKE)
+        # ── Arm von unten: tastet neben der Katze, winkt am Schluss mit ──
+        rx = 58 if f < 100 else 48
+        ry = weg(f, [(10, 16), (14, 11), (24, 8), (34, 12), (44, 9), (58, 10), (62, 16),
+                     (DRIN, 16), (DRIN + 4, 10), (JUBEL1, 10), (HAENDE_WEG, 16)])
+        if DRIN + 4 <= f < JUBEL1:
+            rx += (0, -1, 0, 1)[(f // 3) % 4]                        # winkt
+        if ry < 16:
+            bild.rechteck(rx, ry, 3, 3, HAUT)
+            bild.rechteck(rx, ry + 3, 3, 13 - ry, AERMEL_U)
         liste.append(bild)
     return liste

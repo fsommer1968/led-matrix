@@ -393,7 +393,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | dad pulls the sledge | 63.4 |
 | [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | digging a snow tunnel | 60.1 |
 | [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | learning to skate | 55.3 |
-| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sledge pile-up | 66.2 |
+| [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sledge pile-up | 68.9 |
 | [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | chamois on the rocks | 72.6 |
 | [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | stag in the moonlight | 71.7 |
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | kingfisher at the ice hole | 65.5 |
@@ -411,7 +411,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's dip in the icy lake | 73.8 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the tree drops its needles | 71.2 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | cheese fondue | 74.9 |
-| [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 75.8 |
+| [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 73.2 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | thaw – an umbrella for the snowman | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost revives the snowman | 68.4 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.3 |

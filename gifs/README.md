@@ -572,9 +572,9 @@ Zwei Pinguine mit Zipfelmützen stehen auf dem Eis, einer bekommt einen Schneeba
 Nachts schiebt sich eine rote Pistenraupe mit Rundumlicht und Scheinwerfern den Skihang hinauf. Hinter ihr bleibt die Piste frisch und glatt präpariert zurück.  
 *At night a red snow groomer with a flashing beacon and headlights crawls up the ski slope. Behind it the piste is left freshly smoothed.*
 
-**[`po_rutscher`](po_rutscher_64x16.gif)** · 66.2 KB · [Vorschau / preview](../vorschau/po_rutscher_64x16_vorschau.gif)  
-Drei Kinder sausen auf bunten Po-Rutschern den Hang hinab und drehen sich dabei immer schneller. Unten krachen sie ineinander und landen auf einem Haufen.  
-*Three children whizz down the slope on colourful bum sledges, spinning faster and faster. At the bottom they crash into each other and end up in a heap.*
+**[`po_rutscher`](po_rutscher_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/po_rutscher_64x16_vorschau.gif)  
+Drei Kinder sausen nacheinander auf runden bunten Rutschtellern den Hang hinab, heben an einer kleinen Schneeschanze ab und landen aufeinander: zwei liegen bäuchlings gestapelt, das dritte sitzt obenauf und jubelt mit erhobenen Armen. Die Teller kullern nach jeder Landung hochkant aus dem Bild; zum Schluss stehen die drei auf, springen vom Haufen und laufen den Tellern nach rechts hinterher.  
+*Three children race down the slope one after another on round, colourful snow saucers, take off from a small snow ramp and land on top of each other: two lie stacked on their bellies, the third sits on top cheering with raised arms. After each landing the saucer rolls away on its edge; at the end the three get up, jump off the pile and run after their saucers to the right.*
 
 **[`polarfuchs`](polarfuchs_64x16.gif)** · 37.8 KB · [Vorschau / preview](../vorschau/polarfuchs_64x16_vorschau.gif)  
 Im weißen Schneesturm sind nur zwei Augen und eine schwarze Nase zu sehen. Als der Sturm nachlässt, zeigt sich der weiße Polarfuchs und springt in den Schnee.  
@@ -914,9 +914,9 @@ Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem 
 Am Neujahrsmorgen stehen Badegäste in Decken am verschneiten See. Sie rennen ins eisige Wasser und sofort bibbernd wieder heraus.  
 *On New Year's morning bathers wrapped in blankets stand by the snowy lake. They run into the icy water and straight back out again, shivering.*
 
-**[`puzzle`](puzzle_64x16.gif)** · 75.8 KB · [Vorschau / preview](../vorschau/puzzle_64x16_vorschau.gif)  
-Von oben gesehen puzzelt eine Familie einen bunten Winterwald. Das letzte Teil fehlt – bis die Katze aufsteht, die darauf gelegen hat.  
-*Seen from above, a family puts together a colourful winter-forest jigsaw. The last piece is missing – until the cat that was lying on it gets up.*
+**[`puzzle`](puzzle_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/puzzle_64x16_vorschau.gif)  
+Auf dem Tisch liegt ein fast fertiges Winterpuzzle mit Tanne, Haus und einer Lücke in der Mitte; drei Hände tippen in die Lücke und tasten den Tisch ab, daneben schläft die rote Katze. Angestupst macht sie einen Buckel, darunter liegt das Sonnenteil; eine Hand setzt es ein, ein Glanz zieht über das Bild und die Hände winken. Kaum sind sie weg, holt sich die Katze das Teil aus dem Puzzle, trägt es an ihren Platz und legt sich wieder darauf.  
+*An almost finished winter jigsaw with a fir tree and a house lies on the table, with a gap in the middle; three hands tap into the gap and pat around the table while the ginger cat sleeps next to it. When poked, the cat arches its back and the missing sun piece appears underneath; a hand puts it in, a gleam sweeps across the picture and the hands wave. As soon as they are gone, the cat fetches the piece out of the puzzle, carries it back to its spot and lies down on it again.*
 
 **[`raclette`](raclette_64x16.gif)** · 73.3 KB · [Vorschau / preview](../vorschau/raclette_64x16_vorschau.gif)  
 Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wird der Käse in vier bunten Pfännchen gelb und blubbert. Reihum wird ein Pfännchen herausgezogen und der Käse auf die Kartoffel geschoben.  
