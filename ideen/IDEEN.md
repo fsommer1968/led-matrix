@@ -140,8 +140,8 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 108 | raben | WINTER_NEU | Tiere im Winterwald | Zwei Raben streiten um eine Nuss, ein dritter schnappt sie weg | Opus 5.5 hoch | eingespielt |
 | 109 | dachs | WINTER_NEU | Tiere im Winterwald | Dachs schaut verschlafen aus dem Bau, Schnee fällt ihm auf die Nase, er taucht ab | Opus 5.5 hoch | eingespielt |
 | 110 | eisbrecher | WINTER_NEU | Hoher Norden | Schiff bricht durchs Eis, Schollen schieben sich weg, Robben springen beiseite | Opus 5.5 hoch | eingespielt |
-| 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Opus 5.5 hoch | eingespielt |
-| 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Opus 5.5 hoch | eingespielt |
+| 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Fable xhigh | gebaut |
+| 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Fable xhigh | gebaut |
 | 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Opus 5.5 hoch | eingespielt |
 | 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Opus 5.5 hoch | eingespielt |
 | 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Opus 5.5 hoch | eingespielt |

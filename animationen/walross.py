@@ -1,230 +1,202 @@
-"""Walross: Drei dicke Walrosse im hohen Norden, von der Seite gesehen. Auf einer Eisscholle im
-dunklen Meer liegen sie eng nebeneinander; das hinterste am Rand wird hinausgedrückt und rutscht
-rückwärts ins Wasser (Platsch). Das mittlere macht sich breit. Das nasse taucht wieder auf,
-schwimmt vor der Scholle zur Lücke zwischen ihnen, hakt die weißen Stoßzähne über die Kante und
-zieht sich mühsam hoch – und rutscht zurück ins Wasser (Platsch). Die anderen schauen nur und
-rücken nicht. Beim zweiten Versuch kommt es hinauf, dreht sich und quetscht sich dazwischen, bis
-alle drei wieder eng liegen. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Walross: Zwei dicke Walrosse dösen auf der Eisscholle, die Scholle ist voll. Ein drittes schwimmt
+heran, schlägt die weißen Stoßzähne ins Eis und zieht sich Ruck um Ruck die schräge Kante hinauf.
+Oben ist kein Platz: Es drängelt, das vordere richtet sich auf und schiebt zurück – der Kletterer
+verliert den Halt, rutscht rückwärts die Kante hinunter und platscht ins Meer. Blasen steigen auf,
+er taucht wieder auf, schüttelt sich und schaut hinauf; gleich versucht er es noch einmal. Die
+Runde geht ohne Sprung in sich über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum waagerechte Bänder (Himmel, Scholle, Meer – alle
-Spalten gleich), drei Sterne, Wellen nur links im offenen Wasser. Die Walrosshaut ist sehr dunkles
-Rotbraun (Braun leuchtet auf den LEDs orange) und liegt vor einem helleren Dämmerband und der hellen
-Scholle; blasse Schnauze und weiße Stoßzähne sind der Blickfang. Anders als Eisbär (Mond, Bären
-tapsen über die Scholle), Robbe (violette Dämmerung, Eisloch) und Pinguine (Eis, Lichterkette):
-Gedränge auf zu wenig Platz, gesehen vor der Kante der Scholle. Alles, was sich wiederholt
-(Sterne, Wellen, Atem), hat eine Periode, die in 255 aufgeht.
+Neu gezeichnet (07.12.2026): Die Walrosse sind groß (17 × 7) und keilförmig – vorn die hohen
+Schultern, hinten flach bis zu den Flossen –, graubraun gedämpft (wenig Sättigung, damit sie auf den
+LEDs nicht orange leuchten) mit hellem Rand auf dem Rücken, blasser Bartschnauze und weißen
+Stoßzähnen vor dem dunklen Himmel. Der Leib folgt Spalte für Spalte dem Untergrund, darum liegt der
+Kletterer schräg auf der Kante und das Abrutschen ist eine klare Bewegung; der Kopf bleibt starr.
+Sparsam: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und spaltenweise
+komprimiert. Darum Himmel, Eis und Meer in waagerechten Bändern, drei Sterne, eine Welle, kein Mond;
+jede Einzelheit im Hintergrund kostet in allen 255 Bildern (ein Stern rund 2 KB), die Bytes gehören
+den Walrossen.
 """
-import math
-
 from basis import B, WEISS, Bild, dimmen
 
 NAME = "walross"
 TITEL = "Gedränge auf der Scholle"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 HIMMEL = (0, 4, 30)                            # oben: Nacht
-DAEMMER = (4, 18, 58)                          # darunter heller …
-HORIZONT = (14, 38, 88)                        # … und am Horizont am hellsten (dahinter die Walrosse)
+DAEMMER = (4, 16, 54)                          # darunter etwas heller, dunkler als die Walrosse
 STERN = (255, 240, 200)
-STERNE = [(5, 1, 0, 51), (27, 0, 20, 85), (55, 2, 40, 51)]          # x, y, Phase, Periode (teilt 255)
-EIS_KANTE = (150, 190, 240)                    # Oberkante der Scholle: hell
+STERNE = [(5, 1, 0, 51), (41, 0, 20, 85), (58, 1, 40, 51)]           # x, y, Phase, Periode (teilt 255)
+EIS_KANTE = (170, 205, 245)                    # Oberfläche der Scholle: hell
 EIS = (52, 92, 165)                            # Vorderseite der Scholle
+EIS_TIEF = (16, 44, 100)                       # Eis unter Wasser
 MEER = (0, 16, 52)                             # große Fläche: gedämpft
-WELLE = (0, 70, 140)
+WELLE = (0, 60, 130)
 TROPFEN = (170, 215, 255)
-HAUT = (60, 20, 12)                            # Walross: sehr dunkles Rotbraun (Stufe 7 von 31)
-FLOSSE = (34, 10, 6)                           # Flossen noch dunkler
-SCHNAUZE = (130, 100, 88)                      # blasse Schnauze mit Barthaaren
+KOERPER = (92, 74, 68)                         # Walross: Graubraun, ein Viertel Sättigung (Stufe 11 von 31)
+RUECKEN = (130, 106, 98)                       # heller Rand auf Rücken und Kopf (Stufe 16)
+DUNKEL = (50, 38, 34)                          # Flossen und Nackenfalte (Stufe 6)
+SCHNAUZE = (180, 154, 136)                     # blasse Bartschnauze
 ZAHN = (255, 255, 235)                         # Stoßzähne: weiß
 AUGE = (0, 0, 0)
 
-EIS_Y, WASSER_Y = 10, 13                       # Oberkante der Scholle, oberste Zeile des Meers
-LINKS = 14                                     # linke Kante der Scholle (rechts läuft sie aus dem Bild)
-ENG = (15, 30, 45)                             # drei liegen eng (linke Spalte der Figur)
-BREIT = 22                                     # das mittlere macht sich breit, wenn nur zwei da sind
-LUECKE = 41                                    # Mitte der Lücke zwischen den beiden
+WASSER_Y = 13                                  # oberste Zeile des Meers
+OBEN_Y = 9                                     # Oberfläche der Scholle
+RAMPE_X, SCHOLLE_X = 10, 19                    # schräge Kante von RAMPE_X bis SCHOLLE_X, dann eben
 
-FARBEN = {"r": HAUT, "d": FLOSSE, "m": SCHNAUZE, "w": ZAHN, "a": AUGE}
-
-# liegt auf dem Bauch (Blick nach rechts), 15 breit: r Haut, d Flosse, m Schnauze, w Zahn, a Auge
-LIEGT = ["......rrrrr....", "...rrrrrrrrrr..", ".rrrrrrrrrrrrar", "rrrrrrrrrrrrmmm",
-         "drrrrrrrrrrrwmw", "dd.rrrrddrr.w.w"]
-SCHAUT = ["...........rrr.", "......rrrrrrrar", "...rrrrrrrrrmmm", ".rrrrrrrrrrrwmw",
-          "rrrrrrrrrrrrw.w", "drrrrrrrrrrr...", "dd.rrrrddrr...."]           # Kopf gehoben
-# schwimmt (nur der Kopf über Wasser, Blick nach rechts)
-SCHWIMMT = ["..rrr..", ".rrrrar", "rrrrmmm", "rrrrwmw", "rrrrw.w"]
+FARBEN = {"R": RUECKEN, "b": KOERPER, "h": KOERPER, "d": DUNKEL, "f": DUNKEL, "m": SCHNAUZE,
+          "w": ZAHN, "a": AUGE}
+# Leib (Blick nach rechts), 13 Spalten: vorn hohe Schultern, hinten flach; f Vorder-, d Hinterflossen
+LEIB_EIN = [".............", "......RRRRRbb", "...RRRbbbbdbb", ".RRbbbbbbbdbb", "Rbbbbbbbbbbbb",
+            "dbbbbbbbbbbbb", "dd.bbbbbbfff."]
+LEIB_AUS = [".............", "...........bb", "...RRRRRRRdbb", ".RRbbbbbbbdbb", "Rbbbbbbbbbbbb",
+            "dbbbbbbbbbbbb", "dd.bbbbbbfff."]                         # ausgeatmet: Schultern eine Zeile tiefer
+# Kopf, 6 Spalten (ab Spalte 11 des Leibs), starr: Auge, Bartschnauze, zwei Stoßzähne bis zum Boden
+KOPF = [".RRR..", "hhhhh.", "hhhahh", "hhmmmm", ".hwmw.", "..w.w.", "..w.w."]
+FONTAENE = [(0, 1, 2, 1, 0), (1, 3, 4, 3, 1), (2, 4, 6, 4, 2), (2, 5, 7, 5, 2), (1, 3, 5, 3, 1),
+            (0, 2, 3, 2, 0), (0, 1, 1, 1, 0)]                        # Höhe je Spalte, Bild für Bild
 
 # Ablauf (Bildnummern)
-KIPPT, PLATSCH1 = 16, 30                       # das am Rand rutscht rückwärts hinunter
-RUECKT, BREIT_DA = 40, 64                      # das mittlere macht sich breit
-TAUCHT_AUF, AN_DER_LUECKE = 58, 98             # schwimmt vor der Scholle zur Lücke
-HAKT1, ZIEHT1, RUTSCHT, PLATSCH2 = 104, 112, 140, 144
-AUF2, HAKT2, ZIEHT2, OBEN = 160, 170, 178, 204
-DREHT, QUETSCHT, ENG_DA = 212, 214, 236
+KLETTERT, RUCK, RUCKE = 20, 14, 6              # sechs Rucke zu je drei Spalten die Kante hinauf
+OBEN = KLETTERT + RUCK * RUCKE                 # 104: oben angekommen
+A_WACH = 92                                    # das vordere hebt den Kopf
+DRAENGELT, SCHUBS, RUTSCHT = 110, 132, 136     # drängelt, wird zurückgeschoben, rutscht
+ZOEGERT = 10                                   # so lange rutscht er langsam und sucht Halt
+PLATSCH = RUTSCHT + ZOEGERT + 10
+AUFTAUCHT, SCHUETTELT, SCHNAUBT = 194, 210, 234
+A_LIEGT, B_LIEGT = 190, 178                    # die beiden legen den Kopf wieder ab
+N_SCHWIMMT, N_OBEN = 8, 28                     # Schnauzenspitze des Kletterers: im Wasser, oben
+A_NASE, B_NASE = 30, 45                        # die beiden auf der Scholle (Blick nach links)
 
 
-def gleiten(f, f0, f1, a, b):
-    """Wert zwischen a (bei f0) und b (bei f1), davor und danach fest."""
-    t = min(1.0, max(0.0, (f - f0) / (f1 - f0)))
-    return a + (b - a) * t
+def boden(x):
+    """Zeile der Eisoberfläche in Spalte x: die Kante steigt alle drei Spalten um eine Zeile."""
+    return OBEN_Y if x >= SCHOLLE_X else OBEN_Y + (SCHOLLE_X - x + 2) // 3
+
+
+def schwimmt(x):
+    """Untergrund für den Kletterer: im Wasser trägt ihn das Meer (nur Rücken und Kopf schauen heraus)."""
+    return min(15, boden(x))
+
+
+def rutscht(x):
+    """Beim Abrutschen: unter Wasser fällt das Eis steil ab, das Walross verschwindet ganz."""
+    return boden(x) if x >= RAMPE_X else WASSER_Y + RAMPE_X - x
+
+
+def walross(bild, nase, grund, dx=0, dy=0, links=False, ein=True, wach=True):
+    """Walross mit der Schnauzenspitze in Spalte nase. Der Leib sitzt Spalte für Spalte auf grund(x)
+    auf, der Kopf ist starr und um dx vorgestreckt, um dy gehoben. Unter Wasser ist nichts zu sehen."""
+    def spalte(c):
+        return nase + 16 - c if links else nase - 16 + c
+
+    def punkt(x, y, farbe):
+        if y < WASSER_Y:
+            bild.setze(x, y, farbe)
+
+    leib = LEIB_EIN if ein else LEIB_AUS
+    for c in range(13):
+        x = spalte(c)
+        for r, zeile in enumerate(leib):
+            if zeile[c] != ".":
+                punkt(x, grund(x) - 7 + r, FARBEN[zeile[c]])
+    ky = grund(spalte(14 + dx)) - 7 + dy                             # oberste Zeile des Kopfs
+    for c in range(11, 13 + dx):                                     # Hals und Brust unter dem Kopf
+        x = spalte(c)
+        for y in range(ky + 3, grund(x) - 1):
+            punkt(x, y, KOERPER)
+    for r, zeile in enumerate(KOPF):
+        for c, z in enumerate(zeile):
+            if z != ".":
+                punkt(spalte(11 + c + dx), ky + r, KOERPER if z == "a" and not wach else FARBEN[z])
+    return spalte(13 + dx), ky                                       # Kopfmitte, für Tropfen
 
 
 def hintergrund(bild, f):
-    bild.rechteck(0, 3, B, 4, DAEMMER)
-    bild.rechteck(0, 7, B, 6, HORIZONT)
+    bild.rechteck(0, 5, B, WASSER_Y - 5, DAEMMER)
     for x, y, phase, periode in STERNE:                              # wenige Sterne, funkeln langsam
         bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-    bild.rechteck(LINKS + 1, EIS_Y, B, 1, EIS_KANTE)
-    bild.rechteck(LINKS, EIS_Y + 1, B, 2, EIS)
     bild.rechteck(0, WASSER_Y, B, 16 - WASSER_Y, MEER)
-    schub = f * 17 // 255                                            # Wellen links im offenen Wasser
-    for x in range(LINKS):
-        ort = (x - schub) % 17
-        if ort < 3:
-            bild.setze(x, WASSER_Y, WELLE)
-        if 8 <= ort < 10:
-            bild.setze(x, WASSER_Y + 2, WELLE)
+    welle = (4 - f * 10 // 255) % 10                                 # eine Welle im offenen Wasser
+    bild.rechteck(welle, WASSER_Y + 1, 2 if welle < RAMPE_X - 2 else 0, 1, WELLE)
+    bild.rechteck(RAMPE_X - 1, WASSER_Y, B, 1, EIS_TIEF)
+    for x in range(RAMPE_X, B):                                      # Scholle mit schräger Kante
+        bild.setze(x, boden(x), EIS_KANTE)
+        bild.rechteck(x, boden(x) + 1, 1, WASSER_Y - boden(x) - 1, EIS)
 
 
-def atem(f, x):
-    """Liegend hebt und senkt sich der Rücken (je Liegeplatz eine eigene Phase)."""
-    return (f + x * 5) % 51 < 26
-
-
-def liegt(bild, f, x, schaut=False):
-    if schaut:
-        bild.figur(round(x), EIS_Y - len(SCHAUT), SCHAUT, FARBEN)
-    else:
-        figur = LIEGT if atem(f, round(x)) else ["." * 15] + LIEGT[1:]
-        bild.figur(round(x), EIS_Y - len(LIEGT), figur, FARBEN)
-
-
-def kippt(bild, x0, absacken):
-    """Liegendes Walross rutscht rückwärts über die Kante: was links der Kante ist, hängt schräg
-    hinunter (das Hinterteil zuerst) und sackt ab, was noch auf dem Eis liegt, bleibt oben; unter
-    Wasser verschwindet es."""
-    for dx in range(15):
-        x = x0 + dx
-        tief = 0 if x >= LINKS else round((LINKS - x) * 0.8 + absacken)
-        for dy, c in enumerate(LIEGT):
-            y = EIS_Y - 6 + dy + tief
-            if c[dx] != "." and y < WASSER_Y:
-                bild.setze(x, y, FARBEN[c[dx]])
-
-
-def bis_wasser(bild, x, y, zeilen):
-    """Zeichnet nur, was über dem Wasser ist."""
-    for dy, zeile in enumerate(zeilen):
-        if y + dy < WASSER_Y:
-            bild.figur(round(x), y + dy, [zeile], FARBEN)
-
-
-def von_vorn(bild, cx, kopf, bis, flossen=None):
-    """Das kletternde Walross von vorn: Kopf ab Zeile kopf, Leib bis Zeile bis (Wasser verdeckt den
-    Rest), Stoßzähne drei Pixel lang über Leib oder Eiskante, Vorderflossen auf Zeile flossen."""
-    for y in range(kopf + 3, min(bis, WASSER_Y - 1) + 1):
-        breit = 3 if y == kopf + 3 else 4
-        bild.rechteck(cx - breit, y, 2 * breit + 1, 1, HAUT)
-    for k, halb in enumerate((1, 2, 3)):                              # runder Kopf, drei Zeilen
-        if kopf + k < WASSER_Y:
-            bild.rechteck(cx - halb, kopf + k, 2 * halb + 1, 1, HAUT)
-    if kopf + 2 < WASSER_Y:
-        bild.setze(cx - 2, kopf + 2, AUGE)
-        bild.setze(cx + 2, kopf + 2, AUGE)
-    if kopf + 3 < WASSER_Y:
-        bild.rechteck(cx - 2, kopf + 3, 5, 1, SCHNAUZE)
-    for y in range(kopf + 4, kopf + 7):                              # Stoßzähne
-        if y < WASSER_Y:
-            bild.setze(cx - 1, y, ZAHN)
-            bild.setze(cx + 1, y, ZAHN)
-    if kopf + 4 < WASSER_Y:
-        bild.setze(cx, kopf + 4, SCHNAUZE)
-    if flossen is not None:
-        bild.rechteck(cx - 5, flossen, 1, 2, FLOSSE)
-        bild.rechteck(cx + 5, flossen, 1, 2, FLOSSE)
-
-
-def platsch(bild, f, start, x0):
-    """Fontäne und Tropfen, dann zwei Wellenringe."""
-    t = f - start
-    if 0 <= t < 4:                                                   # Fontäne: Mitte hoch, Seiten niedrig
-        mitte, seite = (2, 0, 4, 2, 6, 3, 3, 1)[2 * t:2 * t + 2]
-        bild.rechteck(x0 - 1, WASSER_Y - seite, 3, seite, TROPFEN)
-        bild.rechteck(x0, WASSER_Y - mitte, 1, mitte, TROPFEN)
-        bild.setze(x0, WASSER_Y - mitte, WEISS)
-    if 2 <= t < 14:
-        for k in range(4):
-            w = math.pi * (0.2 + 0.6 * k / 3)
-            x = x0 + math.cos(w) * t * 0.8
-            y = WASSER_Y - 5 - math.sin(w) * t * 1.1 + 0.13 * t * t
-            if y < WASSER_Y:
-                bild.setze(x, y, dimmen(TROPFEN, 1 - max(0, t - 6) / 12))
-    if 2 <= t < 12:
-        for richtung in (-1, 1):
-            bild.rechteck(round(x0 + richtung * (1 + t * 0.7)), WASSER_Y, 2, 1, TROPFEN if t < 6 else WELLE)
+def platsch(bild, t, x0):
+    """Fontäne mit Schaumkrone, Tropfen im Bogen und ein Wellenring; das Wasser schwappt die Kante hinauf."""
+    if 0 <= t < len(FONTAENE):
+        for k, h in enumerate(FONTAENE[t]):
+            bild.rechteck(x0 - 2 + k, WASSER_Y - h, 1, h, TROPFEN)
+            if h > 1:
+                bild.setze(x0 - 2 + k, WASSER_Y - h, WEISS)
+    if 3 <= t < 18:
+        for vx, vy in ((-1.0, 1.1), (-0.4, 1.6), (0.5, 1.5), (1.1, 1.1)):
+            y = WASSER_Y - 6 - vy * (t - 3) + 0.12 * (t - 3) ** 2
+            if y < WASSER_Y - 0.5:
+                bild.setze(x0 + vx * (t - 1), y, dimmen(TROPFEN, 1 if t < 10 else 0.6))
+    if 4 <= t < 20:
+        bild.rechteck(round(x0 - 1 - t * 0.4), WASSER_Y, 2, 1, TROPFEN if t < 10 else WELLE)
+        if t < 10:
+            bild.setze(RAMPE_X + (t - 4) // 2, boden(RAMPE_X + (t - 4) // 2), TROPFEN)
 
 
 def kletterer(bild, f):
-    """Walross A: liegt am Rand, rutscht ab, schwimmt zur Lücke, klettert zweimal, quetscht sich."""
-    if f < KIPPT:
-        liegt(bild, f, ENG[0])
-    elif f < PLATSCH1 + 2:                                           # rückwärts über die Kante
-        t = f - KIPPT
-        if t < 12:                                                   # langsam, bis es kippt
-            kippt(bild, round(ENG[0] - 0.75 * t), 0)
-        else:                                                        # dann schnell hinein
-            kippt(bild, round(ENG[0] - 9 - 2.5 * (t - 12)), 1.5 * (t - 12))
-    elif f < TAUCHT_AUF:
-        pass                                                         # unter Wasser
-    elif f < AN_DER_LUECKE:                                          # schwimmt zur Lücke
-        x = gleiten(f, TAUCHT_AUF + 4, AN_DER_LUECKE, 1, LUECKE - 4)
-        tief = max(0, 3 - (f - TAUCHT_AUF))
-        nickt = (f // 5) % 2
-        bis_wasser(bild, x, WASSER_Y - 4 + tief + nickt, SCHWIMMT)
-    elif f < HAKT1:                                                  # von vorn, reckt den Kopf zur Kante
-        von_vorn(bild, LUECKE, round(gleiten(f, AN_DER_LUECKE + 2, HAKT1, WASSER_Y - 4, EIS_Y - 4)), 20)
-    elif f < ZIEHT1:                                                 # Zähne über die Kante
-        von_vorn(bild, LUECKE, EIS_Y - 4, 20, flossen=EIS_Y if f >= HAKT1 + 4 else None)
-    elif f < RUTSCHT:                                                # zieht sich mühsam hoch
-        t = f - ZIEHT1
-        stufe = min(3, t // 7)
-        ruck = 1 if t % 7 >= 5 and stufe < 3 else 0                 # rutscht jedes Mal ein Stück zurück
-        von_vorn(bild, LUECKE, EIS_Y - 4 - stufe + ruck, 20, flossen=EIS_Y)
-    elif f < PLATSCH2:                                               # rutscht ab
+    """Die Hauptfigur: schwimmt, klettert in Rucken, drängelt, rutscht ab, taucht auf, schüttelt sich."""
+    if f < KLETTERT:                                                 # treibt auf die Kante zu
+        walross(bild, N_SCHWIMMT + f // 10, schwimmt)
+    elif f < OBEN:                                                   # Ruck um Ruck hinauf
+        k, t = divmod(f - KLETTERT, RUCK)
+        n0 = N_SCHWIMMT + 2 + 3 * k
+        if t < 5:                                                    # Kopf hoch, vor, Zähne ins Eis
+            walross(bild, n0, schwimmt, dx=min(3, t + 1), dy=(-1, -2, -2, -1, 0)[t])
+        else:                                                        # zieht den Leib nach
+            zug = min(3, (t - 3) // 2)
+            walross(bild, n0 + zug, schwimmt, dx=3 - zug, ein=t < 11 or t % 2 == 0)
+    elif f < DRAENGELT:                                              # oben: schnauft
+        walross(bild, N_OBEN, schwimmt, ein=(f // 3) % 2 == 0)
+    elif f < SCHUBS:                                                 # drängelt gegen das vordere
+        walross(bild, a_nase(f) - 1, schwimmt)
+    elif f < RUTSCHT:                                                # wird zurückgeschoben
+        walross(bild, a_nase(f) - 1, schwimmt, dy=-2)
+    elif f < AUFTAUCHT:                                              # rutscht rückwärts ins Wasser
         t = f - RUTSCHT
-        von_vorn(bild, LUECKE, EIS_Y - 7 + t * 2, 20, flossen=EIS_Y + t if t < 2 else None)
-    elif f < AUF2:
-        pass
-    elif f < HAKT2:                                                  # taucht auf und schüttelt sich
-        t = f - AUF2
-        kopf = WASSER_Y - 4 + max(0, 3 - t) if t < 8 else round(gleiten(t, 7, 10, WASSER_Y - 4, EIS_Y - 4))
-        von_vorn(bild, LUECKE + (3 <= t < 8 and (t // 2) % 2 * 2 - 1), kopf, 20)
-    elif f < ZIEHT2:
-        von_vorn(bild, LUECKE, EIS_Y - 4, 20, flossen=EIS_Y if f >= HAKT2 + 3 else None)
-    elif f < OBEN:                                                   # zweiter Versuch: hinauf
-        t = f - ZIEHT2
-        stufe = min(5, t // 5)
-        if stufe < 4:
-            von_vorn(bild, LUECKE, EIS_Y - 4 - stufe, 20, flossen=EIS_Y)
-        else:                                                        # Bauch über die Kante
-            von_vorn(bild, LUECKE, EIS_Y - 8 + (stufe - 4), EIS_Y + 1 - (stufe - 4) * 2)
-    elif f < DREHT:                                                  # sitzt oben in der Lücke
-        von_vorn(bild, LUECKE, EIS_Y - 7, EIS_Y - 1)
-    elif f < ENG_DA:                                                 # dreht sich und quetscht sich
-        x = round(gleiten(f, QUETSCHT, ENG_DA - 4, LUECKE - 7, ENG[1]))
-        liegt(bild, f, x - ((f // 2) % 2 if f < ENG_DA - 4 else 0))
-    else:
-        liegt(bild, f, ENG[1])
+        if t < ZOEGERT:                                              # erst langsam, sucht Halt
+            n, dy = round(27 - 0.2 * t), -2 + (t // 2) % 2
+        else:                                                        # dann schnell
+            n, dy = round(25 - 0.12 * (t - ZOEGERT) ** 2), -2
+        if n > -3:
+            walross(bild, n, rutscht, dy=dy)
+            if ZOEGERT <= t and n > RAMPE_X + 1:                     # Eis spritzt vor den Zähnen
+                bild.setze(n + 2, boden(n + 2) - 1 - f % 2, EIS_KANTE)
+    else:                                                            # taucht auf, schüttelt sich, treibt
+        t = f - AUFTAUCHT
+        tief = max(0, 7 - t // 2)
+        wippt = 1 if 16 <= t < 56 and ((t - 16) // 8) % 2 else 0
+        s = f - SCHUETTELT
+        kx, ky = walross(bild, N_SCHWIMMT, lambda x: schwimmt(x) + tief + wippt,
+                         dx=(s // 2) % 2 if 0 <= s < 14 else 0)
+        if 0 <= s < 14:                                              # Tropfen fliegen vom Kopf
+            for seite in (-1, 1):
+                bild.setze(kx + seite * (3 + s % 7), ky + 1 - (s % 7) // 2, TROPFEN)
+        p = f - SCHNAUBT
+        if 0 <= p < 9:                                               # schnaubt: Atemwolke vor der Schnauze
+            bild.setze(kx + 4 + p // 3, ky + 2 - p // 2, dimmen(TROPFEN, 1 if p < 6 else 0.5))
+            if p < 6:
+                bild.setze(kx + 5 + p // 3, ky + 3 - p // 3, TROPFEN)
 
 
-def mittleres_x(f):
-    """Walross B: liegt in der Mitte, macht sich breit, wird an den Rand gedrückt."""
-    if f < RUECKT:
-        return ENG[1]
-    if f < QUETSCHT:
-        return round(gleiten(f, RUECKT, BREIT_DA, ENG[1], BREIT))
-    return round(gleiten(f, QUETSCHT, ENG_DA - 4, BREIT, ENG[0]))
+def a_nase(f):
+    """Schnauzenspitze des vorderen Walrosses auf der Scholle: wird weggedrängt, schiebt zurück."""
+    if f < DRAENGELT:
+        return A_NASE
+    if f < DRAENGELT + 9:                                            # der Kletterer schiebt es zurück
+        return A_NASE + min(2, (f - DRAENGELT) // 3)
+    if f < SCHUBS:                                                   # hin und her
+        return A_NASE + 2 - (f // 3) % 2
+    if f < SCHUBS + 4:                                               # es schiebt zurück
+        return A_NASE + 2 - (f - SCHUBS + 1)
+    return min(A_NASE, A_NASE - 2 + max(0, f - PLATSCH - 4) // 4)    # und rückt wieder an seinen Platz
 
 
 def bilder():
@@ -232,15 +204,27 @@ def bilder():
     for f in range(255):
         bild = Bild(HIMMEL)
         hintergrund(bild, f)
-        # C: rechts, rührt sich nicht, hebt nur den Kopf
-        liegt(bild, f, ENG[2], schaut=ZIEHT1 + 10 <= f < PLATSCH2 + 12)
-        if f >= DREHT:                                               # quetscht sich unter B hinein
-            kletterer(bild, f)
-            liegt(bild, f, mittleres_x(f), schaut=DREHT <= f < ENG_DA)
+        a = a_nase(f)
+        # B: hinten, Kopf auf dem Hinterteil von A; wird wach, wenn gedrängelt wird
+        b_wach = DRAENGELT + 4 <= f < B_LIEGT
+        walross(bild, max(B_NASE, a + 15), lambda x: OBEN_Y, links=True, dy=-2 if b_wach else 0,
+                ein=(f + 20) % 51 < 26, wach=b_wach)
+        # A: vorn an der Kante, hebt den Kopf, richtet sich auf, schiebt zurück, schaut hinterher
+        if f < A_WACH or f >= A_LIEGT:
+            a_dy = 0
+        elif SCHUBS - 8 <= f < SCHUBS:
+            a_dy = -3
+        elif SCHUBS <= f < RUTSCHT + 2:
+            a_dy = 0
         else:
-            liegt(bild, f, mittleres_x(f), schaut=PLATSCH1 - 4 <= f < PLATSCH1 + 6 or HAKT1 <= f < ZIEHT1 + 6)
-            kletterer(bild, f)
-        platsch(bild, f, PLATSCH1, 7)
-        platsch(bild, f, PLATSCH2, LUECKE)
+            a_dy = -1 if f < A_WACH + 2 else -2
+        walross(bild, a, lambda x: OBEN_Y, links=True, dy=a_dy, ein=f % 51 < 26,
+                wach=A_WACH <= f < A_LIEGT + 14)
+        kletterer(bild, f)
+        platsch(bild, f - PLATSCH, 7)
+        for x, start in ((6, PLATSCH + 12), (3, PLATSCH + 20), (5, PLATSCH + 28)):   # Blasen steigen auf
+            t = f - start
+            if 0 <= t < 10:
+                bild.setze(x, 15 - t // 4, TROPFEN if t >= 8 else WELLE)
         liste.append(bild)
     return liste

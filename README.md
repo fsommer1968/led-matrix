@@ -401,8 +401,8 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | Raben streiten um die Nuss | 45.7 |
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | Dachs schaut aus dem Bau | 68.3 |
 | [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | Eisbrecher im Packeis | 57.6 |
-| [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | Polarfuchs im Schneesturm | 37.8 |
-| [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | Gedränge auf der Scholle | 59.3 |
+| [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | Polarfuchs im Schneesturm | 56.7 |
+| [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | Gedränge auf der Scholle | 74.5 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | Rentierherde im hohen Norden | 71.7 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | Silvester | Sternsinger ziehen von Tür zu Tür | 73.8 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | Silvester | Drei Könige folgen dem Stern | 74.8 |

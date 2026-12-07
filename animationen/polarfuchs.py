@@ -1,293 +1,277 @@
-"""Polarfuchs im Schneesturm: Hoher Norden, ein Schneesturm tobt, alles ist weiß. Schräge Flocken
-jagen von links oben nach rechts unten durch das Weiß – und mitten darin öffnen sich zwei dunkle Augen
-über einer schwarzen Nase und blinzeln: Der weiße Polarfuchs ist im Schneetreiben unsichtbar. Dann
-legt sich der Sturm, von oben her klart der Himmel auf, Sterne und ein grünes Nordlicht erscheinen,
-und im Schnee zeichnen sich die Umrisse des Fuchses als bläulicher Schatten ab. Er dreht den Kopf,
-lauscht mit schief gelegtem Kopf in den Schnee, duckt sich und springt im hohen Bogen – vor dem
-Nachthimmel leuchtet er weiß – kopfüber in den Schnee. Nur der buschige Schwanz schaut heraus und
-wedelt. Er taucht mit einer Maus im Maul wieder auf, schluckt sie hinunter, schüttelt sich den Schnee
-aus dem Fell und schaut zufrieden her. Der Sturm frischt wieder auf, der Himmel verschwindet im Weiß,
-die Umrisse verblassen, noch ein Blinzeln, dann schließt er die Augen – nur das Schneetreiben bleibt.
-255 Bilder, die Runde geht ohne Sprung in sich über.
+"""Polarfuchs im Schneesturm: Dunkle Sturmnacht, der Wind jagt Schneefahnen quer durchs Bild. Links
+liegt eine Schneewehe – darin zwei Augen und eine Nase, die blinzeln und sich umsehen: der
+eingeschneite Polarfuchs. Die Ohren stoßen durch den Schnee, er schüttelt sich frei, steht weiß
+vor dem dunklen Himmel, duckt sich und springt in hohem Bogen kopfüber in die Wehe rechts
+(Mäusesprung): Schnee stiebt, nur Hinterläufe und Rute ragen heraus und zappeln. Er zieht sich
+heraus, schüttelt sich, trabt zurück in seine Kuhle, legt sich hin und wird wieder zugeweht, bis
+nur Augen und Nase bleiben – 255 Bilder, die Runde schließt ohne Sprung.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ist der Sturm eine einzige weiße Fläche mit wenigen
-kurzen schrägen Flockenstreifen statt vieler Punkte; Schnee, Nebel und Fell haben dieselbe Farbe,
-der Fuchs ist nur Umriss. Der Himmel klart zeilenweise in vier deutlichen Stufen auf (waagerechte
-Streifen kosten nichts), das Nordlicht ist ein ruhiges waagerechtes Band, das in der Helligkeit atmet
-und an dem ein heller Schimmer entlangwandert (kostet nur zwei Spalten), dazu drei Sterne. Die
-Flocken laufen auf Bahnen, deren Länge in 255 Bildern aufgeht.
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum ein einfarbiger dunkler Himmel, der Boden in zwei Flächen, der
+Sturm aus wenigen waagerechten Strichen (gleiche Nachbarspalten) statt aus Flocken; dicht weht er
+nur, solange der Fuchs in der Wehe liegt, im Sprung lässt er nach. Der Fuchs ist das einzige reine
+Weiß im Bild, der Schnee ist gedämpft bläulich.
 """
-import math
-
-from basis import B, H, NACHTBLAU, Bild, mischen
+from basis import B, SCHWARZ, WEISS, Bild
 
 NAME = "polarfuchs"
 TITEL = "Polarfuchs im Schneesturm"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
-WEISS_FLAECHE = (135, 145, 185)                # Sturm, Schnee und Fell: dieselbe Farbe (der Fuchs ist unsichtbar)
-FLOCKE = (230, 236, 255)                       # Flockenstreifen, deutlich heller
-SCHATTEN = (62, 78, 150)                       # Umriss des Fuchses: bläulicher Schatten
-TIEF = (36, 46, 105)                           # dunklerer Schatten (Läufe, Loch)
-AUGE = (0, 0, 0)
-NASE = (0, 0, 0)
-MAUS = (60, 30, 10)                            # Maus: dunkles Braun (auf den LEDs braun, nicht orange)
-MAUS_SCHWANZ = (150, 70, 100)
-# Himmel in deutlichen Stufen vom Sturm-Weiß zur Polarnacht
-HIMMEL = [WEISS_FLAECHE, (82, 90, 135), (36, 42, 88), (12, 14, 52), NACHTBLAU]
-HIMMEL_ZEILEN = 5                              # Zeilen 0–4 Himmel, ab Zeile 5 Schnee
-NORDLICHT = (0, 150, 70)
-NORDLICHT_HELL = (60, 255, 150)
-NORDLICHT_BAND = [(1, 0, 38), (2, 26, 64)]       # Zeile, von x, bis x
-STERN = (255, 240, 200)
-STERNE = [(7, 0, 0, 51), (33, 4, 20, 85), (58, 1, 37, 51)]          # x, y, Phase, Periode (teilen 255)
+HIMMEL = (8, 12, 40)                           # dunkle Sturmnacht (große Fläche)
+BODEN = (62, 74, 120)                          # Schneedecke, gedämpft
+SCHNEE = (150, 165, 215)                       # Oberkante, Wehen, stiebender Schnee
+SCHATTEN = (125, 138, 185)                     # Bauch und hintere Läufe des Fuchses
+FAHNE_HELL = (95, 108, 160)                    # Schneefahnen im Wind
+FAHNE_DUNKEL = (45, 55, 100)
+FARBEN = {"w": WEISS, "t": WEISS, "s": SCHATTEN, "a": SCHWARZ, "k": SCHWARZ, "n": SCHNEE}
 
-# ── Fuchs (Blick nach rechts) ──────────────────────────────────────
-# o Umriss (Schatten), d dunkler Schatten, f Fell (= Schnee), a Auge, k Nase, m Maus, s Mausschwanz,
-# w aufstiebender Schnee
-KOERPER = ["....ooooooooo..",              # Rumpf mit buschigem Schwanz, der links herabhängt
-           "...offfffffffo.",
-           ".oooffffffffffo",
-           "offfofffffffffo",
-           "offffoooooooooo",
-           ".ooo..do...do..",
-           "......do...do.."]
-KOERPER_Y = 8                                  # Oberkante des Rumpfs; die Läufe stehen auf Zeile 14
-# Köpfe, an den Rumpf gesetzt: (Zeilen, dx, dy) relativ zur Rumpfecke
-KOPF_VORN = ["oo.oo",                          # schaut her: im Sturm sieht man nur Augen und Nase
-             "offfo",
-             "oafao",
-             ".ofo.",
-             "..k.."]
-KOPF_SEITE = ["..o.o...",                      # Profil: horcht nach rechts
-              ".offfo..",
-              "offafoo.",
-              "offffffk",
-              "....ooo."]
-KOPF_OHR = [".o...o..",                        # … ein Lauscher dreht sich
-            ".offfo..",
-            "offafoo.",
-            "offffffk",
-            "....ooo."]
-KOPF_LAUSCHT = [".o.o....",                    # schief gelegt, die Nase zum Schnee
-                "offfo...",
-                "offafo..",
-                ".offffo.",
-                "..oofk.."]
-KOPF_MAUS = ["..o.o....",                      # mit der Maus quer im Maul
-             ".offfo...",
-             "offafoo..",
-             "offffffk.",
-             "...ooommm",
-             "........s"]
-KOPF_MAUS_2 = ["..o.o....",                    # … die Maus zappelt
-               ".offfo...",
-               "offafoo..",
-               "offffffk.",
-               "..smmmoo.",
-               "........."]
-KOPF_KAUT = ["..o.o...",                       # schluckt
-             ".offfo..",
-             "offzfoo.",
-             "offffffk",
-             "....ooo."]
-KOEPFE = {"vorn": (KOPF_VORN, 11, -3), "seite": (KOPF_SEITE, 10, -3), "ohr": (KOPF_OHR, 10, -3),
-          "lauscht": (KOPF_LAUSCHT, 11, -1), "maus": (KOPF_MAUS, 10, -3), "maus2": (KOPF_MAUS_2, 10, -3),
-          "kaut": (KOPF_KAUT, 10, -3)}
-# Sprung (Bezug: Mitte des Sprites): stößt sich ab, oben gestreckt, stürzt, kopfüber
-STEIGT = ["..........o.o",
-          ".........offo",
-          "........offafo",
-          ".......offffffk",
-          "......offffo...",
-          "..oo.offffo....",
-          ".offoffffo.....",
-          "offfffood......",
-          ".ooo.d.........",
-          ]
-GIPFEL = ["......ooooooo...",
-          "..ooooffffffffo.o",
-          ".offfffffffffffoo",
-          "offfooodooodfoffo",
-          ".ooo........oafo.",
-          "............ofk..",
-          ]
-STUERZT = ["oo..........",
-           "ofo.........",
-           "offoo.......",
-           ".ofoffo.....",
-           "..offffo....",
-           "...offffo...",
-           "....dofffo..",
-           ".....d.offo.",
-           "......ofafo.",
-           ".......ofo..",
-           "........k...",
-           ]
-KOPFUEBER = [".oo..",
-             "offo.",
-             "offo.",
-             ".ofoo",
-             ".offo",
-             ".offo",
-             ".ofdo",
-             "offo.",
-             "ofao.",
-             ".ok..",
-             ]
-SCHWANZ = [[".oo..", "offo.", "offo.", ".ofo."],   # buschig, schaut aus dem Schnee und wedelt
-           ["oo...", "offo.", ".offo", "..ofo"],
-           ["...oo", "..ofo", ".offo", ".ofo."]]
-LOCH = ["dddddd"]
+BODEN_Y = 13                                   # Oberkante der Schneedecke; Pfoten stehen auf Zeile 12
 
-FARBEN_FIX = {"a": AUGE, "k": NASE, "m": MAUS, "s": MAUS_SCHWANZ, "w": FLOCKE}
+# ── Ablauf (Bildnummern) ───────────────────────────────────────────
+T_OHREN = 42                                   # bis hier: nur Augen und Nase in der Wehe
+T_FREI = 48                                    # schüttelt den Schnee ab
+T_SITZT = 54                                   # setzt sich auf (von vorn)
+T_STEHT = 60                                   # steht, Blick nach rechts
+T_KAUERT = 72                                  # duckt sich zum Sprung
+T_SPRUNG = 82                                  # Sprung, 22 Bilder
+T_STECKT = 104                                 # steckt kopfüber in der Wehe rechts
+T_HERAUS = 140                                 # zieht sich heraus, schüttelt sich
+T_WENDET = 148                                 # sitzt kurz von vorn
+T_TRAB = 154                                   # trabt zurück nach links
+T_HEIM = 192                                   # sitzt in der Kuhle
+T_LIEGT = 200                                  # liegt, noch weiß
+T_SCHNEIT = 218                                # wird zugeweht, Zeile um Zeile von unten
+T_ZU = 247                                     # ab hier wie Bild 0
+SPRUNG_BILDER = T_STECKT - T_SPRUNG
 
-# ── Ablauf ─────────────────────────────────────────────────────────
-A_X = 6                                        # hier steht der Fuchs am Anfang (Rumpfecke)
-LANDE_X = 46                                   # Mitte der Stelle, an der er in den Schnee taucht
-B_X = LANDE_X - 13                             # dort steht er nach dem Auftauchen (Kopf über dem Loch)
-AUGEN_AUF, STURM_LEGT, KLAR = 6, 56, 94        # Augen öffnen sich, Sturm lässt nach, Himmel klar
-DREHT, OHR, LAUSCHT, DUCKT_AB = 100, 110, 116, 132
-SPRUNG, LANDUNG = 138, 156
-SCHWANZ_BIS, AUF, RAUS, SCHLUCKT, SCHUETTELT, SCHAUT = 182, 186, 192, 206, 214, 226
-STURM_KOMMT, AUGEN_ZU = 222, 248
-BLINZELN = (24, 25, 42, 43, 78, 79, 102, 103, 230, 231, 240, 241)
+# ── Lager links: Wehe über dem liegenden Fuchs, darunter die Kuhle ─
+LAGER_X = 7
+WEHE = [1, 2, 3, 3, 4, 5, 5, 5, 5, 5, 5, 5, 4, 3, 3, 2, 1]            # Höhe je Spalte, zugeschneit
+KUHLE = [1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1]           # leeres Lager mit zwei Rändern
+ZIEL_X = 44                                    # Wehe rechts, in die er springt
+ZIEL = [1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 2, 2, 1, 1, 1]
 
+# ── Fuchs (Blick nach rechts): w Fell, t Rute, s Schatten, a Auge, k Nase ──
+STEHT = ["...............w.w...",
+         "..............wwwww..",
+         ".ttt..........wwawwk.",
+         "ttttt..wwwwwwwwwwww..",
+         "tttttwwwwwwwwwwwww...",
+         "tttttwwwwwwwwwwww....",
+         ".tts..wsssssssssw....",
+         "......ww.ss..ww.ss...",
+         "......ww.ss..ww.ss..."]
+TRAB_A = STEHT[:8] + [".....ww...ss.ww...ss."]
+TRAB_B = STEHT[:8] + [".......wwss...wwss..."]
+KAUERT = [".....................",
+          ".....................",
+          ".tt.............w.w..",
+          "tttt...........wwwww.",
+          "ttttt..wwwww...wwawwk",
+          ".ttttwwwwwwwwwwwwwww.",
+          "..ttwwwwwwwwwwwwwww..",
+          "....wwssssssssswww...",
+          "....www.ss....www.ss."]
+AUF = ["................w.w...",               # steigt: Vorderläufe voraus, Hinterläufe gestreckt
+       "...............wwwww..",
+       "...........wwwwwwawwk.",
+       ".......wwwwwwwwwwww...",
+       ".tt.wwwwwwwwwwwwww....",
+       "ttttwwwwwwwwwwww.ww...",
+       "tttttwwwwwwww.....ww..",
+       ".ttt.wwww.............",
+       "....ww.ss.............",
+       "...ww.ss.............."]
+OBEN = ["........wwwwww........",              # Scheitel: gewölbter Rücken, Läufe angezogen
+        ".tt..wwwwwwwwwww......",
+        "ttttwwwwwwwwwwww.w.w..",
+        "ttttwwwwwwwwwwwwwwwww.",
+        ".tt.wwwsssss.wwwwwawwk",
+        "....ww.ss....ww.wwww..",
+        "....w..s....ww........"]
+AB = ["..tt................",                 # taucht ab: Kopf und Vorderpfoten voran, Rute oben
+      ".ttttwwww...........",
+      ".ttttwwwwwww........",
+      "..ttwwwwwwwwww......",
+      "...ww.wwwwwwww......",
+      "..ww.ss..wwwwwww.w..",
+      "...........wwwwwww..",
+      "............wwwwaww.",
+      ".............wwwwwwk",
+      "..............ww.ww.",
+      "...............w..w."]
+STECKT_A = [".........ttt..",                   # nur das Hinterteil ragt aus dem Schnee:
+            "ww..ww..ttttt.",                   # dünne Läufe strampeln nach links, buschige Rute steht hoch
+            ".w..w...ttttt.",
+            "..w..w..tttt..",
+            "..ww.w.ttt....",
+            "..wwwwwwww....",
+            "..wwwwwwww....",
+            "...wwwwww.....",
+            "...wwwwww.....",
+            "...wwwwww.....",
+            "...wwwwww.....",
+            "...wwwwww....."]
+STECKT_B = ["..............",                   # Läufe gerade hoch, Rute kippt nach rechts
+            ".ww.ww.....tt.",
+            "..w..w...ttttt",
+            "..w..w..tttttt",
+            "..ww.ww.tttttt",
+            "..wwwwwwwttt..",
+            "..wwwwwwww....",
+            "...wwwwww.....",
+            "...wwwwww.....",
+            "...wwwwww.....",
+            "...wwwwww.....",
+            "...wwwwww....."]
+SITZT = ["..w.....w..",                         # von vorn
+         "..ww...ww..",
+         "..wwwwwww..",
+         ".wwawwwaww.",
+         "..wwwwwww..",
+         "...wwkww...",
+         "..wwwwwww..",
+         ".wwwswswwwt",
+         ".wwwswswwtt"]
 
-def sturm(f):
-    """Stärke des Sturms 0…1 (am Rand der Runde voll)."""
-    if f < STURM_LEGT:
-        return 1.0
-    if f < KLAR:
-        return 1 - (f - STURM_LEGT) / (KLAR - STURM_LEGT)
-    if f < STURM_KOMMT:
-        return 0.0
-    return min(1.0, (f - STURM_KOMMT) / (AUGEN_ZU - 6 - STURM_KOMMT))
+# ── Sturm: Zeile, Phase, Tempo (Pixel je Bild), Länge, hell; Umlauf 85 Spalten ──
+UMLAUF = 85                                    # 255 · Tempo ist immer ein Vielfaches von 85
+FAHNEN_IMMER = [(1, 0, 4, 5, 1), (4, 37, 3, 4, 0), (7, 61, 5, 6, 1), (9, 20, 3, 4, 0), (11, 70, 4, 5, 0),
+                (2, 55, 5, 6, 0)]
+FAHNEN_DICHT = [(0, 50, 3, 4, 0), (2, 14, 5, 6, 0), (3, 75, 4, 5, 1), (5, 30, 4, 4, 0),
+                (6, 5, 3, 5, 1), (8, 44, 4, 5, 0), (10, 66, 5, 6, 1), (11, 9, 3, 4, 0),
+                (4, 22, 5, 5, 0), (7, 80, 3, 4, 1)]
+DICHT_AB, DICHT_BIS = 200, 40                  # Fahnen, die in dieser Zeit ins Bild kommen
+
+# stiebender Schnee: Start, x, y, vx, vy
+STAUB = ([(T_FREI + k // 2, 15 + dx, 8, dx * 0.22, -1.0 + abs(dx) * 0.1) for k, dx in enumerate((-5, 5, -2, 3, -7, 7))]
+         + [(T_STECKT, 51 + dx, 10, dx * 0.3, -1.5 + abs(dx) * 0.15) for dx in (-5, -3, -1, 2, 4, 6)]
+         + [(T_HERAUS + 2 + k, 48 + dx, 5, dx * 0.4, -0.6) for k, dx in enumerate((-2, 2, -1, 3))])
+STAUB_DAUER = 9
 
 
-def farben(f):
-    """Der Umriss tritt in drei deutlichen Stufen aus dem Weiß hervor."""
-    t = round((1 - sturm(f)) * 3) / 3
-    return {"o": mischen(WEISS_FLAECHE, SCHATTEN, t), "d": mischen(WEISS_FLAECHE, TIEF, t),
-            "f": WEISS_FLAECHE, "z": mischen(WEISS_FLAECHE, SCHATTEN, t), **FARBEN_FIX}
+def sturm(bild, f):
+    for i, (zeile, phase, tempo, laenge, hell) in enumerate(FAHNEN_IMMER + FAHNEN_DICHT):
+        p = (phase + tempo * f) % UMLAUF
+        if i >= len(FAHNEN_IMMER):
+            start = (f - p // tempo) % 255     # Bild, in dem die Fahne rechts hereinkam
+            if not (start >= DICHT_AB or start < DICHT_BIS):
+                continue
+        y = zeile + p // 30                    # der Wind drückt sie langsam nach unten
+        if y >= BODEN_Y:
+            continue
+        for k in range(laenge):
+            bild.setze(B + 6 - p + k, y, FAHNE_HELL if hell else FAHNE_DUNKEL)
 
 
-def zeichne(bild, x0, y0, zeilen, fb, unter=H):
-    """Sprite zeichnen; Pixel ab Zeile `unter` (im Schnee) bleiben verborgen."""
-    for dy, zeile in enumerate(zeilen):
-        for dx, c in enumerate(zeile):
-            y = y0 + dy
-            if c != "." and y < unter:
-                bild.setze(x0 + dx, y, fb[c])
+def haufen(bild, x0, hoehen, farbe, ab_zeile=0):
+    for dx, h in enumerate(hoehen):
+        for y in range(max(BODEN_Y - h, ab_zeile), BODEN_Y):
+            bild.setze(x0 + dx, y, farbe)
 
 
-def himmel(bild, f):
-    """Der Himmel klart von oben her in Stufen auf (jede Zeile eine Farbe)."""
-    n = int((1 - sturm(f)) * 8)
-    for y in range(HIMMEL_ZEILEN):
-        bild.rechteck(0, y, B, 1, HIMMEL[max(0, min(4, n - y))])
-    if n >= 8:                                  # klare Nacht: Nordlicht atmet, Sterne funkeln
-        atmen = 0.5 + 0.5 * math.sin(2 * math.pi * f / 51)
-        nl = mischen(HIMMEL[4], NORDLICHT, (2 + round(atmen * 2)) / 4)
-        x = f // 2 % 80 - 12                    # ein hellerer Schimmer wandert das Band entlang
-        for y, von, bis in NORDLICHT_BAND:
-            bild.rechteck(von, y, bis - von, 1, nl)
-            s0, s1 = max(von, x - (y - 1) * 16), min(bis, x - (y - 1) * 16 + 10)
-            bild.rechteck(s0, y, s1 - s0, 1, NORDLICHT_HELL)
-        for x, y, phase, periode in STERNE:
-            hell = (f + phase) % periode < periode * 0.7
-            bild.setze(x, y, STERN if hell else mischen(STERN, NACHTBLAU, 0.5))
-
-
-FLOCKEN = [(3, 0), (40, 5), (70, 11), (22, 8), (55, 2), (12, 13), (80, 6), (31, 15)]   # Start: x (Bahn 85), y (Bahn 17)
-STILLE = [(9, 3), (27, 11), (50, 7), (61, 14)]                                         # leise fallende Flocken
-
-
-def flocken(bild, f):
-    """Im Sturm kurze schräge Streifen (je Bild 3 nach rechts, 1 nach unten), bei Ruhe wenige
-    senkrecht sinkende Flocken; alle Bahnen gehen in 255 Bildern auf."""
-    s = sturm(f)
-    for x0, y0 in FLOCKEN[:round(s * len(FLOCKEN))]:
-        x = (x0 + 3 * f) % 85 - 10
-        y = (y0 + f) % 17 - 1
-        for k, (dx, dy) in enumerate([(0, 0), (-1, 0), (-2, -1), (-3, -1)]):
-            bild.setze(x + dx, y + dy, FLOCKE)
-    if s < 0.5:
-        for x0, y0 in STILLE:
-            bild.setze(x0, (y0 + f // 5) % 17 - 1, FLOCKE)
-
-
-def stehen(bild, f, x, kopf, fb, kopf_dx=0, wackeln=0):
-    sprite, dx, dy = KOEPFE[kopf]
-    zeichne(bild, x + wackeln, KOERPER_Y, KOERPER, fb)
-    kfb = dict(fb)
-    if f in BLINZELN:
-        kfb["a"] = WEISS_FLAECHE
-    zeichne(bild, x + dx + kopf_dx - wackeln, KOERPER_Y + dy, sprite, kfb)
-
-
-def fuchs(bild, f):
-    fb = farben(f)
-    if f < AUGEN_AUF or f >= AUGEN_ZU:          # Augen zu: nur Weiß
+def lager(bild, f):
+    """Das Lager links: leere Kuhle, liegender weißer Fuchs oder zugewehte Wehe mit Augen und Nase."""
+    liegt = f < T_SITZT or f >= T_LIEGT
+    if not liegt:
+        haufen(bild, LAGER_X, KUHLE, SCHNEE)
         return
-    if f < DUCKT_AB:                             # steht am Anfangsort
-        if f < DREHT:
-            blick = -1 if 30 <= f < 38 else (1 if 52 <= f < 62 else 0)
-            stehen(bild, f, A_X, "vorn", fb, blick)
-        else:
-            kopf = "seite" if f < OHR else ("ohr" if f < LAUSCHT else "lauscht")
-            if f in (LAUSCHT + 6, LAUSCHT + 7):
-                kopf = "ohr"
-            stehen(bild, f, A_X, kopf, fb)
-        return
-    if f < SPRUNG:                               # duckt sich, das Hinterteil wackelt
-        zeichne(bild, A_X + (f % 2 if f >= DUCKT_AB + 2 else 0), KOERPER_Y + 1, KOERPER[:6], fb)
-        zeichne(bild, A_X + 12, KOERPER_Y + 1, KOPF_LAUSCHT, fb)
-        return
-    if f < LANDUNG:                              # hoher Bogen vor dem Nachthimmel
-        t = (f - SPRUNG) / (LANDUNG - 1 - SPRUNG)
-        cx = A_X + 9 + (LANDE_X - A_X - 9) * t
-        cy = 10 - 8 * math.sin(math.pi * min(1, t * 1.12))
-        sprite = STEIGT if t < 0.3 else (GIPFEL if t < 0.6 else (STUERZT if t < 0.85 else KOPFUEBER))
-        zeichne(bild, round(cx - len(sprite[0]) / 2), round(cy - len(sprite) / 2), sprite, fb,
-                unter=13 if t > 0.8 else H)
-        return
-    zeichne(bild, LANDE_X - 3, 13, LOCH, fb)
-    if f < SCHWANZ_BIS:                          # nur der Schwanz schaut heraus
-        t = f - LANDUNG
-        if t < 4:                                # Schnee stiebt auf
-            for dx, dy in [(-4, -2), (4, -3), (-2, -4), (2, -2), (0, -5)]:
-                bild.setze(LANDE_X + dx * (2 + t) // 2, 12 + dy - t // 2, FLOCKE)
-        zeichne(bild, LANDE_X - 3, 9, SCHWANZ[(t // 3) % 3 if t > 3 else 0], fb, unter=14)
-        return
-    if f < AUF:
-        return
-    if f < RAUS:                                 # der Kopf kommt mit der Maus heraus
-        h = min(5, (f - AUF) + 1)
-        zeichne(bild, LANDE_X - 3, 13 - h, KOPF_MAUS, fb, unter=13)
-        return
-    if f < SCHLUCKT:
-        stehen(bild, f, B_X, "maus" if (f // 2) % 2 else "maus2", fb)
-    elif f < SCHUETTELT:
-        stehen(bild, f, B_X, "kaut" if (f // 2) % 2 else "seite", fb)
-    elif f < SCHAUT:                             # schüttelt sich den Schnee aus dem Fell
-        w = 1 if f % 2 else -1
-        stehen(bild, f, B_X, "seite", fb, wackeln=w)
-        for dx, dy in [(-2, 9), (16, 7), (3, 6), (12, 5), (-1, 12), (17, 11)]:
-            if (dx + f) % 2:
-                bild.setze(B_X + dx + w * 2, dy - (f % 3 == 0), FLOCKE)
+    # ab welcher Zeile nach unten Schnee über dem Fuchs liegt (8 = ganz zu, 13 = ganz frei)
+    if f < T_FREI or f >= T_ZU:
+        schnee_ab = 8
+    elif f < T_SITZT:
+        schnee_ab = (10, 12, 13)[(f - T_FREI) // 2]                  # schüttelt von oben frei
     else:
-        stehen(bild, f, B_X, "vorn", fb)
+        schnee_ab = max(8, 13 - (f - T_SCHNEIT) // 5) if f >= T_SCHNEIT else 13
+    haufen(bild, LAGER_X, WEHE, WEISS)
+    haufen(bild, LAGER_X, WEHE, SCHNEE, ab_zeile=schnee_ab)
+    haufen(bild, LAGER_X, KUHLE, SCHNEE)
+    # Ohren: 0 keine, 1 nur die Ansätze, 2 ganz
+    if f < T_OHREN or f >= T_ZU:
+        ohren = 0
+    elif f < T_OHREN + 3 or f >= T_ZU - 3:
+        ohren = 1
+    else:
+        ohren = 2
+    if ohren:
+        for dx in (5, 6, 10, 11):
+            bild.setze(LAGER_X + dx, 7, WEISS)
+    if ohren == 2:
+        for dx in (5, 11):
+            bild.setze(LAGER_X + dx, 6, WEISS)
+    # Augen und Nase
+    blinzelt = f in (14, 15, 34, 35, 208, 209)
+    blick = 1 if 22 <= f < 30 else 0
+    if not blinzelt:
+        bild.setze(LAGER_X + 6 + blick, 9, SCHWARZ)
+        bild.setze(LAGER_X + 10 + blick, 9, SCHWARZ)
+    bild.setze(LAGER_X + 8, 11, SCHWARZ)
+
+
+def sprung(bild, k):
+    """Sprung in 22 Bildern: die Leibesmitte folgt einem Bogen von der Kuhle zur Wehe rechts."""
+    u = k / (SPRUNG_BILDER - 1)
+    cx = 15 + 30 * u
+    cy = 8 - 18 * u * (1 - u)
+    if k < 7:
+        bild.figur(round(cx - 10), min(3, max(0, round(cy - 5))), AUF, FARBEN)
+    elif k < 15:
+        bild.figur(round(cx - 11), max(0, round(cy - 3)), OBEN, FARBEN)
+    else:
+        bild.figur(round(cx - 10), max(0, round(cy - 5)), AB, FARBEN)
+
+
+def staub(bild, f):
+    for start, x, y, vx, vy in STAUB:
+        t = f - start
+        if 0 <= t < STAUB_DAUER:
+            py = y + vy * t + 0.11 * t * t
+            if py < BODEN_Y:
+                bild.setze(x + vx * t, py, SCHNEE)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        bild = Bild(WEISS_FLAECHE)
-        himmel(bild, f)
-        fuchs(bild, f)
-        flocken(bild, f)
+    for f in range(255):
+        bild = Bild(HIMMEL)
+        sturm(bild, f)
+        bild.rechteck(0, BODEN_Y, B, 1, SCHNEE)
+        bild.rechteck(0, BODEN_Y + 1, B, 2, BODEN)
+        lager(bild, f)
+        vorn = None                                                  # Fuchs vor der Wehe rechts
+        if T_SITZT <= f < T_STEHT:
+            bild.figur(LAGER_X + 3, 4, SITZT, FARBEN)
+        elif T_STEHT <= f < T_KAUERT:
+            bild.figur(5, 4, STEHT, FARBEN)
+        elif T_KAUERT <= f < T_SPRUNG:
+            bild.figur(5, 4, KAUERT, FARBEN)
+        elif T_SPRUNG <= f < T_STECKT:
+            sprung(bild, f - T_SPRUNG)
+            bild.rechteck(0, BODEN_Y, B, 1, SCHNEE)                  # Pfoten tauchen in den Schnee, nicht davor
+        elif T_STECKT <= f < T_HERAUS:
+            t = f - T_STECKT
+            tief = 0 if t < 2 or t >= 33 else 1                      # sackt ein, stemmt sich am Ende hoch
+            zappelt = t < 18 or t >= 26                              # dazwischen hält er kurz still
+            bild.figur(ZIEL_X + 1, tief, STECKT_B if zappelt and (t // 4) % 2 else STECKT_A, FARBEN)
+        elif T_HERAUS <= f < T_WENDET:
+            t = f - T_HERAUS
+            vorn = (31 + (1 if t >= 2 and t % 2 else 0), 4, STEHT, False)   # schüttelt sich
+        elif T_WENDET <= f < T_TRAB:
+            vorn = (36, 4, SITZT, False)
+        elif T_TRAB <= f < T_HEIM:
+            t = f - T_TRAB
+            x = 31 - round(26 * t / (T_HEIM - T_TRAB - 1))
+            vorn = (x, 4, TRAB_A if (t // 3) % 2 else TRAB_B, True)
+        elif T_HEIM <= f < T_LIEGT:
+            bild.figur(LAGER_X + 3, 4, SITZT, FARBEN)
+        haufen(bild, ZIEL_X, ZIEL, SCHNEE)
+        if vorn:
+            x, y, zeilen, spiegeln = vorn
+            bild.figur(x, y, zeilen, FARBEN, spiegeln)
+            if T_HERAUS <= f < T_HERAUS + 3:                         # Schnee auf Kopf und Schnauze
+                for dx, dy in ((15, 1), (16, 1), (17, 1), (18, 2)):
+                    bild.setze(x + dx, y + dy, SCHNEE)
+        staub(bild, f)
         liste.append(bild)
     return liste

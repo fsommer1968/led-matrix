@@ -400,8 +400,8 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | ravens quarrel over a nut | 45.7 |
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | badger peeks out of its sett | 68.3 |
 | [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | icebreaker | 57.6 |
-| [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | arctic fox in a snowstorm | 37.8 |
-| [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | walrus slides off the floe | 59.3 |
+| [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | arctic fox in a snowstorm | 56.7 |
+| [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | walrus slides off the floe | 74.5 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd on the tundra | 71.7 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers going door to door | 73.8 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | New Year's Eve | three kings follow the star | 74.8 |

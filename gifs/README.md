@@ -576,9 +576,9 @@ Nachts schiebt sich eine rote Pistenraupe mit Rundumlicht und Scheinwerfern den 
 Drei Kinder sausen nacheinander auf runden bunten Rutschtellern den Hang hinab, heben an einer kleinen Schneeschanze ab und landen aufeinander: zwei liegen bäuchlings gestapelt, das dritte sitzt obenauf und jubelt mit erhobenen Armen. Die Teller kullern nach jeder Landung hochkant aus dem Bild; zum Schluss stehen die drei auf, springen vom Haufen und laufen den Tellern nach rechts hinterher.  
 *Three children race down the slope one after another on round, colourful snow saucers, take off from a small snow ramp and land on top of each other: two lie stacked on their bellies, the third sits on top cheering with raised arms. After each landing the saucer rolls away on its edge; at the end the three get up, jump off the pile and run after their saucers to the right.*
 
-**[`polarfuchs`](polarfuchs_64x16.gif)** · 37.8 KB · [Vorschau / preview](../vorschau/polarfuchs_64x16_vorschau.gif)  
-Im weißen Schneesturm sind nur zwei Augen und eine schwarze Nase zu sehen. Als der Sturm nachlässt, zeigt sich der weiße Polarfuchs und springt in den Schnee.  
-*In the white snowstorm only two eyes and a black nose can be seen. As the storm eases, the white arctic fox appears and pounces into the snow.*
+**[`polarfuchs`](polarfuchs_64x16.gif)** · 56.7 KB · [Vorschau / preview](../vorschau/polarfuchs_64x16_vorschau.gif)  
+Dunkle Sturmnacht mit jagenden Schneefahnen: Aus einer Schneewehe links schauen nur zwei Augen und eine Nase, sie blinzeln und sehen sich um. Dann stoßen die Ohren durch den Schnee, der weiße Polarfuchs schüttelt sich frei, duckt sich und springt in hohem Bogen kopfüber in die Wehe rechts, wo nur noch strampelnde Hinterläufe und die buschige Rute herausragen. Er zieht sich heraus, trabt zurück in seine Kuhle, legt sich hin und wird wieder zugeweht, bis nur Augen und Nase bleiben.  
+*A dark stormy night with streaks of snow racing past: only two eyes and a nose peer out of a snowdrift on the left, blinking and glancing around. Then the ears break through the snow, the white arctic fox shakes itself free, crouches and leaps in a high arc head first into the drift on the right, where only its kicking hind legs and bushy tail stick out. It pulls itself out, trots back to its hollow, lies down and is snowed in again until only eyes and nose remain.*
 
 **[`polarlicht`](polarlicht_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/polarlicht_64x16_vorschau.gif)  
 Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen und einer Hütte. Sterne funkeln, eine Sternschnuppe fällt, und aus dem Kamin steigt Rauch.  
@@ -788,9 +788,9 @@ Ein Uhrmacher mit Lupe im Auge setzt ein Uhrwerk zusammen, Zahnrad um Zahnrad. Z
 Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fontäne. Er zeigt seine Schwanzflosse und taucht wieder ab, während Möwen kreisen.  
 *A whale surfaces between two icebergs in the polar sea and blows a tall spout. It shows its tail fin and dives again while gulls circle.*
 
-**[`walross`](walross_64x16.gif)** · 59.3 KB · [Vorschau / preview](../vorschau/walross_64x16_vorschau.gif)  
-Drei dicke Walrosse liegen auf einer Eisscholle, das hinterste wird ins Wasser gedrückt. Es will wieder hinauf, rutscht ab und schafft es erst beim zweiten Versuch.  
-*Three fat walruses lie on an ice floe and the one at the back gets pushed into the water. It tries to climb back up, slides off and only makes it on the second attempt.*
+**[`walross`](walross_64x16.gif)** · 74.5 KB · [Vorschau / preview](../vorschau/walross_64x16_vorschau.gif)  
+Zwei graubraune Walrosse mit weißen Stoßzähnen dösen auf der vollen Eisscholle, ein drittes schwimmt heran und zieht sich Ruck um Ruck mit den Zähnen die schräge Eiskante hinauf. Oben drängelt es, das vordere richtet sich auf und schiebt zurück, der Kletterer rutscht rückwärts die Kante hinunter und platscht ins Meer. Blasen steigen auf, er taucht wieder auf, schüttelt sich und schnaubt, dann beginnt der nächste Versuch.  
+*Two grey-brown walruses with white tusks doze on the crowded ice floe while a third swims up and hauls itself up the sloping ice edge heave by heave with its tusks. At the top it jostles, the front one rears up and shoves back, and the climber slides backwards down the edge and splashes into the sea. Bubbles rise, it surfaces again, shakes itself and snorts, then the next attempt begins.*
 
 **[`wasserfall`](wasserfall_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/wasserfall_64x16_vorschau.gif)  
 In einer verschneiten Felsschlucht stürzt ein Schwarzwald-Wasserfall über drei Stufen. Nachts wachsen Eiszapfen an der Felskante, dann färbt das Morgenrot den Himmel.  
