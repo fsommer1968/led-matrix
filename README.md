@@ -406,12 +406,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | Rentierherde im hohen Norden | 71.7 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | Silvester | Sternsinger ziehen von Tür zu Tür | 73.8 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | Silvester | Drei Könige folgen dem Stern | 74.8 |
-| [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | Silvester | Der Hund fürchtet das Feuerwerk | 58.4 |
+| [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | Silvester | Der Hund fürchtet das Feuerwerk | 73.7 |
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | Silvester | Berliner mit Senf | 73.8 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | Silvester | Konfettikanone | 71.0 |
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 73.8 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 71.2 |
-| [`fondue`](vorschau/fondue_64x16_vorschau.gif) | Silvester | Fondue-Abend | 74.0 |
+| [`fondue`](vorschau/fondue_64x16_vorschau.gif) | Silvester | Fondue-Abend | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 75.8 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | Schirm für den Schneemann | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 68.4 |

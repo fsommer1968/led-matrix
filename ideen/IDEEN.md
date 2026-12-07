@@ -145,12 +145,12 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Opus 5.5 hoch | eingespielt |
 | 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Opus 5.5 hoch | eingespielt |
 | 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Opus 5.5 hoch | eingespielt |
-| 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Opus 5.5 hoch | eingespielt |
+| 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Fable xhigh | gebaut |
 | 117 | berliner_senf | SILVESTER_NEU | Silvesternacht | Berliner auf dem Teller, einer mit Senf, ein Gesicht verzieht sich | Opus 5.5 hoch | eingespielt |
 | 118 | konfetti | SILVESTER_NEU | Silvesternacht | Konfettikanone, Luftschlangen, alle voller Konfetti | Opus 5.5 hoch | eingespielt |
 | 119 | neujahrsschwimmen | SILVESTER_NEU | Silvesternacht | Badegäste mit Mützen rennen in den eisigen See und sofort wieder heraus | Opus 5.5 hoch | eingespielt |
 | 120 | christbaum_nadelt | SILVESTER_NEU | Zwischen den Jahren | Der Baum nadelt in Schüben, die Katze spielt damit, der Staubsauger kommt | Opus 5.5 hoch | eingespielt |
-| 121 | fondue | SILVESTER_NEU | Zwischen den Jahren | Fonduetopf, Brot fällt von der Gabel, alle fischen | Opus 5.5 hoch | eingespielt |
+| 121 | fondue | SILVESTER_NEU | Zwischen den Jahren | Fonduetopf, Brot fällt von der Gabel, alle fischen | Fable xhigh | gebaut |
 | 122 | puzzle | SILVESTER_NEU | Zwischen den Jahren | Familie puzzelt, das letzte Teil fehlt, die Katze liegt darauf | Opus 5.5 hoch | eingespielt |
 | 123 | tauwetter | WINTER_NEU | Tauwetter (neu) | Schneemann schmilzt im Regen, die Kinder halten ihm schnell einen Schirm hin | Opus 5.5 hoch | eingespielt |
 | 124 | schneemann_frost | WINTER_NEU | Tauwetter (neu) | Nachtfrost: Pfützen frieren, der Schneemann steht wieder fest, alle schlittern | Opus 5.5 hoch | eingespielt |

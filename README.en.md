@@ -405,12 +405,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd on the tundra | 71.7 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers going door to door | 73.8 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | New Year's Eve | three kings follow the star | 74.8 |
-| [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | dog hides from the fireworks | 58.4 |
+| [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | dog hides from the fireworks | 73.7 |
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | New Year's Eve | the mustard doughnut | 73.8 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | New Year's Eve | confetti cannon | 71.0 |
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's dip in the icy lake | 73.8 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the tree drops its needles | 71.2 |
-| [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | cheese fondue | 74.0 |
+| [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | cheese fondue | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 75.8 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | thaw – an umbrella for the snowman | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost revives the snowman | 68.4 |

@@ -854,9 +854,9 @@ Silvesternacht im Schwarzwaldtal: Um Mitternacht schwingt die Kirchenglocke, aus
 Über dem Kupferkessel mit roter Bowle liegt der Zuckerhut auf der Feuerzange. Rum wird angezündet, blaue Flammen tanzen, der Zucker tropft in den Kessel, und dann werden die Gläser gefüllt.  
 *A sugarloaf rests on tongs over a copper pot of red punch. Rum is set alight, blue flames dance, the sugar drips into the pot, and then the glasses are filled.*
 
-**[`fondue`](fondue_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/fondue_64x16_vorschau.gif)  
-Auf dem Tisch blubbert der Käse im Fonduetopf, vier Gabeln tauchen Brot hinein. Ein Stück fällt ab, und alle fischen danach.  
-*Cheese bubbles in the fondue pot and four forks dip bread into it. One piece falls off and everyone fishes for it.*
+**[`fondue`](fondue_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/fondue_64x16_vorschau.gif)  
+Ein großer roter Fonduetopf mit gelbem Käse steht auf dem Rechaud über der Flamme, links sitzt eine Frau mit rotem Haar, rechts ein Mann mit grauem Haar, beide mit langer Gabel. Sie zieht ihr Brot am Käsefaden hoch, es rutscht ab und plumpst mit Spritzern in den Topf, beide erschrecken und stochern danach abwechselnd vorgebeugt im Käse. Er fischt das Stück heraus, hält es hoch und isst es selbst, sie holt sich ein neues aus dem Brotkorb.  
+*A big red fondue pot with yellow cheese sits on its burner above the flame, a red-haired woman on the left and a grey-haired man on the right, each with a long fork. She lifts her bread on a string of cheese, it slips off and plops into the pot with a splash, both gasp and then take turns leaning in and poking around in the cheese. He fishes the piece out, holds it up and eats it himself, while she takes a new one from the bread basket.*
 
 **[`geschenk_testen`](geschenk_testen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/geschenk_testen_64x16_vorschau.gif)  
 Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-weiße Hund jagt hinterher. Das Auto überschlägt sich an der Schanze, der Hund verbellt es, und am Ende jagt das Auto den Hund heim.  
@@ -874,9 +874,9 @@ Aus dem Schnee wächst ein fröhlicher Fliegenpilz und schlägt die Augen auf. E
 Ein rosa Glücksschwein mit Zylinder und Kleeblatt im Maul hüpft in großen Sätzen über die Matrix. Bei jeder Landung springen Goldtaler auf, Luftschlangen regnen, und am Ende tanzt es.  
 *A pink lucky pig in a top hat, with a clover in its mouth, bounds across the matrix. Gold coins jump up at every landing, streamers rain down, and at the end it dances.*
 
-**[`hund_versteckt`](hund_versteckt_64x16.gif)** · 58.4 KB · [Vorschau / preview](../vorschau/hund_versteckt_64x16_vorschau.gif)  
-In der Silvesternacht blitzt Feuerwerk durchs Fenster, der Hund kriecht zitternd unters Sofa. Ein Kind legt ihm eine Decke hin und tröstet ihn.  
-*On New Year's Eve fireworks flash through the window and the dog crawls trembling under the sofa. A child lays a blanket down and comforts it.*
+**[`hund_versteckt`](hund_versteckt_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/hund_versteckt_64x16_vorschau.gif)  
+Silvesternacht im Wohnzimmer: Kind und Hund sitzen vor dem großen blauen Sofa, der Hund in eine rot-goldene Decke gewickelt; im Fenster steigt eine Rakete, beim Knall blitzt das Zimmer farbig auf, der Hund springt aus der Decke und flitzt unters Sofa, wo er im Dunkeln zittert und nur das Auge leuchtet. Das Kind kniet sich hin und lockt mit der Decke, der Hund kriecht in einer Pause heraus und wird eingewickelt; die nächsten Raketen sieht er ruhig und schwanzwedelnd aus der Decke heraus an.  
+*New Year's Eve in the living room: a child and a dog sit in front of the big blue sofa, the dog wrapped in a red and gold blanket; a rocket rises in the window, the bang lights the room in colour, the dog jumps out of the blanket and darts under the sofa, where it trembles in the dark with only its eye glowing. The child kneels and coaxes it with the blanket, the dog crawls out during a lull and gets wrapped up; it watches the next rockets calmly from inside the blanket, tail wagging.*
 
 **[`jahreswechsel`](jahreswechsel_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/jahreswechsel_64x16_vorschau.gif)  
 Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zum neuen Jahr, Funken sprühen und die neue Zahl leuchtet im Konfetti.  

@@ -1,274 +1,237 @@
-"""Käsefondue zwischen den Jahren: Auf dem dunklen Holztisch steht in der Mitte der rote Fonduetopf
-auf dem Rechaud, darunter züngelt das blaue Flämmchen, der gelbe Käse blubbert; links steht das
-Brotkörbchen. Vier lange Gabeln mit bunten Griffen (rot, blau, grün, pink) reichen von den Seiten
-herein, auf jeder steckt ein heller Brotwürfel. Reihum taucht eine Gabel ein, rührt, zieht den gelb
-überzogenen Würfel heraus (ein Käsefaden spannt sich und reißt) und gleitet zum Essen aus dem Bild,
-dann kommt sie mit frischem Brot wieder. Der blauen Gabel rutscht das Brot ab – Plopp, es spritzt.
-Nun stochern alle vier Gabeln im Topf, zweimal taucht der Würfel kurz auf und alle fahren hin, bis
-die grüne Gabel ihn triumphierend herauszieht, mit einem riesigen Käsefaden quer übers Bild, den sie
-hochreckt, bis er reißt. Alle holen sich frisches Brot, und die Runde geht ohne Sprung in sich über
-– 255 Bilder.
+"""Fondue-Abend: großer roter Topf mit Käse auf dem Rechaud (Flamme darunter), links und rechts je
+ein Esser mit langer Gabel. Die Frau links taucht ihr Brot ein, zieht es mit Käsefaden hoch – es
+rutscht von der Gabel und plumpst in den Topf (Spritzer, beide erschrecken). Dann stochern beide
+im Käse (beugen sich im Wechsel vor, Tropfen hüpfen), der Mann rechts fischt das Brot heraus, hält
+es hoch und isst es selbst; sie holt sich ein neues Stück aus dem Brotkorb. Damit steht alles
+wieder wie am Anfang – 255 Bilder, nahtlose Runde.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Wand, Tischplatte und Topf aus waagerechten, einfarbigen
-Zeilen, der Topf links und rechts gleich, das Körbchen ganz einfach, das Flämmchen mit nur zwei
-Formen, wenige Blasen. Die Gabeln sind dünne Linien; was unter die Käseoberfläche taucht,
-verschwindet im Topf. Das Tischholz ist sehr dunkel (Braun leuchtet auf den LEDs sonst orange),
-Brot und Haut sind blass gehalten.
+Sparsam gezeichnet (jedes Bild wird spaltenweise komprimiert): einfarbige Wand, Topf, Pullover,
+Korb und Flamme aus gleichen Nachbarspalten, Unterarm senkrecht statt schräg, die Gabeln enden am
+Topfrand (die Spitze steckt im Käse). Bewegt sind nur Gabeln, Arme, Brot und ein paar Käsetropfen.
 """
 import math
 
-from basis import BRAUN, HAUT, HELLBRAUN, Bild
+from basis import HAUT, HELLBRAUN, NACHTBLAU, Bild
 
 NAME = "fondue"
 TITEL = "Fondue-Abend"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# ── Farben ─────────────────────────────────────────────────────────
-WAND = (4, 6, 26)                              # dunkle Wand (dunkelblau, damit sich das Holz abhebt)
-KANTE = HELLBRAUN                              # Tischplatte vorn, sehr dunkles Holz
-HOLZ = BRAUN
-TOPF = (230, 0, 10)                            # Caquelon, kräftig rot
-TOPF_HELL = (255, 60, 50)                      # Glanz am vorderen Rand
-TOPF_DUNKEL = (120, 0, 8)                      # Innenwand hinten und Bauch unten
+WAND = NACHTBLAU
+TISCH = HELLBRAUN
+TOPF = (215, 0, 0)
+TOPF_RAND = (255, 45, 30)                      # vorderer Rand, heller
+TOPF_TIEF = (110, 0, 8)                        # hinterer Rand, Boden, Griff
 KAESE = (255, 200, 0)
-KAESE_HELL = (255, 240, 120)                   # Blasen, Wirbel, Spritzer
-METALL = (95, 100, 130)                        # Rechaud
-FLAMME = (0, 70, 255)
-FLAMME_HELL = (70, 170, 255)
-BROT = (235, 222, 170)                         # hell, kaum Kruste
-KRUSTE = (190, 165, 110)
-STAHL = (120, 130, 160)                        # Gabelschaft
-KORB = (150, 160, 200)                         # Körbchen aus hellem Porzellan, gedämpft
+KAESE_HELL = (255, 245, 150)                   # Blase
+BROT = (235, 205, 150)
+GABEL = (185, 190, 215)
+GESTELL = (90, 90, 100)
+FLAMME_BLAU = (0, 80, 255)
+FLAMME_ORANGE = (255, 90, 0)
+FLAMME_GELB = (255, 220, 40)
+KORB = (70, 34, 6)
+AUGE = (50, 25, 10)
+MUND = (170, 0, 20)
+MUND_ZU = (120, 0, 15)
+MUND_OFFEN = (70, 0, 0)
 
-Y_RAND, Y_KAESE, Y_FRONT = 5, 6, 8             # Innenwand hinten, Käseoberfläche, vorderer Rand
-X0, X1 = 24, 39                                # Käse in den Zeilen 6 und 7
+HAAR_L, PULLI_L = (215, 70, 0), (0, 70, 255)   # sie: rotes langes Haar, blauer Pullover
+HAAR_R, PULLI_R = (165, 170, 195), (0, 160, 40)  # er: graues Haar, grüner Pullover
+
+# Beide Figuren sind mit Blick nach rechts gezeichnet (er wird gespiegelt); 8 breit, Zeilen 2–14.
+# Die vordere Spalte ist nur Schulter: dort setzt der Unterarm ohne Lücke an.
+FRAU = ["HHHHHH..", "HHHHHHH.", "HHSSSSS.", "HHSSSSS.", "HHSSSSS.", "HHSSSSS.", "HHSSSSS.",
+        "HHJJJJJJ", "HHJJJJJJ", "JJJJJJJJ", "JJJJJJJJ", "JJJJJJJJ", "JJJJJJJJ"]
+MANN = ["HHHHHH..", "HHHHHHH.", "HSSSSSS.", "HSSSSSS.", "HSSSSSS.", ".SSSSSS.", ".SSSSSS.",
+        "JJJJJJJJ", "JJJJJJJJ", "JJJJJJJJ", "JJJJJJJJ", "JJJJJJJJ", "JJJJJJJJ"]
+X_FRAU, X_MANN, Y_FIGUR = 2, 54, 2
+
+Y_KAESE = 6                                    # ab dieser Zeile taucht etwas im Käse unter
+
+# Gabel der Frau: (Bild, (Hand x, Hand y, Spitze x, Spitze y))
+LINKS = [(0, (11, 6, 23, 2)), (4, (11, 6, 23, 2)),
+         (16, (12, 4, 27, 1)),                 # über den Topf
+         (28, (11, 4, 27, 7)), (46, (11, 4, 27, 7)),      # eintauchen, rühren
+         (60, (13, 3, 28, 0)), (86, (13, 3, 28, 0)),      # hochziehen – Brot fällt bei 70
+         (96, (12, 3, 26, 3)),                 # schaut nach
+         (106, (11, 4, 27, 7)), (136, (11, 4, 27, 7)),    # fischen
+         (144, (12, 3, 27, 2)), (152, (12, 3, 27, 2)),    # nur ein Käsefaden
+         (160, (11, 4, 27, 7)), (204, (11, 4, 27, 7)),
+         (214, (11, 4, 24, 3)), (222, (11, 4, 24, 3)),    # schaut zu, wie er es herausholt
+         (236, (11, 6, 17, 11)), (240, (11, 6, 17, 11)),  # neues Stück aus dem Korb
+         (255, (11, 6, 23, 2))]
+RECHTS = [(0, (52, 4, 36, 7)), (196, (52, 4, 36, 7)),
+          (208, (50, 3, 35, 0)), (220, (50, 3, 35, 0)),   # gefunden, hochhalten
+          (227, (47, 8, 46, 0)),                # Gabel schwenkt über die Senkrechte …
+          (233, (46, 9, 54, 6)), (239, (46, 9, 54, 6)),   # … zum Mund
+          (246, (47, 8, 46, 1)),                # und zurück in den Topf
+          (253, (52, 4, 36, 7)), (255, (52, 4, 36, 7))]
+
+RUTSCHT, FAELLT, PLUMPS = 62, 70, 79           # Brot wackelt, fällt, landet
+X_FALL = 28
 
 
 def weich(t):
+    t = max(0.0, min(1.0, t))
     return t * t * (3 - 2 * t)
 
 
-# ── Gabeln ─────────────────────────────────────────────────────────
-# Griffpunkt (wo die Hand hält), Spitze in Ruhe, Spalte im Käse; Seite -1 = von links, +1 = von rechts
-GABELN = [
-    {"farbe": (255, 0, 30), "griff": (2, 2), "ruhe": (23, 3), "tauch": 26, "seite": -1},    # rot
-    {"farbe": (0, 80, 255), "griff": (14, 1), "ruhe": (29, 2), "tauch": 30, "seite": -1},   # blau
-    {"farbe": (0, 200, 40), "griff": (49, 1), "ruhe": (34, 2), "tauch": 34, "seite": 1},    # grün
-    {"farbe": (255, 0, 170), "griff": (61, 2), "ruhe": (40, 3), "tauch": 37, "seite": 1},   # pink
-]
-
-
-def raus(spitze, griff, weit=36):
-    """Gabel entlang ihrer Achse aus dem Bild geschoben (zum Essen)."""
-    dx, dy = griff[0] - spitze[0], griff[1] - spitze[1]
-    n = math.hypot(dx, dy)
-    return ((spitze[0] + dx / n * weit, spitze[1] + dy / n * weit),
-            (griff[0] + dx / n * weit, griff[1] + dy / n * weit))
-
-
-# Triumph der grünen Gabel: hoch, zu sich her, Faust reckt sich zweimal, dann aus dem Bild
-T_HOCH = ((35, 1), (51, 0))
-T_FORT = ((46, 1), (60, 1))
-T_RECK = ((47, 0), (61, 0))
-T_AUS = raus(*T_RECK)
-
-
-def bahn(i):
-    """Schlüsselbilder (Bild, Spitze, Griff) der Gabel i über die Runde."""
-    g = GABELN[i]
-    R = (g["ruhe"], g["griff"])
-    D = ((g["tauch"], 7), g["griff"])
-    Hh = ((g["ruhe"][0], g["ruhe"][1] - 1), g["griff"])
-    O = raus(*R)
-
-    def essen(s):                              # eintauchen, rühren, heraus, essen, wiederkommen
-        return [(s, *R), (s + 8, *D), (s + 18, *D), (s + 26, *Hh), (s + 31, *Hh), (s + 38, *O), (s + 50, *O),
-                (s + 60, *R)]
-
-    if i == 0:
-        k = essen(0) + [(102, *R), (110, *D), (200, *D), (208, *Hh), (216, *O), (226, *O), (238, *R)]
-    elif i == 1:
-        k = [(0, *R), (60, *R), (68, *D), (78, *D), (86, *Hh), (90, *Hh), (96, *R), (100, *R), (106, *D), (192, *D),
-             (198, *R), (206, *O), (222, *O), (234, *R)]
-    elif i == 2:
-        k = [(0, *R)] + essen(36) + [(100, *R), (108, *D), (178, *D), (188, *T_HOCH), (198, *T_FORT),
-                                     (202, *T_RECK), (206, *T_FORT), (210, *T_RECK), (220, *T_RECK),
-                                     (228, *T_AUS), (232, *O), (246, *R)]
-    else:
-        k = [(0, *R)] + essen(18) + [(104, *R), (112, *D), (204, *D), (212, *Hh), (220, *O), (232, *O),
-                                     (248, *R)]
-    return k + [(255, *R)]
-
-
-BAHNEN = [bahn(i) for i in range(4)]
-
-
-def lage(i, f):
-    k = BAHNEN[i]
-    for (f0, s0, g0), (f1, s1, g1) in zip(k, k[1:]):
-        if f0 <= f < f1:
+def spur(punkte, f):
+    """Weich zwischen den Stützpunkten überblendete Werte."""
+    for (f0, a), (f1, b) in zip(punkte, punkte[1:]):
+        if f0 <= f <= f1:
             t = weich((f - f0) / (f1 - f0))
-            return ([s0[0] + (s1[0] - s0[0]) * t, s0[1] + (s1[1] - s0[1]) * t],
-                    [g0[0] + (g1[0] - g0[0]) * t, g0[1] + (g1[1] - g0[1]) * t])
-    return list(k[-1][1]), list(k[-1][2])
+            return [x + (y - x) * t for x, y in zip(a, b)]
+    return list(punkte[-1][1])
 
 
-# Brot auf der Gabel: (ab Bild, Zustand) – "b" frisch, "k" mit Käse, None leer.
-# Gewechselt wird, solange die Gabel im Käse steckt oder außerhalb des Bildes ist.
-BROT_FOLGE = [
-    [(0, "b"), (14, "k"), (44, "b"), (110, "k"), (220, "b")],
-    [(0, "b"), (74, "k"), (90, None), (214, "b")],
-    [(0, "b"), (50, "k"), (80, "b"), (108, "k"), (232, "b")],
-    [(0, "b"), (32, "k"), (60, "b"), (112, "k"), (226, "b")],
-]
+def rampe(f, an, aus, breite=5):
+    """0…1: zwischen an und aus eingeschaltet, mit weichen Rändern."""
+    return max(0.0, min(1.0, (f - an) / breite, (aus - f) / breite))
 
 
-def brot(i, f):
-    z = None
-    for ab, s in BROT_FOLGE[i]:
-        if f >= ab:
-            z = s
-    return z
+def gabel_links(f):
+    """Beim Stochern pumpt die Hand auf und ab (die Spitze steckt im Käse)."""
+    hx, hy, tx, ty = spur(LINKS, f)
+    stochern = 0.7 * rampe(f, 28, 46) + 1.0 * rampe(f, 106, 136) + 1.0 * rampe(f, 160, 204)
+    d = stochern * math.sin(2 * math.pi * f / 17 + math.pi)
+    zittern = (0, 1, 0, -1)[(f - RUTSCHT) // 2 % 4] if RUTSCHT <= f < FAELLT else 0
+    vor = 1 if stochern >= 1 and d > 0.2 else 0                      # beugt sich beim Zustoßen vor
+    return round(hx) + vor, round(hy + d), round(tx + zittern), round(ty), vor
 
 
-# Käsefäden beim Herausziehen: Gabel, ab Bild, reißt bei Bild, Spalte an der Oberfläche
-FAEDEN = [(0, 18, 29, 26), (3, 36, 47, 37), (2, 54, 65, 34), (1, 78, 89, 30),
-          (0, 200, 210, 26), (3, 204, 214, 37)]
-RIESE = (2, 179, 214, 33)                      # der riesige Faden der grünen Gabel
-
-# Fischen: Bilder, in denen der Würfel auftaucht (von, bis, Spalte); alle Gabeln fahren hin
-AUFTAUCHEN = [(126, 134, 35), (150, 158, 27), (170, 178, 33)]
-FISCHEN = (106, 192)
-FALL = (90, 94)                                # das Brot rutscht von der blauen Gabel
-PLOPP = 94
+def gabel_rechts(f):
+    hx, hy, tx, ty = spur(RECHTS, f)
+    stochern = 0.7 * rampe(f, -9, 100) + 1.0 * rampe(f, 104, 196)
+    d = stochern * math.sin(2 * math.pi * f / 17)
+    vor = 1 if stochern >= 1 and d > 0.2 else 0
+    return round(hx) - vor, round(hy + d), round(tx), round(ty), vor
 
 
-def stochern(i, f, x, y):
-    """Beim Fischen: die Gabeln stechen hin und her und auf und ab, bei jedem Auftauchen fahren alle
-    zum Würfel."""
-    if not FISCHEN[0] <= f < FISCHEN[1]:
-        return x, y
-    hin, ziel = 0, x
-    for von, bis, sp in AUFTAUCHEN:
-        if von - 2 <= f < bis + 8:
-            hin = math.sin(math.pi * (f - von + 2) / (bis - von + 10))
-            ziel = sp + (i - 1.5) * 1.4
-    w = min(1.0, (f - FISCHEN[0]) / 10, (FISCHEN[1] - f) / 10)
-    stoch = 2.5 * math.sin(f / 2.5 + i * 1.7) * w
-    heb = 4 * max(0.0, math.sin(f / 2.5 + i * 2.3)) ** 2 * w * (1 - hin)
-    return x + stoch * (1 - hin) + (ziel - x) * hin, y - heb
+def im_kaese(x, y):
+    """Vom Käse oder von der Topfwand verdeckt."""
+    return (y >= Y_KAESE and 23 <= x <= 40) or (y > Y_KAESE and 22 <= x <= 41)
 
 
-# ── Szene ──────────────────────────────────────────────────────────
+def gabel(bild, hx, hy, tx, ty):
+    n = max(abs(tx - hx), abs(ty - hy), 1)
+    for i in range(n + 1):
+        x, y = round(hx + (tx - hx) * i / n), round(hy + (ty - hy) * i / n)
+        if not im_kaese(x, y):
+            bild.setze(x, y, GABEL)
+
+
+def brot(bild, x, y, kaese=False, breite=3):
+    """Brotstück 3×2 (oben links x-1, y); mit Käse ist die untere Zeile gelb. Was im Käse steckt, fehlt."""
+    for dy in range(2):
+        for dx in range(breite):
+            if not im_kaese(x - 1 + dx, y + dy):
+                bild.setze(x - 1 + dx, y + dy, KAESE if kaese and dy else BROT)
+
+
+def faden(bild, x, y):
+    """Käsefaden von der Brotunterkante bis zum Käse."""
+    for yy in range(y, Y_KAESE):
+        bild.setze(x, yy, KAESE)
+
+
+def figur(bild, zeilen, x0, haar, pulli, mund, spiegeln, hoch=0):
+    y0 = Y_FIGUR - hoch
+    bild.figur(x0, y0, zeilen, {"H": haar, "S": HAUT, "J": pulli}, spiegeln)
+    if hoch:
+        bild.rechteck(x0, 14, 8, 1, pulli)
+
+    def px(dx, dy, farbe):
+        bild.setze(x0 + (7 - dx if spiegeln else dx), y0 + dy, farbe)
+
+    px(4, 3, AUGE)
+    px(6, 3, AUGE)
+    if mund == "lach":
+        px(4, 5, MUND)
+        px(5, 5, MUND)
+    elif mund == "oh":
+        for dx in (4, 5):
+            px(dx, 4, MUND_OFFEN)
+            px(dx, 5, MUND_OFFEN)
+    else:                                       # zu
+        px(5, 5, MUND_ZU)
+
+
+def arm(bild, hx, hy, pulli, richtung, vor=0):
+    """Unterarm senkrecht vor der Schulter (zwei gleiche Spalten), oben die Hand 2×2 am Gabelende;
+    greift die Hand weiter vor, kommt ein waagerechter Oberarm dazu. richtung +1: Frau, -1: Mann."""
+    x0 = hx - 1 if richtung > 0 else hx                              # linke Spalte von Hand und Unterarm
+    if richtung > 0:
+        bild.rechteck(10 + vor, 10, max(0, x0 - 10 - vor), 2, pulli)
+    else:
+        bild.rechteck(x0 + 2, 10, max(0, 54 - vor - x0 - 2), 2, pulli)
+    bild.rechteck(x0, hy + 2, 2, max(0, 12 - hy - 2), pulli)
+    bild.rechteck(x0, hy, 2, 2, HAUT)
+
+
 def kulisse(bild, f):
-    # Tisch
-    bild.rechteck(0, 14, 64, 1, KANTE)
-    bild.rechteck(0, 15, 64, 1, HOLZ)
-    # Rechaud: Ring, zwei Beine, Brenner mit Flämmchen (zwei Formen, Takt 15 teilt 255)
-    bild.rechteck(20, 11, 24, 1, METALL)
-    for x in (21, 42):
-        bild.rechteck(x, 12, 1, 2, METALL)
-    bild.rechteck(29, 13, 6, 1, METALL)
-    bild.rechteck(29, 12, 6, 1, FLAMME)
-    bild.rechteck(31 if (f // 3) % 5 in (1, 3) else 30, 12, 2, 1, FLAMME_HELL)
-    # Topf, links und rechts gleich (gleiche Spalten kosten fast nichts)
-    bild.rechteck(24, Y_RAND, 16, 1, TOPF_DUNKEL)
-    bild.rechteck(23, 6, 18, 2, TOPF)
-    bild.rechteck(X0, 6, X1 - X0 + 1, 2, KAESE)
-    bild.rechteck(22, Y_FRONT, 20, 1, TOPF_HELL)
-    bild.rechteck(22, 9, 20, 1, TOPF)
-    bild.rechteck(23, 10, 18, 1, TOPF_DUNKEL)
-    bild.rechteck(42, 8, 5, 1, TOPF)            # Stiel
-    # Brotkörbchen links
-    bild.rechteck(5, 12, 9, 2, KORB)
-    bild.rechteck(6, 11, 7, 1, BROT)
+    bild.rechteck(0, 15, 64, 1, TISCH)
+    # Rechaud: zwei Beine, Brenner, Flamme (sechs gleiche Spalten, flackert zwischen gelb und orange)
+    for x in (23, 39):
+        bild.rechteck(x, 12, 2, 3, GESTELL)
+    bild.rechteck(29, 14, 6, 1, GESTELL)
+    bild.rechteck(29, 13, 6, 1, FLAMME_BLAU)
+    bild.rechteck(29, 12, 6, 1, FLAMME_GELB if "YYYOYYOOYYYOYOO"[f % 15] == "Y" else FLAMME_ORANGE)
+    # Topf
+    bild.rechteck(25, 5, 14, 1, TOPF_TIEF)                           # hinterer Rand
+    bild.rechteck(23, 6, 18, 1, TOPF)
+    bild.rechteck(25, 6, 14, 1, KAESE)
+    bild.rechteck(22, 7, 20, 1, TOPF)
+    bild.rechteck(23, 7, 18, 1, KAESE)
+    bild.rechteck(22, 8, 20, 1, TOPF_RAND)
+    bild.rechteck(22, 9, 20, 2, TOPF)
+    bild.rechteck(23, 11, 18, 1, TOPF)
+    # Brotkorb
+    bild.rechteck(14, 13, 6, 2, KORB)                                # sechs gleiche Spalten
+    bild.rechteck(14, 12, 6, 1, BROT)
 
 
-BLASEN = [(27, 0), (35, 31), (31, 58), (37, 22), (25, 44)]          # Spalte, Phase (Takt 85)
+def blase(bild, f):
+    """Alle 17 Bilder platzt an anderer Stelle eine Käseblase."""
+    n, t = divmod(f, 17)
+    if t < 6:
+        bild.setze(24 + (n * 7 + 3) % 16, 7, KAESE_HELL)
 
 
-def blasen(bild, f):
-    for x, phase in BLASEN:
-        t = (f + phase) % 85
-        if t < 4:
-            bild.setze(x, Y_KAESE, KAESE_HELL)
-        elif t < 6:
-            bild.setze(x, Y_KAESE - 1, KAESE_HELL)
+def spritzer(bild, t):
+    """Vier Käsetropfen fliegen vom Einschlag im Bogen nach außen."""
+    for vx, vy in ((-0.55, 1.1), (-0.25, 1.4), (0.3, 1.3), (0.6, 1.0)):
+        x = X_FALL + vx * t
+        y = Y_KAESE - (vy * t - 0.13 * t * t)
+        if y < Y_KAESE:
+            bild.setze(x, y, KAESE)
 
 
-def setze_vorn(bild, x, y, farbe):
-    """Gabel, Brot, Faden: unter der Käseoberfläche und hinter der Topfwand unsichtbar."""
-    x, y = int(round(x)), int(round(y))
-    if y >= Y_KAESE and bild.hole(x, y) != WAND:
-        return
-    bild.setze(x, y, farbe)
+def tropfen(bild, f):
+    """Beim Fischen hüpft bei jedem Zustoßen ein Käsetropfen aus dem Topf."""
+    n, t = divmod(f, 17)
+    for seite, start, an, aus in ((0, 13, 106, 136), (0, 13, 160, 204), (1, 4, 104, 196)):
+        k = t - start
+        if an + 5 <= f < aus and 0 <= k < 6:
+            x = 38 - n % 3 if seite else 25 + n % 3
+            bild.setze(x, (4, 3, 2, 2, 3, 4)[k], KAESE)
 
 
-def gabel(bild, i, spitze, griff, zustand):
-    g = GABELN[i]
-    tx, ty = round(spitze[0]), round(spitze[1])
-    gx, gy = round(griff[0]), round(griff[1])
-    n = max(abs(gx - tx), abs(gy - ty), 1)
-    for k in range(n + 1):
-        x = round(tx + (gx - tx) * k / n)
-        y = round(ty + (gy - ty) * k / n)
-        setze_vorn(bild, x, y, g["farbe"] if k >= n - 3 else STAHL)
-    s = g["seite"]                              # Hand hinter dem Griff, zwei mal zwei
-    for dx in (1, 2):
-        for dy in (0, 1):
-            setze_vorn(bild, gx + s * dx, max(gy, 1) + dy - 1, HAUT)
-    if zustand:                                 # Brot sitzt vorn an der Spitze
-        sx = -s
-        if zustand == "b":
-            farben = [BROT, BROT, KRUSTE, BROT]
-        else:
-            farben = [KAESE, BROT, KAESE, KAESE]
-        for (dx, dy), farbe in zip(((0, 0), (sx, 0), (0, 1), (sx, 1)), farben):
-            setze_vorn(bild, tx + dx, ty + dy, farbe)
+def mund_links(f):
+    if RUTSCHT + 2 <= f < 104 or 204 <= f < 224:
+        return "oh"
+    return "zu" if 104 <= f < 236 else "lach"
 
 
-def faden(bild, a, b, durchhang=0.0, dick=False):
-    """Käsefaden von a nach b, hängt in der Mitte durch; der dicke ist zwei Zeilen hoch."""
-    n = int(max(abs(b[0] - a[0]), abs(b[1] - a[1]))) + 1
-    for k in range(n + 1):
-        t = k / n
-        x, y = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t + durchhang * 4 * t * (1 - t)
-        setze_vorn(bild, x, y, KAESE)
-        if dick:
-            setze_vorn(bild, x, y + 1, KAESE)
-
-
-def faeden(bild, f, lagen):
-    for i, ab, reisst, sp in FAEDEN + [RIESE]:
-        t = f - ab
-        spitze = lagen[i][0]
-        unten = (round(spitze[0]) + (1 if GABELN[i]["seite"] < 0 else 0), round(spitze[1]) + 2)
-        if 0 <= f - ab < reisst - ab:           # gespannt, hängt immer mehr durch
-            if unten[1] < Y_KAESE:
-                riese = (i, ab) == RIESE[:2]
-                durch = min(1.2, t * 0.05) if riese else min(1.0, t * 0.15)
-                faden(bild, (sp, Y_KAESE - 1), unten, durch, dick=riese and t < 30)
-        elif 0 <= f - reisst < 4:              # gerissen: Rest tropft von der Gabel, unten sinkt er zurück
-            r = f - reisst
-            for k in range(3 - r):
-                setze_vorn(bild, unten[0], unten[1] + k, KAESE)
-            if r < 2:
-                setze_vorn(bild, sp, Y_KAESE - 1 - (1 - r), KAESE)
-                setze_vorn(bild, sp, Y_KAESE - 1, KAESE)
-
-
-def plopp(bild, f):
-    t = f - PLOPP
-    if not 0 <= t < 10:
-        return
-    x = GABELN[1]["ruhe"][0]
-    for d, hoehe in ((1, [1, 2, 3, 3, 2, 1]), (3, [0, 1, 2, 2, 2, 1, 1])):
-        if t < len(hoehe) and hoehe[t]:
-            for sx in (x - d, x + 1 + d):
-                bild.setze(sx, Y_KAESE - hoehe[t], KAESE_HELL)
-    if t < 4:                                  # Ring auf dem Käse
-        bild.rechteck(x - 1 - t // 2, Y_KAESE, 4 + t // 2 * 2, 1, KAESE_HELL)
+def mund_rechts(f):
+    if FAELLT + 2 <= f < 92:
+        return "oh"
+    if 106 <= f < 198:
+        return "zu"
+    if 233 <= f < 251:                                               # abbeißen, kauen
+        return ("oh", "zu")[(f - 233) // 3 % 2]
+    return "lach"
 
 
 def bilder():
@@ -276,26 +239,45 @@ def bilder():
     for f in range(255):
         bild = Bild(WAND)
         kulisse(bild, f)
-        blasen(bild, f)
-        for von, bis, sp in AUFTAUCHEN:         # der verlorene Würfel taucht kurz auf
-            if von <= f < bis:
-                bild.rechteck(sp, Y_KAESE - 1, 2, 2, BROT if von + 1 < f < bis - 1 else KAESE_HELL)
-        plopp(bild, f)
-        lagen = []
-        for i in range(4):
-            spitze, griff = lage(i, f)
-            if spitze[1] >= 6.5:                # im Käse: stochern, Wirbel an der Oberfläche
-                spitze = list(stochern(i, f, *spitze))
-                bild.setze(round(spitze[0]), Y_KAESE, KAESE_HELL)
-            lagen.append((spitze, griff))
-        faeden(bild, f, lagen)
-        for i, (spitze, griff) in enumerate(lagen):
-            gabel(bild, i, spitze, griff, brot(i, f))
-        if FALL[0] <= f < FALL[1]:              # Würfel rutscht von der blauen Gabel
-            sp = lagen[1][0]
-            y = sp[1] + 1 + (f - FALL[0]) * 1.3
-            for dx in (0, 1):
-                for dy in (0, 1):
-                    setze_vorn(bild, sp[0] + dx, y + dy, KAESE if dy else BROT)
+        blase(bild, f)
+        tropfen(bild, f)
+        schreck = 1 if PLUMPS <= f < PLUMPS + 4 else 0
+        lhx, lhy, ltx, lty, lvor = gabel_links(f)
+        rhx, rhy, rtx, rty, rvor = gabel_rechts(f)
+        figur(bild, FRAU, X_FRAU + lvor, HAAR_L, PULLI_L, mund_links(f), False, schreck)
+        figur(bild, MANN, X_MANN - rvor, HAAR_R, PULLI_R, mund_rechts(f), True, schreck)
+
+        # Gabeln: was im Topf steckt, verdeckt der Käse
+        gabel(bild, lhx, lhy, ltx, lty)
+        gabel(bild, rhx, rhy, rtx, rty)
+
+        # Brot der Frau
+        if f >= 238 or f < 28:                                       # frisch aus dem Korb
+            brot(bild, ltx, lty)
+        elif 46 <= f < FAELLT:                                       # mit Käse, am Faden
+            unten = 1 if f >= RUTSCHT + 4 else 0
+            brot(bild, ltx, lty + unten, kaese=True)
+            faden(bild, ltx, lty + unten + 2)
+        elif FAELLT <= f < PLUMPS:                                   # fällt
+            y = 1 + 5 * ((f - FAELLT) / (PLUMPS - FAELLT)) ** 2
+            brot(bild, X_FALL, round(y), kaese=True)
+        elif PLUMPS <= f < PLUMPS + 14:                              # schwimmt kurz, versinkt
+            t = f - PLUMPS
+            breite = 3 if t < 7 else (2 if t < 11 else 1)
+            bild.rechteck(X_FALL - 1, Y_KAESE, breite, 1, BROT)
+        if PLUMPS <= f < PLUMPS + 12:
+            spritzer(bild, f - PLUMPS + 1)
+        if 138 <= f < 158 and lty < Y_KAESE - 1:                     # Fehlgriff: nur ein Faden
+            faden(bild, ltx, lty + 1)
+
+        # Brot des Mannes: herausgefischt, hochgehalten, gegessen
+        if 198 <= f < 239:
+            breite = 3 if f < 235 else (2 if f < 237 else 1)
+            brot(bild, rtx, rty, kaese=True, breite=breite)
+            if f < 222:
+                faden(bild, rtx, rty + 2)
+
+        arm(bild, lhx, lhy, PULLI_L, 1, lvor)
+        arm(bild, rhx, rhy, PULLI_R, -1, rvor)
         liste.append(bild)
     return liste
