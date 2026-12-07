@@ -1,385 +1,224 @@
-"""Glatteis: Abends auf dem Gehweg im verschneiten Dorf. Ein Passant (rote Mütze, gelber Schal)
-kommt von links und tritt auf eine blanke Eisfläche unter der Dachrinne: Er rudert mit den Armen,
-fängt sich kurz, rutscht rückwärts, schießt vorwärts, die Beine fliegen hoch, die Mütze segelt
-davon – und er liegt platt auf dem Rücken, Sternchen kreisen über seinem Kopf. Inzwischen geht im
-Haus rechts die Tür auf, der Streumann (orange Jacke, Eimer) schlurft gemächlich heran und streut
-mit vier großen Würfen Splitt über das Eis – und über den Liegenden. Der setzt sich auf, steht auf,
-holt seine Mütze und humpelt davon; der Streumann wischt sich zufrieden die Stirn und geht heim.
-Dann tropft es dreimal vom Eiszapfen, das Wasser läuft über den Splitt und gefriert: Das Eis
-liegt wieder blank da wie am Anfang. Kein Text – 255 Bilder.
+"""Glatteis im Dorf: Ein Passant mit roter Bommelmütze kommt von links, tritt auf die blaue Eisfläche
+und schlittert mit rudernden Armen und fliegenden Beinen darüber, strampelt auf der Stelle, die Füße
+schießen nach vorn – er landet auf dem Hosenboden, Sternchen kreisen um die Mütze. Erst jetzt eilt
+der Streumann in Orange mit dem Eimer herbei, greift sich an die Kappe und wirft Hand um Hand Splitt
+aufs Eis. Der Passant schimpft mit der Faust, rappelt sich auf und humpelt nach rechts davon, der
+Streumann geht mit dem Eimer zurück. Ein Glanz wischt über das Eis, es ist wieder blank – 255 Bilder,
+die Runde geht ohne Sprung in sich über.
 
-0–34     der Passant kommt von links
-34–96    er schlittert über das Eis (56–64 fängt er sich kurz, 64–76 rutscht er zurück)
-96–108   er kippt hintenüber, die Beine fliegen hoch, die Mütze segelt davon
-80–124   die Tür geht auf, der Streumann schlurft mit dem Eimer heran
-132–168  vier Würfe Splitt; 104–150 Sternchen über dem Liegenden
-166–238  der Passant sitzt auf, steht auf, holt die Mütze und humpelt nach links davon
-168–212  der Streumann wischt sich die Stirn und geht zurück ins Haus
-212–254  drei Tropfen vom Eiszapfen, das Wasser überzieht den Splitt mit neuem Eis
-
-Die Runde schließt ohne Sprung: Am Ende ist der Gehweg leer, die Tür zu, das Eis blank, und
-der Passant kommt in Bild 0 wieder von links herein; Sterne und Glitzern im Takt von 17, 51 und
-85 Bildern (Teiler von 255).
-
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Himmel, Dächer, Hauswände und Gehweg als waagerechte
-Bänder, zwei Häuser mit je zwei gleichen Fenstern, das Eis als zweizeiliges Band, Figuren drei
-Spalten breit, drei Sterne, kein Schneefall; Holz sehr dunkel (Braun leuchtet sonst orange).
+Neubau 07.12.2026: zwei große Figuren (zehn Pixel hoch) aus Bausteinen – Beine, Rumpf mit Neigung,
+Kopf, Arme in acht Richtungen –, damit das Rudern flüssig wird. Ruhiger Grund: Nachthimmel, ein
+Haus, eine Laterne, Schnee und die Eisfläche in zwei Blautönen.
 """
 import math
-import random
 
-from basis import B, BLAU, GELB, HAUT, NACHTBLAU, ROT, WEISS, Bild, dimmen
+from basis import B, GELB, HAUT, NACHTBLAU, ROT, WEISS, Bild
 
 NAME = "glatteis"
 TITEL = "Glatteis im Dorf"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
-FUSS = 13                                      # unterste Zeile der stehenden Figuren
-
-# ── Farben ─────────────────────────────────────────────────────────
-KANTE = (215, 225, 250)                        # Schnee auf den Dächern
-DACH_SCHNEE = (120, 130, 175)
-HOLZ = (49, 19, 0)                             # linkes Haus: dunkles Holz (wie HELLBRAUN)
-PUTZ = (45, 48, 75)                            # rechtes Haus: gedämpfter Putz
-RINNE = (90, 90, 105)
-ZAPFEN = (150, 210, 255)
-FENSTER = (230, 165, 30)
-TUER = (0, 70, 25)
-TUER_AUF = (200, 120, 30)
-WEG = (150, 155, 190)                          # festgetretener Schnee
-WEG_UNTEN = (75, 85, 130)
-EIS = (40, 160, 255)                           # blanke Oberfläche
-EIS_UNTEN = (0, 70, 170)
-GLANZ = WEISS
-SPLITT = (165, 150, 135)
-TROPFEN = (120, 220, 255)
+KANTE = (215, 225, 250)                        # Oberkante des Schnees
+SCHNEE_TIEF = (78, 90, 140)                    # darunter gedämpft
+EIS_OBEN = (0, 150, 255)                       # Eis: helle Oberkante, tiefes Blau darunter
+EIS = (0, 50, 210)
+GLANZ = (150, 225, 255)
+SPLITT = (255, 190, 40)
+WAND = (40, 28, 56)
+DACH = (120, 130, 170)
+FENSTER = (200, 120, 10)
+MAST = (70, 70, 82)
+LICHT = (255, 200, 60)
 STERN = (255, 240, 200)
-STERNE = [(5, 1, 0, 51), (16, 0, 20, 85), (47, 0, 37, 51)]          # x, y, Phase, Periode (teilen 255)
-EIS_VON, EIS_BIS = 20, 42                      # Eisfläche (Spalten)
-ZAPFEN_X = 31                                  # der tropfende Eiszapfen
-LINKS_BIS = 23                                 # linkes Haus bis hier, danach das rechte
-TUER_X = 54
+BLECH = (150, 150, 175)
+AUGE = (50, 25, 10)
 
-# Passant: Mütze, Haar, Haut, Auge, Schal, Mantel, Hose
-PASSANT = {"m": ROT, "w": (170, 170, 185), "h": HAUT, "a": (50, 25, 10), "s": GELB, "j": BLAU,
-           "b": (80, 80, 95), "g": HAUT}
-# Streumann: Kappe, Haut, Auge, Jacke, Streifen, Hose, Eimer
-STREUER = {"k": (0, 120, 45), "h": HAUT, "a": (50, 25, 10), "o": (255, 90, 0), "r": (255, 230, 120),
-           "d": (40, 45, 80), "e": (130, 130, 150), "g": HAUT, "s": SPLITT}
+BODEN = 12                                     # unterste Zeile der Figuren; ab 13 Schnee und Eis
+EIS_X0, EIS_X1 = 13, 47
+
+PASSANT = {"m": ROT, "w": WEISS, "h": HAUT, "a": AUGE, "s": GELB, "j": (0, 190, 70), "k": (0, 190, 70),
+           "b": (150, 70, 255), "g": GELB}
+STREUER = {"m": (0, 90, 255), "w": (0, 90, 255), "h": HAUT, "a": AUGE, "s": (255, 90, 0), "j": (255, 90, 0),
+           "k": (255, 255, 200), "b": (120, 120, 140), "g": HAUT}
+
+# Beine: je zwei Linien ab der Hüfte (vorderes, hinteres Bein), Blick nach rechts
+SCHRITT = ([(1, 0), (1, 1), (2, 2)], [(-1, 0), (-1, 1), (-2, 2)])
+ENG = ([(0, 0), (0, 1), (1, 2)], [(0, 0), (0, 1), (0, 2)])
+STEH = ([(1, 0), (1, 1), (1, 2)], [(-1, 0), (-1, 1), (-1, 2)])
+SPAGAT = ([(1, 0), (2, 1), (3, 2)], [(-1, 0), (-2, 1), (-3, 2)])
+KICK = ([(1, 0), (2, 0), (3, -1)], [(-1, 0), (-1, 1), (-1, 2)])
+KICK_H = ([(1, 0), (1, 1), (1, 2)], [(-1, 0), (-2, 0), (-3, -1)])
+LAUF = [([(1, 0), (2, 1), (3, 1)], [(-1, 0), (-1, 1), (-2, 2)]),
+        ([(1, 0), (1, 1), (1, 2)], [(-1, 0), (-2, 1), (-3, 1)])]
+BEIDE_HOCH = ([(1, 0), (2, -1), (3, -2)], [(-1, 0), (0, 1), (1, 1), (2, 1)])
+HOCKE = ([(1, 0), (2, 0), (2, 1)], [(-1, 0), (-1, 1)])
+SITZ = ([(-1, 0), (0, 0), (1, 0), (2, 0), (3, 0), (4, 0)], [(4, -1)])
+
+# waagerecht in der Luft: Kopf links, Gesicht nach oben, die Füße hoch, die Arme rudern
+FLUG = [["....g.....b", "....j....b.", "mmahsjjbb..", "mmhhsjjb...", "wmhhsjj....", "....j......", "...g......."],
+        ["...g......b", "....j....b.", "mmahsjjbb..", "mmhhsjjb...", "wmhhsjj....", "....j......", "....g......"]]
+
+# Arme ab der Schulter in acht Richtungen (0 nach vorn, dann über oben nach hinten und unten herum)
+ARM = [[(2, 0), (3, 0), (4, 0)], [(2, -1), (3, -2), (4, -3)], [(2, -1), (2, -2), (2, -3)],
+       [(-2, -1), (-3, -2), (-4, -3)], [(-2, 0), (-3, 0), (-4, 0)], [(-2, 1), (-3, 2), (-4, 3)],
+       [(-2, 1), (-2, 2), (-2, 3)], [(2, 1), (3, 2), (4, 3)]]
+HAENGT = {"v": [(2, 1), (2, 2)], "h": [(-2, 1), (-2, 2)]}
+NEIGUNG = {0: (0, 0, 0, 0), 1: (0, 0, 1, 1), 2: (0, 1, 1, 2), 3: (0, 1, 2, 3)}   # Rumpf unten/Mitte/oben, Kopf
+
+# Würfe des Streumanns: Beginn, Standort, Körner (Landespalte, Zeile)
+WUERFE = [(134, 9, [(16, 13), (19, 14), (22, 13)]), (150, 12, [(24, 14), (27, 13), (30, 14)]),
+          (166, 15, [(26, 15), (32, 13), (35, 14)]), (182, 18, [(21, 15), (37, 13), (39, 14)])]
+WISCH = 238                                    # ab hier wischt der Glanz den Splitt weg
 
 
-# ── Figuren als Punktlisten (Spalte 0–2 = Körper, Blick nach rechts) ──
-def oberkoerper(mit_muetze=True, schicht=0):
-    """Kopf und Mantel (Zeilen 0–5); schicht verschiebt den Oberkörper (Lehnen)."""
-    p = []
-    kopf = "mmm" if mit_muetze else "www"
-    for dy, zeile in enumerate([kopf, "hha", "sss", "jjj", "jjj", "jjj"]):
-        s = schicht if dy < 4 else (schicht + 1) // 2 * (dy < 5)
-        for dx, c in enumerate(zeile):
-            p.append((dx + s, dy, c))
-    return p
+def mensch(bild, x, boden, fa, beine, arm_v, arm_h, neig=0, tief=0, rechts=True, blick=1, eimer=False):
+    """Figur aus Bausteinen: x Hüftmitte, boden Fußzeile; neig kippt Rumpf und Kopf (+ nach vorn),
+    tief senkt die Hüfte (1 Hocke, 2 Sitzen), blick -1 schaut zurück."""
+    r = 1 if rechts else -1
+    hy = boden - 2 + tief
+    vz = 1 if neig >= 0 else -1
+    unten, mitte, oben, kopf = (vz * a for a in NEIGUNG[abs(neig)])
 
+    def p(dx, dy, farbe):
+        bild.setze(x + r * dx, hy + dy, farbe)
 
-BEINE = {
-    "steh": [(0, 6), (2, 6), (0, 7), (2, 7)],
-    "schritt_a": [(0, 6), (1, 6), (2, 6), (0, 7), (2, 7)],
-    "schritt_b": [(0, 6), (1, 6), (2, 6), (1, 7), (2, 7)],
-    "gratsche": [(0, 6), (2, 6), (-1, 7), (3, 7)],
-    "vorkick": [(0, 6), (1, 6), (2, 6), (0, 7), (3, 5), (3, 6)],       # vorderes Bein schnellt vor
-    "rueckkick": [(0, 6), (1, 6), (2, 6), (2, 7), (-1, 5), (-1, 6)],    # hinteres Bein rutscht weg
-}
-
-# Arme: Schulter neben der Mantelzeile 3; (innen, Hand) relativ zur Schulterspalte, nach außen positiv
-ARME = {
-    "senk": ((0, -1), (0, -2)), "hoch": ((0, -1), (1, -2)), "waag": ((0, 0), (1, 0)),
-    "tief": ((0, 1), (1, 2)), "keine": (),
-}
-
-
-def passant_punkte(beine, arm_l="keine", arm_r="keine", schicht=0, mit_muetze=True):
-    p = oberkoerper(mit_muetze, schicht)
-    p += [(dx, dy, "b") for dx, dy in BEINE[beine]]
-    for arm, seite in ((arm_l, -1), (arm_r, 1)):
-        if arm == "keine":
+    for bein in beine:
+        for dx, dy in bein:
+            p(dx, dy, fa["b"])
+    if eimer:                                                        # Eimer in der hinteren Hand
+        for dx in (-4, -3, -2):
+            p(dx, 0, SPLITT)
+            p(dx, 1, BLECH)
+            p(dx, 2, BLECH)
+    for dx in (-1, 0, 1):
+        p(unten + dx, -1, fa["j"])
+        p(mitte + dx, -2, fa["k"])
+        p(oben + dx, -3, fa["s"])
+        p(kopf + dx, -4, fa["h"])
+        p(kopf + dx, -5, fa["h"])
+        p(kopf + dx, -6, fa["m"])
+        p(kopf + dx, -7, fa["m"])
+    p(kopf + blick, -5, fa["a"])
+    p(kopf - blick, -7, fa["w"])                                     # Bommel hinten oben
+    if eimer:
+        p(kopf + 2 * blick, -6, fa["m"])                             # Schirm der Kappe
+    for arm in (arm_h, arm_v):
+        if arm is None:
             continue
-        schulter = (-1 if seite < 0 else 3) + schicht
-        for k, (ox, oy) in enumerate(ARME[arm]):
-            p.append((schulter + seite * ox, 3 + oy, "g" if k else "j"))
-    return p
+        punkte = HAENGT[arm] if arm in HAENGT else ARM[arm]
+        for i, (dx, dy) in enumerate(punkte):
+            p(oben + dx, -3 + dy, fa["g"] if i == len(punkte) - 1 else fa["j"])
 
 
-def zeichne(bild, x, oben, punkte, farben, rechts=True):
-    """Punktliste zeichnen; nach links gespiegelt um die mittlere Körperspalte."""
-    for dx, dy, c in punkte:
-        bild.setze(x + (dx if rechts else 2 - dx), oben + dy, farben[c])
-
-
-def gekippt(bild, x, winkel, farben):
-    """Der stehende Passant kippt um den Fußpunkt nach hinten (Kopf nach links)."""
-    a = math.radians(winkel)
-    gesetzt = set()
-    for dx, dy, c in passant_punkte("steh", "senk", "senk", mit_muetze=False):
-        for su in (-0.25, 0.25):
-            for sv in (-0.25, 0.25):
-                u, v = dx - 1 + su, 7 - dy + sv
-                px = x + 1 + u * math.cos(a) - v * math.sin(a)
-                py = FUSS - (u * math.sin(a) + v * math.cos(a))
-                pos = (round(px), round(min(py, FUSS)))
-                if pos not in gesetzt:
-                    gesetzt.add(pos)
-                    bild.setze(*pos, farben[c])
-
-
-LIEGT_X = 27                                   # Kopf des Liegenden (Haar), Füße bei 34
-LIEGT = ["whsjjjbb", "ahsjjjbb", "whsjjjbb"]   # Zeilen 11–13, Haar links, Gesicht blickt nach oben
-LIEGT_HOCH = ["whsjjjb.....", "ahsjjjbb.b..", "whsjjjbb.b.."]                      # Beine in der Luft …
-BEINE_HOCH = [(34, 10), (35, 9), (36, 8), (35, 10), (36, 9)]
-SITZT = ["www...", "hha...", "sss...", "jjj...", "jjjbbb"]                         # Zeilen 9–13
-
-
-def raster(bild, x0, y0, zeilen, farben):
-    for dy, zeile in enumerate(zeilen):
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                bild.setze(x0 + dx, y0 + dy, farben[c])
-
-
-# ── Ablauf des Passanten ───────────────────────────────────────────
-RUTSCH_X = [(34, 18), (44, 22), (56, 25), (64, 25), (70, 24), (76, 22), (88, 31), (96, 33)]
-MUETZE_FLUG = [(33, 5), (32, 3), (31, 2), (29, 2), (28, 3), (27, 5), (26, 8), (25, 11), (24, 13)]
-MUETZE_AB, MUETZE_X = 96, 24                   # ab da fliegt sie, dann liegt sie auf dem Eis
-AUFSTEHEN, MUETZE_HOLT, MUETZE_AUF, GEHT, WEG_BIS = 182, 186, 196, 198, 240
-
-
-def zwischen(tabelle, f):
-    for (f0, x0), (f1, x1) in zip(tabelle, tabelle[1:]):
-        if f0 <= f <= f1:
-            return x0 + (x1 - x0) * (f - f0) / (f1 - f0)
-    return tabelle[-1][1]
-
-
-WILD = [("hoch", "tief", -1), ("waag", "waag", 0), ("tief", "hoch", 1), ("waag", "senk", 0)]
-
-
-def passant(bild, f):
-    oben = FUSS - 7
-    if f < 34:                                                       # kommt von links
-        x = round(-4 + 22 * f / 34)
-        zeichne(bild, x, oben, passant_punkte("schritt_a" if (f // 4) % 2 else "schritt_b"), PASSANT)
-    elif f < 96:                                                     # schlittert
-        x = round(zwischen(RUTSCH_X, f))
-        if f < 44:
-            p = passant_punkte("gratsche", "waag", "waag")
-        elif f < 56:
-            al, ar, s = WILD[(f // 3) % 4]
-            p = passant_punkte("gratsche" if (f // 6) % 2 else "vorkick", al, ar, s)
-        elif f < 64:                                                 # fängt sich kurz
-            p = passant_punkte("steh", "waag", "waag")
-        elif f < 68:                                                 # ein vorsichtiger Schritt …
-            p = passant_punkte("schritt_a", "tief", "tief")
-        elif f < 76:                                                 # … und rutscht zurück
-            p = passant_punkte("rueckkick", "senk", "senk", 1)
-        elif f < 88:                                                 # schießt vorwärts, rudert wild
-            al, ar, s = WILD[(f // 2) % 4]
-            p = passant_punkte("vorkick" if (f // 4) % 2 else "rueckkick", al, ar, s)
-        else:
-            p = passant_punkte("vorkick", "senk", "senk", -1)
-        zeichne(bild, x, oben, p, PASSANT)
-    elif f < 100:                                                    # kippt hintenüber
-        gekippt(bild, 33, (25, 45, 65, 80)[f - 96], PASSANT)
-    elif f < 108:                                                    # liegt, Beine in der Luft
-        raster(bild, LIEGT_X, 11, LIEGT_HOCH if f < 104 else LIEGT, PASSANT)
-        if f < 104:
-            for px, py in BEINE_HOCH:
-                bild.setze(px, py, PASSANT["b"])
-        if f < 103:                                                  # Eis stäubt
-            for k, (sx, sy) in enumerate([(26, 12), (37, 12), (24, 11), (39, 11)]):
-                if k < 2 or f > 100:
-                    bild.setze(sx, sy, WEISS)
-    elif f < 166:                                                    # liegt platt
-        raster(bild, LIEGT_X, 11, LIEGT, PASSANT)
-    elif f < AUFSTEHEN:                                              # sitzt auf, schüttelt den Kopf
-        raster(bild, 29, 9, SITZT, PASSANT)
-        if 172 <= f < 178:
-            bild.setze(29 + (f // 2) % 2 * 2, 10, PASSANT["a"])
-    elif f < MUETZE_HOLT:                                            # steht auf
-        zeichne(bild, 30, oben, passant_punkte("steh", "tief", "tief", mit_muetze=False), PASSANT)
-    elif f < MUETZE_HOLT + 6:                                        # geht zur Mütze (nach links)
-        x = round(30 - (f - MUETZE_HOLT) * 4 / 6)
-        beine = "schritt_a" if (f // 3) % 2 else "schritt_b"
-        zeichne(bild, x, oben, passant_punkte(beine, mit_muetze=False), PASSANT, rechts=False)
-    elif f < MUETZE_AUF:                                             # bückt sich
-        gebueckt = [q for q in oberkoerper(False) if q[1] < 5] + [(3, 4, "j"), (4, 5, "g"),
-                                                               (0, 5, "b"), (2, 5, "b")]
-        zeichne(bild, 26, oben + 2, gebueckt, PASSANT, rechts=False)
-    elif f < GEHT:                                                   # setzt die Mütze auf
-        zeichne(bild, 26, oben, passant_punkte("steh", "keine", "senk"), PASSANT, rechts=False)
-    elif f < WEG_BIS:                                                # humpelt davon
-        t = f - GEHT
-        x = round(26 - 31 * t / (WEG_BIS - GEHT))
-        humpel = (t // 5) % 2
-        zeichne(bild, x, oben + humpel, passant_punkte("schritt_a" if humpel else "schritt_b"),
-                PASSANT, rechts=False)
-    # Mütze im Flug und auf dem Eis
-    if MUETZE_AB <= f < MUETZE_HOLT + 8:
-        i = f - MUETZE_AB
-        mx, my = MUETZE_FLUG[i] if i < len(MUETZE_FLUG) else (MUETZE_X, FUSS)
-        if f < MUETZE_HOLT + 6:
-            bild.rechteck(mx - 1, my, 3, 1, PASSANT["m"])
-
-
-def sternchen(bild, f):
-    if 104 <= f < 150:
-        for k in range(3):
-            w = (f - 104) * 0.5 + k * 2.094
-            bild.setze(28 + round(2.4 * math.cos(w)), 9 + round(1.2 * math.sin(w)), GELB)
-
-
-# ── Streumann ──────────────────────────────────────────────────────
-TUER_AUF_VON, TUER_AUF_BIS = 80, 212
-RAUS, ANGEKOMMEN, WURF_AB, WURF_LANG, WUERFE = 92, 124, 132, 9, 4
-STIRN, ZURUECK, DRIN = 168, 180, 206
-STEH_X = 43
-
-
-def streuer_punkte(arm, schritt):
-    p = []
-    for dy, zeile in enumerate(["kkk", "ahh", "ooo", "ooo", "rrr", "ooo"]):
-        for dx, c in enumerate(zeile):
-            p.append((dx, dy, c))
-    p += [(0, 6, "d"), (2, 6, "d"), (0, 7, "d"), (2, 7, "d")] if not schritt else \
-        [(0, 6, "d"), (1, 6, "d"), (2, 6, "d"), (1 if schritt == 1 else 0, 7, "d"), (2, 7, "d")]
-    # Eimer am hinteren Arm (Spalte 3–4), Zeilen 4–5
-    p += [(3, 3, "o"), (3, 4, "g"), (3, 5, "e"), (4, 5, "e"), (3, 6, "e"), (4, 6, "e"), (4, 4, "e")]
-    if arm == "greift":                                              # Hand im Eimer
-        p += [(-1, 3, "o"), (4, 4, "g")]
-    elif arm == "holt":                                              # holt nach hinten unten aus
-        p += [(-1, 4, "o"), (-1, 5, "g")]
-    elif arm == "wirft":                                             # Arm schnellt vor und hoch
-        p += [(-1, 2, "o"), (-2, 1, "g")]
-    elif arm == "stirn":                                             # wischt sich die Stirn
-        p += [(-1, 2, "o"), (0, 1, "g")]
-    return p
-
-
-def streuer_x(f):
-    if f < RAUS:
-        return TUER_X
-    if f < ANGEKOMMEN:
-        return round(TUER_X - (TUER_X - STEH_X) * (f - RAUS) / (ANGEKOMMEN - RAUS))
-    if f < ZURUECK:
-        return STEH_X
-    return round(STEH_X + (TUER_X - STEH_X) * min(1, (f - ZURUECK) / (DRIN - ZURUECK)))
-
-
-def streuer(bild, f):
-    if not (TUER_AUF_VON + 4 <= f < DRIN + 4):
-        return
-    x = streuer_x(f)
-    rechts = False
-    arm, schritt = "keine", 0
-    if RAUS <= f < ANGEKOMMEN:
-        schritt = 1 + (f // 4) % 2
-    elif ZURUECK <= f < DRIN:
-        schritt, rechts = 1 + (f // 4) % 2, True
-    elif WURF_AB <= f < WURF_AB + WUERFE * WURF_LANG:
-        u = (f - WURF_AB) % WURF_LANG
-        arm = "greift" if u < 2 else "holt" if u < 4 else "wirft" if u < 7 else "keine"
-    elif STIRN <= f < ZURUECK:
-        arm = "stirn" if (f - STIRN) % 6 < 4 else "keine"
-    zeichne(bild, x, FUSS - 7, streuer_punkte(arm, schritt), STREUER, rechts)
-
-
-# ── Splitt ─────────────────────────────────────────────────────────
-_z = random.Random(81)
-SPLITT_PUNKTE = sorted({(_z.randrange(EIS_VON + 1, EIS_BIS), _z.choice((13, 13, 14))) for _ in range(30)},
-                       reverse=True)
-TROPF_AB = [212, 226, 240]                     # der Tropfen löst sich, 7 Bilder später landet er
-TROPF_RADIUS = [5, 9, 13]
-
-
-def wurf_von(x):
-    """Welcher Wurf diesen Splittpunkt trifft: der erste trifft vorn (rechts), der letzte links."""
-    return min(WUERFE - 1, (EIS_BIS - x) * WUERFE // (EIS_BIS - EIS_VON))
-
-
-def splitt_weg(x):
-    """Ab hier hat das Tauwasser den Punkt überfroren."""
-    d = abs(x - ZAPFEN_X)
-    for ab, r in zip(TROPF_AB, TROPF_RADIUS):
-        if d <= r:
-            return ab + 7 + d // 2
-    return RUNDE
+def kulisse(bild, f):
+    for x, y in ((27, 0), (44, 1)):
+        bild.setze(x, y, STERN)
+    bild.rechteck(4, 4, 1, 9, MAST)                                  # Laterne links
+    bild.rechteck(3, 3, 3, 1, LICHT)
+    bild.rechteck(53, 6, 10, 7, WAND)                                # Haus rechts
+    bild.rechteck(52, 5, 12, 1, DACH)
+    bild.rechteck(54, 4, 8, 1, DACH)
+    bild.rechteck(56, 3, 4, 1, DACH)
+    bild.rechteck(55, 8, 2, 2, FENSTER)
+    bild.rechteck(59, 8, 2, 2, FENSTER)
+    bild.rechteck(0, 13, B, 1, KANTE)
+    bild.rechteck(0, 14, B, 2, SCHNEE_TIEF)
+    bild.rechteck(EIS_X0, 13, EIS_X1 - EIS_X0 + 1, 1, EIS_OBEN)
+    bild.rechteck(EIS_X0, 14, EIS_X1 - EIS_X0 + 1, 2, EIS)
+    for x, y in ((22, 14), (23, 14), (36, 15), (37, 15)):            # feste Glanzlichter
+        bild.setze(x, y, EIS_OBEN)
 
 
 def splitt(bild, f):
-    for x, y in SPLITT_PUNKTE:
-        w = wurf_von(x)
-        landet = WURF_AB + w * WURF_LANG + 5 + 4
-        if landet <= f < splitt_weg(x):
-            bild.setze(x, y, SPLITT)
+    """Liegender Splitt, fliegende Körner und zum Schluss der Glanz, der das Eis wieder blank wischt."""
+    glanz = EIS_X0 + 2 * (f - WISCH) if f >= WISCH else None
+    for start, xs, koerner in WUERFE:
+        for i, (lx, ly) in enumerate(koerner):
+            t = f - start - 6 - i                                    # Abwurf beim sechsten Bild
+            if t >= 7:
+                if glanz is None or lx > glanz:
+                    bild.setze(lx, ly, SPLITT)
+            elif t >= 0:
+                u = t / 7
+                x0, y0 = xs + 5, 4
+                bild.setze(x0 + (lx - x0) * u, y0 + (ly - y0) * u - 12 * u * (1 - u), SPLITT)
+    if glanz is not None and glanz <= EIS_X1:
+        for k in range(3):
+            bild.setze(max(EIS_X0, glanz - k), 13 + k, GLANZ)
 
 
-def splitt_flug(bild, f):
-    for w in range(WUERFE):
-        t = f - (WURF_AB + w * WURF_LANG + 5)
-        if 0 <= t < 4:
-            hx, hy = STEH_X - 2, FUSS - 6
-            for k, (zx, zy) in enumerate([p for p in SPLITT_PUNKTE if wurf_von(p[0]) == w][::2]):
-                a = (t + 1) / 4
-                bild.setze(hx + (zx - hx) * a + k % 2, hy + (zy - hy) * a - 4 * a * (1 - a) * 4, SPLITT)
+def streumann(bild, f):
+    if f < 104 or f >= 246:
+        return
+    if f < 124:                                                      # eilt herbei
+        x = -4 + round((f - 104) * 0.65)
+        mensch(bild, x, BODEN, STREUER, (SCHRITT, ENG)[(f // 3) % 2], "v", "h", neig=1, eimer=True)
+    elif f < 134:                                                    # zu spät: Hand an die Kappe
+        mensch(bild, 9, BODEN, STREUER, STEH, 2 if f >= 126 else "v", "h", eimer=True)
+    elif f < 198:                                                    # streut, Wurf um Wurf ein Stück weiter
+        n = (f - 134) // 16
+        t = (f - 134) % 16
+        x = WUERFE[n][1] + (min(3, t - 11) if t > 11 and n < 3 else 0)
+        arm = 6 if t < 4 else 2 if t < 6 else 1 if t < 7 else 0 if t < 10 else "v"
+        beine = (SCHRITT, ENG)[t % 2] if t > 11 and n < 3 else STEH
+        mensch(bild, x, BODEN, STREUER, beine, arm, None if t < 4 else "h", eimer=True)
+    elif f < 204:                                                    # dreht um
+        mensch(bild, 18, BODEN, STREUER, STEH, "v", "h", rechts=f < 200, eimer=True)
+    else:                                                            # geht mit dem Eimer zurück
+        x = 18 - round((f - 204) * 0.6)
+        mensch(bild, x, BODEN, STREUER, (SCHRITT, ENG)[(f // 4) % 2], "v", "h", rechts=False, eimer=True)
 
 
-def tropfen(bild, f):
-    for ab, r in zip(TROPF_AB, TROPF_RADIUS):
-        t = f - ab
-        if -3 <= t < 0:                                              # am Zapfen bildet sich ein Tropfen
-            bild.setze(ZAPFEN_X, 6, TROPFEN)
-        elif 0 <= t < 7:
-            bild.setze(ZAPFEN_X, 6 + t, TROPFEN)
-        elif 7 <= t < 7 + r // 2 + 2:                                # Wasser läuft auseinander
-            d = (t - 7) * 2
-            for x in (ZAPFEN_X - d, ZAPFEN_X + d):
-                if EIS_VON <= x <= EIS_BIS:
-                    bild.setze(x, FUSS, WEISS)
-
-
-# ── Kulisse ────────────────────────────────────────────────────────
-def kulisse(bild, f):
-    for x, y, phase, periode in STERNE:
-        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.45))
-    bild.rechteck(0, 3, LINKS_BIS + 1, 1, KANTE)                     # linkes Haus, niedriger
-    bild.rechteck(0, 4, LINKS_BIS + 1, 9, HOLZ)
-    bild.rechteck(LINKS_BIS + 1, 1, B, 1, KANTE)                     # rechtes Haus
-    bild.rechteck(LINKS_BIS + 1, 2, B, 1, DACH_SCHNEE)
-    bild.rechteck(LINKS_BIS + 1, 3, B, 1, RINNE)
-    bild.rechteck(LINKS_BIS + 1, 4, B, 9, PUTZ)
-    for fx in (4, 15, 35, 45):
-        bild.rechteck(fx, 6, 3, 3, FENSTER)
-    for zx, lang in ((27, 1), (ZAPFEN_X, 2), (39, 1), (61, 1)):     # Eiszapfen an der Rinne
-        bild.rechteck(zx, 4, 1, lang, ZAPFEN)
-    offen = TUER_AUF_VON <= f < TUER_AUF_BIS
-    bild.rechteck(TUER_X, 7, 3, 6, TUER_AUF if offen else TUER)
-    bild.rechteck(0, FUSS, B, 1, WEG)                                # Gehweg
-    bild.rechteck(0, FUSS + 1, B, 2, WEG_UNTEN)
-    bild.rechteck(EIS_VON, FUSS, EIS_BIS - EIS_VON + 1, 1, EIS)
-    bild.rechteck(EIS_VON, FUSS + 1, EIS_BIS - EIS_VON + 1, 1, EIS_UNTEN)
-    if f % 17 < 3:                                                   # das Eis glitzert
-        bild.setze((24, 37, 30)[(f // 17) % 3], FUSS, GLANZ)
+def passant(bild, f):
+    if f < 24:                                                       # kommt arglos von links
+        x = -3 + round(f * 0.65)
+        mensch(bild, x, BODEN, PASSANT, (SCHRITT, ENG)[(f // 4) % 2], "v", "h")
+    elif f < 28:                                                     # der erste Schritt aufs Eis
+        mensch(bild, 13 + (f - 24) // 2, BODEN, PASSANT, SPAGAT, 1, 3, neig=-1)
+    elif f < 34:
+        mensch(bild, 15 + (f - 28) * 2 // 3, BODEN, PASSANT, KICK, 2, 4, neig=-2)
+    elif f < 80:                                                     # schlittert und rudert mit den Armen
+        u = (f - 34) / 46
+        x = 19 + round(19 * (1 - (1 - u) ** 2))
+        neig = (-1, -1, 0, 1, 1, 0)[(f // 4) % 6]
+        beine = (SPAGAT, ENG, KICK, ENG, SCHRITT, KICK_H)[(f // 5) % 6]
+        mensch(bild, x, BODEN, PASSANT, beine, (f // 2) % 8, (f // 2 + 3) % 8, neig=neig)
+    elif f < 104:                                                    # strampelt auf der Stelle
+        x = 38 - (f - 80) // 6
+        mensch(bild, x, BODEN, PASSANT, LAUF[(f // 2) % 2], (-f // 2) % 8, (-f // 2 + 4) % 8, neig=2)
+    elif f < 108:                                                    # die Füße schießen nach vorn
+        mensch(bild, 34 + (f - 104) // 2, BODEN, PASSANT, KICK, 1, 3, neig=-2)
+    elif f < 110:
+        mensch(bild, 36, BODEN - 1, PASSANT, BEIDE_HOCH, 3, 4, neig=-3)
+    elif f < 115:                                                    # liegt einen Augenblick waagerecht in der Luft
+        bild.figur(30 + (f - 110) // 2, 3, FLUG[(f // 2) % 2], PASSANT)
+    elif f < 118:                                                    # … und plumpst
+        bild.figur(33, 6, FLUG[(f // 2) % 2], PASSANT)
+    elif f < 186:                                                    # sitzt auf dem Hosenboden
+        x = 40 + min(2, (f - 118) // 3)
+        if f < 150:                                                  # Sternchen, Hand am Kopf
+            mensch(bild, x, BODEN, PASSANT, SITZ, 2, 5, tief=2)
+            for k in range(2):
+                w = f * math.pi / 6 + k * math.pi
+                bild.setze(x + round(3 * math.cos(w)), BODEN - 9 + round(math.sin(w)), GELB)
+        else:                                                        # schimpft mit der Faust nach hinten
+            mensch(bild, x, BODEN, PASSANT, SITZ, 7, 3 if (f // 3) % 2 else 4, tief=2, blick=-1)
+    elif f < 190:                                                    # rappelt sich auf
+        mensch(bild, 42, BODEN, PASSANT, HOCKE, 7, "h", neig=1, tief=1)
+    elif f < 196:
+        mensch(bild, 43, BODEN, PASSANT, STEH, "v", "h", neig=1)
+    else:                                                            # humpelt davon, Hand am Hosenboden
+        x = 43 + round((f - 196) * 0.5)
+        mensch(bild, x, BODEN, PASSANT, (SCHRITT, ENG)[(f // 5) % 2], "v", "h", neig=1)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(NACHTBLAU)
         kulisse(bild, f)
         splitt(bild, f)
-        tropfen(bild, f)
-        streuer(bild, f)
+        streumann(bild, f)
         passant(bild, f)
-        sternchen(bild, f)
-        splitt_flug(bild, f)
         liste.append(bild)
     return liste

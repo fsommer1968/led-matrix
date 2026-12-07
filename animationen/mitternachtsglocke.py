@@ -1,249 +1,219 @@
-"""Mitternachtsglocke: Nahaufnahme eines verschneiten Kirchturms in der Silvesternacht. Oben das
-große, dunkle Zifferblatt mit goldenen Strichen statt Ziffern; der große Zeiger springt Minute für
-Minute auf zwölf (bei jedem Sprung zuckt er hell auf). Dann schwingt im Schallfenster darunter die
-große Glocke unter ihrem Holzbalken, bei jedem Anschlag läuft ein Schallring über Mauer und Himmel.
-Unten auf dem Platz links und rechts vom Turm gehen kleine Paare aufeinander zu und umarmen sich,
-danach stoßen sie an, die Sektgläser blitzen, und links und rechts steigen Raketen auf und platzen
-bunt (die Gläser spiegeln ihr Licht). Zum Schluss verklingt die Glocke, die Paare senken die
-Gläser, und der große Zeiger läuft im Zeitraffer einmal herum bis acht vor zwölf – 255 Bilder,
-die Runde geht ohne Sprung in sich über.
+"""Mitternachtsglocke: Silvesternacht am Kirchturm. Links der Turm über Eck gesehen – auf der hellen
+Seite das große, dunkelblaue Zifferblatt mit goldenem Ring, auf der Schattenseite das Schallfenster
+mit der goldenen Glocke. Der große Zeiger springt von zehn vor über fünf vor auf zwölf (der Ring
+blitzt auf), dann schwingt die Glocke weit aus, der Klöppel pendelt, der Rand blitzt beim Anschlag.
+Unten auf dem verschneiten Platz gehen ein Mann und eine Frau mit ausgestrecktem Arm aufeinander
+zu, umarmen und wiegen sich; danach stehen sie Hand in Hand, links und rechts steigen drei Raketen
+auf und platzen rot, türkis und golden, und beide winken hinauf. Zum Schluss schwingt die Glocke
+aus, die zwei gehen an ihren Platz zurück, und der große Zeiger läuft im Zeitraffer einmal herum
+bis zehn vor zwölf – 255 Bilder, die Runde geht ohne Sprung in sich über.
 
 Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
-spaltenweise komprimiert. Darum ein schlichter Turm aus gleichen Mauerspalten, ein dunkles
-Zifferblatt (wenige helle Pixel), zwei Sterne, je Rakete nur acht Funken und nur sieben Raketen.
-Alle Paare bestehen aus denselben zwei Figuren (gleiche Spalten kosten fast nichts), und die
-Schallringe bleiben klein, meist auf der Turmmauer.
+spaltenweise komprimiert. Darum einfarbige Mauerflächen, ein Zifferblatt aus nur vier verschiedenen
+Spalten, ein glatter Himmel mit einem Stern, zwei Figuren ohne Gesicht (die drei Spalten des
+Rumpfs sind gleich), immer nur eine Rakete zur Zeit und je Rakete höchstens achtzehn Funken.
 """
 import math
 
-from basis import (B, GELB, GOLD, HAUT, HELLBLAU, HELLBRAUN, LILA, PINK, ROT, TUERKIS, WEISS, Bild,
-                   dimmen)
+from basis import (GELB, GOLD, HAUT, HELLBLAU, HELLBRAUN, NACHTBLAU, PINK, ROT, TUERKIS, WEISS,
+                   Bild, dimmen)
 
 NAME = "mitternachtsglocke"
 TITEL = "Mitternachtsglocke"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-HIMMEL = (0, 0, 18)
-STEIN = (52, 50, 84)                           # Turmmauer (große Fläche, gedämpft)
-KANTE = (72, 70, 108)                          # Ecklisenen des Turms, etwas heller
-SCHNEE = (180, 190, 230)                       # Schnee auf Gesims und Platz
-PLATZ = (95, 105, 150)                         # Schnee auf dem Platz (gedämpft)
-BLATT = (6, 6, 30)                             # dunkles Zifferblatt
-STRICH = (150, 110, 40)                        # Stundenstriche
-VIERTEL = (255, 220, 140)                      # Striche bei 12, 3, 6 und 9
-ZEIGER = GOLD
-FENSTER = (10, 12, 44)                         # Schallfenster innen
-BALKEN = HELLBRAUN                             # Glockenbalken aus Holz (sehr dunkel, auf blauem Grund)
-BRONZE = (255, 140, 0)
-KLOEPPEL = (255, 235, 150)
-SEKT = (255, 230, 120)
+WAND = (56, 54, 92)                            # helle Turmseite mit der Uhr (große Fläche, gedämpft)
+SCHATTEN = (26, 25, 46)                        # Turmseite im Schatten mit dem Schallfenster
+SIMS = (190, 200, 235)                         # Schnee auf dem Gesims
+BODEN = (110, 120, 165)                        # Schnee auf dem Platz
+FENSTER = (0, 0, 0)                            # Schallfenster, innen dunkel
+BLATT = (0, 6, 58)                             # Zifferblatt
+RING = (215, 140, 0)
+KLOEPPEL = (200, 200, 225)
+HOSE = (55, 55, 90)
 STERN = (255, 240, 200)
-STERNE = [(5, 1, 0, 51), (58, 2, 40, 85)]     # x, y, Phase, Periode (teilen 255)
+STERNE = [(61, 1, 0, 40)]                                            # x, y, Phase, Periode
 
-TURM = (21, 43)                                # Turm von … bis (einschließlich)
-MX, MY, R = 32, 5, 5.4                         # Zifferblatt
-GX, GY = 32, 12                                # Aufhängung der Glocke
+UX, UY = 7, 8                                  # Mitte der Uhr
+# Kreis mit Halbmesser 6: je Abstand von der Mitte die halbe Höhe des Rings und des Blatts darin
+# (nur vier verschiedene Spalten, zwei davon doppelt)
+RAND = [(6, 5), (6, 5), (6, 5), (5, 4), (5, 4), (4, 2), (2, -1)]
+# Spitze des großen Zeigers in zwölf Stellungen (0 = auf zwölf, im Uhrzeigersinn)
+SPITZEN = [(0, -5), (2, -4), (4, -2), (5, 0), (4, 2), (2, 4), (0, 5), (-2, 4), (-4, 2), (-5, 0),
+           (-4, -2), (-2, -4)]
+FUENF_VOR, ZWOELF = 14, 40                     # Sprünge des großen Zeigers
+ZEITRAFFER = 222                               # ab hier läuft er einmal herum bis zehn vor
 
-# ── Ablauf ──
-SPRUENGE = [8, 20, 32, 44]                     # hier springt der große Zeiger eine Stufe weiter
-START_WINKEL = -48                             # acht vor zwölf (Grad ab zwölf)
-ZWOELF = SPRUENGE[-1]
-SCHWUNG = 16                                   # Bilder je ganzer Schwingung (zwei Anschläge)
-LAEUTEN = (ZWOELF + 2, 214)                    # die Glocke schwingt von … bis
-VOLL_BIS = ZWOELF + 2 + 6 * SCHWUNG            # zwölf kräftige Schläge, danach klingt sie aus
-RUECK = 226                                    # ab hier läuft der große Zeiger im Zeitraffer herum
+GX, GY = 21, 3                                 # Aufhängung der Glocke (Joch)
+LAEUTEN, STILL = 42, 216
+GLOCKE = [1, 3, 3, 5, 5, 5, 7]                 # Breite der Glocke je Zeile, unten der Rand
 
-# Paare: x der linken Figur, Mütze/Mantel links, Mütze/Mantel rechts, Verzug
-ER = (ROT, (0, 90, 230))                       # Mütze, Mantel
-SIE = (GELB, (190, 20, 130))
-PAARE = [(2, ER, SIE, 0), (12, SIE, ER, 3), (45, ER, SIE, 2), (55, SIE, ER, 5)]
-HOSE = (20, 20, 50)
-FIGUR = ["mmm", "hhh", "jjj", "jjj", "b.b"]    # 3 breit, 5 hoch, Füße auf Zeile 14
+# Das Paar: er (zehn Zeilen hoch) und sie (neun, langer Mantel, Bommel); Mütze und Jacke
+ER, SIE = (GELB, ROT), (PINK, HELLBLAU)
+ER_X, SIE_X = 35, 52                           # Plätze vor Mitternacht (linke Spalte der Figur)
+MITTE = 42                                     # hier umarmen sie sich
+GEHEN, UMARMEN, LOESEN, JUBELN, SENKEN, HEIM, STEHEN = 46, 60, 112, 116, 204, 208, 220
+WIEGEN = [0, 0, 1, 1, 0, 0, -1, -1]
 
-# Raketen: Start, x, Höhe des Platzers, Farbe
-STEIG, BLUETE = 7, 18
-RAKETEN = [(136, 9, 3, ROT), (146, 52, 4, HELLBLAU), (156, 15, 2, GOLD), (166, 58, 3, PINK),
-           (176, 5, 4, TUERKIS), (186, 48, 2, GELB), (196, 12, 3, LILA)]
-
-
-def _r(v):
-    """Kaufmännisch runden, von null weg (links und rechts gleich)."""
-    return int(math.copysign(math.floor(abs(v) + 0.5), v))
+# Raketen: Start, Abschuss-x, Ziel, Farbe, Kern, Halbmesser
+RAKETEN = [(106, 31, 35, 4, ROT, GELB, 5), (134, 61, 57, 4, TUERKIS, WEISS, 5),
+           (160, 31, 46, 2, GOLD, PINK, 6)]
+STEIGEN, FUNKELN = 12, 28
 
 
-def winkel(f):
-    """Großer Zeiger in Grad ab zwölf."""
-    if f < RUECK:
-        stufe = sum(1 for s in SPRUENGE if f >= s)
-        return START_WINKEL + stufe * 12
-    s = (f - RUECK) / (255 - RUECK)
-    return 360 * (s * s * (3 - 2 * s)) * (312 / 360)       # 0 → 312 Grad (= -48)
+def zeiger(f):
+    """Stellung des großen Zeigers (0–11) und ob er gerade gesprungen ist."""
+    if f >= ZEITRAFFER:
+        return min(10, (f - ZEITRAFFER) // 3 + 1), False
+    if f >= ZWOELF:
+        return 0, f < ZWOELF + 6
+    if f >= FUENF_VOR:
+        return 11, f < FUENF_VOR + 2
+    return 10, False
 
 
-def zifferblatt(bild, f):
-    hell = any(0 <= f - s < 2 for s in SPRUENGE)            # beim Sprung zuckt der Zeiger hell
-    blitz = 0 <= f - ZWOELF < 6
-    bild.kreis(MX, MY, R, BLATT)
-    for k in range(12):
-        w = math.radians(k * 30)
-        farbe = (WEISS if blitz else VIERTEL) if k % 3 == 0 else STRICH     # Viertel heller
-        bild.setze(MX + _r(4.6 * math.sin(w)), MY - _r(4.6 * math.cos(w)), farbe)
-    bild.setze(MX, MY - 1, ZEIGER)                          # kleiner Zeiger: steht fast oben
-    bild.setze(MX, MY - 2, ZEIGER)
-    w = math.radians(winkel(f))
-    farbe = WEISS if hell else ZEIGER
-    for i in range(1, 4):
-        bild.setze(MX + _r(i * math.sin(w)), MY - _r(i * math.cos(w)), farbe)
-    bild.setze(MX, MY, farbe)
+def uhr(bild, f):
+    k, sprung = zeiger(f)
+    for dx in range(-6, 7):                                          # Ring und Blatt spaltenweise
+        aussen, innen = RAND[abs(dx)]
+        bild.rechteck(UX + dx, UY - aussen, 1, 2 * aussen + 1, WEISS if sprung else RING)
+        if innen >= 0:
+            bild.rechteck(UX + dx, UY - innen, 1, 2 * innen + 1, BLATT)
+    bild.setze(UX, UY - 6, WEISS)                                    # Marke bei zwölf
+    bild.linie(UX, UY - 1, UX, UY - 3, GOLD)                         # kleiner Zeiger steht auf zwölf
+    dx, dy = SPITZEN[k]
+    bild.linie(UX, UY, UX + dx, UY + dy, WEISS)
+    bild.setze(UX, UY, GELB)
 
 
-def schwingung(f):
-    """Auslenkung der Glocke (-1.5 … 1.5) und ob gerade angeschlagen wird."""
-    a, e = LAEUTEN
-    if not a <= f < e:
-        return 0.0, None
-    t = f - a
-    amp = min(1.0, t / 6) * (1.0 if f < VOLL_BIS else max(0.0, 1 - (f - VOLL_BIS) / (e - VOLL_BIS)))
-    s = 1.5 * amp * math.sin(2 * math.pi * t / SCHWUNG)
-    p = t % SCHWUNG
-    schlag = 1 if p == SCHWUNG // 4 else (-1 if p == 3 * SCHWUNG // 4 else None)
-    return s, (schlag if amp > 0.2 else None)
-
-
-def anschlaege():
-    """Bilder, in denen der Klöppel anschlägt, mit Stärke."""
-    liste = []
-    for f in range(*LAEUTEN):
-        s, schlag = schwingung(f)
-        if schlag:
-            _, e = LAEUTEN
-            st = 1.0 if f < VOLL_BIS else max(0.25, 1 - (f - VOLL_BIS) / (e - VOLL_BIS))
-            liste.append((f, st))
-    return liste
-
-
-ANSCHLAEGE = anschlaege()
-
-
-def schallringe(bild, f):
-    """Ringe um die Glocke, nur auf Mauer und Himmel."""
-    for start, st in ANSCHLAEGE:
-        t = f - start
-        dauer = 6 if st == 1.0 else 4                       # beim Ausklingen kleiner und kürzer
-        if 0 <= t < dauer:
-            r = 5 + t * 1.5
-            h = round(st * (1 - t / dauer) * 4) / 4
-            if h < 0.25:
-                continue
-            farbe = dimmen(GELB, h)
-            for y in range(0, 16):
-                for x in range(B):
-                    if abs(math.hypot(x - GX, (y - 14) * 1.2) - r) < 0.6 and bild.hole(x, y) in (HIMMEL, STEIN, KANTE):
-                        bild.setze(x, y, farbe)
+def schwung(f):
+    """Ausschlag von Glocke und Klöppel (der Klöppel hinkt nach)."""
+    if not LAEUTEN <= f < STILL:
+        return 0.0, 0.0
+    a = 2.4 * min(1.0, (f - LAEUTEN + 6) / 22, (STILL - f) / 22)
+    phase = 2 * math.pi * (f - LAEUTEN) / 16
+    return a * math.sin(phase), 1.2 * a * math.sin(phase - 0.9)
 
 
 def turm(bild, f):
-    a, e = TURM
-    bild.rechteck(a, 0, e - a + 1, 16, STEIN)
-    bild.rechteck(a, 0, 2, 16, KANTE)
-    bild.rechteck(e - 1, 0, 2, 16, KANTE)
-    zifferblatt(bild, f)
-    bild.rechteck(a, 11, e - a + 1, 1, SCHNEE)            # verschneites Gesims
-    bild.rechteck(27, 13, 11, 3, FENSTER)                    # Schallfenster mit rundem Bogen
-    bild.rechteck(28, 12, 9, 1, FENSTER)
+    bild.rechteck(0, 0, 15, 15, WAND)
+    bild.rechteck(15, 0, 14, 15, SCHATTEN)
+    bild.rechteck(0, 0, 29, 1, SIMS)
+    for y in range(2, 14):                                           # Schallfenster mit Bogen
+        halb = 4 if y == 2 else 5
+        bild.rechteck(GX - halb, y, 2 * halb + 1, 1, FENSTER)
+    bild.rechteck(GX - 4, GY, 9, 1, HELLBRAUN)                       # Joch
+    s, sk = schwung(f)
+    anschlag = LAEUTEN + 4 <= f < STILL - 16 and (f - LAEUTEN) % 8 in (4, 5)
+    for i, breite in enumerate(GLOCKE, start=1):
+        x = GX - breite // 2 + round(s * i / 7)
+        farbe = WEISS if anschlag and i == 7 else GOLD
+        bild.rechteck(x, GY + i, breite, 1, farbe)
+    for i in (8, 9):
+        bild.setze(GX + round(sk * i / 7), GY + i, KLOEPPEL)
 
 
-def glocke(bild, f):
-    s, schlag = schwingung(f)
-    bild.rechteck(28, 12, 9, 1, BALKEN)
-    bild.setze(GX, GY, BRONZE)
-    for dy, halb in ((1, 1), (2, 1), (3, 2)):                # Haube, Flanke, ausgestellter Rand
-        v = _r(s * dy / 3)
-        bild.rechteck(GX - halb + v, GY + dy, 2 * halb + 1, 1, BRONZE)
-    if schlag:                                              # der Klöppel trifft den Rand
-        bild.setze(GX + _r(s) + schlag * 2, 15, KLOEPPEL)
+def figur(bild, x, oben, kleid, mantel, schritt=0):
+    """Figur ohne Arme: Rumpf in den Spalten x+1 bis x+3, Mütze ab Zeile oben, Füße in Zeile 14."""
+    hut, jacke = kleid
+    bild.rechteck(x + 1, oben, 3, 2, hut)
+    bild.rechteck(x + 1, oben + 2, 3, 2, HAUT)
+    bild.rechteck(x + 1, oben + 4, 3, mantel, jacke)
+    bild.rechteck(x + 1, oben + 4 + mantel, 3, 11 - oben - mantel, HOSE)
+    if schritt:                                                      # Schritt: Beine auseinander
+        bild.rechteck(x + 2, 13 if mantel == 3 else 14, 1, 2, NACHTBLAU)
+        bild.setze(x + 2, 15, BODEN)
 
 
-def paar(bild, f, x0, links, rechts, verzug):
-    """Zwei Figuren: stehen, umarmen sich, stoßen an, schauen den Raketen zu."""
-    t = f - verzug
-    # Abstand zwischen den beiden: 2 = getrennt, 0 = Umarmung
-    if ZWOELF + 4 <= t < ZWOELF + 52:
-        k = t - (ZWOELF + 4)
-        luecke = max(0, 2 - k // 3) if k < 44 else min(2, (k - 44) // 2)
-    else:
-        luecke = 2
-    umarmt = luecke == 0
-    wiegen = 1 if umarmt and (t // 8) % 2 else 0
-    xa = x0 + (1 if luecke < 2 else 0) + wiegen
-    xb = x0 + 5 - (1 if luecke == 0 else 0) + wiegen
-    for x, (muetze, mantel) in ((xa, links), (xb, rechts)):
-        bild.figur(x, 10, FIGUR, {"m": muetze, "h": HAUT, "j": mantel, "b": HOSE})
-    if umarmt:                                              # Arme um den anderen
-        bild.setze(xa + 3, 12, links[1])
-        bild.setze(xb - 1, 12, rechts[1])
-        return None
-    # Gläser in der Lücke: unten gehalten, zum Anstoßen gehoben
-    hoch = ZWOELF + 58 <= t < 232
-    gy = 11 if hoch else 13
-    return (xa + 3, xb - 1, gy, luecke)
+def arm(bild, x, schulter, art, seite, farbe):
+    """Arm in Spalte x: ab hängt, vor reicht zur Seite, hoch und schraeg winken."""
+    if art == "ab":
+        bild.rechteck(x, schulter, 1, 3, farbe)
+    elif art == "vor":
+        bild.rechteck(min(x, x + seite), schulter, 2, 1, farbe)
+    elif art == "hoch":
+        bild.rechteck(x, schulter - 3, 1, 4, farbe)
+    elif art == "schraeg":
+        bild.rechteck(x, schulter - 1, 1, 2, farbe)
+        bild.rechteck(x + seite, schulter - 3, 1, 2, farbe)
 
 
-def feuerwerk(bild, f):
-    """Raketen links und rechts; liefert die Farbe des frischesten Platzers (oder None)."""
-    schein = None
-    for start, x, zy, farbe in RAKETEN:
-        t = f - start
-        if t < 0 or t >= STEIG + BLUETE:
+def er(bild, x, schritt=0, links="ab", rechts="ab"):
+    figur(bild, x, 5, ER, 3, schritt)
+    arm(bild, x, 9, links, -1, ER[1])
+    arm(bild, x + 4, 9, rechts, 1, ER[1])
+
+
+def sie(bild, x, schritt=0, links="ab", rechts="ab"):
+    figur(bild, x, 6, SIE, 4, schritt)
+    bild.setze(x + 2, 5, WEISS)                                      # Bommel
+    arm(bild, x, 10, links, -1, SIE[1])
+    arm(bild, x + 4, 10, rechts, 1, SIE[1])
+
+
+def paar(bild, f):
+    if f < GEHEN or f >= STEHEN:
+        er(bild, ER_X)
+        sie(bild, SIE_X)
+    elif f < UMARMEN:                                                # aufeinander zu, Arme offen
+        d = (f - GEHEN) // 2 + 1
+        er(bild, ER_X + d, f // 2 % 2, "", "vor")
+        sie(bild, SIE_X - d, f // 2 % 2, "vor", "")
+    elif f < LOESEN:                                                 # Umarmung, sie wiegen sich
+        x = MITTE + WIEGEN[(f - UMARMEN) // 3 % 8]
+        figur(bild, x, 5, ER, 3)
+        sie(bild, x + 3, 0, "", "")
+        bild.rechteck(x, 10, 7, 1, ER[1])                            # sein Arm um ihre Schulter
+        bild.rechteck(x + 1, 11, 7, 1, SIE[1])                       # ihr Arm um seinen Rücken
+    elif f < HEIM:                                                   # Hand in Hand, winken den Raketen
+        winken = JUBELN <= f < SENKEN
+        er(bild, MITTE - 1, 0, ("hoch", "schraeg")[f // 4 % 2] if winken else "ab")
+        sie(bild, MITTE + 4, 0, "ab", ("schraeg", "hoch")[f // 4 % 2] if winken else "ab")
+    else:                                                            # zurück an ihren Platz
+        d = 5 - (f - HEIM) // 2
+        er(bild, ER_X + d, f // 2 % 2)
+        sie(bild, SIE_X - d, f // 2 % 2)
+
+
+def rakete(bild, f, start, x0, zx, zy, farbe, kern, gross):
+    t = f - start
+    if 0 <= t < STEIGEN:                                             # steigt mit kurzem Schweif
+        for k, hell in enumerate((1.0, 0.6, 0.3)):
+            a = (t - k) / STEIGEN
+            if a >= 0:
+                bild.setze(x0 + (zx - x0) * a, 14 + (zy - 14) * a, dimmen(GELB if k == 0 else GOLD, hell))
+        return
+    t -= STEIGEN
+    if not 0 <= t < FUNKELN:
+        return
+    if t < 2:                                                        # Blitz
+        for dx, dy in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)):
+            bild.setze(zx + dx, zy + dy, WEISS)
+    r = gross * (1 - math.exp(-(t + 1) / 3.5))
+    hell = 1.0 if t < 10 else 0.7 if t < 16 else 0.45 if t < 22 else 0.25
+    for i in range(12):
+        if t >= 20 and i % 3 == 0:
             continue
-        if t < STEIG:
-            s = t / STEIG
-            y = round(14 - (14 - zy) * (1 - (1 - s) ** 2))
-            bild.setze(x, y, (255, 235, 170))
-            bild.setze(x, y + 1, dimmen(GOLD, 0.5))
-            continue
-        k = t - STEIG
-        if k < 5:
-            schein = farbe
-        h = round((1.0 if k <= 6 else 1 - (k - 6) / (BLUETE - 6)) * 4) / 4
-        if h < 0.25:
-            continue
-        r = 4.2 * (1 - math.exp(-(k + 0.5) / 2.5))
-        for i in range(8):
-            w = i * math.pi / 4
-            px = x + _r(r * math.cos(w))
-            py = zy + _r(r * math.sin(w) * 0.9 + 0.02 * k * k)
-            if TURM[0] - 1 <= px <= TURM[1] + 1:
-                continue
-            bild.setze(px, py, dimmen(farbe, h))
-        if k < 2:
-            bild.setze(x, zy, WEISS)
-    return schein
+        w = math.radians(i * 30 + 15)
+        bild.setze(zx + r * math.cos(w), zy + 0.8 * r * math.sin(w) + 0.006 * t * t, dimmen(farbe, hell))
+    if 1 <= t < 12:                                                  # innerer Kranz
+        for i in range(6):
+            w = math.radians(i * 60)
+            bild.setze(zx + 0.5 * r * math.cos(w), zy + 0.4 * r * math.sin(w),
+                       dimmen(kern, 1.0 if t < 7 else 0.5))
 
 
 def bilder():
     liste = []
     for f in range(255):
-        bild = Bild(HIMMEL)
+        bild = Bild(NACHTBLAU)
         for x, y, phase, periode in STERNE:
             bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-        schein = feuerwerk(bild, f)
-        bild.rechteck(0, 15, B, 1, PLATZ)
+        bild.rechteck(0, 15, 64, 1, BODEN)
         turm(bild, f)
-        glocke(bild, f)
-        schallringe(bild, f)
-        for x0, links, rechts, verzug in PAARE:
-            g = paar(bild, f, x0, links, rechts, verzug)
-            if g:
-                xa, xb, gy, luecke = g
-                t = f - verzug
-                klirr = any(0 <= t - k < 2 for k in (ZWOELF + 64, ZWOELF + 76))
-                farbe = WEISS if klirr else (schein or SEKT)
-                if luecke == 2:
-                    bild.setze(xa, gy, farbe)
-                    bild.setze(xb, gy, farbe)
-                if klirr:
-                    bild.setze(xa, gy - 2, WEISS)
-                    bild.setze(xb, gy - 2, WEISS)
+        uhr(bild, f)
+        for r in RAKETEN:
+            rakete(bild, f, *r)
+        paar(bild, f)
         liste.append(bild)
     return liste

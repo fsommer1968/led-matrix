@@ -452,9 +452,9 @@ Abend im Gebirge: Eine große Gämse mit gebogenen Krickeln, hellem Gesicht und 
 In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen aus dem Ofen. Er bläst ihn zu einer Kugel auf, die abkühlt, sich färbt und an den Christbaum gehängt wird.  
 *In a Black Forest glassworks the glassblower draws a glowing gob from the furnace. He blows it into a bauble that cools, takes on colour and is hung on the Christmas tree.*
 
-**[`glatteis`](glatteis_64x16.gif)** · 65.3 KB · [Vorschau / preview](../vorschau/glatteis_64x16_vorschau.gif)  
-Ein Passant tritt abends auf eine blanke Eisfläche, rudert mit den Armen und landet platt auf dem Rücken. Gerade als er sich aufrappelt, kommt der Streumann – zu spät.  
-*One evening a passer-by steps onto a patch of black ice, windmills his arms and lands flat on his back. Just as he gets up, the gritting man arrives – too late.*
+**[`glatteis`](glatteis_64x16.gif)** · 69.9 KB · [Vorschau / preview](../vorschau/glatteis_64x16_vorschau.gif)  
+Ein Passant mit roter Bommelmütze tritt auf die blaue Eisfläche, schlittert mit rudernden Armen und fliegenden Beinen darüber, strampelt auf der Stelle und landet auf dem Hosenboden, Sternchen kreisen um seinen Kopf. Erst dann eilt der Streumann in Orange mit dem Eimer herbei und wirft Hand um Hand Splitt aufs Eis, während der Passant mit der Faust schimpft. Der Passant humpelt nach rechts am Haus vorbei davon, der Streumann geht zurück, und ein Glanz wischt das Eis wieder blank.  
+*A passer-by in a red bobble hat steps onto the blue sheet of ice, skids across it with flailing arms and flying legs, runs on the spot and lands on his backside while little stars circle his head. Only then does the gritter in orange hurry in with his bucket and throw handful after handful of grit onto the ice while the passer-by shakes his fist. The passer-by limps off to the right past the house, the gritter walks back, and a gleam wipes the ice clean again.*
 
 **[`glocken`](glocken_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
 Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen läuft „KLING GLÖCKCHEN“ in wechselnden Farben durch.  
@@ -894,9 +894,9 @@ Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glo
 Drei Partygäste mit Hütchen: Einer zieht an der Konfettikanone, die anderen halten sich die Ohren zu. PENG – Konfetti und Luftschlangen regnen auf alle herab.  
 *Three party guests in hats: one pulls the confetti cannon while the others cover their ears. BANG – confetti and streamers rain down on everyone.*
 
-**[`mitternachtsglocke`](mitternachtsglocke_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/mitternachtsglocke_64x16_vorschau.gif)  
-Am verschneiten Kirchturm springt der Zeiger Minute für Minute auf Mitternacht. Die große Glocke schwingt, unten umarmen sich die Leute, und Raketen steigen auf.  
-*On the snowy church tower the hand jumps minute by minute to midnight. The big bell swings, people below hug each other and rockets go up.*
+**[`mitternachtsglocke`](mitternachtsglocke_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/mitternachtsglocke_64x16_vorschau.gif)  
+Links ein Kirchturm über Eck mit großem Zifferblatt und Schallfenster: Der große Zeiger springt von zehn vor über fünf vor auf zwölf, der Ring blitzt auf, und die goldene Glocke schwingt weit aus. Auf dem verschneiten Platz gehen ein Mann und eine Frau aufeinander zu, umarmen und wiegen sich, dann stehen sie Hand in Hand und winken drei Raketen zu, die rot, türkis und golden platzen. Zum Schluss schwingt die Glocke aus, beide gehen an ihren Platz zurück und der Zeiger läuft im Zeitraffer wieder auf zehn vor zwölf.  
+*On the left a church tower seen from the corner with a large clock face and a belfry window: the minute hand jumps from ten to via five to onto twelve, the ring flashes and the golden bell swings wide. On the snowy square a man and a woman walk towards each other, hug and sway, then stand hand in hand and wave at three rockets bursting in red, turquoise and gold. At the end the bell swings out, both walk back to their places and the hand runs in fast motion back to ten to twelve.*
 
 **[`nachtrodeln`](nachtrodeln_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/nachtrodeln_64x16_vorschau.gif)  
 Auf der beleuchteten Rodelbahn flackern Fackeln, drei Rodler mit Stirnlampen sausen nacheinander herab. Unten bremsen sie vor der Hütte, jubeln und kehren ins warme Licht ein.  
