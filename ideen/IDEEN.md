@@ -174,7 +174,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 142 | zauberer | FEST_NEU | Weihnachtsmarkt | Zauberer zieht ein Kaninchen aus dem Zylinder, es hat eine Weihnachtsmütze auf | Opus 5.5 hoch | eingespielt |
 | 143 | springerle | FEST_NEU | Weihnachtsbäckerei | Badische Springerle: Teig ins Bildmodel, über Nacht trocknen, im Ofen gehen sie auf (Füßchen) | Fable xhigh | eingespielt |
 | 144 | linzer_augen | FEST_NEU | Weihnachtsbäckerei | Marmelade auf Plätzchen, Deckel mit Loch drauf, Puderzucker, rote Augen leuchten | Fable xhigh | eingespielt |
-| 145 | teig_naschen | FEST_NEU | Weihnachtsbäckerei | Kind nascht heimlich Teig, Mama dreht sich um, Kind pfeift unschuldig | Fable xhigh | gebaut |
+| 145 | teig_naschen | FEST_NEU | Weihnachtsbäckerei | Kind nascht heimlich Teig, Mama dreht sich um, Kind pfeift unschuldig | Fable xhigh | eingespielt |
 | 146 | geschenkerutsche | FEST_NEU | Beim Weihnachtsmann | Pakete sausen über eine lange Rutsche ins Lager, ein Wichtel rutscht mit | Opus 5.5 hoch | eingespielt |
 | 147 | schlitten_waschanlage | FEST_NEU | Beim Weihnachtsmann | Der Schlitten fährt durch die Waschanlage, Bürsten, Schaum, glänzend wieder heraus | Opus 5.5 hoch | eingespielt |
 | 148 | rentier_schmiede | FEST_NEU | Beim Weihnachtsmann | Rentier bekommt neue Hufeisen, probiert sie mit einem Steptanz aus | Opus 5.5 hoch | eingespielt |
