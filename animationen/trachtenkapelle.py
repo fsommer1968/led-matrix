@@ -1,224 +1,191 @@
-"""Trachtenkapelle im Schnee: Vor einem verschneiten Schwarzwaldhaus spielt eine kleine Blaskapelle
-in Tracht – links der Posaunist (der Zug fährt aus und ein), die Klarinettistin mit dem Bollenhut,
-der Trompeter und rechts an der Hausecke der kleine, runde Tubist; die Männer mit schwarzem
-Hut, roter Weste und weißen Strümpfen, alle Instrumente glänzen gold. Sie spielen im Takt und wippen
-mit, bunte Noten steigen in den Abendhimmel, die Tuba macht bei jedem Schlag ein Wölkchen. Dann holt
-der Tubist tief Luft und bläst einen gewaltigen Ton gegen das Vordach: Der Schnee am Dachrand zittert,
-schiebt sich über die Dachkante, bricht ab und landet als weiße Haube auf seinem Hut. Die anderen
-setzen ab und lachen, dass sie wackeln; er aber bläst unbeirrt weiter, und bald spielen alle wieder
-mit. Nach und nach wird das kahle Stück am Dach wieder weiß, und zum Schluss schüttelt der Tubist
-die Haube ab – Anfang und Ende zeigen dasselbe Bild, 255 Bilder (Geschichte „Schwarzwald“).
+"""Trachtenkapelle im Schnee: Neben einem verschneiten Schwarzwaldhaus spielen drei Musikanten in
+Tracht – dunkler Hut, rote Weste, weiße Ärmel und Strümpfe: links der Mann mit der großen Trommel,
+in der Mitte der Trompeter, rechts am Haus der Tubist mit der großen goldenen Tuba, deren Trichter
+über seinem Kopf zum Dach zeigt. Sie wippen im Takt, der Schlägel fällt aufs Fell, der Trichter
+blitzt, bunte Noten steigen aus Trompete und Tuba in den Nachthimmel. Dann lehnt sich der Tubist
+zurück, holt tief Luft und bläst mit rotem Kopf einen gewaltigen Ton: Schallbögen fegen über das
+Dach, der Schnee wird von links nach rechts heruntergeblasen und fliegt in Brocken davon, das Dach
+steht kahl da. Die beiden anderen fahren zusammen, der Trompeter setzt ab, der Tubist schnauft. Es
+beginnt zu schneien, die Trommel zählt wieder ein, alle spielen weiter, und das Dach wird in drei
+Stufen wieder weiß – die Runde geht ohne Sprung in sich über, 255 Bilder (Geschichte „Schwarzwald“).
 
-0–100    alle spielen, wippen im 15er-Takt, Noten steigen
-100–110  der Tubist holt Luft (wippt nicht mehr); 110 der große Tuba-Stoß
-114–122  der Schnee am Dachrand zittert; 122–134 schiebt er sich über die Kante, 134–140 fällt er, 140 plumps
-140–178  die anderen lachen; ab 156 spielt der Tubist mit der Haube weiter, ab 178 wieder alle
-192/214  das kahle Dachstück wird wieder weiß; 222–234 er schüttelt die Haube ab
+0–105    alle spielen im 15er-Takt, Noten steigen aus Trompete und Tuba
+105–120  der Tubist lehnt sich zurück und holt Luft (hebt die Tuba, wippt nicht mehr)
+120–148  der große Ton: Schallbögen, der Schnee wird vom Dach geblasen, die anderen fahren zusammen
+148–180  Stille, der Tubist schnauft; ab 158 fallen Flocken, ab 165 schlägt die Trommel wieder
+180–255  alle spielen; 192, 212 und 232 wird das Dach stufenweise wieder weiß
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein Himmel in einer Farbe ohne Sterne und Flocken
-(drei Flocken kosteten 2,3 KB), das Haus aus Rechtecken mit glatter Dachkante und zwei gleichen
-Fenstern (Eckpfosten und Dachschräge kosteten zusammen rund 5 KB), Posaunist und Trompeter mit
-demselben spiegelgleichen Körper, die Instrumente aus waagerechten Linien, die Musikantin von vorn
-(Bollenhut aus gleichen Spaltenpaaren) und höchstens zwei, drei Noten zugleich. Das Hausholz sehr
-dunkel (auf den LEDs Holzbraun), die schwarzen Hüte stehen als Schattenriss vor dem blauen
-Abendhimmel. Kein Text.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum ein einfarbiger Himmel ohne Sterne, das Haus aus
+Flächen mit gleichen Spalten (nur die steile Dachkante links ist gestuft), alle drei Musikanten
+mit demselben Körper im selben Takt (gleiche Spalten kosten fast nichts; eine eigene Figur mit
+Bollenhut im Gegentakt hätte 15 KB gekostet), die Tuba in einer Farbe, der Schnee kehrt in ganzen
+Zeilen aufs Dach zurück, wenige Flocken nur in dieser Zeit, höchstens drei Noten zugleich. Kein Text.
 """
-import math
+import random
 
-from basis import B, BRAUN, GELB, GOLD, HAUT, HELLBRAUN, Bild, dimmen
+from basis import B, GELB, GOLD, HAUT, HELLBRAUN, NACHTBLAU, ROT, WEISS, Bild
 
 NAME = "trachtenkapelle"
 TITEL = "Trachtenkapelle im Schnee"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
-TAKT = 15                                      # 17 Takte je Runde; im ersten Drittel wippen alle
-
-# ── Farben ─────────────────────────────────────────────────────────
-HIMMEL = (10, 16, 62)
-KANTE = (215, 225, 250)                        # Schneedecke oben
-BODEN = (100, 112, 160)
-DACHSCHNEE = (160, 172, 215)
-SCHINDEL = HELLBRAUN                           # kahles Dach und Dachbrett, sehr dunkel
-WAND = BRAUN
+HUT = (70, 70, 92)                             # „schwarzer“ Filzhut: dunkles Grau, auf den LEDs noch sichtbar
+HEMD = (235, 235, 245)
+AUGE = (50, 25, 10)
+ROTKOPF = (255, 95, 70)                        # der Tubist beim großen Ton
+BLECH = (255, 185, 0)                          # Messing
+TRICHTER = (255, 235, 120)                     # Öffnung des Schalltrichters
+FELL = (185, 188, 205)                         # Trommelfell
+REIFEN = (0, 70, 255)                          # Spannreifen der Trommel
+BODEN_OBEN = (165, 176, 215)
+BODEN = (92, 104, 150)
+DACH_SCHNEE = (150, 160, 200)
+DACH = (86, 22, 4)                             # kahles Dach: dunkles Ziegelrot
+WAND = HELLBRAUN
 FENSTER = (255, 175, 40)
-HAUCH = (120, 130, 175)                        # Tuba-Wölkchen
-NOTEN_FARBEN = [(255, 0, 60), (0, 210, 255), (255, 0, 200), (60, 255, 60), (255, 230, 0), (170, 60, 255)]
+FLOCKE = (200, 208, 235)
+NOTEN = [ROT, GELB, (60, 255, 60), (255, 0, 160), (0, 200, 255), (255, 90, 0)]
 
-TRACHT = {"k": (0, 0, 0), "h": HAUT, "a": (90, 20, 20), "w": (225, 228, 240), "r": (230, 0, 0),
-          "s": (0, 0, 0), "l": (225, 228, 240), "f": (0, 0, 0), "g": GOLD, "G": GELB,
-          "b": (110, 0, 230), "R": (255, 0, 0), "W": (240, 240, 250)}
+TAKT = 15
+LUFT, TON, STILL, TROMMEL_WIEDER, WEITER = 105, 120, 148, 165, 180
+FEGEN_AB, FEGEN_BIS = 122, 146                 # so lange läuft die Schneekante über das Dach
+STUFEN = (192, 212, 232)                       # ab hier ist das Dach wieder zu einem, zwei Dritteln, ganz weiß
 
-# Mann (Blick nach rechts, spiegelgleich): k Hut, h Gesicht, w Hemdärmel, r Weste, s Kniebundhose,
-# l weiße Strümpfe, f Schuhe
-MANN = [".kkk.", "kkkkk", ".hhh.", ".hhh.", "wrrrw", ".rrr.", ".sss.", ".l.l.", ".f.f."]
-# Musikantin von vorn mit Bollenhut (R Bollen, W Hut), schwarzes Mieder und Rock, b Schürze;
-# die Klarinette hält sie senkrecht vor sich
-FRAU = [".R.R.R.", "RWRWRWR", "WWWWWWW", "..hhh..", "..hhh..", ".wsssw.", "..sbs..", ".ssbss.",
-        "..l.l..", "..f.f.."]
-# kleiner runder Tubist von vorn: Tuba vor dem Bauch, Trichter rechts neben dem Kopf
-TUBIST = [".kkk.GG", "kkkkkgg", ".hhh.g.", ".hhh.g.", "wrgggg.", ".rggg..", ".l..l..", ".f..f.."]
-HAUBE = [".WWW...", "WWWWW.."]                 # Schnee auf dem Hut des Tubisten
+X_TROMMLER, X_TROMPETE, X_TUBIST = 2, 16, 31
+HAUS_X, WAND_X = 47, 49                        # Traufe links, Wand
+DACH_OBEN, DACH_UNTEN, WAND_UNTEN = 1, 6, 13
 
-# Haus rechts: Dachschnee bis Zeile 3 (oben links abgewalmt), Dachbrett in Zeile 4, Wand darunter
-DACH_LINKS = {0: 45, 1: 44, 2: 44, 3: 44}
-TRAUFE_Y, TRAUFE_X = 4, 44
-WAND_X = 44
-LAWINE = [(x, y) for y in (2, 3) for x in range(44, 48)]          # das Schneebrett an der Dachecke
-
-# Musikanten: linke Spalte (Füße stehen in Zeile 13)
-POS_X, FRAU_X, TROMP_X, TUBA_X = 1, 16, 25, 37
-BODEN_Y = 13
-
-STOSS, RUTSCH, FLUG, PLUMPS = 110, 122, 134, 140
-TUBA_WIEDER, ALLE_WIEDER = 156, 178
-ABSCHUETTELN = 222
+# Mann (Blick nach rechts), 5 breit, 9 hoch; h Hut, f Gesicht, a Auge, w Hemd, r Weste, k Hose, s Strumpf
+MANN = [".hhh.", "hhhhh", ".ffa.", ".fff.", "wrrrw", "wrrrw", ".kkk.", ".k.k.", ".s.s."]
+TROMMEL = [".bbb.", "bdddb", "bdddb", "bdddb", ".bbb."]
+TROMPETE = [".....g", "gggggg", ".f...g"]
+# Tuba vor dem Bauch, der Trichter über dem Kopf nach rechts oben; y Öffnung, g Messing (eine Farbe:
+# jede weitere Stufe je Spalte kostet Bytes)
+TUBA = ["...yyy.", "..gggyy", "..gggg.", "..ggg..", "..gg...", "..gg...", "gggg...", "..ggg..", ".gggg..", ".gggg..",
+        "..gg..."]
 
 
-def zeichne(bild, x0, zeilen, farben, dip, ersetzen=None):
-    """Figur mit Füßen auf BODEN_Y; beim Wippen sackt alles über den Schuhen eine Zeile ab
-    (die Strümpfe verschwinden, die Knie sind gebeugt). Liefert die oberste Zeile."""
-    oben = BODEN_Y - len(zeilen) + 1
-    for dy, zeile in enumerate(zeilen[:-2] if dip else zeilen[:-1]):
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                c = (ersetzen or {}).get((dx, dy), c)
-                bild.setze(x0 + dx, oben + dy + dip, farben[c])
-    for dx, c in enumerate(zeilen[-1]):
-        if c != ".":
-            bild.setze(x0 + dx, BODEN_Y, farben[c])
-    return oben + dip
+def gebeugt(zeilen):
+    """Die Figur wippt: alles einen Pixel tiefer, dafür fehlt die Zeile über den Füßen."""
+    return ["." * len(zeilen[0])] + zeilen[:-2] + [zeilen[-1]]
 
 
-def note(bild, x, y, farbe, fahne):
-    """Note: Kopf zwei breit unten, Hals rechts, mit oder ohne Fähnchen."""
-    bild.rechteck(x, y + 2, 2, 1, farbe)
-    bild.rechteck(x + 1, y, 1, 2, farbe)
-    if fahne:
-        bild.setze(x + 2, y, farbe)
+def dach(bild, f, kante):
+    """Haus rechts: Wand mit zwei Fenstern, darüber das Dach mit schräger linker Kante. `kante` ist
+    die Spalte, bis zu der der Schnee schon heruntergeblasen ist (an der Traufe gemessen)."""
+    bild.rechteck(WAND_X, DACH_UNTEN + 1, B - WAND_X, WAND_UNTEN - DACH_UNTEN, WAND)
+    for x in (53, 59):
+        bild.rechteck(x, 9, 2, 2, FENSTER)
+    weiss = {0: (), 1: (2, 5), 2: (1, 2, 4, 5), 3: range(DACH_OBEN, DACH_UNTEN + 1)}[
+        sum(f >= s for s in STUFEN)] if f >= FEGEN_BIS else range(DACH_OBEN, DACH_UNTEN + 1)
+    for y in range(DACH_OBEN, DACH_UNTEN + 1):
+        schraeg = (DACH_UNTEN - y) // 2                              # steil: zwei Zeilen je Spalte
+        for x in range(HAUS_X + schraeg, B):
+            bild.setze(x, y, DACH_SCHNEE if y in weiss and x >= kante + schraeg else DACH)
 
 
-def spielen(f):
-    """Spielen die drei linken Musikanten gerade?"""
-    return not (PLUMPS <= f < ALLE_WIEDER)
-
-
-def tuba_spielt(f):
-    return not (STOSS <= f < TUBA_WIEDER)
-
-
-# Noten: je Takt eine, jeden zweiten Takt eine zweite; die Musikanten reihum (Startbild, Musikant 0–3)
-NOTEN = ([(t * TAKT + 2, t % 4) for t in range(RUNDE // TAKT)]
-         + [(t * TAKT + 9, (t + 2) % 4) for t in range(1, RUNDE // TAKT, 2)])
-NOTEN_LEBEN = 32
-SCHALLTRICHTER = {0: (POS_X + 8, 5), 1: (FRAU_X + 4, 3), 2: (TROMP_X + 9, 6), 3: (TUBA_X + 5, 4)}
+def note(bild, x, y, farbe):
+    """Achtelnote, 3 breit und 4 hoch: Kopf unten links, Hals mit Fähnchen."""
+    for dx, dy in ((0, 3), (1, 3), (0, 2), (1, 2), (1, 1), (1, 0), (2, 0)):
+        bild.setze(x + dx, y + dy, farbe)
 
 
 def bilder():
+    z = random.Random(8)
+    # Schneebrocken beim Fegen: Startbild, Zeile, Tempo x, Tempo y
+    brocken = [(FEGEN_AB + 2 * i, z.randrange(DACH_OBEN, DACH_UNTEN + 1), z.choice([1.5, 2.0]),
+                z.choice([-0.5, -0.3, 0.0])) for i in range(12)]
+    # Flocken nach dem großen Ton: Spalte, Startbild (über dem Haus dichter)
+    flocken = ([(z.randrange(HAUS_X + 2, B), 158 + 6 * i) for i in range(12)]
+               + [(z.randrange(0, HAUS_X - 2), 162 + 11 * i) for i in range(6)])
     liste = []
-    for f in range(RUNDE):
-        bild = Bild(HIMMEL)
-
-        # ── Haus ──
-        for y, x0 in DACH_LINKS.items():
-            for x in range(x0, B):
-                bild.setze(x, y, KANTE if y == 0 else DACHSCHNEE)
-        bild.rechteck(TRAUFE_X, TRAUFE_Y, B - TRAUFE_X, 1, SCHINDEL)
-        bild.rechteck(WAND_X, TRAUFE_Y + 1, B - WAND_X, BODEN_Y - TRAUFE_Y, WAND)
-        for fx in (51, 58):
-            bild.rechteck(fx, 7, 3, 2, FENSTER)
-            bild.rechteck(fx, 9, 3, 1, KANTE)                        # Schnee auf dem Sims
-        # Dachlawine: zittert, rutscht, fliegt; das kahle Stück wird wieder weiß
-        if RUTSCH <= f < 214:
-            for x, y in LAWINE:
-                if f < 192 or (x + y) % 2:
-                    bild.setze(x, y, SCHINDEL)
-        elif 114 <= f < RUTSCH and f % 2:                            # zittert
-            bild.setze(43, 3, KANTE)
-        if RUTSCH <= f < FLUG:                                       # schiebt sich über die Kante
-            schritt = 1 + (f - RUTSCH) // 4
-            for x, y in LAWINE:
-                bild.setze(x - schritt, y + (schritt == 3 and x - schritt < 43), KANTE)
-        elif FLUG <= f < PLUMPS:                                     # bricht ab und fällt
-            t = (f - FLUG + 1) / (PLUMPS - FLUG)
-            lx = round(41 - 3 * t)
-            ly = round(4 + 2 * t * t)
-            bild.rechteck(lx, ly - 2, 4, 2, KANTE)
-
-        # ── Boden ──
-        bild.rechteck(0, 14, B, 1, KANTE)
+    for f in range(255):
+        p = f % TAKT
+        bild = Bild(NACHTBLAU)
+        bild.rechteck(0, 14, B, 1, BODEN_OBEN)
         bild.rechteck(0, 15, B, 1, BODEN)
-
-        # ── Musikanten ──
-        im_takt = f % TAKT < 5
-        lachen = PLUMPS <= f < ALLE_WIEDER
-        mund = "a" if lachen else "h"
-
-        def dip(k):
-            if lachen:
-                return (f // 2 + k) % 2                              # schütteln sich vor Lachen
-            return 1 if im_takt else 0
-
-        # Posaunist: der Zug fährt im Takt aus und ein
-        oben = zeichne(bild, POS_X, MANN, TRACHT, dip(0), {(2, 3): mund})
-        zug = round(6 + 3 * math.sin(2 * math.pi * f / (2 * TAKT))) if spielen(f) else 4
-        bild.rechteck(POS_X + 4, oben + 2, 4, 1, GOLD)                  # Schallstück
-        bild.rechteck(POS_X + 8, oben + 1, 1, 3, GELB)                  # Trichter
-        bild.rechteck(POS_X + 4, oben + 3, 1, 1, GOLD)                  # Mundstück
-        bild.rechteck(POS_X + 4, oben + 4, zug + 1, 1, GOLD)            # Zug
-        # Klarinettistin mit Bollenhut, Klarinette senkrecht; beim Lachen abgesetzt
-        oben = zeichne(bild, FRAU_X, FRAU, TRACHT, dip(1), {(3, 4): mund})
-        ab = 1 if lachen else 0
-        bild.rechteck(FRAU_X + 3, oben + 4 + ab, 1, 4, GOLD)
-        bild.rechteck(FRAU_X + 2, oben + 8 + ab, 3, 1, GELB)            # Becher
-        # Trompeter
-        oben = zeichne(bild, TROMP_X, MANN, TRACHT, dip(0), {(2, 3): mund})
-        bild.rechteck(TROMP_X + 4, oben + 3, 5, 1, GOLD)
-        bild.rechteck(TROMP_X + 9, oben + 2, 1, 3, GELB)                # Trichter
-        # Tubist
-        if 100 <= f < STOSS or not tuba_spielt(f):                   # holt Luft / steht verdutzt
-            d = 0
+        if f < FEGEN_AB:
+            kante = 0
+        elif f < FEGEN_BIS:
+            kante = HAUS_X + round((f - FEGEN_AB) * (B - HAUS_X + 1) / (FEGEN_BIS - FEGEN_AB - 1))
         else:
-            d = 1 if im_takt else 0
-        wackel = (1 if f % 4 < 2 else -1) if ABSCHUETTELN - 6 <= f < ABSCHUETTELN else 0
-        oben = zeichne(bild, TUBA_X + wackel, TUBIST, TRACHT, d)
-        if PLUMPS <= f < ABSCHUETTELN:
-            bild.figur(TUBA_X + wackel, oben - 2, HAUBE, TRACHT)
-        elif ABSCHUETTELN <= f < ABSCHUETTELN + 10:                  # Brocken fallen links und rechts
-            t = f - ABSCHUETTELN
-            y = round(oben - 1 + t * 0.9)
-            if y < 14:
-                bild.rechteck(TUBA_X - 1 - t // 3, y, 2, 1, KANTE)
-                bild.rechteck(TUBA_X + 4 + t // 3, y, 2, 1, KANTE)
-        # Tuba-Wölkchen im Takt, beim großen Stoß eine Wolke gegen das Vordach
-        bx, by = TUBA_X + 5, oben - 1
-        if STOSS <= f < STOSS + 10:
-            t = f - STOSS
-            for k in range(min(t + 1, 4)):
-                bild.rechteck(bx - k // 2, by - k, 2 + k, 1, dimmen(KANTE, 0.9 - 0.15 * k))
-        elif tuba_spielt(f) and f % TAKT < 4:
-            bild.setze(bx + 1, by - f % TAKT // 2, HAUCH)
-        if PLUMPS <= f < PLUMPS + 6:                                 # Schnee stiebt beim Aufprall
-            t = f - PLUMPS
-            for sx in (-2 - t, 6 + t):
-                bild.setze(TUBA_X + sx, oben - 2 + t // 2, dimmen(KANTE, 0.8))
+            kante = 0 if f >= STUFEN[0] else B
+        dach(bild, f, kante)
 
-        # ── Noten ──
-        for start, wer in NOTEN:
-            a = (f - start) % RUNDE
-            if a >= NOTEN_LEBEN:
-                continue
-            if not (tuba_spielt(start) if wer == 3 else spielen(start)) or STOSS - 8 <= start < STOSS + 8:
-                continue
-            x0, y0 = SCHALLTRICHTER[wer]
-            x = x0 + round(a * (-0.15 if wer == 3 else 0.1) + math.sin(a / 5 + wer))   # Tuba-Noten weg vom Dach
-            y = y0 - 1 - round(a * 0.35)
-            if y > -3:
-                note(bild, x, y, NOTEN_FARBEN[(start // 5) % len(NOTEN_FARBEN)], (start // 7) % 2)
-        if STOSS <= f < STOSS + 22:                                  # der große Ton: dicke Note
-            a = f - STOSS
-            note(bild, TUBA_X + 3 - a // 4, 3 - a // 3, GELB, True)
+        alle = f < LUFT or f >= WEITER
+        schreck = 1 if TON <= f < TON + 5 else 0                    # die beiden anderen fahren zusammen
 
+        # Trommler: schlägt auf den Takt, außer zwischen großem Ton und Wiedereinsatz
+        trommelt = f < TON or f >= TROMMEL_WIEDER
+        tief = trommelt and p < 7
+        farben = {"h": HUT, "f": HAUT, "a": AUGE, "w": HEMD, "r": ROT, "k": HUT, "s": WEISS}
+        y0 = 5 - schreck
+        bild.figur(X_TROMMLER, y0, gebeugt(MANN) if tief else MANN, farben)
+        schlag = trommelt and p < 3
+        ty = y0 + 3 + (1 if tief else 0)
+        bild.figur(X_TROMMLER + 4, ty, TROMMEL, {"b": REIFEN, "d": WEISS if schlag else FELL})
+        if schlag:                                                   # Schlägel auf dem Fell
+            bild.setze(X_TROMMLER + 6, ty + 2, ROT)
+        else:                                                        # Schlägel erhoben
+            bild.setze(X_TROMMLER + 6, ty - 2, ROT)
+            bild.setze(X_TROMMLER + 6, ty - 1, HEMD)
+
+        # Trompeter: derselbe Körper, wippt im selben Takt (gleiche Spalten kosten fast nichts)
+        spielt = alle or LUFT <= f < TON
+        tief = spielt and p < 7
+        y0 = 5 - schreck
+        bild.figur(X_TROMPETE, y0, gebeugt(MANN) if tief else MANN, farben)
+        if spielt:                                                   # Trompete am Mund
+            bild.figur(X_TROMPETE + 4, y0 + 2 + (1 if tief else 0), TROMPETE, {"g": BLECH, "f": HAUT})
+        else:                                                        # abgesetzt, schräg nach unten
+            bild.figur(X_TROMPETE + 4, y0 + 4, ["wg..", ".fgg", "...g"], {"g": BLECH, "f": HAUT, "w": HEMD})
+
+        # Tubist
+        blaest = TON <= f < STILL
+        tief = (alle and p < 7) or blaest or (STILL <= f < WEITER and (f // 8) % 2 == 0)
+        luft = LUFT + 4 <= f < TON                                   # holt Luft: lehnt sich zurück, Tuba hoch
+        x0 = X_TUBIST + (1 if blaest else -1 if luft else 0)
+        heben = -1 if luft else 0
+        tubist = {"h": HUT, "f": ROTKOPF if blaest else HAUT, "a": AUGE, "w": HEMD, "r": ROT,
+                  "k": HUT, "s": WEISS}
+        bild.figur(x0, 5, gebeugt(MANN) if tief else MANN, tubist)   # derselbe Körper wie der Trommler
+        hell = blaest or (alle and p < 3)
+        bild.figur(x0 + 4, 2 + heben + (1 if tief else 0), TUBA,
+                   {"g": BLECH, "y": WEISS if hell else TRICHTER})
+
+        # Noten: je Takt eine aus der Trompete und eine aus der Tuba, nur solange gespielt wird
+        for takt in range(255 // TAKT):
+            start = takt * TAKT
+            if LUFT - TAKT < start < WEITER:
+                continue
+            alter = (f - start - 8) % 255                            # Trompete, zwischen den Schlägen
+            if alter < 24:
+                note(bild, X_TROMPETE + 10 + (alter // 6) % 2, 4 - alter // 3, NOTEN[takt % len(NOTEN)])
+            alter = (f - start - 2) % 255                            # Tuba, auf den Schlag, nach rechts oben
+            if alter < 12 and not LUFT - TAKT <= start < WEITER:
+                note(bild, X_TUBIST + 11 + alter // 6, 0 - alter // 3, NOTEN[(takt + 3) % len(NOTEN)])
+
+        # der große Ton: Schallbögen vom Trichter über das Dach, Brocken fliegen davon
+        if TON <= f < STILL:
+            for i, start in enumerate(range(TON, STILL - 8, 4)):
+                t = f - start
+                if 0 <= t < 11:
+                    x = X_TUBIST + 12 + 2 * t
+                    for dx, dy in ((0, 0), (1, 1), (1, 2), (1, 3), (0, 4)):
+                        bild.setze(x + dx, 1 + dy, GELB if i % 2 else GOLD)
+        for start, y, vx, vy in brocken:
+            t = f - start
+            if t >= 0:
+                x0b = HAUS_X + (start - FEGEN_AB) * (B - HAUS_X + 1) / (FEGEN_BIS - FEGEN_AB - 1) + 2
+                x, yy = x0b + vx * t, y + vy * t
+                if x < B and yy >= 0:
+                    bild.rechteck(round(x), round(yy), 2, 1 + start % 4 // 2, WEISS)
+
+        # es schneit wieder: wenige Flocken, nur vor Himmel, Dach und Wand
+        for x, start in flocken:
+            t = f - start
+            if 0 <= t < 28 and bild.hole(x, t // 2) in (NACHTBLAU, DACH, WAND):
+                bild.setze(x, t // 2, FLOCKE)
         liste.append(bild)
     return liste

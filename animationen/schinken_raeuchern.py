@@ -1,187 +1,206 @@
-"""Schinken räuchern: Blick in die dunkle Räucherkammer unter dem Dach eines Schwarzwaldhauses. An
-der Stange unter dem Dachbalken hängen dunkelrote Schinken mit hellem Fettrand und ein Stück Speck,
-unten glimmt Tannenholz in roter Glut, und graue Rauchschwaden ziehen langsam nach oben und sammeln
-sich unter dem First. Dann geht rechts die Luke auf, warmes Licht fällt herein, und der Bauer mit
-dem schwarzen Hut schaut nach: Er schnuppert am Rauch, schließt genießerisch die Augen, nickt
-zufrieden, greift hinein und klopft an den nächsten Schinken, der leise pendelt. Er nickt noch
-einmal, taucht ab, und die Luke geht wieder zu. Anfang und Ende zeigen dieselbe ruhige Kammer,
-255 Bilder (Geschichte „Schwarzwald“).
+"""Schinken im Rauch: Räucherkammer im Schwarzwaldhaus. Drei große Schinken hängen am Balken über
+der Glut, Rauchfäden steigen zwischen ihnen auf. Die Tür geht auf, der Bauer (grüner Hut, blauer
+Schurz) kommt mit der Laterne herein, hebt sie zum vordersten Schinken (der leuchtet auf), beugt
+sich vor und schnuppert, stupst ihn an – der Schinken pendelt aus –, nickt zufrieden und geht
+wieder hinaus; die Tür fällt zu, die Kammer liegt wieder im Glutschein – 255 Bilder, die Runde
+schließt ohne Sprung (Glut im 85er-, Rauch im 15er- und 51er-Takt, alles Teiler von 255).
 
-0–62     Ruhe: Glut glimmt, Rauch steigt
-62–74    die Luke schwingt auf, das Licht fällt herein
-74–86    der Bauer taucht auf; 92–128 schnuppert er (Augen zu), 128–146 nickt er zweimal
-150–184  er greift hinein und klopft dreimal an den Schinken, der danach pendelt
-188–200  er nickt noch einmal, 200–212 taucht er ab, 214–226 geht die Luke zu
-
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum eine schwarze Kammer mit einer durchgehenden
-Dunstschicht unter dem First, Schinken, Speck und Scheite alle neun Spalten im selben Muster (die
-Glut liegt unter allen, so sind die Schinkenspalten Kopien voneinander), der Speck in waagerechten
-Streifen. Der Rauch steigt in den vier gleich breiten Lücken zwischen den Schinken auf, als vier
-Spalten breite Wölkchen in drei Grautönen, die nur alle paar Bilder eine Zeile höher rücken; die
-äußeren und die inneren Lücken gehen im selben Takt (frei verteilte Schwaden kosteten über
-20 KB). Der Lichtschein neben der Luke ist ein schmaler Streifen statt eines schrägen Kegels,
-der Bauer bewegt sich nur wenig. Holz sehr dunkel (auf den LEDs leuchtet Braun sonst orange), die
-Glut rot, die Schinken dunkelrot statt braun, die Haut blass; der schwarze Hut steht als
-Schattenriss vor der hellen Luke. Kein Text.
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum schwarzer Grund, Balken, Boden und Tür als einfarbige Flächen und
+drei gleiche Schinken im gleichen Abstand: Unter den Schinken liegt die Glut gleichmäßig, sie
+glimmt nur in den Lücken auf, und nur dort steigt der Rauch (jeder Strich bleibt in einer Spalte).
+So sind die Spalten eines Schinkens bei allen dreien gleich und kosten nur einmal. Holz sehr
+dunkel (leuchtet auf den LEDs sonst orange).
 """
-from basis import BRAUN, HAUT, HELLBRAUN, Bild
+import math
+
+from basis import B, BRAUN, GRAU, HAUT, HELLBRAUN, ROT, Bild
 
 NAME = "schinken_raeuchern"
 TITEL = "Schinken im Rauch"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-DUNST = (34, 34, 40)                           # Rauch, der sich unter dem First sammelt
-RAUCH = [(92, 92, 100), (66, 66, 74), (44, 44, 50)]                  # jung, mittel, alt
-BODEN = (22, 22, 26)
-SCHINKEN = (135, 0, 18)                        # dunkelrot, kein Braun
-FETT = (225, 200, 185)                         # heller Fettrand
-SCHWARTE = (60, 8, 8)
-SCHNUR = (110, 110, 100)
-GLUT = (190, 0, 0)
-GLUT_DUNKEL = (100, 0, 0)
-GLUT_HELL = (255, 30, 0)
-LICHT = (255, 200, 60)                         # warmes Licht hinter der Luke
-SCHEIN = (46, 40, 26)                          # Lichtschein in der Kammer
-SCHEIN_HELL = (80, 68, 40)
-HUT = (0, 0, 0)
-HUTBAND = (170, 0, 20)
-AUGE = (40, 20, 10)
-LID = (181, 143, 121)
-BART = (200, 200, 210)
-JACKE = (0, 110, 40)
+# ── Kammer ─────────────────────────────────────────────────────────
+BODEN = (36, 34, 46)                           # Steinboden, Zeile 15
+BODEN_LICHT = (95, 62, 12)                     # … im Schein der offenen Tür
+TUER_X, TUER_B = 55, 9                         # Tür rechts bis zum Rand, Zeilen 3 bis 14
+LICHT = (130, 86, 18)                          # Licht aus dem Flur
+GRIFF = (160, 100, 0)
+GLUT_VON, GLUT_BIS = 1, 33                     # Glut unter den Schinken, Zeilen 13 und 14
+GLUT_DUNKEL, GLUT, GLUT_HELL = (110, 8, 0), (215, 45, 0), (255, 130, 0)
+GLUT_UNTEN = (165, 24, 0)
+LUECKEN = [(10, 4), (21, 4), (32, 2)]          # zwischen und neben den Schinken: erste Spalte, Breite
+RAUCH = [(150, 150, 168), (98, 98, 114), (58, 58, 72)]               # unten hell, oben verliert er sich
+STRICHE = ((0, 4), (6, 3), (11, 4))            # Rauchstriche im 17er-Muster: Beginn, Länge
+STRICHE_RECHTS = ((0, 4), (8, 4))              # rechts neben dem Bauern etwas dünner
+# Rauchfäden: unten schmal (Abstand zu den Schinken), neben den schlanken Haxen oben breiter;
+# erste Spalte und Breite unten, erste Spalte und Breite oben, Muster
+FAEDEN = [(11, 2, 10, 4, STRICHE), (22, 2, 21, 4, STRICHE), (33, 1, 32, 3, STRICHE_RECHTS)]
+WUERSTE = (41, 47)                             # zwei Wurstpaare am Balken über dem Weg des Bauern
+WURST = (135, 14, 8)
 
-STANGE_Y = 2
-SCHINKEN_X = [7, 16, 34, 43]                   # linke Kante je Schinken: alle neun Spalten einer
-SPECK_X = 25
-LX, LY, LB, LH = 52, 4, 9, 9                   # Öffnung der Luke
+# ── Schinken (Zeilen 1 bis 10): s Haken, k Knochen, f Fettrand, r Fleisch, d Schwarte, u Glutschein
+SCHINKEN = ["...s...", "...k...", "..frd..", "..frd..", ".frrrd.", "frrrrrd", "frrrrrd", "frrrrrd",
+            "frrrrrd", ".uuuud."]
+SCHINKEN_X = (3, 14, 25)
+FARBEN_SCHINKEN = {"s": GRAU, "k": (215, 200, 165), "f": (225, 175, 130), "r": (180, 14, 28),
+                   "d": (92, 0, 14), "u": (205, 52, 10)}
+FARBEN_BELEUCHTET = {"s": GRAU, "k": (255, 240, 200), "f": (255, 225, 170), "r": (255, 40, 40),
+                     "d": (150, 8, 20), "u": (255, 90, 20)}
 
-# Schinken: k Knochen, r rot, f Fett; Speck: s Schwarte
-SCHINKEN_FIGUR = ["..k..", ".rrr.", ".rrr.", "rrrrf", "rrrrf", "rrrrf", "frrrf", ".fff."]
-SPECK_FIGUR = ["sssss", "fffff", "rrrrr", "fffff", "rrrrr", "rrrrr", "fffff"]
-FARBEN = {"k": FETT, "r": SCHINKEN, "f": FETT, "s": SCHWARTE}
+# ── Bauer (Blick nach links, Zeilen 5 bis 14): g Hut, a Auge, h Haut, w Bart, r Halstuch,
+#    s Hemd, b Schurz, t Hose, k Stiefel
+KOPF = [".ggg.", "ggggg", ".ahh.", ".whh."]
+RUMPF = [".rss.", ".bbb.", ".bbb.", ".bbb."]
+BEINE = [[".t.t.", ".k.k."], ["..tt.", "..kk."]]
+HEMD = (225, 225, 240)
+FARBEN_BAUER = {"g": (0, 125, 50), "a": (50, 25, 10), "h": HAUT, "w": (150, 150, 165), "r": ROT,
+                "s": HEMD, "b": (0, 70, 225), "t": (70, 70, 92), "k": HELLBRAUN}
+LATERNE = (255, 215, 70)
+BAUER_OBEN = 5
+X_TUER, X_SCHINKEN = 64, 34                    # von der Tür bis vor den dritten Schinken
 
-# Bauer (Blick nach links): k Hut, b Band, h Haut (vorn die Nase), a Auge, w Bart, j Jacke
-BAUER = ["...kkk..", "...bbb..", ".kkkkkkk", "...ahh..", "..hhhh..", "...wwh..", "...jjj..",
-         "..jjjjj.", ".jjjjjjj"]
+# ── Ablauf ─────────────────────────────────────────────────────────
+TUER_AUF = 14                                  # Tür öffnet sich (acht Bilder)
+KOMMT, DA = 22, 82                             # geht herein, steht vor dem Schinken
+HEBT, OBEN, SENKT, UNTEN = 88, 92, 126, 130    # Laterne hoch … und wieder herunter
+SCHNUPPERT = (100, 118)                        # beugt den Kopf vor
+STUPST = 132                                   # streckt den Arm aus
+PENDELT, PENDEL_DAUER = 135, 54                # Schinken pendelt aus
+NICKT = ((152, 156), (161, 165))
+DREHT, GEHT, WEG = 174, 176, 236               # dreht sich um, geht hinaus
+TUER_ZU = 238                                  # Tür schließt sich (acht Bilder)
 
-# Rauch: Lücken zwischen den Schinken (linke Kante, Phase)
-LUECKEN = [(12, 0), (21, 21), (30, 21), (39, 0)]       # außen und innen je im selben Takt
-LEBEN = 85                                     # teilt 255
 
-# Ablauf
-AUF, OFFEN = 62, 74                            # Luke geht auf
-HOCH, OBEN = 74, 86                            # Bauer taucht auf
-SCHNUPPERN, GENUG = 92, 128
-NICKEN = [128, 137, 188]                       # je 9 Bilder
-GREIFEN, KLOPFEN, ZURUECK, WEG = 150, 158, 179, 186   # klopft bei 158, 165, 172
-AB, UNTEN = 200, 212
-ZU, DICHT = 214, 226
+def tuer_offen(f):
+    """Breite der Öffnung in Spalten (0 = zu, 8 = ganz offen)."""
+    if f < TUER_AUF or f >= TUER_ZU + 8:
+        return 0
+    if f < TUER_AUF + 8:
+        return f - TUER_AUF + 1
+    if f < TUER_ZU:
+        return 8
+    return TUER_ZU + 7 - f
+
+
+def kammer(bild, f):
+    bild.rechteck(0, 0, B, 1, HELLBRAUN)                             # Balken
+    bild.rechteck(0, 15, B, 1, BODEN)
+    offen = tuer_offen(f)
+    bild.rechteck(TUER_X - 1, 2, TUER_B + 1, 1, HELLBRAUN)           # Türrahmen
+    bild.rechteck(TUER_X - 1, 3, 1, 12, HELLBRAUN)
+    bild.rechteck(TUER_X, 3, TUER_B, 12, BRAUN)                      # Türblatt
+    if offen:
+        bild.rechteck(TUER_X, 3, offen, 12, LICHT)
+        bild.rechteck(TUER_X + offen, 3, TUER_B - offen, 12, HELLBRAUN)     # Tür steht offen (Kante)
+        bild.rechteck(TUER_X - offen, 15, TUER_B + offen, 1, BODEN_LICHT)   # Lichtschein am Boden
+    else:
+        bild.setze(TUER_X + 1, 9, GRIFF)
+    for x in WUERSTE:                                                # Wurstpaare hängen über der Stange
+        bild.rechteck(x, 1, 3, 1, WURST)
+        bild.rechteck(x, 2, 1, 3, WURST)
+        bild.rechteck(x + 2, 2, 1, 3, WURST)
 
 
 def glut(bild, f):
-    """Glimmendes Tannenholz: Scheite über roter Glut, die langsam auf- und abglimmt."""
-    bild.rechteck(5, 14, 43, 1, GLUT)
-    bild.rechteck(5, 15, 43, 1, GLUT_DUNKEL)
-    for x, phase in LUECKEN:                   # unter jeder Lücke glimmt es auf und ab
-        if (f + phase) % 85 < 30:
-            bild.rechteck(x + 1, 14, 2, 1, GLUT_HELL)
-    for x in range(6, 47, 9):                  # unter jedem Schinken ein Scheit
-        bild.rechteck(x, 13, 7, 1, HELLBRAUN)
+    """Glimmendes Sägemehl: ein flaches Bett, das in den Lücken zwischen den Schinken aufglimmt."""
+    bild.rechteck(GLUT_VON, 13, GLUT_BIS - GLUT_VON + 1, 1, GLUT_DUNKEL)
+    bild.rechteck(GLUT_VON, 14, GLUT_BIS - GLUT_VON + 1, 1, GLUT_UNTEN)
+    for i, (x0, breite) in enumerate(LUECKEN):
+        for k in range(0, breite, 2):                                # Blöcke von zwei Spalten
+            v = (f // 5 + i * 5 + k * 4) % 17
+            if v < 9:
+                bild.rechteck(x0 + k, 13, 2, 1, GLUT_HELL if v < 3 else GLUT)
+            if v < 3:
+                bild.rechteck(x0 + k, 14, 2, 1, GLUT)
 
 
-def schwaden(bild, f):
-    """Rauch steigt in den Lücken zwischen den Schinken auf (gleiche Spalten, billig) und sammelt
-    sich oben im Dunst; je zwei Lücken im selben Takt."""
-    for x, phase in LUECKEN:
-        for k in range(2):
-            t = (f + phase + k * LEBEN // 2) % LEBEN
-            a = t / LEBEN
-            y = round(12 - a * 14)
-            farbe = RAUCH[min(2, int(a * 3))]
-            bild.rechteck(x + 1, y, 2, 1, farbe)          # oben gerundet
-            bild.rechteck(x, y + 1, 4, 2, farbe)
+def rauch(bild, f):
+    """Rauch steigt in den Lücken auf: Striche von drei bis vier Pixeln, alle drei Bilder eine Zeile
+    höher, wandern dabei langsam zwischen den Spalten, werden oben breiter und verblassen."""
+    for i, (x_unten, b_unten, x_oben, b_oben, striche) in enumerate(FAEDEN):
+        g = f + i * 20
+        for beginn, laenge in striche:
+            oben = (beginn - g // 3) % 17                            # oberste Zeile des Strichs
+            x0, breite = (x_oben, b_oben) if oben + laenge <= 5 else (x_unten, b_unten)
+            welle = math.sin(2 * math.pi * (oben / 11 + beginn / 17 + g * 5 / 255))
+            x = x0 + min(breite - 1, int((0.5 + 0.5 * welle) * breite))
+            farbe = RAUCH[0 if oben >= 8 else 1 if oben >= 4 else 2]
+            for y in range(max(1, oben), min(13, oben + laenge)):
+                bild.setze(x, y, farbe)
 
 
-def luke_offen(f):
-    """0 = zu, 1 = ganz offen."""
-    if f < AUF or f >= DICHT:
+def pendel(f):
+    """Ausschlag des dritten Schinkens in Spalten (zuerst vom Bauern weg, dann abklingend)."""
+    t = f - PENDELT
+    if not 0 <= t < PENDEL_DAUER:
         return 0
-    if f < OFFEN:
-        return (f - AUF) / (OFFEN - AUF)
-    if f < ZU:
-        return 1
-    return 1 - (f - ZU) / (DICHT - ZU)
+    return -round(2.3 * math.exp(-t / 28) * math.sin(2 * math.pi * t / 18))
 
 
-def schein(bild, o):
-    """Lichtschein, der aus der offenen Luke in den Rauch fällt (zwei Stufen)."""
-    if o <= 0.3:
-        return
-    bild.rechteck(48, LY - 1, 3, LH + 3, SCHEIN)
-    bild.rechteck(49, LY, 2, LH + 2, SCHEIN_HELL)
+def schinken(bild, x0, farben, ausschlag=0):
+    for dy, zeile in enumerate(SCHINKEN):
+        schub = round(ausschlag * dy / 9)                            # hängt am Haken, unten schwingt er aus
+        for dx, c in enumerate(zeile):
+            if c != ".":
+                bild.setze(x0 + dx + schub, 1 + dy, farben[c])
 
 
 def bauer(bild, f):
-    """Kopf und Schultern des Bauern in der Luke; liefert die Pendelauslenkung des Schinkens."""
-    if not HOCH <= f < UNTEN:
-        return 0
-    if f < OBEN:
-        y0 = LY + round(LH * (1 - (f - HOCH) / (OBEN - HOCH)))
-    elif f >= AB:
-        y0 = LY + round(LH * (f - AB) / (UNTEN - AB))
+    if not KOMMT <= f < WEG:
+        return
+    links = f < DREHT
+    if f < DA:
+        x0 = round(X_TUER - (f - KOMMT) * 0.5)
+    elif f < GEHT:
+        x0 = X_SCHINKEN
     else:
-        y0 = LY
-    for n in NICKEN:
-        if n <= f < n + 9 and (f - n) % 9 in (2, 3, 4, 5):
-            y0 += 1
-    vor = 1 if SCHNUPPERN <= f < GENUG and (f - SCHNUPPERN) % 12 in (0, 1, 4, 5) else 0
-    augen_zu = SCHNUPPERN + 6 <= f < GENUG + 18
-    farben = {"k": HUT, "b": HUTBAND, "h": HAUT, "a": LID if augen_zu else AUGE, "w": BART, "j": JACKE}
-    for dy, zeile in enumerate(BAUER):
-        for dx, c in enumerate(zeile):
-            x, y = LX + dx - (vor if dy < 6 else 0), y0 + dy
-            if c != "." and LX <= x < LX + LB and LY <= y < LY + LH:
-                bild.setze(x, y, farben[c])
-    if SCHNUPPERN <= f < GENUG:                # Rauch zieht ihm in die Nase
-        t = (f - SCHNUPPERN) % 12
-        bild.setze(48 + t // 2, LY + 4, RAUCH[0])
-    pendel = 0
-    if GREIFEN <= f < WEG and y0 == LY:
-        if f < KLOPFEN:
-            spitze = 52 - (f - GREIFEN) * 3 // (KLOPFEN - GREIFEN)
-        elif f < ZURUECK:
-            schlag = (f - KLOPFEN) % 7
-            spitze = 48 if schlag in (0, 1) else 49
-            pendel = -1 if schlag in (1, 2, 3) else 0
-        else:
-            spitze = 49 + (f - ZURUECK) * 3 // (WEG - ZURUECK)
-        bild.rechteck(spitze + 1, LY + 5, LX - spitze, 1, JACKE)
-        bild.setze(spitze, LY + 5, HAUT)
-    return pendel
+        x0 = round(X_SCHINKEN + (f - GEHT) * 0.5)
+    geht = f < DA or f >= GEHT
+    kopf_dx = -1 if SCHNUPPERT[0] <= f < SCHNUPPERT[1] else 0
+    kopf_dy = 1 if any(a <= f < b for a, b in NICKT) else 0
+    y = BAUER_OBEN
+    bild.figur(x0, y + 4, RUMPF, FARBEN_BAUER, spiegeln=not links)
+    bild.figur(x0, y + 8, BEINE[(f // 4) % 2 if geht else 0], FARBEN_BAUER, spiegeln=not links)
+    bild.figur(x0 + kopf_dx, y + kopf_dy, KOPF, FARBEN_BAUER, spiegeln=not links)
+
+    def vor(d):                                                      # Spalte d Schritte vor dem Bauch
+        return x0 + 1 - d if links else x0 + 3 + d
+
+    # Arm mit der Laterne: unten getragen, halb gehoben oder hoch vor dem Schinken
+    if OBEN <= f < SENKT:
+        arm, hand, kappe = [(0, 9), (1, 8)], (2, 7), 8
+    elif HEBT <= f < OBEN or SENKT <= f < UNTEN:
+        arm, hand, kappe = [(0, 10), (1, 9)], (2, 9), 10
+    else:
+        arm, hand, kappe = [(0, 10)], (1, 10), 11
+    for d, zeile in arm:
+        bild.setze(vor(d), zeile, HEMD)
+    bild.setze(vor(hand[0]), hand[1], HAUT)
+    for d in (hand[0], hand[0] + 1):
+        bild.setze(vor(d), kappe, GRAU)
+        bild.setze(vor(d), kappe + 1, LATERNE)
+        bild.setze(vor(d), kappe + 2, LATERNE)
+    # der andere Arm stupst den Schinken an
+    t = f - STUPST
+    if 0 <= t < 8:
+        weit = (1, 2, 3, 3, 3, 3, 2, 1)[t]
+        for d in range(weit):
+            bild.setze(vor(d), 9, HEMD)
+        bild.setze(vor(weit), 9, HAUT)
 
 
 def bilder():
     liste = []
     for f in range(255):
         bild = Bild()
-        bild.rechteck(0, 0, 64, 2, DUNST)
-        bild.rechteck(0, 15, 64, 1, BODEN)
-        o = luke_offen(f)
-        schein(bild, o)
-        schwaden(bild, f)
-        bild.rechteck(2, STANGE_Y, 48, 1, HELLBRAUN)
+        kammer(bild, f)
         glut(bild, f)
-        bild.rechteck(LX - 1, LY - 1, LB + 2, LH + 2, HELLBRAUN)
-        tuer = round(LB * (1 - o)) if o < 1 else 1
-        bild.rechteck(LX, LY, LB, LH, LICHT)
-        bild.rechteck(LX + LB - tuer, LY, tuer, LH, BRAUN)
-        pendel = bauer(bild, f)
-        for x in SCHINKEN_X + [SPECK_X]:
-            bild.setze(x + 2, STANGE_Y + 1, SCHNUR)
-            figur = SPECK_FIGUR if x == SPECK_X else SCHINKEN_FIGUR
-            for dy, zeile in enumerate(figur):  # der letzte Schinken pendelt nach dem Klopfen
-                dx = pendel if x == SCHINKEN_X[-1] and dy >= 3 else 0
-                bild.figur(x + dx, STANGE_Y + 2 + dy, [zeile], FARBEN)
+        rauch(bild, f)
+        for i, x in enumerate(SCHINKEN_X):
+            vorn = i == 2
+            schinken(bild, x, FARBEN_BELEUCHTET if vorn and OBEN <= f < SENKT else FARBEN_SCHINKEN,
+                     pendel(f) if vorn else 0)
+        bauer(bild, f)
         liste.append(bild)
     return liste

@@ -414,10 +414,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 73.2 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | thaw – an umbrella for the snowman | 71.2 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost revives the snowman | 68.4 |
-| [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.3 |
+| [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.0 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | clockmaker assembles a movement | 74.2 |
 | [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | horn-sledge race | 71.7 |
-| [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | smoking Black Forest ham | 70.1 |
+| [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | smoking Black Forest ham | 74.9 |
 | [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | mountain rescue with the Akja | 73.9 |
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | New Year's Eve | thermal pool in the snow | 74.2 |
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | woodpecker | 71.2 |

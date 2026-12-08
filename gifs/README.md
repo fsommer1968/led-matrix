@@ -628,9 +628,9 @@ Drei Kinder sausen nacheinander auf dem Schlitten den verschneiten Hang hinunter
 Ein Rotkehlchen sitzt auf einem verschneiten Zweig, plustert sich auf und singt. Es schüttelt den Schnee ab, fliegt eine kleine Runde und landet wieder an seinem Platz.  
 *A robin sits on a snowy branch, fluffs itself up and sings. It shakes off the snow, flies a little loop and lands back in its spot.*
 
-**[`schinken_raeuchern`](schinken_raeuchern_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/schinken_raeuchern_64x16_vorschau.gif)  
-In der dunklen Räucherkammer unter dem Dach hängen Schwarzwälder Schinken im Rauch über der Glut. Der Bauer kommt mit der Laterne und schaut nach.  
-*In the dark smoking chamber under the roof, Black Forest hams hang in the smoke above the embers. The farmer comes in with a lantern to check on them.*
+**[`schinken_raeuchern`](schinken_raeuchern_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/schinken_raeuchern_64x16_vorschau.gif)  
+In der dunklen Räucherkammer hängen drei große Schinken am Balken über der glimmenden Glut, dazwischen steigen graue Rauchfäden auf, daneben zwei Wurstpaare. Die Tür geht auf, der Bauer mit grünem Hut und blauem Schurz kommt mit der Laterne herein, leuchtet den vordersten Schinken an, schnuppert und stupst ihn an, sodass er auspendelt. Dann nickt er, geht wieder hinaus und die Tür fällt zu.  
+*In the dark smokehouse three large hams hang from the beam above the glowing embers, grey threads of smoke rise between them, and two pairs of sausages hang beside them. The door opens, the farmer in a green hat and blue apron comes in with a lantern, lights up the nearest ham, sniffs it and gives it a nudge so that it swings to rest. Then he nods, walks out again and the door closes.*
 
 **[`schlepplift`](schlepplift_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/schlepplift_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang werden Skifahrer nacheinander vom Schlepplift hochgezogen. Einer fällt aus dem Bügel, rutscht auf dem Hosenboden zurück und schafft es beim nächsten Versuch.  
@@ -768,9 +768,9 @@ Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert �
 Es regnet, und der Schneemann sackt traurig in sich zusammen, unter ihm wächst eine Pfütze. Zwei Kinder halten ihm schnell einen roten Schirm hin.  
 *It's raining and the snowman sags sadly while a puddle grows beneath him. Two children quickly hold a red umbrella over him.*
 
-**[`trachtenkapelle`](trachtenkapelle_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/trachtenkapelle_64x16_vorschau.gif)  
-Vor einem verschneiten Schwarzwaldhaus spielt eine kleine Blaskapelle in Tracht. Die Tuba bläst den Schnee vom Dach, und bunte Noten steigen auf.  
-*A small brass band in traditional dress plays in front of a snowy Black Forest house. The tuba blows the snow off the roof and colourful notes rise.*
+**[`trachtenkapelle`](trachtenkapelle_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/trachtenkapelle_64x16_vorschau.gif)  
+Neben einem verschneiten Schwarzwaldhaus spielen drei Musikanten in Tracht (dunkler Hut, rote Weste, weiße Ärmel) mit großer Trommel, Trompete und goldener Tuba, wippen im Takt und lassen bunte Noten in den Nachthimmel steigen. Dann holt der Tubist Luft und bläst mit rotem Kopf einen gewaltigen Ton: Schallbögen fegen den Schnee vom Dach, das kahl dasteht, die anderen fahren zusammen. Es beginnt zu schneien, die Kapelle spielt weiter und das Dach wird wieder weiß.  
+*Next to a snow-covered Black Forest house three musicians in traditional dress (dark hat, red waistcoat, white sleeves) play bass drum, trumpet and a golden tuba, bobbing to the beat while colourful notes rise into the night sky. Then the tuba player takes a deep breath and, red in the face, blows a mighty note: sound waves sweep the snow off the roof, leaving it bare, and the others flinch. It starts to snow, the band plays on and the roof turns white again.*
 
 **[`turmblasen`](turmblasen_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/turmblasen_64x16_vorschau.gif)  
 Auf dem Balkon des Kirchturms über dem Weihnachtsmarkt spielen ein Trompeter und ein Posaunist. Ihre Noten schweben abwechselnd und dann gemeinsam über Buden und Christbaum.  
