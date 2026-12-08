@@ -1,337 +1,258 @@
-"""Geschenke verstecken: Im hellen Flur steht ein hoher dunkler Kleiderschrank. Mama, einen Turm
-bunter Pakete auf dem Arm und eins auf dem Kopf, schaut sich verstohlen nach links und rechts um,
-schleicht zum Schrank, öffnet ihn und stopft die Pakete eins nach dem anderen hinein. Die Tür geht
-kaum zu, also drückt sie sich mit dem Rücken dagegen, bis Ruhe ist, und schleicht erleichtert
-davon – da springt die Tür wieder auf, und eine Lawine bunter Pakete purzelt (sich überschlagend)
-heraus auf den Boden. Genau da kommt das Kind um die Ecke. Mama springt breitbeinig mit
-ausgebreiteten Armen davor, das Kind macht große Augen und hüpft, um vorbeizuschauen; Mama hält
-ihm die Augen zu und schiebt es wieder um die Ecke, eilt zurück und rafft die Pakete in Windeseile
-wieder auf den Arm. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Geschenke verstecken: Vor dem offenen Kleiderschrank liegt ein Haufen bunter Pakete. Mama kommt,
+stopft eins nach dem anderen in den Schrank, bis er bis oben voll ist, drückt die Tür zu (die
+zweimal wieder aufgeht), wischt sich die Stirn und geht. Die Tür wackelt, springt auf, alle Pakete
+purzeln im Bogen heraus auf den Boden. Mama reißt die Arme hoch – da kommt das Kind im Schlafanzug,
+hüpft vor Freude; Mama hält ihm die Augen zu und schiebt es hinaus. Der Haufen bleibt liegen, und
+die Runde beginnt von vorn – 255 Bilder.
 
-Sparsam gezeichnet: einfarbige Wand, Schrank und Boden, Pakete einfarbig mit waagerechtem Band
-(nur wenn sie sich überschlagen, steht es senkrecht), Figuren fünf Spalten breit, nur ein kleiner
-Kranz an der Wandecke. Schrank in den dunklen Brauntönen aus basis.py vor der hellen Wand, das
-Innere dunkel blaugrau, damit das Holz sich davon abhebt.
+Sparsam gezeichnet: dunkle Wand in einer Farbe, Schrank mit gleichen Nachbarspalten (die linke Tür
+bleibt immer zu), sechs Pakete mit schlichtem Band, keine Sterne, kein Flimmern. Holz sehr dunkel
+(leuchtet sonst orange), Figuren und Pakete tragen die Farbe.
 """
-import math
-
-from basis import B, BLAU, BRAUN, GELB, GOLD, HAUT, HELLBRAUN, LILA, ORANGE, PINK, ROT, TUERKIS, WEISS, Bild
+from basis import (BLAU, GELB, GRAU, HAUT, LILA, ORANGE, PINK, ROT, SCHWARZ, TUERKIS, WEISS, B, Bild)
 
 NAME = "geschenke_verstecken"
 TITEL = "Geschenke verstecken"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-WAND = (80, 86, 104)                           # heller Flur (große Fläche, gedämpft)
-ECKE = (62, 66, 82)                            # Kante der Wandecke rechts
-BODEN = (40, 40, 52)
-INNEN = (12, 12, 30)                           # Schrankinneres, dunkel blaugrau
-KNAUF = GOLD
-KRANZ = (0, 120, 40)
-STANGE = (70, 70, 80)
-MAENTEL = [(5, 3, 7, (90, 0, 25)), (9, 3, 6, (0, 35, 110)), (13, 2, 8, (55, 55, 65))]
-GRUEN = (0, 200, 60)
+WAND = (12, 8, 34)
+BODEN = (56, 22, 0)
+RAHMEN = (84, 34, 0)                           # Schrank: Gesims, Seiten, Füße
+TUER = (52, 20, 0)
+FELD = (30, 10, 0)                             # vertieftes Feld in der Tür
+TUER_INNEN = (70, 28, 0)                       # aufgeschwungene Tür von innen
+KNOPF = GELB
+KNOPF_MATT = (130, 105, 0)
+KRANZ = (0, 120, 30)
+HAAR = (140, 40, 0)
+KLEID = (0, 170, 50)
+AUGE = (50, 25, 10)
+BLOND = (255, 200, 40)
+ANZUG = (0, 200, 255)                          # Schlafanzug des Kindes
 
-HAAR = (70, 0, 45)
-KLEID = (0, 150, 70)
-SCHUH = (40, 0, 30)
-AUGE = (40, 20, 10)
-K_HAAR = (255, 200, 40)
-SCHLAFANZUG = (0, 150, 255)
-WEISS_AUGE = WEISS
+# Schrank: Korpus x 3..24, linke Tür 4..13 (immer zu), rechte Tür 14..23 (Scharnier rechts)
+SX0, SX1 = 3, 24
+TY0, TY1 = 2, 13                               # Türen und Innenraum, Zeilen
+MITTE = 14                                     # erste Spalte der rechten Tür
+BODEN_Y = 15
+MAMA_Y, KIND_Y = 4, 8
 
-# Schrank: Korpus x = 3…16, y = 0…14; Tür x = 4…15, y = 1…13, Angel links
-SX, SB = 3, 14
-TX, TB, TY, TH = 4, 12, 1, 13
-KRANZ_X = 61
-ECKE_X = 58                                     # ab hier verdeckt die Wandecke
+# Zeitplan
+T_DA = 28                                      # Mama steht am Haufen
+JE_PAKET = 10
+T_ZU = T_DA + 6 * JE_PAKET                     # 88: Tür zudrücken
+T_STIRN = 116
+T_WEG = 126
+T_WACKELN = 138
+T_KNALL = 150
+T_FALL = 152                                   # erstes Paket fällt, dann alle vier Bilder eins
+FLUG = 12
+T_KIND = 178
+T_FREUDE = 190
+T_NEIN = 196
+T_HIN = 208
+T_RAUS = 214
+T_LEER = 246
+DRUECKT = (104, 105, 106, 111, 112, 113)       # Tür geht einen Spalt auf, Mama drückt nach
+X_STOPFEN, X_TUER, X_SCHRECK, X_AUGEN = 27, 17, 49, 53
+X_KIND = 59
 
-# Pakete: Breite, Höhe, Papier, Band
-PAKETE = [(4, 3, ROT, GELB), (4, 3, BLAU, WEISS), (3, 3, GELB, ROT), (3, 3, PINK, WEISS),
-          (4, 3, LILA, GELB), (3, 3, TUERKIS, ROT), (3, 2, ORANGE, BLAU)]
-# im Arm: (dx zur linken Kante der Mama, y oben); P6 balanciert auf dem Kopf
-ARM = [(-1, 11), (3, 11), (0, 8), (3, 8), (-1, 5), (3, 5), (1, 1)]
-# im Schrank (x, y oben), gestopft in der Reihenfolge 6, 5, 4, … (von oben vom Stapel)
-FACH = {6: (4, 12), 5: (7, 11), 4: (10, 11), 3: (4, 9), 2: (8, 8), 1: (11, 8), 0: (6, 5)}
-# auf dem Boden (x, y oben)
-LIEGT = {0: (16, 12), 1: (21, 12), 2: (12, 12), 3: (18, 9), 4: (29, 12), 5: (13, 9), 6: (25, 13)}
-REIHE = [6, 5, 4, 3, 2, 1, 0]                   # Stopf-Reihenfolge
+# Pakete: Zeilen und Farben; Platz im Haufen und im Schrank (linke obere Ecke)
+PAKETE = {
+    "A": (["RRgRR", "ggggg", "RRgRR", "RRgRR"], {"R": ROT, "g": GELB}),
+    "D": (["PwP", "www", "PwP", "PwP"], {"P": PINK, "w": WEISS}),
+    "B": (["BBwBB", "wwwww", "BBwBB"], {"B": BLAU, "w": WEISS}),
+    "E": (["LLtLL", "LLtLL"], {"L": LILA, "t": TUERKIS}),
+    "C": (["GrG", "GrG", "GrG"], {"G": GELB, "r": ROT}),
+    "F": (["OwO", "OwO"], {"O": ORANGE, "w": WEISS}),
+}
+HAUFEN = {"A": (31, 11), "D": (38, 11), "B": (42, 12), "E": (31, 9), "C": (38, 8), "F": (43, 10)}
+FACH = {"F": (15, 12), "C": (20, 11), "E": (14, 10), "B": (19, 8), "D": (15, 6), "A": (15, 2)}
+REIHE = "FCEBDA"                               # so wird gestopft; heraus fällt es umgekehrt
 
-# Mama, fünf Spalten breit, y = 3…14 (12 Zeilen)
-KOPF = {0: [".HHH.", "HasaH", "HsssH"],
-        -1: ["HHHH.", "asHH.", "ssH.."],                       # nach links gedreht
-        1: [".HHHH", ".HHsa", "..Hss"]}
-RUMPF = [".kkk.", "kkkkk", "kkkkk", "skkks", ".kkk.", ".kkk.", "kkkkk"]
-BEINE = [[".s.s.", ".b.b."], [".s.s.", "b..b."], [".s.s.", ".b..b"]]
-TRAEGT = [".kkk.", "kkkkk", "kkkkk", "kkkkk", ".kkk.", ".kkk.", "kkkkk"]     # Hände am Stapel
-# breitbeinig, Arme ausgebreitet (9 breit, linke Kante 2 links von der normalen)
-BREIT = ["...HHH...", "..HasaH..", "..HsssH..", "...kkk...", "skkkkkkks", "...kkk...", "...kkk...",
-         "...kkk...", "..kkkkk..", "..kkkkk..", ".s.....s.", "bb.....bb"]
-BREIT_HOCH = ["s.......s", "k..HHH..k", "k.HasaH.k", "kkHsssHkk", "...kkk...", "...kkk...",
-              "...kkk...", "...kkk...", "..kkkkk..", "..kkkkk..", ".s.....s.", "bb.....bb"]
-# Hände hoch vor Schreck (7 breit, linke Kante 1 links), Mund offen
-SCHRECK = ["s.HHH.s", "kHasaHk", "kHsasHk", "kkkkkkk", "..kkk..", "..kkk..", "..kkk..", "..kkk..",
-           "..kkk..", ".kkkkk.", "..s.s..", "..b.b.."]
-# Hände abklopfen (normaler Rumpf mit Händen vor dem Bauch)
-KLOPFT = [[".kkk.", "kkkkk", "kkkkk", "kssk.", ".kkk.", ".kkk.", "kkkkk"],
-          [".kkk.", "kkkkk", "kkkkk", ".kssk", ".kkk.", ".kkk.", "kkkkk"]]
+# Mama, Blick nach links: k Haar, h Haut, a Auge, d Kleid, b Bein
+MAMA = [".kkk.", "kkkkk", "hahkk", "hhhkk", ".ddd.", ".ddd.", ".ddd.", "ddddd", "ddddd"]
+BEINE = [[".b.b.", ".b.b."], ["..b..", "..b.."]]
+ARME = {                                       # (dx, Zeile, Zeichen), Blick nach links
+    "haengen": [(0, 5, "d"), (0, 6, "h")],
+    "vor": [(0, 5, "d"), (-1, 5, "d"), (-2, 5, "h")],
+    "hoch_a": [(0, 4, "d"), (-1, 3, "h"), (4, 4, "d"), (5, 3, "h")],
+    "hoch_b": [(0, 4, "d"), (-1, 3, "d"), (-1, 2, "h"), (4, 4, "d"), (5, 3, "d"), (5, 2, "h")],
+    "stirn_a": [(0, 5, "d"), (-1, 4, "d"), (-1, 3, "h")],
+    "stirn_b": [(0, 5, "d"), (-1, 4, "d"), (-1, 2, "h")],
+}
+MAMA_FARBEN = {"k": HAAR, "h": HAUT, "a": AUGE, "d": KLEID, "b": GRAU}
 
-# Kind (Blick nach links), fünf Spalten breit, y = 7…14
-K_KOPF = [".hhh.", "sahh.", "sssh."]
-K_GROSS = [".hhh.", "wwhh.", "awsh."]          # große Augen
-K_ZU = [".hhh.", "HHhh.", "sssh."]             # Mamas Hand über den Augen (H = Haut der Mama)
-K_RUMPF = [".ppp.", "pppp.", ".ppp."]
-K_BEINE = [[".p.p.", ".s.s."], ["p..p.", "s...s"], [".pp..", "..s.."]]
-
-FARBEN = {"H": HAAR, "a": AUGE, "s": HAUT, "k": KLEID, "b": SCHUH, "h": K_HAAR, "p": SCHLAFANZUG,
-          "w": WEISS_AUGE}
-K_FARBEN = {**FARBEN, "H": HAUT}
-
-# Ablauf (Bildnummern)
-XS = 26                                         # hier steht Mama am Anfang mit allen Paketen
-SCHLEICHT, AM_SCHRANK = 26, 40                  # schleicht von XS nach X_SCHRANK
-X_SCHRANK = 17
-AUF1 = 41                                       # Tür öffnet sich
-STOPFT, TAKT = 47, 5                            # Paket k fliegt ab STOPFT + k·TAKT in den Schrank
-ZU1 = 84                                        # Tür wird zugedrückt
-AN_TUER, DRUECKT, LOS = 89, 94, 116             # Mama stellt sich mit dem Rücken davor, drückt, geht
-X_TUER, X_WEG = 7, 30
-ERLEICHTERT = 128                               # klopft die Hände ab
-AUF2 = 136                                      # Tür springt auf, Lawine
-KIND_KOMMT, KIND_DA = 148, 162
-X_KIND = 48
-X_STOPP = 52                                    # bis hierhin geht Mama mit
-SPRINGT, STEHT_BREIT = 152, 158
-X_BREIT = 41
-HUEPF = [(170, 176), (182, 188)]
-HAELT = 194
-SCHIEBT, WEG = 204, 222                         # beide nach rechts, Kind verschwindet um die Ecke
-ZURUECK = 224                                   # Mama eilt zurück
-RAFFT = 236                                     # Paket k fliegt ab RAFFT + k·2 zurück in den Arm
+# Kind, Blick nach links: y Haar, p Schlafanzug
+KIND = ["yyy", "ahy", "hhh", "ppp", "ppp", "ppp"]
+KIND_BEINE = ["p.p", ".p."]
+KIND_FARBEN = {"y": BLOND, "h": HAUT, "a": AUGE, "p": ANZUG}
 
 
-def paket(bild, k, x, y, gedreht=False):
-    w, h, papier, band = PAKETE[k]
-    x, y = round(x), round(y)
-    if gedreht:                                                    # überschlägt sich: Band senkrecht
-        w, h = h, w
-        bild.rechteck(x, y, w, h, papier)
-        bild.rechteck(x + w // 2, y, 1, h, band)
-    else:                                                          # Band waagerecht (gleiche Spalten)
-        bild.rechteck(x, y, w, h, papier)
-        bild.rechteck(x, y + h // 2, w, 1, band)
+def tuer_weite(f):
+    """10 = zu, 9 = ein Spalt, 1..8 = halb, 0 = nur die Kante, -1..-3 = aufgeschwungen."""
+    if f < T_ZU:
+        return -3
+    if f < T_ZU + 3:
+        return f - T_ZU - 2
+    if f < T_ZU + 11:
+        return f - T_ZU - 1
+    if f < T_KNALL:
+        wackelt = f >= T_WACKELN and (f - T_WACKELN) // 2 % 2 == 0
+        return 9 if f in DRUECKT or wackelt else 10
+    return (5, 1, -2, -3)[min(3, f - T_KNALL)]
 
 
-def bogen_bahn(a, b, s, hub):
-    """Punkt auf einem Bogen von a nach b (s = 0…1), hub Pixel über der Geraden."""
-    return (a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s - hub * math.sin(math.pi * s))
+def raum(bild):
+    bild.rechteck(0, BODEN_Y, B, 1, BODEN)
+    bild.figur(36, 1, [".ggg.", "g...g", "g...g", "g...g", ".grg."], {"g": KRANZ, "r": ROT})
+    bild.rechteck(SX0 - 1, 1, SX1 - SX0 + 3, 1, RAHMEN)              # Gesims
+    bild.rechteck(SX0, TY0, 1, 12, RAHMEN)
+    bild.rechteck(SX1, TY0, 1, 12, RAHMEN)
+    bild.rechteck(SX0, 14, 2, 1, RAHMEN)                             # Füße
+    bild.rechteck(SX1 - 1, 14, 2, 1, RAHMEN)
+    bild.rechteck(SX0 + 1, 14, SX1 - SX0 - 3, 1, SCHWARZ)
+    bild.rechteck(SX0 + 1, TY0, 10, 12, TUER)                        # linke Tür, immer zu
+    bild.rechteck(SX0 + 3, TY0 + 2, 6, 8, FELD)
+    bild.rechteck(MITTE - 2, 7, 1, 2, KNOPF)
+    bild.rechteck(MITTE, TY0, 10, 12, SCHWARZ)                       # Innenraum rechts
 
 
-def tuerbreite(f):
-    """Sichtbare Breite des Türblatts (wird zur Angel hin schmal, wenn sie offen steht)."""
-    if f < AUF1:
-        return TB
-    if f < ZU1:
-        return max(2, TB - (f - AUF1) * 2)
-    if f < ZU1 + 4:                                                # Mama drückt sie mit den Händen zu
-        return 2 + (f - ZU1) * 3
-    if f < AN_TUER + 1:                                            # springt ein Stück wieder auf
-        return TB if f == ZU1 + 4 else 9
-    if f < AUF2:
-        w = min(TB, 9 + (f - AN_TUER) // 2)                        # Mama lehnt sich mit dem Rücken dagegen
-        if DRUECKT <= f < LOS - 6 and (f // 3) % 2:
-            w = TB - 1                                              # klappert, Spalt
-        return w
-    if f < AUF2 + 2:
-        return TB - 6 * (f - AUF2 + 1)
-    if f < AUF2 + 8:
-        return [3, 2, 4, 2, 3, 2][f - AUF2 - 2]                    # schwingt nach
-    if f < ZURUECK:
-        return 2
-    return min(TB, 2 + (f - ZURUECK) // 2)                         # schwingt langsam von selbst zu
+def tuer(bild, weite):
+    if weite < 0:                                                    # aufgeschwungen, rechts daneben
+        bild.rechteck(SX1 + 1, TY0, -weite, 12, TUER_INNEN)
+    elif weite > 0:
+        bild.rechteck(SX1 - weite, TY0, weite, 12, TUER)
+        if weite == 10:
+            bild.rechteck(MITTE + 2, TY0 + 2, 6, 8, FELD)
+        if weite >= 3:
+            bild.rechteck(SX1 - weite + 1, 7, 1, 2, KNOPF)
 
 
-def schrank(bild, f):
-    bild.rechteck(SX - 1, 0, SB + 2, 1, HELLBRAUN)                 # Gesims
-    bild.rechteck(SX, 1, SB, 14, BRAUN)
-    bild.rechteck(SX, 14, 1, 1, HELLBRAUN)                         # Füße
-    bild.rechteck(SX + SB - 1, 14, 1, 1, HELLBRAUN)
-    bild.rechteck(TX, TY, TB, TH, INNEN)
-    if tuerbreite(f) < TB:                                         # Stange mit Mänteln
-        bild.rechteck(TX, 2, TB, 1, STANGE)
-        for x, b, h, farbe in MAENTEL:
-            bild.rechteck(x, 3, b, h, farbe)
+def paket(bild, k, x, y, kopf=False):
+    """kopf=True zeichnet das Paket auf dem Kopf (es überschlägt sich im Fallen)."""
+    zeilen, farben = PAKETE[k]
+    bild.figur(int(round(x)), int(round(y)), zeilen[::-1] if kopf else zeilen, farben)
 
 
-def tuer(bild, f):
-    w = tuerbreite(f)
-    bild.rechteck(TX, TY, w, TH, BRAUN)
-    bild.rechteck(TX, TY, 1, TH, HELLBRAUN)
-    bild.rechteck(TX + w - 1, TY, 1, TH, HELLBRAUN)
-    if w > 4:
-        bild.setze(TX + w - 3, 7, KNAUF)
+def knall(bild, f):
+    """Die Tür fliegt auf: drei kurze helle Striche rechts neben dem Schrank, drei Bilder lang."""
+    t = f - T_KNALL
+    if 0 <= t < 3:
+        for y in (3, 8, 12):
+            bild.rechteck(SX1 + 4 + t, y, 2, 1, GELB if t < 2 else KNOPF_MATT)
 
 
-def wo_paket(k, f):
-    """Liefert (x, y, gedreht, hinter_tuer) oder None, wenn Mama es trägt (dann zeichnet sie es)."""
+def paket_ort(k, f):
+    """→ (x, y, wo) mit wo = 'fach', 'haufen' oder 'luft'."""
+    zeilen, _ = PAKETE[k]
+    w, h = len(zeilen[0]), len(zeilen)
+    hx, hy = HAUFEN[k]
+    sx, sy = FACH[k]
     i = REIHE.index(k)
-    start = STOPFT + i * TAKT
-    if f < start:
-        return None
-    arm = (X_SCHRANK + ARM[k][0], ARM[k][1])
-    if f < start + TAKT:                                           # fliegt in den Schrank
-        s = (f - start + 1) / TAKT
-        x, y = bogen_bahn(arm, FACH[k], s, 3)
-        return x, y, False, False
-    if f < AUF2 + 1:
-        return FACH[k][0], FACH[k][1], False, True
-    # Lawine: die oberen zuerst
-    los = AUF2 + 1 + (6 - i) * 2
-    dauer = 9
-    if f < los:
-        return FACH[k][0], FACH[k][1], False, True
-    if f < los + dauer:
-        s = (f - los + 1) / dauer
-        x, y = bogen_bahn(FACH[k], LIEGT[k], s, 4)
-        return x, y, (f - los) % 4 >= 2, False
-    rafft = RAFFT + (6 - i) * 2
-    if f < rafft:
-        y = LIEGT[k][1] - (1 if f - los - dauer in (0, 1) else 0)  # federt einmal
-        return LIEGT[k][0], y, False, False
-    if f < rafft + 5:                                              # zurück in den Arm
-        s = (f - rafft + 1) / 5
-        x, y = bogen_bahn(LIEGT[k], (XS + ARM[k][0], ARM[k][1]), s, 3)
-        return x, y, False, False
-    return None
-
-
-def im_arm(k, f):
-    """Trägt Mama Paket k gerade?"""
-    i = REIHE.index(k)
-    return f < STOPFT + i * TAKT or f >= RAFFT + (6 - i) * 2 + 5
+    t = f - (T_DA + i * JE_PAKET)
+    if t < 2:
+        return hx, hy, "haufen"
+    rx, ry = X_STOPFEN + 6, MAMA_Y + 7 - h                           # in Mamas Hand, rechts
+    lx = X_STOPFEN - 1 - w                                           # und links
+    if t == 2:
+        return (hx + rx) / 2, (hy + ry) / 2, "luft"
+    if t == 3:
+        return rx, ry, "luft"
+    if t < 9:
+        u = (t - 4) / 5
+        return lx + (sx - lx) * u, ry + (sy - ry) * u, "luft"
+    t = f - (T_FALL + (5 - i) * 4)                                   # heraus: oben zuerst
+    if t < 0:
+        return sx, sy, "fach"
+    if t < FLUG:
+        u = t / FLUG
+        return sx + (hx - sx) * u, max(0, sy + (hy - sy) * u * u - 6 * u * (1 - u)), "luft"
+    return hx, hy - (1 if t < FLUG + 2 else 0), "haufen"
 
 
 def mama(f):
-    """Liefert (x links, Zeilen, Kopf-Versatz für das Kopfpaket oder None, Arm zum Kind)."""
-    blick = 0
-    if f < SCHLEICHT:
-        blick = [0, -1, -1, 1, 1, -1, 0][min(6, f // 4)]
-        x = XS
-        beine = 0
-    elif f < AM_SCHRANK:
-        t = f - SCHLEICHT
-        x = round(XS + (X_SCHRANK - XS) * t / (AM_SCHRANK - SCHLEICHT))
-        beine = 1 + (t // 2) % 2
-        blick = -1 if t < 7 else 1
-    elif f < AN_TUER:
-        x, beine = X_SCHRANK, 0
-        blick = -1 if f < ZU1 + 2 else 0
-    elif f < DRUECKT:
-        t = f - AN_TUER
-        x = round(X_SCHRANK + (X_TUER - X_SCHRANK) * (t + 1) / (DRUECKT - AN_TUER))
-        beine = 1 + t % 2
-    elif f < LOS:
-        x = X_TUER + (1 if (f // 3) % 2 and f < LOS - 6 else 0)
-        return x - 2, BREIT, None, None
-    elif f < ERLEICHTERT:
-        t = f - LOS
-        x = round(X_TUER + (X_WEG - X_TUER) * (t + 1) / (ERLEICHTERT - LOS))
-        beine = 1 + (t // 2) % 2
-        blick = -1
-    elif f < AUF2:
-        zeilen = KOPF[0] + KLOPFT[(f // 2) % 2] + BEINE[0]
-        return X_WEG, zeilen, None, None
-    elif f < SPRINGT:
-        return X_WEG - 1, SCHRECK, None, None
-    elif f < STEHT_BREIT:
-        t = f - SPRINGT
-        x = round(X_WEG + (X_BREIT - X_WEG) * (t + 1) / (STEHT_BREIT - SPRINGT))
-        return x - 2, BREIT, None, None
-    elif f < HAELT:
-        x = X_BREIT
-        for a, b in HUEPF:                                         # Kind hüpft, Mama reckt sich
-            if a <= f < b:
-                return x - 2, BREIT_HOCH, None, None
-        return x - 2, BREIT, None, None
-    elif f < WEG:
-        t = max(0, f - SCHIEBT)
-        x = min(X_STOPP, round(X_KIND - 5 + t * 0.8))
-        zeilen = KOPF[1] + RUMPF + BEINE[(1 + (t // 2) % 2) if t else 0]
-        return x, zeilen, None, (x + 5, kind(f)[0])
-    elif f < ZURUECK:
-        return X_STOPP, KOPF[-1] + RUMPF + BEINE[0], None, None
-    else:
-        t = f - ZURUECK
-        x = max(XS, round(X_STOPP - t * 2.4))
-        beine = 1 + (t // 2) % 2 if x > XS else 0
-        blick = -1 if x > XS else 0
-    zeilen = KOPF[blick] + (TRAEGT if any(im_arm(k, f) for k in range(6)) else RUMPF) + BEINE[beine]
-    return x, zeilen, blick, None
+    """→ (x, dy, nach_rechts, arme, schritt) oder None, wenn sie nicht im Bild ist."""
+    if f < T_DA:
+        return 64 - round(f * (64 - X_STOPFEN) / T_DA), 0, False, "haengen", f // 3 % 2
+    if f < T_ZU:
+        t = (f - T_DA) % JE_PAKET
+        return X_STOPFEN, 0, t < 4, "haengen" if t == 9 else "vor", 0
+    if f < T_ZU + 11:
+        return X_STOPFEN - round((f - T_ZU) * (X_STOPFEN - X_TUER) / 11), 0, False, "vor", f // 3 % 2
+    if f < T_STIRN:
+        return X_TUER + (1 if f in DRUECKT else 0), 0, False, "vor", 0
+    if f < T_WEG:
+        arme = "haengen" if f < T_STIRN + 2 else ("stirn_a", "stirn_b")[(f - T_STIRN) // 2 % 2]
+        return X_TUER + 1, 0, False, arme, 0
+    if f < T_FALL:
+        x = X_TUER + 1 + round((f - T_WEG) * (X_SCHRECK - X_TUER - 1) / (T_FALL - T_WEG))
+        if f >= T_KNALL:
+            return x, -1, True, "hoch_b", 0
+        return x, 0, True, "haengen", f // 3 % 2
+    if f < T_NEIN:
+        return X_SCHRECK, -1 if f < T_FALL + 2 else 0, False, ("hoch_b", "hoch_a")[(f - T_FALL) // 3 % 2], 0
+    if f < T_HIN:
+        return X_SCHRECK, 0, True, ("hoch_a", "vor")[(f - T_NEIN) // 3 % 2], 0
+    if f < T_RAUS:
+        return X_SCHRECK + round((f - T_HIN) * (X_AUGEN - X_SCHRECK) / (T_RAUS - T_HIN)), 0, True, "vor", f // 3 % 2
+    if f < T_LEER:
+        return X_AUGEN + round((f - T_RAUS) * (64 - X_AUGEN) / (T_LEER - T_RAUS)), 0, True, "vor", f // 3 % 2
+    return None
 
 
-def kind(f):
-    """Liefert (x links, Zeilen, Farben, gespiegelt, hoch) oder None."""
-    if f < KIND_KOMMT or f >= WEG + 2:
+def mama_zeichnen(bild, x, dy, rechts, arme, schritt):
+    y = MAMA_Y + dy
+    bild.figur(x, y, MAMA + BEINE[schritt], MAMA_FARBEN, spiegeln=rechts)
+    for dx, zeile, c in ARME[arme]:
+        bild.setze(x + (4 - dx if rechts else dx), y + zeile, MAMA_FARBEN[c])
+
+
+def kind(f, mama_x):
+    """→ (x, dy, nach_rechts, arme_hoch, schritt) oder None."""
+    if f < T_KIND:
         return None
-    if f < KIND_DA:
-        t = f - KIND_KOMMT
-        x = round(ECKE_X + 1 + (X_KIND - ECKE_X - 1) * (t + 1) / (KIND_DA - KIND_KOMMT))
-        return x, K_KOPF + K_RUMPF + K_BEINE[1 + (t // 2) % 2], False, 0
-    if f < HAELT:
-        kopf = K_GROSS if f >= KIND_DA + 4 else K_KOPF
-        hoch = 0
-        for a, b in HUEPF:
-            if a <= f < b:
-                hoch = [1, 2, 2, 2, 1, 0][f - a]
-        return X_KIND, kopf + K_RUMPF + K_BEINE[0], False, hoch
-    if f < SCHIEBT:
-        return X_KIND, K_ZU + K_RUMPF + K_BEINE[0], False, 0
-    t = f - SCHIEBT
-    x = round(X_KIND + t * 0.8)
-    return x, K_ZU + K_RUMPF + K_BEINE[1 + (t // 2) % 2], True, 0
+    if f < T_FREUDE:
+        return 64 - round((f - T_KIND) * (64 - X_KIND) / (T_FREUDE - T_KIND)), 0, False, False, f // 3 % 2
+    if f < T_HIN:
+        return X_KIND, (0, -1, -2, -2, -1, 0)[(f - T_FREUDE) % 6], False, True, 0
+    if f < T_RAUS:
+        return X_KIND, 0, False, False, 0
+    zurueck = 10 <= f - T_RAUS < 16                                  # schaut noch einmal zurück
+    return mama_x + 6, 0, not zurueck, False, f // 3 % 2
+
+
+def kind_zeichnen(bild, x, dy, rechts, arme_hoch, schritt):
+    y = KIND_Y + dy
+    bild.figur(x, y, KIND + [KIND_BEINE[schritt]], KIND_FARBEN, spiegeln=rechts)
+    if arme_hoch:
+        for dx in (-1, 3):
+            bild.setze(x + dx, y + 3, ANZUG)
+            bild.setze(x + dx, y + 2, HAUT)
 
 
 def bilder():
     liste = []
     for f in range(255):
         bild = Bild(WAND)
-        bild.rechteck(0, 15, B, 1, BODEN)
-        schrank(bild, f)
-        lagen = [wo_paket(k, f) for k in range(7)]
-        for k, lage in enumerate(lagen):                           # im Schrank, hinter der Tür
-            if lage and lage[3]:
-                paket(bild, k, lage[0], lage[1])
-        tuer(bild, f)
-        # Mama
-        x, zeilen, blick, arm = mama(f)
-        y0 = 15 - len(zeilen)
-        if len(zeilen) == 12 and len(zeilen[0]) == 5 and f % 4 in (1, 2) and SCHLEICHT <= f < AM_SCHRANK:
-            y0 -= 1                                                # wippt beim Schleichen
-        bild.figur(x, y0, zeilen, FARBEN)
-        if blick is not None:
-            for k in range(7):
-                if im_arm(k, f):
-                    dx, y = ARM[k]
-                    if k == 6:
-                        dx += blick
-                        y += y0 - 3
-                    paket(bild, k, x + dx, y)
-            if any(im_arm(k, f) for k in range(6)):
-                bild.setze(x - 2, 10, HAUT)                        # Hände am Stapel
-                bild.setze(x + 7, 10, HAUT)
-        # Kind
-        k_lage = kind(f)
-        if k_lage:
-            kx, kz, gespiegelt, hoch = k_lage
-            bild.figur(kx, 15 - len(kz) - hoch, kz, K_FARBEN, spiegeln=gespiegelt)
-        if arm and arm[1] > x + 5:                                 # Mamas Arm bis zu den Augen
-            bild.rechteck(x + 5, 8, arm[1] - x - 5, 1, KLEID)
-        for k, lage in enumerate(lagen):                           # fliegend und am Boden, vorn
-            if lage and not lage[3]:
-                paket(bild, k, lage[0], lage[1], lage[2])
-        bild.rechteck(ECKE_X, 0, B - ECKE_X, 15, WAND)             # Wandecke verdeckt den Gang
-        bild.rechteck(ECKE_X, 0, 1, 15, ECKE)
-        bild.kreis(KRANZ_X, 4, 1.5, KRANZ)                         # Kranz an der Wandecke
-        bild.setze(KRANZ_X, 4, WAND)
-        bild.rechteck(KRANZ_X - 1, 6, 3, 1, ROT)                   # Schleife
+        raum(bild)
+        orte = {k: paket_ort(k, f) for k in REIHE}
+        for k in REIHE:                                              # im Schrank: unten zuerst
+            if orte[k][2] == "fach":
+                paket(bild, k, *orte[k][:2])
+        tuer(bild, tuer_weite(f))
+        knall(bild, f)
+        m = mama(f)
+        if m:
+            mama_zeichnen(bild, *m)
+        for k in "ADBECF":                                           # Haufen: unten zuerst
+            if orte[k][2] == "haufen":
+                paket(bild, k, *orte[k][:2])
+        for k in REIHE:
+            if orte[k][2] == "luft":
+                paket(bild, k, *orte[k][:2], kopf=f >= T_FALL and f // 3 % 2 == 1)
+        kd = kind(f, m[0] if m else 64)
+        if kd:
+            kind_zeichnen(bild, *kd)
         liste.append(bild)
     return liste

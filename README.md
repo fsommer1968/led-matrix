@@ -442,7 +442,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | Die Schneeballkanone | 75.6 |
 | [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | Schneemann bekommt eine Schneefrau | 74.1 |
 | [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | Schneeflocke unter der Lupe | 74.4 |
-| [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | Geschenke verstecken | 69.1 |
+| [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | Geschenke verstecken | 74.8 |
 | [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | Spiegelbild in der Kugel | 74.3 |
 | [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | Die Katze will lieber den Karton | 75.9 |
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Weihnachten | Das Glöckchen klingelt | 67.0 |

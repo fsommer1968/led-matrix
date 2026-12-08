@@ -70,9 +70,9 @@ Im Marktstand rührt der Händler mit roter Mütze hinter der großen Kupferpfan
 Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge rutscht ihm über den Kopf, er wickelt sich selbst ein und kullert als Päckchen mit Schleife davon.  
 *An elf tries to tie a red ribbon around a blue parcel. The loop slips over his head, he winds himself up and rolls away as a parcel complete with bow.*
 
-**[`geschenke_verstecken`](geschenke_verstecken_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/geschenke_verstecken_64x16_vorschau.gif)  
-Mama stopft heimlich Geschenke in den Kleiderschrank und drückt die Tür mit dem Rücken zu. Die Tür springt auf, alles fällt heraus – und das Kind kommt herein.  
-*Mum secretly stuffs presents into the wardrobe and pushes the door shut with her back. The door springs open, everything tumbles out – and the child walks in.*
+**[`geschenke_verstecken`](geschenke_verstecken_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/geschenke_verstecken_64x16_vorschau.gif)  
+Vor dem offenen Kleiderschrank liegt ein Haufen bunter Pakete; Mama im grünen Kleid stopft eins nach dem anderen hinein, drückt die Tür zu und geht erleichtert weg. Die Tür wackelt, springt mit einem Knall auf, und alle Pakete purzeln wieder heraus auf den Boden. Mama reißt die Arme hoch, das Kind im hellblauen Schlafanzug kommt herein und hüpft vor Freude, Mama hält ihm die Augen zu und schiebt es hinaus.  
+*A heap of colourful parcels lies in front of the open wardrobe; Mum in her green dress stuffs them in one by one, pushes the door shut and walks away relieved. The door rattles, bursts open with a bang, and all the parcels tumble back out onto the floor. Mum throws up her arms, the child in light blue pyjamas comes in and jumps for joy, Mum covers its eyes and steers it out of the room.*
 
 **[`geschenkerutsche`](geschenkerutsche_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/geschenkerutsche_64x16_vorschau.gif)  
 Beim Weihnachtsmann sausen bunte Pakete über eine lange Rutsche ins Lager und landen auf dem Stapel. Nach dem fünften rutscht der Wichtel selbst hinterher.  
@@ -155,8 +155,8 @@ Zwei Wichtel werfen Geschenke auf den Schlitten des Weihnachtsmanns, der Stapel 
 *Two elves toss presents onto Santa's sleigh until the stack becomes a wobbly tower. With the last parcel it sways dangerously before the tarpaulin is thrown over it.*
 
 **[`schlitten_waschanlage`](schlitten_waschanlage_64x16.gif)** · 73.0 KB · [Vorschau / preview](../vorschau/schlitten_waschanlage_64x16_vorschau.gif)  
-Der schmutzige rote Schlitten fährt durch die Waschanlage im Wichteldorf. Schaum, Bürsten und Wasser – und glänzend rollt er wieder heraus.  
-*Santa's dirty red sleigh goes through the car wash in the elf village. Foam, brushes and water – and it rolls out gleaming.*
+Die ganze Matrix ist die Waschhalle, links und rechts parken eine blaue und eine grüne Bürstenwalze. Der mattrote, fleckige Schlitten rollt herein, bekommt aus der Decke einen weißen Schaumberg, dann fahren die drehenden Walzen über ihn zur Mitte und zurück, und dahinter ist er leuchtend rot mit goldenem Rand. Wasser spült die letzten Schaumflocken ab, ein Glanz läuft über den Lack, es funkelt, die Lampe wird grün und der Schlitten rollt hinaus.  
+*The whole matrix is the wash bay, with a blue and a green brush roller parked at the left and right. The dull red, stained sleigh rolls in, gets a white mountain of foam from the ceiling, then the spinning rollers travel over it to the middle and back, leaving it bright red with a golden rim. Water rinses off the last foam flecks, a gleam runs across the paint, it sparkles, the lamp turns green and the sleigh rolls out.*
 
 **[`schmied`](schmied_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
 Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die auflodernden Flammen, bis er gelb glüht, und schlägt ihn dann am Amboss mit sechs Hammerschlägen unter sprühenden Funken zum Hufeisen. Er taucht das rot glühende Eisen in den Wassertrog, Dampf zischt auf, dann hält er das stahlblaue Hufeisen blinkend hoch und wirft es in die Kiste. Zum Schluss geht er zurück zur Esse und schiebt den nächsten Stab in die Glut.  

@@ -1,333 +1,226 @@
-"""Schlitten-Waschanlage: Beim Weihnachtsmann im Wichteldorf steht eine Waschhalle. Der etwas
-schmutzige rote Schlitten (graue Flecken) rollt auf der Schiene hinein und hält in der Mitte. Aus
-den Düsen an der Decke rieselt Schaum, auf dem Schlitten quillt ein weißer Schaumberg. Die blaue
-und die grüne Bürstenwalze fahren drehend über den Schlitten hin und zurück und schrubben die
-Flecken weg. Wasserstrahlen spülen den Schaum ab, die Trockenhaube senkt sich, Luft bläst, die
-letzten Tropfen fliegen seitlich weg – und von hinten nach vorn wird der Schlitten glänzend rot.
-Die Lampe am Ausgang springt auf Grün, der Schlitten rollt heraus, funkelt und blitzt, der Wichtel
-draußen reckt den Daumen hoch und winkt ihm nach, als er davonrollt. Gleich darauf kommt der
-nächste schmutzige Schlitten – 255 Bilder, die Runde schließt ohne Sprung.
+"""Schlitten-Waschanlage: Die ganze Matrix ist die Waschhalle beim Weihnachtsmann (Decke, Boden,
+dunkle Wand), der Schlitten ist die Hauptfigur und füllt die Mitte. Er rollt matt und fleckig von
+links herein und hält, die Lampe springt auf Rot. Aus der Decke fällt Schaum, auf dem Schlitten
+wächst ein weißer Schaumberg. Dann fahren zwei drehende Bürstenwalzen (blau von links, grün von
+rechts) über ihn zur Mitte, schrubben hin und her und fahren wieder hinaus: Wo sie waren, ist der
+Schlitten leuchtend rot mit goldenem Rand und blanken Kufen, nur ein paar Schaumflocken kleben
+noch. Wasser spült sie von oben nach unten ab (Pfütze am Boden), ein heller Glanz läuft einmal
+über den Lack, es funkelt, die Lampe wird grün und der Schlitten rollt nach rechts hinaus. Die
+Halle ist kurz leer, dann kommt der nächste schmutzige Schlitten – 255 Bilder, ohne Sprung.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum schwarzer Himmel mit nur einem Stern (jeder weitere
-kostet fast 2 KB), die Halle als offener Schnitt mit einfarbigem dunklem Innenraum, Dach, Schiene
-und Boden aus durchgehenden Zeilen, Bürstenwalzen mit waagerechten Streifen (gleiche
-Nachbarspalten, nur drei Drehphasen, und sie drehen sich nur beim Waschen), Wasser und Luft nur
-in wenigen Spalten. Kein Braun (Kufen golden, Gesicht blass), keine Schrift, keine Marken.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum Decke, Wand und Boden als durchgehende Zeilen (alle
+Spalten gleich), der Schlitten mit langem geradem Mittelteil (elf gleiche Spalten), Schaum in
+Paaren gleicher Spalten, Walzen mit kurzem Muster, Wasser nur in fünf Spalten. Kein Braun: Der
+Schmutz ist mattes Dunkelrot mit grauen Flecken, sauber ist kräftiges Rot, Gelbgold und Stahlblau.
 
-0–40     der schmutzige Schlitten rollt auf der Schiene herein und hält in der Halle
-42–72    Schaum rieselt aus den Düsen, der Schaumberg wächst
-72–128   die Bürstenwalzen fahren drehend über den Schlitten hin und zurück, die Flecken verschwinden
-128–158  Wasserstrahlen spülen den Schaum ab, unter dem Schlitten eine Pfütze
-158–184  die Trockenhaube senkt sich und bläst, Tropfen fliegen weg, der Schlitten wird glänzend
-182–206  die Lampe springt auf Grün, der Schlitten rollt heraus
-206–236  er funkelt, der Wichtel reckt den Daumen hoch
-236–254  der Schlitten rollt davon, der Wichtel winkt
+0–36     der schmutzige Schlitten rollt herein und hält, Lampe rot
+44–76    Schaum fällt aus der Decke, der Schaumberg wächst
+76–151   die Walzen fahren zur Mitte, schrubben hin und her und fahren hinaus – dahinter ist er sauber
+152–184  Wasser spült die Schaumflocken ab, Pfütze
+184–200  die Pfütze geht zurück, ein Glanz läuft über den Schlitten
+200–222  er funkelt, Lampe grün
+222–250  er rollt hinaus; 250–254 leere Halle
 """
-import math
-
-from basis import B, GRUEN, HAUT, ROT, WEISS, Bild, dimmen
+from basis import B, WEISS, Bild
 
 NAME = "schlitten_waschanlage"
 TITEL = "Schlitten in der Waschanlage"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# ── Farben ─────────────────────────────────────────────────────────
-HIMMEL = (0, 0, 0)
-STERN = (255, 240, 200)
-STERNE = [(52, 0, 17, 85)]                    # x, y, Phase, Periode (teilt 255)
-KANTE = (190, 200, 235)                        # Schnee auf dem Dach und am Boden
-BODEN = (90, 100, 145)                         # Schnee darunter, gedämpft
-DACH = (120, 0, 20)
-WAND = (70, 80, 120)
-INNEN = (0, 8, 36)                             # Innenraum der Halle: dunkel, aber nicht schwarz
-DECKE = (45, 45, 65)
-DUESE = (150, 150, 170)
-SCHIENE = (110, 110, 130)
-ESTRICH = (40, 40, 55)                         # Hallenboden
-LAMPE_ROT = (255, 0, 0)
-LAMPE_GRUEN = (0, 230, 40)
+WAND = (0, 6, 44)                              # große Fläche, nur schwach sichtbar
+DECKE, DECKE_UNTEN = (60, 66, 95), (26, 29, 50)
+BODEN, BODEN_UNTEN = (72, 78, 112), (24, 27, 48)
+LAMPE_ROT, LAMPE_GRUEN = (255, 0, 0), (0, 230, 0)
 
-KORB_MATT = (150, 10, 10)                      # schmutzig: stumpfes Rot
-KORB_MATT_DUNKEL = (80, 0, 10)
-KORB = (235, 0, 15)                            # sauber: leuchtend rot
-KORB_DUNKEL = (120, 0, 15)
-KORB_GLANZ = (255, 110, 110)                   # heller Rand oben: glänzt
-KUFE_MATT = (150, 110, 30)
-KUFE = (255, 170, 0)
-FLECK = (95, 95, 105)                          # graue Schmutzflecken
-SCHAUM = (230, 235, 255)
-SCHAUM_TIEF = (150, 160, 205)
-WASSER = (0, 130, 230)
-WASSER_HELL = (120, 210, 255)
-LUFT = (85, 90, 120)
-HAUBE = (120, 120, 140)
-HAUBE_DUNKEL = (50, 50, 65)
-FUNKE = (255, 255, 255)
-FUNKE_ARM = (255, 220, 110)
+# Schlitten von der Seite, Blick nach rechts: R Kasten, G Goldrand, S Strebe, K Kufe
+SCHLITTEN = ["GG......................",
+             "RRG.....................",
+             ".RRG..............GG....",
+             ".RRRG............GRRG...",
+             ".RRRRGGGGGGGGGGGGRRRR...",
+             ".RRRRRRRRRRRRRRRRRRRR...",
+             ".RRRRRRRRRRRRRRRRRRR..K.",
+             "..RRRRRRRRRRRRRRRRR....K",
+             "....S.........S.......K.",
+             "KKKKKKKKKKKKKKKKKKKKKK.."]
+BREIT, HOCH = len(SCHLITTEN[0]), len(SCHLITTEN)
+assert all(len(z) == BREIT for z in SCHLITTEN)
+OBEN = [min((r for r in range(HOCH) if SCHLITTEN[r][c] != "."), default=HOCH) for c in range(BREIT)]
 
-BLAU_HELL, BLAU_DUNKEL = (0, 70, 255), (0, 20, 110)                 # Bürstenwalzen
-GRUEN_HELL, GRUEN_DUNKEL = (0, 190, 30), (0, 70, 10)
+SAUBER = {"R": (255, 0, 0), "G": (255, 200, 0), "S": (200, 130, 0), "K": (200, 215, 255)}
+SCHMUTZ = {"R": (84, 6, 8), "G": (74, 62, 30), "S": (50, 44, 30), "K": (62, 62, 74)}
+FLECK = (86, 84, 70)                           # grauer Dreck auf dem matten Rot
+MATSCH = (120, 125, 140)                       # Schneematsch an den Kufen
+GLANZLICHT = (255, 120, 120)                   # heller Streifen im sauberen Lack
+FLECKEN = [(2, 3), (3, 3), (2, 4), (7, 5), (8, 5), (9, 5), (8, 6), (9, 6), (4, 7), (5, 7),
+           (13, 6), (14, 6), (14, 5), (18, 5), (19, 5), (18, 3)]
+MATSCHSTELLEN = [(6, 9), (7, 9), (7, 8), (16, 9), (17, 9), (18, 9), (17, 8)]
 
-PUPILLE = (50, 25, 10)
-STIEFEL = (150, 0, 20)
-FAEUSTLING = (255, 200, 0)
+# Schaumberg: Dicke über dem Rand je Spalte (Paare gleicher Spalten), dazu Nasen, die herunterlaufen
+SCHAUM_DICKE = [1, 2, 1, 2, 2, 3, 3, 2, 2, 3, 3, 3, 2, 2, 3, 3, 2, 2, 2, 2, 1, 0, 0, 0]
+SCHAUM_NASEN = (3, 9, 10, 15)
+SCHAUMFLOCKEN = [(1, 1), (3, 4), (6, 5), (9, 4), (8, 7), (12, 6), (14, 4), (16, 5), (19, 3), (18, 6), (11, 9)]
+SCHAUMBLAU = (170, 215, 255)
+DUESEN = (2, 6, 10, 14, 18)                    # Spalten im Schlitten, über denen es sprüht
+WASSER = (70, 180, 255)
+PFUETZE = (0, 90, 230)
 
-# ── Ort ────────────────────────────────────────────────────────────
-HALLE_L, HALLE_R = 10, 43                      # Außenkanten der Wände (je zwei Spalten breit)
-SCHIENE_Y = 13                                 # Kufen stehen auf Zeile 12
-SX = 21                                        # linke Kante des Schlittens beim Waschen
-SX_RAUS = 43                                   # … draußen vor dem Wichtel
-SY = 6                                         # oberste Zeile des Schlittens
-DUESEN = [17, 21, 25, 29, 33, 37]              # Düsen an der Decke (Schaum und Wasser)
-PARK_BLAU, PARK_GRUEN = 13, 38                 # hier warten die Bürsten (linke Spalte, drei breit)
-BUERSTE_OBEN, BUERSTE_UNTEN = 4, 12
-WICHTEL_X = 57
+BLAU_W = ((0, 70, 255), (130, 200, 255), (0, 30, 140))          # Walze: Grund, Borste hell, Rand dunkel
+GRUEN_W = ((0, 200, 40), (170, 255, 120), (0, 90, 20))
+FUNKEN = [(1, 1, 0), (18, 3, 7), (9, 5, 14), (22, 7, 3)]         # Spalte, Zeile, Versatz
+STERN = (255, 240, 150)
 
-# ── Ablauf ─────────────────────────────────────────────────────────
-T_DA = 40
-T_SCHAUM, T_BUERSTE, T_WASSER, T_FOEHN, T_RAUS = 42, 72, 128, 158, 184
-T_DRAUSSEN, T_DAUMEN, T_DAUMEN_ENDE, T_WEG = 206, 208, 236, 236
-RUNDE = 255
-
-# ── Figuren ────────────────────────────────────────────────────────
-# Schlitten (Blick nach rechts, 13 breit, Zeilen 6 bis 12): r Kasten, d dunkel (Unterseite), k Kufe
-SCHLITTEN = ["r............",
-             "rr...........",
-             "rrr......rr..",
-             "rrrrrrrrrrr..",
-             "rrrrrrrrrrr.k",
-             "ddddddddddd.k",
-             "kkkkkkkkkkkk."]
-FLECKEN = [(1, 2), (4, 3), (5, 3), (8, 4), (9, 3), (2, 4), (6, 5), (10, 4)]   # (Spalte, Zeile) im Schlitten
-OBEN = [min(z for z in range(7) if SCHLITTEN[z][c] != ".") for c in range(13)]  # oberste Zeile je Spalte
-SCHAUMBERG = [1, 2, 2, 3, 3, 2, 3, 3, 2, 3, 2, 2, 1]                # Schaumhöhe je Spalte
-SCHAUM_SEITE = [(1, 4), (4, 4), (7, 5), (10, 4), (3, 5)]            # Schaumflocken an der Seitenwand
-FUNKEN = [(0, -1, 0), (9, 1, 6), (5, 3, 11), (12, 3, 3), (2, 4, 9)]  # (Spalte, Zeile, Phase)
-
-# Wichtel (Blick nach rechts, wird gespiegelt): w Bommel/Bart, r Mütze, h Gesicht, a Auge,
-# g Gewand, b Stiefel, y Fäustling
-W_STEHT = ["w......", ".rr....", ".rrr...", ".hah...", ".gww...", ".ggg...", ".ggg...", ".b.b..."]
-W_DAUMEN = ["w......", ".rr..y.", ".rrr.y.", ".hah.yy", ".gwwgyy", ".ggg...", ".ggg...", ".b.b..."]
-W_DAUMEN_TIEF = ["w......", ".rr....", ".rrr.y.", ".hah.y.", ".gwwgyy", ".ggg.yy", ".ggg...", ".b.b..."]
-W_WINKT = [["w......", ".rr..y.", ".rrr.g.", ".hah.g.", ".gwwg..", ".ggg...", ".ggg...", ".b.b..."],
-           ["w......", ".rr.y..", ".rrrg..", ".hahg..", ".gwg...", ".ggg...", ".ggg...", ".b.b..."]]
-W_FARBEN = {"w": WEISS, "r": ROT, "h": HAUT, "a": PUPILLE, "g": GRUEN, "b": STIEFEL, "y": FAEUSTLING}
-
-
-def sanft(t):
-    t = max(0.0, min(1.0, t))
-    return t * t * (3 - 2 * t)
+EIN, SCHAUM, BUERSTE, SPUELEN, GLANZ, FUNKELN, AUS, ENDE = 36, 44, 76, 148, 182, 198, 222, 250
+PARK, MITTE, WALZEN_ZEIT = 2, 29, 69          # Walzenmitte geparkt und am weitesten innen; Dauer des Bürstens
+HALT, SY = 20, 4                               # Halteplatz (linke Spalte) und oberste Zeile des Schlittens
 
 
 def schlitten_x(f):
-    if f < T_DA:                                                     # rollt herein und bremst
-        t = f / T_DA
-        return round(-13 + (SX + 13) * (1 - (1 - t) ** 2))
-    if f < T_RAUS:
-        return SX
-    if f < T_DRAUSSEN:
-        return round(SX + (SX_RAUS - SX) * sanft((f - T_RAUS) / (T_DRAUSSEN - T_RAUS)))
-    if f < T_WEG:
-        return SX_RAUS
-    t = (f - T_WEG) / (RUNDE - 1 - T_WEG)                            # rollt davon, schneller werdend
-    return round(SX_RAUS + (B + 1 - SX_RAUS) * t * t)
+    """Rollt bremsend herein, steht, rollt beschleunigend hinaus."""
+    if f < EIN:
+        t = f / EIN
+        return round(-BREIT + (HALT + BREIT) * (1 - (1 - t) ** 2))
+    if f < AUS:
+        return HALT
+    t = (f - AUS) / (ENDE - AUS)
+    return round(HALT + (B - HALT) * t * t)
 
 
-def buersten(f):
-    """Linke Spalte der blauen und der grünen Walze, und ob sie sich drehen."""
-    if T_BUERSTE <= f < T_WASSER:
-        u = (f - T_BUERSTE) / (T_WASSER - T_BUERSTE)
-        weg = 18 * (1 - math.cos(2 * math.pi * u)) / 2
-        return round(PARK_BLAU + weg), round(PARK_GRUEN - weg), True
-    return PARK_BLAU, PARK_GRUEN, False
+def walze_x(f):
+    """Mitte der blauen Walze (die grüne spiegelt): vom Parkplatz am Rand bis zur Mitte, ein Stück
+    zurück, wieder vor und zügig zurück an den Rand."""
+    t = f - BUERSTE
+    if t < 0 or t >= WALZEN_ZEIT:
+        return PARK
+    if t < 27:
+        return PARK + t
+    if t < 39:
+        return MITTE - (t - 27)
+    if t < 51:
+        return MITTE - 12 + (t - 39)
+    return round(MITTE - (t - 51) * 1.5)
 
 
-def walze(bild, x, f, hell, dunkel, dreht):
-    """Bürstenwalze, drei Spalten breit, waagerecht gestreift; beim Drehen wandern die Streifen."""
-    phase = f % 3 if dreht else 0
-    bild.rechteck(x + 1, 3, 1, 1, DUESE)                             # Aufhängung an der Deckenschiene
-    for y in range(BUERSTE_OBEN, BUERSTE_UNTEN + 1):
-        bild.rechteck(x, y, 3, 1, dunkel if (y + phase) % 3 == 0 else hell)
-
-
-def schaumhoehe(f, c):
-    """Wie hoch der Schaum über Spalte c des Schlittens steht."""
-    if f < T_SCHAUM + 6:
-        return 0
-    if f < T_WASSER:
-        return min(SCHAUMBERG[c], (f - T_SCHAUM - 6 - (c * 5) % 7) // 5 + 1)
-    return max(0, min(SCHAUMBERG[c], SCHAUMBERG[c] - (f - T_WASSER - 4 - (c % 4) * 2) // 4))
-
-
-def glaenzt(f, c):
-    """Von hinten nach vorn wird der Schlitten unter der Trockenhaube glänzend."""
-    return f >= T_FOEHN + 8 + c
-
-
-def zeichne_schlitten(bild, f, x0):
-    blau, gruen, dreht = buersten(f)
-    reich_blau = blau + 2 if dreht else -99
-    reich_gruen = gruen if dreht else 99
-    if dreht:                                                        # so weit sind die Walzen schon gekommen
-        u = min(0.5, (f - T_BUERSTE) / (T_WASSER - T_BUERSTE))
-        weg = 18 * (1 - math.cos(2 * math.pi * u)) / 2
-        reich_blau, reich_gruen = PARK_BLAU + 2 + weg, PARK_GRUEN - weg
-    sauber = f >= T_WASSER
-    for c in range(13):
-        neu = glaenzt(f, c)
-        farben = ({"r": KORB, "d": KORB_DUNKEL, "k": KUFE} if neu else
-                  {"r": KORB_MATT, "d": KORB_MATT_DUNKEL, "k": KUFE_MATT})
-        for z in range(7):
-            ch = SCHLITTEN[z][c]
-            if ch != ".":
-                farbe = farben[ch]
-                if neu and ch == "r" and z == OBEN[c] and z >= 2:
-                    farbe = KORB_GLANZ                               # heller Rand oben
-                bild.setze(x0 + c, SY + z, farbe)
-    for c, z in FLECKEN:                                             # graue Flecken, bis die Walze sie wegschrubbt
-        sx = SX + c
-        weg = sauber or (dreht and (sx <= reich_blau or sx >= reich_gruen))
-        if not weg and f < T_RAUS:
-            bild.setze(x0 + c, SY + z, FLECK)
-
-
-def zeichne_schaum(bild, f):
-    for c in range(13):
-        h = schaumhoehe(f, c)
-        for k in range(h):
-            bild.setze(SX + c, SY + OBEN[c] - 1 - k, SCHAUM if k == h - 1 else SCHAUM_TIEF)
-    for i, (c, z) in enumerate(SCHAUM_SEITE):                        # Flocken an der Seite
-        if T_SCHAUM + 12 + i * 3 <= f < T_WASSER + 6 + i * 3:
-            bild.setze(SX + c, SY + z, SCHAUM)
-
-
-def oberflaeche(f, x):
-    """Erste belegte Zeile unter der Decke in Spalte x (Schlitten mit Schaum oder Boden)."""
-    c = x - SX
-    if 0 <= c < 13:
-        return SY + OBEN[c] - schaumhoehe(f, c)
-    return SCHIENE_Y
-
-
-def kulisse(bild, f):
-    for x, y, phase, periode in STERNE:                              # der Stern funkelt langsam
-        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-    # Halle: Dach mit Schnee, Wände über den Toren, dunkler Innenraum, Deckenschiene mit Düsen
-    bild.rechteck(HALLE_L + 2, 0, HALLE_R - HALLE_L - 3, 1, KANTE)
-    bild.rechteck(HALLE_L, 1, HALLE_R - HALLE_L + 1, 1, DACH)
-    bild.rechteck(HALLE_L - 1, 2, HALLE_R - HALLE_L + 3, 1, DACH)
-    bild.rechteck(HALLE_L, 3, 2, 2, WAND)
-    bild.rechteck(HALLE_R - 1, 3, 2, 2, WAND)
-    bild.rechteck(HALLE_L + 2, 3, HALLE_R - HALLE_L - 3, 1, DECKE)
-    bild.rechteck(HALLE_L + 2, 4, HALLE_R - HALLE_L - 3, SCHIENE_Y - 4, INNEN)
-    for x in DUESEN:
-        bild.setze(x, 3, DUESE)
-    # Lampe am Ausgang: rot, solange gewaschen wird
-    bild.rechteck(HALLE_R + 1, 3, 2, 2, LAMPE_ROT if T_DA <= f < T_FOEHN + 24 else LAMPE_GRUEN)
-    # Schiene, Hallenboden, Schnee draußen
-    bild.rechteck(0, SCHIENE_Y, B, 1, SCHIENE)
-    bild.rechteck(0, 14, B, 1, KANTE)
-    bild.rechteck(0, 15, B, 1, BODEN)
-    bild.rechteck(HALLE_L, 14, HALLE_R - HALLE_L + 1, 2, ESTRICH)
-
-
-def strahlen(bild, f, schaum):
-    """Schaum rieselt (einzelne Flocken) oder Wasser strömt (gestrichelte Strahlen) aus den Düsen."""
-    for x in DUESEN:
-        unten = oberflaeche(f, x)
-        for y in range(4, unten):
-            if schaum:
-                if (y - f // 2 + x) % 4 == 0:
-                    bild.setze(x, y, SCHAUM)
-            elif (y - f) % 3:
-                bild.setze(x, y, WASSER)
-        if not schaum:                                               # es spritzt
-            seite = 1 if f % 2 else -1
-            bild.setze(x + seite, unten - 1, WASSER_HELL)
-
-
-def foehn(bild, f):
-    """Trockenhaube: senkt sich, bläst, hebt sich wieder; seitlich fliegen Tropfen weg."""
-    t = f - T_FOEHN
-    tief = min(2, t // 3, (T_RAUS - 2 - f) // 3)
-    if tief < 0:
-        return
-    for y in range(3, 4 + tief):
-        bild.rechteck(SX - 1, y, 15, 1, HAUBE)
-    bild.rechteck(SX - 1, 3 + tief, 15, 1, HAUBE_DUNKEL)             # Unterseite mit den Luftschlitzen
-    if tief == 2:
-        for x in range(SX + 1, SX + 13, 3):                          # Luftstöße
-            for y in range(6, oberflaeche(f, x)):
-                if (y - f) % 3 == 0:
-                    bild.setze(x, y, LUFT)
-        if t < 20:                                                   # Tropfen fliegen nach beiden Seiten weg
-            for k in range(3):
-                w = (t + k * 4) % 12
-                bild.setze(SX - 1 - w, 9 + k, WASSER_HELL)
-                bild.setze(SX + 13 + w, 8 + k, WASSER_HELL)
-
-
-def pfuetze(bild, f):
-    if T_WASSER + 4 <= f < T_FOEHN + 14:
-        breite = min(8, (f - T_WASSER) // 3)
-        bild.rechteck(SX + 6 - breite, 14, 2 * breite + 1, 1, WASSER)
-
-
-def funkeln(bild, f, x0):
-    """Glanzlicht wandert über den Kasten, Funken blitzen auf."""
-    if f < T_RAUS:
-        return
-    p = (f - T_RAUS) % 18
-    if p < 13:
-        for z in (3, 4):
-            c = p - (z - 3)
-            if 0 <= c < 11:
-                bild.setze(x0 + c, SY + z, FUNKE)
-    for c, z, phase in FUNKEN:
-        k = (f + phase) % 14
-        x, y = x0 + c, SY + z
-        if k < 5:
-            bild.setze(x, y, FUNKE)
-            if 1 <= k <= 3:
-                for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                    bild.setze(x + dx, y + dy, FUNKE_ARM)
-
-
-def wichtel(bild, f):
-    if T_DAUMEN <= f < T_DAUMEN_ENDE:
-        figur = W_DAUMEN if (f - T_DAUMEN) // 5 % 2 == 0 else W_DAUMEN_TIEF
-    elif T_WEG + 4 <= f < RUNDE - 2:
-        figur = W_WINKT[(f // 4) % 2]
-    else:
-        figur = W_STEHT
-    bild.figur(WICHTEL_X, 5, figur, W_FARBEN, spiegeln=True)
+def walze(bild, cx, f, farben, richtung, dreht):
+    """Stehende Walze, fünf Spalten breit: schräge helle Borstenstreifen wandern, der Rand franst
+    aus; geparkt steht das Muster still."""
+    grund, hell, rand = farben
+    ph = f // 2 if dreht else 0
+    for y in range(2, 14):
+        for d in range(-2, 3):
+            if abs(d) == 2 and (y + ph) % 2:
+                continue
+            if (richtung * d + y + ph) % 4 == 0:
+                farbe = hell
+            else:
+                farbe = rand if abs(d) == 2 else grund
+            bild.setze(cx + d, y, farbe)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        bild = Bild(HIMMEL)
-        kulisse(bild, f)
-        blau, gruen, dreht = buersten(f)
-        x0 = schlitten_x(f)
-        if not dreht:                                                # ruhende Walzen stehen hinten
-            walze(bild, blau, f, BLAU_HELL, BLAU_DUNKEL, False)
-            walze(bild, gruen, f, GRUEN_HELL, GRUEN_DUNKEL, False)
-        pfuetze(bild, f)
-        wichtel(bild, f)
-        zeichne_schlitten(bild, f, x0)
-        if T_SCHAUM <= f < T_FOEHN:
-            zeichne_schaum(bild, f)
-        if dreht:                                                    # beim Schrubben vor dem Schlitten
-            walze(bild, blau, f, BLAU_HELL, BLAU_DUNKEL, True)
-            walze(bild, gruen, f, GRUEN_HELL, GRUEN_DUNKEL, True)
-        if T_SCHAUM <= f < T_SCHAUM + 34:
-            strahlen(bild, f, schaum=True)
-        if T_WASSER <= f < T_FOEHN - 2:
-            strahlen(bild, f, schaum=False)
-        if T_FOEHN <= f < T_RAUS:
-            foehn(bild, f)
-        funkeln(bild, f, x0)
+    for f in range(255):
+        bild = Bild(WAND)
+        bild.rechteck(0, 0, B, 1, DECKE)
+        bild.rechteck(0, 1, B, 1, DECKE_UNTEN)
+        bild.rechteck(0, 14, B, 1, BODEN)
+        bild.rechteck(0, 15, B, 1, BODEN_UNTEN)
+        bild.rechteck(54, 2, 2, 2, LAMPE_ROT if EIN <= f < FUNKELN else LAMPE_GRUEN)
+
+        sx = schlitten_x(f)
+        xb = walze_x(f)
+        # bis wohin die Walzen schon geschrubbt haben (blau von links, grün von rechts)
+        dreht = BUERSTE - 6 <= f < BUERSTE + WALZEN_ZEIT + 4
+        if f < BUERSTE:
+            links, rechts = -99, 99
+        else:
+            weit = PARK + min(f - BUERSTE, 27)
+            links, rechts = weit + 2, 61 - weit
+        schmutzig = f < BUERSTE + 27
+
+        def sauber(x):
+            return not schmutzig or x <= links or x >= rechts
+
+        # Schlitten
+        for r, zeile in enumerate(SCHLITTEN):
+            for c, z in enumerate(zeile):
+                if z != ".":
+                    x = sx + c
+                    bild.setze(x, SY + r, (SAUBER if sauber(x) else SCHMUTZ)[z])
+        for c in range(2, 9):
+            if sauber(sx + c):
+                bild.setze(sx + c, SY + 5, GLANZLICHT)
+        for c, r in FLECKEN:
+            if not sauber(sx + c):
+                bild.setze(sx + c, SY + r, FLECK)
+        for c, r in MATSCHSTELLEN:
+            if not sauber(sx + c):
+                bild.setze(sx + c, SY + r, MATSCH)
+
+        # Schaum: Tropfen aus der Decke, der Berg wächst; hinter den Walzen bleiben nur Flocken
+        if SCHAUM <= f < SPUELEN:
+            g = min(1.0, (f - SCHAUM) / (BUERSTE - SCHAUM - 6))
+            for c in range(BREIT):
+                x = sx + c
+                if SCHAUM_DICKE[c] and not sauber(x):
+                    n = round((SCHAUM_DICKE[c] + 1) * g)
+                    for k in range(n):
+                        bild.setze(x, SY + OBEN[c] - k, WEISS)
+                    if n > 2:
+                        bild.setze(x, SY + OBEN[c] - n + 2, SCHAUMBLAU if c % 4 == 1 else WEISS)
+                    if g >= 1 and c in SCHAUM_NASEN:
+                        bild.setze(x, SY + OBEN[c] + 1, WEISS)
+            if f < BUERSTE - 4:
+                for i, c in enumerate(DUESEN):
+                    y = 2 + (f + i * 2) % 5
+                    if y < SY + OBEN[c] - round((SCHAUM_DICKE[c] + 1) * g):
+                        bild.setze(sx + c, y, WEISS)
+        if BUERSTE <= f < GLANZ:
+            vorn = (f - SPUELEN) / (GLANZ - SPUELEN - 6) * (HOCH + 1) if f >= SPUELEN else -1
+            for c, r in SCHAUMFLOCKEN:
+                if sauber(sx + c) and r >= vorn:
+                    bild.setze(sx + c, SY + r, WEISS)
+
+        # Spülen: Wasserstrahlen aus der Decke, Spritzer, Pfütze unter dem Schlitten
+        if SPUELEN <= f < GLANZ - 4:
+            for i, c in enumerate(DUESEN):
+                for y in range(2, SY + OBEN[c]):
+                    if (y - f + i) % 3 != 2:
+                        bild.setze(sx + c, y, WASSER)
+                bild.setze(sx + c + (1 if (f + i) % 2 else -1), SY + OBEN[c] - 1, WEISS)
+        if SPUELEN + 4 <= f < FUNKELN:
+            halb = min(13, (f - SPUELEN - 4) // 2, (FUNKELN - f))
+            bild.rechteck(sx + 11 - halb, 14, 2 * halb + 1, 1, PFUETZE)
+
+        # Glanz: ein schräger heller Streifen läuft einmal über den Lack
+        if GLANZ <= f < FUNKELN:
+            p = (f - GLANZ) * 2.3 - 2
+            for r, zeile in enumerate(SCHLITTEN):
+                for c, z in enumerate(zeile):
+                    if z != "." and 0 <= c + r - p < 2:
+                        bild.setze(sx + c, SY + r, WEISS)
+
+        # Walzen vor dem Schlitten
+        walze(bild, xb, f, BLAU_W, 1, dreht)
+        walze(bild, 63 - xb, f, GRUEN_W, -1, dreht)
+        if xb + 2 >= sx and dreht:                                   # Schaum fliegt von den Borsten
+            for k, (dx, y) in enumerate(((3, 3 + f * 5 % 9), (-3, 4 + f * 3 % 8))):
+                if (f + k) % 3:
+                    bild.setze(xb + dx, y, WEISS)
+                    bild.setze(63 - xb - dx, y + 1 - 2 * k, WEISS)
+
+        # Funkeln: kleine Sterne blitzen nacheinander auf, auch beim Hinausrollen
+        if FUNKELN <= f < ENDE:
+            for c, r, versatz in FUNKEN:
+                t = (f - FUNKELN - versatz) % 21
+                if f - FUNKELN >= versatz and t < 7:
+                    x, y = sx + c, SY + r
+                    if 1 <= t <= 5:
+                        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                            bild.setze(x + dx, y + dy, WEISS if 2 <= t <= 4 else STERN)
+                            if 2 <= t <= 4:
+                                bild.setze(x + 2 * dx, y + 2 * dy, STERN)
+                    bild.setze(x, y, WEISS)
         liste.append(bild)
     return liste

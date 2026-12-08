@@ -441,7 +441,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | snowball catapult | 75.6 |
 | [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | a snow woman for the snowman | 74.1 |
 | [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | snowflake under a magnifying glass | 74.4 |
-| [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | hiding the presents | 69.1 |
+| [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | hiding the presents | 74.8 |
 | [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | reflection in a bauble | 74.3 |
 | [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | cat in the box | 75.9 |
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Christmas | the bell rings for presents | 67.0 |
