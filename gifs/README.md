@@ -364,9 +364,9 @@ Es schneit leise. Eine Frau in Schwarzwälder Tracht mit dem Bollenhut stapft an
 Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert. Daneben wird Kakao eingeschenkt und bekommt Sahne, bunte Streusel und hüpfende Marshmallows.  
 *A red apple puffs up in the oven, its skin bursts and the filling bubbles. Next to it a mug of cocoa is poured and gets whipped cream, sprinkles and bouncing marshmallows.*
 
-**[`dachlawine`](dachlawine_64x16.gif)** · 63.1 KB · [Vorschau / preview](../vorschau/dachlawine_64x16_vorschau.gif)  
-Nachts bleibt ein Passant vor einem verschneiten Dorfhaus stehen und niest. Das Dach zittert, die ganze Schneelast rutscht auf ihn herunter, und er steht als Schneemann da.  
-*At night a passer-by stops in front of a snowy village house and sneezes. The roof trembles, the whole load of snow slides down on him and he is left standing as a snowman.*
+**[`dachlawine`](dachlawine_64x16.gif)** · 69.3 KB · [Vorschau / preview](../vorschau/dachlawine_64x16_vorschau.gif)  
+Ein Passant mit roter Mütze, gelbem Schal und blauer Jacke stapft nachts an Tanne und Laterne vorbei auf ein Holzhaus mit zwei hellen Fenstern zu, auf dessen schrägem Dach ein dickes Schneebrett liegt. Unter der Traufe schaut er hinauf, reißt die Arme hoch, das ganze Brett rutscht ab und begräbt ihn unter einem Haufen, aus dem nur die Mützenspitze schaut. Dann gehen im Haufen zwei Augen auf, der Schnee sackt ab, und ein Schneemann mit Mütze, Schal und Möhrennase hüpft am Haus entlang davon, während oben neuer Schnee an die Traufe nachkriecht.  
+*A passer-by in a red hat, yellow scarf and blue jacket trudges at night past a fir tree and a street lamp towards a wooden house with two lit windows, whose sloping roof carries a thick slab of snow. Under the eaves he looks up and throws his arms in the air as the whole slab slides off and buries him in a heap with only the tip of his hat showing. Then two eyes open in the heap, the snow slumps away, and a snowman with hat, scarf and carrot nose hops off along the house while fresh snow creeps down to the eaves above.*
 
 **[`dachs`](dachs_64x16.gif)** · 68.3 KB · [Vorschau / preview](../vorschau/dachs_64x16_vorschau.gif)  
 Aus dem dunklen Bau unter einer verschneiten Baumwurzel schaut ein Dachs verschlafen heraus. Schnee fällt ihm auf die Nase, er niest und zieht sich wieder zurück.  
@@ -926,9 +926,9 @@ Raclette-Abend: Auf der Grillplatte brutzeln Würstchen und Gemüse, darunter wi
 Vier Raketen stecken in Sektflaschen im Schnee, eine Hand zündet sie nacheinander an. Jede zischt hoch und platzt als Stern, Kugel, Goldregen oder Doppelring.  
 *Four rockets stand in champagne bottles in the snow, and a hand lights them one after another. Each one whooshes up and bursts as a star, a sphere, golden rain or a double ring.*
 
-**[`rakete_kippt`](rakete_kippt_64x16.gif)** · 68.4 KB · [Vorschau / preview](../vorschau/rakete_kippt_64x16_vorschau.gif)  
-Papa zündet eine Rakete in der Sektflasche an, alle halten sich die Ohren zu. Die Flasche kippt, die Rakete zischt waagerecht davon, und alle springen zur Seite.  
-*Dad lights a rocket in a champagne bottle and everyone covers their ears. The bottle tips over, the rocket whizzes off sideways and everyone jumps aside.*
+**[`rakete_kippt`](rakete_kippt_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/rakete_kippt_64x16_vorschau.gif)  
+Im Schnee steht groß eine grüne Sektflasche mit roter Rakete und glimmender Lunte, rechts warten zwei Leute mit Bommelmützen. Die Flasche wackelt und kippt um, die Rakete zündet im Liegen, zischt mit Flammenschweif waagerecht nach rechts, und die beiden springen mit hochgerissenen Armen auseinander, während sie unter ihnen durchsaust und am rechten Rand bunt zerplatzt. Danach stellt der Linke die Flasche wieder auf, steckt eine neue Rakete hinein, zündet sie an und geht zurück auf seinen Platz.  
+*A big green sparkling-wine bottle with a red rocket and a glowing fuse stands in the snow, two people in bobble hats wait on the right. The bottle wobbles and tips over, the rocket ignites lying down and shoots off horizontally to the right with a trail of flames, and the two leap apart with their arms thrown up while it races beneath them and bursts in colour at the right edge. Then the one on the left stands the bottle up again, puts in a new rocket, lights it and walks back to his place.*
 
 **[`raketenbatterie`](raketenbatterie_64x16.gif)** · 58.2 KB · [Vorschau / preview](../vorschau/raketenbatterie_64x16_vorschau.gif)  
 Eine Feuerwerksbatterie im Schnee schießt Salve um Salve: bunte Bögen, Kometen und zum Schluss großer Goldregen. Rauch zieht ab, und die Zuschauer klatschen und jubeln.  

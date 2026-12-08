@@ -109,7 +109,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 77 | auerhahn | WINTER_NEU | Tiere im Winterwald | Auerhahn balzt auf verschneitem Ast, fächert den Schwanz, eine Henne schaut zu | Fable xhigh | gebaut |
 | 78 | schwarzwaldhof | HEIMAT | Schwarzwald | Hof mit großem Walmdach, Rauch, der Hofhund schaufelt mit der Nase, Lichter gehen an | Fable xhigh | gebaut |
 | 79 | feldbergturm | HEIMAT | Schwarzwald | Wanderer kämpfen sich im Schneetreiben zum Gipfelturm, die Sicht klart auf, Sonne | Fable xhigh | gebaut |
-| 80 | dachlawine | WINTER_NEU | Im verschneiten Dorf | Schnee rutscht vom Dach auf einen Passanten, der als Schneemann wieder auftaucht | Opus 5.5 hoch | eingespielt |
+| 80 | dachlawine | WINTER_NEU | Im verschneiten Dorf | Schnee rutscht vom Dach auf einen Passanten, der als Schneemann wieder auftaucht | Fable xhigh | gebaut |
 | 81 | glatteis | WINTER_NEU | Im verschneiten Dorf | Passant schlittert komisch über Glatteis, der Streumann kommt zu spät | Fable xhigh | gebaut |
 | 82 | lichterkette_entwirren | FEST_NEU | Weihnachtsstube | Papa entwirrt die Lichterkette, verheddert sich selbst, am Ende leuchtet alles | Opus 5.5 hoch | eingespielt |
 | 83 | lichterduell | FEST_NEU | Im verschneiten Dorf | Zwei Nachbarn überbieten sich mit Lichtern, am Ende fliegt die Sicherung raus | Opus 5.5 hoch | eingespielt |
@@ -192,5 +192,5 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 160 | kinoabend | SILVESTER_NEU | Zwischen den Jahren | Familie auf dem Sofa, Popcorn fliegt, das Licht des Fernsehers flackert auf den Gesichtern | Opus 5.5 hoch | eingespielt |
 | 161 | reste_essen | SILVESTER_NEU | Zwischen den Jahren | Kühlschrank geht auf, Berge von Resten, Papa balanciert einen Turm aus Dosen | Opus 5.5 hoch | eingespielt |
 | 162 | silvesterlauf | SILVESTER_NEU | Silvesternacht | Läufer mit Mützen und Stirnlampen beim Silvesterlauf durch den Schnee, Zieljubel | Fable xhigh | gebaut |
-| 163 | rakete_kippt | SILVESTER_NEU | Silvesternacht | Rakete in der Flasche kippt um, zischt waagerecht davon, alle springen zur Seite | Opus 5.5 hoch | eingespielt |
+| 163 | rakete_kippt | SILVESTER_NEU | Silvesternacht | Rakete in der Flasche kippt um, zischt waagerecht davon, alle springen zur Seite | Fable xhigh | gebaut |
 | 164 | mitternachtsglocke | SILVESTER_NEU | Silvesternacht | Kirchturmuhr springt auf zwölf, die Glocke schwingt, Leute umarmen sich, Raketen | Fable xhigh | gebaut |

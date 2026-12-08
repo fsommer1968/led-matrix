@@ -370,7 +370,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | Auerhahnbalz im Morgenrot | 75.4 |
 | [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Hofhund am Schwarzwaldhof | 75.0 |
 | [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | Aufstieg zum Feldbergturm | 73.9 |
-| [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | Dachlawine trifft Passanten | 63.1 |
+| [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | Dachlawine trifft Passanten | 69.3 |
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | Glatteis im Dorf | 69.9 |
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | Papa entwirrt die Lichterkette | 61.6 |
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | Lichterduell der Nachbarn | 75.1 |
@@ -453,7 +453,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | Silvester | Kinoabend auf dem Sofa | 72.1 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | Silvester | Reste essen | 74.2 |
 | [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | Silvester | Silvesterlauf mit Stirnlampen | 74.5 |
-| [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | Silvester | Rakete geht daneben | 68.4 |
+| [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | Silvester | Rakete geht daneben | 71.1 |
 | [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | Silvester | Mitternachtsglocke | 74.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 

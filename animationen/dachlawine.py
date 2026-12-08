@@ -1,313 +1,244 @@
-"""Dachlawine im verschneiten Dorf: Nachts liegt dick Schnee auf dem langen Dach eines Dorfhauses
-(Traufseite zur Straße, warme Fenster, Laterne, Mond). Ein Passant mit roter Pudelmütze, gelbem
-Schal und blauem Mantel stapft von links heran, bleibt vor dem Haus stehen – und niest. Das Dach
-zittert, ein paar Krümel rieseln, er schaut hinauf, da rutscht ein ganzes Stück Dachschnee ab und
-begräbt ihn: Wumms, ein Schneehaufen, Schnee stiebt zur Seite. Stille. Dann gehen im Haufen zwei
-Augen auf, schauen links und rechts, der Haufen richtet sich auf und steht als „Schneemann“ mit
-roter Frostnase da (oben lugt der Mützenbommel heraus). Er blinzelt, schüttelt sich und wirft
-den Schnee in Brocken ab, bis der Passant wieder zum Vorschein kommt. Er schaut verdutzt zum Dach –
-plopp, ein letzter Klumpen landet auf der Mütze – und stapft mit weißer Mütze nach rechts davon.
-Es schneit leise weiter, das kahle Dachstück wird wieder weiß, die Brocken auf dem Gehweg setzen
-sich; Anfang und Ende zeigen dasselbe Bild – 255 Bilder.
+"""Dachlawine im verschneiten Dorf: Links steht ein Holzhaus mit zwei warmen Fenstern, von der Seite
+gesehen – das Dach fällt nach rechts zur Traufe ab, darauf liegt ein dickes Schneebrett, dessen Nase
+über die Kante hängt. Ein Passant (rote Mütze, gelber Schal, blaue Jacke) stapft von rechts an der
+Laterne und der Tanne vorbei heran. Krümel rieseln von der Traufe, einer landet auf seiner Mütze, er bleibt stehen
+und schaut hinauf – da rutscht das ganze Brett das Dach hinunter und begräbt ihn (Arme hoch!). Stille,
+nur die Mützenspitze schaut aus dem Haufen; ein Nachzügler plumpst obendrauf. Im Haufen gehen zwei
+Augen auf, es wackelt, der Schnee sackt ab: Da steht ein Schneemann mit Mütze, Schal und Möhrennase,
+schaut sich um und hüpft am Haus entlang davon. Oben kriecht neuer Schnee an die Traufe nach, der
+Resthaufen sinkt zusammen – die Runde geht ohne Sprung in sich über – 255 Bilder.
 
-0–60     der Passant kommt von links (x −4 → 24)
-60–76    er holt Luft und niest (Kopf zurück, Kopf vor, Niesewölkchen)
-76–88    das Dachstück zittert, Krümel rieseln, er schaut hinauf
-88–106   der Schnee rutscht über die Traufe und fällt; 106 Wumms (Schnee stiebt)
-106–146  Haufen; 124 gehen die Augen auf, blinzeln, schauen umher
-146–158  der Haufen richtet sich zum Schneemann auf; 158–172 steht er da und blinzelt
-172–196  er schüttelt sich frei (drei Stufen, die Brocken fliegen)
-196–212  schaut zum Dach; 204 plopp, Klumpen auf der Mütze
-212–252  stapft nach rechts davon; 222/240 wächst der Dachschnee nach, 224–245 setzen sich die Brocken
-
-Sparsam gezeichnet (28.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein langes Haus aus waagerechten Bändern (Dachschnee,
-Ziegel, Traufe, Wand) mit Fenstern im festen Takt, keine Fachwerkbalken, drei Sterne, sechs
-Flocken mit Tempo und Schwanken, die genau in der Runde aufgehen. Schnee in nur zwei Weißtönen,
-die Figuren blockig mit möglichst gleichen Nachbarspalten.
+Sparsam gezeichnet: Wand und Dach in wenigen Flächen mit gleichen Nachbarspalten, das Dach in drei
+Stufen, drei Sterne, kein Schneefall. Die Bytes gehen in die Lawine und in die Figur.
 """
-import math
-
-from basis import B, BLAU, GELB, HAUT, NACHTBLAU, ROT, WEISS, Bild, dimmen
+from basis import B, GELB, HAUT, NACHTBLAU, ORANGE, ROT, SCHWARZ, WEISS, Bild, dimmen
 
 NAME = "dachlawine"
 TITEL = "Dachlawine trifft Passanten"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
+
+KANTE = (215, 225, 250)                        # Oberkante von Schnee (hell)
+SCHNEE = (130, 142, 190)                       # Schnee darunter (bläulich, damit der Schneemann weißer ist)
+BODEN = (105, 118, 165)
+WAND = (49, 19, 0)                             # Holzwand, auf den LEDs dunkles Braun
+ZIEGEL = (150, 0, 20)
+FENSTER = (255, 190, 50)
+MAST = (60, 60, 80)
+LICHT = (255, 200, 70)
+STERN = (255, 240, 200)
+JACKE = (0, 90, 255)
+HOSE = (70, 70, 110)
+AUGE = (50, 25, 10)
+STERNE = [(40, 1, 0, 51), (46, 3, 30, 85), (55, 0, 20, 51)]          # x, y, Phase, Periode (Teiler von 255)
+TANNE = (0, 95, 35)
+TANNE_X = 60
 
 RUNDE = 255
+BODEN_Y = 15
+TRAUFE, WAND_BIS = 31, 29                      # letzte Ziegelspalte, letzte Wandspalte
+FENSTER_X = (5, 17)
+LATERNE_X = 52
+MITTE = 34                                     # hier steht der Passant unter der Traufe
 
-# ── Farben ─────────────────────────────────────────────────────────
-KANTE = (215, 225, 250)                        # Oberkante von Dach- und Bodenschnee
-DACHSCHNEE = (160, 172, 220)                   # Schnee auf dem Dach, darunter
-BODEN = (78, 90, 140)                          # Schneedecke unten, gedämpft
-ZIEGEL = (100, 26, 20)                         # nur zu sehen, wo der Schnee abgerutscht ist
-TRAUFE = (46, 12, 10)
-WAND = (84, 76, 104)                           # Putz, gedämpft (große Fläche)
-FENSTER = (255, 185, 60)
-TUER = (33, 11, 0)                             # Holztür, sehr dunkel (BRAUN), auf hellerem Putz
-LATERNE = (70, 70, 88)
-LICHT = (255, 215, 120)
-SCHEIN = (215, 210, 190)                       # Laternenlicht auf dem Schnee
-MOND = (240, 230, 175)
-STERN = (255, 240, 200)
-STERNE = [(4, 0, 0, 51), (46, 1, 20, 85), (57, 6, 40, 51)]            # x, y, Phase, Periode (teilt 255)
-FLOCKE = (150, 160, 205)
-# Flocken: x, Phase, k (Tempo 20·k/255 Zeilen je Bild → nach 255 Bildern genau k Umläufe), Schwanken
-FLOCKEN = [(3, 2, 4, 0.0), (15, 11, 5, 2.0), (35, 6, 4, 4.0), (44, 15, 6, 1.0), (55, 9, 5, 3.0),
-           (61, 17, 4, 5.0)]
-HAUFEN = (228, 234, 252)                       # der abgerutschte Schnee, der „Schneemann“
-BROCKEN = (190, 200, 235)                      # liegengebliebene Brocken auf dem Gehweg
-KOHLE = (0, 0, 0)
+# Zeitplan (Bildnummern)
+ANKUNFT = 50                                   # Passant steht unter der Traufe
+SCHAUT_AUF = 52
+VORSCHUB = 54                                  # die Nase des Bretts schiebt sich vor
+RUTSCH, RUTSCH_ENDE = 58, 82                   # das Brett rutscht ab
+BEDECKT = 81                                   # Haufen fertig
+PLUMPS = 90                                    # Nachzügler fällt auf die Mütze
+AUGEN_AUF = 98
+WACKELN = 106
+SACKEN = 114                                   # Haufen sackt ab (7 Zeilen zu je 2 Bildern)
+FREI = 128                                     # Schneemann steht frei
+LOS = 152                                      # hüpft davon
+NACH_VON, NACH_BIS = 150, 244                  # neuer Schnee kriecht an die Traufe
+SCHWUND = 176                                  # Resthaufen sinkt zusammen
+KRUEMEL = [(14, 33), (30, 32)]                 # Start, Spalte (der dritte landet auf der Mütze)
 
-# ── Haus ───────────────────────────────────────────────────────────
-HAUS_X0, HAUS_X1 = 5, 46                       # Wand (einschließlich)
-DACH_X0, DACH_X1 = 3, 48                       # Dach etwas breiter
-LAWINE_X0, LAWINE_X1 = 19, 31                  # dieses Dachstück rutscht ab (13 Spalten)
-FENSTER_X = [9, 15, 37, 42]                    # je 2×2 (Zeilen 8–9)
-TUER_X = 32                                    # Tür 3 breit, Zeilen 9–13, gleich rechts neben dem Dachstück
-LATERNE_X = 53
-
-# ── Passant (Blick nach rechts) ────────────────────────────────────
-# o Bommel, m Mütze, h Haut, a Auge, s Schal, j Mantel, b Hose; Zeilen 6–13
-KOPF = ["o..", "mmm", "hha"]
-KOERPER = [["sss", "jjj", "jjj", "b.b", "b.b"],                       # Schritt
-           ["sss", "jjj", "jjj", ".b.", ".b."]]                       # Beine zusammen
-FARBEN = {"o": WEISS, "m": ROT, "h": HAUT, "a": (40, 20, 10), "s": GELB, "j": BLAU,
-          "b": (28, 28, 52), "w": HAUFEN, "k": KOHLE, "r": ROT, "n": (255, 40, 40)}
-STEH_X = 24                                    # hier niest er (Spalten 24–26)
-
-# Haufen (Zeilen 8–13, Spalten 19–31)
-HAUFEN_FORM = ["....wwwww....",
-               "..wwwwwwwww..",
-               ".wwwwwwwwwww.",
-               "wwwwwwwwwwwww",
-               "wwwwwwwwwwwww",
-               "wwwwwwwwwwwww"]
-# Aufrichten: zwei Zwischenstufen, dann der Schneemann (Zeilen 4–13, Spalten 21–29)
-AUFRICHTEN = [[".............", "....wwwww....", "...wwwwwww...", "..wwwwwwwww..", ".wwwwwwwwwww.",
-               ".wwwwwwwwwww.", ".wwwwwwwwwww.", "wwwwwwwwwwwww"],
-              ["....wwwww....", "...wwwwwww...", "...wwwwwww...", "...wwwwwww...", "..wwwwwwwww..",
-               "..wwwwwwwww..", "..wwwwwwwww..", "..wwwwwwwww..", ".wwwwwwwwwww."]]
-SCHNEEMANN = ["....r....",                     # Bommel lugt heraus
-              "...www...",
-              "..wwwww..",
-              "..wkwkw..",                     # Augen
-              "..wwnww..",                     # rote Frostnase
-              "...www...",
-              ".wwwwwww.",
-              "wwwwwwwww",
-              "wwwwwwwww",
-              ".wwwwwww."]
-BLINZELN = "..wwwww.."
-
-# ── Ablauf ─────────────────────────────────────────────────────────
-HALT = 60
-HOLT_LUFT, NIEST, NIESEN_AUS = 62, 70, 76
-ZITTERN, SCHAUT_HOCH = 76, 82
-RUTSCHT, FAELLT, WUMMS = 88, 100, 106
-AUGEN_AUF, AUFSTEHEN, STEHT_DA = 124, 146, 158
-SCHUETTELN, FREI = 172, 196
-PLOPP_AB, PLOPP = 199, 205
-LOS, WEG = 212, 252
-DACH_1, DACH_2 = 222, 240                      # Dachschnee wächst in zwei Schichten nach
+# Passant (Blick nach links), 9 hoch; m Mütze, h Haut, a Auge, s Schal, j Jacke, b Bein, g Handschuh
+GEHT = [[".mmm..", "mmmmm.", ".hah..", "hhhh..", ".sssss", "jjjjj.", "jjjjj.", ".b.b..", ".b.b.."],
+        [".mmm..", "mmmmm.", ".hah..", "hhhh..", ".ssss.", "jjjjjs", "jjjjj.", ".b.b..", "b...b."]]
+HINAUF = ["..mmm.", ".mmmmm", ".ahh..", "hhhh..", ".ssss.", "jjjjj.", "jjjjj.", ".b.b..", ".b.b.."]
+SCHRECK = ["..mmm..", "gmmmmmg", "j.aha.j", "j.hhh.j", ".jsssj.", "..jjj..", "..jjj..", "..b.b..", "..b.b.."]
+PASSANT_FARBEN = {"m": ROT, "h": HAUT, "a": AUGE, "s": GELB, "j": JACKE, "b": HOSE, "g": GELB}
+MANN_FARBEN = {"m": ROT, "w": WEISS, "a": SCHWARZ, "k": SCHWARZ, "o": ORANGE, "s": GELB, "j": JACKE,
+               "b": HOSE}
+KOPF = {None: (".wwwww.", ".wwoww."), -1: (".awaww.", ".wowww."), 0: (".wawaw.", ".wwoww."),
+        1: (".wwawa.", ".wwwow.")}
+# Haufen: halbe Breite je Zeile, von Zeile 7 (oben) bis 14
+HAUFEN = [3, 5, 6, 7, 7, 8, 8, 9]
+HAUFEN_OBEN = 7
 
 
-def passant_x(f):
-    if f < HALT:
-        return -4 + (f / HALT) * (STEH_X + 4)
-    if f < LOS:
-        return STEH_X
-    return STEH_X + (f - LOS) * 1.0
+def dach_y(x):
+    """Ziegelzeile des Dachs in Spalte x (drei Stufen); jenseits der Traufe fällt die Bahn steil ab."""
+    if x > TRAUFE:
+        return 4 + (x - TRAUFE)
+    return 4 if x >= 22 else 3 if x >= 11 else 2
 
 
-def passant(bild, x, f, kopf_dx=0, schritt=None, weisse_muetze=False, flecken=()):
-    """Passant an Spalte x (Zeilen 6–13); kopf_dx schiebt den Kopf vor oder zurück."""
-    if schritt is None:
-        schritt = 1
-    farben = dict(FARBEN)
-    if weisse_muetze:
-        farben["m"] = KANTE
-    bild.figur(x + kopf_dx, 6, KOPF, farben)
-    bild.figur(x, 9, KOERPER[schritt], farben)
-    for dx, dy in flecken:
-        bild.setze(x + dx, dy, HAUFEN)
-
-
-# Brocken: (Start, x0, y0, vx, vy, bleibt liegen bis) – fliegen im Bogen, liegen dann auf dem Gehweg
-def _brocken():
-    liste = []
-    # Wumms: Schnee stiebt zu beiden Seiten (verschwindet beim Aufsetzen)
-    for i, (vx, vy) in enumerate([(-1.0, -1.2), (-0.7, -1.6), (1.0, -1.2), (0.7, -1.6), (-1.4, -0.6),
-                                  (1.4, -0.6)]):
-        liste.append((WUMMS, 25 + (6 if vx > 0 else -6), 11, vx, vy, None))
-    # Schütteln: drei Stufen, je zwei bis drei Brocken, die liegen bleiben
-    stufen = [(SCHUETTELN + 2, 6, [(-1.1, -1.0), (1.2, -1.1), (0.8, -1.5)]),
-              (SCHUETTELN + 10, 9, [(-1.3, -0.8), (1.0, -1.3), (-0.6, -1.4)]),
-              (SCHUETTELN + 18, 11, [(1.4, -0.7), (-1.0, -1.0)])]
-    k = 0
-    for start, y0, wuerfe in stufen:
-        for vx, vy in wuerfe:
-            liste.append((start, 25 + (2 if vx > 0 else -2), y0, vx, vy, 224 + k * 3))
-            k += 1
-    return liste
-
-
-BROCKEN_LISTE = _brocken()
-
-
-def brocken_zeichnen(bild, f):
-    for start, x0, y0, vx, vy, bis in BROCKEN_LISTE:
-        t = f - start
-        if t < 0:
-            continue
-        y = y0 + vy * t + 0.15 * t * t
-        if y < 13:
-            bild.setze(x0 + vx * t, y, HAUFEN)
-        elif bis is not None and f < bis:                            # liegt auf dem Gehweg
-            # Aufsetzpunkt: erstes t mit y ≥ 13
-            tl = t
-            while tl > 0 and y0 + vy * (tl - 1) + 0.15 * (tl - 1) ** 2 >= 13:
-                tl -= 1
-            bild.setze(x0 + vx * tl, 13, BROCKEN)
-
-
-def hintergrund(bild, f, dach_frei):
-    """Himmel, Mond, Haus, Laterne und Boden; dach_frei: Zeilen des Dachstücks ohne Schnee."""
-    for x, y, phase, periode in STERNE:
+def hintergrund(bild, f):
+    for x, y, phase, periode in STERNE:                              # wenige Sterne, funkeln langsam
         bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-    bild.kreis(60, 2, 2.2, MOND)
-    # Dach: Ziegel Zeilen 2–4, Traufe Zeile 5, Schnee Zeile 1 (Kante) bis 3
-    bild.rechteck(DACH_X0, 2, DACH_X1 - DACH_X0 + 1, 3, ZIEGEL)
-    bild.rechteck(DACH_X0, 5, DACH_X1 - DACH_X0 + 1, 1, TRAUFE)
-    for x in range(DACH_X0, DACH_X1 + 1):
-        frei = dach_frei if LAWINE_X0 <= x <= LAWINE_X1 else 0
-        if frei < 3:
-            bild.setze(x, 1, KANTE if frei == 0 else None)
-            if frei == 0:
-                bild.rechteck(x, 2, 1, 2, DACHSCHNEE)
-            elif frei == 1:
-                bild.setze(x, 2, KANTE)
-                bild.setze(x, 3, DACHSCHNEE)
-            else:
-                bild.setze(x, 3, KANTE)
-    # Wand mit Fenstern und Tür
-    bild.rechteck(HAUS_X0, 6, HAUS_X1 - HAUS_X0 + 1, 8, WAND)
-    for x in FENSTER_X:
-        bild.rechteck(x, 8, 2, 2, FENSTER)
-    bild.rechteck(TUER_X, 9, 3, 5, TUER)
-    bild.setze(TUER_X + 1, 7, FENSTER)                               # Oberlicht über der Tür
-    # Laterne
-    bild.rechteck(LATERNE_X, 6, 1, 8, LATERNE)
-    bild.rechteck(LATERNE_X - 1, 4, 3, 1, LATERNE)
-    bild.rechteck(LATERNE_X - 1, 5, 3, 1, LICHT)
-    # Boden
-    bild.rechteck(0, 14, B, 1, KANTE)
-    bild.rechteck(0, 15, B, 1, BODEN)
-    bild.rechteck(LATERNE_X - 2, 15, 5, 1, SCHEIN)                   # Lichtschein auf dem Schnee
+    bild.rechteck(LATERNE_X, 8, 1, 7, MAST)                          # Laterne mit Schneehaube
+    bild.rechteck(LATERNE_X - 1, 6, 3, 2, LICHT)
+    bild.rechteck(LATERNE_X - 1, 5, 3, 1, KANTE)
+    for k, halb in enumerate((0, 1, 1, 2, 2, 3, 3, 3)):              # verschneite Tanne am Rand
+        bild.rechteck(TANNE_X - halb, 6 + k, 2 * halb + 1, 1, TANNE)
+        if k % 2:                                                    # Schnee auf den Astspitzen links
+            bild.setze(TANNE_X - halb, 6 + k, KANTE)
+    bild.setze(TANNE_X, 5, KANTE)
+    bild.setze(TANNE_X, 14, WAND)
+    bild.rechteck(0, BODEN_Y, B, 1, BODEN)
+    for x in range(TRAUFE + 1):                                      # Haus: Ziegel, darunter die Wand
+        y = dach_y(x)
+        bild.setze(x, y, ZIEGEL)
+        if x <= WAND_BIS:
+            bild.rechteck(x, y + 1, 1, BODEN_Y - y - 1, WAND)
+    for x0 in FENSTER_X:                                             # Fenster mit Kreuz
+        for dy in range(5):
+            for dx in range(5):
+                if dx != 2 and dy != 2:
+                    bild.setze(x0 + dx, 7 + dy, FENSTER)
 
 
-def flocken(bild, f):
-    for x, phase, k, schwanken in FLOCKEN:
-        y = (phase + f * 20 * k / RUNDE) % 20 - 2
-        dx = round(math.sin(2 * math.pi * 3 * f / RUNDE + schwanken))
-        bild.setze(x + dx, y, FLOCKE)
+def brett(bild, hinten, vorn, wulst=False):
+    """Schneebrett auf dem Dach von Spalte hinten bis vorn, zwei Zeilen dick; hinter der Traufe
+    folgt es der steilen Bahn bis auf die Mütze. Im Rutschen staut es sich vorn zum Wulst (drei Zeilen)."""
+    for x in range(max(0, hinten), min(vorn, 33) + 1):
+        y = dach_y(x)
+        dick = 3 if wulst and x >= 24 and x >= hinten + 2 else 2
+        bild.rechteck(x, y - dick + 1, 1, dick - 1, SCHNEE)
+        bild.setze(x, y - dick, KANTE)
 
 
-def dach_frei(f):
-    """Wie viele Schneezeilen dem Dachstück fehlen (0 voll … 3 kahl); beim Rutschen extra."""
-    if f < RUTSCHT or f >= DACH_2:
-        return 0
-    if f >= DACH_1:
-        return 1
-    if f >= FAELLT:
-        return 3
-    return 0                                                         # rutscht noch: wird eigens gezeichnet
+def dachschnee(bild, f):
+    if f < VORSCHUB or f > NACH_BIS:
+        brett(bild, 0, TRAUFE + 1)                                   # liegt, die Nase hängt über
+    elif f < RUTSCH:
+        brett(bild, 0, TRAUFE + 2)                                   # schiebt sich vor
+    elif f <= RUTSCH_ENDE:
+        u = (f - RUTSCH) / (RUTSCH_ENDE - RUTSCH)
+        hinten = round(-1 + 35 * u ** 1.7)
+        brett(bild, hinten, TRAUFE + 2, wulst=True)
+        if hinten <= 33:                                             # prasselt auf die Mütze
+            bild.setze(MITTE + f % 2, 5, KANTE)
+    elif f >= NACH_VON:
+        u = (f - NACH_VON) / (NACH_BIS - NACH_VON)
+        brett(bild, 0, round(-1 + 33 * (1 - (1 - u) ** 2)))
+    if RUTSCH_ENDE < f < PLUMPS + 6:                                 # Nachzügler: bleibt an der Traufe hängen …
+        k = max(0, (f - PLUMPS + 2) // 2)                            # … und plumpst dann auf die Mütze
+        x, y = min(TRAUFE - 1 + k, MITTE - 1), min(3 + k, 5)
+        bild.rechteck(x, y, 2, 1, KANTE)
+
+
+def haufen(bild, oben, versatz=0, dx=0):
+    """Schneehaufen von Zeile oben bis zum Boden; versatz schiebt die Form nach unten (Wachsen),
+    dx rückt die oberen Zeilen zur Seite (Wackeln)."""
+    for y in range(oben, BODEN_Y):
+        halb = HAUFEN[y - versatz - HAUFEN_OBEN]
+        darueber = HAUFEN[y - versatz - HAUFEN_OBEN - 1] if y > oben else -1
+        d = dx if y <= 10 else 0
+        for x in range(-halb, halb + 1):
+            bild.setze(MITTE + x + d, y, SCHNEE if abs(x) <= darueber else KANTE)
+
+
+def resthaufen(bild, f):
+    """Was vom Haufen liegen bleibt (Zeilen 13 und 14), sinkt ab SCHWUND langsam zusammen."""
+    n = max(0, (f - SCHWUND) // 3)
+    oben, unten = 8 - n, 9 - max(0, n - 6)
+    for x in range(-unten, unten + 1):
+        bild.setze(MITTE + x, 14, SCHNEE if abs(x) <= oben else KANTE)
+    if oben >= 1:
+        bild.rechteck(MITTE - oben, 13, 2 * oben + 1, 1, KANTE)
+
+
+def augen(f):
+    """Blick des Schneemanns: None = zu, sonst −1 links, 0 geradeaus, 1 rechts."""
+    if f < AUGEN_AUF or f in (103, 104, 134, 135):
+        return None
+    if 138 <= f < 144 or f >= LOS:
+        return -1
+    return 1 if 144 <= f < 150 else 0
+
+
+def schneemann(bild, x0, f, hoch=False, klecks=False):
+    """Schneemann von vorn, 7 breit; hoch = mitten im Hüpfer (Ärmel oben, Stiefel sichtbar)."""
+    kopf = KOPF[augen(f)]
+    if hoch:
+        zeilen = ["..mmm..", ".mmmmm.", *kopf, "jsssssj", "wwwwsww", "wwwkwww", ".wwwww.", "..b.b.."]
+        bild.figur(x0, 5, zeilen, MANN_FARBEN)
+    else:
+        zeilen = ["..mmm..", ".mmmmm.", *kopf, ".sssss.", "jwwwswj", "wwwkwww", "wwwwwww", ".wwwww."]
+        bild.figur(x0, 6, zeilen, MANN_FARBEN)
+    if klecks:
+        bild.setze(x0 + 3, 5, KANTE)
 
 
 def bilder():
     liste = []
     for f in range(RUNDE):
         bild = Bild(NACHTBLAU)
-        rutschen = RUTSCHT <= f < FAELLT
-        hintergrund(bild, f, 3 if rutschen else dach_frei(f))
-        # Dachstück: zittert vor dem Abrutschen, rutscht dann über die Traufe
-        if rutschen or ZITTERN <= f < RUTSCHT:
-            dy = (f - RUTSCHT) * 4 // (FAELLT - RUTSCHT) if rutschen else 0
-            dx = ((f // 2) % 2) if not rutschen else 0
-            bild.rechteck(LAWINE_X0 + dx, 1 + dy, LAWINE_X1 - LAWINE_X0 + 1, 1, KANTE)
-            bild.rechteck(LAWINE_X0 + dx, 2 + dy, LAWINE_X1 - LAWINE_X0 + 1, 2, DACHSCHNEE)
-        if ZITTERN + 2 <= f < RUTSCHT + 4:                           # Krümel rieseln von der Traufe
-            for i, x in enumerate((22, 27, 30)):
-                y = 6 + (f - ZITTERN - 2 - i * 3) * 0.7
-                if 6 <= y < 13:
-                    bild.setze(x, y, HAUFEN)
-        flocken(bild, f)
+        hintergrund(bild, f)
+        dachschnee(bild, f)
+        for start, x in KRUEMEL:                                     # Krümel rieseln von der Traufe
+            y = 5 + (f - start) * 0.6
+            if f >= start and y < BODEN_Y:
+                bild.setze(x, y, KANTE)
 
-        # ── Passant ──
-        if f < HALT:
-            passant(bild, round(passant_x(f)), f, schritt=(f // 4) % 2)
-        elif f < WUMMS:
-            kopf = 0
-            if HOLT_LUFT <= f < NIEST:
-                kopf = -1                                            # holt Luft
-            elif NIEST <= f < NIEST + 3:
-                kopf = 1                                             # Hatschi!
-            elif f >= SCHAUT_HOCH:
-                kopf = -1                                            # schaut hinauf
-            passant(bild, STEH_X, f, kopf_dx=kopf)
-            if NIEST <= f < NIESEN_AUS:                              # Niesewölkchen
-                for i in range(3):
-                    if f - NIEST >= i:
-                        bild.setze(STEH_X + 4 + i, 8 - (i == 2) + (f - NIEST - i) // 3, dimmen(WEISS, 0.8 - i * 0.2))
-        if FAELLT <= f < WUMMS:                                      # der Schnee fällt
-            t = f - FAELLT
-            oben, unten = min(6, 4 + t), min(13, 6 + 2 * t)           # stürzt über ihn bis zum Boden
-            bild.rechteck(LAWINE_X0, oben, LAWINE_X1 - LAWINE_X0 + 1, unten - oben + 1, HAUFEN)
-        elif WUMMS <= f < AUFSTEHEN:                                 # Haufen
-            bild.figur(LAWINE_X0, 8, HAUFEN_FORM, FARBEN)
-            if f >= AUGEN_AUF:
-                u = f - AUGEN_AUF
-                blinzelt = u in (6, 7, 15)
-                blick = -1 if 10 <= u < 14 else (1 if 16 <= u < 20 else 0)
-                if not blinzelt:
-                    bild.setze(24 + blick, 10, KOHLE)
-                    bild.setze(26 + blick, 10, KOHLE)
-                if u >= 18 and (f // 2) % 2:                         # zittert, gleich geht's los
-                    bild.setze(LAWINE_X0 + 4, 8, None)
-                    bild.setze(LAWINE_X0 + 4, 7, HAUFEN)
-        elif AUFSTEHEN <= f < STEHT_DA:                              # richtet sich auf
-            stufe = AUFRICHTEN[(f - AUFSTEHEN) * 2 // (STEHT_DA - AUFSTEHEN)]
-            bild.figur(LAWINE_X0, 14 - len(stufe), stufe, FARBEN)
-            bild.setze(24, 14 - len(stufe) + 2, KOHLE)
-            bild.setze(26, 14 - len(stufe) + 2, KOHLE)
-        elif STEHT_DA <= f < SCHUETTELN:                             # „Schneemann“
-            u = f - STEHT_DA
-            zeilen = list(SCHNEEMANN)
-            if u in (5, 6, 11):
-                zeilen[3] = BLINZELN
-            bild.figur(21, 4, zeilen, FARBEN)
-        elif SCHUETTELN <= f < FREI:                                 # schüttelt sich frei
-            u = f - SCHUETTELN
-            dx = (-1, 0, 1, 0)[(f // 1) % 4] if u < 20 else 0
-            if u < 8:                                                # noch ganz eingeschneit
-                bild.figur(21 + dx, 4, SCHNEEMANN, FARBEN)
-            elif u < 16:                                             # Kopf frei, Körper im Schnee
-                passant(bild, STEH_X + dx, f)
-                bild.figur(22 + dx, 9, [".wwwww.", "wwwwwww", "wwwwwww", "wwwwwww", ".wwwww."], FARBEN)
-                bild.setze(STEH_X + 1 + dx, 7, HAUFEN)               # Schnee auf der Mütze
-            else:                                                    # fast frei, ein paar Flecken
-                passant(bild, STEH_X + dx, f, flecken=[(0, 10), (2, 11), (1, 7)] if u < 20 else [(2, 11)])
-        elif FREI <= f < LOS:                                        # verdutzt, schaut hinauf – plopp
-            muetze = f >= PLOPP
-            passant(bild, STEH_X, f, kopf_dx=-1 if f < PLOPP + 3 else 0, weisse_muetze=muetze)
-            if PLOPP_AB <= f < PLOPP:
-                y = 5 + (f - PLOPP_AB) * 0.4
-                bild.rechteck(STEH_X - 1, round(y), 3, 1, HAUFEN)
-            if PLOPP <= f < PLOPP + 3:                               # Krümel spritzen ab
-                bild.setze(STEH_X - 3, 6 - (f - PLOPP) // 2, HAUFEN)
-                bild.setze(STEH_X + 2, 6 - (f - PLOPP) // 2, HAUFEN)
-        elif LOS <= f < WEG:                                         # stapft davon
-            passant(bild, round(passant_x(f)), f, schritt=(f // 3) % 2, weisse_muetze=True)
-        brocken_zeichnen(bild, f)
+        if f < ANKUNFT:                                              # stapft von rechts heran
+            x0 = 63 - round(f * 0.62)
+            bild.figur(x0, 6, GEHT[(f // 4) % 2], PASSANT_FARBEN)
+            if f >= 47:
+                bild.setze(x0 + 2, 4 + (f - 47) // 2, KANTE)         # der dritte Krümel fällt ihm entgegen
+        elif f < RUTSCH:                                             # bleibt stehen, schaut hinauf
+            bild.figur(MITTE - 2, 6, GEHT[0] if f < SCHAUT_AUF else HINAUF, PASSANT_FARBEN)
+            bild.setze(MITTE if f < SCHAUT_AUF else MITTE + 1, 5, KANTE)
+        elif f < BEDECKT:                                            # Arme hoch, der Schnee kommt
+            bild.figur(MITTE - 3, 6, SCHRECK, PASSANT_FARBEN)
+            g = min(1.0, max(0.0, (f - RUTSCH - 3) / 20))
+            oben = BODEN_Y - round(8 * g)
+            if f >= RUTSCH + 3:
+                for y in range(7, oben):                             # Schnee läuft an beiden Seiten herunter
+                    if (y - f) % 3:                                  # Brocken, die nach unten laufen
+                        bild.setze(MITTE - 4, y, KANTE)
+                        bild.setze(MITTE + 4, y, KANTE)
+            if oben < BODEN_Y:
+                haufen(bild, oben, versatz=oben - HAUFEN_OBEN)
+            for k in range(5):                                       # Schnee stiebt zur Seite
+                t = f - (RUTSCH + 5 + 4 * k)
+                if 0 <= t < 11:
+                    seite = 1 if k % 2 == 0 else -1
+                    bild.setze(MITTE + seite * (4 + t * 0.8), 8 - 1.1 * t + 0.13 * t * t, KANTE)
+        elif f < FREI:                                               # im Haufen: Augen auf, wackeln, absacken
+            dx = (-1, -1, 1, 1, -1, -1, 1, 0)[f - WACKELN] if WACKELN <= f < SACKEN else 0
+            oben = HAUFEN_OBEN + max(0, (f - SACKEN) // 2)
+            if oben >= 13:
+                resthaufen(bild, f)
+            schneemann(bild, MITTE - 3 + dx, f, klecks=f >= PLUMPS + 6)
+            if oben < 13:
+                haufen(bild, oben, dx=dx)
+                if oben <= 8 and augen(f) is not None:               # zwei Augen im Haufen
+                    bild.setze(MITTE - 1 + dx, 8, SCHWARZ)
+                    bild.setze(MITTE + 1 + dx, 8, SCHWARZ)
+            for k in range(4):                                       # beim Absacken fliegen Brocken zur Seite
+                t = f - (SACKEN + 3 * k)
+                if 0 <= t < 9:
+                    seite = 1 if k % 2 == 0 else -1
+                    bild.setze(MITTE + seite * (5 + t * 0.7), 9 - 0.8 * t + 0.14 * t * t, KANTE)
+        else:
+            resthaufen(bild, f)
+            if f < LOS:                                              # steht da, schaut sich um
+                schneemann(bild, MITTE - 3, f, klecks=True)
+            else:                                                    # hüpft am Haus entlang davon
+                h, p = divmod(f - LOS, 6)
+                x0 = MITTE - 3 - 3 * h - min(p + 1, 3)
+                schneemann(bild, x0, f, hoch=p < 3)
+                if p == 3:                                           # Schnee stäubt bei der Landung
+                    bild.setze(x0 - 1, 14, KANTE)
+                    bild.setze(x0 + 7, 14, KANTE)
+                if f - LOS < 8:                                      # der Klecks fällt von der Mütze
+                    bild.setze(MITTE, 5 + (f - LOS), KANTE)
         liste.append(bild)
     return liste

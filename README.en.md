@@ -369,7 +369,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`auerhahn`](vorschau/auerhahn_64x16_vorschau.gif) | Winter | capercaillie displays at dawn | 75.4 |
 | [`schwarzwaldhof`](vorschau/schwarzwaldhof_64x16_vorschau.gif) | Winter | Black Forest farm with snow-shovelling dog | 75.0 |
 | [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | hikers reach the Feldberg tower | 73.9 |
-| [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | roof avalanche turns a passer-by into a snowman | 63.1 |
+| [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | roof avalanche turns a passer-by into a snowman | 69.3 |
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | slipping on black ice | 69.9 |
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | dad tangled in the fairy lights | 61.6 |
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | neighbours' Christmas-light duel | 75.1 |
@@ -452,7 +452,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | New Year's Eve | movie night | 72.1 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | late-night leftovers | 74.2 |
 | [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run | 74.5 |
-| [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | New Year's Eve | the rocket tips over | 68.4 |
+| [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | New Year's Eve | the rocket tips over | 71.1 |
 | [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | New Year's Eve | midnight bell | 74.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
