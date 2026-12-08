@@ -248,9 +248,9 @@ Heilige Nacht im verschneiten Dorf: Kleine Gestalten mit Laternen stapfen durch 
 Heilige Nacht auf der Schafweide: Eine Wolke mit drei singenden Engeln sinkt herab, goldene Noten und Sternenstaub fliegen. Der Hirte zeigt hinauf und kniet nieder, die Schafe schauen hoch, dann steigt die Wolke wieder auf.  
 *Holy Night on the sheep pasture: a cloud with three singing angels descends, golden notes and stardust drifting out. The shepherd points up and kneels, the sheep look up, and then the cloud rises again.*
 
-**[`familie_singt`](familie_singt_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/familie_singt_64x16_vorschau.gif)  
-Heiligabend: Opa schlägt die Gitarre an, die Familie singt am leuchtenden Christbaum, Noten steigen auf. Der Hund heult mit.  
-*Christmas Eve: grandpa strums the guitar and the family sings by the glowing Christmas tree as notes rise. The dog howls along.*
+**[`familie_singt`](familie_singt_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/familie_singt_64x16_vorschau.gif)  
+Links der Christbaum mit Stern und flackernden Kerzen, daneben singen Mama im roten Kleid, das Kind und Papa mit Nikolausmütze, Opa mit weißem Bart schlägt die Gitarre an und bunte Noten steigen auf. Rechts sitzt der weiße Hund und wedelt, dann reckt er die Schnauze hoch und heult zweimal lang mit, das Kind reißt die Arme hoch und hüpft. Danach senkt der Hund den Kopf und alle singen weiter.  
+*On the left the Christmas tree with its star and flickering candles, next to it Mum in a red dress, the child and Dad in a Santa hat are singing, Grandpa with his white beard strums the guitar and colourful notes rise. On the right the white dog sits wagging its tail, then lifts its muzzle and howls along twice, and the child throws up its arms and hops. Afterwards the dog lowers its head and everyone goes on singing.*
 
 **[`festessen`](festessen_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/festessen_64x16_vorschau.gif)  
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  

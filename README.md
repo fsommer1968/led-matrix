@@ -446,7 +446,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | Spiegelbild in der Kugel | 74.3 |
 | [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | Die Katze will lieber den Karton | 70.2 |
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Weihnachten | Das Glöckchen klingelt | 75.1 |
-| [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Weihnachten | Familie singt am Christbaum | 74.9 |
+| [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Weihnachten | Familie singt am Christbaum | 75.3 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Weihnachten | Papa im Papierberg | 75.2 |
 | [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Weihnachten | Ochs und Esel an der Krippe | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Weihnachten | Hirten am Feuer sehen den Stern | 75.1 |

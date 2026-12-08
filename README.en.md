@@ -445,7 +445,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | reflection in a bauble | 74.3 |
 | [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | cat in the box | 70.2 |
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Christmas | the bell rings for presents | 75.1 |
-| [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Christmas | family singing by the tree | 74.9 |
+| [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Christmas | family singing by the tree | 75.3 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Christmas | dad buried in wrapping paper | 75.2 |
 | [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Christmas | shepherds' fire and the star | 75.1 |

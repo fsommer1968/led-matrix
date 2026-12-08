@@ -185,7 +185,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 153 | christbaumkugel_spiegel | FEST_NEU | Weihnachtsstube | Kind schaut in die Christbaumkugel, das Gesicht spiegelt sich verzerrt, es lacht | Opus 5.5 hoch | eingespielt |
 | 154 | katze_im_karton | FEST_NEU | Weihnachtsstube | Großes Geschenk wird ausgepackt, die Katze sitzt lieber im leeren Karton | Fable xhigh | eingespielt |
 | 155 | glocke_bescherung | WEIHNACHT_NEU | Heiligabend zu Hause | Glöckchen klingelt, die Wohnzimmertür geht auf, Kinder stürmen staunend hinein | Fable xhigh | eingespielt |
-| 156 | familie_singt | WEIHNACHT_NEU | Heiligabend zu Hause | Familie singt am Baum, Opa mit Gitarre, Noten steigen, der Hund heult mit | Opus 5.5 hoch | eingespielt |
+| 156 | familie_singt | WEIHNACHT_NEU | Heiligabend zu Hause | Familie singt am Baum, Opa mit Gitarre, Noten steigen, der Hund heult mit | Fable xhigh | gebaut |
 | 157 | papierberg | WEIHNACHT_NEU | Heiligabend zu Hause | Nach der Bescherung wächst der Geschenkpapierberg, Papa verschwindet darin | Opus 5.5 hoch | eingespielt |
 | 158 | ochs_und_esel | WEIHNACHT_NEU | Heilige Nacht | Ochs und Esel im Stall wärmen mit ihrem Atem die Krippe, der Stern leuchtet herein | Fable xhigh | eingespielt |
 | 159 | hirtenfeuer | WEIHNACHT_NEU | Heilige Nacht | Hirten am Lagerfeuer, Funken steigen, ein heller Stern zieht über den Himmel | Fable xhigh | eingespielt |
