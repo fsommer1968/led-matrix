@@ -168,9 +168,9 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Fable xhigh | eingespielt |
 | 137 | schneemobil | WINTER_NEU | Hoher Norden | Schneemobil saust über die Ebene, springt über eine Welle, Schneefahne | Fable xhigh | eingespielt |
 | 138 | huskywelpen | WINTER_NEU | Hoher Norden | Huskywelpen tollen im Schnee, einer zieht am Schwanz der Mutter | Fable xhigh | eingespielt |
-| 139 | schmied | FEST_NEU | Weihnachtsmarkt | Schmied am Mittelaltermarkt hämmert ein Hufeisen, Funken sprühen, es zischt im Wasser | Fable xhigh | gebaut |
+| 139 | schmied | FEST_NEU | Weihnachtsmarkt | Schmied am Mittelaltermarkt hämmert ein Hufeisen, Funken sprühen, es zischt im Wasser | Fable xhigh | eingespielt |
 | 140 | flammkuchen | FEST_NEU | Weihnachtsmarkt | Holzofen, Flammkuchen wird eingeschossen, Blasen werfen, kommt knusprig heraus | Fable xhigh | eingespielt |
-| 141 | bratwurststand | FEST_NEU | Weihnachtsmarkt | Grill mit Würsten, Rauch, eine Wurst rollt herunter, der Hund wartet schon | Fable xhigh | gebaut |
+| 141 | bratwurststand | FEST_NEU | Weihnachtsmarkt | Grill mit Würsten, Rauch, eine Wurst rollt herunter, der Hund wartet schon | Fable xhigh | eingespielt |
 | 142 | zauberer | FEST_NEU | Weihnachtsmarkt | Zauberer zieht ein Kaninchen aus dem Zylinder, es hat eine Weihnachtsmütze auf | Opus 5.5 hoch | eingespielt |
 | 143 | springerle | FEST_NEU | Weihnachtsbäckerei | Badische Springerle: Teig ins Bildmodel, über Nacht trocknen, im Ofen gehen sie auf (Füßchen) | Fable xhigh | eingespielt |
 | 144 | linzer_augen | FEST_NEU | Weihnachtsbäckerei | Marmelade auf Plätzchen, Deckel mit Loch drauf, Puderzucker, rote Augen leuchten | Fable xhigh | eingespielt |
