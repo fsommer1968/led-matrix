@@ -1,203 +1,198 @@
-"""Hirtenfeuer: Nacht auf dem Feld. Drei Hirten in Umhängen kommen mit ihren Stäben von links und
-setzen sich ans Lagerfeuer, vorn liegen die Schafe als weiße Bällchen im Gras. Das Feuer lodert
-auf, ab und zu steigt ein Funke. Von links zieht langsam ein heller Stern mit Schweif über den
-Himmel; die Hirten heben nacheinander die Köpfe, zeigen hinauf, stehen auf und folgen ihm nach
-rechts. Zurück bleiben die schlafenden Schafe und das Feuer, das herunterbrennt – 255 Bilder.
+"""Hirtenfeuer: Nacht auf dem Feld. In der Mitte lodert ein großes Lagerfeuer, links sitzt ein Hirte
+im blauen Umhang auf einem Stamm und wärmt die Hände, rechts lehnt der zweite im grünen Umhang an
+seinem Krummstab, außen liegen zwei Schafe. Der Sitzende stochert im Feuer, es flammt auf und ein
+Schwarm Funken steigt. Dann zieht von links ein heller Stern mit Schweif über den Himmel: die Schafe
+heben nacheinander den Kopf, der Hirte am Stab zeigt hinauf und dreht den Kopf mit, der andere steht
+auf und zeigt dem Stern nach, bis er rechts verschwunden ist; dann setzt er sich wieder ans Feuer –
+255 Bilder.
 
-Die Runde schließt ohne Sprung: Zu Beginn und am Ende ist niemand am Feuer und kein Stern am
-Himmel, das Feuer glimmt nur; alles Blinken hat Perioden, die 255 teilen.
+Die Runde schließt ohne Sprung: Am Anfang und am Ende sitzt und steht alles wie zuvor, der Himmel
+ist leer; Flammen (15 Bilder) und Sternfunkeln laufen in Perioden, die 255 teilen, die Funken sind
+über die Runde verteilt und laufen über das Ende hinweg weiter.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbiger Himmel, Wiese aus zwei Farben, sechs
-Sterne, die nur zeitweise leuchten, ein Feuer aus drei Flammenstufen, das nur alle drei Bilder
-flackert, und wenige Funken. Die Schafe liegen vorn unter den Hirten (keine Überdeckung). Stäbe
-und Scheite sind sehr dunkel braun (Braun leuchtet auf den LEDs sonst orange).
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum einfarbiger Himmel mit drei Sternen in sonst leeren
+Spalten (über einer Figur kostet ein Stern das Doppelte), Boden aus zwei Zeilen, Feuerschein nur
+schmal unter dem Feuer, Umhänge als gleiche Spalten bis zum Boden, zwei gleiche Schafe (das rechte
+gespiegelt), Schweif in zwei Farben. Stab und Sitzstamm sind sehr dunkel braun (Braun leuchtet auf
+den LEDs sonst orange).
 """
-import random
-
-from basis import B, BRAUN, GELB, HAUT, HELLBRAUN, NACHTBLAU, WEISS, Bild, dimmen, mischen
+from basis import B, HAUT, NACHTBLAU, WEISS, Bild, dimmen
 
 NAME = "hirtenfeuer"
 TITEL = "Hirten am Feuer sehen den Stern"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 RUNDE = 255
-HIMMEL = NACHTBLAU
-KANTE = (10, 60, 25)                           # hintere Wiesenkante: hier stehen die Hirten
-WIESE = (4, 30, 14)                            # vorn, gedämpft (große Fläche)
-BODEN = 12                                     # Füße der Hirten auf Zeile 12
-SCHEIN = (110, 40, 0)                          # Feuerschein auf der Wiese
-
+KANTE = (10, 60, 25)                           # Wiese: obere Zeile
+WIESE = (4, 30, 14)                            # untere Zeile, gedämpft
+SCHEIN = (95, 38, 0)                           # Feuerschein auf der Wiese
+HOLZ = (66, 38, 9)                             # Krummstab
+STAMM = (49, 19, 0)                            # Sitzstamm und Scheite
+GLUT = (170, 20, 0)
+FLAMME = {"r": (255, 25, 0), "o": (255, 110, 0), "y": (255, 215, 0)}
+WOLLE = (165, 172, 190)
+KOPF = (88, 88, 100)                           # dunkles Schafgesicht
+BART = (160, 160, 165)
 STERN = (255, 240, 200)
-STERN_AN = 0.4                                 # Anteil der Zeit, in der ein Himmelsstern leuchtet
-# (x, y, Periode, Phase): Perioden teilen 255
-STERNE = [(4, 6, 85, 0.0), (15, 9, 51, 0.4), (40, 7, 85, 0.6), (52, 9, 51, 0.2), (58, 5, 85, 0.3),
-          (30, 8, 51, 0.75)]
+STERNE = [(11, 6, 0, 15), (49, 6, 23, 51), (37, 2, 9, 17)]           # x, y, Phase, Periode (freie Spalten)
 
-FLAMME = [(255, 30, 0), (255, 110, 0), (255, 210, 0)]           # unten rot, Mitte orange, Spitze gelb
-FUNKE = (255, 170, 30)
-FEUER_X = 26
+# Hirte A (links, blau): k Kopftuch, h Haut, m Umhang, g Gürtel
+A_FARBEN = {"k": (150, 175, 255), "h": HAUT, "m": (0, 55, 255), "g": (255, 190, 0), "w": HOLZ}
+# Hirte B (rechts, grün, mit Bart): k Kopftuch, b Bart
+B_FARBEN = {"k": (190, 0, 30), "h": HAUT, "b": BART, "m": (0, 150, 40), "g": (255, 190, 0), "w": HOLZ}
 
-WOLLE = (230, 230, 220)
-SCHAFKOPF = (70, 70, 80)
-# Schafe liegen vorn: (x, Blick nach rechts)
-SCHAFE = [(2, True), (9, False), (45, True), (52, True), (59, False)]
-SCHAF = [".www.", "wwwwk", ".www."]
+A_X, FEUER_X, B_X = 16, 28, 39
+SCHAF_L, SCHAF_R = 3, 53
 
-STAB = HELLBRAUN
-# Hirten: (Platz x, sitzt mit Blick nach rechts, Umhang, Kopftuch, kommt ab, schaut auf, steht auf, geht ab)
-HIRTEN = [(17, True, (130, 40, 30), (210, 200, 160), 16, 100, 146, 162),
-          (32, False, (40, 60, 140), (200, 200, 215), 8, 112, 150, 166),
-          (40, False, (70, 100, 30), (150, 40, 40), 0, 124, 154, 170)]
-TEMPO_KOMMT, TEMPO_GEHT = 0.75, 0.6
+A_SITZT = ["..kkk..",                         # Zeilen 7–13, Blick nach rechts zum Feuer
+           "..kkhh.",
+           "..kkhh.",
+           "..mmm..",
+           "..mmmmh",
+           "..mmmmm",
+           "......m"]
+A_STOCHERT = ["...kkk....",                    # vorgebeugt, Stock im Feuer
+              "...kkhh...",
+              "...kkhh...",
+              "..mmmm....",
+              "..mmmmmhww",
+              "..mmmmm...",
+              "......m..."]
+A_STEHT = ["...kkk.",                          # Zeilen 5–13, einen Schritt vor dem Stamm
+           "...kkhh",
+           "...kkhh",
+           "...mmm.",
+           "...mmm.",
+           "...ggg.",
+           "...mmm.",
+           "...mmm.",
+           "...mmm."]
+A_SCHAUT = ["...kkhh", "...kkhh", "...kkk."]   # Kopf gehoben (ersetzt die drei Kopfzeilen)
 
-# Hirte 6 breit, 9 hoch, Blick nach rechts: c Stab, t Kopftuch, h Haut, u Umhang
-HIRTE = {
-    # sitzt, über das Feuer gebeugt
-    "sitzt": ["cc....", "c.....", "c.....", "c.tt..", "c.th..", "cuuuh.", "cuuu..", "cuuuu.", "cuuuu."],
-    # sitzt, Kopf gehoben
-    "schaut": ["cc....", "c.....", "c.....", "cth...", "ctt...", "cuuu..", "cuuu..", "cuuuu.", "cuuuu."],
-    # sitzt und zeigt hinauf
-    "zeigt": ["cc...h", "c...u.", "c..u..", "cth...", "cttu..", "cuuu..", "cuuu..", "cuuuu.", "cuuuu."],
-    # setzt sich
-    "setzt": ["......", "cc....", "c.....", "c.tt..", "c.th..", "cuuuh.", "cuuu..", "cuuu..", "c.u.u."],
-    # halb aufgestanden, zeigt noch
-    "halb": ["......", "cc...h", "c...u.", "cth.u.", "cttu..", "cuuu..", "cuuu..", "cuuu..", "c.u.u."],
-    # steht und zeigt
-    "steht": ["cc...h", "cth.u.", "cttu..", "cuuu..", "cuuu..", "cuuu..", "cuuu..", "cuuu..", "c.u.u."],
-    # geht, Stab vorn
-    "geht0": ["....cc", ".th.c.", ".tt.c.", "uuuhc.", "uuu.c.", "uuu.c.", "uuu.c.", "uuu.c.", "u..uc."],
-    "geht1": ["....cc", ".th.c.", ".tt.c.", "uuuhc.", "uuu.c.", "uuu.c.", "uuu.c.", "uuu.c.", ".uu.c."],
-}
+B_STEHT = ["....w.",                           # Zeilen 3–13, Blick nach links zum Feuer, Stab rechts
+           "...w.w",
+           ".kkk.w",
+           "hhkk.w",
+           "bbkk.w",
+           ".mmm.w",
+           ".mmmhw",
+           ".ggg.w",
+           ".mmm.w",
+           ".mmm.w",
+           ".mmm.w"]
+B_SCHAUT_L = ["hhkk", "bbkk", ".kkk"]          # Kopf gehoben, nach links
+B_SCHAUT_R = ["kkhh", "kkbb", "kkk."]          # Kopf gehoben, nach rechts gedreht
+
+SCHAF_RUHT = ["........", ".wwwww..", "wwwwwwkk", "wwwwwwkk"]         # Zeilen 10–13, Kopf rechts
+SCHAF_WACH = ["......kk", ".wwwwwkk", "wwwwwww.", "wwwwwww."]
+
+# Flammen: 7 breit, Zeilen 7–12; wechseln alle drei Bilder (Periode 15)
+FLAMMEN = [["...r...", "...o...", "..roo..", "..oyor.", ".royyo.", ".oyyyo."],
+           [".......", "..r.o..", "..oro..", ".royo..", ".oyyor.", ".oyyyo."],
+           ["....r..", "...ro..", "..ooo..", ".royyr.", ".oyyyo.", "royyyor"],
+           [".......", "...o...", "..oyr..", "..oyo..", ".ryyyo.", ".oyyyor"],
+           ["..r....", "..or...", "..ooy..", ".royor.", ".oyyyo.", "royyyo."]]
+
+STOCHERN = (226, 238)                          # A stochert im Feuer
+LODERN = (230, 250)                            # danach brennt es höher
+S0 = 44                                        # Stern: Mitte bei x = -3 + (f - S0) // 2
+STERN_ENDE = S0 + 156
+
+# Funken: Startbild, Start-x, Drift je Höhenstufe
+DRIFT = [(0, 0, 1, 1, 1, 2, 2, 2), (0, 0, -1, -1, -1, -2, -2, -3), (0, 1, 1, 0, 0, -1, -1, -1),
+         (0, -1, -1, 0, 0, 1, 1, 2)]
+FUNKEN = [(k * 11 + 3, 30 + k % 3, DRIFT[k % 4]) for k in range(23)]
+FUNKEN += [(232 + k * 3, 29 + (k * 2) % 4, DRIFT[(k + 1) % 4]) for k in range(6)]     # Schwarm nach dem Stochern
+FUNKEN_FARBEN = [(255, 225, 90), (255, 150, 0), (230, 70, 0), (130, 28, 0)]
 
 
-def glut(f):
-    """Wie hoch das Feuer brennt: 1 glimmt, 2 mittel, 3 lodert."""
-    if f < 44 or f >= 232:
-        return 1
-    if f < 58 or f >= 206:
-        return 2
-    return 3
-
-
-def feuer(bild, f):
-    stufe = glut(f)
-    z = random.Random(f // 3)                                     # flackert nur alle drei Bilder
-    x = FEUER_X
-    hell = (stufe - 1) / 2
-    schein = mischen(KANTE, SCHEIN, 0.35 + 0.65 * hell)
-    for dx in range(-3, 4):                                       # Schein auf der Wiese
-        bild.setze(x + dx, BODEN, schein if abs(dx) < 3 else mischen(KANTE, schein, 0.5))
-    for dx in (-2, -1, 1, 2):                                     # Scheite
-        bild.setze(x + dx, BODEN, BRAUN)
-    bild.setze(x - 2, BODEN - 1, BRAUN)
-    bild.setze(x + 2, BODEN - 1, BRAUN)
-    bild.setze(x, BODEN, FLAMME[0])                               # Glut
-    if stufe == 1:
-        if (f // 9) % 3:
-            bild.setze(x, BODEN - 1, FLAMME[0])
+def stern_zeichnen(bild, f):
+    """Heller Stern mit Schweif, zieht von links nach rechts in flachem Bogen."""
+    if not S0 <= f < STERN_ENDE:
         return
-    for dx in (-1, 0, 1):
-        bild.setze(x + dx, BODEN - 1, FLAMME[0])
-    bild.setze(x, BODEN - 2, FLAMME[1])
-    bild.setze(x + z.choice((-1, 1)), BODEN - 2, FLAMME[1])
-    if stufe == 3:
-        bild.setze(x - 1, BODEN - 1, FLAMME[1] if z.random() < 0.3 else FLAMME[0])
-        bild.setze(x + z.choice((-1, 0, 0, 1)), BODEN - 3, FLAMME[2])
-        if z.random() < 0.5:
-            bild.setze(x + z.choice((0, 1)), BODEN - 4, FLAMME[2])
-
-
-# Funken: Startbild, Versatz nach links/rechts; steigen 7 Zeilen, solange das Feuer lodert
-FUNKEN = [(62, 1), (75, -1), (91, 0), (104, 1), (118, -1), (133, 1), (147, 0), (160, -1), (176, 1),
-          (191, -1)]
-
-
-def funken(bild, f):
-    for start, seite in FUNKEN:
-        t = f - start
-        if 0 <= t < 14:
-            y = BODEN - 4 - t // 2
-            x = FEUER_X + seite * (t // 6)
-            bild.setze(x, y, FUNKE if t < 9 else dimmen(FUNKE, 0.5))
-
-
-def stern_xy(f):
-    """Der helle Stern zieht ab Bild 70 von links nach rechts und leicht hinab."""
-    if f < 70:
-        return None
-    x = -3 + (f - 70) * 75 / 175
-    return round(x), 1 + round(x / 64 * 2)
-
-
-def stern(bild, f):
-    pos = stern_xy(f)
-    if pos is None:
-        return
-    sx, sy = pos
-    for k, h in enumerate((1.0, 0.75, 0.55, 0.4, 0.3, 0.2)):       # Schweif nach links
-        bild.setze(sx - 2 - k, sy - (1 if k >= 3 else 0), dimmen((255, 170, 40), h))
-    puls = (f // 5) % 2
-    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-        bild.setze(sx + dx, sy + dy, GELB)
-    if puls:
-        for dx, dy in ((2, 0), (0, 2)):
-            bild.setze(sx + dx, sy + dy, dimmen(GELB, 0.5))
-    bild.setze(sx, sy, WEISS)
-
-
-def sterne(bild, f):
-    for x, y, periode, phase in STERNE:
-        t = abs((f / periode + phase) % 1 - 0.5) / STERN_AN
-        if t < 0.5:
-            bild.setze(x, y, STERN if t < 0.25 else dimmen(STERN, 0.5))
-
-
-def hirte_zustand(f, platz, rechts, kommt, schaut, steht, geht):
-    """(x, Pose, Blick nach rechts) oder None, wenn der Hirte nicht zu sehen ist."""
-    ankunft = kommt + (platz + 6) / TEMPO_KOMMT
-    if f < kommt:
-        return None
-    if f < ankunft:                                               # kommt von links
-        x = -6 + (f - kommt) * TEMPO_KOMMT
-        return round(x), f"geht{(f // 4) % 2}", True
-    if f < ankunft + 3:
-        return platz, "setzt", rechts
-    if f < schaut:
-        return platz, "sitzt", rechts
-    if f < schaut + 10:
-        return platz, "schaut", rechts
-    if f < steht:
-        return platz, "zeigt", rechts
-    if f < steht + 4:
-        return platz, "halb", rechts
-    if f < geht:
-        return platz, "steht", rechts
-    x = platz + (f - geht) * TEMPO_GEHT                           # folgt dem Stern nach rechts
-    if x >= B:
-        return None
-    return round(x), f"geht{(f // 4) % 2}", True
+    x = -3 + (f - S0) // 2
+    y = 2 + (1 if abs(x - 32) > 20 else 0)
+    schweif = [(255, 160, 20)] * 3 + [(140, 65, 0)] * 3
+    for k, farbe in enumerate(schweif):
+        bild.setze(x - 3 - k, y, farbe)
+    spitze = (255, 200, 40)
+    if (f // 4) % 2:                                                 # funkelt: großes Kreuz …
+        for d in (-2, 2):
+            bild.setze(x + d, y, spitze)
+            bild.setze(x, y + d, spitze)
+    else:                                                            # … oder kleines mit Schrägen
+        for dx, dy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+            bild.setze(x + dx, y + dy, dimmen(spitze, 0.6))
+        bild.setze(x - 2, y, spitze)
+    for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+        bild.setze(x + dx, y + dy, (255, 235, 130))
+    bild.setze(x, y, WEISS)
 
 
 def bilder():
     liste = []
+    schaf_farben = {"w": WOLLE, "k": KOPF}
     for f in range(RUNDE):
-        bild = Bild(HIMMEL)
-        sterne(bild, f)
-        stern(bild, f)
-        bild.rechteck(0, BODEN, B, 1, KANTE)
-        bild.rechteck(0, BODEN + 1, B, 16 - BODEN - 1, WIESE)
-        for sx, rechts in SCHAFE:                                 # Schafe liegen vorn im Gras
-            bild.figur(sx, BODEN + 1, SCHAF, {"w": WOLLE, "k": SCHAFKOPF}, spiegeln=not rechts)
-        for platz, rechts, umhang, tuch, kommt, schaut, steht, geht in HIRTEN:
-            z = hirte_zustand(f, platz, rechts, kommt, schaut, steht, geht)
-            if z is None:
-                continue
-            x, pose, blick = z
-            bild.figur(x, BODEN - 8, HIRTE[pose], {"c": STAB, "t": tuch, "h": HAUT, "u": umhang},
-                       spiegeln=not blick)
-        feuer(bild, f)                                            # vor den Hirten: wer vorbeigeht, geht dahinter
-        if glut(f) == 3:
-            funken(bild, f)
+        bild = Bild(NACHTBLAU)
+        for x, y, phase, periode in STERNE:
+            bild.setze(x, y, dimmen(STERN, 0.8 if (f + phase) % periode < periode * 0.6 else 0.4))
+        bild.rechteck(0, 14, B, 1, KANTE)
+        bild.rechteck(0, 15, B, 1, WIESE)
+        lodert = LODERN[0] <= f < LODERN[1]
+        flamme = FLAMMEN[(f // 3) % 5]
+        weit = 1 if (f // 3) % 5 in (2, 4) or lodert else 0
+        bild.rechteck(FEUER_X - 1 - weit, 14, 9 + 2 * weit, 1, SCHEIN)
+
+        # Schafe: das linke hebt den Kopf, wenn der Stern kommt, das rechte, wenn er vorüberzieht
+        bild.figur(SCHAF_L, 10, SCHAF_WACH if S0 + 10 <= f < S0 + 80 else SCHAF_RUHT, schaf_farben)
+        bild.figur(SCHAF_R, 10, SCHAF_WACH if S0 + 100 <= f < STERN_ENDE + 8 else SCHAF_RUHT, schaf_farben,
+                   spiegeln=True)
+
+        # Hirte B am Stab
+        bild.figur(B_X, 3, B_STEHT, B_FARBEN)
+        if S0 + 26 <= f < STERN_ENDE + 4:                            # sieht den Stern
+            rechts = f >= S0 + 96                                    # ist über ihn hinweggezogen
+            bild.rechteck(B_X, 5, 4, 3, NACHTBLAU)
+            bild.figur(B_X, 5, B_SCHAUT_R if rechts else B_SCHAUT_L, B_FARBEN)
+            if S0 + 32 <= f < S0 + 92:                               # zeigt nach links oben
+                bild.setze(B_X, 9, B_FARBEN["m"])
+                bild.setze(B_X - 1, 8, B_FARBEN["m"])
+                bild.setze(B_X - 2, 7, HAUT)
+
+        # Hirte A: sitzt, stochert, steht auf und zeigt dem Stern nach
+        bild.rechteck(A_X, 13, 5, 1, STAMM)
+        auf, ab = S0 + 42, STERN_ENDE + 12                           # Beginn Aufstehen / Hinsetzen
+        if auf + 6 <= f < ab:
+            bild.figur(A_X, 5, A_STEHT, A_FARBEN)
+            bild.rechteck(A_X + 3, 5, 4, 3, NACHTBLAU)
+            bild.figur(A_X, 5, A_SCHAUT, A_FARBEN)
+            if S0 + 62 <= f < STERN_ENDE - 4:                        # zeigt nach rechts oben
+                bild.setze(A_X + 6, 9, A_FARBEN["m"])
+                bild.setze(A_X + 7, 8, A_FARBEN["m"])
+                bild.setze(A_X + 8, 7, HAUT)
+        elif auf <= f < auf + 6 or ab <= f < ab + 6:                 # halb aufgerichtet
+            stufe = (f - auf) // 3 if f < ab else 1 - (f - ab) // 3
+            bild.figur(A_X, 7 - stufe, A_STEHT[:7 + stufe], A_FARBEN)
+        elif STOCHERN[0] <= f < STOCHERN[1]:
+            bild.figur(A_X, 7, A_STOCHERT, A_FARBEN)
+        else:
+            bild.figur(A_X, 7, A_SITZT, A_FARBEN)
+
+        # Feuer: Scheite mit Glut, Flammen, Funken
+        bild.rechteck(FEUER_X, 13, 7, 1, STAMM)
+        for x in (FEUER_X + 1, FEUER_X + 3, FEUER_X + 5):
+            bild.setze(x, 13, GLUT)
+        if lodert:                                                   # höher: eine Zeile mehr
+            bild.figur(FEUER_X, 6, flamme, FLAMME)
+            bild.figur(FEUER_X, 12, flamme[5:], FLAMME)
+        else:
+            bild.figur(FEUER_X, 7, flamme, FLAMME)
+        for start, x0, drift in FUNKEN:
+            alter = (f - start) % RUNDE
+            if alter < 24:
+                bild.setze(x0 + drift[alter // 3], 6 - alter // 3, FUNKEN_FARBEN[alter // 6])
+
+        stern_zeichnen(bild, f)
         liste.append(bild)
     return liste

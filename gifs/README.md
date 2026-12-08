@@ -264,9 +264,9 @@ Drei Kinder schleichen im dunklen Flur vor die geschlossene Wohnzimmertür, unte
 Hirten sitzen mit ihren Schafen am Lagerfeuer, da wird es hell und ein Engel erscheint. Der Stern geht auf, und die Hirten ziehen mit den Schafen hinterher.  
 *Shepherds sit by the campfire with their sheep when it grows bright and an angel appears. The star rises and the shepherds follow it with their flock.*
 
-**[`hirtenfeuer`](hirtenfeuer_64x16.gif)** · 70.3 KB · [Vorschau / preview](../vorschau/hirtenfeuer_64x16_vorschau.gif)  
-Drei Hirten setzen sich nachts ans Lagerfeuer, die Schafe liegen im Gras. Ein heller Stern mit Schweif zieht über den Himmel, und die Hirten schauen hinauf.  
-*Three shepherds sit down by the campfire at night while the sheep lie in the grass. A bright star with a tail crosses the sky and the shepherds look up.*
+**[`hirtenfeuer`](hirtenfeuer_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/hirtenfeuer_64x16_vorschau.gif)  
+Nacht auf dem Feld: In der Mitte lodert ein großes Lagerfeuer mit steigenden Funken, links sitzt ein Hirte im blauen Umhang und wärmt die Hände, rechts lehnt ein bärtiger Hirte im grünen Umhang an seinem Krummstab, außen liegen zwei Schafe. Ein heller Stern mit goldenem Schweif zieht von links nach rechts über den Himmel; die Schafe heben den Kopf, der Hirte am Stab zeigt hinauf, der andere steht auf und zeigt dem Stern nach. Danach setzt er sich wieder, stochert im Feuer, es flammt auf und ein Funkenschwarm steigt.  
+*Night in the fields: a large campfire blazes in the centre with sparks rising, a shepherd in a blue cloak sits on the left warming his hands, a bearded shepherd in a green cloak leans on his crook on the right, and two sheep lie at the edges. A bright star with a golden tail crosses the sky from left to right; the sheep lift their heads, the shepherd with the crook points up, and the other stands up and points after the star. Then he sits down again and pokes the fire, which flares up and sends up a swarm of sparks.*
 
 **[`hohoho`](hohoho_64x16.gif)** · 69.7 KB · [Vorschau / preview](../vorschau/hohoho_64x16_vorschau.gif)  
 Große Buchstaben springen herein und hüpfen im Lach-Takt „HO HO HO“, bei jeder Landung platzt Konfetti. Danach läuft „FROHE WEIHNACHTEN“ in Zuckerstangen-Streifen durch.  
@@ -962,9 +962,9 @@ Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Pa
 Eine Familie stapft am späten Nachmittag durch die verschneiten Hügel, die Wintersonne sinkt. Der Hund tollt voraus, wälzt sich im Schnee und jagt einem Schneeball nach.  
 *A family trudges through the snowy hills late in the afternoon as the winter sun sets. The dog bounds ahead, rolls in the snow and chases a snowball.*
 
-**[`sternsinger`](sternsinger_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/sternsinger_64x16_vorschau.gif)  
-Drei Kinder mit goldenen Kronen und einem drehenden Stern ziehen die verschneite Dorfstraße entlang. Vor einer Tür singen sie, die Tür geht auf, und eine Münze fällt in die Dose.  
-*Three children with golden crowns and a spinning star walk along the snowy village street. They sing at a door, it opens and a coin drops into their tin.*
+**[`sternsinger`](sternsinger_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/sternsinger_64x16_vorschau.gif)  
+Drei Kinder mit goldenen Zackenkronen und langen Gewändern in Grün, Rot und Blau stehen singend vor einer grünen Haustür, das mittlere trägt den funkelnden Stern an der Stange, das vordere die rote Spendendose. Die Tür geht auf, die Großmutter mit weißem Haar und Schürze wirft eine Münze, die sich im Bogen dreht und in der Dose landet, es funkelt, sie winkt und die Tür geht zu. Dann ziehen die drei die verschneite Dorfstraße entlang an der Laterne vorbei zur nächsten Tür.  
+*Three children with golden spiked crowns and long robes in green, red and blue stand singing in front of a green front door; the middle one carries the twinkling star on a pole, the one in front holds the red collection tin. The door opens, a grandmother with white hair and an apron tosses a coin that spins in an arc and lands in the tin, it sparkles, she waves and the door closes. Then the three walk on along the snowy village street, past the street lamp, to the next door.*
 
 **[`thermalbad`](thermalbad_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/thermalbad_64x16_vorschau.gif)  
 Zwischen den Jahren dampft ein türkis leuchtendes Außenbecken im verschneiten Garten. Badende mit Schneemützen genießen die Wärme, und eine Flocke landet auf einer Nase.  

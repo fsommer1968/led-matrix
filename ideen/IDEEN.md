@@ -143,7 +143,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Fable xhigh | eingespielt |
 | 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Fable xhigh | eingespielt |
 | 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Fable xhigh | eingespielt |
-| 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Opus 5.5 hoch | eingespielt |
+| 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Fable xhigh | gebaut |
 | 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Opus 5.5 hoch | eingespielt |
 | 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Fable xhigh | eingespielt |
 | 117 | berliner_senf | SILVESTER_NEU | Silvesternacht | Berliner auf dem Teller, einer mit Senf, ein Gesicht verzieht sich | Opus 5.5 hoch | eingespielt |
@@ -188,7 +188,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 156 | familie_singt | WEIHNACHT_NEU | Heiligabend zu Hause | Familie singt am Baum, Opa mit Gitarre, Noten steigen, der Hund heult mit | Opus 5.5 hoch | eingespielt |
 | 157 | papierberg | WEIHNACHT_NEU | Heiligabend zu Hause | Nach der Bescherung wächst der Geschenkpapierberg, Papa verschwindet darin | Opus 5.5 hoch | eingespielt |
 | 158 | ochs_und_esel | WEIHNACHT_NEU | Heilige Nacht | Ochs und Esel im Stall wärmen mit ihrem Atem die Krippe, der Stern leuchtet herein | Fable xhigh | eingespielt |
-| 159 | hirtenfeuer | WEIHNACHT_NEU | Heilige Nacht | Hirten am Lagerfeuer, Funken steigen, ein heller Stern zieht über den Himmel | Opus 5.5 hoch | eingespielt |
+| 159 | hirtenfeuer | WEIHNACHT_NEU | Heilige Nacht | Hirten am Lagerfeuer, Funken steigen, ein heller Stern zieht über den Himmel | Fable xhigh | gebaut |
 | 160 | kinoabend | SILVESTER_NEU | Zwischen den Jahren | Familie auf dem Sofa, Popcorn fliegt, das Licht des Fernsehers flackert auf den Gesichtern | Opus 5.5 hoch | eingespielt |
 | 161 | reste_essen | SILVESTER_NEU | Zwischen den Jahren | Kühlschrank geht auf, Berge von Resten, Papa balanciert einen Turm aus Dosen | Opus 5.5 hoch | eingespielt |
 | 162 | silvesterlauf | SILVESTER_NEU | Silvesternacht | Läufer mit Mützen und Stirnlampen beim Silvesterlauf durch den Schnee, Zieljubel | Fable xhigh | eingespielt |
