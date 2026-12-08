@@ -1,67 +1,52 @@
-"""Spielzeugband (beim Weihnachtsmann): Ein Fließband läuft von links nach rechts. Bunte
-Holzklötze rollen herein und halten unter der Spielzeugmaschine; der Wichtel links zieht den Hebel,
-die Haube senkt sich, es rumpelt und Funken sprühen – hebt sie sich, steht ein rotes Auto, ein
-Teddy oder eine kleine Lok da. Rechts prüft der zweite Wichtel: das Auto flitzt hin und her, der
-Teddy brummt (Herzchen steigen auf), die Lok tutet (Dampfwölkchen). Dann fährt es hinaus. Beide
-Wichtel tragen grüne Mützen. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Spielzeugband (beim Weihnachtsmann): Ein Fließband läuft von links nach rechts durch die
+Spielzeugmaschine. Links fahren drei bunte Klötze heran und verschwinden in der Maschine; sie
+rumpelt, im Guckfenster wirbeln die Klotzfarben, aus dem Schlot sprühen Funken – wird das Fenster
+grün, kommt rechts ein fertiges Spielzeug heraus: ein rotes Auto, ein Teddy, eine Lok. Der Wichtel
+(rote Zipfelmütze, weißer Bart, grüne Jacke) tritt heran und prüft es: Das Auto stupst er an, es
+rollt zur Maschine und zurück; der Teddy winkt und schickt Herzchen; die Lok dreht die Räder und
+dampft. Dann jubelt der Wichtel, und das Band fährt einen Platz weiter. Die Runde geht ohne Sprung
+in sich über – 255 Bilder.
 
-Takt 85 Bilder (3 Takte = 255): 24 Bilder fährt das Band einen Platz weiter (ein Bildpunkt je
-Bild), 61 Bilder steht es; dann arbeiten Maschine und Prüf-Wichtel gleichzeitig.
+Takt 85 Bilder (3 Takte = 255): 22 Bilder fährt das Band einen Platz weiter (ein Bildpunkt je
+Bild), 63 Bilder steht es. Plätze im Abstand von 22: Klötze (A), in der Maschine (M), Prüfplatz (T),
+danach aus dem Bild.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum dunkle einfarbige Wand ohne Deko (Girlande oder Kranz
-kosteten 12000–15000 Bytes), Bandmarken alle vier Bildpunkte nur während der Fahrt (vier Muster;
-auch im Stand hätten sie rund 8000 Bytes gekostet), beide Wichtel gleich und spiegelgleich (drei
-verschiedene Spalten), Maschine, Haube und Klötze aus gleichen Nachbarspalten. Holz und Teddyfell
-sehr dunkles Braun (leuchtet sonst orange), Gesichter blass wie HAUT, Jacken blau, damit sie sich
-vom roten Auto abheben.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum eine einfarbige dunkle Wand, Maschine und Klötze aus
+gleichen Nachbarspalten, nur ein Wichtel (dafür groß, mit Beinen, vor dem Band, spiegelgleich
+gezeichnet), Band ohne Stützen (zwei Stützen kosteten 4700 Bytes, die Nähte kosten 6000). Teddyfell
+sehr dunkles Braun (leuchtet sonst orange), Schnauze und Bauch blass wie HAUT, damit er sich von
+der Wand abhebt.
 """
-from basis import (B, DUNKELROT, GELB, GOLD, GRAU, GRUEN, HAUT, HELLBLAU, HELLBRAUN, PINK, ROT,
-                   WEISS, Bild, dimmen)
+from basis import B, BLAU, GELB, GOLD, GRUEN, HAUT, HELLBLAU, PINK, ROT, WEISS, Bild
 
 NAME = "spielzeugband"
 TITEL = "Spielzeug vom Fließband"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-WAND = (0, 0, 26)
+WAND = (0, 0, 22)
 BAND_OBEN = (150, 150, 170)
-BAND = (70, 70, 85)
-MARKE = (30, 30, 40)
-MASCHINE = (60, 62, 85)
-MASCHINE_KANTE = (120, 120, 145)
-HAUBE = (95, 95, 120)
-STREIFEN = (170, 0, 20)
-HOLZ = HELLBRAUN                               # Naturholzklotz (sehr dunkles Braun)
-FELL = (60, 26, 2)                             # Teddy, Helligkeitsstufe 7
-FELL_DUNKEL = (33, 11, 0)
+BAND = (45, 45, 60)
+NAHT = (110, 110, 130)
+MASCH = (75, 0, 115)                           # gedämpftes Lila (große Fläche)
+SOCKEL = (40, 0, 65)
+SCHLOT = (120, 120, 145)
+FERTIG = (60, 255, 60)
+FELL = (80, 31, 0)                             # Teddy, Helligkeitsstufe 10
 AUGE = (0, 0, 0)
-RAD = (75, 75, 90)
-MUETZE = GRUEN
-JACKE = (0, 80, 255)                           # blau: hebt sich von rotem Auto und Klötzen ab
+RAD = (90, 90, 100)
+DAMPF = (150, 150, 170)
 
-TAKT, FAHRT = 85, 24                           # 3 Takte = 255
-M, T = 20, 44                                  # Mitte unter der Maschine, Mitte am Prüfplatz
-W1_X, W2_X = 2, 53                             # Wichtel: Hebel links, Prüfer rechts
-HEBEL_X = M - 11
+TAKT, FAHRT = 85, 22                           # 3 Takte = 255; 3 × 22 = 66 = 11 Nähte
+NAHT_ABSTAND = 6
+A, M, T = 3, 25, 47                            # Plätze: Klötze, Maschine, Prüfplatz
+W_X = 55                                       # Wichtel (linke Spalte der Figur) in Ruhe
+ARBEIT_AB, ARBEIT_BIS = 3, 50                  # Maschine arbeitet (Bilder seit dem Halt)
 
-# Wichtel 5 breit, steht hinter dem Band (Füße verdeckt): m Mütze, w Bommel, h Haut, k Auge, j Jacke
-WICHTEL = ["..w..",
-           "..m..",
-           ".mmm.",
-           "mmmmm",
-           ".hhh.",
-           ".khk.",
-           "jjjjj",
-           "jjjjj",
-           "jjjjj",
-           "jjjjj"]
-W1 = {"w": WEISS, "m": MUETZE, "h": HAUT, "k": AUGE, "j": JACKE}
-W2 = W1
+# Klötze je Spielzeug (unten links, unten rechts, oben): Auto, Teddy, Lok
+KLOETZE = [(ROT, ROT, HELLBLAU), (FELL, FELL, PINK), (BLAU, ROT, GELB)]
 
-# Klötze je Spielzeug (unten links, unten rechts, oben)
-KLOETZE = [(ROT, HOLZ, GELB), (HOLZ, PINK, HOLZ), (GRUEN, HOLZ, ROT)]
-
-# Spielzeug (Blick nach rechts), steht auf y 12
+# Spielzeug (Blick nach rechts), steht auf dem Band (unterste Zeile y 11)
 AUTO = [["..rrrr...",
          ".rhhrhr..",
          "rrrrrrrrr",
@@ -73,178 +58,192 @@ AUTO = [["..rrrr...",
          "rrrrrrrry",
          ".wk...wk."]]
 AUTO_F = {"r": ROT, "h": HELLBLAU, "y": GELB, "k": RAD, "w": WEISS}
-TEDDY = [".d...d.",
-         ".fffff.",
-         ".fafaf.",
-         "ffhnhff",
-         ".fffff.",
-         ".fffff.",
-         ".dd.dd."]
-TEDDY_F = {"f": FELL, "d": FELL_DUNKEL, "a": AUGE, "h": HAUT, "n": AUGE}
-LOK = [["rrr...gg..",
-        "rhr...gg..",
-        "rrrbbbbbb.",
-        "rrrbbbbbby",
+TEDDY = [["ff...ff",                           # Arme unten
+          ".fffff.",
+          ".fafaf.",
+          ".fhhhf.",
+          "ffpppff",
+          ".fhhhf.",
+          ".ff.ff."],
+         ["ff...ff",                           # Arme oben (winkt)
+          ".fffff.",
+          ".fafaf.",
+          "ffhhhff",
+          ".fpppf.",
+          ".fhhhf.",
+          ".ff.ff."]]
+TEDDY_F = {"f": FELL, "a": AUGE, "h": HAUT, "p": PINK}
+LOK = [["rrrr...yy.",
+        "rhhr...yy.",
+        "rhhr.bbbbb",
+        "rrrrbbbbbb",
+        "rrrrbbbbbb",
         "rrrrrrrrrr",
-        ".oo.oo.oo."],
-       ["rrr...gg..",
-        "rhr...gg..",
-        "rrrbbbbbb.",
-        "rrrbbbbbby",
+        ".ow.ow.ow."],
+       ["rrrr...yy.",
+        "rhhr...yy.",
+        "rhhr.bbbbb",
+        "rrrrbbbbbb",
+        "rrrrbbbbbb",
         "rrrrrrrrrr",
-        ".o..o..o.."]]
-LOK_F = {"r": ROT, "h": GELB, "g": GRAU, "b": (0, 150, 40), "y": GELB, "o": GOLD}
+        ".wo.wo.wo."]]
+LOK_F = {"r": ROT, "h": GELB, "b": BLAU, "y": GELB, "o": GOLD, "w": WEISS}
 HERZ = ["p.p", "ppp", ".p."]
-FUNKEN = [(0, -1), (1, -2), (2, -3), (3, -3), (4, -2), (5, -1)]
-DAMPF = [".ww.", "wwww", ".ww."]
-AUTO_WEG = [(6, 0), (11, 3), (27, -7), (36, 0)]      # (bis Bild, Versatz): vor, zurück, heim
+WOLKE = [".d.", "ddd", ".d."]
+RING = [".ooo.", "o...o", "o...o", "o...o", ".ooo."]
+BOGEN = [(0, 1), (1, 0), (2, 0), (3, 1), (4, 2), (5, 3)]      # Funken: Spalte ab Schlot, Zeile
+AUTO_WEG = [(8, 0), (20, -8), (24, -8), (38, 0)]              # (Bild, Versatz): hin, halten, zurück
+
+# Wichtel von vorn, 13 hoch (y 3–15), steht vor dem Band; spiegelgleich (vier verschiedene Spalten)
+WICHTEL = ["....w....",
+           "....r....",
+           "...rrr...",
+           "..rrrrr..",
+           "..hhhhh..",
+           "..hkhkh..",
+           "..gwwwg..",
+           ".gggwggg.",
+           ".ggggggg.",
+           "..yyyyy..",
+           "..ggggg..",
+           "..gg.gg..",
+           "..rr.rr.."]
+JUBEL = ["....w....",
+         "....r....",
+         "...rrr...",
+         "..rrrrr..",
+         "h.hhhhh.h",
+         "g.hkhkh.g",
+         ".ggwwwgg.",
+         "..ggwgg..",
+         "..ggggg..",
+         "..yyyyy..",
+         "..ggggg..",
+         "..gg.gg..",
+         "..rr.rr.."]
+WICHTEL_F = {"w": WEISS, "r": ROT, "h": HAUT, "k": AUGE, "g": GRUEN, "y": GOLD}
 
 
-def raum(bild, weg, faehrt):
-    """Band; Marken nur während der Fahrt (vier Muster)."""
-    bild.rechteck(0, 13, B, 1, BAND_OBEN)
-    bild.rechteck(0, 14, B, 1, BAND)
+def band(bild, weg):
+    """Band mit Nähten (wandern mit)."""
+    bild.rechteck(0, 12, B, 1, BAND_OBEN)
+    bild.rechteck(0, 13, B, 1, BAND)
     for x in range(B):
-        if faehrt and (x - weg) % 4 == 0:   # Marken nur während der Fahrt
-            bild.setze(x, 14, MARKE)
+        if (x - weg) % NAHT_ABSTAND == 0:
+            bild.setze(x, 13, NAHT)
 
 
-def kloetze(bild, cx, farben):
-    unten_l, unten_r, oben = farben
-    bild.rechteck(cx - 3, 10, 3, 3, unten_l)
-    bild.rechteck(cx + 1, 10, 3, 3, unten_r)
-    bild.rechteck(cx - 1, 7, 3, 3, oben)
+def kloetze(bild, cx, sorte):
+    links, rechts, oben = KLOETZE[sorte]
+    bild.rechteck(cx - 3, 9, 3, 3, links)
+    bild.rechteck(cx + 1, 9, 3, 3, rechts)
+    bild.rechteck(cx - 1, 6, 3, 3, oben)
 
 
-def spielzeug(bild, nr, cx, f, laeuft=False, hoch=0):
-    """Spielzeug nr (0 Auto, 1 Teddy, 2 Lok) mit Mitte cx auf dem Band."""
-    if nr == 0:
-        bild.figur(cx - 4, 8 - hoch, AUTO[(f // 2) % 2 if laeuft else 0], AUTO_F)
-    elif nr == 1:
-        bild.figur(cx - 3, 6 - hoch, TEDDY, TEDDY_F)
+def spielzeug(bild, sorte, cx, phase=0):
+    """Spielzeug sorte (0 Auto, 1 Teddy, 2 Lok) mit Mitte cx auf dem Band."""
+    if sorte == 0:
+        bild.figur(cx - 4, 7, AUTO[phase], AUTO_F)
+    elif sorte == 1:
+        bild.figur(cx - 3, 5, TEDDY[phase], TEDDY_F)
     else:
-        bild.figur(cx - 5, 7 - hoch, LOK[(f // 3) % 2 if laeuft else 0], LOK_F)
+        bild.figur(cx - 5, 5, LOK[phase], LOK_F)
 
 
-def maschine(bild, q):
-    """Maschine über M; q = Bilder seit dem Halt (None, solange das Band fährt)."""
-    if q is None or q < 6:
-        unten = 5
-    elif q < 12:
-        unten = 5 + (q - 6) * 7 // 6
-    elif q < 28:
-        unten = 12
-    elif q < 34:
-        unten = 12 - (q - 28) * 7 // 6
-    else:
-        unten = 5
-    if unten > 5:                              # Haube über dem Band
-        bild.rechteck(M - 6, 5, 13, unten - 5 + 1, HAUBE)
-        bild.rechteck(M - 6, unten, 13, 1, MASCHINE_KANTE)
-    bild.rechteck(M - 9, 0, 19, 5, MASCHINE)
-    bild.rechteck(M - 9, 4, 19, 1, MASCHINE_KANTE)
-    bild.rechteck(M - 9, 1, 19, 1, STREIFEN)          # rotes Zierband (alle Spalten gleich)
-    an = q is not None and 6 <= q < 34
-    bild.setze(M + 7, 3, (ROT if q % 4 < 2 else DUNKELROT) if an else (0, 220, 60))   # Lampe: rot bei der Arbeit, sonst grün
-    # Hebel links an der Maschine: senkrecht, wird heruntergezogen
-    zieht = q is not None and q < 8
-    bild.rechteck(HEBEL_X, 4 if zieht else 2, 1, 3, GRAU)
-    bild.setze(HEBEL_X, 7 if zieht else 1, ROT)
-    bild.setze(HEBEL_X + 1, 4, GRAU)                    # Lager an der Maschine
-    if q is not None and 13 <= q < 28:         # Funken fliegen in Bögen seitlich heraus
-        for k in range(3):
-            t = (q - 13 + k * 2) % 6
-            sx, sy = FUNKEN[t]
-            farbe = (GELB, WEISS, GOLD)[(q + k) % 3]
-            bild.setze(M - 7 - sx, 12 + sy, farbe)
-            bild.setze(M + 7 + sx, 12 + sy, farbe)
+def maschine(bild, q, sorte):
+    """Maschine über M; q = Bilder seit dem Halt (negativ, solange das Band fährt)."""
+    arbeitet = ARBEIT_AB <= q < ARBEIT_BIS
+    dy = -1 if arbeitet and (q // 3) % 2 else 0          # rumpelt
+    x0 = M - 8
+    bild.rechteck(x0 + 11, 2 + dy, 3, 3, SCHLOT)
+    bild.rechteck(x0, 5 + dy, 17, 9, MASCH)
+    bild.rechteck(x0, 14 + dy, 17, 2, SOCKEL)
+    bild.rechteck(x0, 5 + dy, 17, 1, GOLD)
+    if arbeitet:                                         # im Fenster wirbeln die Klotzfarben
+        innen = KLOETZE[sorte][(q // 2) % 3]
+        if innen == FELL:                                # Braun wäre im Fenster kaum zu sehen
+            innen = GOLD
+    elif 0 <= q < ARBEIT_AB:
+        innen = AUGE
+    else:                                                # fertig: grün, bis das Spielzeug draußen ist
+        innen = FERTIG
+    bild.rechteck(M - 1, 8 + dy, 3, 3, innen)
+    bild.figur(M - 2, 7 + dy, RING, {"o": GELB})
+    if arbeitet:                                         # Funken aus dem Schlot, je ein Bogen links/rechts
+        for k in range(2):
+            sx, sy = BOGEN[(q + 3 * k) % 6]
+            x = x0 + 14 + sx if k == 0 else x0 + 10 - sx
+            bild.setze(x, sy, (GELB, WEISS, GOLD)[(q + k) % 3])
 
 
-def pruefen(bild, nr, q, f):
-    """Der Prüf-Wichtel testet Spielzeug nr am Platz T; q = Bilder seit dem Halt."""
-    jubelt = 46 <= q < 56                      # zum Schluss: hüpft und reckt den Arm
-    oben = 3 - (1 if jubelt and (q // 3) % 2 else 0)
-    bild.figur(W2_X, oben, WICHTEL, W2)
-    if jubelt:
-        bild.setze(W2_X - 1, oben + 5, JACKE)
-        bild.setze(W2_X - 1, oben + 4, HAUT)
-    if nr == 0:                                # Auto flitzt hin und her (Fernsteuerung)
-        dx, alt = 0, (0, 0)
-        for bis, ziel in AUTO_WEG:
-            if q < bis:
-                von_q, von = alt
-                dx = round(von + (ziel - von) * (q - von_q) / (bis - von_q))
-                break
-            alt = (bis, ziel)
-        spielzeug(bild, 0, T + dx, f, laeuft=6 <= q < AUTO_WEG[-1][0])
-        if q < 40:
-            bild.setze(W2_X - 1, 9, JACKE)
-            bild.setze(W2_X - 2, 9, GRAU)      # Steuerkasten mit Antenne
-            bild.setze(W2_X - 2, 8, WEISS if 6 <= q < 36 and q % 4 < 2 else GRAU)
-    elif nr == 1:                              # Teddy brummt, Herzchen steigen
-        brummt = 8 <= q < 40
-        spielzeug(bild, 1, T, f, hoch=1 if brummt and q % 4 < 2 else 0)
-        if 4 <= q < 12:                        # drückt ihm auf den Bauch
-            bild.linie(W2_X - 1, 10, T + 4, 10, JACKE)
-            bild.setze(T + 3, 10, HAUT)
-        for k, start in enumerate((10, 18, 26, 34)):
+def versatz(q, punkte):
+    """Geradlinig zwischen den Stützpunkten (Bild, Versatz)."""
+    alt_q, alt = 0, 0
+    for bis, ziel in punkte:
+        if q < bis:
+            return round(alt + (ziel - alt) * (q - alt_q) / (bis - alt_q))
+        alt_q, alt = bis, ziel
+    return alt
+
+
+def pruefen(bild, sorte, q):
+    """Das Spielzeug am Prüfplatz T zeigt, was es kann; q = Bilder seit dem Halt."""
+    if sorte == 0:                                       # Auto rollt zur Maschine und zurück
+        dx = versatz(q, AUTO_WEG)
+        rollt = AUTO_WEG[0][0] <= q < AUTO_WEG[-1][0] and not 20 <= q < 24
+        spielzeug(bild, 0, T + dx, (q // 2) % 2 if rollt else 0)
+    elif sorte == 1:                                     # Teddy winkt, Herzchen steigen
+        winkt = 12 <= q < 44
+        spielzeug(bild, 1, T, (q // 4) % 2 if winkt else 0)
+        for k, start in enumerate((12, 22, 32)):
             t = q - start
-            if 0 <= t < 14:
-                bild.figur(T - 4 + 4 * (k % 2) + (t // 4) % 2, 4 - t // 2, HERZ,
-                           {"p": (PINK if k % 2 else ROT) if t < 9 else dimmen(PINK, 0.5)})
-    else:                                      # Lok tutet, Dampfwölkchen; der Wichtel hält sich die Ohren zu
-        dx = min(3, max(0, (q - 2) // 2)) if q < 40 else max(0, 3 - (q - 40) // 2)
-        spielzeug(bild, 2, T + dx, f, laeuft=q < 10 or 40 <= q < 48)
-        for start in (10, 17, 24, 31):
+            if 0 <= t < 16:
+                bild.figur(37 + 2 * (k % 2), 6 - t // 2, HERZ, {"p": ROT if k % 2 else PINK})
+    else:                                                # Lok dreht die Räder und dampft
+        laeuft = 10 <= q < 44
+        spielzeug(bild, 2, T, (q // 2) % 2 if laeuft else 0)
+        for start in (10, 18, 26, 34):
             t = q - start
-            if 0 <= t < 13:
-                x = T + dx + 1 - t // 3
-                farbe = WEISS if t < 8 else dimmen(WEISS, 0.5)
-                if t < 3:
-                    bild.rechteck(x, 5, 2, 2, farbe)
-                else:
-                    bild.figur(x - 1, 5 - t // 2, DAMPF, {"w": farbe})
-        if 12 <= q < 38:
-            bild.setze(W2_X - 1, 7, HAUT)
-            bild.setze(W2_X + 5, 7, HAUT)
+            if 0 <= t < 3:
+                bild.rechteck(T + 2, 3, 2, 2, WEISS)
+            elif 3 <= t < 12:
+                bild.figur(T + 1 - t // 4, 4 - t // 2, WOLKE, {"d": WEISS if t < 7 else DAMPF})
+
+
+def wichtel(bild, q):
+    """Tritt zum Prüfen zwei Schritte vor, stupst das Spielzeug an, tritt zurück und jubelt."""
+    vor = 0
+    if 2 <= q < 4 or 44 <= q < 46:
+        vor = 1
+    elif 4 <= q < 44:
+        vor = 2
+    x0 = W_X - vor
+    if 48 <= q < 60:
+        bild.figur(x0, 3 - (1 if (q - 48) // 3 % 2 == 0 else 0), JUBEL, WICHTEL_F)
+        return
+    bild.figur(x0, 3, WICHTEL, WICHTEL_F)
+    if 6 <= q < 12:                                      # Arm ausgestreckt
+        bild.setze(x0, 10, GRUEN)
+        bild.setze(x0 - 1, 10, HAUT)
 
 
 def bilder():
     liste = []
     for f in range(255):
         takt, p = divmod(f, TAKT)
-        faehrt = p < FAHRT
-        q = None if faehrt else p - FAHRT
-        versatz = max(0, FAHRT - 1 - p)
-        weg = takt * FAHRT + min(p + 1, FAHRT)
+        m = min(p + 1, FAHRT)                            # in diesem Takt gefahrene Bildpunkte
+        q = p - FAHRT                                    # Bilder seit dem Halt (negativ: fährt)
         bild = Bild(WAND)
-        neu, geprueft, raus = takt % 3, (takt - 1) % 3, (takt - 2) % 3
-        # Wichtel am Hebel (hinter dem Band)
-        bild.figur(W1_X, 3, WICHTEL, W1)
-        if q is not None and q < 8:            # zieht den Hebel
-            bild.setze(W1_X + 5, 9, W1["j"])
-            bild.setze(W1_X + 6, 8, W1["j"])
-            bild.setze(W1_X + 6, 7, HAUT)
-        elif q is not None and 34 <= q < 44:   # freut sich über das neue Spielzeug
-            bild.setze(W1_X + 5, 8, W1["j"])
-            bild.setze(W1_X + 5, 7, HAUT)
+        band(bild, takt * FAHRT + m)
+        if q < 0:
+            kloetze(bild, A - FAHRT + m, takt % 3)       # neue Klötze fahren herein
+            kloetze(bild, A + m, (takt - 1) % 3)         # Klötze fahren in die Maschine
+            spielzeug(bild, (takt - 2) % 3, M + m)       # fertiges Spielzeug kommt heraus
+            spielzeug(bild, (takt - 3) % 3, T + m)       # geprüftes fährt hinaus
         else:
-            bild.setze(W1_X + 5, 10, W1["j"])
-        if faehrt:
-            bild.figur(W2_X, 3, WICHTEL, W2)
-            kloetze(bild, M - versatz, KLOETZE[neu])
-            spielzeug(bild, geprueft, T - versatz, f)
-            spielzeug(bild, raus, T + FAHRT - versatz, f)
-        else:
-            if q < 20:
-                kloetze(bild, M, KLOETZE[neu])
-            else:
-                spielzeug(bild, neu, M, f)
-            pruefen(bild, geprueft, q, f)
-        maschine(bild, q)
-        if q is not None and 34 <= q < 42:     # neues Spielzeug glänzt
-            for dx, dy in ((-6, 6), (6, 6)):
-                bild.setze(M + dx, dy, WEISS if q % 2 else GELB)
-        raum(bild, weg, faehrt)
+            kloetze(bild, A, takt % 3)
+            pruefen(bild, (takt - 2) % 3, q)
+        maschine(bild, q, (takt - 1) % 3)
+        wichtel(bild, q)
         liste.append(bild)
     return liste

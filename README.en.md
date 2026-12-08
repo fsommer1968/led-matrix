@@ -385,13 +385,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 52.6 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | building a gingerbread house | 69.1 |
 | [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | vanilla crescents in sugar | 73.7 |
-| [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toy machine on the conveyor | 70.0 |
+| [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toy machine on the conveyor | 75.3 |
 | [`weihnachtsmann_anziehen`](vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif) | Advent | Santa getting dressed | 62.9 |
 | [`wichtelpost`](vorschau/wichtelpost_64x16_vorschau.gif) | Advent | elves sort the wish lists | 72.5 |
 | [`sternkarte`](vorschau/sternkarte_64x16_vorschau.gif) | Advent | Santa plans the route by the stars | 71.7 |
 | [`rentier_training`](vorschau/rentier_training_64x16_vorschau.gif) | Winter | reindeer warm-up | 71.8 |
-| [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | dad pulls the sledge | 63.4 |
-| [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | digging a snow tunnel | 60.1 |
+| [`schlitten_ziehen`](vorschau/schlitten_ziehen_64x16_vorschau.gif) | Winter | dad pulls the sledge | 74.7 |
+| [`schneetunnel`](vorschau/schneetunnel_64x16_vorschau.gif) | Winter | digging a snow tunnel | 50.2 |
 | [`schlittschuh_lernen`](vorschau/schlittschuh_lernen_64x16_vorschau.gif) | Winter | learning to skate | 55.3 |
 | [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | bum-sledge pile-up | 68.9 |
 | [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | chamois on the rocks | 72.6 |

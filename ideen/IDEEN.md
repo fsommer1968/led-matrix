@@ -125,13 +125,13 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 93 | zimtsterne | FEST_NEU | Weihnachtsbäckerei | Ausstechen, weiß glasieren, Stern für Stern aufs Blech | Fable xhigh | eingespielt |
 | 94 | lebkuchenhaus_bauen | FEST_NEU | Weihnachtsbäckerei | Wände werden geklebt, das Dach rutscht, mit Zuckerguss gerettet, Süßigkeiten drauf | Fable xhigh | eingespielt |
 | 95 | vanillekipferl | FEST_NEU | Weihnachtsbäckerei | Kipferl werden in Zucker gewälzt, Zuckerwolke, die Nase wird weiß | Fable xhigh | eingespielt |
-| 96 | spielzeugband | FEST_NEU | Beim Weihnachtsmann | Fließband: aus Klötzen werden Auto, Teddy, Eisenbahn, Wichtel testen | Opus 5.5 hoch | eingespielt |
+| 96 | spielzeugband | FEST_NEU | Beim Weihnachtsmann | Fließband: aus Klötzen werden Auto, Teddy, Eisenbahn, Wichtel testen | Fable xhigh | gebaut |
 | 97 | weihnachtsmann_anziehen | FEST_NEU | Beim Weihnachtsmann | Stiefel an, Gürtel zu eng, der Knopf springt ab | Opus 5.5 hoch | eingespielt |
 | 98 | wichtelpost | FEST_NEU | Beim Weihnachtsmann | Wunschzettel fliegen per Rohrpost herein, Wichtel sortieren in Fächer | Fable xhigh | eingespielt |
 | 99 | sternkarte | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann plant die Route nach den Sternen, eine Punktlinie leuchtet auf | Opus 5.5 hoch | eingespielt |
 | 100 | rentier_training | WINTER_NEU | Beim Weihnachtsmann | Rentiere machen Aufwärmübungen, eines stolpert, alle lachen | Opus 5.5 hoch | eingespielt |
-| 101 | schlitten_ziehen | WINTER_NEU | Kinder im Schnee | Papa zieht zwei Kinder auf dem Schlitten, wird müde, die Kinder schieben ihn | Opus 5.5 hoch | eingespielt |
-| 102 | schneetunnel | WINTER_NEU | Kinder im Schnee | Kinder graben einen Tunnel durch die Schneewand und treffen sich in der Mitte | Opus 5.5 hoch | eingespielt |
+| 101 | schlitten_ziehen | WINTER_NEU | Kinder im Schnee | Papa zieht zwei Kinder auf dem Schlitten, wird müde, die Kinder schieben ihn | Fable xhigh | gebaut |
+| 102 | schneetunnel | WINTER_NEU | Kinder im Schnee | Kinder graben einen Tunnel durch die Schneewand und treffen sich in der Mitte | Fable xhigh | gebaut |
 | 103 | schlittschuh_lernen | WINTER_NEU | Kinder im Schnee | Kind mit Stützpinguin auf dem Eis, wackelt, gleitet am Ende frei | Fable xhigh | eingespielt |
 | 104 | po_rutscher | WINTER_NEU | Kinder im Schnee | Kinder rasen auf Po-Rutschern den Hang hinab und landen auf einem Haufen | Fable xhigh | eingespielt |
 | 105 | gaemse | WINTER_NEU | Tiere im Winterwald | Gämse springt von Fels zu Fels, Schnee bröselt | Fable xhigh | eingespielt |

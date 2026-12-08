@@ -170,9 +170,9 @@ Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen 
 Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen um das Tännchen, bunte Noten steigen auf, und die Musik wird langsamer, bis sie stehen bleibt.  
 *A red music box with a turntable is wound up. Four small figures circle the little fir tree, colourful notes rise, and the music slows down until it stops.*
 
-**[`spielzeugband`](spielzeugband_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/spielzeugband_64x16_vorschau.gif)  
-Beim Weihnachtsmann laufen Holzklötze übers Fließband in die Spielzeugmaschine. Funken sprühen, heraus kommen Auto, Teddy und Lok, und ein Wichtel testet jedes Stück.  
-*At Santa's workshop wooden blocks ride the conveyor belt into the toy machine. Sparks fly, out come a car, a teddy and a train, and an elf tests each one.*
+**[`spielzeugband`](spielzeugband_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/spielzeugband_64x16_vorschau.gif)  
+Ein Fließband trägt drei bunte Klötze in eine lila Spielzeugmaschine, die rumpelt, Funken sprüht und im Guckfenster die Klotzfarben wirbelt, bis es grün leuchtet. Rechts kommt reihum ein rotes Auto, ein Teddy oder eine Lok heraus, und der Wichtel mit roter Zipfelmütze und weißem Bart prüft: Das Auto rollt hin und zurück, der Teddy winkt mit Herzchen, die Lok dampft. Dann jubelt der Wichtel mit hochgerissenen Armen, und das Band fährt einen Platz weiter.  
+*A conveyor belt carries three coloured blocks into a purple toy machine that rumbles, throws sparks and swirls the block colours in its porthole until it glows green. On the right a red car, a teddy or a locomotive comes out in turn, and the elf with a red pointed cap and white beard tests it: the car rolls back and forth, the teddy waves with little hearts, the locomotive puffs steam. Then the elf cheers with both arms up and the belt moves on one place.*
 
 **[`springerle`](springerle_64x16.gif)** · 45.8 KB · [Vorschau / preview](../vorschau/springerle_64x16_vorschau.gif)  
 Zwei Hände drücken ein dunkles Holzmodel mit Herz, Stern und Tanne auf den Teigstreifen, ein Messer schneidet ihn in drei große Springerle. Über Nacht zieht die Mondsichel darüber und die Plätzchen trocknen weiß; im glühenden Ofen geht eins nach dem anderen auf und hebt sich auf sein goldgelbes Füßchen. Zum Schluss dampfen sie, das Blech fährt hinaus und das Nudelholz rollt den nächsten Teig aus.  
@@ -640,9 +640,9 @@ Am verschneiten Schwarzwaldhang werden Skifahrer nacheinander vom Schlepplift ho
 Ein Wichtel testet den neuen Schlitten: Startampel, das Rentier zieht an und das Gespann saust los. Die Kurve ist zu schnell, der Wichtel fliegt im Salto in den Schneehaufen und zeigt Daumen hoch.  
 *An elf test-drives the new sleigh: a starting light, the reindeer pulls and off they go. The bend is taken too fast, the elf somersaults into a snowdrift and gives a thumbs-up.*
 
-**[`schlitten_ziehen`](schlitten_ziehen_64x16.gif)** · 63.4 KB · [Vorschau / preview](../vorschau/schlitten_ziehen_64x16_vorschau.gif)  
-Papa zieht seine zwei Kinder auf dem Holzschlitten den Waldweg entlang und wird immer langsamer. Schließlich bleibt er schnaufend stehen, und die Kinder schieben ihn an.  
-*Dad pulls his two children on a wooden sledge along the forest path, getting slower and slower. Finally he stops, out of breath, and the children push him along.*
+**[`schlitten_ziehen`](schlitten_ziehen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/schlitten_ziehen_64x16_vorschau.gif)  
+In der Abenddämmerung zieht Papa mit roter Bommelmütze seine zwei Kinder auf dem Holzschlitten am Waldrand entlang, wird immer langsamer und bleibt gebückt und schnaufend stehen. Die Kinder springen ab und winken ihn her, er schlurft zurück und plumpst auf den Schlitten. Dann schieben ihn die beiden immer schneller rechts aus dem Bild, und Papa reißt die Arme hoch.  
+*At dusk Dad in a red bobble hat pulls his two children on a wooden sled along the edge of the forest, gets slower and slower and stops, bent over and panting. The children jump off and wave him over, he trudges back and flops onto the sled. Then the two push him faster and faster out of the picture to the right, and Dad throws his arms up.*
 
 **[`schlittenflug`](schlittenflug_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schlittenflug_64x16_vorschau.gif)  
 Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wirft Geschenke in die Kamine, und die Fenster leuchten bunt auf.  
@@ -716,9 +716,9 @@ Ein Wanderer mit Schneeschuhen stapft am späten Nachmittag den verschneiten Han
 Ein Schwarzwaldhaus mit warmen Fenstern steht im Schneesturm, die Tannen biegen sich und ein Fensterladen klappert. Dann legt sich der Sturm und es wird still.  
 *A Black Forest farmhouse with warm windows stands in a snowstorm while the firs bend and a shutter rattles. Then the storm dies down and everything goes quiet.*
 
-**[`schneetunnel`](schneetunnel_64x16.gif)** · 60.1 KB · [Vorschau / preview](../vorschau/schneetunnel_64x16_vorschau.gif)  
-Zwei Kinder graben von beiden Seiten einen Tunnel durch eine dicke Schneewand. In der Mitte treffen sie sich und jubeln.  
-*Two children dig a tunnel through a thick snow wall from both sides. They meet in the middle and cheer.*
+**[`schneetunnel`](schneetunnel_64x16.gif)** · 50.2 KB · [Vorschau / preview](../vorschau/schneetunnel_64x16_vorschau.gif)  
+Zwei Kinder mit Bommelmütze und Schaufel knien links und rechts vor einer hohen Schneewand und graben sich Stich für Stich hinein, die Schneebrocken fliegen hinter ihnen aus dem Loch. In der Mitte bricht die letzte Schicht, die beiden jubeln mit erhobenen Armen und klatschen ab. Danach krabbeln sie hinaus, winken und gehen heim; in der Nacht mit Mond, Sternen und Flocken weht der Tunnel wieder zu.  
+*Two children in bobble hats kneel with their shovels on the left and right of a tall snow wall and dig their way in stroke by stroke, lumps of snow flying out of the hole behind them. In the middle the last layer breaks, the two cheer with raised arms and high-five. Then they crawl back out, wave and walk home; at night, with moon, stars and snowflakes, the tunnel drifts shut again.*
 
 **[`schwaene`](schwaene_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/schwaene_64x16_vorschau.gif)  
 Zwei Schwäne gleiten über das offene Wasser des Sees. Einer stemmt sich aufs Eis, schlittert unelegant und landet auf dem Bauch.  
