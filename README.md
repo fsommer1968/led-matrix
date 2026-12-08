@@ -397,8 +397,8 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`po_rutscher`](vorschau/po_rutscher_64x16_vorschau.gif) | Winter | Po-Rutscher-Knäuel | 68.9 |
 | [`gaemse`](vorschau/gaemse_64x16_vorschau.gif) | Winter | Gämsen im Fels | 72.6 |
 | [`hirsch`](vorschau/hirsch_64x16_vorschau.gif) | Winter | Hirsch auf der Lichtung | 71.7 |
-| [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | Eisvogel am Eisloch | 65.5 |
-| [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | Raben streiten um die Nuss | 45.7 |
+| [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | Eisvogel am Eisloch | 66.1 |
+| [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | Raben streiten um die Nuss | 63.7 |
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | Dachs schaut aus dem Bau | 68.3 |
 | [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | Eisbrecher im Packeis | 57.6 |
 | [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | Polarfuchs im Schneesturm | 56.7 |

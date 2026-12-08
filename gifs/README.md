@@ -404,9 +404,9 @@ Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See 
 Zwei Spieler schießen beim Eisstockschießen ihre Stöcke zur gelben Daube. Der erste Stock bleibt dicht davor liegen, der zweite stößt ihn weg – Jubel und Kopfschütteln.  
 *Two players take turns at Bavarian curling, sliding their stocks towards the yellow target. The first stops right next to it, the second knocks it away – cheers and head-shaking.*
 
-**[`eisvogel`](eisvogel_64x16.gif)** · 65.5 KB · [Vorschau / preview](../vorschau/eisvogel_64x16_vorschau.gif)  
-Ein Eisvogel sitzt in der Dämmerung auf einem Zweig über dem zugefrorenen Bach. Er stößt ins Eisloch und kommt mit einem Fisch zurück.  
-*At dusk a kingfisher sits on a branch above the frozen stream. It dives into a hole in the ice and comes back with a fish.*
+**[`eisvogel`](eisvogel_64x16.gif)** · 66.1 KB · [Vorschau / preview](../vorschau/eisvogel_64x16_vorschau.gif)  
+Ein Eisvogel sitzt nachts auf einem verschneiten Ast über dem zugefrorenen Bach, unter dem Eis schwimmt ein silberner Fisch heran und bleibt unter dem Eisloch stehen. Der Vogel fliegt über das Loch, rüttelt kurz und stößt senkrecht hinein, dass das Wasser spritzt, taucht mit dem Fisch im Schnabel wieder auf und fliegt zum Ast zurück. Dort schlägt er den Fisch auf den Ast, schluckt ihn und dreht sich wieder zum Loch, während der nächste Fisch heranschwimmt.  
+*A kingfisher sits at night on a snowy branch above the frozen stream while a silver fish swims in under the ice and stops below the ice hole. The bird flies over the hole, hovers briefly and plunges straight in with a splash, then comes back up with the fish in its beak and flies back to the branch. There it beats the fish on the branch, swallows it and turns towards the hole again as the next fish swims in.*
 
 **[`eiszapfen`](eiszapfen_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/eiszapfen_64x16_vorschau.gif)  
 Morgensonne an der Dachrinne: Eiszapfen glitzern vor dem Morgenrot, Schmelzwasser tropft in den Schnee. Am großen Zapfen gefriert ein Tropfen nach dem anderen, bis er zu schwer wird und abbricht.  
@@ -588,9 +588,9 @@ Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen 
 Eine Weihnachtspyramide aus dem Erzgebirge auf der Fensterbank: Vier Kerzen treiben das Flügelrad an. Unten ziehen Hirten und Schafe um die Krippe, oben drei Engel.  
 *A Christmas pyramid from the Ore Mountains on the windowsill: four candles drive the propeller. Below, shepherds and sheep circle the manger, and three angels turn above.*
 
-**[`raben`](raben_64x16.gif)** · 45.7 KB · [Vorschau / preview](../vorschau/raben_64x16_vorschau.gif)  
-Ein Rabe legt eine Nuss in den Schnee, ein zweiter will sie haben, und beide zerren daran. Da schnappt ein dritter sie weg und fliegt davon.  
-*A raven drops a nut in the snow, a second one wants it and both tug at it. Then a third swoops in, grabs it and flies off.*
+**[`raben`](raben_64x16.gif)** · 63.7 KB · [Vorschau / preview](../vorschau/raben_64x16_vorschau.gif)  
+Zwei schwarze Raben hüpfen im Dämmerlicht von links und rechts zu einer Nuss im Schnee, picken danach, krächzen sich an, zerren sie hin und her und springen flatternd gegeneinander an, dass die Federn fliegen. Ein dritter Rabe stößt neben dem Mond herab, schnappt die Nuss und fliegt mit ihr über die geduckten Streithähne davon; die beiden schauen ihm nach, lassen die Köpfe hängen und hüpfen fort. Der Dieb zieht noch einmal vor dem Mond vorbei, krächzt und verliert die Nuss, die zurück in den Schnee fällt.  
+*Two black ravens hop in at dusk from left and right towards a nut in the snow, peck at it, caw at each other, tug it back and forth and jump at each other with flapping wings until feathers fly. A third raven swoops down beside the moon, snatches the nut and flies off with it over the two ducking squabblers; they gaze after it, hang their heads and hop away. The thief passes in front of the moon once more, caws and loses the nut, which drops back into the snow.*
 
 **[`raeuchermann`](raeuchermann_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/raeuchermann_64x16_vorschau.gif)  
 Ein Räuchermännchen aus dem Erzgebirge mit hohem Hut und Pfeife steht auf der Fensterbank. Immer wieder glimmt es im Bauch auf, und ein Rauchkringel steigt aus seinem Mund und zieht davon.  
