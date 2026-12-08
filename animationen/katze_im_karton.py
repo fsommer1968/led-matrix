@@ -1,405 +1,315 @@
-"""Katze im Karton: In der Weihnachtsstube steht ein großes rotes Paket mit goldener Schleife, das
-Licht geht an. Ein Kind kommt herein, hüpft vor Freude, zieht die Schleife ab und reißt das Papier
-in fünf Zügen herunter (Fetzen fliegen und bleiben auf dem Teppich liegen). Darunter ein graublauer
-Karton; die Klappen gehen auf, das Kind hebt einen Kratzbaum mit Bommel heraus und stellt ihn stolz
-auf. Die grau getigerte Katze steht auf, geht am Karton vorbei zum Kratzbaum, schnuppert kurz –
-und wendet sich ab. Sie springt in den leeren Karton, nur Ohren und Augen schauen heraus, sie
-schnurrt (kleine Herzchen). Das Kind zuckt mit den Schultern und setzt sich lachend daneben, die
-Katze schließt die Augen, das Licht geht aus, nur die Lichter am Christbaum leuchten. Die Runde
-geht ohne Sprung in sich über – 255 Bilder.
+"""Katze im Karton: In der Weihnachtsstube geht das Licht an, vor dem Christbaum steht ein großes
+rotes Paket mit goldener Schleife, daneben sitzt die rote Katze. Ein Kind läuft herein, freut sich,
+wirft die Schleife hinter sich und reißt das Papier in drei Zügen ab. Aus dem Karton hebt es einen
+Kratzbaum mit Spielball, stellt ihn neben sich und zeigt darauf. Die Katze kommt, schnuppert am
+Ball, dreht um – und springt in den leeren Karton. Der Karton rumpelt, dann schauen Kopf, Pfoten
+und Schwanz heraus, Herzchen steigen auf; das Kind zuckt mit den Schultern. Das Licht geht aus, im
+Dunkeln leuchten nur die Baumlichter und kurz die Katzenaugen – 255 Bilder, die Runde schließt im
+Dunkeln.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbige Wand und Teppich, Karton und Papier als
-einfarbige Flächen, wenige Goldtupfen, je Riss nur vier Fetzen, der Baum in einer Farbe; das
-Ausblenden geschieht in deutlichen Stufen.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum einfarbige Wand und einfarbiger Teppich, Paket und
+Karton als glatte Flächen, drei Fetzen und eine Schleife am Boden, ein schmaler Baum am Rand mit
+fünf Lichtern; hell, halb und dunkel in drei deutlichen Stufen.
 """
-import math
-import random
-
-from basis import B, GELB, HAUT, Bild, dimmen
+from basis import B, H, GELB, HAUT, LILA, PINK, SCHWARZ, WEISS, Bild, dimmen
 
 NAME = "katze_im_karton"
 TITEL = "Die Katze will lieber den Karton"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-WAND = (12, 8, 30)
-TEPPICH = (45, 40, 80)                         # Zeilen 14–15, gedämpft
-TANNE = (0, 105, 30)
-STAENDER = (95, 95, 110)
-LICHT = (255, 200, 80)
-KUGEL_FARBEN = [(0, 150, 255), (255, 0, 140)]
-PAPIER = (210, 0, 30)                          # Geschenkpapier rot mit Goldtupfen
-PAPIER_HELL = (255, 70, 110)
+WAND = (10, 6, 30)
+BODEN = (38, 28, 70)                           # Teppich, Zeilen 14–15, gedämpft
+KARTON = (52, 24, 2)                           # dunkles Braun (leuchtet sonst orange)
+KARTON_HELL = (90, 46, 8)                      # Oberkante und Klappen
+PAPIER = (200, 0, 20)
 BAND = (255, 170, 0)
-KARTON = (70, 85, 120)                         # graublau gedämpft (Braun leuchtete orange)
-KANTE = (125, 140, 175)
-INNEN = (22, 25, 45)
-KLAPPE = (100, 115, 150)
-PLUESCH = (120, 40, 190)                       # Kratzbaum: lila Plüsch, graue Sisalsäule
-SISAL = (150, 145, 130)
-SCHNUR = (110, 110, 125)
-BOMMEL = (255, 0, 40)
-FELL = (170, 170, 185)                         # grau getigerte Katze
-STREIFEN = (80, 80, 100)
-AUGE = (170, 255, 60)
-HERZ = (255, 30, 120)
-HAAR = (240, 190, 30)                          # Kind: blond, grüner Pulli, blaue Hose
-PULLI = (0, 170, 60)
+FELL = (255, 105, 0)                           # rote Katze
+STREIF = (185, 55, 0)
+AUGE = (0, 70, 20)
+AUGE_NACHT = (60, 255, 60)
+PULLI = (0, 190, 70)
 HOSE = (0, 70, 220)
-SCHUH = (200, 0, 40)
-KIND_AUGE = (40, 20, 10)
-MUND = (150, 0, 30)
+HAAR = (255, 210, 0)
+KIND_AUGE = (50, 25, 10)
+SISAL = (150, 130, 90)
+SCHNUR = (90, 90, 100)
+TANNE = (0, 105, 30)
+TANNE_NACHT = (0, 40, 12)
+STAMM = (49, 19, 0)
+LICHTER = [(59, 3, (255, 200, 80), 15, 0), (58, 6, (255, 0, 40), 17, 5), (61, 8, (0, 150, 255), 15, 7),
+           (57, 10, (255, 200, 80), 17, 11), (61, 12, (255, 0, 140), 15, 3)]   # x, y, Farbe, Periode, Phase
 
-# ── Ablauf (Bildnummern) ───────────────────────────────────────────
-KOMMT, STEHT, SCHLEIFE = 8, 30, 42             # Kind kommt herein, hüpft, zieht die Schleife ab
-RISSE = [54, 62, 70, 78, 86]                   # fünf Risse ins Papier
-FRONT = [-3, 1, 4, 7, 10, 14]                  # Risskante (Spalte im Paket) vor/nach jedem Riss
-KLAPPEN = (96, 100)                            # Klappen halb, ganz offen
-HEBT, TRAEGT, STELLT = 106, 113, 127           # Kratzbaum heraus, nach links, steht
-STOLZ = 128
-STEHT_AUF, SCHNUPPERT, WENDET, SPRINGT = 140, 164, 178, 182
-OHREN, AUGEN_AUF = 196, 200
-ZUCKT, GEHT_HIN, SITZT = 194, 206, 222
-AUGEN_ZU = 238
-AUS = [(240, 0.75), (243, 0.5), (246, 0.3), (249, 0.15), (251, 0.0)]
-AN = [(0, 0.0), (2, 0.15), (4, 0.3), (6, 0.5), (8, 0.75), (10, 1.0)]
+# ── Zeitplan (Bildnummern) ─────────────────────────────────────────
+HALB_AN, HELL = 3, 6                           # Licht geht an
+KOMMT, DA = 4, 24                              # Kind läuft herein
+SCHLEIFE = 32                                  # greift die Schleife, ab +3 fliegt sie
+REISSEN, RISS = 42, 9                          # drei Risse zu je neun Bildern
+KLAPPEN = 69                                   # Klappen gehen auf
+HEBEN = 79                                     # Kratzbaum steigt aus dem Karton
+TRAGEN, SENKEN, STEHT = 89, 101, 108           # nach links tragen, absetzen
+ZEIGEN = 113
+KATZE_AUF, KATZE_DA = 116, 142                 # Katze steht auf und geht zum Kratzbaum
+WENDE, ZURUECK, HOCKE = 154, 156, 164          # dreht um, geht vor den Karton, duckt sich
+SPRUNG, DRIN = 168, 176                        # springt hinein
+SCHAUT = 184                                   # Kopf taucht auf
+HALB_AUS, DUNKEL, AUGEN_ZU = 239, 243, 249
 
-PX, PB, PY = 24, 14, 7                         # Paket/Karton: linke Kante, Breite, Oberkante
-MX = PX + PB // 2 - 1                          # Band auf MX, MX + 1
-KIND_X = 19                                    # hier steht das Kind beim Auspacken
-KB_X = 8                                       # hier steht der Kratzbaum
-M = 62                                         # Christbaum in der Ecke rechts (mittlere Spalten 62, 63)
-# halbe Breite in Zeile 1…11, immer gerade: je zwei Nachbarspalten sind gleich (Kugeln genau auf einem Paar)
-STUFEN = [0, 0, 2, 2, 4, 2, 4, 4, 6, 4, 6]
-LICHTER = [(0, 2, 0), (-3, 6, 1), (0, 8, 2), (-5, 11, 1), (-1, 11, 0)]
-KUGELN = [(-2, 4, 0), (-4, 9, 1)]
-TUPFEN = [(27, 8), (35, 9), (25, 12), (34, 12)]
-ZACKEN = [0, 1, 0, 2, 1, 0, 2]                 # Risskante, Zeile 7…13
+KX, KY, KB, KH = 27, 7, 16, 8                  # Karton: links, oben, Breite, Höhe
+GRENZEN = [KX, KX + 5, KX + 11, KX + KB]       # so weit ist das Papier nach jedem Riss ab
+FETZEN_ZIEL = [(13, 15), (0, 15), (9, 15)]     # dort bleiben die Fetzen liegen (x, Zeile)
+BAUM_KARTON, BAUM_ENDE = 28, 16                # Kratzbaum: x im Karton und am Platz
+KIND_KARTON, KIND_ENDE = 20, 8
+KATZE_SITZ, KATZE_START, KATZE_NASE, KATZE_VOR = 44, 43, 24, 29
+KOPF_X, SCHWANZ_X = 31, 40                     # Katze im Karton
 
 # ── Figuren ────────────────────────────────────────────────────────
-# Kind (Blick nach rechts): h Haar, s Haut, a Auge, m Mund, j Pulli, b Hose, f Schuhe
-KOPF = [".hh.", "hhs.", "hsa.", ".ss."]
-KOPF_LACHT = [".hh.", "hhs.", "hsa.", ".sm."]
-RUMPF = ["jjj.", "jjj.", "jjj.", "bbb."]
-BEINE = [["b.b.", "f.f."], [".b..", ".f.."]]
-SITZEND = ["jjj...", "jjj...", "jjj...", "bbbbbf"]
-KIND_FARBEN = {"h": HAAR, "s": HAUT, "a": KIND_AUGE, "m": MUND, "j": PULLI, "b": HOSE, "f": SCHUH,
-               "g": HAUT}
-# Hände je Haltung: (dx, dy, Zeichen) vom Kopf links oben
-ARME = {"unten": [],
-        "vor": [(3, 5, "j"), (4, 5, "g")],
-        "zieht": [(3, 6, "g")],
-        "hoch": [(-1, 4, "j"), (-2, 3, "j"), (-2, 2, "g"), (3, 4, "j"), (4, 3, "j"), (4, 2, "g")],
-        "haelt": [(3, 4, "j"), (4, 3, "g")],
-        "zuckt": [(-1, 5, "j"), (-2, 4, "g"), (3, 5, "j"), (4, 4, "g")],
-        "bauch": [(3, 6, "g")]}
+# Katze sitzt (von vorn): o Fell, a Auge, w weiß
+SITZT = ["o.....o.", "oo...oo.", "ooooooo.", "ooaoaoo.", "ooowooo.", ".ooooo..", ".oowoo.o", ".ooooooo"]
+# Katze geht (Blick nach links), Schwanz steil nach oben; d Streifen
+GEHT = [["o.o.......w", "ooo.......o", "oao.......o", "ooodododoo.", ".ooooooooo.", ".o.o...o.o.", ".w.w...w.w."],
+        ["o.o.......w", "ooo.......o", "oao.......o", "ooodododoo.", ".ooooooooo.", "..o.....o..", "..w.....w.."]]
+KOPF = SITZT[:5]                               # schaut aus dem Karton
+KOPF_ZU = SITZT[:3] + ["oodoodo.", "ooowooo."]  # blinzelt
+KOPF_OHR = ["o......."] + SITZT[1:5]             # ein Ohr zuckt
+KATZE_FARBEN = {"o": FELL, "a": AUGE, "w": WEISS, "d": STREIF}
+HERZ = ["p.p", "ppp", ".p."]
 
-# Katze (Blick nach rechts): k Fell, d Streifen, a Auge, t Schwanz
-SITZT_FIG = [["....k.k", "....kkk", "....kak", "...kkk.", "..kdkdk", "tkkdkkk"],
-             ["....k.k", "....kkk", "....kak", "t..kkk.", ".tkdkdk", ".kkdkkk"]]
-BLINZELT = ["....k.k", "....kkk", "....kdk", "...kkk.", "..kdkdk", "tkkdkkk"]
-GEHT_FIG = [["t......k.k", "t......kak", ".kkdkdkkk.", ".kkkkkkk..", ".k.k..k.k."],
-            ["t......k.k", ".t.....kak", ".kkdkdkkk.", ".kkkkkkk..", "..kk..kk.."]]
-SCHNUPPERT_FIG = ["t.........", ".t........", ".kkdkdkk.k", ".kkkkkkkkk", ".k.k..kkak"]
-SPRUNG_FIG = ["......k.k", "tt....kak", "..kdkdkk.", ".k.....k."]
-KOPF_KATZE = ["k...k", "kkkkk", "kakak"]
-KOPF_ZU = ["k...k", "kkkkk", "kdkdk"]
-KATZE = {"k": FELL, "d": STREIFEN, "a": AUGE, "t": FELL}
-SITZ_X = 43                                    # Platz der Katze vor dem Christbaum
-# Sprung in den Karton: (x, y) der Figur; ab dem Scheitel hinter der Vorderwand
-SPRUNG = [(19, 10), (20, 8), (22, 6), (23, 4), (25, 3), (26, 3), (27, 4), (28, 6), (28, 8)]
-
-# Kratzbaum 8 breit, 9 hoch: P Plüsch, S Sisal (Bommel extra, er pendelt)
-KRATZBAUM = ["PPPPPP..", "PPPPPP..", "..SS....", "..SS....", "..SS....", "..PPPPPP", "..SS....",
-             "..SS....", "PPPPPPPP"]
-# Weg des Kratzbaums: (Bild, linke Kante, Unterkante)
-KB_WEG = [(HEBT, 26, 15), (TRAEGT, 26, 7), (117, 21, 6), (122, 13, 9), (STELLT, KB_X, 13)]
-
-HERZ_FIG = ["k.k", "kkk", ".k."]
-HERZEN = [204, 214, 224, 234]
+# Kind (Blick nach rechts), 10 hoch: y Haar, s Haut, a Auge, j Pulli, b Hose
+RUMPF = [".yyy.", ".yyy.", ".ssa.", ".sss.", ".jjj.", ".jjj.", ".jjj.", ".bbb."]
+BEINE = [[".b.b.", ".b.b."], [".bbb.", "..b.."]]
+ARME = {                                       # (dx, dy, Zeichen), dx 0–4 ist die Figur
+    "unten": [(0, 4, "j"), (0, 5, "j"), (0, 6, "s"), (4, 4, "j"), (4, 5, "j"), (4, 6, "s")],
+    "hoch": [(0, 4, "j"), (0, 3, "j"), (0, 2, "j"), (0, 1, "s"), (4, 4, "j"), (4, 3, "j"), (4, 2, "j"), (4, 1, "s")],
+    "vor": [(0, 4, "j"), (0, 5, "j"), (4, 5, "j"), (5, 5, "j"), (6, 5, "s")],
+    "vor_hoch": [(0, 4, "j"), (4, 4, "j"), (5, 3, "j"), (6, 2, "s")],
+    "schulter": [(0, 4, "j"), (-1, 4, "j"), (-1, 3, "s"), (4, 4, "j"), (5, 4, "j"), (5, 3, "s")],
+}
+KIND_FARBEN = {"y": HAAR, "s": HAUT, "a": KIND_AUGE, "j": PULLI, "b": HOSE}
 
 
 def lichtstufe(f):
-    stufe = 1.0
-    for start, wert in (AN if f < 128 else AUS):
-        if f >= start:
-            stufe = wert
-    return stufe
+    if f < HALB_AN or f >= DUNKEL:
+        return 0
+    return 0.4 if f < HELL or f >= HALB_AUS else 1
 
 
-def zeichne(bild, x0, y0, zeilen, farben, spiegeln=False):
-    bild.figur(round(x0), round(y0), zeilen, farben, spiegeln)
+def bogen(x0, y0, x1, y1, hoch, a):
+    """Punkt auf einem Wurfbogen von (x0, y0) nach (x1, y1), a von 0 bis 1."""
+    return round(x0 + (x1 - x0) * a), round(y0 + (y1 - y0) * a - hoch * 4 * a * (1 - a))
 
 
-# ── Kulisse ────────────────────────────────────────────────────────
-def christbaum(bild):
-    for r, k in enumerate(STUFEN):
-        bild.rechteck(M - k, 1 + r, 2 + 2 * k, 1, TANNE)
-    for x, y, i in KUGELN:
-        bild.rechteck(M + x, y, 2, 2, KUGEL_FARBEN[i])
-    bild.rechteck(M - 1, 12, 4, 2, STAENDER)
-
-
-def lichter(bild, f):
-    bild.rechteck(M, 0, 2, 1, GELB)                                  # Stern auf der Spitze
-    for x, y, gruppe in LICHTER:                                     # eine Gruppe ruht, alle 1,7 s
-        if (f // 17) % 3 != gruppe:
-            bild.setze(M + x, y, LICHT)
-
-
-# ── Papier und Fetzen ──────────────────────────────────────────────
-def front(f):
-    """Risskante (Spalte im Paket): bis hierhin ist das Papier ab."""
-    wert = FRONT[0]
-    for i, t in enumerate(RISSE):
-        if f >= t:
-            wert = FRONT[i] + (FRONT[i + 1] - FRONT[i]) * min(1, (f - t + 1) / 3)
-    return wert
-
-
-# Fetzen und Schleife landen alle auf einem Häufchen links neben dem Kind (spart Speicher)
-# zwei Sorten Spalten (eine oder zwei Zeilen hoch), liegend alle in Papierrot
-HAEUFCHEN = [(14, 15), (13, 15), (15, 15), (14, 14), (12, 15), (16, 15), (13, 14), (15, 14),
-             (11, 15), (17, 15), (12, 14), (16, 14), (10, 15), (18, 15), (9, 15)]
-LANDET = 9                                     # so viele Bilder fliegt ein Fetzen
-
-
-def _fetzen():
-    z = random.Random(154)
-    liste = []
-    platz = iter(HAEUFCHEN)
-    for i, t in enumerate(RISSE):
-        kante = PX + FRONT[i + 1]
-        for k in range(3):
-            liste.append((t + k, min(kante, PX + PB - 1) - z.randrange(3), PY + z.randrange(7),
-                          next(platz), z.choice([4, 5, 6])))
-    return liste
-
-
-FETZEN = _fetzen()
-
-
-def fetzen_ort(fz, f):
-    """Ort eines Fetzens in Bild f und ob er schon liegt (None vor dem Riss): fliegt im Bogen
-    über das Kind auf das Häufchen."""
-    t0, x0, y0, (x1, y1), hoch = fz
-    t = f - t0
-    if t < 0:
-        return None
-    if t >= LANDET:
-        return x1, y1, True
-    a = t / LANDET
-    return round(x0 + (x1 - x0) * a), round(y0 + (y1 - y0) * a - hoch * 4 * a * (1 - a)), False
-
-
-def schleife_ort(f):
-    """Die abgezogene Schleife fliegt über das Kind hinweg links aus dem Bild (None: weg)."""
-    t = f - SCHLEIFE
-    if t < 0:
-        return MX - 2, PY - 3
-    if t >= 12:
-        return None
-    a = t / 12
-    return round(MX - 2 - 34 * a), round(PY - 3 + 4 * a - 16 * a * (1 - a))
+def christbaum(bild, f, stufe):
+    """Schmaler Baum am rechten Rand; im Dunkeln bleibt er als Schatten, die Lichter leuchten voll."""
+    gruen = TANNE if stufe == 1 else TANNE_NACHT
+    for y in range(1, 14):
+        halb = min(4, (y - 1) // 3)
+        bild.rechteck(59 - halb, y, 2 * halb + 1, 1, gruen)
+    bild.setze(59, 14, STAMM if stufe == 1 else SCHWARZ)
+    bild.setze(59, 0, GELB)
+    for x, y, farbe, periode, phase in LICHTER:
+        bild.setze(x, y, farbe if (f + phase) % periode < periode - 4 else dimmen(farbe, 0.4))
 
 
 def schleife(bild, x, y):
-    bild.figur(x, y, ["bb..bb", "bbbbbb", "..bb.."], {"b": BAND})
+    bild.figur(x, y, ["gg..gg", ".gggg."], {"g": BAND})
 
 
-def paket(bild, f):
-    """Paket (Papier, Band, Schleife) bzw. geschlossener Karton, solange er zu ist."""
-    bild.rechteck(PX, PY, PB, PB // 2, KARTON)
-    bild.rechteck(PX, PY, PB, 1, KANTE)
-    kante = front(f)
-    for y in range(PY, PY + 7):
-        for x in range(PX, PX + PB):
-            if x - PX >= kante + ZACKEN[y - PY]:
-                bild.setze(x, y, PAPIER)
-    for x, y in TUPFEN:
-        if x - PX >= kante + ZACKEN[y - PY]:
-            bild.setze(x, y, BAND)
-    if f < SCHLEIFE + 2:                                             # Band, bis die Schleife fliegt
-        bild.rechteck(MX, PY, 2, 7, BAND)
-        bild.rechteck(PX, PY + 3, PB, 1, BAND)
-    if f < SCHLEIFE:
-        schleife(bild, MX - 2, PY - 3)
+def reste(bild, f):
+    """Was auf dem Teppich liegen bleibt: Schleife und Papierfetzen."""
+    if f >= SCHLEIFE + 10:
+        bild.rechteck(4, 15, 4, 1, BAND)
+    for k, (x, y) in enumerate(FETZEN_ZIEL):
+        if f >= REISSEN + k * RISS + 10:
+            bild.rechteck(x, y, 3, 1, PAPIER)
 
 
-def karton_offen(bild, f, innen):
-    """Offener Karton: Innenseite, was darin steckt (innen), Vorderwand, Klappen."""
-    halb = f < KLAPPEN[1]
-    bild.rechteck(PX, PY, PB, 1, INNEN)
-    bild.setze(PX, PY, KANTE)
-    bild.setze(PX + PB - 1, PY, KANTE)
-    innen()
-    bild.rechteck(PX, PY + 1, PB, 6, KARTON)
-    bild.rechteck(PX, PY + 1, PB, 1, KANTE)
-    if halb:                                                         # Klappen stehen senkrecht
-        bild.rechteck(PX, PY - 2, 1, 2, KLAPPE)
-        bild.rechteck(PX + PB - 1, PY - 2, 1, 2, KLAPPE)
-    else:                                                            # Klappen fallen nach außen
-        for k in range(2):
-            bild.setze(PX - 1 - k, PY - 1 - k, KLAPPE)
-            bild.setze(PX + PB + k, PY - 1 - k, KLAPPE)
+def fliegendes(bild, f):
+    """Schleife und Fetzen im Flug (über die Schulter des Kindes nach links)."""
+    if SCHLEIFE + 3 <= f < SCHLEIFE + 10:
+        x, y = bogen(KX + 5, KY - 2, 3, 13, 5, (f - SCHLEIFE - 3) / 7)
+        schleife(bild, x, y)
+    elif f < SCHLEIFE + 3:
+        schleife(bild, KX + 5, KY - 2)
+    for k, (zx, zy) in enumerate(FETZEN_ZIEL):
+        t = f - (REISSEN + k * RISS + 3)
+        if 0 <= t < 7:
+            x, y = bogen(GRENZEN[k], KY + 2, zx, zy - 1, 7, t / 7)
+            bild.rechteck(x, y, 3, 2, PAPIER)
+            if k == 1:
+                bild.setze(x + 1, y, BAND)
 
 
-# ── Kratzbaum ──────────────────────────────────────────────────────
-def kb_ort(f):
-    if f >= STELLT:
-        return KB_X, 13
-    for (t0, x0, y0), (t1, x1, y1) in zip(KB_WEG, KB_WEG[1:]):
-        if t0 <= f < t1:
-            a = (f - t0) / (t1 - t0)
-            return round(x0 + (x1 - x0) * a), round(y0 + (y1 - y0) * a)
-    return None
+def karton(bild, f, dx):
+    """Paket, je nach Stand eingepackt, halb ausgepackt oder offener Karton mit Klappen."""
+    x0 = KX + dx
+    bild.rechteck(x0, KY, KB, KH, KARTON)
+    bild.rechteck(x0, KY, KB, 1, KARTON_HELL)
+    risse = sum(1 for k in range(3) if f >= REISSEN + k * RISS + 3)
+    for y in range(KY, KY + KH):
+        ab = GRENZEN[risse] + (y % 2 if 0 < risse < 3 else 0)        # gezackte Risskante
+        for x in range(ab, KX + KB):
+            band = x in (KX + 7, KX + 8) or y == KY + 3
+            bild.setze(x, y, BAND if band else PAPIER)
+    if KLAPPEN <= f < KLAPPEN + 5:                                   # Klappen stehen hoch
+        bild.rechteck(x0, KY - 2, 1, 2, KARTON_HELL)
+        bild.rechteck(x0 + KB - 1, KY - 2, 1, 2, KARTON_HELL)
+    elif f >= KLAPPEN + 5:                                           # Klappen nach außen
+        for k in (1, 2):
+            bild.setze(x0 - k, KY - k, KARTON_HELL)
+            bild.setze(x0 + KB - 1 + k, KY - k, KARTON_HELL)
 
 
-def bommel_pendel(f):
-    if HEBT <= f < STELLT:
-        return 1 if f >= TRAEGT else 0                               # schleift beim Tragen nach
-    for start, weite, dauer in ((STELLT, 1.4, 24), (SCHNUPPERT + 2, 1.0, 14)):
-        t = f - start
-        if 0 <= t < dauer:
-            return round(weite * (1 - t / dauer) * math.sin(2 * math.pi * t / 8))
-    return 0
+def baum_ort(f):
+    """Kratzbaum: (x, unterste Zeile) oder None, solange er noch im Karton liegt."""
+    if f <= HEBEN + 2:
+        return None
+    if f <= TRAGEN:
+        return BAUM_KARTON, max(KY, 14 - (f - HEBEN - 2))
+    if f <= SENKEN:
+        return BAUM_KARTON - round((f - TRAGEN) * 8 / (SENKEN - TRAGEN)), KY
+    if f <= STEHT:
+        t = f - SENKEN
+        return BAUM_KARTON - 8 - round(t * 4 / 7), KY + t
+    return BAUM_ENDE, 14
 
 
-def kratzbaum(bild, f):
-    ort = kb_ort(f)
-    if ort is None:
-        return
-    x, unten = ort
-    oben = unten - len(KRATZBAUM) + 1
-    zeichne(bild, x, oben, KRATZBAUM, {"P": PLUESCH, "S": SISAL})
-    dx = bommel_pendel(f)                                            # Bommel an der Schnur
-    bild.setze(x + 5 + (dx > 0), oben + 2, SCHNUR)
-    bild.rechteck(x + 5 + dx, oben + 3, 2, 2, BOMMEL)
+def kratzbaum(bild, x, unten, ball_dx):
+    oben = unten - 7
+    bild.rechteck(x + 2, oben + 2, 2, 5, SISAL)
+    bild.rechteck(x, oben, 7, 2, LILA)
+    bild.rechteck(x, unten, 7, 1, LILA)
+    bild.setze(x + 6, oben + 2, SCHNUR)
+    bild.rechteck(x + 5 + ball_dx, oben + 3, 2, 2, GELB)
 
 
-# ── Kind ───────────────────────────────────────────────────────────
-def kind(bild, x, y, arme="unten", schritt=0, lacht=False):
-    """Stehendes Kind, Kopf links oben bei (x, y), 10 Zeilen hoch."""
-    zeichne(bild, x, y, (KOPF_LACHT if lacht else KOPF) + RUMPF + BEINE[schritt], KIND_FARBEN)
+def ball_pendel(f):
+    """Der Ball schwingt, wenn die Katze ihn mit der Nase anstupst."""
+    return {3: -1, 4: -1, 6: 1, 8: -1, 9: -1}.get(f - KATZE_DA, 0)
+
+
+def kind(bild, x, y, arme="unten", schritt=0):
+    bild.figur(x, y, RUMPF + BEINE[schritt], KIND_FARBEN)
     for dx, dy, c in ARME[arme]:
         bild.setze(x + dx, y + dy, KIND_FARBEN[c])
 
 
-def kind_sitzt(bild, x, f):
-    wackeln = 1 if (f // 3) % 2 else 0                               # lacht: Schultern beben
-    zeichne(bild, x, 6 + wackeln, KOPF_LACHT if wackeln else KOPF, KIND_FARBEN)
-    zeichne(bild, x, 10, SITZEND, KIND_FARBEN)
-    bild.setze(x + 3, 11, HAUT)                                      # Hand auf dem Bauch
-
-
 def kind_zeichnen(bild, f):
-    if f < STEHT:                                                    # kommt von links herein
-        x = min(KIND_X, -4 + (f - KOMMT))
-        kind(bild, x, 4, schritt=(f // 3) % 2 if x < KIND_X else 0)
-    elif f < SCHLEIFE:                                               # hüpft vor Freude
-        t = f - STEHT
-        kind(bild, KIND_X, 4 - (t % 6 < 3 and t < 9), arme="hoch" if t < 9 else "vor")
-    elif f < RISSE[0]:                                               # Schleife ab
-        kind(bild, KIND_X, 4, arme="hoch" if f < SCHLEIFE + 3 else "unten", lacht=f < SCHLEIFE + 8)
-    elif f < KLAPPEN[0]:                                             # reißt das Papier ab
-        t = min((f - r for r in RISSE if f >= r), default=9)
-        kind(bild, KIND_X, 4, arme="vor" if t < 2 else "zieht" if t < 4 else "unten",
-             lacht=f >= RISSE[-1] + 4)
-    elif f < HEBT:                                                   # öffnet die Klappen
-        kind(bild, KIND_X, 4, arme="vor" if f < KLAPPEN[1] + 2 else "hoch")
-    elif f < TRAEGT:                                                 # hebt den Kratzbaum heraus
-        kind(bild, KIND_X, 4, arme="hoch")
-    elif f < STELLT:                                                 # trägt ihn rückwärts nach links
-        a = (f - TRAEGT) / (STELLT - TRAEGT)
-        kind(bild, round(KIND_X - 17 * a), 4, arme="haelt", schritt=(f // 3) % 2)
-    elif f < WENDET:                                                 # stolz: Arme hoch, hüpft
-        t = f - STOLZ
-        hopp = 1 if 0 <= t < 12 and t % 6 < 3 else 0
-        kind(bild, 2, 4 - hopp, arme="hoch" if t < 16 or f >= SCHNUPPERT else "vor", lacht=True)
-    elif f < ZUCKT:                                                  # staunt
-        kind(bild, 2, 4, arme="unten")
-    elif f < GEHT_HIN:                                               # zuckt zweimal mit den Schultern
-        kind(bild, 2, 4 - ((f - ZUCKT) % 6 < 3), arme="zuckt" if (f - ZUCKT) % 6 < 3 else "unten",
-             lacht=f >= ZUCKT + 6)
-    elif f < SITZT:                                                  # geht hin zum Karton
-        kind(bild, min(16, 2 + (f - GEHT_HIN)), 4, schritt=(f // 3) % 2, lacht=True)
+    if f < KOMMT or f >= DUNKEL:
+        return
+    x, y, arme, schritt = KIND_KARTON, 5, "unten", 0
+    if f < DA:                                                       # läuft herein
+        x = -5 + round((f - KOMMT) * (KIND_KARTON + 5) / (DA - KOMMT - 1))
+        schritt = (f // 3) % 2
+    elif f < SCHLEIFE:                                               # freut sich
+        arme, y = "hoch", 5 - (1 if (f - DA) % 4 in (1, 2) else 0)
+    elif f < REISSEN:                                                # Schleife ab und hinter sich
+        arme = "vor_hoch" if f < SCHLEIFE + 3 else "hoch"
+    elif f < KLAPPEN:                                                # reißt das Papier ab
+        t = (f - REISSEN) % RISS
+        arme = "vor" if t < 3 else ("hoch" if t < 7 else "unten")
+    elif f < HEBEN:                                                  # klappt den Karton auf
+        arme = "vor" if f < KLAPPEN + 5 else "unten"
+    elif f <= STEHT:                                                 # hebt den Kratzbaum heraus und trägt ihn
+        ort = baum_ort(f)
+        if ort is None:
+            x, arme = min(KIND_KARTON + 2, KIND_KARTON + f - HEBEN + 1), "vor"
+        else:
+            x, arme = ort[0] - 6, ("vor_hoch" if ort[1] <= 10 else "vor")
+            schritt = (f // 3) % 2 if TRAGEN < f else 0
+    elif f < ZEIGEN:                                                 # tritt zurück
+        x = max(KIND_ENDE, BAUM_ENDE - 6 - (f - STEHT + 1) // 2)
+        schritt = f % 2
     else:
-        kind_sitzt(bild, 17, f)
+        x = KIND_ENDE
+        if f < KATZE_DA:                                             # zeigt auf den Kratzbaum, hüpft
+            arme, y = "vor", 5 - (1 if (f - ZEIGEN) % 8 in (2, 3) and f < ZEIGEN + 16 else 0)
+        elif SPRUNG + 2 <= f < SCHAUT - 3:                           # staunt
+            arme = "hoch"
+        elif SCHAUT + 4 <= f < SCHAUT + 20 and (f - SCHAUT - 4) % 10 < 6:   # zuckt mit den Schultern
+            arme = "schulter"
+        elif SCHAUT + 26 <= f < SCHAUT + 42:                         # lacht
+            y = 5 - (1 if (f - SCHAUT - 26) % 6 in (0, 1) else 0)
+    kind(bild, x, y, arme, schritt)
 
 
-# ── Katze ──────────────────────────────────────────────────────────
-def katze_draussen(bild, f):
-    """Katze außerhalb des Kartons (vor ihm gezeichnet)."""
-    if f < STEHT_AUF:                                                # sitzt vor dem Christbaum
-        fig = SITZT_FIG[1] if 60 <= f % 80 < 66 else SITZT_FIG[0]     # der Schwanz zuckt
-        if f % 50 in (20, 21):
-            fig = BLINZELT
-        zeichne(bild, SITZ_X, 8, fig, KATZE, spiegeln=True)
-    elif f < SCHNUPPERT:                                             # geht nach links zum Kratzbaum
-        a = (f - STEHT_AUF) / (SCHNUPPERT - STEHT_AUF)
-        zeichne(bild, round(SITZ_X - 3 - 24 * a), 9, GEHT_FIG[(f // 3) % 2], KATZE, spiegeln=True)
-    elif f < WENDET:                                                 # schnuppert
-        zeichne(bild, 16, 9, SCHNUPPERT_FIG if (f - SCHNUPPERT) % 8 < 5 else GEHT_FIG[0], KATZE,
-                spiegeln=True)
-    elif f < SPRINGT:                                                # wendet sich ab, Schwanz hoch
-        zeichne(bild, 16 + (f - WENDET), 9, GEHT_FIG[(f // 2) % 2], KATZE)
-    elif f < SPRINGT + 5:                                            # Sprung bis zum Scheitel
-        x, y = SPRUNG[f - SPRINGT]
-        zeichne(bild, x, y, SPRUNG_FIG, KATZE)
+def katze_hinten(bild, f):
+    """Alles von der Katze, das hinter der Kartonwand liegt (vor dem Karton zeichnen)."""
+    if SPRUNG + 5 <= f < DRIN:                                       # fällt hinter die Wand
+        dy = (-6, -3, 0)[f - SPRUNG - 5]
+        bild.figur(KATZE_VOR, 8 + dy, GEHT[0], KATZE_FARBEN, spiegeln=True)
+    if SCHAUT <= f < DUNKEL:
+        tief = max(0, 4 - (f - SCHAUT))                              # taucht in vier Bildern auf
+        zu = (f - SCHAUT) % 26 in (22, 23)                           # blinzelt
+        ohr = (f - SCHAUT) % 26 in (9, 10)                           # ein Ohr zuckt
+        bild.figur(KOPF_X, KY - 5 + tief, KOPF_ZU if zu else (KOPF_OHR if ohr else KOPF), KATZE_FARBEN)
+        if f >= SCHAUT + 8:                                          # Schwanz, die Spitze pendelt
+            hoehe = min(3, f - SCHAUT - 7)
+            bild.rechteck(SCHWANZ_X, KY - hoehe, 1, hoehe, FELL)
+            if hoehe == 3:
+                bild.setze(SCHWANZ_X + (0, 1, 1, 0, -1, -1)[(f // 3) % 6], KY - 4, WEISS)
 
 
-def katze_drinnen(bild, f):
-    """Was im Karton steckt: die springende Katze ab dem Scheitel, dann Ohren und Augen."""
-    if SPRINGT + 5 <= f < SPRINGT + len(SPRUNG):
-        x, y = SPRUNG[f - SPRINGT]
-        zeichne(bild, x, y, SPRUNG_FIG, KATZE)
-    elif f >= OHREN:
-        y = PY - 2 + max(0, AUGEN_AUF - f) // 2                      # taucht langsam auf
-        zu = f >= AUGEN_ZU or f in (216, 217, 230)
-        zeichne(bild, MX - 2, y, KOPF_ZU if zu else KOPF_KATZE, KATZE)
+def katze_vorn(bild, f):
+    """Katze vor dem Karton: sitzt, geht zum Kratzbaum, schnuppert, dreht um, springt."""
+    if f < HALB_AN or f >= SPRUNG + 5:
+        return
+    if f < KATZE_AUF:                                                # sitzt, die Schwanzspitze zuckt
+        bild.figur(KATZE_SITZ, 7, SITZT, KATZE_FARBEN)
+        if f % 24 < 4:
+            bild.setze(KATZE_SITZ + 7, 13, WAND)
+            bild.setze(KATZE_SITZ + 8, 13, FELL)
+    elif f < KATZE_DA:                                               # geht nach links
+        a = max(0, f - KATZE_AUF - 2) / (KATZE_DA - KATZE_AUF - 3)
+        x = KATZE_START + round((KATZE_NASE - KATZE_START) * min(1, a))
+        bild.figur(x, 8, GEHT[(f // 3) % 2 if 0 < a < 1 else 0], KATZE_FARBEN)
+    elif f < WENDE:                                                  # schnuppert am Ball
+        vor = 1 if f - KATZE_DA in (2, 3, 7, 8) else 0
+        bild.figur(KATZE_NASE - vor, 8, GEHT[0], KATZE_FARBEN)
+    elif f < HOCKE:                                                  # dreht um, geht vor den Karton
+        x = KATZE_NASE + min(KATZE_VOR - KATZE_NASE, max(0, round((f - ZURUECK) * 5 / 7)))
+        bild.figur(x, 8, GEHT[(f // 3) % 2 if f >= ZURUECK else 0], KATZE_FARBEN, spiegeln=True)
+    elif f < SPRUNG:                                                 # duckt sich
+        bild.figur(KATZE_VOR, 9, GEHT[0][:5] + [GEHT[0][6]], KATZE_FARBEN, spiegeln=True)
+    else:                                                            # springt hoch
+        dy = (-2, -4, -6, -7, -8)[f - SPRUNG]
+        bild.figur(KATZE_VOR, 8 + dy, GEHT[0], KATZE_FARBEN, spiegeln=True)
 
 
 def herzen(bild, f):
-    for t0 in HERZEN:
-        t = f - t0
-        if 0 <= t < 10:
-            farbe = HERZ if t < 7 else dimmen(HERZ, 0.5)
-            zeichne(bild, MX + 3 + t // 4, PY - 3 - t // 2, HERZ_FIG, {"k": farbe})
+    for start in (SCHAUT + 12, SCHAUT + 26, SCHAUT + 40):
+        t = f - start
+        if 0 <= t < 12:
+            bild.figur(KX - 1 - t // 4, KY - 5 - t // 2, HERZ, {"p": PINK})
 
 
-# ── Bilder ─────────────────────────────────────────────────────────
 def bilder():
     liste = []
     for f in range(255):
+        stufe = lichtstufe(f)
         bild = Bild(WAND)
-        bild.rechteck(0, 14, B, 2, TEPPICH)
-        christbaum(bild)
-        for fz in FETZEN:                                            # liegende Fetzen
-            ort = fetzen_ort(fz, f)
-            if ort and ort[2]:
-                bild.setze(ort[0], ort[1], PAPIER_HELL if ort[1] == 14 else PAPIER)
-        if f >= STELLT:
-            kratzbaum(bild, f)
-        if f < KLAPPEN[0]:
-            paket(bild, f)
-        else:
-            def innen():
-                if f < STELLT:
-                    kratzbaum(bild, f)
-                katze_drinnen(bild, f)
-            karton_offen(bild, f, innen)
-        katze_draussen(bild, f)
+        bild.rechteck(0, 14, B, 2, BODEN)
+        reste(bild, f)
+        ort = baum_ort(f)
+        if ort and f < DUNKEL:
+            kratzbaum(bild, ort[0], ort[1], ball_pendel(f))
+        katze_hinten(bild, f)
+        dx = (1, 1, 0, -1, -1, 0, 1, 0)[f - DRIN] if DRIN <= f < SCHAUT else 0     # Karton rumpelt
+        karton(bild, f, dx)
+        fliegendes(bild, f)
         kind_zeichnen(bild, f)
-        if SCHLEIFE <= f and schleife_ort(f):                        # fliegende Schleife
-            schleife(bild, *schleife_ort(f))
-        for fz in FETZEN:                                            # fliegende Fetzen
-            ort = fetzen_ort(fz, f)
-            if ort and not ort[2]:
-                bild.setze(ort[0], ort[1], PAPIER_HELL if (f + fz[0]) % 2 else PAPIER)    # flattert
+        katze_vorn(bild, f)
+        if SCHAUT + 6 <= f < DUNKEL:                                 # Pfoten auf dem Kartonrand
+            bild.rechteck(KOPF_X, KY, 2, 1, WEISS)
+            bild.rechteck(KOPF_X + 5, KY, 2, 1, WEISS)
         herzen(bild, f)
-        stufe = lichtstufe(f)                                        # Licht an/aus, Baumlichter bleiben
-        if stufe < 1:
-            bild.px = [[dimmen(p, stufe) for p in zeile] for zeile in bild.px]
-        lichter(bild, f)
+        if stufe < 1:                                                # Licht halb oder aus
+            for y in range(H):
+                for x in range(B):
+                    bild.px[y][x] = dimmen(bild.px[y][x], stufe)
+        christbaum(bild, f, stufe)
+        if DUNKEL <= f < AUGEN_ZU:                                   # Katzenaugen im Dunkeln
+            bild.setze(KOPF_X + 2, KY - 2, AUGE_NACHT)
+            bild.setze(KOPF_X + 4, KY - 2, AUGE_NACHT)
         liste.append(bild)
     return liste

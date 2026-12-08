@@ -86,9 +86,9 @@ Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuf
 Auf der Puppenbühne am Weihnachtsmarkt taucht eine Handpuppe mit Zipfelmütze auf. Ein freundliches grünes Drächlein pustet sie an, sie jagen sich, und die Kinder davor jubeln.  
 *A glove puppet in a pointy hat pops up on the puppet stage at the Christmas market. A friendly little green dragon puffs at it, they chase each other and the children in front cheer.*
 
-**[`katze_im_karton`](katze_im_karton_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/katze_im_karton_64x16_vorschau.gif)  
-Ein Kind packt ein großes Geschenk aus, das Papier fliegt. Im leeren Karton macht es sich die Katze bequem – viel lieber als mit dem Geschenk.  
-*A child unwraps a big present and the paper flies. The cat makes itself comfortable in the empty box – much happier with that than with the present.*
+**[`katze_im_karton`](katze_im_karton_64x16.gif)** · 70.2 KB · [Vorschau / preview](../vorschau/katze_im_karton_64x16_vorschau.gif)  
+In der Weihnachtsstube packt ein Kind ein großes rotes Paket aus und hebt einen Kratzbaum aus dem Karton, die rote Katze schnuppert nur kurz am Spielball und springt dann in den leeren Karton. Kopf, Pfoten und Schwanz schauen heraus, Herzchen steigen auf, das Kind zuckt mit den Schultern; am Ende geht das Licht aus und nur die Baumlichter und kurz die Katzenaugen leuchten.  
+*In the Christmas parlour a child unwraps a big red present and lifts a scratching post out of the box, the ginger cat only sniffs briefly at the toy ball and then jumps into the empty box. Head, paws and tail peek out, little hearts rise, the child shrugs; at the end the light goes out and only the tree lights and briefly the cat's eyes glow.*
 
 **[`keksdieb`](keksdieb_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/keksdieb_64x16_vorschau.gif)  
 Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und stibitzt ein Plätzchen vom Blech. Da geht die Tür auf – der Hund erstarrt und tut ganz unschuldig.  
@@ -142,9 +142,9 @@ Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen
 Der Postbote zieht seinen Paketwagen mit schwankendem Paketturm heran. Er stopft Brief um Brief in den Briefkasten, bis die Umschläge herausquellen, und bringt die Pakete zur Haustür.  
 *The postman pulls up his parcel cart with a wobbling tower of packages. He stuffs letter after letter into the mailbox until it overflows, then takes the parcels to the front door.*
 
-**[`rentier_schmiede`](rentier_schmiede_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/rentier_schmiede_64x16_vorschau.gif)  
-Ein Rentier kommt mit alten Hufen in die Werkstatt, der Wichtel-Schmied beschlägt es neu. Das Rentier probiert die Hufeisen mit einem Steptanz aus.  
-*A reindeer comes into the workshop with worn hooves and the elf blacksmith fits new shoes. The reindeer tries them out with a tap dance.*
+**[`rentier_schmiede`](rentier_schmiede_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/rentier_schmiede_64x16_vorschau.gif)  
+In der dunklen Schmiede des Weihnachtsmanns mit glühender Esse und Amboss schlägt ein Wichtel mit roter Zipfelmütze ein glühendes Hufeisen zurecht, ein Rentier mit roter Nase und rotem Halsband trabt herein und bekommt vorn und hinten silbern glänzende Hufeisen angenagelt. Dann probiert es sie aus: erst vorsichtig, dann steppt es mit allen vier Hufen, richtet sich auf die Hinterbeine auf, springt mit Drehung und verbeugt sich, und bei jedem Schritt blitzt der Boden unter dem Huf gelb auf. Der Wichtel klatscht und hüpft im Takt, das Rentier trabt klickend zur Tür in die Schneenacht hinaus und das nächste Eisen liegt schon auf dem Amboss.  
+*In Santa's dark smithy with a glowing forge and an anvil, an elf in a red pointed hat hammers a glowing horseshoe into shape while a reindeer with a red nose and red collar trots in and gets shiny silver horseshoes nailed on, front and back. Then it tries them out: carefully at first, then it tap-dances on all four hooves, rears up on its hind legs, jumps and spins and takes a bow, and with every step the floor flashes yellow under the hoof. The elf claps and hops to the beat, the reindeer trots clicking out of the door into the snowy night, and the next horseshoe is already on the anvil.*
 
 **[`riesenrad`](riesenrad_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/riesenrad_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schaukelnden Gondeln. In der roten Gondel sitzt eine Familie und winkt von oben herunter.  

@@ -438,13 +438,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | Heimlich Teig naschen | 75.7 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | Die Geschenkerutsche | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | Schlitten in der Waschanlage | 73.0 |
-| [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | Neue Hufeisen fürs Rentier | 72.0 |
+| [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | Neue Hufeisen fürs Rentier | 73.4 |
 | [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | Die Schneeballkanone | 75.6 |
 | [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | Schneemann bekommt eine Schneefrau | 74.1 |
 | [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | Schneeflocke unter der Lupe | 74.4 |
 | [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | Geschenke verstecken | 74.8 |
 | [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | Spiegelbild in der Kugel | 74.3 |
-| [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | Die Katze will lieber den Karton | 75.9 |
+| [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | Die Katze will lieber den Karton | 70.2 |
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Weihnachten | Das Glöckchen klingelt | 67.0 |
 | [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Weihnachten | Familie singt am Christbaum | 74.9 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Weihnachten | Papa im Papierberg | 75.2 |

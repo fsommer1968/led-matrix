@@ -1,398 +1,470 @@
-"""Neue Hufeisen beim Weihnachtsmann: In der Werkstatt (Steinwand, Tannengirlande mit drei Lämpchen,
-links die glimmende Esse und eine Kiste voller Hufeisen, rechts die offene Tür in die Schneenacht)
-wartet ein Wichtel-Schmied mit roter Zipfelmütze. Ein Rentier mit rotem Schal kommt mit stumpfen,
-alten Hufen zur Tür herein und bleibt seitlich stehen. Der Wichtel holt ein glänzendes Hufeisen aus
-der Kiste, geht nach hinten, hebt den Hinterhuf an und nagelt das Eisen mit drei Schlägen an (kleine
-Funken), dann dasselbe vorn. Beim Absetzen klickt der neue Huf zum ersten Mal und blitzt silbern.
-Der Wichtel geht zurück an seinen Platz, das Rentier probiert vorsichtig zweimal den Vorderhuf –
-und dann steppt es auf dem Steinboden: Huf um Huf, jeder Schritt klickt mit kleinen weißen
-Klickstrichen, es springt zu einer Pirouette (von der Seite, von vorn, andersherum, von hinten),
-landet mit allen vier Hufen zugleich, trommelt im doppelten Takt und verbeugt sich vor dem Wichtel,
-der begeistert klatscht. Zum Schluss dreht es sich um und trabt klickend zur Tür hinaus, der Wichtel
-winkt. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Neue Hufeisen beim Weihnachtsmann: In der dunklen Schmiede glüht links die Esse, daneben steht der
+Amboss, rechts geht die Tür in die Schneenacht. Der Wichtel-Schmied (rote Zipfelmütze, weißer Bart)
+schlägt ein glühendes Hufeisen zurecht, während ein Rentier mit rotem Halsband und stumpfen grauen
+Hufen hereintrabt. Es streckt ihm den Vorderhuf hin, der Wichtel setzt das Eisen auf und nagelt es
+mit drei Schlägen fest (Funken), dann geht er hinter dem Rentier herum und beschlägt den Hinterhuf.
+Die neuen Hufe glänzen silbern. Das Rentier probiert sie erst vorsichtig – Huf heben, absetzen,
+klick – und dann steppt es: vorn im Wechsel, alle vier Hufe im schnellen Takt, aufgerichtet auf den
+Hinterbeinen mit Schritten und Kicks hin und her, zwei Sprünge mit Drehung, zum Schluss eine
+Verbeugung vor dem Wichtel, der im Takt klatscht und hüpft. Jeder Schritt klickt: Der Boden blitzt
+unter dem Huf gelb auf. Dann dreht es sich im Sprung um und trabt klickend zur Tür hinaus; der
+Wichtel winkt und legt das nächste glühende Eisen auf den Amboss. Die Runde geht ohne Sprung in sich
+über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Wand, Girlande und Boden als durchgehende Zeilen, nur
-drei Lämpchen, keine Hufeisen an der Wand (kosteten 6 KB), Esse, Kiste und Tür aus gleichen
-Nachbarspalten, ein Wichtel drei Spalten breit, je Hammerschlag zwei Funken, je Schritt nur vier
-Klickpunkte. Das Fell ist sehr dunkel (Braun leuchtet auf den LEDs sonst orange) und steht vor der
-helleren Steinwand.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum eine fast schwarze Wand ohne Schmuck, Boden aus zwei
+durchgehenden Zeilen, Esse (das Feuer in vier gleichen Spalten), Amboss und Tür aus gleichen
+Nachbarspalten, der Wichtel drei Spalten breit. Die Farbe trägt die Handlung: Das Fell ist dunkel (Braun leuchtet auf den LEDs sonst orange)
+und steht vor der schwarzen Wand, hell sind nur Brust, Geweih, Nase, Halsband und die neuen Hufe.
 
-0–26     das Rentier kommt zur Tür herein (alte, stumpfe Hufe)
-14–46    der Wichtel holt ein Hufeisen aus der Kiste und geht nach hinten
-46–77    Hinterhuf anheben, drei Schläge, absetzen (erster Klick)
-77–97    der Wichtel geht nach vorn; 97–128 Vorderhuf ebenso
-128–136  der Wichtel geht an seinen Platz; 134–148 das Rentier probiert zweimal
-148–184  Stepptanz, Huf um Huf; 184–200 Pirouette mit Sprung; 200–216 doppelter Takt
-216–232  Verbeugung, der Wichtel klatscht; 232–238 umdrehen; 238–252 klickend hinaus
+0–26     das Rentier trabt herein (alte Hufe), der Wichtel schlägt dreimal auf das glühende Eisen
+26–42    der Wichtel nimmt das Eisen und bringt es zum Vorderhuf, den das Rentier hinstreckt
+42–60    drei Schläge vorn, Huf absetzen (erster Klick)
+62–78    der Wichtel geht hinter dem Rentier nach hinten, das Rentier besieht den neuen Huf
+78–98    Hinterhuf: Eisen auf, drei Schläge, absetzen
+100–118  der Wichtel geht an den Amboss zurück, das Rentier probiert dreimal vorsichtig
+118–142  Steppen vorn im Wechsel; 142–166 alle vier Hufe im schnellen Takt, dabei nach rechts
+166–198  aufgerichtet auf den Hinterbeinen: Schritte und Kicks, hin und her
+198–214  zwei Sprünge mit Drehung; 214–226 Verbeugung, der Wichtel jubelt
+226–252  im Sprung umdrehen und klickend zur Tür hinaus; 240–254 neues Eisen auf den Amboss
 """
-from basis import BRAUN, GOLD, HAUT, HELLBRAUN, NACHTBLAU, ROT, WEISS, Bild
+from basis import B, GELB, GOLD, GRUEN, HAUT, NACHTBLAU, ROT, WEISS, Bild
 
 NAME = "rentier_schmiede"
 TITEL = "Neue Hufeisen fürs Rentier"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 RUNDE = 255
 
 # ── Farben ─────────────────────────────────────────────────────────
-WAND = (58, 64, 100)                           # Steinwand (große Fläche, gedämpft, heller als das Fell)
-GIRLANDE = (0, 80, 28)
-LICHTER = [(16, ROT), (32, GOLD), (48, ROT)]
-KANTE = (125, 128, 152)                        # Steinboden: helle Oberkante, darunter dunkler
-BODEN = (82, 85, 108)
-STEIN = (100, 102, 122)                        # Esse
-STEIN_HELL = (140, 142, 160)
-GLUT = (235, 45, 0)
-FLAMME = (255, 150, 0)
-HOLZ = (66, 38, 9)                             # Kiste, Türrahmen (sehr dunkel)
-SCHNEE = (190, 200, 235)
+BODEN_KANTE = (46, 50, 78)                     # Steinboden: helle Kante, darunter dunkel
+BODEN = (22, 24, 42)
+STEIN = (66, 66, 88)                           # Esse und Türrahmen
+STEIN_DUNKEL = (40, 40, 58)
+GLUT_GRUND = (70, 8, 0)
+GLUT = (255, 50, 0)
+FLAMME = (255, 140, 0)
+AMBOSS_HELL = (150, 160, 200)
+AMBOSS = (88, 98, 135)
+NACHT = (0, 12, 70)                            # draußen vor der Tür
+SCHNEE_DRAUSSEN = (150, 160, 200)
 STERN = (255, 240, 200)
-SILBER = (215, 220, 245)                       # neue Hufeisen
-SILBER_MATT = (130, 134, 160)                  # Hufeisen in der Kiste
-HUF_ALT = (55, 52, 62)                         # alte, stumpfe Hufe
-FELL = HELLBRAUN                               # (49,19,0): auf den LEDs Braun, am Bildschirm fast schwarz
-LAUF = BRAUN                                   # die fernen Läufe noch dunkler
-GEWEIH = (205, 180, 145)                       # blass, sonst leuchtet es orange
-AUGE = (230, 230, 245)
-SCHNAUZE = HAUT
-SCHWANZ = (190, 175, 160)
-SCHAL = ROT
-KLICK = WEISS
-KLICK_MATT = (150, 155, 185)
-FUNKE = (255, 220, 60)
-MUETZE = ROT
-JACKE = (0, 150, 50)
-STIEFEL = (30, 30, 40)
-WICHTEL_AUGE = (40, 20, 10)
-STIEL = HOLZ
-HAMMERKOPF = (120, 122, 145)                   # dunkler als die neuen Eisen
 
-# ── Rentier von der Seite (Blick nach links, 15 breit, Zeilen 0–9 ohne Läufe): a Geweih, h Fell,
-#    e Auge, m Schnauze, s Schal, t Schwanz. Die Läufe (Zeilen 10–12) zeichnet beine().
-KOERPER = ["..a..a.........",
-           "..aa.a.........",
-           "...aa..........",
-           ".hhhh..........",
-           "mhehh..........",
-           "...ss..........",
-           "...sss.......t.",
-           "...hhhhhhhhhh..",
-           "...hhhhhhhhhh..",
-           "....hhhhhhhh..."]
-# Verbeugung: Kopf tief vor der Brust, Hinterteil oben, der vordere Lauf weit nach vorn gestreckt (mit Läufen, v/w Hufe)
-VERBEUGT = ["...............",
-            "...............",
-            "...............",
-            "...............",
-            "..a..a.........",
-            "..aa.a.........",
-            "...aa........t.",
-            ".hhhh..hhhhhh..",
-            "mhehhsshhhhhh..",
-            "....shhhhhhhh..",
-            "..h..d...d.h...",
-            ".h...d...d.h...",
-            "v....v...w.w..."]
-# von vorn und von hinten (7 breit), für die Pirouette und das Umdrehen
-VORN = ["a.....a", "aa...aa", ".aa.aa.", "..hhh..", "..ehe..", "..hmh..", ".hsssh.",
-        ".hhhhh.", ".hhhhh.", "..hhh..", "..h.h..", "..h.h..", "..v.v.."]
-HINTEN = ["a.....a", "aa...aa", ".aa.aa.", "..hhh..", "..hhh..", "..hhh..", ".hsssh.",
-          ".hhhhh.", ".hhthh.", "..hhh..", "..h.h..", "..h.h..", "..w.w.."]
+FELL = (70, 28, 0)                             # dunkel: Braun leuchtet auf den LEDs sonst orange
+FELL_FERN = (46, 18, 0)                        # die beiden Beine der abgewandten Seite
+HELL = (190, 170, 140)                         # Brust, Maul, Schwanz
+GEWEIH = (160, 135, 100)
+HUF_ALT = (50, 50, 62)
+HUF_NEU = (200, 225, 255)
+KLICK = (255, 230, 120)
+KLICK_MATT = (150, 120, 40)
 
-# Läufe: Spalte in der Figur, Farbe, vorn/hinten. v… vordere, h… hintere; n nah, f fern.
-LAEUFE = {"vn": (3, FELL, "v"), "vf": (5, LAUF, "v"), "hf": (9, LAUF, "h"), "hn": (11, FELL, "h")}
+BART = (230, 230, 230)
+AUGE = (50, 25, 10)
+STIEFEL = (41, 27, 15)
+STIEL = (66, 38, 9)
+HAMMER = (170, 180, 210)
+EISEN_HEISS = (255, 110, 0)
+EISEN_SCHLAG = (255, 225, 90)
+EISEN_ROT = (190, 40, 0)
 
-RY = 1                                         # Oberkante der Figur; die Hufe stehen auf Zeile 13
-STAND_X = 24                                   # Rentier beim Beschlagen (Spalten 24–38)
-DRAUSSEN = 64                                  # ganz rechts draußen
+# ── Zeiten ─────────────────────────────────────────────────────────
+HEREIN = 26                                    # bis hierhin trabt das Rentier herein
+VORN_HEBEN, VORN_EISEN, VORN_AB = 38, 42, 60
+HINTEN_HEBEN, HINTEN_EISEN, HINTEN_AB = 78, 80, 98
+PROBE = 100
+STEP1, STEP2, AUFRICHTEN, HOCH, HOCH_ENDE, DREHEN = 118, 142, 166, 168, 196, 198
+VERBEUGUNG, ABGANG, TRAB_RAUS = 214, 226, 230
+NEUES_EISEN = 244
+SCHLAEGE_AMBOSS = (3, 11, 19)
+SCHLAEGE_VORN = (44, 50, 56)
+SCHLAEGE_HINTEN = (82, 88, 94)
+X_SCHMIED = 29                                 # hier steht das Rentier beim Beschlagen
+X_TANZ = 35                                    # hier tanzt es
+W_AMBOSS, W_VORN, W_HINTEN = 19, 26, 48        # Plätze des Wichtels
 
-# ── Wichtel (Blick nach rechts, 3 breit, Zeilen 7–13): w Bommel, r Mütze, h Gesicht, a Auge,
-#    g Jacke, b Stiefel
-WICHTEL = ["w..", "rr.", "rrr", "hha", "ggg", "ggg", "b.b"]
-WICHTEL_GEHT = ["w..", "rr.", "rrr", "hha", "ggg", "ggg", ".b."]
-W_FARBEN = {"w": WEISS, "r": MUETZE, "h": HAUT, "a": WICHTEL_AUGE, "g": JACKE, "b": STIEFEL}
-WY = 7
-HEIM_X = 12                                    # sein Platz neben der Kiste
-HINTEN_X, VORN_X = 39, 21                      # beim Hinterhuf (Blick nach links), beim Vorderhuf
-HUFEISEN = ["x.x", "xxx"]
-
-# ── Ablauf ─────────────────────────────────────────────────────────
-EIN_BIS = 26                                   # Rentier kommt herein
-DREHT_KISTE, BUECKT, HAT_EISEN, GEHT_1 = 14, 17, 22, 24
-HEBT_H, NAGEL_H, ABSETZEN_H, GEHT_2 = 46, 50, 75, 77
-HEBT_V, NAGEL_V, ABSETZEN_V, GEHT_3 = 97, 101, 126, 128
-DAHEIM = 136
-TAKT = 7                                       # ein Hammerschlag; trifft im vierten Bild
-SCHLAEGE = 3
-PROBE = [(134, "vn", 3), (140, "vn", 3)]       # Beginn, Lauf, Bilder in der Luft
-STEPP = [(148 + 6 * i, l, 3) for i, l in enumerate(["vn", "hn", "vf", "hf", "vn", "hn"])]
-SPRUNG_VON, SPRUNG_BIS = 185, 199              # Pirouette in der Luft, Landung in 199
-DREHUNG = [(185, "l"), (188, "vorn"), (191, "r"), (194, "hinten"), (197, "l")]
-SCHNELL = [(200 + 4 * i, l, 2) for i, l in enumerate(["vn", "vf", "hn", "hf"])]
-VERBEUGT_VON, VERBEUGT_BIS = 216, 230
-KLATSCHT_VON, KLATSCHT_BIS = 216, 236
-UMDREHEN, RAUS_VON, RAUS_BIS = 232, 238, 252
-WINKT_VON, WINKT_BIS = 240, 250
+# ── Rentier (Blick nach links, 15 Spalten breit) ───────────────────
+# Kopf mit Geweih: g Geweih, f Fell, w Auge, c Maul, n Nase
+KOPF = [".g.g.g.", "..gg.g.", "..ffff.", ".fwfff.", "nccfff."]
+BEIN_SPALTEN = (5, 7, 10, 13)                  # Vorderbein nah, fern, Hinterbein fern, nah
+SPRUNG = (-1, -2, -2, -1)                      # Höhe in den vier Bildern eines Sprungs
+AM_BODEN = "sazb"
 
 
-def _sanft(a):
-    a = max(0.0, min(1.0, a))
-    return a * a * (3 - 2 * a)
+def _bein(c, art, nah, vorn):
+    """Fell- und Hufpunkte eines Beins an Spalte c (Zeilen 9–12 des Sprites).
+    s steht, a/z Schritt vor/zurück, h angehoben, v nach vorn gestreckt, r nach hinten gestreckt,
+    b weit nach vorn auf den Boden gestellt (Verbeugung)."""
+    knick = -1 if vorn else 1
+    if art == "s":
+        fell, huf = [(c, 9), (c, 10), (c, 11)], (c, 12)
+    elif art == "a":
+        fell, huf = [(c, 9), (c, 10), (c - 1, 11)], (c - 1, 12)
+    elif art == "z":
+        fell, huf = [(c, 9), (c, 10), (c + 1, 11)], (c + 1, 12)
+    elif art == "h":
+        fell, huf = [(c, 9), (c + knick, 10)], (c + knick, 11)
+    elif art == "v":
+        fell, huf = [(c - 1, 9), (c - 2, 10)], (c - 3, 10)
+    elif art == "r":
+        fell, huf = [(c + 1, 9), (c + 2, 10)], (c + 4, 10)
+    else:                                                            # b
+        fell, huf = [(c, 9), (c - 1, 10), (c - 2, 11)], (c - 3, 12)
+    hufe = [huf] + ([(huf[0] - 1, huf[1])] if nah else [])           # der nahe Huf ist zwei Pixel breit
+    return fell, hufe
 
 
-# ── Rentier ────────────────────────────────────────────────────────
-def zustand(f):
-    """Lage des Rentiers in Bild f: Spalte, Blick ('l', 'r', 'vorn', 'hinten', 'verbeugt'),
-    Höhe über dem Boden und Stellung jedes Laufs ('steht', 'hoch', 'vor', 'zurueck')."""
-    f %= RUNDE
-    x, blick, dy = STAND_X, "l", 0
-    beine = {l: "steht" for l in LAEUFE}
-    if f < EIN_BIS:                                                  # kommt herein, Schritt im Wechsel
-        x = round(DRAUSSEN + (STAND_X - DRAUSSEN) * _sanft(f / EIN_BIS))
-        if f < EIN_BIS - 3:
-            _gang(beine, f)
-    elif HEBT_H <= f < ABSETZEN_H:
-        beine["hn"] = "zurueck"
-    elif HEBT_V <= f < ABSETZEN_V:
-        beine["vn"] = "vor"
-    elif SPRUNG_VON <= f < SPRUNG_BIS:
-        dy = -1
-        blick = [b for s, b in DREHUNG if f >= s][-1]
-    elif VERBEUGT_VON <= f < VERBEUGT_BIS:
-        blick = "verbeugt"
-    elif UMDREHEN <= f < RAUS_VON:
-        blick = "vorn" if f < UMDREHEN + 4 else "r"
-    elif f >= RAUS_VON:
-        blick = "r"
-        x = round(STAND_X + (DRAUSSEN - STAND_X) * _sanft((f - RAUS_VON) / (RAUS_BIS - RAUS_VON)))
-        if f < RAUS_BIS - 1:
-            _gang(beine, f)
-    for start, lauf, dauer in PROBE + STEPP + SCHNELL:
-        if start <= f < start + dauer:
-            beine[lauf] = "hoch"
-    return x, blick, dy, beine
+def rentier_punkte(z):
+    """Punkte (x, y, farbe) des Rentiers am Schirm und die Orte der vier Hufe am Boden (sonst None)."""
+    huf_farbe = [HUF_NEU if z["neu"][0] else HUF_ALT] * 2 + [HUF_NEU if z["neu"][1] else HUF_ALT] * 2
+    p, hufe = [], [None] * 4
+    kopf_farben = {"g": GEWEIH, "f": FELL, "w": WEISS, "c": HELL, "n": ROT}
+
+    def kopf(kx, ky):
+        for dy, zeile in enumerate(KOPF):
+            for dx, c in enumerate(zeile):
+                if c != ".":
+                    p.append((kx + dx, ky + dy, kopf_farben[c]))
+
+    if z["pose"] == "vier":
+        oy = 1 + z["sprung"]
+        teile = [_bein(BEIN_SPALTEN[i], z["beine"][i], i in (0, 3), i < 2) for i in range(4)]
+        for i in (1, 2):                                             # ferne Beine zuerst
+            p += [(x, y + oy, FELL_FERN) for x, y in teile[i][0]]
+            p += [(x, y + oy, huf_farbe[i]) for x, y in teile[i][1]]
+        for y, von, bis in ((5, 6, 13), (6, 5, 13), (7, 5, 13), (8, 4, 13)):
+            p += [(x, y + oy, FELL) for x in range(von, bis + 1)]
+        p += [(x, 4 + oy, FELL) for x in (3, 4, 5)]                  # Hals
+        p += [(x, 5 + oy, ROT) for x in (3, 4, 5)]                   # Halsband mit Glöckchen
+        p += [(3, 6 + oy, GOLD), (4, 6 + oy, HELL), (4, 7 + oy, HELL)]
+        p.append((14, (5 if z["wedeln"] else 6) + oy, HELL))         # Schwanz
+        for i in (0, 3):
+            p += [(x, y + oy, FELL) for x, y in teile[i][0]]
+            p += [(x, y + oy, huf_farbe[i]) for x, y in teile[i][1]]
+        kopf(z["kopf"][0], z["kopf"][1] + oy)
+        for i in range(4):
+            if z["beine"][i] in AM_BODEN and z["sprung"] == 0:
+                hufe[i] = teile[i][1][0]
+                hufe[i] = (hufe[i][0], hufe[i][1] + oy)
+    else:                                                            # aufgerichtet auf den Hinterbeinen
+        ox = 7
+        arm_nah, arm_fern, bein_fern, bein_nah = z["beine"]
+        # ferner Arm und fernes Bein zuerst
+        if arm_fern == "o":
+            p += [(ox + 2, 6, FELL_FERN), (ox + 1, 6, FELL_FERN), (ox, 6, huf_farbe[1])]
+        else:
+            p += [(ox + 2, 7, FELL_FERN), (ox + 2, 8, FELL_FERN), (ox + 2, 9, huf_farbe[1])]
+        if bein_fern == "s":
+            p += [(ox + 6, 11, FELL_FERN), (ox + 6, 12, FELL_FERN), (ox + 6, 13, huf_farbe[2])]
+            hufe[2] = (ox + 6, 13)
+        else:
+            p += [(ox + 6, 11, FELL_FERN), (ox + 6, 12, huf_farbe[2])]
+        for y in range(6, 11):
+            p += [(ox + x, y, FELL) for x in range(3, 7)]
+        p += [(ox + x, 5, ROT) for x in (3, 4, 5)]
+        p += [(ox + 3, 6, GOLD), (ox + 3, 7, HELL), (ox + 7, 9, HELL)]
+        if arm_nah == "o":
+            p += [(ox + 2, 6, FELL), (ox + 1, 6, FELL), (ox, 6, huf_farbe[0])]
+        else:
+            p += [(ox + 2, 7, FELL), (ox + 2, 8, FELL), (ox + 2, 9, huf_farbe[0])]
+        if bein_nah == "s":
+            p += [(ox + 4, 11, FELL), (ox + 4, 12, FELL), (ox + 4, 13, huf_farbe[3]), (ox + 3, 13, huf_farbe[3])]
+            hufe[3] = (ox + 4, 13)
+        elif bein_nah == "h":
+            p += [(ox + 4, 11, FELL), (ox + 4, 12, huf_farbe[3]), (ox + 3, 12, huf_farbe[3])]
+        else:                                                        # k: Kick nach vorn
+            p += [(ox + 3, 11, FELL), (ox + 2, 11, FELL), (ox + 1, 11, huf_farbe[3]), (ox, 11, huf_farbe[3])]
+        kopf(ox, 0)
+
+    def schirm(dx):
+        return z["x"] + (14 - dx if z["rechts"] else dx)
+
+    return [(schirm(x), y, farbe) for x, y, farbe in p], [h and (schirm(h[0]), h[1]) for h in hufe]
 
 
-def _gang(beine, f):
-    """Schritt im Wechsel: diagonal gegenüberliegende Läufe zugleich in der Luft."""
-    phase = (f // 2) % 4
-    if phase == 0:
-        beine["vn"] = beine["hf"] = "hoch"
-    elif phase == 2:
-        beine["hn"] = beine["vf"] = "hoch"
+def rentier_zustand(f):
+    """Wo und wie das Rentier im Bild f steht."""
+    z = {"sicht": True, "x": X_SCHMIED, "sprung": 0, "rechts": False, "pose": "vier", "beine": "ssss",
+         "kopf": (0, 0), "wedeln": False, "neu": (VORN_EISEN <= f, HINTEN_EISEN <= f)}
+
+    def sprung(start, rechts_danach):
+        """Sprung mit Drehung in der Luft (vier Bilder ab start)."""
+        z["sprung"] = SPRUNG[f - start]
+        z["beine"] = "hhhh"
+        z["rechts"] = rechts_danach if f - start >= 1 else not rechts_danach
+
+    if f < HEREIN:                                                   # trabt herein
+        z["x"] = 66 - round(f * (66 - X_SCHMIED) / HEREIN)
+        z["beine"] = ("azaz", "zaza")[(f // 2) % 2]
+    elif f < VORN_HEBEN:
+        pass
+    elif f < VORN_AB:                                                # streckt den Vorderhuf hin
+        z["beine"] = "vsss"
+    elif f < HINTEN_HEBEN:                                           # besieht den neuen Huf
+        if 67 <= f < 72:
+            z["beine"] = "hsss"
+    elif f < HINTEN_AB:
+        z["beine"] = "sssr"
+    elif f < STEP1:                                                  # probiert vorsichtig
+        k = f - PROBE
+        if 2 <= k < 5 or 8 <= k < 11:
+            z["beine"] = "hsss"
+        elif 14 <= k < 17:
+            z["beine"] = "sssh"
+    elif f < STEP2:                                                  # vorn im Wechsel
+        k = (f - STEP1) % 8
+        z["beine"] = "hsss" if k < 2 else "shss" if 4 <= k < 6 else "ssss"
+        z["wedeln"] = (f // 4) % 2 == 1
+    elif f < AUFRICHTEN:                                             # alle vier, schneller Takt, nach rechts
+        z["beine"] = ("hsss", "sssh", "shss", "sshs")[(f - STEP2) % 8 // 2]
+        z["x"] = X_SCHMIED + (f - STEP2) // 4
+        z["wedeln"] = (f // 4) % 2 == 1
+    elif f < HOCH or HOCH_ENDE <= f < DREHEN:                        # hebt vorn ab / kommt wieder herunter
+        z["x"] = X_TANZ
+        z["beine"] = "hhss"
+        z["kopf"] = (0, -1)                                          # reckt sich, der Hals wird länger
+    elif f < HOCH_ENDE:                                              # aufgerichtet: Schritte und Kicks
+        k = f - HOCH
+        z["pose"] = "hoch"
+        z["x"] = X_TANZ + (0, -1, -2, -3, -2, -1, 0, 1, 2, 3, 2, 1, 0, 0)[k // 2]
+        takt = k % 8
+        arme = "ou" if (k // 2) % 2 == 0 else "uo"
+        nah = ("k" if k % 16 >= 8 else "h") if takt < 2 else "s"
+        fern = "h" if 4 <= takt < 6 else "s"
+        z["beine"] = arme + fern + nah
+    elif f < VERBEUGUNG:                                             # zwei Sprünge mit Drehung
+        k = f - DREHEN
+        z["x"] = X_TANZ
+        if 2 <= k < 6:
+            sprung(DREHEN + 2, True)
+        elif k < 10:
+            z["rechts"] = 6 <= k
+            if k in (7, 8):
+                z["beine"] = "hsss"
+        elif k < 14:
+            sprung(DREHEN + 10, False)
+    elif f < ABGANG:                                                 # Verbeugung
+        z["x"] = X_TANZ
+        if VERBEUGUNG + 2 <= f < ABGANG - 2:
+            z["beine"] = "bsss"
+            z["kopf"] = (-1, 3)
+        else:
+            z["kopf"] = (0, 1)
+    elif f < TRAB_RAUS:                                              # im Sprung umdrehen
+        z["x"] = X_TANZ
+        sprung(ABGANG, True)
+    else:                                                            # klickend hinaus
+        z["rechts"] = True
+        z["x"] = X_TANZ + round((f - TRAB_RAUS) * 1.5)
+        z["beine"] = ("azaz", "zaza")[(f // 2) % 2]
+        z["sicht"] = z["x"] < B
+    return z
 
 
-def hufe_neu(f):
-    """Welche Hufe schon die neuen Eisen tragen (das Eisen sitzt, sobald der Huf angehoben ist)."""
-    f %= RUNDE
-    return {"h": HEBT_H <= f, "v": HEBT_V <= f}
+def klicks(f):
+    """Hufe, die im Bild f aufsetzen (nur neue Eisen klicken): Liste der Orte am Schirm."""
+    jetzt, vorher = rentier_zustand(f), rentier_zustand((f - 1) % RUNDE)
+    if not jetzt["sicht"]:
+        return []
+    orte, alt = rentier_punkte(jetzt)[1], rentier_punkte(vorher)[1]
+    treffer = []
+    for i in range(4):
+        if orte[i] is None or not jetzt["neu"][i // 2]:
+            continue
+        schritt = jetzt["pose"] == vorher["pose"] == "vier" and vorher["beine"][i] == "z" and jetzt["beine"][i] == "a"
+        if alt[i] is None or schritt:
+            if 0 <= orte[i][0] < B:
+                treffer.append(orte[i])
+    return treffer
 
 
-def huf_farbe(f, gruppe):
-    if not hufe_neu(f)[gruppe]:
-        return HUF_ALT
-    ab = ABSETZEN_H if gruppe == "h" else ABSETZEN_V
-    if 0 <= f - ab < 6 and (f - ab) % 2 == 0:                       # blitzt nach dem Absetzen
-        return WEISS
-    return SILBER
+def klicks_zeichnen(bild, f):
+    """Der Boden blitzt unter dem aufsetzenden Huf auf, kleine Klickstriche links und rechts; ein
+    Bild später nur noch ein matter Rest."""
+    for x, y in klicks((f - 1) % RUNDE):
+        bild.setze(x, 14, KLICK_MATT)
+    for x, y in klicks(f):
+        bild.rechteck(x - 1, 14, 3, 1, KLICK)
+        for sx in (x - 2, x + 2):
+            if bild.hole(sx, 13) == NACHTBLAU:
+                bild.setze(sx, 13, KLICK)
 
 
-def _setzer(bild, x0, rechts, breite=15):
-    def p(dx, dy, farbe):
-        bild.setze(x0 + (breite - 1 - dx if rechts else dx), dy, farbe)
-    return p
+# ── Wichtel (Blick nach rechts, drei Spalten breit) ────────────────
+WICHTEL = [".m.", "mmm", "hha", "www", "jjj", "jjj", "jjj"]
+WICHTEL_FARBEN = {"m": ROT, "h": HAUT, "a": AUGE, "w": BART, "j": GRUEN}
+HUFEISEN = ["o.o", "o.o", "ooo"]
 
 
-def bein_punkte(stellung, spalte):
-    """Pixel eines Laufs in Figurkoordinaten (Zeilen 10–12) und wo der Huf sitzt."""
-    if stellung == "hoch":                                           # angewinkelt, Huf eine Zeile höher
-        return [(spalte, 10)], (spalte - 1, 11)
-    if stellung == "vor":                                            # zum Beschlagen nach vorn gehoben
-        return [(spalte - 1, 10)], (spalte - 2, 10)
-    if stellung == "zurueck":                                        # nach hinten gehoben
-        return [(spalte + 1, 10)], (spalte + 2, 10)
-    return [(spalte, 10), (spalte, 11)], (spalte, 12)
+def hufeisen(bild, x, y, farbe):
+    bild.figur(x, y, HUFEISEN, {"o": farbe})
 
 
-def huf_orte(f):
-    """Bildpunkte aller Hufe, die gerade fest auf dem Boden stehen (für die Klicks)."""
-    x, blick, dy, beine = zustand(f)
-    if dy or blick not in ("l", "r"):
-        return {}
-    orte = {}
-    for lauf, (spalte, _, _) in LAEUFE.items():
-        if beine[lauf] == "steht":
-            hx, hy = bein_punkte("steht", spalte)[1]
-            orte[lauf] = (x + (15 - hx if blick == "r" else hx), RY + hy)
-    return orte
+def wichtel_zustand(f):
+    """Platz, Blickrichtung und Tun des Wichtels im Bild f."""
+    w = {"x": W_AMBOSS, "rechts": False, "arm": None, "eisen": HUF_NEU, "schritt": 0, "huepf": 0,
+         "hinten": False, "funke": None}
+
+    def haemmern(schlaege):
+        w["arm"] = "hoch"
+        for s in schlaege:
+            if s <= f < s + 2:
+                w["arm"] = "schlag"
+                w["funke"] = f - s
+
+    def gehen(von, bis, a, b):
+        w["x"] = a + round((b - a) * (f - von) / (bis - von))
+        w["schritt"] = (f // 2) % 2
+
+    if f < HEREIN:                                                   # am Amboss
+        haemmern(SCHLAEGE_AMBOSS)
+    elif f < 28:
+        pass
+    elif f < 32:                                                     # nimmt das Eisen, dreht sich um
+        w["arm"] = "trag"
+        w["rechts"] = f >= 30
+    elif f < 40:                                                     # zum Vorderhuf
+        gehen(32, 40, W_AMBOSS, W_VORN)
+        w["arm"], w["rechts"] = "trag", True
+    elif f < VORN_EISEN:
+        w["x"], w["arm"], w["rechts"] = W_VORN, "trag", True
+    elif f < VORN_AB:
+        w["x"], w["rechts"] = W_VORN, True
+        haemmern(SCHLAEGE_VORN)
+    elif f < 62:
+        w["x"], w["rechts"] = W_VORN, True
+    elif f < HINTEN_HEBEN:                                           # hinter dem Rentier nach hinten
+        gehen(62, HINTEN_HEBEN, W_VORN, W_HINTEN)
+        w["arm"], w["rechts"], w["hinten"] = "trag", True, True
+    elif f < HINTEN_EISEN:
+        w["x"], w["arm"] = W_HINTEN, "trag"
+    elif f < HINTEN_AB:
+        w["x"] = W_HINTEN
+        haemmern(SCHLAEGE_HINTEN)
+    elif f < PROBE:
+        w["x"] = W_HINTEN
+    elif f < STEP1:                                                  # zurück an den Amboss
+        gehen(PROBE, STEP1, W_HINTEN, W_AMBOSS)
+        w["hinten"] = True
+    elif f < ABGANG:                                                 # schaut zu, klatscht und hüpft im Takt
+        w["rechts"] = True
+        if VERBEUGUNG + 2 <= f:
+            w["arm"] = "jubel"
+        else:
+            w["arm"] = "klatsch" + str((f - STEP1) // 2 % 2)
+            w["huepf"] = -1 if (f - STEP1) % 8 < 2 else 0
+    elif f < 240:                                                    # winkt hinterher
+        w["rechts"] = True
+        w["arm"] = "wink" + str((f // 3) % 2)
+    elif f < NEUES_EISEN:                                            # das nächste glühende Eisen
+        w["arm"], w["eisen"] = "trag", EISEN_HEISS
+    else:
+        w["arm"] = "hoch"
+    return w
 
 
-def rentier(bild, f):
-    x, blick, dy, beine = zustand(f)
-    y0 = RY + dy
-    farben = {"a": GEWEIH, "h": FELL, "e": AUGE, "m": SCHNAUZE, "s": SCHAL, "t": SCHWANZ,
-              "d": LAUF, "v": huf_farbe(f, "v"), "w": huf_farbe(f, "h")}
-    if blick in ("vorn", "hinten"):
-        bild.figur(x + 4, y0, VORN if blick == "vorn" else HINTEN, farben)
-        return
-    if blick == "verbeugt":
-        bild.figur(x, y0, VERBEUGT, farben)
-        return
-    rechts = blick == "r"
-    p = _setzer(bild, x + rechts, rechts)                            # gespiegelt: Rumpf bleibt stehen
-    kopf = kopf_wiegen(f)
-    for dy_, zeile in enumerate(KOERPER):
+def wichtel(bild, w):
+    def s(dx, dy, farbe):
+        bild.setze(w["x"] + (dx if w["rechts"] else 2 - dx), 6 + w["huepf"] + dy, farbe)
+
+    for dy, zeile in enumerate(WICHTEL):
         for dx, c in enumerate(zeile):
             if c != ".":
-                p(dx + (kopf if dy_ < 5 else 0), y0 + dy_, farben[c])
-    for lauf, (spalte, farbe, gruppe) in LAEUFE.items():
-        punkte, huf = bein_punkte(beine[lauf], spalte)
-        for dx, dy_ in punkte:
-            p(dx, y0 + dy_, farbe)
-        p(huf[0], y0 + huf[1], farben["v" if gruppe == "v" else "w"])
-
-
-def kopf_wiegen(f):
-    """Beim Steppen wiegt der Kopf im Takt: jeder zweite Schritt eine Spalte nach vorn."""
-    f %= RUNDE
-    schritte = [i for i, (start, _, _) in enumerate(PROBE + STEPP + SCHNELL) if start <= f]
-    if not schritte or f >= VERBEUGT_VON:
-        return 0
-    return -1 if schritte[-1] % 2 else 0
-
-
-def klicks(bild, f):
-    """Setzt ein neuer Huf auf, klickt es: zwei weiße Striche, im nächsten Bild weiter außen."""
-    for alter in (0, 1):
-        jetzt, vorher = huf_orte(f - alter), huf_orte(f - alter - 1)
-        neu = hufe_neu(f - alter)
-        for lauf, (hx, hy) in jetzt.items():
-            if lauf in vorher or not neu[LAEUFE[lauf][2]]:
-                continue
-            for s in (-1, 1):
-                if alter == 0:
-                    bild.setze(hx + s, hy - 1, KLICK)
-                else:
-                    bild.setze(hx + 2 * s, hy - 2, KLICK_MATT)
-
-
-# ── Wichtel ────────────────────────────────────────────────────────
-def _gehen(f, von, bis, a, b):
-    x = round(von + (bis - von) * _sanft((f - a + 1) / (b - a)))
-    return x, a <= f < b - 1 and (f // 2) % 2 == 1
-
-
-def wichtel(bild, f):
-    """Zeichnet den Wichtel; liefert, wo er gerade hämmert (Huf, Richtung, Schlagstufe) oder None."""
-    rechts, geht, tief, eisen, arbeit = True, False, 0, False, None
-    if f < DREHT_KISTE:
-        x = HEIM_X
-    elif f < GEHT_1:                                                 # dreht sich zur Kiste, bückt sich
-        x, rechts = HEIM_X, False
-        tief = 1 if BUECKT <= f < HAT_EISEN else 0
-        eisen = f >= HAT_EISEN
-    elif f < HEBT_H:                                                 # trägt das Eisen nach hinten
-        x, geht = _gehen(f, HEIM_X, HINTEN_X, GEHT_1, HEBT_H)
-        eisen = True
-    elif f < GEHT_2:                                                 # beschlägt den Hinterhuf
-        x, rechts = HINTEN_X, False
-        arbeit = (f - HEBT_H, f - NAGEL_H)
-    elif f < HEBT_V:                                                 # holt das zweite Eisen aus der Tasche
-        x, geht = _gehen(f, HINTEN_X, VORN_X, GEHT_2, HEBT_V)
-        rechts, eisen = False, True
-    elif f < GEHT_3:                                                 # beschlägt den Vorderhuf
-        x = VORN_X
-        arbeit = (f - HEBT_V, f - NAGEL_V)
-    elif f < DAHEIM:                                                 # zurück an seinen Platz
-        x, geht = _gehen(f, VORN_X, HEIM_X, GEHT_3, DAHEIM)
-        rechts = False
-    else:
-        x = HEIM_X
-    zeilen = WICHTEL_GEHT if geht else WICHTEL
-    bild.figur(x, WY + tief, zeilen, W_FARBEN, spiegeln=not rechts)
-    vorn = x + 3 if rechts else x - 1                                # Spalte vor ihm
-    s = 1 if rechts else -1
-    if eisen:                                                        # hält das Hufeisen vor sich
-        bild.figur(vorn if rechts else vorn - 2, WY + 3 + tief, HUFEISEN, {"x": SILBER})
-    elif tief:
-        bild.setze(vorn, WY + 5, HAUT)                               # greift in die Kiste
-    if arbeit:
-        _haemmern(bild, vorn, s, *arbeit)
-    elif KLATSCHT_VON <= f < KLATSCHT_BIS:                           # klatscht vor der Brust
-        if (f // 2) % 2:
-            bild.setze(vorn, WY + 4, HAUT)
-            bild.setze(vorn + s, WY + 3, KLICK_MATT)
+                s(dx, dy, WICHTEL_FARBEN[c])
+    for dx in ((1,) if w["schritt"] else (0, 2)):
+        s(dx, 7, STIEFEL)
+    arm = w["arm"]
+    if arm == "hoch":                                                # Hammer über dem Kopf
+        s(3, 4, GRUEN)
+        s(4, 3, STIEL)
+        s(4, 2, STIEL)
+        for dx in (3, 4, 5):
+            s(dx, 1, HAMMER)
+    elif arm == "schlag":                                            # Hammer unten, Funken
+        s(3, 4, GRUEN)
+        s(4, 4, STIEL)
+        s(5, 3, HAMMER)
+        s(5, 4, HAMMER)
+        if w["funke"] == 0:
+            s(6, 2, GELB)
+            s(4, 2, GELB)
         else:
-            bild.setze(vorn, WY + 3, HAUT)
-            bild.setze(vorn, WY + 5, HAUT)
-    elif WINKT_VON <= f < WINKT_BIS:                                 # winkt dem Rentier nach
-        bild.setze(vorn, WY + (1 if (f // 3) % 2 else 2), HAUT)
-        bild.setze(vorn, WY + 3, JACKE)
+            s(6, 1, GOLD)
+            s(3, 1, GOLD)
+    elif arm == "trag":                                              # trägt das Hufeisen vor sich
+        s(3, 4, GRUEN)
+        for dy, zeile in enumerate(HUFEISEN):
+            for dx, c in enumerate(zeile):
+                if c != ".":
+                    s(4 + dx, 2 + dy, w["eisen"])
+    elif arm == "klatsch0":
+        s(3, 3, HAUT)
+        s(3, 5, HAUT)
+    elif arm == "klatsch1":
+        s(3, 4, HAUT)
+    elif arm == "wink0":
+        s(3, 3, GRUEN)
+        s(3, 2, HAUT)
+    elif arm == "wink1":
+        s(3, 3, GRUEN)
+        s(4, 2, HAUT)
+    elif arm == "jubel":
+        for dx in (-1, 3):
+            s(dx, 3, GRUEN)
+            s(dx, 2, HAUT)
 
 
-def _haemmern(bild, vorn, s, seit_heben, seit_nagel):
-    """Hält den Huf mit der einen Hand und schlägt mit der anderen; Huf liegt zwei Spalten vor ihm."""
-    hx, hy = vorn + s, 11
-    bild.setze(vorn, hy + 1, HAUT)                                   # Hand unter dem Huf
-    if seit_nagel < 0 or seit_nagel >= TAKT * SCHLAEGE:              # Hammer ruht an der Seite
-        bild.setze(vorn, hy - 1, HAUT)
-        bild.setze(vorn, hy - 2, HAMMERKOPF)
-        return
-    stufe = [0, 0, 1, 2, 2, 1, 0][seit_nagel % TAKT]
-    if stufe == 0:                                                   # ausgeholt
-        bild.setze(vorn, hy - 2, HAUT)
-        bild.setze(vorn, hy - 3, STIEL)
-        bild.setze(vorn, hy - 4, HAMMERKOPF)
-        bild.setze(vorn + s, hy - 4, HAMMERKOPF)
-    elif stufe == 1:
-        bild.setze(vorn, hy - 2, HAUT)
-        bild.setze(hx, hy - 3, HAMMERKOPF)
-        bild.setze(hx, hy - 2, HAMMERKOPF)
-    else:                                                            # Schlag aufs Eisen
-        bild.setze(vorn, hy - 1, HAUT)
-        bild.setze(hx, hy - 1, HAMMERKOPF)
-        bild.setze(hx + s, hy - 1, HAMMERKOPF)
-        t = seit_nagel % TAKT - 3                                    # zwei Funken stieben weg
-        if t == 0:
-            bild.setze(hx + 2 * s, hy - 2, WEISS)
-            bild.setze(hx - s, hy - 2, FUNKE)
-        elif t == 1:
-            bild.setze(hx + 3 * s, hy - 3, FUNKE)
-            bild.setze(hx - s, hy - 4, FUNKE)
+# ── Schmiede ───────────────────────────────────────────────────────
+FLAMMEN = [(1, 3), (2, 3), (1, 2)]             # Flammenhöhe außen und in den vier gleichen Spalten der Mitte
 
 
-# ── Werkstatt ──────────────────────────────────────────────────────
-def werkstatt(bild, f):
-    bild.rechteck(0, 0, 64, 1, GIRLANDE)
-    for x, farbe in LICHTER:
-        bild.setze(x, 0, farbe)
-    bild.rechteck(0, 14, 64, 1, KANTE)
-    bild.rechteck(0, 15, 64, 1, BODEN)
-    # Esse: Rauchfang, Feueröffnung mit Glut, Sockel
-    bild.rechteck(1, 1, 4, 5, STEIN)
-    bild.rechteck(0, 6, 6, 1, STEIN_HELL)
-    bild.rechteck(1, 7, 4, 2, NACHTBLAU)
-    bild.rechteck(1, 9, 4, 1, GLUT)
-    bild.setze(2 + (1 if (f // 5) % 3 == 1 else 0), 8, FLAMME)      # Flämmchen (Periode 15 teilt 255)
-    bild.rechteck(0, 10, 6, 4, STEIN)
-    bild.rechteck(0, 10, 6, 1, STEIN_HELL)
-    # Kiste voller Hufeisen
-    bild.rechteck(7, 11, 4, 3, HOLZ)
-    bild.rechteck(7, 10, 4, 1, SILBER_MATT)
-    # offene Tür in die Schneenacht
-    bild.rechteck(56, 1, 8, 13, HOLZ)
-    bild.rechteck(57, 2, 7, 10, NACHTBLAU)
-    bild.rechteck(57, 12, 7, 2, SCHNEE)
-    bild.setze(61, 4, STERN)
+def schmiede(bild, f):
+    bild.rechteck(0, 14, B, 1, BODEN_KANTE)
+    bild.rechteck(0, 15, B, 1, BODEN)
+    # Esse: Abzug, Haube, Steinblock mit Feuerraum
+    bild.rechteck(2, 0, 4, 5, STEIN_DUNKEL)
+    bild.rechteck(1, 5, 6, 1, STEIN)
+    bild.rechteck(0, 6, 8, 8, STEIN)
+    bild.rechteck(1, 7, 6, 4, GLUT_GRUND)
+    bild.rechteck(1, 10, 6, 1, GLUT)
+    aussen, mitte = FLAMMEN[(f // 5) % 3]
+    for x, h in enumerate((aussen, mitte, mitte, mitte, mitte, aussen), 1):
+        bild.rechteck(x, 10 - h, 1, h, FLAMME)
+        bild.setze(x, 10 - h, GELB)
+    # Amboss
+    bild.rechteck(10, 11, 8, 1, AMBOSS_HELL)
+    bild.rechteck(13, 12, 4, 1, AMBOSS)
+    bild.rechteck(12, 13, 6, 1, AMBOSS)
+    # Tür in die Schneenacht
+    bild.rechteck(57, 2, 7, 12, STEIN_DUNKEL)
+    bild.rechteck(58, 3, 6, 9, NACHT)
+    bild.rechteck(58, 12, 6, 2, SCHNEE_DRAUSSEN)
+    bild.setze(61, 5, STERN)
+    # Hufeisen auf dem Amboss: glüht, wird unter den Schlägen hell und kühlt dann ab
+    if f < 28 or f >= NEUES_EISEN:
+        farbe = EISEN_HEISS
+        if any(s <= f < s + 2 for s in SCHLAEGE_AMBOSS):
+            farbe = EISEN_SCHLAG
+        elif 21 <= f < 25:
+            farbe = EISEN_ROT
+        elif 25 <= f < 28:
+            farbe = HUF_NEU
+        hufeisen(bild, 12, 8, farbe)
 
 
 def bilder():
     liste = []
     for f in range(RUNDE):
-        bild = Bild(WAND)
-        werkstatt(bild, f)
-        klicks(bild, f)
-        rentier(bild, f)
-        wichtel(bild, f)
+        bild = Bild(NACHTBLAU)
+        schmiede(bild, f)
+        w, z = wichtel_zustand(f), rentier_zustand(f)
+        if w["hinten"]:
+            wichtel(bild, w)
+        if z["sicht"]:
+            for x, y, farbe in rentier_punkte(z)[0]:
+                bild.setze(x, y, farbe)
+        if not w["hinten"]:
+            wichtel(bild, w)
+        klicks_zeichnen(bild, f)
         liste.append(bild)
     return liste
