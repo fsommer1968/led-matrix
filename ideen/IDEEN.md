@@ -136,8 +136,8 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 104 | po_rutscher | WINTER_NEU | Kinder im Schnee | Kinder rasen auf Po-Rutschern den Hang hinab und landen auf einem Haufen | Fable xhigh | eingespielt |
 | 105 | gaemse | WINTER_NEU | Tiere im Winterwald | Gämse springt von Fels zu Fels, Schnee bröselt | Fable xhigh | eingespielt |
 | 106 | hirsch | WINTER_NEU | Tiere im Winterwald | Hirsch mit Geweih tritt aus dem Wald, Atem dampft, Schnee fällt vom Geweih | Opus 5.5 hoch | eingespielt |
-| 107 | eisvogel | WINTER_NEU | Tiere im Winterwald | Eisvogel am gefrorenen Bach taucht ins Eisloch und kommt mit Fisch zurück | Fable xhigh | gebaut |
-| 108 | raben | WINTER_NEU | Tiere im Winterwald | Zwei Raben streiten um eine Nuss, ein dritter schnappt sie weg | Fable xhigh | gebaut |
+| 107 | eisvogel | WINTER_NEU | Tiere im Winterwald | Eisvogel am gefrorenen Bach taucht ins Eisloch und kommt mit Fisch zurück | Fable xhigh | eingespielt |
+| 108 | raben | WINTER_NEU | Tiere im Winterwald | Zwei Raben streiten um eine Nuss, ein dritter schnappt sie weg | Fable xhigh | eingespielt |
 | 109 | dachs | WINTER_NEU | Tiere im Winterwald | Dachs schaut verschlafen aus dem Bau, Schnee fällt ihm auf die Nase, er taucht ab | Opus 5.5 hoch | eingespielt |
 | 110 | eisbrecher | WINTER_NEU | Hoher Norden | Schiff bricht durchs Eis, Schollen schieben sich weg, Robben springen beiseite | Opus 5.5 hoch | eingespielt |
 | 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Fable xhigh | eingespielt |
