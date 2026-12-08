@@ -154,10 +154,10 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 122 | puzzle | SILVESTER_NEU | Zwischen den Jahren | Familie puzzelt, das letzte Teil fehlt, die Katze liegt darauf | Fable xhigh | eingespielt |
 | 123 | tauwetter | WINTER_NEU | Tauwetter (neu) | Schneemann schmilzt im Regen, die Kinder halten ihm schnell einen Schirm hin | Opus 5.5 hoch | eingespielt |
 | 124 | schneemann_frost | WINTER_NEU | Tauwetter (neu) | Nachtfrost: Pfützen frieren, der Schneemann steht wieder fest, alle schlittern | Opus 5.5 hoch | eingespielt |
-| 125 | trachtenkapelle | HEIMAT | Schwarzwald | Blaskapelle in Tracht spielt im Schnee, Tuba bläst Schnee vom Dach, Noten steigen | Fable xhigh | gebaut |
+| 125 | trachtenkapelle | HEIMAT | Schwarzwald | Blaskapelle in Tracht spielt im Schnee, Tuba bläst Schnee vom Dach, Noten steigen | Fable xhigh | eingespielt |
 | 126 | uhrmacher | HEIMAT | Schwarzwald | Uhrmacher setzt ein Uhrwerk zusammen, Zahnräder greifen, das Pendel schwingt los | Opus 5.5 hoch | eingespielt |
 | 127 | hornschlitten | HEIMAT | Schwarzwald | Hornschlittenrennen: vier Männer lenken den Holzschlitten ins Tal, Kurve, Sturz in den Schnee | Fable xhigh | eingespielt |
-| 128 | schinken_raeuchern | HEIMAT | Schwarzwald | Räucherkammer im Schwarzwaldhaus, Schinken hängen im Rauch, der Bauer schaut nach | Fable xhigh | gebaut |
+| 128 | schinken_raeuchern | HEIMAT | Schwarzwald | Räucherkammer im Schwarzwaldhaus, Schinken hängen im Rauch, der Bauer schaut nach | Fable xhigh | eingespielt |
 | 129 | bergwacht | HEIMAT | Schwarzwald | Bergwacht bringt einen Skifahrer mit dem Akja ins Tal, Blaulicht am Hang | Opus 5.5 hoch | eingespielt |
 | 130 | thermalbad | SILVESTER_NEU | Zwischen den Jahren | Dampfendes Thermalbecken im Schnee, Badende mit Schneemützen, eine Flocke landet auf der Nase | Opus 5.5 hoch | eingespielt |
 | 131 | specht | WINTER_NEU | Tiere im Winterwald | Buntspecht hämmert am Stamm, Rinde fliegt, er findet eine Larve | Opus 5.5 hoch | eingespielt |
