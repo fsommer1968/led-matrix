@@ -1,152 +1,192 @@
-"""Silvesterlauf: Silvesternacht, eine verschneite Laufstrecke vor dem dunklen Wald. Fünf Läufer in
-bunten Laufjacken mit Bommelmützen kommen als lockere Gruppe von links, jeder mit einer Stirnlampe,
-deren heller Kegel vor dem Kopf herleuchtet; die Beine wechseln im Laufrhythmus. Sie laufen durch
-den Zielbogen mit bunter Lichterkette, reißen dahinter die Arme hoch und hüpfen, an den Ecken des
-Bogens sprühen Wunderkerzen-Funken, die Zuschauer am Rand klatschen im Takt. Ist die Gruppe rechts
-hinaus, steigen über dem Wald Silvesterraketen auf – 255 Bilder.
+"""Silvesterlauf: Zwei Läufer mit Bommelmützen laufen durch die Silvesternacht am verschneiten Wald
+entlang, die Ansicht fährt mit. Jeder trägt eine Stirnlampe, deren Lichtkegel schräg vor ihm auf den
+Schnee fällt und dort einen hellen Fleck wirft; Tannen im Kegel leuchten auf. Dann kommt von rechts
+das Ziel ins Bild: rot-weiße Pfosten, Karo-Banner, Karo-Linie im Schnee. Die beiden laufen mit
+hochgerissenen Armen hindurch, drehen sich dahinter nach vorn (die Lampe blickt den Betrachter an)
+und hüpfen jubelnd, links über dem Wald platzen drei Silvesterraketen. Danach traben sie
+nacheinander wieder an, das Ziel bleibt links zurück, und der Lauf durch den Wald beginnt von vorn –
+255 Bilder.
 
-Alles hängt nur am Bild der Runde (die Läufer kommen von außerhalb ins Bild und laufen wieder
-hinaus; Lichter, Sterne und Klatschen in Takten, die in 255 aufgehen), darum schließt die Runde
-ohne Sprung.
-
-Anders als langlauf.py, spaziergang.py und nachtrodeln.py: Nacht, feste Ansicht ohne Mitfahren,
-eine Gruppe im Laufschritt statt Ski oder Rodel, Ziel mit Jubel statt Hütte.
+Die Runde schließt ohne Sprung: Die Welt (Tannen, Ziel) wiederholt sich alle 171 Pixel,
+genau so weit fährt die Ansicht in 255 Bildern; die Läufer stehen am Ende wieder im alten Abstand
+an derselben Stelle im Bild, die Schritte zählen ab dem Antraben.
 
 Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
-spaltenweise komprimiert. Darum ein einfarbiger Himmel mit drei Sternen, ein glatter Waldsaum,
-einfarbiger Schnee, ein schmaler Bogen aus zwei Pfosten und einem Balken (ohne Schrift). Die
-Läufer sind drei Spalten breit, tragen nur zwei Mützenfarben und alle dieselben dunklen
-Laufhosen und unterscheiden sich vor allem in der Jacke (dann kann die Matrix die übrigen Spalten
-vom Vordermann abschreiben); der Lichtkegel sind zwei Pixel in einer Spalte. Die Zuschauer gibt es in zwei
-Farben, je zweimal, und sie klatschen gemeinsam.
+spaltenweise komprimiert. Darum nur zwei Läufer (ein dritter kostet rund 15 KB), dafür groß und
+jeder in eigenen Farben; einfarbiger Himmel mit zwei Sternen, einfarbiger Schnee ohne Spuren, der
+Lichtkegel einfarbig und in Stufen aus je zwei gleichen Spalten, drei Tannen je Strecke.
 """
-import random
-
-from basis import (B, GELB, GOLD, HAUT, LILA, NACHTBLAU, ORANGE, PINK, ROT, TUERKIS, WEISS, Bild,
-                   dimmen)
+from basis import B, GELB, GOLD, HAUT, NACHTBLAU, PINK, ROT, TUERKIS, WEISS, Bild, dimmen
 
 NAME = "silvesterlauf"
 TITEL = "Silvesterlauf mit Stirnlampen"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
+BODEN = 13                                     # Schneekante; die Füße stehen in Zeile 12
+KANTE = (150, 160, 205)
+SCHNEE = (58, 68, 110)                         # große Fläche gedämpft
+LICHT = (86, 70, 14)                           # Lichtkegel der Stirnlampe
+LICHTFLECK = (255, 240, 150)                   # Schnee im Lampenlicht
+LAMPE = (255, 255, 210)
+TANNE = (0, 70, 28)
+TANNE_LICHT = (40, 160, 40)                    # Tanne im Lichtkegel
+STAMM = (49, 19, 0)
+HOSE = (60, 60, 105)
+SCHUH = (220, 220, 235)
+AUGE = (50, 25, 10)
+KARO_DUNKEL = (35, 35, 70)
 STERN = (255, 240, 200)
-STERNE = [(6, 1, 0, 51), (23, 3, 20, 85), (31, 0, 9, 51)]           # x, y, Phase, Periode (teilt 255)
-SAUM = (0, 40, 20)                             # Waldsaum, sehr dunkel
-KANTE = (95, 108, 160)                         # Schneekante bei Nacht
-BODEN = (34, 42, 80)                           # Schnee, gedämpft (große Fläche)
-LAMPE = (255, 255, 235)                        # Stirnlampe
-KEGEL = [(190, 185, 140), (90, 88, 64)]        # Lichtkegel: hell, dann schwächer
-BEIN = (0, 0, 0)                               # dunkle Laufhose: Schatten vor dem Schnee
-AUGE = (40, 20, 10)
-MUETZE = (0, 200, 60)                          # grüne Mütze (die anderen tragen Rot)
-PFOSTEN = (70, 72, 90)
-BALKEN = (120, 0, 30)
-LICHTER = [ROT, GELB, (0, 110, 255)]
-FUNKE = [WEISS, (255, 230, 120), GOLD]
+STERNE = [(18, 1, 0, 51), (46, 0, 20, 85)]                           # x, y, Phase, Periode (teilt 255)
 
-SAUM_OBEN, SCHNEE_OBEN = 8, 10                 # Waldsaum Zeilen 8–9, Schneekante Zeile 10
-FUSS = 14                                      # Läufer: Zeile der Schuhe
-ZIEL_L, ZIEL_R = 40, 49                        # Pfosten des Zielbogens
-ZIEL = 44                                      # Ziellinie: ab hier jubelt der Läufer
-JUBEL_BIS = 56                                 # … bis hierher
-X_START = -6
+# Läufer von vorn nach hinten: Mütze (und Handschuhe), Jacke
+LAEUFER = [(GELB, ROT), (PINK, (0, 200, 255))]
 
-# Läufer: Jacke und Start in der Runde (alle 12 Bilder einer: acht Spalten Abstand)
-LAEUFER = [(ROT, MUETZE, 0), ((0, 90, 255), ROT, 16), (GELB, MUETZE, 32), (PINK, ROT, 50), (ORANGE, MUETZE, 66)]
+# Ablauf (Bild der Runde); Läufer k ist jeweils VERSATZ * k Bilder später dran
+X_VORN, ABSTAND, ENG = 38, 22, 11              # Platz des ersten im Bild, Abstand im Lauf und beim Jubeln
+VERSATZ = ABSTAND - ENG                        # so viele Bilder ist der zweite später dran
+ANLAUF = 118                                   # der erste ist kurz vor dem Ziel, die Ansicht wird langsamer
+AN = ANLAUF + 28                               # der erste bleibt hinter dem Ziel stehen und jubelt
+AB = AN + 70                                   # er trabt wieder an; 39 Bilder später ist die Runde um
+TRAB = 28                                      # so lange mit halbem Tempo, dann wieder Lauftempo
+WELT = 171                                     # nach so vielen Pixeln wiederholt sich die Strecke
+LINIE = X_VORN + ANLAUF + 4                    # Ziellinie (Welt), der Bogen steht sechs Pixel davor und dahinter
+TANNEN = [(26, 9), (84, 9), (140, 6)]          # Welt-x der Mitte, Höhe
+RAKETEN = [(AN + 4, 14, GOLD), (AN + 26, 5, PINK), (AN + 48, 13, TUERKIS)]   # Start, x im Bild, Farbe
 
-# Läufer (Blick nach rechts), 3 breit, dazu die Stirnlampe vorn: o Bommel, m Mütze, l Stirnlampe,
-# h Gesicht, a Auge, j Jacke, g Handschuh, b Bein, s Schuh
-SCHRITT = [[".o..", "mmml", "hha.", "jjj.", "jjjg", "bbb.", "b.b.", "s..s"],
-           [".o..", "mmml", "hha.", "jjj.", "gjj.", "bbb.", ".bb.", ".s.."]]
-ARME_HOCH = [["g.g.", "joj.", "mmml", "hha.", "jjj.", "jjj.", "bbb.", "b.b.", "s..s"],
-             ["g.g.", "joj.", "mmml", "hha.", "jjj.", "jjj.", "bbb.", ".bb.", ".s.."]]
+# Figuren 7 breit, 10 hoch, Blick nach rechts: p Bommel, m Mütze, L Lampe, h Haut, a Auge, j Jacke,
+# g Handschuh, b Hose, s Schuh
+KOPF = ["...p...", "..mmm..", "..mmmL.", "..hha.."]
+KOPF_ARME = ["g..p..g", ".jmmmj.", "..mmmL.", "..hha.."]            # Arme hochgerissen
+WEIT = ["..bbb..", ".bb.bb.", "ss...ss"]                             # Beine weit auseinander
+ENGE = ["..bbb..", "..bbbb.", "..ss..."]                             # Standbein, Knie vorn
+LAUF = [KOPF + ["..jjjg.", ".gjjj..", "..jjj.."] + WEIT,
+        KOPF + [".gjjj..", "..jjjg.", "..jjj.."] + ENGE]
+ZIEL = [KOPF_ARME + ["..jjj..", "..jjj..", "..jjj.."] + WEIT,
+        KOPF_ARME + ["..jjj..", "..jjj..", "..jjj.."] + ENGE]
+# Jubel von vorn: in der Luft die Arme hoch, am Boden zur Seite
+JUBEL_HOCH = ["g..p..g", "j.mmm.j", ".jmLmj.", "..aha..", "..jjj..", "..jjj..", "..jjj..",
+              "..bbb..", "..b.b..", ".ss.ss."]
+JUBEL_TIEF = ["...p...", "..mmm..", "g.mLm.g", ".jahaj.", "..jjj..", "..jjj..", "..jjj..",
+              "..bbb..", "..b.b..", "..s.s.."]
+HUPF = [0, 0, -1, -2, -2, -2, -1, 0, 0, 0]
 
-# Zuschauer (von vorn), 3 breit, je zwei nebeneinander; Mütze, Jacke
-ZUSCHAUER_FARBEN = [(ROT, (0, 150, 0)), ((0, 110, 255), LILA)]
-ZUSCHAUER = [(6, 0), (10, 1), (54, 0), (58, 1)]
-ZUSCHAUER_FORM = ["mmm", "hhh", "jjj", "jjj", "b.b"]
-HAND = GELB
-
-# Raketen über dem Wald: Start, x, Höhe des Knalls, Farbe
-RAKETEN = [(196, 17, 3, PINK), (210, 30, 4, (0, 200, 255)), (224, 22, 2, GOLD)]
+# Lichtkegel ab der Spalte hinter der Lampe: oberste und unterste Zeile je Spalte; der Fleck im Schnee
+KEGEL = [(5, 6), (5, 6), (6, 8), (6, 8), (7, 10), (7, 10), (8, 12), (8, 12), (9, 12), (9, 12)]
+FLECK = range(7, 12)
 
 
-def laeufer_x(t):
-    return X_START + t // 2                                      # eine Spalte je zwei Bilder
+def kamera(f):
+    """Linker Bildrand in der Welt: fährt mit, wird vor dem Ziel langsamer, steht beim Jubel."""
+    if f < ANLAUF:
+        return f
+    if f < AN:
+        return ANLAUF + (f - ANLAUF) // 2
+    if f < AB:
+        return ANLAUF + 14
+    return ANLAUF + 14 + (f - AB)
 
 
-def rakete(bild, f, start, x, y, farbe):
-    t = f - start
-    steig = 8
-    if 0 <= t < steig:                                               # steigt mit glimmendem Schweif
-        bild.setze(x, SAUM_OBEN - 1 - t * (SAUM_OBEN - 1 - y) / steig, GOLD)
-    elif steig <= t < steig + 14:                                    # Sternbukett, wird größer und matter
-        u = t - steig
-        r = min(4, 1 + u // 2)
-        hell = 1.0 if u < 7 else (0.55 if u < 11 else 0.3)
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1), (0.7, 0.7), (-0.7, 0.7), (0.7, -0.7), (-0.7, -0.7)):
-            bild.setze(x + dx * r, y + dy * r, dimmen(farbe, hell))
-        if u < 3:
-            bild.setze(x, y, WEISS)
+def laeufer(k, f):
+    """Welt-x (linke Kante), Zustand und Takt des Läufers k im Bild f."""
+    an, ab = AN + VERSATZ * k, AB + VERSATZ * k
+    halt = X_VORN + AN - ENG * k
+    if f < an:                                                       # im Lauf, hinter der Linie Arme hoch
+        x = X_VORN - ABSTAND * k + f
+        return x, ("ziel" if x + 2 >= LINIE else "lauf"), f + 255 - ab - TRAB
+    if f < ab:
+        return halt, "jubel", f - an
+    t = f - ab
+    if t < TRAB:
+        return halt + t // 2, "trab", t
+    return halt + TRAB // 2 + t - TRAB, "lauf", t - TRAB
+
+
+def im_bild(welt_x, kam):
+    """Bild-x einer Stelle der Strecke (die Strecke wiederholt sich)."""
+    return (welt_x - kam + 20) % WELT - 20
+
+
+def tanne(bild, x, hoch):
+    breit = 3 if hoch > 7 else 2
+    for k in range(hoch - 1):
+        halb = min(breit, (k + 1) // 2)
+        bild.rechteck(x - halb, BODEN - hoch + k, 2 * halb + 1, 1, TANNE)
+    bild.setze(x, BODEN - 1, STAMM)
+    bild.setze(x, BODEN - hoch, KANTE)                               # Schneehaube
+
+
+def rakete(bild, t, x, farbe):
+    """Steigt acht Bilder lang hinter dem Wald auf und platzt in Zeile 4 zu einem Stern, der
+    größer wird und verblasst; gemalt wird nur auf den Himmel."""
+    punkte = []
+    if 0 <= t < 8:
+        punkte = [(x, 11 - t, (255, 230, 150)), (x, 12 - t, dimmen(farbe, 0.35))]
+    elif 8 <= t < 20:
+        r = (1, 2, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5)[t - 8]
+        hell = 1.0 if t < 15 else (0.6 if t < 18 else 0.3)
+        s = round(r * 0.7)
+        fall = (t - 8) // 5                                          # die Funken sinken langsam
+        for dx, dy in ((r, 0), (-r, 0), (0, r), (0, -r), (s, s), (-s, s), (s, -s), (-s, -s)):
+            punkte.append((x + dx, 4 + dy + fall, dimmen(farbe, hell)))
+        if t < 11:
+            punkte.append((x, 4, WEISS))
+    for px, py, f in punkte:
+        if bild.hole(px, py) == NACHTBLAU and py < BODEN:
+            bild.setze(px, py, f)
+
+
+def ziel(bild, x0):
+    """Zielbogen: zwei rot-weiße Pfosten, darüber das Karo-Banner; x0 = linker Pfosten."""
+    for dx in range(14):
+        for y in range(4):
+            bild.setze(x0 + dx, y, WEISS if (dx // 2 + y // 2) % 2 == 0 else KARO_DUNKEL)
+    for dx in (0, 1, 12, 13):
+        for y in range(4, BODEN):
+            bild.setze(x0 + dx, y, ROT if (y // 2) % 2 == 0 else WEISS)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(NACHTBLAU)
-        for x, y, phase, periode in STERNE:                          # wenige Sterne, funkeln langsam
+        kam = kamera(f)
+        for x, y, phase, periode in STERNE:
             bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-        for r in RAKETEN:
-            rakete(bild, f, *r)
-        bild.rechteck(0, SAUM_OBEN, B, SCHNEE_OBEN - SAUM_OBEN, SAUM)
-        bild.rechteck(0, SCHNEE_OBEN, B, 1, KANTE)
-        bild.rechteck(0, SCHNEE_OBEN + 1, B, 16 - SCHNEE_OBEN - 1, BODEN)
-
-        laeufer = []                                                 # (x, t, Jacke) der Läufer im Bild
-        for jacke, muetze, start in LAEUFER:
-            t = (f - start) % RUNDE
-            x = laeufer_x(t)
-            if x <= B:
-                laeufer.append((x, t, jacke, muetze))
-        jubeln = [x for x, *_ in laeufer if ZIEL <= x + 1 < JUBEL_BIS]
-
-        # Zuschauer klatschen gemeinsam (Fünfertakt), solange Läufer im Bild sind
-        klatschen = any(0 <= x < B - 2 for x, *_ in laeufer)
-        for zx, art in ZUSCHAUER:
-            muetze, jacke = ZUSCHAUER_FARBEN[art]
-            bild.figur(zx, SCHNEE_OBEN - 4, ZUSCHAUER_FORM, {"m": muetze, "h": HAUT, "j": jacke, "b": BEIN})
-            if klatschen and f % 5 < 2:                              # Hände zusammen vor der Brust
-                bild.setze(zx + 1, SCHNEE_OBEN - 2, HAND)
-            else:                                                    # Hände auseinander
-                bild.setze(zx, SCHNEE_OBEN - 2, HAND)
-                bild.setze(zx + 2, SCHNEE_OBEN - 2, HAND)
-
-        # Zielbogen: zwei Pfosten, Balken, Lichterkette (Fünfertakt: 15 Bilder je Umlauf)
-        for px in (ZIEL_L, ZIEL_R):
-            bild.rechteck(px, 4, 1, FUSS - 3, PFOSTEN)
-        bild.rechteck(ZIEL_L, 2, ZIEL_R - ZIEL_L + 1, 2, BALKEN)
-        for k, x in enumerate(range(ZIEL_L + 1, ZIEL_R, 2)):
-            bild.setze(x, 1, LICHTER[(k + f // 5) % 3])
-        if jubeln:                                                   # Wunderkerzen an den Ecken sprühen
-            z = random.Random(f)
-            for px in (ZIEL_L, ZIEL_R):
-                bild.setze(px, 1, WEISS)
-                for _ in range(3):
-                    bild.setze(px + z.choice((-2, -1, 1, 2)), z.randint(0, 2), z.choice(FUNKE))
-
-        for x, t, jacke, muetze in laeufer:
-            schritt = (t // 3) % 2
-            farben = {"o": WEISS, "m": muetze, "l": LAMPE, "h": HAUT, "a": AUGE, "j": jacke,
-                      "g": muetze, "b": BEIN, "s": muetze}
-            if ZIEL <= x + 1 < JUBEL_BIS:                            # im Ziel: Arme hoch, hüpft
-                y = FUSS - 8 - schritt
-                bild.figur(x, y, ARME_HOCH[schritt], farben)
-                y += 2
-            else:
-                y = FUSS - 7
-                bild.figur(x, y, SCHRITT[schritt], farben)
-            bild.setze(x + 4, y + 1, KEGEL[0])                       # Lichtkegel vor der Stirn
-            bild.setze(x + 4, y + 2, KEGEL[1])
+        for wx, hoch in TANNEN:
+            tanne(bild, im_bild(wx, kam), hoch)
+        figuren = []
+        for k, (muetze, jacke) in enumerate(LAEUFER):
+            wx, zustand, takt = laeufer(k, f)
+            x = wx - kam
+            if zustand == "jubel":
+                dy = HUPF[takt % 10]
+                figuren.append((x, 3 + dy, JUBEL_HOCH if dy else JUBEL_TIEF, muetze, jacke))
+                continue
+            schritt = (takt // (4 if zustand == "trab" else 3)) % 2
+            figuren.append((x, 3, (ZIEL if zustand == "ziel" else LAUF)[schritt], muetze, jacke))
+            for dx, (oben, unten) in enumerate(KEGEL):               # Lichtkegel vor der Lampe
+                for y in range(oben, unten + 1):
+                    alt = bild.hole(x + 6 + dx, y)
+                    if alt == NACHTBLAU:
+                        bild.setze(x + 6 + dx, y, LICHT)
+                    elif alt == TANNE:
+                        bild.setze(x + 6 + dx, y, TANNE_LICHT)
+            for dx in FLECK:
+                bild.setze(x + 6 + dx, BODEN, LICHTFLECK)
+        linie = im_bild(LINIE, kam)
+        ziel(bild, linie - 6)
+        for start, x, farbe in RAKETEN:
+            rakete(bild, f - start, x, farbe)
+        for x in range(B):                                           # Schnee, Lichtflecken bleiben
+            if bild.hole(x, BODEN) != LICHTFLECK:
+                bild.setze(x, BODEN, KANTE)
+            for y in range(BODEN + 1, 16):
+                bild.setze(x, y, SCHNEE)
+        for dx in (0, 1):                                            # Ziellinie im Schnee
+            for y in range(BODEN, 16):
+                bild.setze(linie + dx, y, WEISS if (dx + y) % 2 else KARO_DUNKEL)
+        for x, y, zeilen, muetze, jacke in reversed(figuren):        # der erste Läufer liegt vorn
+            bild.figur(x, y, zeilen, {"p": WEISS, "m": muetze, "L": LAMPE, "h": HAUT, "a": AUGE,
+                                      "j": jacke, "g": muetze, "b": HOSE, "s": SCHUH})
         liste.append(bild)
     return liste

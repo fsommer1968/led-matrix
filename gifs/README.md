@@ -652,9 +652,9 @@ Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wi
 Ein Kind mit roter Bommelmütze und gelber Jacke schiebt einen großen blau-weißen Stützpinguin aufs Eis, wackelt dabei und hängt einmal mit weggerutschten Füßen strampelnd am Griff. In der Bildmitte richtet es sich auf, gibt dem Pinguin einen Schubs und steht mit ausgebreiteten Armen frei; dann gleitet es allein, fährt eine Standwaage und springt jubelnd in die Luft. Zum Schluss nimmt es den Pinguin am Griff und zieht ihn winkend hinaus.  
 *A child with a red bobble hat and a yellow jacket pushes a large blue-and-white support penguin onto the ice, wobbling, and once its feet slip away and it hangs kicking from the handle. In the middle of the picture it straightens up, gives the penguin a push and stands free with arms spread; then it glides on its own, holds an arabesque and jumps for joy. Finally it takes the penguin by the handle and pulls it away, waving.*
 
-**[`schneeballkanone`](schneeballkanone_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/schneeballkanone_64x16_vorschau.gif)  
-Zwei Kinder bauen aus Brett und Eimer eine Wippe und legen einen Schneeball darauf. Eins springt aufs andere Ende, und der Schneeball trifft den Schneemann genau am Hut.  
-*Two children build a seesaw from a plank and a bucket and put a snowball on one end. One jumps on the other end and the snowball hits the snowman right on his hat.*
+**[`schneeballkanone`](schneeballkanone_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/schneeballkanone_64x16_vorschau.gif)  
+Zwei Kinder mit Bommelmützen richten nachts im Schnee ihre messinggelbe Kanone mit rotem Rad auf: eines stemmt das Rohr hoch, das andere hämmert es fest. Dann wird ein Schneeball geformt und geladen, die Lunte sprüht, beide ducken sich, es blitzt, und der Ball fliegt im hohen Bogen hinüber und schlägt dem Schneemann den roten Hut vom Kopf, der trudelnd im Schnee landet. Die Kinder jubeln, das Rohr sackt wieder nach vorn, und ein Kind holt den Hut und setzt ihn dem Schneemann wieder auf.  
+*At night in the snow two children in bobble hats set up their brass-yellow cannon with a red wheel: one heaves the barrel up, the other hammers it tight. Then a snowball is shaped and loaded, the fuse sparks, both duck, there is a flash, and the ball flies across in a high arc and knocks the red hat off the snowman's head, which tumbles down into the snow. The children cheer, the barrel sags forward again, and one child fetches the hat and puts it back on the snowman.*
 
 **[`schneeballschlacht`](schneeballschlacht_64x16.gif)** · 67.4 KB · [Vorschau / preview](../vorschau/schneeballschlacht_64x16_vorschau.gif)  
 Zwei Kinder werfen sich hinter ihren Schneewällen Schneebälle zu: ausholen, werfen, ducken, jubeln. Am Ende lassen sich beide in den Schnee fallen und machen Schneeengel.  
@@ -950,9 +950,9 @@ Ein Schornsteinfeger mit Zylinder und Leiter klettert über die verschneiten Dä
 Eine Sektflasche wird geschüttelt, der Korken knallt und Schaum spritzt. Zwei Gläser werden gefüllt, stoßen an, und groß erscheint „PROST“.  
 *A bottle of sparkling wine is shaken, the cork pops and foam sprays. Two glasses are filled and clink, and “PROST” (cheers) appears in large letters.*
 
-**[`silvesterlauf`](silvesterlauf_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/silvesterlauf_64x16_vorschau.gif)  
-Läufer mit Bommelmützen und Stirnlampen laufen in der Silvesternacht durch den Schnee. Sie kommen durch den beleuchteten Zielbogen und jubeln.  
-*Runners in bobble hats and head torches run through the snow on New Year's Eve. They pass under the lit finishing arch and cheer.*
+**[`silvesterlauf`](silvesterlauf_64x16.gif)** · 74.5 KB · [Vorschau / preview](../vorschau/silvesterlauf_64x16_vorschau.gif)  
+Zwei große Läufer mit Bommelmützen laufen durch die Winternacht am verschneiten Wald entlang, die Lichtkegel ihrer Stirnlampen fallen schräg vor ihnen auf den Schnee und lassen die Tannen aufleuchten. Dann kommt das Ziel mit rot-weißen Pfosten, Karo-Banner und Karo-Linie ins Bild, die beiden laufen mit hochgerissenen Armen hindurch, drehen sich nach vorn und hüpfen jubelnd, während links drei Silvesterraketen platzen. Danach traben sie wieder an und der Lauf beginnt von vorn.  
+*Two large runners in bobble hats run through the winter night along the snowy forest, the beams of their headlamps slanting onto the snow ahead and lighting up the firs. Then the finish with red-and-white posts, chequered banner and chequered line scrolls into view, both run through with arms thrown up, turn to face the viewer and jump for joy while three New Year rockets burst on the left. After that they jog off again and the run starts over.*
 
 **[`silvesterparty`](silvesterparty_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/silvesterparty_64x16_vorschau.gif)  
 Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Partyhüten. Eine Discokugel glitzert, sie tanzen, heben die Gläser und stoßen an.  

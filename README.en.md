@@ -438,7 +438,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | parcel slide | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | sleigh car wash | 73.0 |
 | [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | new horseshoes for a reindeer | 72.0 |
-| [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | snowball catapult | 74.8 |
+| [`schneeballkanone`](vorschau/schneeballkanone_64x16_vorschau.gif) | Winter | snowball catapult | 75.6 |
 | [`schneefrau`](vorschau/schneefrau_64x16_vorschau.gif) | Winter | a snow woman for the snowman | 74.1 |
 | [`lupe_schneeflocke`](vorschau/lupe_schneeflocke_64x16_vorschau.gif) | Winter | snowflake under a magnifying glass | 74.4 |
 | [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | hiding the presents | 69.1 |
@@ -451,7 +451,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Christmas | shepherds' fire and the star | 70.3 |
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | New Year's Eve | movie night | 72.1 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | late-night leftovers | 74.2 |
-| [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run | 74.1 |
+| [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run | 74.5 |
 | [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | New Year's Eve | the rocket tips over | 68.4 |
 | [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | New Year's Eve | midnight bell | 74.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |

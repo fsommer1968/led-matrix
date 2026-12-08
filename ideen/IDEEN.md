@@ -178,7 +178,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 146 | geschenkerutsche | FEST_NEU | Beim Weihnachtsmann | Pakete sausen über eine lange Rutsche ins Lager, ein Wichtel rutscht mit | Opus 5.5 hoch | eingespielt |
 | 147 | schlitten_waschanlage | FEST_NEU | Beim Weihnachtsmann | Der Schlitten fährt durch die Waschanlage, Bürsten, Schaum, glänzend wieder heraus | Opus 5.5 hoch | eingespielt |
 | 148 | rentier_schmiede | FEST_NEU | Beim Weihnachtsmann | Rentier bekommt neue Hufeisen, probiert sie mit einem Steptanz aus | Opus 5.5 hoch | eingespielt |
-| 149 | schneeballkanone | WINTER_NEU | Kinder im Schnee | Kinder bauen eine Schneeballkanone, sie schießt, trifft den Schneemann am Hut | Opus 5.5 hoch | eingespielt |
+| 149 | schneeballkanone | WINTER_NEU | Kinder im Schnee | Kinder bauen eine Schneeballkanone, sie schießt, trifft den Schneemann am Hut | Fable xhigh | gebaut |
 | 150 | schneefrau | WINTER_NEU | Kinder im Schnee | Kinder bauen dem Schneemann eine Schneefrau, beide bekommen Schals, ein Herz | Opus 5.5 hoch | eingespielt |
 | 151 | lupe_schneeflocke | WINTER_NEU | Kinder im Schnee | Kind fängt eine Flocke auf dem Handschuh, unter der Lupe wird sie zum großen Kristall | Opus 5.5 hoch | eingespielt |
 | 152 | geschenke_verstecken | FEST_NEU | Weihnachtsstube | Mama versteckt Geschenke im Schrank, die Tür springt auf, alles fällt heraus, das Kind kommt | Opus 5.5 hoch | eingespielt |
@@ -191,6 +191,6 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 159 | hirtenfeuer | WEIHNACHT_NEU | Heilige Nacht | Hirten am Lagerfeuer, Funken steigen, ein heller Stern zieht über den Himmel | Opus 5.5 hoch | eingespielt |
 | 160 | kinoabend | SILVESTER_NEU | Zwischen den Jahren | Familie auf dem Sofa, Popcorn fliegt, das Licht des Fernsehers flackert auf den Gesichtern | Opus 5.5 hoch | eingespielt |
 | 161 | reste_essen | SILVESTER_NEU | Zwischen den Jahren | Kühlschrank geht auf, Berge von Resten, Papa balanciert einen Turm aus Dosen | Opus 5.5 hoch | eingespielt |
-| 162 | silvesterlauf | SILVESTER_NEU | Silvesternacht | Läufer mit Mützen und Stirnlampen beim Silvesterlauf durch den Schnee, Zieljubel | Opus 5.5 hoch | eingespielt |
+| 162 | silvesterlauf | SILVESTER_NEU | Silvesternacht | Läufer mit Mützen und Stirnlampen beim Silvesterlauf durch den Schnee, Zieljubel | Fable xhigh | gebaut |
 | 163 | rakete_kippt | SILVESTER_NEU | Silvesternacht | Rakete in der Flasche kippt um, zischt waagerecht davon, alle springen zur Seite | Opus 5.5 hoch | eingespielt |
 | 164 | mitternachtsglocke | SILVESTER_NEU | Silvesternacht | Kirchturmuhr springt auf zwölf, die Glocke schwingt, Leute umarmen sich, Raketen | Fable xhigh | gebaut |

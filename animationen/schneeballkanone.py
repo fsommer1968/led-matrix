@@ -1,373 +1,299 @@
-"""Schneeballkanone: Links bauen zwei Kinder aus einem Brett und einem Eimer eine Wippe – das Kind
-mit der roten Mütze stülpt den Eimer um, zusammen tragen sie das Brett heran und legen es darüber.
-Das rote Kind formt einen großen Schneeball und legt ihn auf das untere Ende. Das Kind mit der
-pinken Mütze nimmt Anlauf aus der Hocke und springt auf das hochstehende Ende: Die Wippe schnellt
-herum, der Schneeball fliegt in hohem Bogen über das ganze Bild und trifft den Schneemann rechts
-genau am Hut. Der Schnee stiebt, der Hut fliegt hoch, kreist sich drehend durch die Luft und landet
-wieder schief auf dem Kopf. Die Kinder jubeln, der Schneemann staunt erst und grinst dann breit;
-zum Schluss tragen die Kinder das Brett zurück und stellen den Eimer wieder auf. Kein Text –
-255 Bilder.
+"""Schneeballkanone: Zwei Kinder richten ihre Kanone auf (das Rohr hochstemmen, festhämmern), formen
+einen Schneeball, laden ihn, zünden die Lunte und ducken sich. Es knallt, der Ball fliegt im hohen
+Bogen hinüber und schlägt dem Schneemann den Hut vom Kopf; der Hut trudelt davon in den Schnee.
+Jubel – dann sackt das Rohr wieder nach vorn, ein Kind holt den Hut und setzt ihn dem Schneemann
+wieder auf. Die Runde geht ohne Sprung in sich über – 255 Bilder.
 
-0–12     das rote Kind stülpt den Eimer um (Hocke, Eimer kippt in zwei Stufen)
-12–32    es geht zum Brett, beide bücken sich und heben es an
-32–60    sie tragen es nach links und legen es über den Eimer (linkes Ende unten)
-60–96    das rote Kind kniet und formt den Schneeball (wächst in drei Stufen), legt ihn aufs Brett
-100–114  das pinke Kind geht in die Hocke und springt auf das hohe Ende
-114–117  die Wippe schnellt herum; 117–150 der Ball fliegt im Bogen nach rechts
-150–193  Treffer am Hut: Schnee stiebt, der Hut fliegt hoch, kreist zweimal gedreht, landet schief
-150–194  die Kinder jubeln und hüpfen; der Schneemann staunt (150–193) und grinst (193–248)
-194–230  die Kinder heben das Brett vom Eimer, tragen es zurück und legen es ab
-230–250  das rote Kind geht zum Eimer und stellt ihn wieder auf
-
-Die Runde schließt ohne Sprung: Das letzte Bild zeigt wieder den aufrechten Eimer, das Brett liegt
-daneben im Schnee, die Kinder stehen an ihren Plätzen; der Hut sitzt vorher und nachher gleich
-schief. Die Sterne funkeln im Takt von 51 und 85 Bildern (Teiler von 255).
-
-Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
-spaltenweise komprimiert. Darum Himmel, Horizont und Schneefeld als waagerechte Bänder (gleiche
-Spalten), drei Sterne, eine schmale Mondsichel, kein Schneefall, die Kinder drei
-Spalten breit. Brett und Hut sehr dunkles Braun (leuchtet sonst orange): das Brett liegt immer auf
-dem helleren Schneefeld, der Hut vor dem fast schwarzen Nachthimmel und mit rotem Hutband.
+Sparsam gezeichnet: Jede Spalte, die anders aussieht als ihre Nachbarin, kostet Speicher. Darum ein
+leerer Nachthimmel und ein ebener Schneestreifen, der Schneemann spiegelgleich und ohne Arme und
+Knöpfe, das Rad mit drei gleichen Spalten in der Mitte, kein Schneeballhaufen (der Ball wird aus dem
+Schnee geformt). Die Farbe tragen die Kinder (zehn Pixel hoch), das messinggelbe Rohr mit rotem Rad
+und der rote Hut.
 """
-import math
-
-from basis import B, GELB, HAUT, HELLBRAUN, NACHTBLAU, ORANGE, PINK, ROT, WEISS, Bild, dimmen
+from basis import B, GELB, GOLD, HAUT, NACHTBLAU, PINK, ROT, WEISS, Bild, dimmen
 
 NAME = "schneeballkanone"
 TITEL = "Die Schneeballkanone"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
-
-# ── Farben ─────────────────────────────────────────────────────────
-KANTE = (125, 138, 190)                        # Horizont: nur etwas heller als das Feld (der Kopf hebt sich ab)
-FELD = (78, 90, 140)                           # Schneefeld, gedämpft (große Fläche)
+KANTE = (215, 225, 250)                        # Oberkante des Schnees (Zeile 14)
+HANG = (78, 90, 140)                           # darunter gedämpft
 SCHNEEMANN = (235, 240, 255)
-KOHLE = (25, 25, 40)
-MOEHRE = ORANGE
-SCHAL = (0, 160, 60)
-BRETT = HELLBRAUN                              # Holz sehr dunkel (Farbregel)
-HUT = (60, 24, 2)                              # Braun sehr dunkel, Stufe 7 von 31
-HUTBAND = (220, 0, 0)
-EIMER = (40, 90, 230)
-EIMER_RAND = (120, 170, 255)
-HENKEL = (150, 150, 170)
-BALL = WEISS
-MOND = (240, 230, 175)
-STERN = (255, 240, 200)
-STERNE = [(19, 1, 0, 51), (33, 4, 20, 85), (47, 1, 37, 51)]           # x, y, Phase, Periode (teilen 255)
+SCHAL = (0, 170, 0)
+KOHLE = (15, 15, 35)
+MOEHRE = (255, 90, 0)
+STIEL = (150, 130, 90)
+EISEN = (150, 150, 175)
+ROHR_HELL, ROHR, ROHR_DUNKEL = (255, 205, 0), GOLD, (200, 80, 0)
+RAD_LUECKE = (60, 0, 0)
 AUGE = (50, 25, 10)
-HOSE = (40, 40, 85)
 
-KIND_A = {"m": ROT, "h": HAUT, "a": AUGE, "j": (0, 110, 255), "b": HOSE, "g": GELB}
-KIND_B = {"m": PINK, "h": HAUT, "a": AUGE, "j": (0, 190, 70), "b": HOSE, "g": ORANGE}
+# Kinder: Mütze, Schal, Jacke, Hose
+FARBEN_1 = {"p": WEISS, "m": (0, 255, 170), "s": ROT, "j": (0, 80, 255), "b": (0, 30, 130),
+            "h": HAUT, "a": AUGE, "g": EISEN, "t": STIEL}
+FARBEN_2 = {"p": WEISS, "m": PINK, "s": GELB, "j": (0, 190, 70), "b": (100, 0, 160),
+            "h": HAUT, "a": AUGE}
 
-# ── Kinder (Blick nach rechts, Körper in den Spalten 1–3, unten bündig) ──
-STEHT = [".mmm.", ".hha.", ".jjj.", ".jjj.", ".jjj.", ".bbb.", ".b.b."]
-GEHT = [STEHT, STEHT[:-1] + ["..b.."]]
-TRAGT = [[".mmm.", ".hha.", ".jjj.", ".jjjg", ".jjj.", ".bbb.", beine] for beine in (".b.b.", "..b..")]
-HOCKE = [".mmm.", ".hha.", ".jjj.", ".jjjg", ".bbb."]                # Hand eine Zeile über dem Boden
-KNIET = [[".mmm.", ".hha.", ".jjjg", "bbbb."], [".mmm.", ".hhag", ".jjj.", "bbbb."]]
-SPRUNG = [".mmm.", ".hha.", "gjjjg", ".jjj.", ".jjj.", ".bbb.", "b...b"]
-JUBEL = ["g...g", "jmmmj", ".hha.", ".jjj.", ".jjj.", ".jjj.", ".bbb.", ".b.b."]
+# Kind, Blick nach rechts; Spalte 0 ist die Rückseite, der Rumpf liegt in den Spalten 1 bis 3.
+KOPF = ["..p..", ".mmm.", ".mmm.", ".hha.", ".hhh."]
+STEHT = KOPF + ["jsssj", "jjjjj", ".jjj.", ".b.b.", ".b.b."]
+SCHRITT = KOPF + ["jsssj", "jjjjj", ".jjj.", ".b.b.", "b...b"]
+SCHRITT2 = KOPF + ["jsssj", "jjjjj", ".jjj.", "..bb.", "..b.."]
+JUBEL = ["..p..", ".mmm.", "jmmmj", "jhhaj", "jhhhj", ".sss.", ".jjj.", ".jjj.", ".b.b.", ".b.b."]
+HUT_HOCH = ["..p..", "jmmmj", "jmmmj", "jhhaj", "jhhhj", ".sss.", ".jjj.", ".jjj.", ".b.b.", ".b.b."]
+VOR = KOPF + [".sssjj", ".jjj..", ".jjj..", ".b.b..", ".b.b.."]            # Arme nach vorn
+VOR_HOCH = ["..p....", ".mmm...", ".mmm..j", ".hha.j.", ".hhhj..", ".sss...", ".jjj...", ".jjj...",
+            ".b.b...", ".b.b..."]                                          # Arme schräg nach oben
+HOCKT = KOPF + [".sssj.", ".jjj.j", ".bbb.."]                              # greift zum Boden
+DUCKT = ["..p..", ".mmm.", ".mmm.", "jhhaj", "jhhhj", ".sss.", ".jjj.", ".bbb."]   # hält sich die Ohren zu
+# Kind 1 mit Hammer (g Kopf, t Stiel): hängend, ausgeholt, zugeschlagen
+HAMMER_HAENGT = KOPF + ["jsssj..", "jjjjj..", ".jjj.t.", ".b.b.gg", ".b.b.gg"]
+HAMMER_OBEN = ["..p.ggg", ".mmmggg", ".mmm.t.", ".hha.t.", ".hhhj..", "jsssj..", "jjjj...", ".jjj...",
+               ".b.b...", ".b.b..."]
+HAMMER_UNTEN = ["..p......", ".mmm.....", ".mmm...gg", ".hha..tgg", ".hhh.j.gg", "jsssj....", "jjjj.....",
+                ".jjj.....", ".b.b.....", ".b.b....."]
 
-# ── Wippe ──────────────────────────────────────────────────────────
-DREH_X, DREH_Y = 14, 12                        # Brettmitte auf dem umgestülpten Eimer
-HALB = 7                                       # Brett 15 Pixel lang
-LIEGT_X = 18                                   # Brett liegt anfangs von 18 bis 32 im Schnee
-EIMER_X = 12                                   # Eimer in den Spalten 12–16
-EIMER_AUF = [(11, ".ggg."), (12, "g...g"), (13, "rrrrr"), (14, ".eee."), (15, ".eee.")]
-EIMER_KIPP = [(13, "rr..."), (14, "reeee"), (15, "reeee")]
-EIMER_AB = [(13, ".eee."), (14, ".eee."), (15, "rrrrr")]
+HUT = [[".rrr.", ".yyy.", "rrrrr"], ["r..", "ryr", "ryr", "ryr", "r.."],          # aufrecht, gekippt,
+       ["rrrrr", ".yyy.", ".rrr."], ["..r", "ryr", "ryr", "ryr", "..r"]]          # kopfüber, gekippt
+HUT_FARBEN = {"r": ROT, "y": GELB}
+RAD = [".rrr.", "rlllr", "rnnnr", "rlllr", ".rrr."]          # drei gleiche Spalten in der Mitte
+RAD_FARBEN = {"r": ROT, "l": RAD_LUECKE, "n": GOLD}
+BLITZ = ["y.y.y", ".www.", "ywwwy", ".www.", "y.y.y"]
 
-# ── Schneemann (Mitte x = 57) ──────────────────────────────────────
-SM_X = 54                                      # linke Spalte des Körpers (7 breit)
-KOERPER = [(11, ".kkkkk."), (12, "wkwwwws"), (13, "wkwmwws"), (14, "wwwwwws"), (15, ".wwmws.")]
-KOPF = [(6, "..www.."), (7, ".wawaw."), (8, "nnwwww."), (9, ".wwwww."), (10, "..www..")]
-MUND = {"normal": [(9, ".wmmmw.")],                                     # gerader Mund
-        "staunt": [(9, ".wwmww.")],                                     # kleines O
-        "grinst": [(9, ".mwwwm."), (10, "..mmm..")]}                    # Mundwinkel hoch
-# Hut: gerade (zum Drehen im Flug, Mitte zwischen Zeile 1 und 2, Spalte 3) und schief in Ruhe
-HUT_FORM = ["..ccc..", "..ccc..", "..rrr..", ".ccccc."]
-HUT_RUHE = [(2, "...ccc."), (3, "..ccc.."), (4, "..rrr.."), (5, "cccc..."), (6, "....cc.")]
-HUT_MITTE = (57.5, 4.0)                        # Ruhelage der Hutmitte (für die Flugbahn)
-HUT_SCHIEF = 0.4                               # ungefähre Neigung der Ruhelage (im Uhrzeigersinn)
+X1 = 5                                         # Kind 1 steht links hinter der Kanone
+X2 = 32                                        # Kind 2 rechts davor
+RAD_X = 18                                     # Radmitte
+MANN_X = 49                                    # Mitte des Schneemanns
+HUT_AUF = (MANN_X - 2, 2)                      # Hut auf dem Kopf (linke obere Ecke)
+HUT_LIEGT = (58, 11)                           # … und im Schnee
 
-# ── Zeitplan ───────────────────────────────────────────────────────
-SPRUNG_AB, LANDET, LOS, TREFFER = 104, 114, 117, 150
-HUT_FLUG = 43                                  # Bilder vom Treffer bis zur Landung
-START = (8, 7)                                 # Ballmitte beim Abschuss
-ZIEL = (55, 3)                                 # Ballmitte beim Treffer (links an der Hutkrone)
+# Ablauf (Bildnummern)
+GEHT_HIN, HOCKT_AB, FLACH, HOCH = 6, 16, 22, 28            # Kind 2 stemmt das Rohr hoch
+HAEMMERN, HAMMER_ABLEGEN, LOSLASSEN = 30, 58, 57           # Kind 1 schlägt dreimal zu
+ZUM_SCHNEE, BALL_NEHMEN, BALL_DA, ZUR_KANONE = 60, 70, 76, 80
+BALL_HOCH, BALL_REIN, ZURUECK = 84, 88, 98                 # laden und zurücktreten
+ZUENDEN, LUNTE, DUCKEN = 94, 96, 100
+SCHUSS, FLUG = 110, 24                                     # Ball fliegt FLUG Bilder
+TREFFER = SCHUSS + FLUG                                    # 134
+HUTFLUG = 22
+JUBEL_ENDE = 162
+SACKT, GEKIPPT = 162, 166                                  # das Rohr sackt wieder nach vorn
+HOLT_HUT, BEIM_HUT, HUT_GENOMMEN, HUT_SETZEN, HUT_SITZT = 170, 191, 197, 201, 204
+HEIMWEG, DAHEIM = 211, 230
+HAMMER_HOLEN, HAMMER_HAT = 240, 246
 
-
-def brett_y(x, d):
-    """Höhe des Bretts auf dem Eimer in Spalte x; d > 0: linkes Ende unten."""
-    return round(DREH_Y + d * (DREH_X - x) / HALB + 1e-9)
-
-
-def wippe(f):
-    """Neigung d der Wippe (nur solange das Brett auf dem Eimer liegt)."""
-    if f < LANDET:
-        return 3
-    if f < LOS:
-        return [3, 1, -1][f - LANDET]
-    return -3
-
-
-def zeichne(bild, x0, y_unten, zeilen, farben, links=False):
-    """Kind mit Körper ab Spalte x0 (drei breit), Füße auf Zeile y_unten; links: Blick nach links."""
-    y0 = y_unten - len(zeilen) + 1
-    for dy, zeile in enumerate(zeilen):
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                x = x0 - 1 + (4 - dx if links else dx)
-                bild.setze(x, y0 + dy, farben[c])
+FLUG_VON, FLUG_BIS, FLUG_OBEN = (26, 5), (47, 3), 1        # Mitte des Balls: Mündung, Hut, Scheitel
 
 
-def zeilen_bild(bild, x0, zeilen, farben):
-    for y, zeile in zeilen:
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                bild.setze(x0 + dx, y, farben[c])
+def bogen(von, bis, oben, s):
+    """Punkt auf der Wurfparabel von `von` nach `bis` mit Scheitelhöhe `oben`, s von 0 bis 1."""
+    r = ((bis[1] - oben) / (von[1] - oben)) ** 0.5
+    sa = 1 / (1 + r)                                                  # hier liegt der Scheitel
+    return von[0] + (bis[0] - von[0]) * s, oben + (von[1] - oben) * ((s - sa) / sa) ** 2
 
 
-def ball(bild, x, y, gross=3):
-    x, y = round(x), round(y)
-    if gross == 1:
-        bild.setze(x, y, BALL)
-    elif gross == 2:
-        bild.rechteck(x - 1, y, 2, 2, BALL)
+def kind(bild, xk, zeilen, farben, links=False, dy=0):
+    """Kind mit den Füßen auf Zeile 13; xk ist die Rückenspalte beim Blick nach rechts, beim Blick
+    nach links wird um die Rumpfmitte gespiegelt (der Rumpf bleibt in denselben Spalten)."""
+    y0 = 14 - len(zeilen) + dy
+    for r, zeile in enumerate(zeilen):
+        for c, z in enumerate(zeile):
+            if z != ".":
+                bild.setze(xk + 4 - c if links else xk + c, y0 + r, farben[z])
+
+
+def ball(bild, cx, cy):
+    cx, cy = round(cx), round(cy)
+    bild.rechteck(cx - 1, cy - 1, 3, 3, WEISS)
+    for dx, dy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+        bild.setze(cx + dx, cy + dy, KANTE if (dx, dy) != (-1, -1) else WEISS)
+
+
+def hut(bild, cx, cy, lage=0):
+    """Hut um die Mitte (cx, cy); lage 0 aufrecht, 1–3 weitergedreht."""
+    zeilen = HUT[lage % 4]
+    bild.figur(round(cx) - len(zeilen[0]) // 2, round(cy) - len(zeilen) // 2, zeilen, HUT_FARBEN)
+
+
+def rohr(bild, stand, dx):
+    """Rohr in drei Lagen: 0 nach vorn gekippt (Mündung im Schnee), 1 waagerecht, 2 gerichtet."""
+    x = RAD_X + dx
+    if stand == 2:
+        teile = [(x - 5 + 2 * i, 2, 9 - i) for i in range(6)]          # (erste Spalte, Breite, obere Zeile)
+        ring = (x + 6, 3)
+        teile[-1] = (x + 5, 1, 4)
+    elif stand == 1:
+        teile = [(x - 5, 12, 7)]
+        ring = (x + 7, 6)
     else:
-        bild.rechteck(x - 1, y - 1, 3, 3, BALL)
-        for dx, dy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
-            bild.setze(x + dx, y + dy, dimmen(BALL, 0.7))
+        teile = [(x - 4, 3, 6), (x - 1, 3, 7), (x + 2, 3, 8), (x + 5, 2, 9)]
+        ring = (x + 7, 8)
+    for x0, breite, oben in teile:
+        bild.rechteck(x0, oben, breite, 1, ROHR_HELL)
+        bild.rechteck(x0, oben + 1, breite, 2, ROHR)
+        bild.rechteck(x0, oben + 3, breite, 1, ROHR_DUNKEL)
+    bild.rechteck(ring[0], ring[1], 1, min(6, 14 - ring[1]), ROT)     # Wulst an der Mündung
 
 
-def hut(bild, cx, cy, winkel):
-    """Gedrehter Hut um (cx, cy): jedes Zielpixel holt seine Farbe aus der geraden Form (keine Lücken)."""
-    s, c = math.sin(winkel), math.cos(winkel)
-    for y in range(math.floor(cy) - 4, math.floor(cy) + 5):
-        for x in range(math.floor(cx) - 4, math.floor(cx) + 5):
-            dx, dy = x + 0.5 - cx, y + 0.5 - cy
-            sx, sy = math.floor(dx * c + dy * s + 3.5), math.floor(-dx * s + dy * c + 2)
-            if 0 <= sy < 4 and 0 <= sx < 7 and HUT_FORM[sy][sx] != ".":
-                bild.setze(x, y, HUT if HUT_FORM[sy][sx] == "c" else HUTBAND)
+def schneemann(bild, hut_auf, kopf=0):
+    """Spiegelgleich gebaut (gleiche Spalten links und rechts kosten kaum Speicher), nur die Möhre
+    zeigt zur Kanone; `kopf` schiebt den Kopf zur Seite (er wackelt beim Treffer)."""
+    x = MANN_X
+    bild.rechteck(x - 2, 8, 5, 1, SCHAL)
+    bild.rechteck(x - 2, 9, 5, 5, SCHNEEMANN)                         # Bauch
+    bild.rechteck(x - 3, 10, 7, 3, SCHNEEMANN)
+    x += kopf
+    bild.rechteck(x - 1, 5, 3, 1, SCHNEEMANN)                         # Kopf
+    bild.rechteck(x - 2, 6, 5, 2, SCHNEEMANN)
+    bild.setze(x - 1, 6, KOHLE)
+    bild.setze(x + 1, 6, KOHLE)
+    bild.rechteck(x - 4, 7, 2, 1, MOEHRE)
+    if hut_auf:
+        bild.figur(HUT_AUF[0], HUT_AUF[1], HUT[0], HUT_FARBEN)
 
 
-def hut_bahn(t):
-    """Hutmitte und Drehwinkel t Bilder nach dem Treffer (Schleife über dem Kopf, dann Landung)."""
-    punkte = [HUT_MITTE, (59, 1.5), (57, 0.5), (53, 0.5), (49.5, 2), (49.5, 4.5), (52.5, 5),
-              (55.5, 3), (57.5, 1), HUT_MITTE]
-    u = min(1.0, t / HUT_FLUG)
-    g = (1 - math.cos(math.pi * u)) / 2 * 0.15 + u * 0.85           # sanft ab- und auslaufend
-    s = g * (len(punkte) - 1)
-    i = min(len(punkte) - 2, int(s))
-    a = s - i
-    p0, p1, p2, p3 = (punkte[max(0, i - 1)], punkte[i], punkte[i + 1], punkte[min(len(punkte) - 1, i + 2)])
-    lage = tuple(0.5 * (2 * q1 + (-q0 + q2) * a + (2 * q0 - 5 * q1 + 4 * q2 - q3) * a * a
-                        + (-q0 + 3 * q1 - 3 * q2 + q3) * a ** 3) for q0, q1, q2, q3 in zip(p0, p1, p2, p3))
-    winkel = HUT_SCHIEF + 4 * math.pi * (1 - (1 - u) ** 2)           # zwei Drehungen, zuletzt langsamer
-    return lage, winkel
+def eins(f):
+    """Kind 1 (links, der Kanonier): Figur und Sprung."""
+    if f < HAEMMERN or HAEMMERN + 24 <= f < HAMMER_ABLEGEN or f >= HAMMER_HAT:
+        return HAMMER_HAENGT, 0
+    if f < HAEMMERN + 24:
+        return (HAMMER_OBEN if (f - HAEMMERN) % 8 < 5 else HAMMER_UNTEN), 0
+    if ZUENDEN <= f < DUCKEN:
+        return VOR, 0
+    if DUCKEN <= f < SCHUSS + 6:
+        return DUCKT, 0
+    if TREFFER <= f < JUBEL_ENDE:
+        return JUBEL, -((f - TREFFER) // 3 % 2)
+    if GEKIPPT <= f < GEKIPPT + 12:                                   # schlägt die Hände über dem Kopf zusammen
+        return JUBEL, 0
+    if HAMMER_HOLEN <= f < HAMMER_HAT:
+        return HOCKT, 0
+    return STEHT, 0
 
 
-def flugbahn(t):
-    """Ballmitte t Bilder nach dem Abschuss: hoher Bogen, Scheitel kurz unter dem oberen Rand."""
-    s = t / (TREFFER - LOS)
-    h = 2 + math.sqrt(3)                                              # Scheitel bei y = 1
-    x = START[0] + (ZIEL[0] - START[0]) * s
-    y = START[1] + (ZIEL[1] - START[1]) * s - 4 * h * s * (1 - s)
-    return x, y
-
-
-def schneemann(bild, f):
-    farben = {"w": SCHNEEMANN, "s": SCHNEEMANN, "k": SCHAL, "m": KOHLE, "a": KOHLE, "n": MOEHRE}
-    zeilen_bild(bild, SM_X, KOERPER, farben)
-    zeilen_bild(bild, SM_X, KOPF, farben)
-    if TREFFER <= f < TREFFER + HUT_FLUG:
-        zeilen_bild(bild, SM_X, MUND["staunt"], farben)
-    elif TREFFER + HUT_FLUG <= f < 248:
-        zeilen_bild(bild, SM_X, MUND["grinst"], farben)
-    else:
-        zeilen_bild(bild, SM_X, MUND["normal"], farben)
-    if TREFFER <= f < TREFFER + HUT_FLUG:
-        (cx, cy), w = hut_bahn(f - TREFFER)
-        hut(bild, cx, cy, w)
-    else:
-        zeilen_bild(bild, SM_X, HUT_RUHE, {"c": HUT, "r": HUTBAND})
-
-
-def kulisse(bild, f):
-    for x, y, phase, periode in STERNE:
-        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-    for x, y in ((4, 1), (3, 2), (3, 3), (4, 4)):                    # schmale Mondsichel
-        bild.setze(x, y, MOND)
-    bild.rechteck(0, 9, B, 1, KANTE)
-    bild.rechteck(0, 10, B, 6, FELD)
-
-
-def eimer(bild, f):
-    if f < 8 or f >= 248:
-        form = EIMER_AUF
-    elif f < 10 or 244 <= f < 248:
-        form = EIMER_KIPP
-    else:
-        form = EIMER_AB
-    zeilen_bild(bild, EIMER_X, form, {"e": EIMER, "r": EIMER_RAND, "g": HENKEL})
-
-
-def brett(bild, f):
-    """Brett: liegt im Schnee, wird getragen (waagerecht) oder liegt als Wippe auf dem Eimer."""
-    if f < 32:                                                       # liegt im Schnee, wird angehoben
-        bild.rechteck(LIEGT_X, 15 - max(0, f - 28), 2 * HALB + 1, 1, BRETT)
-        return
-    if f >= 226:                                                     # zurück in den Schnee legen
-        bild.rechteck(LIEGT_X, 12 + min(3, f - 226), 2 * HALB + 1, 1, BRETT)
-        return
-    if f < 54:                                                       # nach links tragen
-        bild.rechteck(LIEGT_X - (f - 32) // 2, 12, 2 * HALB + 1, 1, BRETT)
-        return
-    if f < 60:                                                       # auf den Eimer legen
-        d = (f - 54) * 3 / 5
-    elif f < 194:
-        d = wippe(f)
-    elif f < 200:
-        d = -3
-    elif f < 204:                                                    # vom Eimer heben (waagerecht)
-        d = -3 + (f - 199) * 3 / 4
-    else:                                                            # nach rechts tragen
-        x0 = min(LIEGT_X, DREH_X - HALB + (f - 204) // 2)
-        bild.rechteck(x0, 12, 2 * HALB + 1, 1, BRETT)
-        return
-    for x in range(DREH_X - HALB, DREH_X + HALB + 1):
-        bild.setze(x, brett_y(x, d), BRETT)
-
-
-def kind_a(bild, f):
-    if f < 6:
-        zeichne(bild, 9, 15, STEHT, KIND_A)
-    elif f < 12:
-        zeichne(bild, 9, 15, HOCKE, KIND_A)
-    elif f < 24:
-        zeichne(bild, 9 + (f - 12) // 2, 15, GEHT[(f // 2) % 2], KIND_A)
-    elif f < 28:
-        zeichne(bild, 15, 15, HOCKE, KIND_A)
-    elif f < 32:
-        zeichne(bild, 15, 15, TRAGT[0], KIND_A)
-    elif f < 54:
-        zeichne(bild, 15 - (f - 32) // 2, 15, TRAGT[(f // 2) % 2], KIND_A)
-    elif f < 60:
-        zeichne(bild, 4, 15, TRAGT[0] if f < 57 else HOCKE, KIND_A)
-    elif f < 66:
-        zeichne(bild, 4 - (f - 60) // 2, 15, GEHT[(f // 2) % 2], KIND_A)
-    elif f < 92:
-        zeichne(bild, 1, 15, KNIET[(f // 3) % 2], KIND_A)
-    elif f < 98:
-        zeichne(bild, 2, 15, TRAGT[0], KIND_A)
-    elif f < 150:
-        zeichne(bild, 1, 15, STEHT, KIND_A)
-    elif f < 194:
-        hopp = 1 if (f - 150) % 8 < 3 else 0
-        zeichne(bild, 1, 15 - hopp, JUBEL if (f - 150) % 8 < 5 else STEHT, KIND_A)
-    elif f < 200:
-        zeichne(bild, 1 + (f - 194) // 2, 15, GEHT[(f // 2) % 2], KIND_A)
-    elif f < 204:
-        zeichne(bild, 4, 15, TRAGT[0], KIND_A)
-    elif f < 226:
-        zeichne(bild, 4 + (f - 204) // 2, 15, TRAGT[(f // 2) % 2], KIND_A)
-    elif f < 230:
-        zeichne(bild, 15, 15, HOCKE, KIND_A)
-    elif f < 242:
-        zeichne(bild, 15 - (f - 230) // 2, 15, GEHT[(f // 2) % 2], KIND_A, links=True)
-    elif f < 250:
-        zeichne(bild, 9, 15, HOCKE, KIND_A)
-    else:
-        zeichne(bild, 9, 15, STEHT, KIND_A)
-
-
-def kind_b(bild, f):
-    if f < 24:
-        zeichne(bild, 34, 15, STEHT, KIND_B, links=True)
-    elif f < 28:
-        zeichne(bild, 34, 15, HOCKE, KIND_B, links=True)
-    elif f < 32:
-        zeichne(bild, 34, 15, TRAGT[0], KIND_B, links=True)
-    elif f < 54:
-        zeichne(bild, 34 - (f - 32) // 2, 15, TRAGT[(f // 2) % 2], KIND_B, links=True)
-    elif f < 60:
-        zeichne(bild, 23, 15, STEHT, KIND_B, links=True)
-    elif f < 66:
-        zeichne(bild, 23 + (f - 60) // 2, 15, GEHT[(f // 2) % 2], KIND_B)
-    elif f < 100:
-        zeichne(bild, 26, 15, STEHT, KIND_B, links=True)
-    elif f < SPRUNG_AB:
-        zeichne(bild, 26, 15, HOCKE, KIND_B, links=True)
-    elif f < LANDET:                                                 # Sprung aufs hohe Ende
-        s = (f - SPRUNG_AB) / (LANDET - SPRUNG_AB)
-        x = round(26 + (19 - 26) * s)
-        y = round(15 + (8 - 15) * s - 14 * s * (1 - s))
-        zeichne(bild, x, y, SPRUNG, KIND_B, links=True)
-    elif f < 152:                                                    # steht auf dem Brett
-        zeichne(bild, 19, brett_y(19, wippe(f)) - 1, HOCKE if f < LOS + 2 else STEHT, KIND_B,
-                links=f < LOS + 6)
-    elif f < 158:                                                    # springt hinunter
-        s = (f - 152) / 6
-        zeichne(bild, round(19 + 4 * s), round(13 + 2 * s - 6 * s * (1 - s)), SPRUNG, KIND_B)
-    elif f < 194:
-        hopp = 1 if (f - 154) % 8 < 3 else 0
-        zeichne(bild, 23, 15 - hopp, JUBEL if (f - 154) % 8 < 5 else STEHT, KIND_B)
-    elif f < 200:
-        zeichne(bild, 23, 15, STEHT, KIND_B, links=True)
-    elif f < 204:
-        zeichne(bild, 23, 15, TRAGT[0], KIND_B, links=True)
-    elif f < 226:
-        zeichne(bild, 23 + (f - 204) // 2, 15, TRAGT[(f // 2) % 2], KIND_B, links=True)
-    elif f < 230:
-        zeichne(bild, 34, 15, HOCKE, KIND_B, links=True)
-    else:
-        zeichne(bild, 34, 15, STEHT, KIND_B, links=True)
-
-
-def schneeball(bild, f):
-    if 66 <= f < 74:
-        ball(bild, 6, 15, 1)
-    elif 74 <= f < 82:
-        ball(bild, 6, 14, 2)
-    elif 82 <= f < 92:
-        ball(bild, 6, 14)
-    elif 92 <= f < 96:
-        ball(bild, *[(6, 13), (7, 12), (8, 12), (8, 13)][f - 92])
-    elif 96 <= f < LOS:
-        ball(bild, 8, brett_y(8, wippe(f)) - 2)
-    elif LOS <= f < TREFFER:
-        x, y = flugbahn(f - LOS)
-        if f > LOS + 1:                                              # kurze Spur
-            vx, vy = flugbahn(f - LOS - 1.6)
-            bild.setze(round(vx) - 1, round(vy), dimmen(BALL, 0.4))
-        ball(bild, x, y)
-
-
-def stieben(bild, f):
-    """Schnee stiebt am Hut auseinander und rieselt hinunter."""
-    t = f - TREFFER
-    if 0 <= t < 12:
-        for k, (vx, vy) in enumerate([(-1.0, -0.8), (-0.6, -1.2), (0.2, -1.0), (-1.3, -0.2),
-                                      (0.8, -0.6), (-0.4, 0.2)]):
-            x = ZIEL[0] + vx * t * 0.9
-            y = ZIEL[1] + vy * t * 0.9 + 0.12 * t * t
-            bild.setze(x, y, dimmen(WEISS, 1.0 if t < 6 else 0.6))
+def zwei(f):
+    """Kind 2 (der Lader): Figur, Rückenspalte, Blick nach links, Sprung."""
+    gang = SCHRITT if (f // 2) % 2 else SCHRITT2
+    if f < GEHT_HIN:
+        return STEHT, X2, True, 0
+    if f < HOCKT_AB:                                                  # zur Mündung
+        return gang, X2 - (f - GEHT_HIN + 1) // 2, True, 0
+    if f < FLACH:
+        return HOCKT, X2 - 5, True, 0
+    if f < HOCH:
+        return VOR, X2 - 5, True, 0
+    if f < LOSLASSEN:                                                 # hält das Rohr, Kind 1 hämmert
+        return VOR_HOCH, X2 - 5, True, 0
+    if f < ZUM_SCHNEE:
+        return STEHT, X2 - 5, True, 0
+    if f < BALL_NEHMEN:                                               # ein paar Schritte zurück …
+        return gang, X2 - 5 + (f - ZUM_SCHNEE + 1) // 2, False, 0
+    if f < BALL_DA:                                                   # … und formt einen Schneeball
+        return HOCKT, X2, False, 0
+    if f < ZUR_KANONE:
+        return VOR, X2, True, 0
+    if f < BALL_HOCH:                                                 # trägt den Ball zur Mündung
+        return VOR, X2 - (f - ZUR_KANONE + 2) // 2, True, 0
+    if f < BALL_REIN:
+        return VOR_HOCH, X2 - 2, True, 0
+    if f < BALL_REIN + 6:                                             # schiebt ihn ins Rohr
+        return VOR_HOCH, X2 - 2 - (f - BALL_REIN) // 2, True, 0
+    if f < ZURUECK:
+        return STEHT, X2 - 4, True, 0
+    if f < ZURUECK + 8:                                               # tritt zurück
+        return gang, X2 - 4 + (f - ZURUECK + 1) // 2, False, 0
+    if f < SCHUSS + 12:                                               # duckt sich, bis der Ball vorbei ist
+        return DUCKT, X2, True, 0
+    if f < TREFFER:
+        return STEHT, X2, False, 0
+    if f < JUBEL_ENDE:
+        return JUBEL, X2, False, -((f - TREFFER + 3) // 3 % 2)
+    if f < HOLT_HUT:
+        return STEHT, X2, True, 0
+    if f < BEIM_HUT:                                                  # läuft zum Hut
+        return (SCHRITT if f % 4 < 2 else SCHRITT2), X2 + f - HOLT_HUT + 1, False, 0
+    if f < HUT_GENOMMEN:
+        return HOCKT, X2 + 21, False, 0
+    if f < HUT_SETZEN:                                                # trägt ihn über dem Kopf zum Schneemann
+        return HUT_HOCH, X2 + 21 - (f - HUT_GENOMMEN + 1) // 2, True, 0
+    if f < HUT_SITZT + 2:                                             # reckt sich und setzt ihn auf
+        return HUT_HOCH, X2 + 19, True, -1
+    if f < HEIMWEG:
+        return STEHT, X2 + 19, True, 0
+    if f < DAHEIM:                                                    # läuft zurück
+        return (SCHRITT if f % 4 < 2 else SCHRITT2), X2 + 19 - (f - HEIMWEG + 1), True, 0
+    return STEHT, X2, True, 0
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(NACHTBLAU)
-        kulisse(bild, f)
-        eimer(bild, f)
-        brett(bild, f)
-        schneeball(bild, f)
-        schneemann(bild, f)
-        stieben(bild, f)
-        kind_a(bild, f)
-        kind_b(bild, f)
+        bild.rechteck(0, 14, B, 1, KANTE)
+        bild.rechteck(0, 15, B, 1, HANG)
+
+        hut_auf = f < TREFFER or f >= HUT_SITZT
+        schneemann(bild, hut_auf, {0: 1, 1: 1, 2: 1, 5: -1, 6: -1}.get(f - TREFFER, 0))
+        if TREFFER + HUTFLUG <= f < HUT_GENOMMEN:                     # Hut liegt im Schnee
+            bild.figur(HUT_LIEGT[0], HUT_LIEGT[1], HUT[0], HUT_FARBEN)
+
+        # Kanone: Lafette, Rohr, Rad; beim Schuss stößt sie zurück
+        rueck = {0: -1, 1: -2, 2: -2, 3: -1, 4: -1}.get(f - SCHUSS, 0)
+        stand = 0 if f < FLACH or f >= GEKIPPT else 1 if f < HOCH or f >= SACKT else 2
+        if HAMMER_ABLEGEN <= f < HAMMER_HAT:                          # Hammer liegt vor Kind 1
+            bild.rechteck(X1 + 5, 12, 2, 2, EISEN)
+            bild.setze(X1 + 7, 13, STIEL)
+        figur2, x2, links2, dy2 = zwei(f)
+        if BALL_REIN <= f < BALL_REIN + 6:                            # Ball verschwindet hinter der Mündung
+            ball(bild, x2 - 4, 5)
+        rohr(bild, stand, rueck)
+        bild.figur(RAD_X + rueck - 2, 9, RAD, RAD_FARBEN)
+        if GEKIPPT <= f < GEKIPPT + 4:                                # Schnee stiebt, wo die Mündung aufschlägt
+            for sx, sy in ((26, 12), (27, 11 - (f - GEKIPPT) // 2), (28, 12)):
+                bild.setze(sx, sy, KANTE)
+
+        # Kinder
+        figur1, dy1 = eins(f)
+        kind(bild, X1, figur1, FARBEN_1, False, dy1)
+        if HAEMMERN <= f < HAEMMERN + 24 and (f - HAEMMERN) % 8 == 5:  # Funke beim Schlag
+            bild.setze(X1 + 9, 7, GELB)
+            bild.setze(X1 + 10, 6, GELB)
+        if LUNTE <= f < SCHUSS:                                       # Lunte sprüht am Rohrende
+            bild.setze(13, 8, WEISS if f % 2 else GELB)
+            bild.setze(12 + f % 3, 7, GELB if f % 2 else MOEHRE)
+        kind(bild, x2, figur2, FARBEN_2, links2, dy2)
+        if BALL_DA <= f < BALL_HOCH:                                  # Ball in den Händen
+            ball(bild, x2 - 3, 9)
+        elif BALL_HOCH <= f < BALL_REIN:
+            ball(bild, x2 - 4, 5)
+
+        # Schuss: Blitz, Qualm, Ball im Bogen mit Schweif
+        t = f - SCHUSS
+        if 0 <= t < 3:
+            bild.figur(25 + rueck, 3, BLITZ, {"y": GELB, "w": WEISS})
+        elif 3 <= t < 11:
+            for k in range(3):
+                bild.setze(26 + k * 2 + (t - 3) // 3, 6 - k - (t - 3) // 2, dimmen(KANTE, 0.8 if t < 7 else 0.45))
+        if 1 <= t < FLUG:
+            for k, hell in ((6, 0.3), (4, 0.45), (2, 0.7)):
+                if t - k >= 1:
+                    sx, sy = bogen(FLUG_VON, FLUG_BIS, FLUG_OBEN, (t - k) / FLUG)
+                    bild.setze(sx, sy, dimmen(KANTE, hell))
+            ball(bild, *bogen(FLUG_VON, FLUG_BIS, FLUG_OBEN, t / FLUG))
+
+        # Treffer: Schnee spritzt, der Hut trudelt nach rechts in den Schnee
+        u = f - TREFFER
+        if 0 <= u < 6:
+            for sx, sy in ((-1.2, -0.8), (-0.9, 0.5), (-0.2, -1.1), (0.6, -1.0), (-0.5, 1.0)):
+                bild.setze(MANN_X - 1 + sx * (u + 1), 3 + sy * (u + 1) + 0.12 * u * u,
+                           WEISS if u < 3 else dimmen(KANTE, 0.6))
+        if 0 <= u < HUTFLUG:
+            hx, hy = bogen((MANN_X, 3), (HUT_LIEGT[0] + 2, HUT_LIEGT[1] + 1), 1, u / HUTFLUG)
+            hut(bild, hx, hy, u // 3 if u < HUTFLUG - 3 else 0)
+        if HUT_GENOMMEN <= f < HUT_SITZT:
+            if f < HUT_SETZEN:                                        # über dem Kopf des Kindes
+                bild.figur(x2, 2, HUT[0], HUT_FARBEN)
+            else:                                                     # hinüber auf den Schneemann
+                bild.figur(x2 - 1 - (f - HUT_SETZEN), 2 + dy2, HUT[0], HUT_FARBEN)
         liste.append(bild)
     return liste
