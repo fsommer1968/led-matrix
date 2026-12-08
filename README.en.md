@@ -434,7 +434,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | magician and rabbit | 73.7 |
 | [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle cookies | 45.8 |
 | [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer cookies with faces | 47.7 |
-| [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | sneaking cookie dough | 73.2 |
+| [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | sneaking cookie dough | 75.7 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | parcel slide | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | sleigh car wash | 73.0 |
 | [`rentier_schmiede`](vorschau/rentier_schmiede_64x16_vorschau.gif) | Advent | new horseshoes for a reindeer | 72.0 |
