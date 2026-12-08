@@ -142,7 +142,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 110 | eisbrecher | WINTER_NEU | Hoher Norden | Schiff bricht durchs Eis, Schollen schieben sich weg, Robben springen beiseite | Fable xhigh | eingespielt |
 | 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Fable xhigh | eingespielt |
 | 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Fable xhigh | eingespielt |
-| 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Fable xhigh | gebaut |
+| 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Fable xhigh | eingespielt |
 | 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Opus 5.5 hoch | eingespielt |
 | 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Opus 5.5 hoch | eingespielt |
 | 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Fable xhigh | eingespielt |
@@ -167,7 +167,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 135 | elch | WINTER_NEU | Hoher Norden | Elch stapft durch tiefen Schnee, schüttelt das Geweih, Schnee rieselt | Opus 5.5 hoch | eingespielt |
 | 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Fable xhigh | eingespielt |
 | 137 | schneemobil | WINTER_NEU | Hoher Norden | Schneemobil saust über die Ebene, springt über eine Welle, Schneefahne | Fable xhigh | eingespielt |
-| 138 | huskywelpen | WINTER_NEU | Hoher Norden | Huskywelpen tollen im Schnee, einer zieht am Schwanz der Mutter | Fable xhigh | gebaut |
+| 138 | huskywelpen | WINTER_NEU | Hoher Norden | Huskywelpen tollen im Schnee, einer zieht am Schwanz der Mutter | Fable xhigh | eingespielt |
 | 139 | schmied | FEST_NEU | Weihnachtsmarkt | Schmied am Mittelaltermarkt hämmert ein Hufeisen, Funken sprühen, es zischt im Wasser | Opus 5.5 hoch | eingespielt |
 | 140 | flammkuchen | FEST_NEU | Weihnachtsmarkt | Holzofen, Flammkuchen wird eingeschossen, Blasen werfen, kommt knusprig heraus | Opus 5.5 hoch | eingespielt |
 | 141 | bratwurststand | FEST_NEU | Weihnachtsmarkt | Grill mit Würsten, Rauch, eine Wurst rollt herunter, der Hund wartet schon | Opus 5.5 hoch | eingespielt |
