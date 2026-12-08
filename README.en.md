@@ -382,7 +382,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 74.6 |
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre with a little dragon | 70.1 |
 | [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
-| [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 51.2 |
+| [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 52.6 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | building a gingerbread house | 69.1 |
 | [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | vanilla crescents in sugar | 73.7 |
 | [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | toy machine on the conveyor | 70.0 |
@@ -408,7 +408,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | dog hides from the fireworks | 73.7 |
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | New Year's Eve | the mustard doughnut | 73.8 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | New Year's Eve | confetti cannon | 71.0 |
-| [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's dip in the icy lake | 73.8 |
+| [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | New Year's Eve | New Year's dip in the icy lake | 74.7 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the tree drops its needles | 71.2 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | cheese fondue | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 73.2 |

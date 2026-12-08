@@ -383,7 +383,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | Kinderkarussell | 74.6 |
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | Puppentheater am Markt | 70.1 |
 | [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | Lebkuchenherz verzieren | 73.2 |
-| [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | Zimtsterne ausstechen | 51.2 |
+| [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | Zimtsterne ausstechen | 52.6 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | Kinder bauen ein Lebkuchenhaus | 69.1 |
 | [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | Vanillekipferl wälzen | 73.7 |
 | [`spielzeugband`](vorschau/spielzeugband_64x16_vorschau.gif) | Advent | Spielzeug vom Fließband | 70.0 |
@@ -409,7 +409,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | Silvester | Der Hund fürchtet das Feuerwerk | 73.7 |
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | Silvester | Berliner mit Senf | 73.8 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | Silvester | Konfettikanone | 71.0 |
-| [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 73.8 |
+| [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 74.7 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 71.2 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | Silvester | Fondue-Abend | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 73.2 |

@@ -1,226 +1,175 @@
-"""Zimtsterne, ganz nah auf der Arbeitsplatte: Links liegt der dunkle Zimtteig ausgerollt, rechts
-das Blech. Eine Hand drückt die Sternform in den Teig und hebt sie wieder ab – der Stern ist
-ausgestochen. Ein Löffel streicht Zeile für Zeile weiße Glasur darauf, dann schiebt die Hand den
-Stern mit dem Tortenheber hinüber aufs Blech. So wandert Stern um Stern in zwei Reihen aufs Blech,
-bis sechs weiße Sterne darauf liegen; sie glänzen nacheinander auf. Das volle Blech gleitet hinaus,
-ein leeres kommt nach, und das Nudelholz rollt die Löcher im Teig wieder zu – die Runde geht ohne
-Sprung in sich über, 255 Bilder.
+"""Zimtsterne: Blick von oben auf den Backtisch. Links liegt die dunkle Teigbahn, in der Mitte wird
+glasiert, rechts wartet das Blech. Der blanke Ausstecher senkt sich auf den Teig, drückt, trägt
+einen großen sechszackigen Stern heraus (im Teig bleibt das Sternloch) und legt ihn ab. Von oben
+läuft weißer Guss über den Stern, bis er ganz weiß ist; der Heber schiebt ihn aufs Blech, von
+hinten nach vorn, Stern für Stern. Liegen drei, funkeln sie kurz, das Blech fährt nach rechts in
+den Ofen (die Glut leuchtet am Rand), ein leeres kommt von unten – 255 Bilder, die Runde schließt
+ohne Sprung.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum schwarze Arbeitsplatte, Teig und Blech als glatte
-Flächen, sechs gleiche Sterne in festem Raster (jede Kopie kostet fast nichts), Hände, Löffel und
-Nudelholz aus wenigen Pixeln. Der Zimtteig bleibt sehr dunkel (Braun leuchtet auf den LEDs sonst
-orange); der Blickfang ist die weiße Glasur. Kein Text.
+Sparsam gezeichnet: schwarzer Tisch, die Teigbahn nur 13 Spalten breit und sehr dunkel (Braun
+leuchtet auf den LEDs orange), das Blech fast schwarz mit grauem Rand. Die Sterne sind 9×10 Pixel
+und spiegelgleich, alle liegen auf derselben Höhe; es bewegt sich immer nur ein Ding.
 """
-import math
-
-from basis import HAUT, HELLBRAUN, WEISS, Bild, dimmen
+from basis import BRAUN, DUNKELROT, HELLBRAUN, SCHWARZ, WEISS, Bild
 
 NAME = "zimtsterne"
 TITEL = "Zimtsterne ausstechen"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
+TEIG = BRAUN                                   # Teigbahn: große Fläche, sehr dunkel
+TEIGRAND = HELLBRAUN                           # bemehlte Kante rechts
+ROH = (72, 30, 4)                              # ausgestochener Stern: Zimtbraun, klein genug für etwas Glut
+GUSS = WEISS
+BLANK = (150, 156, 185)                        # Ausstecher
+BLITZ = (235, 240, 255)                        # Ausstecher beim Drücken
+BLECH = (18, 18, 28)                           # Blechboden, gerade noch sichtbar
+BLECHRAND = (62, 66, 92)
+HEBER = (120, 126, 155)
+GRIFF = DUNKELROT
+GLUT = [(120, 20, 0), (255, 90, 0)]            # Ofen am rechten Rand
+GLANZ = (255, 215, 90)                         # Funkeln über den fertigen Sternen
 
-# ── Farben ─────────────────────────────────────────────────────────
-PLATTE = (0, 0, 0)                             # Arbeitsplatte
-TEIG = HELLBRAUN                               # Zimtteig: sehr dunkel, sonst leuchtet er orange
-GLASUR = (205, 210, 235)                       # weißer Eischnee-Zucker-Guss
-NASS = WEISS                                   # frisch gestrichen glänzt er
-BLECH = (34, 34, 46)
-BLECHRAND = (110, 115, 145)
-STAHL = (190, 195, 215)                        # Sternform, Löffel, Tortenheber
-HEBER = (95, 100, 125)                         # Blatt des Tortenhebers unter dem Stern
-GRIFF = (60, 60, 75)
-AERMEL = (170, 20, 30)                         # rote Bäckerjacke
-HOLZ = (150, 121, 100)                         # Nudelholz: blasses Holz
-HOLZ_GRIFF = (90, 70, 55)
-FUNKE = (255, 240, 190)
+# sechszackiger Stern, 9 breit und 10 hoch
+STERN = ["....#....", "...###...", "#########", ".#######.", "..#####..",
+         "..#####..", ".#######.", "#########", "...###...", "....#...."]
+PUNKTE = [(dx, dy) for dy, zeile in enumerate(STERN) for dx, c in enumerate(zeile) if c == "#"]
+RAND = sorted({(dx + ax, dy + ay) for dx, dy in PUNKTE
+               for ax, ay in ((1, 0), (-1, 0), (0, 1), (0, -1))} - set(PUNKTE))   # Ausstecher: Umriss
 
-# Stern 7×7 (x Teig)
-STERN = ["...x...",
-         "..xxx..",
-         "xxxxxxx",
-         ".xxxxx.",
-         "..xxx..",
-         ".xx.xx.",
-         ".x...x."]
-STERN_PX = [(x, y) for y, z in enumerate(STERN) for x, c in enumerate(z) if c == "x"]
-# Schnittlinie: Pixel neben dem Stern (außerhalb) – hier sitzt die Form, hier bleibt ein Spalt
-SCHNITT_PX = sorted({(x + dx, y + dy) for x, y in STERN_PX for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))}
-                    - set(STERN_PX))
+Y = 3                                          # alle Sterne liegen in den Zeilen 3 bis 12
+X_TEIG, X_GUSS = 2, 17                         # Stern im Teig, Stern beim Glasieren
+PLAETZE = [53, 43, 33]                         # Plätze auf dem Blech, der hinterste zuerst
+TEIG_KANTE = [12, 12, 13, 13, 12, 11, 11, 12, 12, 13, 12, 12, 11, 12, 13, 12]   # rechte Kante je Zeile
+BLECH_X0, BLECH_X1, BLECH_Y0, BLECH_Y1 = 31, 63, 1, 14
 
-# Teig links (Spalten 0 bis 24), Blech rechts (Rand 33 und 63)
-TEIG_BIS = 24
-BLECH_X0, BLECH_X1 = 33, 63
-REIHEN = [1, 8]                                # obere Zeile der Sterne
-TEIG_SPALTEN = [1, 9, 17]
-BLECH_SPALTEN = [36, 45, 54]
-# Reihenfolge: obere Reihe von links nach rechts, dann die untere
-PLAETZE = [(TEIG_SPALTEN[s], BLECH_SPALTEN[s], REIHEN[r]) for r in range(2) for s in range(3)]
-
-# Ablauf
-T_ROLLEN = 20                                  # 0 … 19: Nudelholz rollt die Löcher zu
-T_STERN = 20                                   # ab hier je Stern JE Bilder
-JE = 34
-T_GLANZ = T_STERN + 6 * JE                     # 224 … 239: die Sterne glänzen
-T_RAUS, T_REIN = 240, 247                      # Blech gleitet hinaus, das leere herein
-# innerhalb eines Sterns
-S_RUNTER, S_DRUCK, S_HOCH, S_LOEFFEL, S_HEBER, S_FAHRT, S_ENDE = 0, 5, 8, 12, 21, 23, 33
+# Ablauf je Stern (Bilder seit Beginn des Durchgangs)
+DA, SCHNITT, LOS, ABGELEGT, WEG = 6, 8, 13, 25, 31      # Ausstecher: da, schneidet, trägt, legt ab, fort
+GIESSEN = 32                                   # Guss beginnt
+HEBER_KOMMT, FAHRT = 51, 55                    # Heber schiebt sich unter den Stern, fährt zum Blech
+ROLLT = 50                                     # Teigbahn rückt nach, das Loch wandert hinaus
+FAHRZEIT = [(x - X_GUSS) // 2 + 2 for x in PLAETZE]
+LAENGE = [FAHRT + z + 4 for z in FAHRZEIT]     # 79, 74, 69 Bilder
+BEGINN = [0, LAENGE[0], LAENGE[0] + LAENGE[1]]
+VOLL = sum(LAENGE)                             # 222: drei Sterne liegen
+RAUS, REIN, FERTIG = VOLL + 8, VOLL + 20, VOLL + 31     # Blech fährt in den Ofen, neues kommt
 
 
-def weich(a):
+def sanft(a):
+    """Weiches Anfahren und Abbremsen zwischen 0 und 1."""
     a = max(0.0, min(1.0, a))
-    return 0.5 - 0.5 * math.cos(math.pi * a)
+    return a * a * (3 - 2 * a)
 
 
 def stern(bild, x0, y0, farbe):
-    for x, y in STERN_PX:
-        bild.setze(x0 + x, y0 + y, farbe)
+    for dx, dy in PUNKTE:
+        bild.setze(x0 + dx, y0 + dy, farbe)
 
 
-def arm_oben(bild, x, y, breit=3):
-    """Hand von oben (breit × 2) bei y, darüber der Ärmel bis zum Rand."""
-    bild.rechteck(x, y, breit, 2, HAUT)
-    bild.rechteck(x, 0, breit, max(0, y), AERMEL)
+def ausstecher(bild, x0, y0, farbe):
+    for dx, dy in RAND:
+        bild.setze(x0 + dx, y0 + dy, farbe)
 
 
-def sternform(bild, x0, y0):
-    """Ausstecher (Stahlrand um den Stern) mit der Hand obendrauf."""
-    for x, y in SCHNITT_PX:
-        bild.setze(x0 + x, y0 + y, STAHL)
-    arm_oben(bild, x0 + 2, y0 + 2)
+def teigbahn(bild, schub, loch):
+    """Teig am linken Rand; schub (0–16) schiebt Kante und Loch nach unten aus dem Bild."""
+    for y in range(16):
+        kante = TEIG_KANTE[(y - schub) % 16]
+        bild.rechteck(0, y, kante, 1, TEIG)
+        bild.setze(kante, y, TEIGRAND)
+    if loch:                                                         # Sternloch mit hellerer Schnittkante
+        ausstecher(bild, X_TEIG, Y + schub, TEIGRAND)
+        stern(bild, X_TEIG, Y + schub, SCHWARZ)
 
 
-def loeffel(bild, x, y):
-    """Löffel mit Glasur bei (x, y), Stiel schräg nach rechts oben, Hand am Ende."""
-    bild.rechteck(x, y, 2, 1, WEISS)
-    bild.setze(x - 1, y, STAHL)
-    bild.setze(x + 2, y, STAHL)
-    for k in range(1, 4):
-        bild.setze(x + 2 + k, y - k, STAHL)
-    hx, hy = x + 5, y - 5
-    bild.rechteck(hx, hy, 3, 2, HAUT)
-    bild.rechteck(hx, 0, 3, max(0, hy), AERMEL)
+def blech(bild, dx, dy, belegt):
+    """Blech mit abgerundeten Ecken; dx/dy verschieben es samt den Sternen auf den Plätzen."""
+    x0, x1, y0, y1 = BLECH_X0 + dx, BLECH_X1 + dx, BLECH_Y0 + dy, BLECH_Y1 + dy
+    bild.rechteck(x0 + 1, y0 + 1, x1 - x0 - 1, y1 - y0 - 1, BLECH)
+    bild.rechteck(x0 + 1, y0, x1 - x0 - 1, 1, BLECHRAND)
+    bild.rechteck(x0 + 1, y1, x1 - x0 - 1, 1, BLECHRAND)
+    bild.rechteck(x0, y0 + 1, 1, y1 - y0 - 1, BLECHRAND)
+    bild.rechteck(x1, y0 + 1, 1, y1 - y0 - 1, BLECHRAND)
+    for x in belegt:
+        stern(bild, x + dx, Y + dy, GUSS)
 
 
-def tortenheber(bild, x0, y0):
-    """Blatt unter dem Stern (ein Pixel Rand), Griff nach links, Hand am Griff."""
-    bild.rechteck(x0 - 1, y0 - 1, 9, 9, HEBER)
-    bild.rechteck(x0 - 6, y0 + 3, 5, 1, GRIFF)
-    bild.rechteck(x0 - 9, y0 + 2, 3, 3, HAUT)
-    bild.rechteck(x0 - 12, y0 + 2, 3, 3, AERMEL)                    # Ärmelstulpe
+def heber(bild, x0, dy):
+    """Heber von unten: Blatt unter der unteren Sternhälfte, roter Griff zum Bäcker hin."""
+    bild.rechteck(x0, 9 + dy, 9, 4, HEBER)
+    bild.rechteck(x0 + 1, 13 + dy, 7, 1, HEBER)
+    bild.rechteck(x0 + 3, 14 + dy, 3, 2, GRIFF)
 
 
-def blech(bild, schub):
-    breite = BLECH_X1 - BLECH_X0 + 1
-    bild.rechteck(BLECH_X0 + schub, 0, breite, 16, BLECHRAND)
-    bild.rechteck(BLECH_X0 + 1 + schub, 1, breite - 2, 14, BLECH)
+def guss_stern(bild, x0, stand):
+    """Roher Stern, über den der Guss von der oberen Spitze her läuft (in der Mitte voraus)."""
+    for dx, dy in PUNKTE:
+        bild.setze(x0 + dx, Y + dy, GUSS if dy + 0.5 * abs(dx - 4) < stand else ROH)
 
 
-def nudelholz(bild, x):
-    x = round(x)
-    bild.rechteck(x, 0, 3, 16, HOLZ)
-    bild.rechteck(x + 1, 0, 1, 1, HOLZ_GRIFF)
-    bild.rechteck(x + 1, 15, 1, 1, HOLZ_GRIFF)
+def funkeln(bild, a, x0):
+    """Kleines Kreuz in der Kerbe rechts oben am Stern: Punkt, Kreuz, Kreuz, Punkt."""
+    if 0 <= a < 4:
+        bild.setze(x0 + 7, Y, GLANZ)
+        if a in (1, 2):
+            for ax, ay in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                bild.setze(x0 + 7 + ax, Y + ay, GLANZ)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        bild = Bild(PLATTE)
-
-        # ── Blech ──
-        if f < T_RAUS:
-            schub = 0
-        elif f < T_REIN:                                             # volles Blech fährt hinaus
-            schub = round(31 * ((f - T_RAUS + 1) / (T_REIN - T_RAUS)) ** 2)
-        else:                                                        # leeres bremst herein
-            schub = round(31 * ((RUNDE - f) / (RUNDE - T_REIN + 1)) ** 2)
-        blech(bild, schub)
-
-        # ── Teig, Löcher vom letzten Mal (das Nudelholz rollt sie zu) ──
-        bild.rechteck(0, 0, TEIG_BIS + 1, 16, TEIG)
-        if f < T_ROLLEN:
-            if f < 12:
-                rx = -2 + f * 2.4
+    for f in range(255):
+        bild = Bild(SCHWARZ)
+        if f >= VOLL:                                                # Blechwechsel
+            teigbahn(bild, 0, False)
+            if f < REIN:
+                weg = round(34 * sanft((f - RAUS) / (REIN - RAUS - 1)))
+                blech(bild, weg, 0, PLAETZE)
+                for i, x in enumerate(PLAETZE):                      # die drei Sterne funkeln der Reihe nach
+                    funkeln(bild, f - VOLL - 2 * i, x)
+                if f >= RAUS - 2:                                    # Ofenglut am rechten Rand
+                    bild.rechteck(63, 0, 1, 16, GLUT[RAUS - 1 <= f < REIN - 2])
             else:
-                rx = 26.8 - (f - 11) * 3.7
-            zu = -2 + min(f, 11) * 2.4                               # bis hierhin glatt gerollt
-        else:
-            rx, zu = None, None
+                blech(bild, 0, round(16 * (1 - sanft((f - REIN + 1) / (FERTIG - REIN)))), [])
+            liste.append(bild)
+            continue
 
-        voll = f >= T_REIN                                           # das neue Blech ist leer
-        for k, (tx, bx, y0) in enumerate(PLAETZE):
-            t = f - T_STERN - k * JE                                 # Zeit dieses Sterns
-            if f < T_ROLLEN:
-                if tx + 3 > zu + 1:                                  # noch nicht überrollt: Loch
-                    stern(bild, tx, y0, PLATTE)
-                continue
-            if t < 0:
-                continue
-            if S_DRUCK + 1 <= t < S_FAHRT:                           # ausgestochen: Spalt rundherum
-                for x, y in SCHNITT_PX:
-                    if x + tx <= TEIG_BIS:
-                        bild.setze(tx + x, y0 + y, PLATTE)
-            if t >= S_FAHRT:                                         # Stern weg: Loch in Sternform
-                stern(bild, tx, y0, PLATTE)
+        k = max(i for i in range(3) if f >= BEGINN[i])               # der wievielte Stern
+        t = f - BEGINN[k]
+        platz = PLAETZE[k]
+        schub = max(0, min(16, t - ROLLT))
+        teigbahn(bild, schub, SCHNITT <= t and schub < 16)
+        blech(bild, 0, 0, PLAETZE[:k])
 
-        # ── Sterne auf dem Blech ──
-        if not voll:
-            for k, (tx, bx, y0) in enumerate(PLAETZE):
-                t = f - T_STERN - k * JE
-                if t >= S_ENDE:
-                    stern(bild, bx + schub, y0, GLASUR)
-
-        # ── der Stern in Arbeit ──
-        k = (f - T_STERN) // JE
-        if T_STERN <= f < T_GLANZ:
-            tx, bx, y0 = PLAETZE[k]
-            t = (f - T_STERN) % JE
-            if t < S_FAHRT:                                          # liegt im Teig
-                glasiert = 0 if t < S_LOEFFEL else min(7, t - S_LOEFFEL + 1)
-                if t >= S_HEBER:
-                    tortenheber(bild, tx, y0)
-                for x, y in STERN_PX:
-                    if y < glasiert:
-                        farbe = NASS if y >= glasiert - 2 and t < S_HEBER else GLASUR
-                    else:
-                        farbe = TEIG
-                    bild.setze(tx + x, y0 + y, farbe)
-            if t < S_DRUCK:                                          # Form kommt von oben
-                sternform(bild, tx, y0 - (S_DRUCK - t) * 3)
-            elif t < S_HOCH:                                         # drückt
-                sternform(bild, tx, y0)
-            elif t < S_LOEFFEL:                                      # hebt ab
-                sternform(bild, tx, y0 - (t - S_HOCH + 1) * 4)
-            elif t < S_HEBER:                                        # Löffel streicht Zeile für Zeile
-                zeile = min(6, t - S_LOEFFEL)
-                spalten = [x for x, y in STERN_PX if y == zeile]
-                lx = spalten[0] if t % 2 else spalten[-1] - 1
-                loeffel(bild, tx + lx, y0 + zeile)
-            elif t < S_ENDE:                                         # mit dem Tortenheber aufs Blech
-                a = weich((t - S_FAHRT + 1) / (S_ENDE - S_FAHRT))
-                x = round(tx + (bx - tx) * a)
-                if t >= S_FAHRT:
-                    tortenheber(bild, x, y0)
-                    stern(bild, x, y0, GLASUR)
-
-        # ── fertig: die Sterne glänzen nacheinander ──
-        if T_GLANZ <= f < T_RAUS + 3:
-            g = f - T_GLANZ
-            for k, (tx, bx, y0) in enumerate(PLAETZE):
-                h = g - k * 2
-                if 0 <= h < 6:
-                    cx, cy = bx + schub + 3, y0 + 2
-                    stern(bild, bx + schub, y0, NASS if 1 <= h < 4 else GLASUR)
-                    arm = 2 if 2 <= h < 4 else 1                     # Funke an der rechten Zacke
-                    for d in range(1, arm + 1):
-                        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                            bild.setze(cx + 4 + dx * d, cy - 1 + dy * d, dimmen(FUNKE, 0.7 if d == 1 else 0.4))
-                    bild.setze(cx + 4, cy - 1, WEISS)
-
-        if rx is not None and rx < 27:
-            nudelholz(bild, rx)
+        if t < LOS:                                                  # Ausstecher senkt sich und drückt
+            sx, sy = X_TEIG, Y - round(15 * (1 - sanft(t / DA)))
+            if t >= SCHNITT:
+                stern(bild, sx, Y, ROH)
+            ausstecher(bild, sx, sy, BLITZ if SCHNITT <= t < SCHNITT + 3 else BLANK)
+        elif t < ABGELEGT:                                           # trägt den Stern zur Mitte
+            sx = X_TEIG + round((X_GUSS - X_TEIG) * sanft((t - LOS) / (ABGELEGT - LOS)))
+            stern(bild, sx, Y, ROH)
+            ausstecher(bild, sx, Y, BLANK)
+        elif t < GIESSEN:                                            # hebt ab, der Stern bleibt liegen
+            stern(bild, X_GUSS, Y, ROH)
+            ausstecher(bild, X_GUSS, Y - round(15 * sanft((t - ABGELEGT) / (WEG - ABGELEGT))), BLANK)
+        elif t < HEBER_KOMMT:                                        # Guss läuft über den Stern
+            u = t - GIESSEN
+            guss_stern(bild, X_GUSS, (u - 2) * 0.6)
+            for y in range(3):                                       # dicker Strahl fällt, wird dünn, reißt ab
+                if y <= u < 13:
+                    bild.rechteck(X_GUSS + 3, y, 3, 1, GUSS)
+                elif 13 <= u < 14 + y:
+                    bild.setze(X_GUSS + 4, y, GUSS)
+        else:                                                        # Heber bringt ihn aufs Blech
+            a = sanft((t - FAHRT) / FAHRZEIT[k])
+            sx = X_GUSS + round((platz - X_GUSS) * a)
+            ende = FAHRT + FAHRZEIT[k]
+            if t < FAHRT:
+                dy = (FAHRT - 1 - t) * 2
+            else:
+                dy = max(0, t - ende) * 2
+            if dy < 8:
+                heber(bild, sx, dy)
+            stern(bild, sx, Y, GUSS)
         liste.append(bild)
     return liste

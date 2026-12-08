@@ -122,7 +122,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 90 | kinderkarussell | FEST_NEU | Weihnachtsmarkt | Kleines Karussell mit Feuerwehrauto, Pferd und Schwan, Kinder winken | Opus 5.5 hoch | eingespielt |
 | 91 | kasperle | FEST_NEU | Weihnachtsmarkt | Puppentheater: eine Handpuppe jagt ein Drächlein, die Kinder jubeln | Opus 5.5 hoch | eingespielt |
 | 92 | lebkuchenherz | FEST_NEU | Weihnachtsmarkt | Herz wird mit Zuckerguss-Kringeln verziert (ohne Text) und überreicht | Opus 5.5 hoch | eingespielt |
-| 93 | zimtsterne | FEST_NEU | Weihnachtsbäckerei | Ausstechen, weiß glasieren, Stern für Stern aufs Blech | Opus 5.5 hoch | eingespielt |
+| 93 | zimtsterne | FEST_NEU | Weihnachtsbäckerei | Ausstechen, weiß glasieren, Stern für Stern aufs Blech | Fable xhigh | gebaut |
 | 94 | lebkuchenhaus_bauen | FEST_NEU | Weihnachtsbäckerei | Wände werden geklebt, das Dach rutscht, mit Zuckerguss gerettet, Süßigkeiten drauf | Fable xhigh | gebaut |
 | 95 | vanillekipferl | FEST_NEU | Weihnachtsbäckerei | Kipferl werden in Zucker gewälzt, Zuckerwolke, die Nase wird weiß | Fable xhigh | gebaut |
 | 96 | spielzeugband | FEST_NEU | Beim Weihnachtsmann | Fließband: aus Klötzen werden Auto, Teddy, Eisenbahn, Wichtel testen | Opus 5.5 hoch | eingespielt |
@@ -148,7 +148,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Fable xhigh | gebaut |
 | 117 | berliner_senf | SILVESTER_NEU | Silvesternacht | Berliner auf dem Teller, einer mit Senf, ein Gesicht verzieht sich | Opus 5.5 hoch | eingespielt |
 | 118 | konfetti | SILVESTER_NEU | Silvesternacht | Konfettikanone, Luftschlangen, alle voller Konfetti | Opus 5.5 hoch | eingespielt |
-| 119 | neujahrsschwimmen | SILVESTER_NEU | Silvesternacht | Badegäste mit Mützen rennen in den eisigen See und sofort wieder heraus | Opus 5.5 hoch | eingespielt |
+| 119 | neujahrsschwimmen | SILVESTER_NEU | Silvesternacht | Badegäste mit Mützen rennen in den eisigen See und sofort wieder heraus | Fable xhigh | gebaut |
 | 120 | christbaum_nadelt | SILVESTER_NEU | Zwischen den Jahren | Der Baum nadelt in Schüben, die Katze spielt damit, der Staubsauger kommt | Opus 5.5 hoch | eingespielt |
 | 121 | fondue | SILVESTER_NEU | Zwischen den Jahren | Fonduetopf, Brot fällt von der Gabel, alle fischen | Fable xhigh | gebaut |
 | 122 | puzzle | SILVESTER_NEU | Zwischen den Jahren | Familie puzzelt, das letzte Teil fehlt, die Katze liegt darauf | Fable xhigh | gebaut |

@@ -226,9 +226,9 @@ Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet se
 Auf der kleinen Bühne tippt ein Zauberer mit dem Stab auf seinen Zylinder, Funken stieben. Er zieht ein Kaninchen heraus – und es trägt eine Weihnachtsmütze.  
 *On the little stage a magician taps his top hat with his wand and sparks fly. He pulls out a rabbit – wearing a Santa hat.*
 
-**[`zimtsterne`](zimtsterne_64x16.gif)** · 51.2 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
-Auf der Arbeitsplatte wird aus dunklem Zimtteig Stern um Stern ausgestochen. Jeder bekommt weiße Glasur und wandert aufs Blech.  
-*Star after star is cut out of dark cinnamon dough on the worktop. Each gets a white glaze and moves onto the baking tray.*
+**[`zimtsterne`](zimtsterne_64x16.gif)** · 52.6 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
+Blick von oben auf den Backtisch: Der blanke Ausstecher senkt sich auf die dunkle Teigbahn, trägt einen großen sechszackigen Stern heraus und lässt ein Sternloch zurück. Von oben läuft weißer Guss über den Stern, dann schiebt ihn der Heber aufs Blech, Stern für Stern. Liegen drei, funkeln sie kurz, das Blech fährt in den glühenden Ofen und ein leeres kommt nach.  
+*View from above onto the baking table: the shiny cutter comes down on the dark strip of dough, lifts out a large six-pointed star and leaves a star-shaped hole. White icing runs over the star from above, then the spatula slides it onto the tray, star by star. Once three are in place they sparkle briefly, the tray moves into the glowing oven and an empty one follows.*
 
 ## Weihnachten / Christmas
 
@@ -910,9 +910,9 @@ Der Neujahrsgruß, der am 31.12. kurz vor Mitternacht startet. Nacheinander ersc
 Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem Bauch. Im Ofen geht sie auf und bräunt goldgelb.  
 *Two hands twist a strand of dough into a New Year's pretzel with a braided belly. In the oven it rises and turns golden brown.*
 
-**[`neujahrsschwimmen`](neujahrsschwimmen_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/neujahrsschwimmen_64x16_vorschau.gif)  
-Am Neujahrsmorgen stehen Badegäste in Decken am verschneiten See. Sie rennen ins eisige Wasser und sofort bibbernd wieder heraus.  
-*On New Year's morning bathers wrapped in blankets stand by the snowy lake. They run into the icy water and straight back out again, shivering.*
+**[`neujahrsschwimmen`](neujahrsschwimmen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/neujahrsschwimmen_64x16_vorschau.gif)  
+Drei Badegäste mit Bommelmützen stehen nachts am verschneiten Seeufer, rennen nacheinander mit hochgerissenen Armen in den eisigen See, dass eine Fontäne aufspritzt, und stehen bis zum Bauch im Wasser. Nach kurzem Jubel verschränken sie die Arme, laufen in drei Stufen blau an und zittern, dann flüchten alle drei bibbernd zurück ans Ufer. Dort schlottern sie weiter, bis die Haut wieder warm wird und sie dastehen wie am Anfang.  
+*Three bathers in bobble hats stand on the snowy lake shore at night, run one after another with arms thrown up into the icy lake so that a fountain of water splashes up, and stand waist-deep in the water. After a brief cheer they cross their arms, turn blue in three steps and shiver, then all three flee shivering back to the shore. There they keep shaking until their skin warms up again and they stand as at the beginning.*
 
 **[`puzzle`](puzzle_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/puzzle_64x16_vorschau.gif)  
 Auf dem Tisch liegt ein fast fertiges Winterpuzzle mit Tanne, Haus und einer Lücke in der Mitte; drei Hände tippen in die Lücke und tasten den Tisch ab, daneben schläft die rote Katze. Angestupst macht sie einen Buckel, darunter liegt das Sonnenteil; eine Hand setzt es ein, ein Glanz zieht über das Bild und die Hände winken. Kaum sind sie weg, holt sich die Katze das Teil aus dem Puzzle, trägt es an ihren Platz und legt sich wieder darauf.  

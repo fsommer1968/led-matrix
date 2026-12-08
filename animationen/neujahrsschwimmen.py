@@ -1,307 +1,202 @@
-"""Neujahrsschwimmen: Neujahrsmorgen am verschneiten Seeufer, Morgenrot über dem dunklen Waldsaum,
-rechts ragt ein verschneiter Holzsteg in den See. Vier Badegäste stehen in ihre bunten Decken
-gewickelt am Ufer, zwei mit Weihnachtsmütze, zwei mit Bommelmütze; links schaut ein Zuschauer im
-Wintermantel zu, die Thermoskanne in der einen, den dampfenden Becher in der anderen Hand. Einer
-nach dem anderen lässt die Decke in den Schnee fallen, der Zuschauer hebt den Becher, und alle vier
-rennen in bunten Badesachen jubelnd mit den Armen in der Luft in den eisigen See – es spritzt. Bis
-zum Bauch im Wasser jubeln sie noch kurz, dann werden sie in deutlichen Stufen erst blass, dann
-blau, sie schreien (Atemwölkchen), fuchteln mit den Armen, der Zuschauer hüpft vor Lachen – und sie
-rennen sofort wieder heraus zu ihren Decken. Eingewickelt schlottern sie, der Zuschauer reicht
-heißen Tee hinüber, und in Stufen werden die Gesichter wieder hautfarben. Kein Text – 255 Bilder.
+"""Neujahrsschwimmen: Nacht am See, links das verschneite Ufer, rechts das dunkle, eisige Wasser,
+dahinter der Waldsaum des anderen Ufers, Mond und drei Sterne. Drei Badegäste mit Bommelmützen
+(rote Nikolausmütze, gelbe und grüne Mütze; gelbe Badehose, pinker Badeanzug, lila Badehose) stehen
+am Ufer. Einer nach dem anderen rennt mit hochgerissenen Armen in den See: Beim Eintauchen spritzt
+eine Fontäne auf, das Wasser steigt ihnen bis zum Bauch. Kurz jubeln sie, dann schlägt die Kälte zu:
+Arme vor die Brust, die Haut wird in drei deutlichen Stufen blau, sie zittern. Sofort kehren sie um
+und rennen bibbernd wieder heraus, der Ufernächste zuerst. Am Ufer schlottern sie weiter, bis die
+Haut in Stufen wieder warm wird – dann stehen sie da wie am Anfang. Kein Text – 255 Bilder.
 
-0–24     alle stehen eingewickelt am Ufer, einer hüpft sich warm
-24–34    die Decken fallen nacheinander in den Schnee, der Zuschauer hebt den Becher (31–42)
-34–63    sie rennen jubelnd hinein, im Wasser langsamer, es spritzt
-59–100   bis zum Bauch im Wasser: erst Jubel, ab 66 in drei Stufen blau, ab 88 Schreien und Fuchteln
-100–128  kehrt marsch, sie rennen wieder heraus (es spritzt) zurück zu den Decken
-120–212  eingewickelt schlottern sie, Tee vom Zuschauer (138–180), ab 160 in Stufen wieder hautfarben
-212–255  sie stehen wieder still eingewickelt da wie am Anfang, eine hüpft sich warm
+0–18     alle drei stehen am Ufer, der Rechte reißt schon die Arme hoch
+18–76    sie rennen nacheinander (Abstand 12 Bilder) hinein, Fontäne beim Eintauchen, Gischt beim Waten
+61–116   bis zum Bauch im Wasser: zehn Bilder Jubel, dann Arme vor die Brust, in drei Stufen blau, Zittern
+104–151  kehrt: alle drei flüchten dicht hintereinander bibbernd heraus, der Ufernächste voran
+136–219  am Ufer schlottern sie, in Stufen wird die Haut wieder warm
+219–255  sie stehen wieder still am Ufer wie am Anfang
 
-Die Runde schließt ohne Sprung: Am Ende stehen alle wieder eingewickelt und hautfarben an ihren
-Plätzen; der Dampf aus dem Becher und das Hüpfen laufen im Takt von 17 Bildern (teilt 255).
+Die Runde schließt ohne Sprung: Am Ende steht jeder wieder hautfarben an seinem Platz, das Wasser
+ist glatt; die Sterne funkeln im Takt von 17, 51 und 85 Bildern, der Mondschein auf dem Wasser
+im Takt von 51 (alle teilen 255).
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein Himmel aus drei waagerechten Bändern, ein glatter
-Waldsaum, einfarbiges Ufer und gedämpftes, einfarbiges Wasser, ein Steg aus gleichen Spalten, keine
-Sonne, wenige Spritzer. Die Decken hängen schmal (drei Spalten) bis zum Boden, die beiden
-Weihnachtsmützen sind gleich, und die Arme sieht man nur, wenn sie erhoben sind – so gleichen sich
-viele Spalten der vier Figuren.
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum einfarbiger Himmel, ein Waldsaum mit gleichmäßigen Zacken, ein
+glattes Ufer und glattes Wasser; die Bytes gehen in die drei großen Figuren und die Spritzer.
 
-Braun-Regel (Matrix 25.11.2026): Braun leuchtet auf den LEDs orange, darum ist das Stegholz sehr
-dunkel (BRAUN und HELLBRAUN) und trägt eine helle Schneekante, damit es sich vom dunklen Wald und
-vom Wasser abhebt. Die Haut ist blass (HAUT) und wird im kalten Wasser in deutlichen Stufen blau.
+Farben für die LEDs: Haut blass (HAUT), die Arme eine Stufe dunkler, damit man sie vor dem Körper
+sieht; das Blau der Kälte in drei klar getrennten Stufen. Kein Braun im Bild.
 """
-from basis import B, BRAUN, HAUT, HELLBRAUN, Bild
+import math
+
+from basis import B, GELB, HAUT, HELLGRUEN, LILA, NACHTBLAU, PINK, ROT, WEISS, Bild, dimmen
 
 NAME = "neujahrsschwimmen"
 TITEL = "Neujahrsschwimmen im eisigen See"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-HIMMEL = [(6, 10, 40), (18, 22, 66), (52, 34, 78)]  # oben, Mitte, Morgenrot über dem Wald
-HIMMEL_BIS = [3, 6, 8]                         # … bis vor diese Zeile
-WALD = (0, 42, 24)
-WALD_SCHNEE = (40, 62, 78)
-KANTE = (215, 225, 250)                        # Schneeoberfläche, Schnee auf dem Steg
-BODEN = (78, 90, 140)                          # Schnee darunter, gedämpft
-WASSER = (0, 24, 66)                           # gedämpft (große Fläche)
-SPIEGEL = (30, 58, 118)                        # Wasseroberfläche
-WELLE = (90, 130, 200)
-SPRITZER = [(235, 240, 255), (130, 190, 255), (60, 110, 200)]
-HAUCH = [(210, 215, 240), (130, 135, 165), (62, 66, 96)]   # Atemwölkchen und Teedampf
-# Haut im eisigen Wasser: in deutlichen Stufen von HAUT bis Blau
-HAUTSTUFEN = [HAUT, (200, 188, 222), (145, 165, 250), (80, 125, 255)]
-MUND = (110, 0, 35)
-AUGE = (50, 25, 10)
-ZITTER = (120, 220, 255)
-WEISS = (245, 245, 255)
-MUETZE_ROT = (230, 0, 20)
+KANTE = (215, 225, 250)                        # Schneekante des Ufers
+SCHNEE = (78, 90, 140)                         # Uferschnee darunter, gedämpft (große Fläche)
+WALD = (0, 44, 24)                             # Waldsaum am anderen Ufer
+SPIEGEL = (30, 95, 175)                        # Wasseroberfläche
+TIEF = (0, 28, 92)                             # Wasser darunter
+SCHAUM = (205, 235, 255)                       # Gischt, Spritzer
+TROPFEN = (95, 165, 235)                       # ältere Spritzer
+MOND = (240, 230, 170)
+GLANZ = (140, 140, 120)                        # Mondschein auf dem Wasser
+STERN = (255, 240, 200)
+AUGE = (40, 20, 10)
+KALT = [HAUT, (180, 182, 205), (120, 160, 235), (55, 115, 255)]      # Haut: warm … blau gefroren
+STERNE = [(31, 1, 0, 17), (44, 3, 20, 51), (52, 0, 40, 85)]          # x, y, Phase, Periode
 
-# Zuschauer
-MANTEL = (0, 80, 200)
-PUDEL = (255, 90, 0)
-SCHAL = (255, 210, 0)
-KANNE = (150, 150, 175)
-BECHER = (235, 0, 40)
+# ── Gelände ────────────────────────────────────────────────────────
+UFER = 26                                      # bis hier Schnee (Kante Zeile 11), dann eine Stufe
+WASSER = 28                                    # ab hier Wasser (Oberfläche Zeile 12)
+BODEN = 10                                     # Fußzeile auf dem Ufer
 
-# ── Szene ──────────────────────────────────────────────────────────
-WALD_OBEN = 8                                  # durchgehender Waldsaum in den Zeilen 8–10
-UFER_Y = 11                                    # Schneekante am Ufer = Wasserspiegel
-SEE_X = 26                                     # ab dieser Spalte Wasser
-STEG_X = 54                                    # Steg ab hier bis zum Rand
-H_UNTEN = 16 - UFER_Y - 1                      # Zeilen unter der Kante
+# Badegäste: Mütze, Krempe, Bommel, Rumpf (None = Haut), Hose, Platz am Ufer, Platz im Wasser
+GAESTE = [(ROT, WEISS, WEISS, None, GELB, 20, 56),
+          (GELB, GELB, WEISS, PINK, PINK, 12, 47),
+          ((40, 230, 60), (40, 230, 60), WEISS, None, LILA, 4, 38)]
+LOS = [18, 30, 42]                             # der Rechte läuft zuerst (hat den weitesten Weg)
+RAUS = [116, 112, 108]                         # heraus alle fast zugleich, der Ufernächste voran
+TEMPO_LAND, TEMPO_REIN, TEMPO_RAUS_W, TEMPO_RAUS_L = 1.25, 0.8, 1.0, 1.5
 
-# Badegäste: Heimplatz (linke Spalte), Platz im See, Mütze, Mützenfarbe, Bommel/Krempe,
-# Badesachen, Frau (Badeanzug bis zur Brust), Decke, Zeitpunkt zum Deckenabwerfen, zur Umkehr
-LEUTE = [
-    dict(heim=6, ziel=29, muetze="weih", mf=MUETZE_ROT, bf=WEISS, bad=(0, 60, 255), frau=False,
-         decke=(0, 170, 0), ab=30, kehrt=100),
-    dict(heim=11, ziel=35, muetze="bommel", mf=(255, 210, 0), bf=(255, 0, 0), bad=(255, 0, 160),
-         frau=True, decke=(0, 200, 170), ab=28, kehrt=101),
-    dict(heim=16, ziel=41, muetze="weih", mf=MUETZE_ROT, bf=WEISS, bad=(255, 210, 0), frau=False,
-         decke=(150, 0, 255), ab=26, kehrt=102),
-    dict(heim=21, ziel=47, muetze="bommel", mf=(0, 180, 255), bf=WEISS, bad=(255, 0, 0), frau=True,
-         decke=(255, 150, 0), ab=24, kehrt=103),
-]
-LOS = 34                                       # alle rennen los
-JUBEL_BIS, SCHREI = 74, 88                     # im Wasser: jubeln bis, schreien ab
-BLAU = [66, 76, 86]                            # ab hier Hautstufe 1, 2, 3
-WARM = [160, 185, 205]                         # eingewickelt: zurück auf Stufe 2, 1, 0
-ZITTERN_BIS = 212
-TEE = (138, 180)                               # der Zuschauer reicht Tee
-PROST = (31, 42)                               # … hebt den Becher
-LACHT = (90, 112)                              # … hüpft vor Lachen
+# ── Figuren, 7 breit, 11 hoch, Blick nach rechts ───────────────────
+# w Bommel, m Mütze, r Krempe, h Haut, e Auge, k Rumpf, a Arm, t Hose, b Bein
+KOPF = ["...w...", "..mmm..", "..rrr..", "..hhe..", "..hhh.."]
+KOPF_HOCH = ["...w...", "..mmm..", "..rrr..", "a.hhe.a", "a.hhh.a"]         # Hände neben dem Kopf
+RUMPF = [".akkka.", ".akkka.", "..ttt.."]                                   # Arme hängen
+RUMPF_HOCH = [".akkka.", "..kkk..", "..ttt.."]                              # Schultern zu den erhobenen Armen
+RUMPF_BREIT = ["aakkkaa", "..kkk..", "..ttt.."]                             # Arme zur Seite
+RUMPF_ZU = [".aaaaa.", "..kkk..", "..ttt.."]                                # Arme vor der Brust
+STAND = ["..b.b..", "..b.b..", "..b.b.."]
+SCHRITT = [["..b.b..", ".b...b.", ".b...bb"], ["..bb...", "..bb...", "..bbb.."]]
 
 
-def fuss_y(cx):
-    """Unterste Zeile der Figur, je nach Spalte der Körpermitte: am Ufer 10, im See tiefer."""
-    if cx < SEE_X:
-        return 10
-    return min(13, 11 + (cx - SEE_X) // 2)
+def tiefe(cx):
+    """Wie weit die Figur an dieser Stelle einsinkt: Uferstufe 1, dann alle zwei Spalten tiefer."""
+    return 0 if cx < UFER else min(4, 1 + (cx - UFER) // 2)
 
 
-def wege():
-    """Spielt die Läufe einmal durch: je Person und Bild (linke Spalte, Zustand)."""
-    alle = []
-    for p in LEUTE:
-        x, bahn = float(p["heim"]), []
-        for f in range(255):
-            if f < p["ab"]:
-                zustand = "decke"
-            elif f < LOS:
-                zustand = "steht"
-            elif f < p["kehrt"] and x < p["ziel"]:
-                x = min(p["ziel"], x + (0.8 if x + 2 >= SEE_X else 1.0))
-                zustand = "rein"
-            elif f < p["kehrt"]:
-                zustand = "see"
-            elif x > p["heim"]:
-                x = max(p["heim"], x - (1.0 if x + 2 >= SEE_X else 1.3))
-                zustand = "raus"
-            else:
-                zustand = "heim"
-            bahn.append((round(x), zustand))
-        alle.append(bahn)
-    return alle
+def _weg_rein(i, t):
+    """Ort beim Hineinrennen, t Bilder nach dem Start; an Land schneller als im Wasser."""
+    start, ziel = GAESTE[i][5], GAESTE[i][6]
+    t_land = (UFER + 1 - start) / TEMPO_LAND
+    if t < t_land:
+        return start + TEMPO_LAND * t
+    return min(ziel, UFER + 1 + TEMPO_REIN * (t - t_land))
 
 
-WEGE = wege()
-ANKUNFT = [next(f for f, (x, z) in enumerate(b) if z == "heim") for b in WEGE]
+def _weg_raus(i, t):
+    start, ziel = GAESTE[i][5], GAESTE[i][6]
+    t_wasser = (ziel - UFER - 1) / TEMPO_RAUS_W
+    if t < t_wasser:
+        return ziel - TEMPO_RAUS_W * t
+    return max(start, UFER + 1 - TEMPO_RAUS_L * (t - t_wasser))
 
 
-def hautstufe(f):
-    if f < 128:
-        return sum(f >= t for t in BLAU)
-    return 3 - sum(f >= t for t in WARM)
+AN = [LOS[i] + math.ceil((UFER + 1 - g[5]) / TEMPO_LAND + (g[6] - UFER - 1) / TEMPO_REIN)
+      for i, g in enumerate(GAESTE)]
+ZURUECK = [RAUS[i] + math.ceil((g[6] - UFER - 1) / TEMPO_RAUS_W + (UFER + 1 - g[5]) / TEMPO_RAUS_L)
+           for i, g in enumerate(GAESTE)]
 
 
-def figur(p, f, arme="", beine=0, mund=False, decke=False, links=False):
-    """Zeilen einer Person, 5 Spalten breit, 9 hoch (Blick nach rechts; links = gespiegelt).
-    m Mütze, w Bommel/Krempe, h Haut, a Auge, o Mund, s Badesachen, d Decke.
-    arme: "" (am Körper, unsichtbar), "oben", "links" oder "rechts" (nur einer oben);
-    beine: 0 stehen, 1 und 2 Laufschritte."""
-    if p["muetze"] == "weih":                  # Zipfel mit Bommel nach hinten, weiße Krempe
-        z = ["wm...", ".mmm.", ".www."]
-    else:
-        z = ["..w..", ".mmm.", ".www."]
-    z += [".hha.", ".hho." if mund else ".hhh."]
-    if decke:
-        z += [".ddd.", ".ddd.", ".ddd.", ".ddd."]
-    else:
-        z += [".sss." if p["frau"] else ".hhh.", ".sss."]
-        links_hoch = arme in ("oben", "links")  # vom Betrachter aus
-        rechts_hoch = arme in ("oben", "rechts")
-        for zeile in (1, 2):                   # erhobene Arme neben der Mütze
-            z[zeile] = ("h" if links_hoch else z[zeile][0]) + z[zeile][1:4] + ("h" if rechts_hoch else ".")
-        z += [[".h.h.", ".h.h."], [".h.h.", "h...h"], ["..h..", "..h.."]][beine]
-    if links:
-        z = [zeile[::-1] for zeile in z]
-    return z
+def zustand(i, f):
+    """Liefert (cx, Zeilen, gespiegelt, Kältestufe, zittert, watet) für Gast i im Bild f."""
+    start, ziel = GAESTE[i][5], GAESTE[i][6]
+    if f < LOS[i]:                                                   # am Ufer, gleich geht es los
+        bereit = f >= LOS[i] - 8
+        return start, (KOPF_HOCH + RUMPF_HOCH if bereit else KOPF + RUMPF) + STAND, False, 0, False, False
+    if f < AN[i]:                                                    # hinein, Arme hoch
+        cx = round(_weg_rein(i, f - LOS[i]))
+        return cx, KOPF_HOCH + RUMPF_HOCH + SCHRITT[(f // 2) % 2], False, 0, False, cx >= WASSER
+    if f < RAUS[i]:                                                  # im Wasser
+        t = f - AN[i]
+        if t < 10:                                                   # kurzer Jubel
+            oben = KOPF_HOCH + RUMPF_HOCH if (t // 3) % 2 == 0 else KOPF + RUMPF_BREIT
+            return ziel, oben + STAND, False, 0, False, False
+        return ziel, KOPF + RUMPF_ZU + STAND, False, min(3, t // 10), True, False
+    if f < ZURUECK[i]:                                               # bibbernd heraus
+        cx = round(_weg_raus(i, f - RAUS[i]))
+        return cx, KOPF + RUMPF_ZU + SCHRITT[(f // 2) % 2], True, 3, False, cx >= WASSER
+    t = f - ZURUECK[i]                                               # am Ufer: schlottern, auftauen
+    stufe = 3 if t < 28 else 2 if t < 48 else 1 if t < 68 else 0
+    if stufe:
+        return start, KOPF + RUMPF_ZU + STAND, t < 20, stufe, True, False
+    return start, KOPF + RUMPF + STAND, False, 0, False, False
 
 
-def zeichne(bild, x0, fuss, zeilen, farben, wackelt=0):
-    """Mit den Füßen auf Zeile fuss; was über dem See unter dem Wasserspiegel liegt, bleibt verdeckt.
-    wackelt = alles außer der untersten Zeile um so viele Spalten versetzt (Schlottern)."""
-    oben = fuss - len(zeilen) + 1
-    for dy, zeile in enumerate(zeilen):
-        for dx, c in enumerate(zeile):
-            x = x0 + dx + (wackelt if dy < len(zeilen) - 1 else 0)
-            y = oben + dy
-            if c != "." and not (x >= SEE_X and y >= UFER_Y):
-                bild.setze(x, y, farben[c])
+# Fontäne beim Eintauchen: Tropfen mit (vx, vy), fliegen im Bogen und fallen zurück
+FONTAENE = [(-1.7, -1.1), (-1.2, -1.7), (-0.7, -2.1), (-0.2, -2.3), (0.4, -2.2), (0.9, -1.9), (1.4, -1.5),
+            (1.9, -1.0)]
+SCHWERE = 0.3
 
 
-def landschaft(bild):
-    y0 = 0
-    for farbe, bis in zip(HIMMEL, HIMMEL_BIS):
-        bild.rechteck(0, y0, B, bis - y0, farbe)
-        y0 = bis
-    bild.rechteck(0, WALD_OBEN, B, UFER_Y - WALD_OBEN, WALD)
-    bild.rechteck(0, WALD_OBEN, B, 1, WALD_SCHNEE)     # verschneiter Waldrand
-    bild.rechteck(0, UFER_Y, SEE_X, 1, KANTE)
-    bild.rechteck(0, UFER_Y + 1, SEE_X, H_UNTEN, BODEN)
-    bild.rechteck(SEE_X, UFER_Y, B - SEE_X, 1, SPIEGEL)
-    bild.rechteck(SEE_X, UFER_Y + 1, B - SEE_X, H_UNTEN, WASSER)
-    # Steg: Schneekante, Bohlen, zwei Pfähle im Wasser
-    bild.rechteck(STEG_X, 9, B - STEG_X, 1, KANTE)
-    bild.rechteck(STEG_X, 10, B - STEG_X, 1, HELLBRAUN)
-    for px in (STEG_X + 1, STEG_X + 7):
-        bild.rechteck(px, UFER_Y, 1, 3, BRAUN)
+def fontaene(bild, x0, alter):
+    for vx, vy in FONTAENE:
+        y = 11 + vy * alter + SCHWERE * alter * alter / 2
+        if y < 11.5:
+            bild.setze(x0 + vx * alter, y, SCHAUM if alter < 6 else TROPFEN)
 
 
-def hauch(bild, x, y, a, richtung):
-    """Ein Atemwölkchen, a Bilder alt: steigt schräg auf und wird in zwei Stufen dünner."""
-    if 0 <= a < 3:
-        bild.setze(x, y, HAUCH[0])
-    elif 3 <= a < 6:
-        bild.setze(x + richtung, y - 1, HAUCH[1])
-        bild.setze(x + 2 * richtung, y - 1, HAUCH[1])
-    elif 6 <= a < 9:
-        bild.setze(x + 2 * richtung, y - 2, HAUCH[2])
+def _eintauchen(i):
+    """Bild, in dem Gast i zum ersten Mal im Wasser steht."""
+    return next(f for f in range(LOS[i], AN[i] + 1) if round(_weg_rein(i, f - LOS[i])) >= WASSER)
 
 
-TROPFEN = [(-0.6, -1.5), (0.7, -1.4), (-1.3, -1.0), (1.2, -1.1)]     # Anfangstempo (x, y)
+PLATSCH = [(_eintauchen(i), WASSER + 1) for i in range(3)] + [(RAUS[i], GAESTE[i][6] - 2) for i in range(3)]
 
 
-def spritzen(bild, f):
-    """Wo einer durchs Wasser rennt, fliegen alle zwei Bilder Tropfen auf und fallen zurück;
-    beim ersten Platscher (gleich am Ufer) doppelt so viele."""
-    for bahn in WEGE:
-        for a in range(6):
-            s = f - a
-            if s < 0 or s % 2:
-                continue
-            x, zustand = bahn[s]
-            cx = x + 2
-            if zustand not in ("rein", "raus") or cx < SEE_X:
-                continue
-            for vx, vy in TROPFEN[:4 if cx < SEE_X + 4 else 2]:
-                y = UFER_Y + vy * a + 0.3 * a * a
-                if y < UFER_Y:
-                    bild.setze(cx + vx * a, y, SPRITZER[min(2, a // 2)])
+def hintergrund(bild, f):
+    for x, y, phase, periode in STERNE:                              # wenige Sterne, funkeln langsam
+        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+    bild.rechteck(60, 0, 2, 4, MOND)                                 # kleiner runder Mond
+    bild.rechteck(59, 1, 4, 2, MOND)
+    for x in range(B):                                               # Waldsaum mit gleichmäßigen Zacken
+        bild.rechteck(x, 8 if x % 4 == 1 else 9, 1, 4, WALD)
+    for x in range(WASSER):                                          # Ufer: Schneekante, zum Wasser eine Stufe
+        oben = 11 if x < UFER else 12
+        bild.setze(x, oben, KANTE)
+        bild.rechteck(x, oben + 1, 1, 15 - oben, SCHNEE)
 
 
-def zuschauer(bild, f):
-    """Der Zuschauer links im Mantel, Thermoskanne in der linken Hand, Becher in der rechten."""
-    farben = {"m": PUDEL, "h": HAUT, "a": AUGE, "s": SCHAL, "k": MANTEL, "t": KANNE, "b": BECHER}
-    z = [".....", ".mmm.", ".mmm.", ".hha.", ".sss.", ".kkkb", "tkkk.", "tkkk.", ".kkk."]
-    becher = (4, 5)
-    if PROST[0] <= f < PROST[1]:               # hebt den Becher: Prost Neujahr!
-        z[3], z[4], z[5] = ".hhab", ".sssk", "kkkk."
-        becher = (4, 3)
-    elif TEE[0] <= f < TEE[1]:                 # reicht Tee hinüber
-        z[5] = "kkkkk"
-        becher = (5, 5)
-    hops = 1 if LACHT[0] <= f < LACHT[1] and (f // 3) % 2 else 0          # hüpft vor Lachen
-    zeichne(bild, 0, 10 - hops, z, farben)
-    bx, by = becher[0], 2 + becher[1] - hops
-    if becher[0] == 5:
-        bild.setze(bx, by, BECHER)
-    for start in range(-17, 255, 17):          # Dampf aus dem Becher
-        hauch(bild, bx, by - 1, f - start, 1)
-
-
-def huepft(i, f):
-    """Eingewickelt am Ufer hüpft sich die zweite warm (alle 17 Bilder, nicht beim Schlottern)."""
-    return 1 if i == 1 and (f < 28 or f >= ZITTERN_BIS + 5) and f % 17 < 2 else 0
+def wasser(bild, f):
+    bild.rechteck(WASSER, 12, B - WASSER, 1, SPIEGEL)
+    bild.rechteck(WASSER, 13, B - WASSER, 3, TIEF)
+    bild.rechteck(60, 12, 2, 2 if f % 51 < 26 else 1, GLANZ)         # Mondschein, schimmert langsam
 
 
 def bilder():
     liste = []
     for f in range(255):
-        bild = Bild()
-        landschaft(bild)
-        zuschauer(bild, f)
-        stufe = hautstufe(f)
-        for i, p in enumerate(LEUTE):
-            x, zustand = WEGE[i][f]
-            h = HAUT if zustand in ("decke", "steht") else HAUTSTUFEN[stufe]
-            farben = {"m": p["mf"], "w": p["bf"], "h": h, "a": AUGE, "o": MUND, "s": p["bad"],
-                      "d": p["decke"]}
-            stapel = zustand not in ("decke",) and not (zustand == "heim" and f >= ANKUNFT[i] + 2)
-            if stapel:                         # die Decke liegt im Schnee
-                bild.rechteck(p["heim"] + 1, 9, 3, 2, p["decke"])
-            cx = x + 2
-            fuss = fuss_y(cx)
-            if zustand == "decke":
-                zeichne(bild, x, 10 - huepft(i, f), figur(p, f, decke=True), farben)
-            elif zustand == "steht":
-                if f < p["ab"] + 2:            # die Decke rutscht herunter
-                    zeichne(bild, x, 10, figur(p, f), farben)
-                    bild.rechteck(x, 8 + (f - p["ab"]), 5, 2, p["decke"])
-                else:
-                    zeichne(bild, x, 10, figur(p, f, arme="oben" if f >= LOS - 3 else ""), farben)
-            elif zustand == "rein":
-                zeichne(bild, x, fuss, figur(p, f, arme="oben", beine=1 + (f // 2) % 2), farben)
-            elif zustand == "see":
-                if f < JUBEL_BIS:
-                    arme = "oben" if (f // 4) % 2 else ""
-                elif f < SCHREI:
-                    arme = ""
-                else:
-                    arme = ("links", "rechts")[(f // 2 + i) % 2]
-                schreit = f >= SCHREI
-                zeichne(bild, x, fuss, figur(p, f, arme=arme, mund=schreit), farben)
-                bild.setze(x - 1 + 6 * ((f // 4 + i) % 2), UFER_Y, WELLE)
-                if schreit:
-                    hauch(bild, x + 4, fuss - 4, (f + 3 * i) % 9, 1)
-            elif zustand == "raus":
-                zeichne(bild, x, fuss, figur(p, f, arme=("links", "rechts")[(f // 2) % 2],
-                                              beine=1 + (f // 2) % 2, mund=True, links=True), farben)
-            else:                              # wieder daheim: Decke um, schlottern
-                a = f - ANKUNFT[i]
-                if a < 2:
-                    zeichne(bild, x, 10, figur(p, f, links=True), farben)
-                    bild.rechteck(x, 8 - a, 5, 2, p["decke"])
-                else:
-                    wackelt = (f + i) % 2 if f < ZITTERN_BIS else 0
-                    zeichne(bild, x, 10 - huepft(i, f), figur(p, f, decke=True, mund=stufe >= 2), farben,
-                            wackelt)
-                    if f < ZITTERN_BIS and not wackelt:    # Zitterstriche neben der Decke
-                        bild.setze(x, 7, ZITTER)
-                        bild.setze(x + 4, 7, ZITTER)
-                    if stufe >= 1:
-                        hauch(bild, x + 5, 6, (f + 5 * i) % 14, 1)
-        spritzen(bild, f)
+        bild = Bild(NACHTBLAU)
+        hintergrund(bild, f)
+        gischt = []
+        for start, x0 in PLATSCH:                                    # Fontänen hinter den Figuren
+            if 0 <= f - start < 16:
+                fontaene(bild, x0, f - start)
+        for i, (muetze, krempe, bommel, rumpf, hose, _, _) in enumerate(GAESTE):
+            cx, zeilen, spiegeln, stufe, zittert, watet = zustand(i, f)
+            haut = KALT[stufe]
+            arm = dimmen(haut, 0.7)
+            farben = {"w": bommel, "m": muetze, "r": krempe, "h": haut, "e": AUGE, "k": rumpf or haut,
+                      "a": arm, "t": hose, "b": haut}
+            ruck = (f // 2 + i) % 2 if zittert else 0                # Zittern: ein Pixel hin und her
+            y0 = BODEN - 10 + tiefe(cx)
+            bild.figur(cx - 3 + ruck, y0, zeilen, farben, spiegeln)
+            if zittert:                                              # Zitterstriche neben den Schultern
+                k = (f // 2) % 2
+                gischt.append((cx - 4 + ruck, y0 + 4 + k, TROPFEN))
+                gischt.append((cx + 4 + ruck, y0 + 5 - k, TROPFEN))
+            if cx >= WASSER:                                         # Schaum um den Bauch
+                weit = 3 if (watet and f % 2) else 2
+                gischt += [(cx - weit, 12, SCHAUM), (cx + weit, 12, SCHAUM)]
+            if watet:                                                # Gischt vor und hinter dem Watenden
+                r = -1 if spiegeln else 1
+                gischt += [(cx + r * 3, 11 - f % 2, SCHAUM), (cx + r * 4, 10 - (f + 1) % 3, TROPFEN),
+                           (cx - r * 3, 11 - (f + 1) % 2, TROPFEN)]
+        wasser(bild, f)
+        for x, y, farbe in gischt:
+            bild.setze(x, y, farbe)
         liste.append(bild)
     return liste
