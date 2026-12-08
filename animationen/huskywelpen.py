@@ -1,326 +1,244 @@
-"""Huskywelpen: Vor einer verschneiten Holzhütte im hohen Norden liegt eine große Husky-Mutter
-(grau-schwarz, weißes Gesicht und weißer Bauch, helle Augen) ruhig im Schnee. Drei Welpen kuscheln
-schlafend an ihrem Bauch, wachen auf und tollen los: zwei balgen sich und purzeln übereinander,
-der dritte springt kopfüber in den Schneehaufen, bis nur noch die Hinterbeine zappeln, und steigt
-mit Schneehaube auf die Kuppe. Der vorwitzigste schleicht zum buschigen Schwanz der Mutter, packt
-ihn und zieht; sie hebt den Kopf und schaut sich um. Er lässt los, flitzt vorn herum zu ihrer
-Schnauze und springt sie an – sie stupst ihn mit der Nase um, und er kugelt rückwärts in den Schnee
-und strampelt auf dem Rücken. Dann kommen alle drei und kuscheln sich wieder an sie, sie legt den
-Kopf auf die Pfoten. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Huskywelpen: Unter dem Nordlicht sitzt eine große Husky-Mutter im Schnee (dunkle Kappe, graues
+Fell, weiße Maske und Brust, hellblaues Auge) und schaut zwei Welpen zu, die rechts miteinander
+tollen: Sie fordern sich mit tiefer Vorderhand zum Spiel auf, springen sich an, kugeln als
+Knäuel durch den Schnee, einer bleibt strampelnd auf dem Rücken liegen, dann jagen sie hinaus
+und wieder herein. Der dritte Welpe schleicht derweil von links an ihren buschigen Schwanz,
+packt die weiße Spitze und zerrt daran, bis der Schwanz straff gespannt ist und die Mutter sich
+ruckweise umdreht. Beim letzten Ruck rutscht ihm der Schwanz aus dem Maul, er purzelt rückwärts,
+strampelt auf dem Rücken, setzt sich brav hin – und duckt sich schon wieder zum Anschleichen.
+Einer der Tollenden springt zum Schluss an der Schnauze der Mutter hoch. Die Runde geht ohne
+Sprung in sich über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum waagerechte Bänder (Nacht, Dämmerung, Schneefeld – alle
-Spalten gleich), keine Sterne (sie kosteten über 3000 Bytes), die Hütte links angeschnitten, der
-Haufen ein schlichter Block, kein Schneefall; die drei Welpen sind gleich gezeichnet, so kostet
-jeder weitere wenig. Das Fell ist nur Schwarzgrau, Grau und Weiß vor dem gedämpft blaugrauen
-Schnee, die Augen hellblau; das Holz der Hütte ist sehr dunkles Braun (Braun leuchtet auf den LEDs
-orange) und steht vor dem hellen Schnee. Anders als im Hundeschlitten (Gespann im Galopp,
-Landschaft zieht vorbei) liegt hier die Mutter still, und nur die Welpen wuseln um sie herum.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum fast schwarzer Himmel und ein Schneeband in zwei
+Tönen (alle Spalten gleich), das Nordlicht ein Band über die ganze Breite, das nur in der Zeit
+schwingt und aufleuchtet, keine Sterne, kein Schneefall. Die Mutter sitzt aufrecht (elf Pixel
+hoch) vor dem dunklen Himmel, nicht vor hellem Schnee; ihr Rücken ist einfarbig (gleiche Läufe je
+Spalte). Die Welpen sind sechs Pixel hoch und unterscheiden sich im Fellton. Kein Braun (leuchtet
+auf den LEDs orange).
 """
 import math
 
-from basis import B, BRAUN, HELLBRAUN, Bild
+from basis import HELLBLAU, Bild
 
 NAME = "huskywelpen"
 TITEL = "Huskywelpen toben im Schnee"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# ── Farben (deutliche Stufen, große Flächen gedämpft) ──
-HIMMEL = (2, 6, 34)                            # oben Nacht …
-DAEMMER = (8, 24, 74)                          # … zum Horizont heller
-FELD = (78, 92, 148)                           # Schneefeld (große Fläche)
-KANTE = (215, 225, 250)                        # Schnee auf Dach und Haufen
-HAUFEN = (160, 172, 220)
-STAUB = (235, 240, 255)
-DUNKEL = (34, 36, 46)                          # Fell: Schwarzgrau
-GRAU = (105, 108, 122)                         # Fell: Übergang
-FELL_W = (235, 235, 245)                       # Fell: weiß
-AUGE = (110, 215, 255)                         # helle Augen
-NASE = (0, 0, 0)
-FENSTER = (255, 160, 30)
+# ── Farben (deutliche Stufen, große Flächen dunkel oder gedämpft) ──
+NACHT = (0, 0, 20)
+KANTE = (150, 165, 215)                        # Oberkante des Schnees
+SCHNEE = (60, 72, 118)                         # darunter gedämpft
+STAUB = (190, 200, 235)
+WEISS = (235, 240, 255)
+DUNKEL = (74, 80, 110)                         # Kappe und Ohren der Mutter
+FELL = (124, 131, 160)                         # Rücken und Flanke der Mutter
+NASE = (60, 40, 46)
+LICHT = [(0, 36, 26), (0, 80, 48), (0, 150, 72)]            # Nordlicht in drei deutlichen Stufen, grün
+LICHT_T = [(0, 34, 34), (0, 76, 70), (0, 140, 120)]         # … und einmal je Runde türkis
 
+MUTTER = {"D": DUNKEL, "g": FELL, "w": WEISS, "e": HELLBLAU, "n": NASE}
+WELPE_A = {"g": (172, 178, 206), "D": (100, 106, 134), "w": WEISS, "e": HELLBLAU}    # Schwanzzieher, silberhell
+WELPE_B = {"g": (72, 84, 124), "D": (72, 84, 124), "w": WEISS, "e": HELLBLAU}        # dunkel
+WELPE_C = {"g": (134, 141, 172), "D": (84, 90, 118), "w": WEISS, "e": HELLBLAU}    # grau
+KNAEUEL_F = {"b": WELPE_B["g"], "c": WELPE_C["g"], "w": WEISS, "e": HELLBLAU}
 
-FARBEN = {"k": DUNKEL, "g": GRAU, "w": FELL_W, "a": AUGE, "n": NASE, "r": DUNKEL, "t": DUNKEL}
+MX = 21                                        # linke Spalte der Mutter
+BODEN = 13                                     # erste Schneezeile; Figuren stehen auf Zeile 12
 
-# ── Mutter (Blick nach rechts): k Schwarzgrau, g Grau, w Weiß, a Auge, n Nase ──
-MX, MY = 20, 7                                 # linke Spalte und oberste Zeile des Leibs (unten: 12)
-LEIB = ["..kkkkk..........",
-        ".kkkkkkkkkkkkkk..",
-        ".kkkkkkkkkkkkkkkk",
-        "kkggggggggggggggw",
-        "kggggggggggggggww",
-        "wwwwwwwwwwwwwwwww"]
-KOPF = ["..k.....",
-        ".kkkk...",
-        "kkkaww..",
-        "kwwwwwwn",
-        ".wwwww.."]
-KOPF_ZU = KOPF[:2] + ["kkkkww.."] + KOPF[3:]   # Augen zu (schläft, blinzelt)
-BRUST = ["www", "www", "www"]                  # unter dem gehobenen Kopf
-NACKEN = ["kkk", "kkk"]                        # wenn sie sich umschaut
-SCHWANZ = ["..kkkkk", "wwkkkkk"]               # liegt links hinter ihr, weiße Spitze
-SCHWANZ_WEDELT = ["wwkkkk.", "..kkkkk"]
+# ── Mutter (Blick nach rechts), 12 breit: Kopf fünf Zeilen, Rumpf sechs ──
+KOPF = [".....D..D...",
+        ".....DD.DD..",
+        ".....DDDDD..",
+        ".....DDweww.",
+        ".....Dwwwwwn"]
+KOPF_VORN = ["....D...D...",                   # schaut zum Betrachter (beim Umdrehen)
+             "....DD.DD...",
+             "....DDwDD...",
+             "....DeweD...",
+             ".....wnw...."]
+RUMPF = ["....gggww...",                       # einfarbiger Rücken: gleiche Läufe je Spalte (sparsam)
+         "...ggggww...",
+         "..gggggwww..",
+         ".ggggggwww..",
+         ".ggggwwgww..",
+         ".ggwwwwgwww."]
+# Schwanz in Ruhe (7 breit, endet an der Mutter), liegt und wedelt träge mit der Spitze
+SCHWANZ_LIEGT = [".......", ".ggggg.", "wwggggg"]
+SCHWANZ_WEDEL = ["w......", "wggggg.", "..ggggg"]
+SCHWANZ_HOCH = [["wg.....", ".gg....", "..gg...", "...ggg.", ".....gg"],        # peitscht nach dem Loslassen
+                [".......", "w......", "wggg...", "..gggg.", "....ggg"]]
 
-# ── Welpen (Blick nach rechts), 8 breit: k Kopf, r Rücken, t Rute ──
-W_STEHT = ["....k.k.",
-           "tt..kkk.",
-           ".rrrrkaw",
-           ".wwwwwwn",
-           ".w.w.w.."]
-W_LAEUFT = ["....k.k.",
-            "tt..kkk.",
-            ".rrrrkaw",
-            ".wwwwwwn",
-            "w..ww..w"]
-W_SCHNEE = ["....w.w.",                # mit Schneehaube aus dem Haufen
-            "tt..www.",
-            ".rrrrkaw",
-            ".wwwwwwn",
-            ".w.w.w.."]
-W_SPRUNG = ["....k.k.",
-            ".t..kkk.",
-            "trrrrkaw",
-            "wwwwwwwn"]
-W_BUCKEL = ["t.......",                # Spielaufforderung: vorn tief, hinten hoch
-            "rr......",
-            "rrrr.k.k",
-            "wwwwrkkk",
-            "w..wwkaw"]
-W_RUECKEN = [".w.w.w..",               # auf dem Rücken, Beine in der Luft
-             ".wwwwwwn",
-             ".rrrrkaw",
-             "tt..kkk."]
-W_RUECKEN2 = ["w.w.w...",
-              ".wwwwwwn",
-              ".rrrrkaw",
-              "tt..kkk."]
-W_SCHLAEFT = ["...k.k",
-              ".rrrkk",
-              "wrrrwn"]
-W_OHR = ["...k..",                     # im Schlaf zuckt ein Ohr
-         ".rrrkk",
-         "wrrrwn"]
-STECKT = [["t..", "w.w", "rrr"], [".t.", ".ww", "rrr"], ["..t", "ww.", "rrr"]]   # kopfüber im Haufen
-
-SCHLAF_X = {"A": 21, "B": 28, "C": 35}         # Kuschelplätze vor dem Bauch der Mutter
-STEH_Y, SCHLAF_Y, RUECKEN_Y = 11, 13, 12       # oberste Zeile; unten jeweils Zeile 15
-HUEGEL_Y = 5                                   # C steht oben auf dem Haufen
-
-# ── Ablauf (Bildnummern) ──
-WACH = {"C": 30, "B": 32, "A": 44}             # stehen auf
-HEBT, DREHT, ZURUECK, STUPST, GESTUPST, LEGT = 104, 114, 132, 158, 162, 222
-ZIEHT, LAESST = 90, 128                        # A hält den Schwanz
-KUSCHELN = {"B": 198, "C": 206, "A": 214}      # legen sich wieder hin
+# ── Welpen (Blick nach rechts), 8 breit ──
+STEH = [[".....D.D", "w....ggg", "g....wew", ".ggggwww", ".ggggw..", ".w...w.."],
+        [".....D.D", ".....ggg", "wg...wew", ".ggggwww", ".ggggw..", ".w...w.."]]
+LAUF = [[".....D.D", ".....ggg", "wg...wew", "..gggwww", ".ggggw..", "w.....w."],
+        [".....D.D", "w....ggg", ".g...wew", ".ggggwww", ".ggggw..", "..w.w..."]]
+SITZ = [[".....D.D", ".....ggg", ".....wew", "...ggwww", "..gggww.", "wggggww."],
+        [".....D.D", ".....ggg", ".....wew", "...ggwww", "w.gggww.", ".ggggww."]]
+BOGEN = [["w.......", "gg......", ".gg..D.D", ".ggg.ggg", ".wgggwew", ".w..wwww"],  # Spielaufforderung
+         [".w......", ".g......", ".gg..D.D", ".ggg.ggg", ".wgggwew", ".w..wwww"]]
+SCHLEICH = [[".....D.D", "wg...ggg", "..gggwew", ".w..wwww"],
+            [".....D.D", "wg...ggg", "..gggwew", "..w.wwww"]]
+ZIEH = [".....D.D", ".....ggg", "....gwew", "..gggwww", "ggggww..", "ww...w.."]      # stemmt sich zurück
+RUECKEN = [["..w..w..", "..w..w..", ".wwwwwgg", "wgggggew", ".ggggggw"],     # Bauch oben, Beine strampeln
+           [".w..w...", "..w..w..", ".wwwwwgg", "wgggggew", ".ggggggw"]]
+KUGEL = [".gggg.", "gggwwD", "ggwweg", "ggwwwg", "ggggwg", ".gggg."]                # purzelt
+KNAEUEL = ["..bbb.w", ".bbbwc.", "bbewwcc", "bbwwccc", "bwwwecc", ".bwccc.", "w.ccc.."]   # Pfoten ragen heraus
 
 
-def gleiten(f, f0, f1, a, b):
-    """Wert zwischen a (bei f0) und b (bei f1), davor und danach fest."""
-    t = min(1.0, max(0.0, (f - f0) / (f1 - f0)))
-    return a + (b - a) * t
+def drehen(zeilen, n):
+    """Dreht ein Sprite n Vierteldrehungen im Uhrzeigersinn."""
+    for _ in range(n % 4):
+        zeilen = ["".join(zeilen[len(zeilen) - 1 - r][c] for r in range(len(zeilen)))
+                  for c in range(len(zeilen[0]))]
+    return zeilen
 
 
-def bogen(f, f0, f1, hoehe):
-    """Sprunghöhe: 0 am Anfang und Ende, hoehe in der Mitte."""
-    t = min(1.0, max(0.0, (f - f0) / (f1 - f0)))
-    return round(hoehe * math.sin(math.pi * t))
+def setzen(bild, x, zeilen, farben, links=False, hoch=0):
+    """Sprite mit der Unterkante auf den Schnee stellen (hoch = Pixel über dem Boden)."""
+    bild.figur(x, BODEN - len(zeilen) - hoch, zeilen, farben, spiegeln=links)
 
 
-def hintergrund(bild, f):
-    bild.rechteck(0, 3, B, 3, DAEMMER)
-    bild.rechteck(0, 6, B, 10, FELD)
-    # Hütte (links angeschnitten): Schneedach, Wände aus Balken, Fenster mit warmem Licht
-    for y, x1 in ((1, 5), (2, 8), (3, 9)):
-        bild.rechteck(0, y, x1 + 1, 1, KANTE)
-    bild.rechteck(0, 4, 10, 1, HAUFEN)
-    for y in range(5, 10):
-        bild.rechteck(0, y, 9, 1, BRAUN if y % 2 else HELLBRAUN)
-    bild.rechteck(3, 6, 2, 2, FENSTER)
-    # Schneehaufen rechts
-    bild.rechteck(58, 10, 6, 1, KANTE)
-    bild.rechteck(56, 11, 8, 5, HAUFEN)
+def staub(bild, x, f, anzahl=2):
+    for k in range(anzahl):
+        bild.setze(x + 2 * k, BODEN - 1 - (f + k) % 2, STAUB)
 
 
-def a_x(f):
-    """Wo Welpe A beim Ziehen steht (linke Spalte); er stemmt sich ruckweise nach hinten."""
-    return 5 - ((f - ZIEHT) // 3) % 2 - (1 if f - ZIEHT > 16 else 0)
+def welpe_a(t):
+    """Schwanzzieher links: (Zeilen, x, hoch) – schleicht, packt, zerrt, purzelt, sitzt, duckt sich."""
+    if t < 30:                                                       # anschleichen
+        return SCHLEICH[(t // 4) % 2], t * 6 // 30, 0
+    if t < 38:                                                       # Hinterteil wackelt vor dem Sprung
+        return SCHLEICH[(t // 2) % 2], 6, 0
+    if t < 42:                                                       # Satz auf die Schwanzspitze
+        return LAUF[0], 6 + (t - 38) // 2, (2, 2, 1, 0)[t - 38]
+    if t < 98:                                                       # zerren: zurückstemmen, nachfassen
+        stark = (t - 42) % 12 < 7
+        return (ZIEH if stark else STEH[0]), (5 if stark else 6), 0
+    if t < 104:                                                      # der große Ruck
+        return ZIEH, 5 - (t - 98) // 2, 0
+    if t < 116:                                                      # Schwanz rutscht weg: rückwärts purzeln
+        k = t - 104
+        return drehen(KUGEL, -(k // 3)), 3 - k // 4, (2, 3, 3, 2, 2, 1, 0, 1, 1, 0, 0, 0)[k]
+    if t < 150:                                                      # strampelt auf dem Rücken
+        return RUECKEN[(t // 4) % 2], 0, 0
+    if t < 236:                                                      # sitzt brav, Schwanz wedelt
+        return SITZ[(t // 6) % 2 if t > 170 else 0], 0, 0
+    return SCHLEICH[(t // 3) % 2 if t < 252 else 0], 0, 0            # duckt sich wieder
 
 
-def mutter(bild, f):
-    """Leib (atmet), Vorderpfoten, Schwanz und Kopf je nach Ablauf."""
-    leib = LEIB if (f % 51) < 26 else ["." * 17] + LEIB[1:]
-    bild.figur(MX, MY, leib, FARBEN)
-    bild.rechteck(MX + 15, 12, 7, 1, FELL_W)
-    # Schwanz: A zieht ihn lang bis zu seinem Maul, sonst liegt er; ab und zu wedelt er
-    if ZIEHT <= f < LAESST:
-        x0 = a_x(f) + 8
-        for x in range(x0, MX):
-            t = (x - x0) / (MX - 1 - x0)
-            y = round(12.6 - 1.6 * t)
-            farbe = FELL_W if x < x0 + 2 else (GRAU if x < x0 + 4 else DUNKEL)
-            bild.setze(x, y, farbe)
-            bild.setze(x, y + 1, farbe if x < x0 + 4 else GRAU)
+def rompers(t):
+    """Die zwei Tollenden rechts: Liste (Zeilen, x, hoch, links, Farben) und Knäuel-x oder None."""
+    b = c = None
+    knaeuel = None
+    wedel = (t // 3) % 2
+    if t < 14:                                                       # B fordert auf
+        b, c = (BOGEN[wedel], 37, 0, False), (STEH[wedel], 54, 0, True)
+    elif t < 28:                                                     # C antwortet
+        b, c = (STEH[wedel], 37, 0, False), (BOGEN[wedel], 54, 0, True)
+    elif t < 40:                                                     # beide springen sich an
+        a = (t - 28) / 12
+        hoch = round(3 * math.sin(math.pi * a))
+        b, c = (LAUF[0], 37 + round(6 * a), hoch, False), (LAUF[0], 54 - round(6 * a), hoch, True)
+    elif t < 76:                                                     # Knäuel rollt hin und her
+        a = (t - 40) / 18
+        knaeuel = 46 + round(8 * (a if a < 1 else 2 - a))
+    elif t < 110:                                                    # C strampelt, B steht darüber
+        b = (BOGEN[wedel] if 90 <= t < 104 else STEH[wedel], 40, 0, False)
+        c = (RUECKEN[(t // 4) % 2], 50, 0, False)
     else:
-        wedelt = LAESST <= f < LAESST + 8 and f % 4 < 2 or (f % 85) in range(60, 64)
-        bild.figur(MX - 7, 11, SCHWANZ_WEDELT if wedelt else SCHWANZ, FARBEN)
-    # Kopf
-    if f < HEBT or f >= LEGT + 6:                                    # liegt auf den Pfoten
-        schlaeft = f < WACH["C"] - 4 or f >= LEGT + 14
-        bild.figur(MX + 14, MY + 1, KOPF_ZU if schlaeft or f % 51 == 20 else KOPF, FARBEN)
-    elif DREHT <= f < ZURUECK:                                       # schaut sich nach A um
-        bild.figur(MX + 14, MY + 1, NACKEN, FARBEN)
-        bild.figur(MX + 8, MY - 2, KOPF, FARBEN, spiegeln=True)
-    elif STUPST <= f < GESTUPST:                                     # stupst: Schnauze vor und hinunter
-        bild.figur(MX + 14, MY + 3, BRUST[:2], FARBEN)
-        bild.figur(MX + 15, MY, KOPF, FARBEN)
-    elif LEGT <= f < LEGT + 6 or HEBT <= f < HEBT + 3:              # senkt oder hebt den Kopf
-        bild.figur(MX + 14, MY + 3, BRUST[:2], FARBEN)
-        bild.figur(MX + 14, MY, KOPF, FARBEN)
-    else:                                                            # Kopf gehoben
-        bild.figur(MX + 14, MY + 2, BRUST, FARBEN)
-        bild.figur(MX + 14, MY - 2, KOPF_ZU if f % 51 == 40 else KOPF, FARBEN)
+        if t < 118:                                                  # C rappelt sich auf, B wartet
+            b = (STEH[wedel], 40, 0, False)
+        elif t < 142:                                                # B jagt hinterher, hinaus
+            b = (LAUF[wedel], 40 + round((t - 118) * 26 / 24), wedel, False)
+        elif 160 <= t < 186:                                         # B kommt zurück, zur Mutter
+            b = (LAUF[wedel], 64 - round((t - 160) * 30 / 26), wedel, True)
+        elif 186 <= t < 228:                                         # springt an ihrer Schnauze hoch
+            hoch = (0, 0, 1, 2, 3, 3, 2, 1, 0, 0, 0, 0)[(t - 186) % 12] if t >= 190 else 0
+            b = (STEH[wedel] if hoch == 0 else LAUF[1], 34, hoch, True)
+        elif 228 <= t < 240:                                         # dreht um, zurück auf den Platz
+            b = (LAUF[wedel], 34 + (t - 228) // 4, wedel, False)
+        elif t >= 240:
+            b = (STEH[wedel], 37, 0, False)
+        if t < 116:
+            c = (STEH[0], 50, (0, 1, 2, 2, 1, 0)[t - 110], False)
+        elif t < 136:                                                # C flieht nach rechts hinaus
+            c = (LAUF[wedel], 50 + round((t - 116) * 16 / 20), wedel, False)
+        elif 170 <= t < 182:                                         # kommt zurück
+            c = (LAUF[wedel], 64 - round((t - 170) * 10 / 12), wedel, True)
+        elif 182 <= t < 240:                                         # sitzt und wedelt
+            c = (SITZ[(t // 5) % 2], 54, 0, True)
+        elif t >= 240:
+            c = (STEH[wedel], 54, 0, True)
+    return b, c, knaeuel
 
 
-def staub(bild, f, cx, cy, n=3):
-    """Ein paar Schneekrümel, die um (cx, cy) stieben."""
-    for k in range(n):
-        dx = (k * 5 + f * (k + 1)) % 7 - 3
-        dy = -((f + k * 3) % 4)
-        bild.setze(cx + dx, cy + dy, STAUB)
-
-
-def lauf(f):
-    return W_STEHT if (f // 2) % 2 else W_LAEUFT
-
-
-def heimweg(f, x0, x1, f0, f1):
-    """Trabt von x0 nach x1 zurück zum Kuschelplatz."""
-    return [(lauf(f), gleiten(f, f0, f1, x0, x1), STEH_Y, x1 < x0)]
-
-
-def welpe(bild, f, name):
-    """Zeichnet einen Welpen je nach Ablauf."""
-    farben = FARBEN
-    sx = SCHLAF_X[name]
-    wach, kuschelt = WACH[name], KUSCHELN[name]
-    if f < wach or f >= kuschelt + 6:                                # schläft angekuschelt
-        ohr = name == "B" and (f % 85) in range(40, 44)
-        figuren = [(W_OHR if ohr else W_SCHLAEFT, sx, SCHLAF_Y, False)]
-    elif f < wach + 4:                                               # steht auf
-        figuren = [(W_STEHT, sx, STEH_Y, False)]
-    elif f >= kuschelt:                                              # dreht sich ein und legt sich
-        figuren = [(W_BUCKEL, sx, STEH_Y, False)]
-    elif name == "A":
-        figuren = welpe_a(f)
-    elif name == "B":
-        figuren = welpe_b(f)
-    else:
-        figuren = welpe_c(f, bild)
-    for zeilen, x, y, spiegeln in figuren:
-        bild.figur(round(x), round(y), zeilen, farben, spiegeln)
-
-
-def welpe_a(f):
-    """A schnüffelt zur Hütte, lauert vor dem Schwanz, packt und zieht, flitzt vorn herum zur
-    Schnauze der Mutter, springt sie an, wird umgestupst und kugelt rückwärts, strampelt, trabt heim."""
-    if f < 66:                                                       # trottet nach links
-        return [(lauf(f) if f % 12 < 8 else W_STEHT, gleiten(f, 48, 64, 21, 3), STEH_Y, True)]
-    if f < 76:                                                       # dreht um, schnüffelt
-        return [(W_BUCKEL if f % 8 < 3 else W_STEHT, 3, STEH_Y, False)]
-    if f < 84:                                                       # lauert, das Hinterteil wackelt
-        return [(W_BUCKEL, 3 + (f % 4 < 2), STEH_Y, False)]
-    if f < ZIEHT:                                                    # springt drauf
-        return [(W_SPRUNG, gleiten(f, 84, ZIEHT, 3, 5), STEH_Y - bogen(f, 84, ZIEHT, 2), False)]
-    if f < LAESST:                                                   # zieht und stemmt sich
-        return [(W_STEHT, a_x(f), STEH_Y, False)]
-    if f < LAESST + 6:                                               # plumpst auf den Rücken
-        return [(W_RUECKEN, 2, RUECKEN_Y, False)]
-    if f < 152:                                                      # flitzt vorn herum zur Schnauze
-        return [(lauf(f), gleiten(f, LAESST + 6, 151, 2, 43), STEH_Y, False)]
-    if f < STUPST:                                                   # springt sie an, kläfft
-        return [(W_SPRUNG, 43, STEH_Y - bogen(f, 152, STUPST, 3), True)]
-    if f < GESTUPST + 18:                                            # kugelt rückwärts davon
-        t = f - STUPST
-        zeilen = (W_STEHT, W_SPRUNG, W_RUECKEN, W_RUECKEN2)[(t // 3) % 4]
-        y = STEH_Y if zeilen in (W_STEHT, W_SPRUNG) else RUECKEN_Y
-        return [(zeilen, 43 + t * 0.15, y, zeilen in (W_STEHT, W_SPRUNG))]
-    if f < 188:                                                      # liegt auf dem Rücken, strampelt
-        return [(W_RUECKEN if (f // 3) % 2 else W_RUECKEN2, 46, RUECKEN_Y, False)]
-    if f < 192:
-        return [(W_STEHT, 46, STEH_Y, True)]
-    return heimweg(f, 46, SCHLAF_X["A"], 192, KUSCHELN["A"])
-
-
-def balgen(f, f0, xb, xc):
-    """B und C balgen: fordern sich auf, purzeln übereinander, springen auseinander (24 Bilder).
-    Liefert die Figuren von B und von C."""
-    t = (f - f0) % 24
-    mitte = (xb + xc) // 2
-    if t < 8:                                                        # Spielaufforderung, abwechselnd
-        return [(W_BUCKEL if t < 4 else W_STEHT, xb, STEH_Y, False)], \
-               [(W_STEHT if t < 4 else W_BUCKEL, xc, STEH_Y, True)]
-    if t < 18:                                                       # Knäuel: einer oben, einer unten
-        oben = (t // 3) % 2
-        unten_fig = (W_RUECKEN if t % 2 else W_RUECKEN2, mitte - 4, RUECKEN_Y, oben == 1)
-        oben_fig = (W_SPRUNG, mitte - 3 + oben * 2, STEH_Y - 3, oben == 0)
-        return ([unten_fig] if oben else [oben_fig]), ([oben_fig] if oben else [unten_fig])
-    h = bogen(t, 17, 24, 2)
-    return [(W_SPRUNG, gleiten(t, 17, 23, mitte - 4, xb), STEH_Y - h, False)], \
-           [(W_SPRUNG, gleiten(t, 17, 23, mitte - 4, xc), STEH_Y - h, True)]
-
-
-def welpe_b(f):
-    """B: balgt mit C, wälzt sich im Schnee, schaut A zu, trabt heim."""
-    if f < 46:                                                       # läuft zum Spielplatz
-        return [(lauf(f), gleiten(f, 36, 46, 28, 42), STEH_Y, False)]
-    if f < 94:
-        return balgen(f, 46, 42, 51)[0]
-    if f < 124:                                                      # wälzt sich auf dem Rücken
-        return [(W_RUECKEN if (f // 4) % 2 else W_RUECKEN2, 43, RUECKEN_Y, (f // 8) % 2 == 0)]
-    if f < 128:
-        return [(W_STEHT, 43, STEH_Y, False)]
-    if f < 140:                                                      # hüpft zur Seite
-        return [(W_SPRUNG, gleiten(f, 128, 140, 43, 53), STEH_Y - bogen(f, 128, 140, 2), False)]
-    if f < 178:                                                      # schaut zu A, wedelt
-        return [(W_STEHT if f % 6 < 3 else ["t...k.k."] + W_STEHT[1:], 53, STEH_Y, True)]
-    return heimweg(f, 53, SCHLAF_X["B"], 178, KUSCHELN["B"])
-
-
-def welpe_c(f, bild):
-    """C: balgt mit B, springt kopfüber in den Schneehaufen, zappelt, steigt mit Schneehaube auf
-    die Kuppe, schüttelt sich, schaut zu, springt hinunter und trabt heim."""
-    if f < 46:                                                       # läuft zum Spielplatz
-        return [(lauf(f), gleiten(f, 34, 46, 35, 51), STEH_Y, False)]
-    if f < 94:
-        return balgen(f, 46, 42, 51)[1]
-    if f < 98:                                                       # dreht sich zum Haufen
-        return [(W_BUCKEL, 50, STEH_Y, False)]
-    if f < 106:                                                      # Sprung kopfüber hinein
-        t = (f - 98) / 8
-        return [(W_SPRUNG, 50 + 7 * t, STEH_Y - round(5 * math.sin(math.pi * t * 0.8)), False)]
-    if f < 126:                                                      # steckt fest, zappelt
-        if f < 110 or f % 6 < 2:
-            staub(bild, f, 60, 9, 4 if f < 110 else 2)
-        return [(STECKT[(f // 2) % 3], 59, 7, False)]
-    if f < 132:                                                      # kommt heraus und steigt auf die Kuppe
-        return [(W_SCHNEE, 56, HUEGEL_Y - bogen(f, 126, 132, 2), False)]
-    if f < 144:                                                      # Schneehaube, dann schüttelt er sich
-        if f >= 138:
-            staub(bild, f, 60, 5, 3)
-        return [(W_SCHNEE if f < 138 else W_STEHT, 56 + (f >= 138 and f % 2), HUEGEL_Y, False)]
-    if f < 184:                                                      # schaut von oben zu
-        return [(W_STEHT, 56, HUEGEL_Y - (1 if 166 <= f < 170 else 0), True)]
-    if f < 190:                                                      # springt hinunter
-        return [(W_SPRUNG, gleiten(f, 184, 190, 56, 50), gleiten(f, 184, 190, HUEGEL_Y, STEH_Y) - bogen(f, 184, 190, 2), True)]
-    return heimweg(f, 50, SCHLAF_X["C"], 190, KUSCHELN["C"])
+def nordlicht(bild, f):
+    """Nordlicht als Band am oberen Rand, über die ganze Breite gleich: So kostet es fast nichts
+    (jede Kante im Himmel kostete rund 4000 Bytes). Es lebt in der Zeit – das Band (heller Kern,
+    dunklere Ränder) schwingt einmal je Runde um eine Zeile auf und ab und leuchtet dreimal auf,
+    im mittleren Drittel türkis statt grün."""
+    mitte = 1 + round(math.sin(2 * math.pi * f / 255))               # Zeile des Kerns: 0, 1 oder 2
+    hell = 2 if math.cos(2 * math.pi * f / 85) < 0.2 else 1
+    farben = LICHT_T if 85 <= f < 170 else LICHT
+    for y, stufe in ((mitte - 1, hell - 1), (mitte, hell), (mitte + 1, hell - 1)):
+        if y >= 0:
+            bild.rechteck(0, y, 64, 1, farben[stufe])
 
 
 def bilder():
     liste = []
     for f in range(255):
-        bild = Bild(HIMMEL)
-        hintergrund(bild, f)
-        mutter(bild, f)
-        for name in "CBA":
-            welpe(bild, f, name)
+        bild = Bild(NACHT)
+        nordlicht(bild, f)
+        bild.rechteck(0, BODEN, 64, 1, KANTE)
+        bild.rechteck(0, BODEN + 1, 64, 2, SCHNEE)
+
+        zeilen_a, xa, hoch_a = welpe_a(f)
+        zerrt = 42 <= f < 104
+        ruck = -1 if zerrt and ((f - 42) % 12 < 3 or f >= 98) else 0   # die Mutter wird mitgezogen
+        mx = MX + ruck
+
+        # Schwanz der Mutter
+        if zerrt:                                                    # straff bis ins Maul des Welpen
+            x0 = xa + 8                                              # die Spitze steckt im Maul
+            for x in range(x0, mx + 2):                              # waagerecht über dem Schnee, zur Mutter hin dicker
+                bild.setze(x, 10, FELL)
+                if x >= mx - 3:
+                    bild.setze(x, 11, FELL)
+        elif f < 42 or f >= 200:
+            setzen(bild, MX - 6, SCHWANZ_WEDEL if (f // 8) % 2 else SCHWANZ_LIEGT, MUTTER)
+        elif f < 150:
+            setzen(bild, MX - 6, SCHWANZ_HOCH[(f // 4) % 2], MUTTER)
+        else:
+            setzen(bild, MX - 6, SCHWANZ_WEDEL if f < 170 else SCHWANZ_LIEGT, MUTTER)
+
+        # Mutter: Rumpf, dann der Kopf (rechts, vorn oder zurück zum Schwanzzieher)
+        setzen(bild, mx, RUMPF, MUTTER)
+        if 55 <= f < 158:
+            bild.figur(mx + 2, 2, KOPF, MUTTER, spiegeln=True)
+        elif 52 <= f < 161:
+            bild.figur(mx, 2, KOPF_VORN, MUTTER)
+        else:
+            stups = 1 if 190 <= f < 228 and (f - 186) % 12 in (4, 5, 6) else 0
+            bild.figur(mx + stups, 2 + stups, KOPF, MUTTER)
+
+        # die Tollenden
+        b, c, knaeuel = rompers(f)
+        if knaeuel is not None:
+            schritt = (f - 40) // 3
+            rechts = f < 58
+            setzen(bild, knaeuel, drehen(KNAEUEL, schritt if rechts else -schritt), KNAEUEL_F,
+                   hoch=1 if schritt % 2 else 0)
+            staub(bild, knaeuel - 3 if rechts else knaeuel + 8, f)
+        for welpe, farben in ((c, WELPE_C), (b, WELPE_B)):
+            if welpe:
+                setzen(bild, welpe[1], welpe[0], farben, links=welpe[3], hoch=welpe[2])
+
+        # der Schwanzzieher
+        setzen(bild, xa, zeilen_a, WELPE_A, hoch=hoch_a)
+        if 108 <= f < 120:
+            staub(bild, 7, f)
         liste.append(bild)
     return liste

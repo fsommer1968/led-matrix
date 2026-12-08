@@ -402,7 +402,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | icebreaker | 75.4 |
 | [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | arctic fox in a snowstorm | 56.7 |
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | walrus slides off the floe | 74.5 |
-| [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd on the tundra | 71.7 |
+| [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd on the tundra | 75.7 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | New Year's Eve | carol singers going door to door | 73.8 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | New Year's Eve | three kings follow the star | 74.8 |
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | New Year's Eve | dog hides from the fireworks | 73.7 |
@@ -427,7 +427,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | elk in deep snow | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 59.5 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 75.4 |
-| [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 75.3 |
+| [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 71.4 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 75.2 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | sausage stall and a waiting dog | 75.9 |

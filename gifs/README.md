@@ -484,9 +484,9 @@ Vier Männer mit verschiedenfarbigen Bommelmützen sitzen hintereinander auf ein
 Vier Huskys ziehen im Galopp den Schlitten durch die verschneite Nacht, hinten steht der Musher auf den Kufen. Tannen ziehen schnell vorbei, ferne Berge und der Mond langsam.  
 *Four huskies pull the sled at a gallop through the snowy night, the musher standing on the runners. Nearby firs rush past while distant mountains and the moon drift slowly.*
 
-**[`huskywelpen`](huskywelpen_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/huskywelpen_64x16_vorschau.gif)  
-Vor einer Hütte schlafen drei Huskywelpen am Bauch ihrer Mutter. Sie wachen auf, balgen sich im Schnee, und einer zieht die Mutter am Schwanz.  
-*In front of a hut three husky puppies sleep against their mother's belly. They wake up, romp in the snow and one tugs its mother's tail.*
+**[`huskywelpen`](huskywelpen_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/huskywelpen_64x16_vorschau.gif)  
+Unter einem grünen Nordlichtband sitzt eine große Husky-Mutter im Schnee; ein heller Welpe schleicht sich von links an, packt ihren Schwanz und zerrt daran, bis sie sich umdreht und er rückwärts in den Schnee purzelt. Rechts fordern sich zwei weitere Welpen zum Spiel auf, springen sich an, kugeln als Knäuel durch den Schnee und jagen einander, einer hüpft zum Schluss an der Schnauze der Mutter hoch.  
+*Beneath a green band of northern lights a big husky mother sits in the snow; a pale puppy sneaks up from the left, grabs her tail and tugs until she turns around and he tumbles backwards into the snow. On the right two more puppies invite each other to play, pounce, roll through the snow as one ball of fur and chase each other, and at the end one of them hops up at the mother's muzzle.*
 
 **[`igel`](igel_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/igel_64x16_vorschau.gif)  
 Unter einem bunten Laubhaufen schläft ein Igel, der Haufen hebt und senkt sich im Atemtakt. Es beginnt zu schneien, der Igel schaut einmal kurz heraus, gähnt und schläft weiter.  
@@ -612,9 +612,9 @@ Drei Rentiere mit Schals turnen im Takt der Trillerpfeife eines Wichtels: Hampel
 Im Stall beim Weihnachtsmann füttern zwei Wichtel die Rentiere mit Möhren und Heu. Das Heu kitzelt ein Rentier in der Nase, bis es kräftig niest.  
 *In Santa's stable two elves feed the reindeer carrots and hay. The hay tickles one reindeer's nose until it sneezes loudly.*
 
-**[`rentierherde`](rentierherde_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/rentierherde_64x16_vorschau.gif)  
-Unter dem Nordlicht zieht eine Rentierherde im Gänsemarsch über die verschneite Tundra. Hinterher gleitet der Hirte auf Skiern, sein Hund läuft nebenher.  
-*Under the northern lights a herd of reindeer walks in single file across the snowy tundra. The herder follows on skis with his dog running alongside.*
+**[`rentierherde`](rentierherde_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/rentierherde_64x16_vorschau.gif)  
+Polarnacht über der Tundra: Vier Rentiere mit hellem Geweih und weißer Halsmähne und ein kleines Kalb ziehen im Schritt nach rechts über den Schnee, mitten unter ihnen gleitet der Hirte in blauem Kittel und roter Mütze auf langen Skiern und stößt sich mit dem Stock ab. Am oberen Rand glimmt ein grün-violettes Nordlichtband; einmal je Runde hellt es auf, und eine leuchtende Falte des Vorhangs wandert von rechts nach links der Herde entgegen, danach fällt eine kurze Sternschnuppe.  
+*Polar night over the tundra: four reindeer with pale antlers and white neck manes and a small calf walk to the right across the snow, and in their midst the herder in a blue tunic and red cap glides along on long skis, pushing off with his pole. A green and violet aurora band glows along the top edge; once per loop it brightens and a luminous fold of the curtain travels from right to left towards the herd, followed by a brief shooting star.*
 
 **[`robbe`](robbe_64x16.gif)** · 61.1 KB · [Vorschau / preview](../vorschau/robbe_64x16_vorschau.gif)  
 Ein Robbenbaby und seine Mutter schlafen auf dem Packeis, die Mutter geht fischen. Das Kleine rollt sich, taucht ins Eisloch und jagt einen Fisch, dann kommt die Mutter zurück und beide legen sich wieder schlafen.  

@@ -1,137 +1,177 @@
-"""Rentierherde: Unter einem ruhigen Nordlicht zieht eine Herde von sechs Rentieren im Gänsemarsch
-von links nach rechts über die weite, verschneite Tundra, ein Kalb ohne Geweih mitten darin.
-Hinterher gleitet der Hirte in blau-roter Tracht auf Skiern und stößt sich mit dem Stock ab,
-sein Hund läuft nebenher, mal vor, mal zurück – 255 Bilder, die Runde schließt ohne Sprung
-(der Zug läuft auf einer Bahn von BAHN Spalten genau einmal herum).
+"""Rentierherde: Polarnacht über der Tundra. Unter dem Nordlicht zieht die Herde ohne Ende nach
+rechts über den Schnee: vier Rentiere mit hellem Geweih, weißer Halsmähne und weißem Spiegel,
+zwischen ihnen ein Kalb mit zwei kleinen Geweihspitzen, das doppelt so viele Schritte macht.
+Mitten in der Herde gleitet der Hirte auf langen Skiern mit: blauer Kittel mit gelber Borte,
+rote Mütze; er setzt den Stock vorn ein, zieht sich vorbei und stößt sich nach hinten ab.
 
+Das Nordlicht ist ein Vorhang am oberen Rand (violett, grün, heller Saum). Meist glimmt er
+ruhig; einmal je Runde hellt er auf und eine Woge läuft von rechts nach links der Herde
+entgegen: Dort hängt der Vorhang tief herab und seine Falten wandern. Danach wird es wieder
+still, und einmal fällt eine Sternschnuppe.
+
+Die Runde schließt ohne Sprung: Der Zug läuft auf einer Rundbahn von BAHN Spalten (alle drei
+Bilder ein Schritt, 255 Bilder = 85 Spalten); wer rechts hinaus ist, kommt links wieder herein,
+gewechselt wird außerhalb des Bildes. Schritt und Stockschub dauern 17 Bilder (15-mal je Runde).
+
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum sind Himmel und Schnee waagerechte Streifen, und
+alle großen Rentiere sind dieselbe Zeichnung im selben Schritt: Unter gleichem Himmel kostet
+das zweite bis vierte fast nichts. Eine Welle über die ganze Breite wäre zu teuer (jede Spalte
+eines Rentiers unter anderem Himmel zählt neu), deshalb die schmale, wandernde Woge; Sterne
+gingen zwischen den hellen Geweihspitzen unter und fehlen.
 Das Fell ist sehr dunkel (Braun leuchtet auf den LEDs orange) und steht vor dem hellen Schnee,
-nur Hals und Schwanz sind hell; das Geweih ragt in den Nachthimmel.
-
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ist das Nordlicht nur Hintergrund: zwei breite
-Bänder aus Blöcken von RASTER gleichen Spalten in wenigen klaren Farben, die sich langsam
-heben und senken (eine Welle je Runde); Schnee und Horizont sind waagerechte Streifen, drei Sterne.
+nur das Geweih ragt in den dunklen Himmel.
 """
 import math
 
-from basis import B, HAUT, NACHTBLAU, Bild, dimmen
+from basis import B, H, HAUT, NACHTBLAU, Bild, dimmen
 
 NAME = "rentierherde"
 TITEL = "Rentierherde im hohen Norden"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 RUNDE = 255
-BAHN = 144                                     # Länge der Bahn: in einer Runde genau einmal herum
-VERSATZ = 40                                   # Bahnstelle 0 liegt 40 Spalten links vom Bild
-RASTER = 8                                     # Breite eines Nordlicht-Blocks in Spalten
+BAHN = 85                                      # Rundbahn in Spalten: alle drei Bilder ein Schritt
+HORIZONT = 7                                   # erste Schneezeile
+BODEN = 14                                     # Zeile der Hufe und der Skier
 
+# Nordlicht: ein Vorhang am oberen Rand – oben violett, darunter grün, unten ein heller Saum
+VIOLETT = (80, 0, 120)
+GRUEN = (0, 110, 60)
+BANDSAUM = (0, 170, 75)                        # Saum des ruhigen Bands
+LICHTSAUM = (70, 255, 90)                      # Saum in der Woge
+BAND = 2                                       # Zeile des Saums in Ruhe
+WOGE_DAUER = 180                               # so viele Bilder läuft die Woge von rechts nach links durch
+WOGE_BREIT = 30
+WOGE_TIEF = 3.5
+RUHE_HELL = 0.6                                # in der Ruhe glimmt das Band nur
+SCHNUPPE = 214                                 # Bild, in dem die Sternschnuppe beginnt
 STERN = (255, 240, 200)
-STERNE = [(3, 1, 0, 51), (30, 0, 20, 85), (57, 2, 40, 51)]          # x, y, Phase, Periode (teilt 255)
-GRUENLICHT = (20, 150, 70)                     # Nordlicht gedämpft: nur Hintergrund
-TUERKISLICHT = (0, 100, 110)
-VIOLETT = (90, 20, 130)
-HORIZONT = 8                                   # ferner Rand der Ebene
-KANTE = (170, 182, 225)
-SCHNEE = (100, 112, 160)                       # weite Ebene, hell, aber gedämpft (große Fläche)
-VORN = (118, 130, 180)                         # vorn etwas heller
+KANTE = (150, 165, 205)                        # Horizont: heller Streifen
+SCHNEE = (78, 90, 140)                         # große Fläche gedämpft
 
-FELL = (40, 15, 2)                             # sehr dunkel (Helligkeitsstufe 5): auf den LEDs Dunkelbraun
-LAUF = (24, 9, 1)
-HALS = (150, 145, 135)                         # helle Halsmähne und Schwanz
-GEWEIH = (175, 155, 120)
+FELL = (58, 23, 2)
+DUNKEL = (33, 11, 0)                           # Beine, Kopf, Skier, Stock
+MAEHNE = (210, 210, 220)
+GEWEIH = (205, 190, 150)
+KITTEL = (0, 60, 255)
+MUETZE = (255, 0, 0)
+BORTE = (255, 210, 0)
+FARBEN = {"a": GEWEIH, "f": FELL, "k": DUNKEL, "w": MAEHNE, "b": KITTEL, "r": MUETZE,
+          "y": BORTE, "h": HAUT, "m": MUETZE, "p": DUNKEL, "s": DUNKEL}
 
-TRACHT = (0, 60, 255)                          # Hirte: blaue Kofte mit rotem Saum
-SAUM = (255, 0, 0)
-GELB = (255, 200, 0)
-HOSE = (20, 20, 60)
-SKI = (49, 19, 0)
-STOCK = (130, 130, 150)
-SPUR = (88, 98, 145)
+# Rentier, Blick nach rechts, 12 breit: Geweih (3 Zeilen), Kopf tief getragen, Mähne, Spiegel
+REN = ["....a..a..a.",
+       ".....a.a.a..",
+       "......aaa...",
+       ".......akkk.",
+       "wffffffwkkkk",
+       "fffffffww...",
+       "fffffffww...",
+       ".ffffffww..."]
+# Beine: gestreckt, gerade, gesammelt, gerade
+REN_BEINE = [[".k.k..k.k...", "k..k..k..k..", "k..k..k..k.."],
+             [".k.k..k.k...", ".k.k..k.k...", ".k.k..k.k..."],
+             [".k.k..k.k...", ".k..kk..k...", ".k..kk..k..."],
+             [".k.k..k.k...", ".k.k..k.k...", ".k.k..k.k..."]]
 
-HUND = (22, 22, 30)                            # schwarzer Hütehund mit weißer Brust
-HUND_HELL = (170, 170, 185)
+# Kalb, 9 breit, erst zwei Geweihspitzen; macht doppelt so viele Schritte
+KALB = [".....a.a.",
+        "......kk.",
+        "wfffffkkk",
+        "fffffww.."]
+KALB_BEINE = [[".k...k...", ".k...k...", ".k...k..."],
+              [".k...k...", "k.k.k.k..", "k.k.k.k.."]]
 
-# Rentier (Blick nach rechts), Füße in der untersten Zeile. g Geweih, k Kopf, f Fell, w Hals, l Lauf
-RENTIER = [["...g.g...", "....g.g..", ".....gg..", "......kkk", "wfffffk..", ".fffffw..", ".l...l...", "l.l.l.l.."],
-           ["...g.g...", "....g.g..", ".....gg..", "......kkk", "wfffffk..", ".fffffw..", ".l...l...", ".l...l..."]]
-KALB = [[".....kk", "wffffk.", ".ffffw.", ".l..l..", "l.l.l.l"],
-        [".....kk", "wffffk.", ".ffffw.", ".l..l..", ".l..l.."]]
-RENTIER_FARBEN = {"g": GEWEIH, "k": FELL, "f": FELL, "w": HALS, "l": LAUF}
+# Hirte auf Skiern, 13 breit: Kopf, dann je Haltung Kittel, Beine, Stock und Skier
+KOPF = [".....rr......",
+        "....rrrr.....",
+        ".....hh......",
+        ".....hh......"]
+VOR = ["....bbbb.....",                        # Stock vorn eingesetzt, Beine im Schritt
+       "....bbbbbm...",
+       "....bbbb..p..",
+       "....yyyy..p..",
+       "....k..k...p.",
+       "...k....k..p.",
+       "..kk....kk.p.",
+       "sssssssssssss"]
+MITTE = ["....bbbb.....",                      # Stock senkrecht neben dem Körper, Beine zusammen
+         "....bbbb.....",
+         "....bbbbbm...",
+         "....yyyy.p...",
+         ".....kk..p...",
+         ".....kk..p...",
+         ".....kkk.p...",
+         ".sssssssssss."]
+HINTEN = ["....bbbb.....",                     # abgestoßen, Stock zeigt nach hinten, gleiten
+          "...bbbbb.....",
+          "..mbbbb......",
+          ".p..yyyy.....",
+          ".p...kk......",
+          "p....kk......",
+          "p....kkk.....",
+          ".sssssssssss."]
+HOLEN = ["....bbbb.....",                      # Stock angehoben nach vorn holen
+         "....bbbbbm...",
+         "....bbbb.p...",
+         "....yyyy.p...",
+         ".....kk......",
+         ".....kk......",
+         ".....kkk.....",
+         ".sssssssssss."]
+SCHUB = [VOR] * 4 + [MITTE] * 3 + [HINTEN] * 6 + [HOLEN] * 4          # 17 Bilder, 15-mal je Runde
+GANG = [0] * 4 + [1] * 4 + [2] * 5 + [3] * 4                         # Schritt der Rentiere, ebenfalls 17 Bilder
 
-# Hirte auf Skiern (Blick nach rechts): r Mütze/Saum, b Tracht, h Gesicht, y Gürtel, d Hose, s Ski
-HIRTE = [["..r....", ".rbb...", "..hh...", "..bbb..", ".bbbb..", "..yyy..", "..rrr..", "..d.d..", "sssssss."],
-         ["..r....", ".rbb...", "..hh...", "..bbb..", "..bbbb.", "..yyy..", "..rrr..", "..dd...", ".sssssss"]]
-HIRTE_FARBEN = {"r": SAUM, "b": TRACHT, "h": HAUT, "y": GELB, "d": HOSE, "s": SKI}
-
-# Hund (Blick nach rechts): d Fell, w Schwanzspitze und Brust; läuft vorn vor der Herde
-HUND_LAUF = [[".....d.", "w...ddd", ".ddddw.", "d....d."], [".....d.", "w...ddd", ".ddddw.", "..d.d.."]]
-HUND_FARBEN = {"d": HUND, "w": HUND_HELL}
-
-# Zug: Bahnabstand hinter dem Leittier; (Abstand, Kalb?)
-HERDE = [(0, False), (10, False), (20, False), (28, True), (37, False), (47, False)]
-HIRTE_AB = 61
-
-
-def bahn_x(f, abstand):
-    """Bildspalte eines Zugmitglieds: alle laufen gleich schnell und genau einmal um die Bahn."""
-    s = (f * BAHN / RUNDE - abstand) % BAHN
-    return round(s) - VERSATZ, s
+# Zug von vorn nach hinten: Art, Abstand hinter dem Vordersten (linke Kante)
+ZUG = [("ren", 0), ("ren", 15), ("kalb", 27), ("ren", 41), ("ren", 56), ("hirte", 71)]
 
 
 def nordlicht(bild, f):
-    """Zwei breite Bänder aus Blöcken mit dunklem Himmel dazwischen: unten ein grünes, das sich
-    langsam hebt und senkt, oben ein schwaches türkis-violettes, das stellenweise verlischt."""
-    w = 2 * math.pi * f / RUNDE
-    for g in range(B // RASTER):
-        x0 = g * RASTER
-        unten = 4 + round(math.sin(g * 0.7 - w))
-        hell = math.sin(g * 0.5 + w + 1.0) > -0.3
-        bild.rechteck(x0, unten, RASTER, 1, GRUENLICHT if hell else dimmen(GRUENLICHT, 0.6))
-        bild.rechteck(x0, unten - 1, RASTER, 1, dimmen(GRUENLICHT, 0.55 if hell else 0.35))
-    for g in range(B // (2 * RASTER)):                               # oberes Band doppelt so grob
-        x0 = g * 2 * RASTER
-        oben = round(0.5 + 0.6 * math.sin(g * 1.8 + w + 1.0))
-        if math.sin(g * 1.2 + w) > -0.4:
-            bild.rechteck(x0, oben, 2 * RASTER, 1, TUERKISLICHT)
-            bild.rechteck(x0, oben - 1, 2 * RASTER, 1, VIOLETT)
+    """Der Vorhang liegt ruhig und gedämpft am oberen Rand. Einmal je Runde hellt er auf und eine
+    Woge läuft von rechts nach links hindurch: Dort hängt der Vorhang tief herab, und in der Woge
+    wandern die Falten weiter. Nur die Woge kostet Speicher (schmal halten)."""
+    rand = min(f, WOGE_DAUER - f) if f < WOGE_DAUER else 0           # Abstand zu Anfang/Ende der Woge
+    hell = RUHE_HELL + (1 - RUHE_HELL) * min(4, rand // 4) / 4       # in vier Stufen auf- und abblenden
+    mitte = B - 1 + WOGE_BREIT / 2 - (B + WOGE_BREIT) * f / WOGE_DAUER
+    for x in range(B):
+        u = (x - mitte) / WOGE_BREIT
+        e = BAND
+        if f < WOGE_DAUER and abs(u) < 0.5:
+            falten = 0.62 + 0.38 * math.sin(2 * math.pi * (2.2 * u + 2 * f / WOGE_DAUER))
+            e += round(WOGE_TIEF * math.cos(math.pi * u) ** 1.5 * falten)
+        e = max(1, min(5, e))
+        bild.setze(x, 0, dimmen(VIOLETT, hell))
+        bild.rechteck(x, 1, 1, e - 1, dimmen(GRUEN, hell))
+        bild.setze(x, e, dimmen(LICHTSAUM if e > BAND else BANDSAUM, hell))
 
 
-def sterne(bild, f):
-    for x, y, phase, periode in STERNE:
-        if bild.hole(x, y) == NACHTBLAU:
-            bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+def sternschnuppe(bild, f):
+    """Kurze Schnuppe in der ruhigen Zeit: flach von rechts oben nach links unten, acht Bilder."""
+    t = f - SCHNUPPE
+    if 0 <= t < 8:
+        for k in range(3):
+            if t >= k:
+                bild.setze(44 - 2 * (t - k), 3 + (t - k) // 3, dimmen(STERN, 1 - k * 0.35))
 
 
 def bilder():
     liste = []
     for f in range(RUNDE):
         bild = Bild(NACHTBLAU)
+        sternschnuppe(bild, f)
         nordlicht(bild, f)
-        sterne(bild, f)
         bild.rechteck(0, HORIZONT, B, 1, KANTE)
-        bild.rechteck(0, HORIZONT + 1, B, 4, SCHNEE)
-        bild.rechteck(0, 13, B, 3, VORN)                             # vorn läuft der Hund
-        for abstand, kalb in HERDE:                                  # Herde im Gänsemarsch
-            x, s = bahn_x(f, abstand)
-            schritt = int(s) // 2 % 2
-            if kalb:
-                bild.figur(x + 1, 8, KALB[schritt], RENTIER_FARBEN)
+        bild.rechteck(0, HORIZONT + 1, B, H - HORIZONT - 1, SCHNEE)
+        g = f // 3                                                   # Weg des Zugs in Spalten
+        for art, hinten in ZUG:
+            x = (g - hinten) % BAHN - 13                             # −13 … 71: Umlauf außerhalb des Bildes
+            if art == "ren":
+                zeilen = REN + REN_BEINE[GANG[f % 17]]
+            elif art == "kalb":
+                zeilen = KALB + KALB_BEINE[GANG[f % 17] % 2]
             else:
-                bild.figur(x, 5, RENTIER[schritt], RENTIER_FARBEN)
-        x, s = bahn_x(f, HIRTE_AB)                                   # Hirte auf Skiern mit Stock
-        takt = int(s) // 4 % 2
-        for k in range(1, 8):                                        # kurze Skispur
-            bild.setze(x - k, 12, SPUR)
-        bild.figur(x, 4, HIRTE[takt], HIRTE_FARBEN)
-        if takt:                                                     # stößt sich ab: Stock nach hinten
-            bild.linie(x + 1, 8, x - 2, 12, STOCK)
-        else:                                                        # setzt den Stock vorn ein
-            bild.linie(x + 5, 8, x + 6, 12, STOCK)
-        # Hund läuft nebenher, mal vor, mal zurück (drei Pendel je Runde)
-        w = 2 * math.pi * f / RUNDE
-        pendel = 20 * math.sin(3 * w)
-        x, s = bahn_x(f, 33 - pendel)
-        rueckwaerts = math.cos(3 * w) * 20 * 3 * 2 * math.pi / RUNDE + BAHN / RUNDE < 0
-        bild.figur(x, 12, HUND_LAUF[f // 2 % 2], HUND_FARBEN, spiegeln=rueckwaerts)
+                zeilen = KOPF + SCHUB[f % 17]
+            bild.figur(x, BODEN + 1 - len(zeilen), zeilen, FARBEN)
         liste.append(bild)
     return liste
