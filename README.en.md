@@ -429,11 +429,11 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 75.4 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 71.4 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 75.2 |
-| [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
+| [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 73.7 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | sausage stall and a waiting dog | 75.9 |
 | [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | magician and rabbit | 73.7 |
 | [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle cookies | 45.8 |
-| [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer cookies with faces | 69.6 |
+| [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer cookies with faces | 47.7 |
 | [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | sneaking cookie dough | 73.2 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | parcel slide | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | sleigh car wash | 73.0 |

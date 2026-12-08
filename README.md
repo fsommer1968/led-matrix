@@ -430,11 +430,11 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | Schneemobil im hohen Norden | 75.4 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | Huskywelpen toben im Schnee | 71.4 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | Der Hufschmied | 75.2 |
-| [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | Flammkuchen aus dem Holzofen | 74.7 |
+| [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | Flammkuchen aus dem Holzofen | 73.7 |
 | [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | Bratwurst für den Dackel | 75.9 |
 | [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | Der Zauberer und das Kaninchen | 73.7 |
 | [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle aus dem Model | 45.8 |
-| [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer Augen leuchten | 69.6 |
+| [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer Augen leuchten | 47.7 |
 | [`teig_naschen`](vorschau/teig_naschen_64x16_vorschau.gif) | Advent | Heimlich Teig naschen | 73.2 |
 | [`geschenkerutsche`](vorschau/geschenkerutsche_64x16_vorschau.gif) | Advent | Die Geschenkerutsche | 70.7 |
 | [`schlitten_waschanlage`](vorschau/schlitten_waschanlage_64x16_vorschau.gif) | Advent | Schlitten in der Waschanlage | 73.0 |

@@ -1,227 +1,223 @@
-"""Linzer Augen, ganz nah auf dem Backbrett: Vier hell goldgelbe, runde Plätzchenböden liegen in
-einer Reihe. Ein Löffel kommt von oben und tupft auf jeden Boden einen Klecks rote Marmelade, dann
-setzt eine Hand nacheinander die Deckel mit drei Löchern darauf – zwei Augen und ein Mund. Ein Sieb
-wandert über die Reihe und stäubt Puderzucker, die Deckel werden weiß, nur der goldene Rand bleibt.
-Nun leuchten die roten Augen durch die weißen Deckel auf, die Plätzchen schauen wie Gesichter: eins
-zwinkert und grinst, eins blinzelt mit beiden Augen, eins zwinkert zurück. Zum Schluss rutscht die
-fertige Reihe nach rechts hinaus und neue, leere Böden rücken von links nach – die Runde geht ohne
-Sprung in sich über, 255 Bilder.
+"""Linzer Augen, von oben auf das dunkle Backblech gesehen: Drei große, goldgelbe Plätzchenböden
+liegen nebeneinander. Ein Löffel kommt von oben, setzt auf jeden Boden rote Marmelade und verstreicht
+sie mit einer kleinen Runde. Dann gleitet auf jeden Boden ein Deckel mit drei Löchern, durch die die
+Marmelade schaut. Ein Sieb wandert rüttelnd über die Reihe, Puderzucker rieselt, die Deckel werden
+Korn für Korn weiß. Das Licht geht aus – und die roten Augen leuchten im Dunkeln auf, eines nach dem
+anderen, mit rotem Schein; die Plätzchen blinzeln und zwinkern. Das Licht kommt zurück, die fertige
+Reihe rutscht nach rechts hinaus und drei neue Böden rücken nach. Die Runde geht ohne Sprung in sich
+über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein einfarbiges, sehr dunkles Holzbrett (Braun leuchtet
-auf den LEDs sonst orange), vier gleiche Plätzchen in festem Raster, Deckel in wenigen deutlichen
-Stufen von Teig nach Weiß und nur ein paar rieselnde Zuckerpunkte. Kein Text.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum ein einfarbiges Blech, drei gleiche Plätzchen im festen
+Raster, Löffelstiel und Siebrand als gerade Striche, Licht und Glut in wenigen deutlichen Stufen.
+Kein Braun (leuchtet auf den LEDs orange): der Teig ist hell goldgelb, der Rand dunkler Honig.
+Kein Text.
 """
-from basis import B, BRAUN, HAUT, HELLBRAUN, WEISS, Bild
+import random
+
+from basis import Bild, dimmen, mischen
 
 NAME = "linzer_augen"
 TITEL = "Linzer Augen leuchten"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
-
-# ── Farben ─────────────────────────────────────────────────────────
-BRETT = BRAUN                                  # Backbrett: sehr dunkel
-MASER = HELLBRAUN
-TEIG = (255, 205, 70)                          # hell goldgelb, nicht braun
-RAND = (205, 140, 20)                          # Rand der Böden und Deckel
-PUDER = [TEIG, (250, 232, 170), (236, 236, 246)]                    # Deckel: Teig → bezuckert
-KORN = WEISS                                   # rieselnder Puderzucker
-MARMELADE = (190, 0, 20)
-GLANZ = (255, 150, 150)                        # Glanzpunkt auf frischer Marmelade
-# Augen: hinter dem Deckel dunkel, dann leuchten sie auf; LID = Augenlid beim Zwinkern
-AUGE = [(100, 0, 12), (150, 0, 10), (210, 0, 5), (255, 0, 0)]
-SCHEIN = (250, 200, 210)                       # rosa Schein um die leuchtenden Löcher (Puls)
-LID = (150, 0, 10)                             # Strich des geschlossenen Auges
-STAHL = (190, 195, 215)                        # Löffel und Sieb
-GITTER = (70, 72, 90)                          # Siebgeflecht
-GRIFF = (60, 60, 75)
-AERMEL = (170, 20, 30)                         # rote Bäckerjacke
-
-# ── Plätzchen ──────────────────────────────────────────────────────
-KREIS = ["....xxxx....",
-         "..xxxxxxxx..",
-         ".xxxxxxxxxx.",
-         ".xxxxxxxxxx.",
-         "xxxxxxxxxxxx",
-         "xxxxxxxxxxxx",
-         "xxxxxxxxxxxx",
-         "xxxxxxxxxxxx",
-         ".xxxxxxxxxx.",
-         ".xxxxxxxxxx.",
-         "..xxxxxxxx..",
-         "....xxxx...."]
-KREIS_PX = [(x, y) for y, z in enumerate(KREIS) for x, c in enumerate(z) if c == "x"]
-_MENGE = set(KREIS_PX)
-RAND_PX = {(x, y) for x, y in KREIS_PX
-           if any((x + dx, y + dy) not in _MENGE for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))}
-AUGE_L = [(3, 3), (4, 3), (3, 4), (4, 4)]
-AUGE_R = [(7, 3), (8, 3), (7, 4), (8, 4)]
-MUND = [(5, 7), (6, 7), (5, 8), (6, 8)]
-GRINS = [(4, 7), (5, 8), (6, 8), (7, 7)]       # breites Lächeln beim Zwinkern
-KLECKS_KLEIN = [(5, 5), (6, 5), (5, 6), (6, 6)]
-KLECKS = [(x, y) for y, (a, b) in ((3, (5, 6)), (4, (4, 7)), (5, (3, 8)), (6, (3, 8)), (7, (4, 7)),
-                                   (8, (5, 6))) for x in range(a, b + 1)]
-Y0 = 2                                         # obere Zeile der Plätzchen
-ABSTAND = 16
-X0 = 2                                         # linke Spalte des ersten Plätzchens
+BLECH = (6, 8, 30)                             # dunkles Backblech, bläulich (Gold und Rot heben sich ab)
+TEIG = (250, 180, 45)
+RAND = (185, 100, 0)                           # gebackener Rand
+MARMELADE = (200, 0, 25)
+GLANZ = (255, 120, 120)                        # Glanzpunkt auf frischer Marmelade
+ZUCKER = (235, 235, 250)
+STAHL = (170, 180, 210)                        # Löffel und Siebrand
+MULDE = (80, 86, 110)                          # leerer Löffel innen, Siebgeflecht
+GRIFF = (0, 160, 110)                         # grüner Griff am Sieb
+GLUT = [(110, 0, 12), (190, 0, 10), (255, 0, 0), (255, 0, 0)]       # Augen glimmen auf
+ROT = (255, 0, 0)
+LICHT = [1.0, 0.7, 0.45, 0.28]                 # Küchenlicht in vier Stufen
 
 # ── Ablauf ─────────────────────────────────────────────────────────
-T_MARMELADE, JE_M = 6, 14                      # Löffel: 6 … 61
-T_DECKEL, JE_D = 62, 12                        # Deckel: 62 … 109
-T_SIEB, T_SIEB_ENDE = 112, 152                 # Puderzucker
-T_LEUCHT = 152                                 # Augen leuchten nacheinander auf
-T_SCHUB = 222                                  # fertige Reihe rutscht hinaus
-# Zwinkern: (Plätzchen, von, bis, welche Augen, grinsen)
-ZWINKERN = [(1, 180, 191, "r", True), (3, 196, 201, "lr", False), (0, 205, 216, "l", True),
-            (2, 209, 213, "lr", False)]
+T_LOEFFEL, JE_LOEFFEL = 6, 17                  # je Boden: absenken, verstreichen, abheben
+T_DECKEL, JE_DECKEL = 57, 18                   # je Boden: Deckel gleitet herunter
+T_SIEB, T_DUNKEL = 111, 163                    # Sieb wandert über die Reihe
+T_GLUT, T_HELL, T_SCHUB = 171, 223, 231        # Augen leuchten, Licht an, Reihe rutscht hinaus
+RASTER, X_ERSTES, Y_OBEN = 21, 4, 1            # drei Plätzchen, 14 breit, 7 Abstand
+SCHUB = 3 * RASTER                             # genau drei Plätze weiter → nahtlos
+
+# geschlossen: (Plätzchen, von, bis, welche Augen)
+ZU = [(1, 189, 192, "lr"), (0, 197, 200, "lr"), (2, 204, 207, "lr"), (1, 212, 217, "r")]
+
+KREIS = ["....xxxxxx....",
+         "..xxxxxxxxxx..",
+         ".xxxxxxxxxxxx.",
+         ".xxxxxxxxxxxx.",
+         "xxxxxxxxxxxxxx",
+         "xxxxxxxxxxxxxx",
+         "xxxxxxxxxxxxxx",
+         "xxxxxxxxxxxxxx",
+         "xxxxxxxxxxxxxx",
+         "xxxxxxxxxxxxxx",
+         ".xxxxxxxxxxxx.",
+         ".xxxxxxxxxxxx.",
+         "..xxxxxxxxxx..",
+         "....xxxxxx...."]
+FLAECHE = {(x, y) for y, z in enumerate(KREIS) for x, c in enumerate(z) if c == "x"}
+KANTE = {(x, y) for x, y in FLAECHE
+         if not {(x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)} <= FLAECHE}
+AUGE_L = [(3, 4), (4, 4), (3, 5), (4, 5)]
+AUGE_R = [(9, 4), (10, 4), (9, 5), (10, 5)]
+MUND = [(6, 8), (7, 8), (6, 9), (7, 9)]
+LOECHER = set(AUGE_L + AUGE_R + MUND)
+HOF = {(x + dx, y + dy) for x, y in LOECHER for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - LOECHER
+KLECKS = [set()] + [{(x, y) for x, y in FLAECHE if (x - 6.5) ** 2 + (y - 6.5) ** 2 <= r}
+                    for r in (1, 5, 11, 19, 25)]                     # Marmelade in fünf Größen
+
+_Z = random.Random(8)                          # je Plätzchen: wann welches Pixel Zucker abbekommt
+KORN = [{p: _Z.random() for p in sorted(FLAECHE)} for _ in range(3)]
+
+LOEFFEL = ["..ss..", ".sRRs.", "sRRRRs", "sRRRRs", "sRRRRs", ".ssss."]
+SENKEN = [-11, -7, -4, -2, -1]
+RUEHREN = [(0, 0), (1, 0), (1, 1), (0, 1), (-1, 1), (-1, 0)]
+HEBEN = [-1, -3, -6, -9, -12, -15]
+SIEB = ["kkkksssssssssssssssss",                # Griff, Stiel, Rand; darunter der Korb von der Seite
+        ".......sgzgzgzgzgzgzs",
+        "........gzgzgzgzgzgz.",
+        ".........zgzgzgzgzg..",
+        "...........gzgzgz...."]
+KRUEMEL = [(20, 3), (23, 12), (19, 14), (41, 6), (44, 13), (40, 10), (62, 4), (61, 12), (1, 8)]
 
 
-def weich(a):
-    a = max(0.0, min(1.0, a))
-    return a * a * (3 - 2 * a)
+def licht_stufe(f):
+    if T_DUNKEL <= f < T_HELL:
+        return min(3, (f - T_DUNKEL) // 2)
+    if T_HELL <= f < T_HELL + 4:
+        return 2 - (f - T_HELL) // 2
+    return 0
 
 
-def zustand(i, f):
-    """Wie weit Plätzchen i im Bild f ist: Marmelade 0–2, Deckel-Versatz (None = kein Deckel),
-    Puderstufe 0–2, Augenhelligkeit 0–3."""
-    t = f - (T_MARMELADE + i * JE_M)
-    marm = 0 if t < 6 else (1 if t < 8 else 2)
-    t = f - (T_DECKEL + i * JE_D)
-    deckel = None if t < 0 else -round(13 * (1 - weich(t / 6)))
-    mitte = X0 + i * ABSTAND + 6
+def sieb_mitte(f):
+    """Mitte des Siebs (ohne Rütteln); vor und nach dem Lauf weit außerhalb."""
     if f < T_SIEB:
-        puder = 0
-    else:
-        d = sieb_x(f) - mitte
-        puder = 0 if d < -3 else (1 if d < 3 else 2)
-    licht = 0 if f < T_LEUCHT else min(3, (f - T_LEUCHT - 4 * i) // 3 + 1) if f >= T_LEUCHT + 4 * i else 0
-    return marm, deckel, puder, licht
+        return -100
+    if f >= T_DUNKEL:
+        return 200
+    return -8 + (f - T_SIEB) * 86 // (T_DUNKEL - T_SIEB - 1)
 
 
-def sieb_x(f):
-    return -8 + (B + 16) * (f - T_SIEB) / (T_SIEB_ENDE - T_SIEB)
+def boden(bild, x0, hell):
+    for x, y in FLAECHE:
+        bild.setze(x0 + x, Y_OBEN + y, dimmen(RAND if (x, y) in KANTE else TEIG, hell))
 
 
-def schein(f):
-    """Leuchten die Augen gerade so hell, dass der Deckel um die Löcher rosa schimmert?"""
-    return f < T_SCHUB and (f - T_LEUCHT) % 24 < 10
+def marmelade(bild, x0, stufe, hell, glanz=False):
+    for x, y in KLECKS[stufe]:
+        bild.setze(x0 + x, Y_OBEN + y, dimmen(MARMELADE, hell))
+    if glanz and stufe >= 2:
+        bild.setze(x0 + 5, Y_OBEN + 5, GLANZ)
 
 
-def plaetzchen(bild, x0, marm, deckel, puder, licht, f, zu=("", 0), grinsen=False):
-    """zu = (welche Augen, Stufe): Stufe 1 halb, 2 ganz geschlossen."""
-    for x, y in KREIS_PX:                                         # Boden
-        bild.setze(x0 + x, Y0 + y, RAND if (x, y) in RAND_PX else TEIG)
-    if marm:
-        for x, y in (KLECKS_KLEIN if marm == 1 else KLECKS):
-            bild.setze(x0 + x, Y0 + y, MARMELADE)
-        if marm == 2 and deckel is None:
-            bild.setze(x0 + 4, Y0 + 4, GLANZ)
-    if deckel is None:
+def deckel(bild, k, x0, y0, f, hell):
+    """Deckel mit drei Löchern (durchsichtig); Puderzucker je Pixel, sobald das Sieb darüber war."""
+    mitte = sieb_mitte(f)
+    hoch = min(2, Y_OBEN - y0)                                       # schwebt noch: Schatten am unteren Rand
+    blech = dimmen(BLECH, hell)
+    for x, y in {(x, y + d) for x, y in FLAECHE for d in range(1, hoch + 1)} - FLAECHE:
+        unten = bild.hole(x0 + x, y0 + y)
+        if unten is not None and unten != blech:
+            bild.setze(x0 + x, y0 + y, dimmen(unten, 0.4))
+    for x, y in FLAECHE - LOECHER:
+        farbe = RAND if (x, y) in KANTE else TEIG
+        if farbe is TEIG and (mitte - (x0 + x)) / 7 > KORN[k][(x, y)]:
+            farbe = ZUCKER
+        bild.setze(x0 + x, y0 + y, dimmen(farbe, hell))
+
+
+def augen(bild, k, x0, f, hell):
+    """Im Dunkeln: Löcher glimmen auf, roter Schein auf dem Zucker ringsum, Blinzeln."""
+    start = T_GLUT + 5 * k
+    if f < start or f >= T_HELL + 4:
         return
-    y0 = Y0 + deckel
-    augen, stufe = zu
-    offen = ([] if "l" in augen and stufe == 2 else AUGE_L) + ([] if "r" in augen and stufe == 2 else AUGE_R)
-    loecher = set(AUGE_L + AUGE_R + (GRINS if grinsen else MUND))
-    hell = licht == 3 and schein(f)
-    glimmt = {(x + dx, y + dy) for x, y in offen + (GRINS if grinsen else MUND)
-              for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))} if hell else set()
-    for x, y in KREIS_PX:
-        if (x, y) in loecher:
-            farbe = AUGE[licht]
-        elif (x, y) in RAND_PX:
-            farbe = RAND
-        else:
-            farbe = SCHEIN if (x, y) in glimmt and puder == 2 else PUDER[puder]
-        bild.setze(x0 + x, y0 + y, farbe)
-    for seite, auge in (("l", AUGE_L), ("r", AUGE_R)):           # zwinkern: Lid senkt sich
-        if seite in augen and stufe:
-            for x, y in auge:
-                if y == 3 or stufe == 2:
-                    bild.setze(x0 + x, y0 + y, LID if y == 4 else PUDER[puder])
+    stufe = min(3, (f - start) // 2) if f < T_HELL else 2 - (f - T_HELL) // 2
+    zu = "".join(w for kk, a, b, w in ZU if kk == k and a <= f < b)
+    puls = 0.5 if (f // 6) % 2 else 0.3
+    lid = dimmen(ZUCKER, hell)
+    if stufe >= 2:
+        for x, y in HOF:
+            bild.setze(x0 + x, Y_OBEN + y, mischen(lid, ROT, puls))
+    for name, loch in (("l", AUGE_L), ("r", AUGE_R), ("m", MUND)):
+        for i, (x, y) in enumerate(loch):
+            if name in zu:                                           # zu: oben Lid, unten ein Glimmen
+                bild.setze(x0 + x, Y_OBEN + y, lid if i < 2 else GLUT[0])
+            else:
+                bild.setze(x0 + x, Y_OBEN + y, GLUT[stufe])
+        if name in zu:                                               # kein Schein um das geschlossene Auge
+            for x, y in loch:
+                for dx in (-1, 0, 1):
+                    for dy in (-1, 0, 1):
+                        if (x + dx, y + dy) in HOF and (name != "l" or x + dx < 6) and (name != "r" or x + dx > 7) \
+                                and y + dy < 7:
+                            bild.setze(x0 + x + dx, Y_OBEN + y + dy, lid)
 
 
-def loeffel(bild, x, spitze, voll):
-    """Löffel von oben, Stiel nach oben aus dem Bild; spitze = unterste Zeile der Kelle."""
-    for y in range(0, spitze - 2):
-        bild.setze(x, y, STAHL)
-    bild.rechteck(x - 1, spitze - 2, 3, 3, STAHL)
-    if voll:
-        bild.setze(x, spitze - 1, MARMELADE)
+def loeffel(bild, x0, t):
+    """Löffel über dem Boden bei x0, t = 0…16: senken, eine Runde verstreichen, heben."""
+    if t < 5:
+        dx, dy, voll = 0, SENKEN[t], 2
+    elif t < 11:
+        (dx, dy), voll = RUEHREN[t - 5], (2 if t < 7 else 1 if t < 9 else 0)
+    else:
+        dx, dy, voll = 0, HEBEN[t - 11], 0
+    x, y = x0 + 4 + dx, Y_OBEN + 4 + dy
+    bild.rechteck(x + 2, 0, 2, max(0, y), STAHL)                     # Stiel bis zum oberen Rand
+    for j, zeile in enumerate(LOEFFEL):
+        for i, c in enumerate(zeile):
+            if c == "s":
+                bild.setze(x + i, y + j, STAHL)
+            elif c == "R":
+                bild.setze(x + i, y + j, MARMELADE if j > 4 - 2 * voll else MULDE)
 
 
-def hand(bild, x0, y_oben):
-    """Hand von oben (4 breit), fasst den Deckel an den obersten drei Zeilen, Ärmel darüber."""
-    bild.rechteck(x0 + 4, y_oben, 4, 3, HAUT)
-    bild.rechteck(x0 + 4, 0, 4, y_oben, AERMEL)
-
-
-def sieb(bild, x):
-    """Sieb von oben, am oberen Rand halb im Bild, Griff nach links."""
-    x = round(x)
-    bild.rechteck(x - 12, 0, 8, 1, GRIFF)
-    for y, (a, b) in enumerate(((-4, 4), (-4, 4), (-3, 3), (-2, 2))):
-        for dx in range(a, b + 1):
-            innen = a < dx < b and y < 3
-            bild.setze(x + dx, y, GITTER if innen else STAHL)
+def sieb(bild, f):
+    mitte = sieb_mitte(f)
+    x0 = mitte - 13 + (1 if f % 4 < 2 else -1)                       # rüttelt
+    farben = {"k": GRIFF, "s": STAHL, "g": MULDE, "z": ZUCKER}
+    for j, zeile in enumerate(SIEB):
+        for i, c in enumerate(zeile):
+            if c != ".":
+                bild.setze(x0 + i, j, farben[c])
+    for x in range(x0 + 8, x0 + 20):                                 # Puderzucker rieselt
+        if (x + f) % 2 == 0:
+            bild.setze(x, 5 + (f * 2 + x * 7) % 10, ZUCKER)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        bild = Bild(BRETT)
-        bild.rechteck(0, 0, 40, 1, MASER)                         # zwei Maserstreifen im Brett
-        bild.rechteck(22, 15, 42, 1, MASER)
-        if f >= T_SCHUB:                                          # Reihe rutscht nach rechts hinaus
-            s = round(B * weich((f - T_SCHUB) / (RUNDE - T_SCHUB)))
-            for i in range(-4, 4):
-                x0 = X0 + i * ABSTAND + s
-                if i < 0:
-                    plaetzchen(bild, x0, 0, None, 0, 0, f)
-                else:
-                    plaetzchen(bild, x0, 2, 0, 2, 3, f)
-            liste.append(bild)
-            continue
-        zwinker = {}
-        for i, von, bis, augen, grinsen in ZWINKERN:
-            if von <= f <= bis:
-                zwinker[i] = ((augen, 1 if f in (von, bis) else 2), grinsen)
-        for i in range(4):
-            marm, deckel, puder, licht = zustand(i, f)
-            zu, grinsen = zwinker.get(i, (("", 0), False))
-            plaetzchen(bild, X0 + i * ABSTAND, marm, deckel, puder, licht, f, zu, grinsen)
-
-        # Löffel: kommt über jedem Boden herunter, tupft, hebt sich und wandert weiter
-        if T_MARMELADE <= f < T_DECKEL:
-            i, t = divmod(f - T_MARMELADE, JE_M)
-            x = X0 + i * ABSTAND + 6
-            if t < 3:                                             # oben herüberwandern
-                x = round(x - ABSTAND * (1 - weich((t + 1) / 3))) if i else x
-                spitze = 2
-            elif t < 6:
-                spitze = 2 + (t - 2) * 2
-            elif t < 9:
-                spitze = 8
-            else:
-                spitze = max(-1, 8 - (t - 8) * 2)
-            if spitze >= 0:
-                loeffel(bild, x, spitze, t < 6)
-
-        # Hand setzt den Deckel auf
-        if T_DECKEL <= f < T_DECKEL + 4 * JE_D:
-            i, t = divmod(f - T_DECKEL, JE_D)
-            x0 = X0 + i * ABSTAND
-            if t < 8:
-                hand(bild, x0, Y0 + zustand(i, f)[1])
-            elif t < 11:
-                hand(bild, x0, Y0 - (t - 7) * 2)          # lässt los und zieht sich zurück
-
-        # Sieb stäubt Puderzucker: wenige weiße Körner rieseln
-        if T_SIEB - 2 <= f < T_SIEB_ENDE + 2:
-            x = sieb_x(f) + (1 if f % 4 < 2 else -1)
-            sieb(bild, x)
-            for k, dx in enumerate((-3, -1, 1, 3)):
-                y = 4 + (f * 2 + k * 5) % 9
-                bild.setze(round(x) + dx + (k % 2), y, KORN)
+    for f in range(255):
+        hell = LICHT[licht_stufe(f)]
+        bild = Bild(dimmen(BLECH, hell))
+        schub = 0
+        if f >= T_SCHUB:
+            a = (f - T_SCHUB + 1) / (255 - T_SCHUB)
+            schub = round(SCHUB * a * a * (3 - 2 * a))
+        mitte = sieb_mitte(f)
+        for x, y in KRUEMEL:                                         # Zucker neben den Plätzchen
+            if mitte > x + 3:
+                bild.setze(x + schub, y, dimmen(ZUCKER, hell * 0.7))
+        for k in range(-3, 3):
+            x0 = X_ERSTES + RASTER * k + schub
+            boden(bild, x0, hell)
+            if k < 0:
+                continue                                             # neue Böden rücken nach
+            t = f - T_LOEFFEL - JE_LOEFFEL * k
+            stufe = 0 if t < 5 else min(5, 1 + (t - 5) // 2)
+            marmelade(bild, x0, stufe, hell, glanz=True)
+            t = f - T_DECKEL - JE_DECKEL * k
+            if t >= 0:
+                a = min(1.0, (t + 1) / 12)
+                deckel(bild, k, x0, Y_OBEN - round(14 * (1 - a) ** 2), f, hell)
+                augen(bild, k, x0, f, hell)
+        t = f - T_LOEFFEL
+        if 0 <= t < 3 * JE_LOEFFEL:
+            loeffel(bild, X_ERSTES + RASTER * (t // JE_LOEFFEL), t % JE_LOEFFEL)
+        if T_SIEB <= f < T_DUNKEL:
+            sieb(bild, f)
         liste.append(bild)
     return liste
