@@ -371,7 +371,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`feldbergturm`](vorschau/feldbergturm_64x16_vorschau.gif) | Winter | hikers reach the Feldberg tower | 73.9 |
 | [`dachlawine`](vorschau/dachlawine_64x16_vorschau.gif) | Winter | roof avalanche turns a passer-by into a snowman | 69.3 |
 | [`glatteis`](vorschau/glatteis_64x16_vorschau.gif) | Winter | slipping on black ice | 69.9 |
-| [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | dad tangled in the fairy lights | 61.6 |
+| [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | dad tangled in the fairy lights | 75.8 |
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | neighbours' Christmas-light duel | 75.1 |
 | [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | frost flowers and a peephole | 74.7 |
 | [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | boots for St Nicholas | 72.0 |
@@ -379,7 +379,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | grandpa fetches firewood | 73.5 |
 | [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | candle dipping at the market | 65.9 |
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | candied almonds | 74.4 |
-| [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 74.6 |
+| [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 75.2 |
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre with a little dragon | 70.1 |
 | [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
 | [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 52.6 |

@@ -1,247 +1,243 @@
-"""Lichterkette entwirren: In der Weihnachtsstube steht links das Sofa, daneben die rote
-Weihnachtskiste, rechts wartet ein kahler Christbaum, an der Wand dazwischen die Steckdose. Papa
-holt das Kabelknäuel aus der Kiste, schüttelt es ratlos und zieht am Ende – dabei dreht er sich
-und dreht sich, und Windung um Windung läuft die Kette von unten nach oben um ihn herum, bis er
-als grüner Kegel mit dunklen Birnchen dasteht; zuletzt hüpft ihm der Stern vom Kettenende auf den
-Kopf. Verdutzt hüpft er zur Steckdose, der Stecker rutscht hinein, und Papa leuchtet selbst wie ein
-Christbaum: bunte Birnchen laufen, der Stern strahlt, die Stube glüht warm. Beim Freudenhüpfer
-fällt der Stecker heraus, Papa wirbelt sich aus der Kette, trägt das Knäuel zurück und legt es in
-die Kiste – 255 Bilder, die Runde schließt ohne Sprung.
+"""Lichterkette entwirren: In der Weihnachtsstube steht Papa mit dem Knäuel der Lichterkette da
+(die halbe Kette hängt schon am Baum), kratzt sich am Kopf, zerrt dreimal an beiden Enden – der
+Knoten platzt, Papa dreht sich und wickelt sich selbst ein. Er zappelt, die Kette flackert
+(Wackelkontakt) und dann leuchtet alles: Baum, Kabel am Boden und der eingewickelte Papa. Zum
+Schluss geht das Licht aus, die Schlingen rutschen zu Boden, Papa hebt das Knäuel wieder auf –
+die Runde geht ohne Sprung in sich über, 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbige Wand und Dielen, Sofa, Kiste und Baum aus
-wenigen gleichen Spalten, Papa fünf Spalten breit, die Birnchen nur in jeder dritten Spalte.
+Sparsam gezeichnet: schwarze Wand und zwei Bodenzeilen (viele gleiche Spalten), Fenster und Truhe
+stehen still und sind gleich breit, nur eine Flocke fällt im rechten Fensterflügel (links kostet sie
+das Dreifache). Der Baum ist links und rechts gleich, die Lämpchen am Boden wechseln zwischen zwei
+Farben – so wiederholen sich Spalten. Die Lämpchen funkeln in drei Gruppen, Wechsel alle sechs Bilder.
 """
-import math
-
-from basis import (BLAU, GELB, GOLD, HAUT, HELLBLAU, HELLBRAUN, ORANGE, PINK, ROT, WEISS, Bild,
-                   dimmen, mischen)
+from basis import GELB, HAUT, PINK, ROT, SCHWARZ, Bild, dimmen
 
 NAME = "lichterkette_entwirren"
 TITEL = "Papa entwirrt die Lichterkette"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-WAND = (10, 6, 26)                             # dunkle Stube (wie vorlesen)
-WAND_WARM = (34, 14, 30)                       # die Stube glüht, solange Papa leuchtet
-DIELE = HELLBRAUN                              # sehr dunkles Holz (leuchtet sonst orange)
-SOFA = (0, 38, 105)
-KISTE = (150, 0, 20)
-KISTE_RAND = GOLD
-TANNE = (0, 85, 30)
-STAMM = (49, 19, 0)
-FUSS = (150, 0, 20)
-DOSE = (150, 150, 170)                         # Steckdose
-STECKER = (225, 225, 235)
-KABEL = (0, 110, 30)                           # die Kette: grünes Kabel
-HAAR = (82, 46, 10)
+WAND_HELL = (28, 8, 34)                        # Schein an der Wand, wenn die Kette leuchtet
+BODEN, BODEN_UNTEN = (49, 19, 0), (33, 11, 0)
+RAHMEN = (66, 38, 9)                           # Fensterrahmen, Stamm
+SCHEIBE = (0, 6, 40)
+FLOCKE = (140, 150, 190)
+KISTE, KISTE_RAND = (105, 0, 20), (170, 0, 30)
+TANNE = (0, 85, 25)
+STERN_AUS = (60, 50, 0)
+KABEL = (0, 120, 30)
+HAAR = (58, 28, 6)
 AUGE = (50, 25, 10)
-MUND = (150, 0, 20)
-PULLI = (0, 60, 200)                           # blauer Pulli (das Kabel ist grün)
-HOSE = (60, 60, 80)
-SCHUH = (20, 20, 20)
-BIRNEN = [ROT, GELB, BLAU, PINK, ORANGE, HELLBLAU]
+MUND = (150, 30, 30)
+PULLI, AERMEL = (0, 70, 230), (0, 45, 160)
+HOSE, SCHUH = (70, 70, 95), (130, 130, 150)
+LICHTER = [ROT, GELB, (0, 200, 255), PINK, (255, 220, 150)]
 
-X_START, X_DOSE = 24, 34                       # Papa (Mitte): an der Kiste, an der Steckdose
-KISTE_X, KISTE_B = 12, 8
-KNAEUEL_KISTE = (16, 9)
-DOSE_X = 41
-BAUM_X = 56
+PX = 32                                        # Papas Mitte
+BX = 55                                        # Mitte des Baums
+# Lämpchen am Baum (Abstand von der Mitte, y) – links und rechts gleich: Die rechte Hälfte des Baums
+# wiederholt die Spalten der linken, das spart beim Speichern.
+BAUM_LICHTER = [(0, 4), (1, 6), (2, 8), (0, 9), (3, 10), (1, 11), (4, 12)]
 
-# Kegel, zu dem Papa eingewickelt wird: Zeile → halbe Breite (von unten nach oben gewickelt)
-KEGEL = [(13, 4), (12, 4), (11, 3), (10, 3), (9, 3), (8, 2), (7, 2), (6, 2), (5, 2)]
+ZIEHEN, DREHEN, GEFANGEN, AN, AUS = 30, 80, 128, 170, 235      # Beginn der Abschnitte
 
-# ── Ablauf ─────────────────────────────────────────────────────────
-NEHMEN = (20, 35)                              # holt das Knäuel aus der Kiste
-SCHUETTELN = (35, 55)
-WICKELN = (55, 127)                            # neun Windungen à 8 Bilder
-STERN_FLUG = (127, 137)
-VERDUTZT = (137, 145)
-HUEPFEN = (145, 160)                           # fünf Hüpfer à 3 Bilder zur Steckdose
-AN = 161                                       # Stecker drin: Licht an
-FREUDE = (205, 211)                            # Freudenhüpfer, der Stecker fällt heraus
-ABWICKELN = (211, 231)
-ZURUECK = (231, 245)
-ABLEGEN = (245, 255)
-
-# Papa, fünf Spalten, Mitte = Spalte 2, Zeilen 2 bis 13. h Haar, s Haut, a Auge, m Mund,
-# j Pulli, p Hose, k Schuh
-VORN = [".hhh.", ".asa.", ".sss.", "jjjjj", "jjjjj", "jjjjj", "jjjjj", "sjjjs",
-        ".ppp.", ".ppp.", ".p.p.", "kk.kk"]
-VORN_HAELT = [".hhh.", ".asa.", ".sss.", "jjjjj", "jjjjj", "jjjjj", "jsssj", "jjjjj",
-              ".ppp.", ".ppp.", ".p.p.", "kk.kk"]
-HINTEN = [".hhh.", ".hhh.", ".sss.", "jjjjj", "jjjjj", "jjjjj", "jjjjj", "jjjjj",
-          ".ppp.", ".ppp.", ".p.p.", "kk.kk"]
-# von der Seite (Blick nach rechts), die Arme halten das Knäuel vor sich
-SEITE = [[".hhh..", ".hsa..", ".hss..", ".jjj..", ".jjj..", ".jjjjs", ".jjj..", ".jjj..",
-          ".ppp..", ".ppp..", ".p.p..", ".k.kk."],
-         [".hhh..", ".hsa..", ".hss..", ".jjj..", ".jjj..", ".jjjjs", ".jjj..", ".jjj..",
-          ".ppp..", ".ppp..", "..pp..", "..kk.."]]
+KNAEUEL = [[".KK.K", "K.aK.", "KK.KK", ".Kb.K", "K.KKc"],
+           ["K.KK.", ".Ka.K", "KK.KK", "K.bK.", ".KK.c"]]
+KNOTEN = ["K.K", ".a.", "K.K"]
 
 
-def papa(bild, cx, zeilen, farben, links=False, y0=2):
+def licht(i, an, f):
+    """Farbe des Lämpchens i: aus (matt), halb oder an (funkelt in drei Gruppen)."""
+    farbe = LICHTER[i % len(LICHTER)]
+    if an == 0:
+        return dimmen(farbe, 0.3)
+    if an < 1:
+        return dimmen(farbe, 0.5)
+    return farbe if (f // 6 + i) % 3 else dimmen(farbe, 0.45)
+
+
+def muster(bild, x0, y0, zeilen, an, f):
+    """Knäuel oder Knoten aus Kabel (K) und Lämpchen (a, b, c)."""
     for dy, zeile in enumerate(zeilen):
         for dx, c in enumerate(zeile):
-            if c != ".":
-                bild.setze(cx - (dx - 2) if links else cx + (dx - 2), y0 + dy, farben[c])
+            if c == "K":
+                bild.setze(x0 + dx, y0 + dy, KABEL)
+            elif c != ".":
+                bild.setze(x0 + dx, y0 + dy, licht(ord(c) - 97, an, f))
 
 
-def birnchen(zeile, halb):
-    """Birnchen einer Kegelzeile: jede dritte Spalte, von Zeile zu Zeile versetzt."""
-    return [dx for dx in range(-halb, halb + 1) if (dx + zeile) % 3 == 0]
+def strang(bild, x0, y0, x1, y1, an, f, versatz=0):
+    """Stück Kette als Linie, jedes dritte Pixel ein Lämpchen."""
+    n = max(abs(x1 - x0), abs(y1 - y0), 1)
+    for i in range(n + 1):
+        farbe = licht(i // 3 + versatz, an, f) if i % 3 == 1 else KABEL
+        bild.setze(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, farbe)
 
 
-def kegel(bild, cx, reihen, an, f, y_auf=0):
-    for i, (y, halb) in enumerate(KEGEL[:reihen]):
-        bild.rechteck(cx - halb, y - y_auf, 2 * halb + 1, 1, KABEL)
-        for dx in birnchen(y, halb):
-            k = ((dx + 6) // 3 + y) % len(BIRNEN)
-            if an is None:
-                farbe = dimmen(BIRNEN[k], 0.3)
-            elif an:
-                farbe = WEISS                          # Aufblitzen beim Einstecken
-            else:
-                farbe = BIRNEN[(k + f // 3) % len(BIRNEN)]
-            bild.setze(cx + dx, y - y_auf, farbe)
+def boden_kabel(bild, x_von, an, f):
+    """Die Kette liegt vom Baum bis zu Papa auf dem Boden."""
+    for x in range(x_von, BX - 5):
+        bild.setze(x, 13, licht(x // 4 % 2, an, f) if x % 4 == 1 else KABEL)     # zwei Farben im Wechsel: Spalten wiederholen sich
 
 
-def knaeuel(bild, x, y, r, f, wackeln=False):
-    """Kabelknäuel: grüne Kugel mit abstehenden Schlaufen und dunklen Birnchen."""
-    if r <= 0:
-        return
-    if wackeln:
-        x += (-1, 0, 1, 0)[(f // 2) % 4]
-    bild.kreis(x, y, r, KABEL)
-    if r >= 1.5:
-        for dx, dy in ((-r - 1, -1), (r + 1, 1), (0, -r - 1)):
-            bild.setze(x + dx, y + dy, KABEL)
-        for k, (dx, dy) in enumerate(((-1, 0), (1, -1), (0, 1))):
-            bild.setze(x + dx, y + dy, dimmen(BIRNEN[k], 0.3))
+def ring(bild, cx, y, lage, k, drehung, an, f):
+    """Eine Schlinge um Papa: sieben Pixel breit, schräg (lage ±1) oder flach (0)."""
+    for i in range(7):
+        v = (-1, -1, 0, 0, 0, 1, 1)[i] * lage
+        j = i + 2 * k + drehung
+        bild.setze(cx - 3 + i, y + v, licht(k + j // 4, an, f) if j % 4 == 0 else KABEL)
 
 
-def stern(bild, x, y, farbe):
-    bild.setze(x, y, farbe)
-    bild.rechteck(x - 1, y + 1, 3, 1, farbe)
+def papa(bild, cx, dy, blick, arme, lacht=False):
+    """Papa, elf Pixel hoch. blick: 0 vorn, 1 rechts, 2 Rücken, 3 links. arme: Linien Schulter → Hand."""
+    y = 3 + dy
+    bild.rechteck(cx - 1, y, 3, 1, HAAR)
+    gesicht = [(AUGE, HAUT, AUGE), (HAAR, HAUT, AUGE), (HAAR, HAAR, HAAR), (AUGE, HAUT, HAAR)][blick]
+    for i, farbe in enumerate(gesicht):
+        bild.setze(cx - 1 + i, y + 1, farbe)
+    bild.rechteck(cx - 1, y + 2, 3, 1, HAUT)
+    if lacht:
+        bild.setze(cx, y + 2, MUND)
+    bild.rechteck(cx - 2, y + 3, 5, 4, PULLI)
+    bild.rechteck(cx - 2, y + 7, 5, 1, HOSE)
+    for x in (cx - 2, cx - 1, cx + 1, cx + 2):
+        bild.rechteck(x, y + 8, 1, 2, HOSE)
+        bild.setze(x, y + 10, SCHUH)
+    for x0, y0, x1, y1 in arme:
+        bild.linie(x0, y0 + dy, x1, y1 + dy, AERMEL)
+        bild.setze(x1, y1 + dy, HAUT)
+
+
+def stube(bild, f, an):
+    """Boden, Fenster mit einer Flocke, Truhe, Baum mit der halben Kette."""
+    bild.rechteck(0, 14, 64, 1, BODEN)
+    bild.rechteck(0, 15, 64, 1, BODEN_UNTEN)
+    bild.rechteck(3, 1, 11, 8, RAHMEN)
+    bild.rechteck(4, 2, 4, 6, SCHEIBE)
+    bild.rechteck(9, 2, 4, 6, SCHEIBE)
+    bild.setze(11, 2 + f % 51 * 5 // 51, FLOCKE)                     # eine Flocke fällt draußen
+    bild.rechteck(3, 4, 11, 1, RAHMEN)
+    bild.rechteck(4, 7, 4, 1, FLOCKE)                                # Schnee auf dem Sims
+    bild.rechteck(9, 7, 4, 1, FLOCKE)
+    bild.rechteck(3, 11, 11, 3, KISTE)                               # Truhe, so breit wie das Fenster
+    bild.rechteck(3, 11, 11, 1, KISTE_RAND)
+    for y in range(2, 13):
+        halb = (y - 1) // 2
+        bild.rechteck(BX - halb, y, 2 * halb + 1, 1, TANNE)
+    bild.setze(BX, 13, RAHMEN)
+    stern = GELB if an == 1 else (dimmen(GELB, 0.5) if an else STERN_AUS)
+    bild.setze(BX, 0, stern)
+    bild.rechteck(BX - 1, 1, 3, 1, stern)
+    for i, (dx, y) in enumerate(BAUM_LICHTER):
+        bild.setze(BX - dx, y, licht(i + 2, an, f))
+        bild.setze(BX + dx, y, licht(i + 2, an, f))
 
 
 def bilder():
     liste = []
+    haengen = [(PX - 3, 6, PX - 3, 9), (PX + 3, 6, PX + 3, 9)]
     for f in range(255):
-        an = f >= AN and f < FREUDE[0] + 2
-        bild = Bild(WAND_WARM if an else WAND)
-        bild.rechteck(0, 14, 64, 2, DIELE)
-        # Sofa, Kiste, Steckdose, kahler Baum
-        bild.rechteck(0, 6, 2, 8, SOFA)
-        bild.rechteck(2, 10, 5, 4, SOFA)
-        bild.rechteck(7, 8, 2, 6, SOFA)
-        bild.rechteck(DOSE_X, 11, 2, 2, DOSE)
-        for y in range(2, 13):
-            halb = (y - 1) // 3 + (y % 3 == 0)
-            bild.rechteck(BAUM_X - halb, y, 2 * halb + 1, 1, TANNE)
-        bild.setze(BAUM_X, 13, STAMM)
-        bild.rechteck(BAUM_X - 1, 13, 1, 1, FUSS)
-        bild.rechteck(BAUM_X + 1, 13, 1, 1, FUSS)
+        an = 0
+        if f >= AN and f < AUS or f - GEFANGEN in (34, 35, 38, 39):
+            an = 1
+        elif AUS <= f < AUS + 2:
+            an = 0.5
+        bild = Bild(WAND_HELL if an == 1 else SCHWARZ)
+        stube(bild, f, an)
 
-        farben = {"h": HAAR, "s": HAUT, "a": AUGE, "m": MUND, "j": PULLI, "p": HOSE, "k": SCHUH}
-        knaeuel_ort = None                       # (x, y, r, wackeln)
-        cx = X_START
-        if f < NEHMEN[0]:                                            # steht vor der Kiste
-            papa(bild, cx, VORN, farben)
-            knaeuel_ort = (*KNAEUEL_KISTE, 2.5, False)
-        elif f < NEHMEN[1]:                                          # holt das Knäuel heraus
-            t = (f - NEHMEN[0]) / (NEHMEN[1] - NEHMEN[0])
-            papa(bild, cx, SEITE[0], farben, links=True)
-            hx, hy = cx - 4, 7
-            knaeuel_ort = (round(KNAEUEL_KISTE[0] + (hx - KNAEUEL_KISTE[0]) * t),
-                           round(KNAEUEL_KISTE[1] + (hy - KNAEUEL_KISTE[1]) * t - 2 * math.sin(math.pi * t)),
-                           2.5, False)
-        elif f < SCHUETTELN[1]:                                      # schüttelt ratlos
-            papa(bild, cx, VORN_HAELT, farben)
-            knaeuel_ort = (cx, 8, 2.5, True)
-        elif f < WICKELN[1]:                                         # dreht sich ein
-            t = f - WICKELN[0]
-            reihen = t // 8
-            ansicht = (t // 2) % 4
-            r = 2.5 * (1 - reihen / 9)
-            if ansicht == 0:
-                papa(bild, cx, SEITE[0], farben)
-                knaeuel_ort = (cx + 4, 7, r, False)
-            elif ansicht == 1:
-                papa(bild, cx, VORN_HAELT, farben)
-                knaeuel_ort = (cx, 8, r, False)
-            elif ansicht == 2:
-                papa(bild, cx, SEITE[0], farben, links=True)
-                knaeuel_ort = (cx - 4, 7, r, False)
+        if f < ZIEHEN - 3:                                           # ratlos mit dem Knäuel
+            wippen = (f // 7) % 2
+            kx, ky = PX + 4, 6 + wippen
+            boden_kabel(bild, kx + 5, an, f)
+            links = (PX - 3, 6, PX - 2, 3 - (f // 3) % 2) if 9 <= f < 24 else haengen[0]
+            papa(bild, PX, 0, 1, [links, (PX + 2, 7, kx, ky + 2)])
+            muster(bild, kx, ky, KNAEUEL[wippen], an, f)
+            bild.linie(kx + 4, ky + 5, kx + 4, 13, KABEL)
+        elif f < ZIEHEN:                                             # nimmt es in beide Hände
+            kx = PX + 2 - (f - ZIEHEN + 3) * 2
+            boden_kabel(bild, PX + 6, an, f)
+            papa(bild, PX, 0, 0, [(PX - 3, 6, PX - 4, 8), (PX + 3, 6, PX + 4, 8)])
+            muster(bild, kx, 6, KNAEUEL[0], an, f)
+            bild.linie(PX + 5, 9, PX + 5, 13, KABEL)
+        elif f < DREHEN:                                             # zerrt an beiden Enden
+            c = min(f - ZIEHEN, 47) % 16
+            w = 5 if c < 6 else (6 if c < 8 else 7)
+            hy = 8 if w == 5 else 7
+            ruck = (0, -1, 0, 1)[(c // 2) % 4] if w == 7 else 0
+            boden_kabel(bild, PX + w + 2, an, f)
+            papa(bild, PX, 0, 0, [(PX - 3, 6, PX - w + ruck, hy), (PX + 3, 6, PX + w + ruck, hy)])
+            if w == 5:                                               # locker: großes Knäuel vor dem Bauch
+                muster(bild, PX - 2, 7, KNAEUEL[(f // 3) % 2], an, f)
+                bild.setze(PX - 4, 8, KABEL)
+                bild.setze(PX - 3, 8, KABEL)
+                bild.setze(PX + 3, 8, KABEL)
+                bild.setze(PX + 4, 8, KABEL)
+            else:                                                    # straff: Strang mit kleinem Knoten
+                strang(bild, PX - w + 1 + ruck, 7, PX + w - 1 + ruck, 7, an, f)
+                muster(bild, PX - 1 + ruck, 6, KNOTEN, an, f)
+            bild.linie(PX + w + ruck, hy + 1, PX + w + 1, 13, KABEL)
+        elif f < GEFANGEN:                                           # der Knoten platzt, Papa dreht sich ein
+            s = f - DREHEN
+            blick = (s // 4) % 4
+            ringe = 0 if s < 6 else (1 if s < 20 else (2 if s < 34 else 3))
+            if s < 20:                                               # Arme fliegen hoch
+                hoch = 4 - (s // 2) % 2
+                arme = [(PX - 3, 6, PX - 5, hoch), (PX + 3, 6, PX + 5, hoch)]
             else:
-                papa(bild, cx, HINTEN, farben)
-            kegel(bild, cx, reihen, None, f)
-            if knaeuel_ort and reihen < 9:                           # Strang vom Knäuel zur Windung
-                y, halb = KEGEL[reihen]
-                seite = 1 if knaeuel_ort[0] >= cx else -1
-                bild.linie(knaeuel_ort[0], knaeuel_ort[1], cx + seite * halb, y, KABEL)
-        else:
-            reihen, y_auf, licht, stecker, stern_ort = 9, 0, None, None, (cx, 1)
-            augen = ".asa."
-            if f < STERN_FLUG[1]:
-                t = (f - STERN_FLUG[0]) / (STERN_FLUG[1] - STERN_FLUG[0])
-                stern_ort = (round(cx + 3 - 3 * t), round(8 - 7 * t - 3 * math.sin(math.pi * t)))
-                stecker = cx + 6
-            elif f < VERDUTZT[1]:
-                augen = ".aas." if (f // 3) % 2 else ".saa."
-                stecker = cx + 6
-            elif f < HUEPFEN[1]:
-                t = f - HUEPFEN[0]
-                cx = X_START + 2 * (t // 3) + (1 if t % 3 else 0)
-                y_auf = 1 if t % 3 == 1 else 0
-                stecker = cx + 6
-            elif f < ABWICKELN[0]:
-                cx = X_DOSE
-                licht = (f < AN + 2) if f >= AN else None
-                if FREUDE[0] <= f < FREUDE[1]:
-                    y_auf = 1 if f - FREUDE[0] in (1, 2, 3) else 0
-                if f >= AN and f < FREUDE[0] + 2:
-                    licht = f < AN + 2
-                    stecker = "drin"
-                else:
-                    licht = None
-                    stecker = DOSE_X - 1
-            if f >= ABWICKELN[0]:
-                cx = X_DOSE if f < ZURUECK[0] else X_START + round((X_DOSE - X_START) * (1 - (f - ZURUECK[0]) / (ZURUECK[1] - ZURUECK[0])))
-            if f < ABWICKELN[0]:
-                farben["a"] = AUGE
-                kopf = [".hhh.", augen, ".sms." if licht is not None and not licht else ".sss."]
-                papa(bild, cx, kopf, farben, y0=2 - y_auf)
-                kegel(bild, cx, reihen, licht, f, y_auf)
-                hell = licht is not None
-                stern(bild, cx if f >= STERN_FLUG[1] else stern_ort[0], stern_ort[1] - (y_auf if f >= STERN_FLUG[1] else 0),
-                      (GELB if (f // 4) % 3 else WEISS) if hell else dimmen(GELB, 0.4))
-                if stecker == "drin":
-                    bild.rechteck(cx + 5, 13, DOSE_X - cx - 5, 1, KABEL)
-                    bild.setze(DOSE_X - 1, 12, KABEL)
-                    bild.setze(DOSE_X, 12, STECKER)
-                elif stecker is not None:
-                    bild.rechteck(cx + 5, 13, max(0, stecker - cx - 5), 1, KABEL)
-                    bild.rechteck(stecker, 13, 2, 1, STECKER)
-            elif f < ABWICKELN[1]:                                   # wirbelt sich heraus
-                t = f - ABWICKELN[0]
-                reihen = max(0, 9 - (t * 9) // 18)
-                ansicht = (t // 1) % 4
-                zeilen = [SEITE[0], VORN_HAELT, SEITE[0], HINTEN][ansicht]
-                papa(bild, cx, zeilen, farben, links=ansicht == 2)
-                kegel(bild, cx, reihen, None, f)
-                knaeuel_ort = (cx + 4, 7, 2.5 * (1 - reihen / 9), False)
-            elif f < ZURUECK[1]:                                     # trägt das Knäuel zurück
-                papa(bild, cx, SEITE[(f // 2) % 2], farben, links=True)
-                knaeuel_ort = (cx - 4, 7, 2.5, False)
-            else:                                                    # legt es in die Kiste
-                t = (f - ABLEGEN[0] + 1) / (ABLEGEN[1] - ABLEGEN[0])
-                papa(bild, cx, SEITE[0], farben, links=True)
-                hx, hy = cx - 4, 7
-                knaeuel_ort = (round(hx + (KNAEUEL_KISTE[0] - hx) * t),
-                               round(hy + (KNAEUEL_KISTE[1] - hy) * t - 2 * math.sin(math.pi * t)),
-                               2.5, False)
-        if knaeuel_ort:
-            knaeuel(bild, knaeuel_ort[0], knaeuel_ort[1], knaeuel_ort[2], f, knaeuel_ort[3])
-        bild.rechteck(KISTE_X, 10, KISTE_B, 4, KISTE)                # Kiste vor dem Knäuel
-        bild.rechteck(KISTE_X, 10, KISTE_B, 1, KISTE_RAND)
+                arme = haengen
+            papa(bild, PX, 0, blick, arme)
+            if s < 6:                                                # Strang fliegt über den Kopf
+                strang(bild, PX - 5, 3, PX - 2, 1, an, f)
+                strang(bild, PX - 1, 0, PX + 1, 0, an, f, 1)
+                strang(bild, PX + 2, 1, PX + 5, 3, an, f, 2)
+                bild.linie(PX + 6, 5, PX + 8, 13, KABEL)
+                boden_kabel(bild, PX + 9, an, f)
+            else:
+                boden_kabel(bild, PX + 4, an, f)
+            lage = (1, 0, -1, 0)[blick]
+            for k in range(ringe):
+                ring(bild, PX, 7 + 2 * k, lage, k, s // 2, an, f)
+            if s >= 42:
+                kopfschlinge(bild, PX, 0, an, f)
+        elif f < AUS + 2:                                            # gefangen, zappelt – dann leuchtet alles
+            d = f - GEFANGEN
+            dx = dy = 0
+            arme = haengen
+            blick = 0
+            if d < 24:                                               # zappelt und hüpft
+                dx = (0, 1, 0, -1)[(d // 3) % 4]
+                dy = -1 if d % 12 in (3, 4, 5) else 0
+            elif AN + 6 <= f < AUS:                                  # freut sich: Hände hoch, hüpft
+                e = f - AN
+                dy = -1 if e % 16 in (0, 1, 2) else 0
+                arme = [(PX - 3, 7, PX - 4, 5), (PX + 3, 7, PX + 4, 5)]
+                blick = 1 if 36 <= e < 48 else 0
+            boden_kabel(bild, PX + 4, an, f)
+            papa(bild, PX + dx, dy, blick, arme, lacht=f >= AN)
+            for k in range(3):
+                ring(bild, PX + dx, 7 + 2 * k + dy, 1, k, 0, an, f)
+            kopfschlinge(bild, PX + dx, dy, an, f)
+        else:                                                        # Licht aus, Schlingen rutschen, Knäuel aufheben
+            g = f - AUS
+            if g < 8:                                                # Schlingen rutschen zu Boden
+                boden_kabel(bild, PX + 4, an, f)
+                papa(bild, PX, 0, 0, haengen)
+                for k in range(3):
+                    y = min(12, 7 + 2 * k + g - 1)
+                    ring(bild, PX, y, 1 if y < 12 else 0, k, 0, an, f)
+            else:                                                    # hebt das Knäuel auf
+                a = max(0, g - 9) / 11
+                kx, ky = PX - 2 + round(6 * a), 9 - round(3 * a)
+                boden_kabel(bild, kx + 5, an, f)
+                papa(bild, PX, 0, 1, [haengen[0], (PX + 2, 7, max(kx, PX + 3), ky + 2)])
+                muster(bild, kx, ky, KNAEUEL[0], an, f)
+                if ky + 5 <= 13:
+                    bild.linie(kx + 4, ky + 5, kx + 4, 13, KABEL)
         liste.append(bild)
     return liste
+
+
+def kopfschlinge(bild, cx, dy, an, f):
+    """Eine Schlinge liegt über Papas Kopf, obenauf ein Lämpchen."""
+    for dx, y in ((-2, 3), (-1, 2), (1, 2), (2, 3)):
+        bild.setze(cx + dx, y + dy, KABEL)
+    bild.setze(cx, 2 + dy, licht(1, an, f))

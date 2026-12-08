@@ -98,9 +98,9 @@ Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und 
 In einer Bude mit Lichterkette stehen drei große Wachsbäder, rot, gelb und blau. Ein Kind mit grüner Bommelmütze taucht einen dünnen Docht erst ins rote, dann weniger tief ins gelbe und ins blaue Bad; die Kerze wird Schicht für Schicht dicker und bekommt drei bunte Bänder. Zum Schluss brennt sie, das Kind hüpft vor Freude und läuft mit ihr davon.  
 *In a stall with a string of lights stand three large wax baths, red, yellow and blue. A child in a green bobble hat dips a thin wick first into the red bath, then less deeply into the yellow and the blue; layer by layer the candle grows thicker and gets three coloured bands. Finally it is lit, the child hops for joy and runs off with it.*
 
-**[`kinderkarussell`](kinderkarussell_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/kinderkarussell_64x16_vorschau.gif)  
-Ein kleines Karussell auf dem Weihnachtsmarkt mit Feuerwehrauto, Pferd und Schwan, auf jedem sitzt ein Kind. Es läuft an, dreht sich, und die Kinder winken.  
-*A small carousel at the Christmas market with a fire engine, a horse and a swan, each carrying a child. It starts up, turns, and the children wave.*
+**[`kinderkarussell`](kinderkarussell_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/kinderkarussell_64x16_vorschau.gif)  
+Ein Kinderkarussell mit rot-weiß gestreiftem, verschneitem Dach und blinkender Lichterkante dreht sich einmal um die goldene Säule. Vorn ziehen groß ein rotes Feuerwehrauto mit Blaulicht, ein weißes Pferd an der Stange und ein weißer Schwan von links nach rechts vorbei, auf jedem sitzt ein winkendes Kind. Hinten fahren die Figuren als dunkle Schatten zurück.  
+*A children's carousel with a red-and-white striped, snow-covered roof and a blinking row of lights turns once around its golden pillar. In front a red fire engine with a blue light, a white horse on its pole and a white swan pass large from left to right, each carrying a waving child. Behind, the figures travel back as dark shadows.*
 
 **[`kranz_binden`](kranz_binden_64x16.gif)** · 66.6 KB · [Vorschau / preview](../vorschau/kranz_binden_64x16_vorschau.gif)  
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
@@ -118,9 +118,9 @@ Am Marktstand verziert die Bäckerin ein großes Lebkuchenherz mit Zuckerguss-Kr
 Zwei Nachbarn überbieten sich mit Weihnachtsbeleuchtung, jedes Mal mit erhobenen Armen. Am Strommast zwischen den Häusern fliegt am Ende die Sicherung raus, und alles ist dunkel.  
 *Two neighbours try to outdo each other with Christmas lights, raising their arms in triumph each time. In the end the fuse on the pole between the houses blows and everything goes dark.*
 
-**[`lichterkette_entwirren`](lichterkette_entwirren_64x16.gif)** · 61.6 KB · [Vorschau / preview](../vorschau/lichterkette_entwirren_64x16_vorschau.gif)  
-Papa holt das Kabelknäuel aus der Weihnachtskiste und will die Lichterkette entwirren. Dabei dreht er sich und wickelt sich selbst ein – und als er den Stecker einsteckt, leuchtet er wie ein Christbaum.  
-*Dad pulls the tangled cable out of the Christmas box and tries to untangle the fairy lights. He spins round and wraps himself up – and when he plugs it in, he lights up like a Christmas tree.*
+**[`lichterkette_entwirren`](lichterkette_entwirren_64x16.gif)** · 75.8 KB · [Vorschau / preview](../vorschau/lichterkette_entwirren_64x16_vorschau.gif)  
+In der Weihnachtsstube mit Fenster, Truhe und Tannenbaum hält Papa das Knäuel der Lichterkette, kratzt sich am Kopf und zerrt dreimal an beiden Enden, bis der Knoten platzt und er sich beim Drehen selbst von den Beinen bis zum Kopf einwickelt. Er zappelt, die Kette flackert kurz, dann leuchten Baum, Stern, das Kabel am Boden und der eingewickelte Papa bunt, und er hüpft mit erhobenen Händen. Zum Schluss geht das Licht aus, die Schlingen rutschen zu Boden und Papa hebt das Knäuel wieder auf.  
+*In the Christmas parlour with window, chest and fir tree, Dad holds the tangled ball of fairy lights, scratches his head and tugs three times at both ends until the knot bursts and he spins and wraps himself up from legs to head. He wriggles, the chain flickers briefly, then the tree, the star, the cable on the floor and the wrapped-up Dad all glow in colour, and he hops with raised hands. Finally the lights go out, the loops slide to the floor and Dad picks the tangle up again.*
 
 **[`linzer_augen`](linzer_augen_64x16.gif)** · 69.6 KB · [Vorschau / preview](../vorschau/linzer_augen_64x16_vorschau.gif)  
 Auf vier Plätzchenböden kommt ein Klecks rote Marmelade, darauf Deckel mit zwei Augen und einem Mund. Puderzucker rieselt, und die roten Gesichter leuchten.  

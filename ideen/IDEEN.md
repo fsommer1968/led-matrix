@@ -111,7 +111,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 79 | feldbergturm | HEIMAT | Schwarzwald | Wanderer kämpfen sich im Schneetreiben zum Gipfelturm, die Sicht klart auf, Sonne | Fable xhigh | gebaut |
 | 80 | dachlawine | WINTER_NEU | Im verschneiten Dorf | Schnee rutscht vom Dach auf einen Passanten, der als Schneemann wieder auftaucht | Fable xhigh | gebaut |
 | 81 | glatteis | WINTER_NEU | Im verschneiten Dorf | Passant schlittert komisch über Glatteis, der Streumann kommt zu spät | Fable xhigh | gebaut |
-| 82 | lichterkette_entwirren | FEST_NEU | Weihnachtsstube | Papa entwirrt die Lichterkette, verheddert sich selbst, am Ende leuchtet alles | Opus 5.5 hoch | eingespielt |
+| 82 | lichterkette_entwirren | FEST_NEU | Weihnachtsstube | Papa entwirrt die Lichterkette, verheddert sich selbst, am Ende leuchtet alles | Fable xhigh | gebaut |
 | 83 | lichterduell | FEST_NEU | Im verschneiten Dorf | Zwei Nachbarn überbieten sich mit Lichtern, am Ende fliegt die Sicherung raus | Opus 5.5 hoch | eingespielt |
 | 84 | eisblumen | WINTER_NEU | Weihnachtsstube | Eisblumen wachsen an der Scheibe, ein Kind haucht ein Guckloch hinein | Opus 5.5 hoch | eingespielt |
 | 85 | stiefel_putzen | FEST_NEU | Weihnachtsstube | Kind putzt am Abend vor dem 6.12. die Stiefel, morgens sind sie voller Süßigkeiten | Opus 5.5 hoch | eingespielt |
@@ -119,7 +119,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 87 | kaminholz | WINTER_NEU | Weihnachtsstube | Opa trägt Scheite herein, das Feuer lodert auf, die Katze streckt sich | Opus 5.5 hoch | eingespielt |
 | 88 | kerzenziehen | FEST_NEU | Weihnachtsmarkt | Kinder tauchen am Stand Kerzen in bunte Wachsbäder, Schicht für Schicht | Fable xhigh | gebaut |
 | 89 | gebrannte_mandeln | FEST_NEU | Weihnachtsmarkt | Kupferpfanne, der Händler rührt, Duftwolke, die Tüte wird gefüllt | Opus 5.5 hoch | eingespielt |
-| 90 | kinderkarussell | FEST_NEU | Weihnachtsmarkt | Kleines Karussell mit Feuerwehrauto, Pferd und Schwan, Kinder winken | Opus 5.5 hoch | eingespielt |
+| 90 | kinderkarussell | FEST_NEU | Weihnachtsmarkt | Kleines Karussell mit Feuerwehrauto, Pferd und Schwan, Kinder winken | Fable xhigh | gebaut |
 | 91 | kasperle | FEST_NEU | Weihnachtsmarkt | Puppentheater: eine Handpuppe jagt ein Drächlein, die Kinder jubeln | Opus 5.5 hoch | eingespielt |
 | 92 | lebkuchenherz | FEST_NEU | Weihnachtsmarkt | Herz wird mit Zuckerguss-Kringeln verziert (ohne Text) und überreicht | Opus 5.5 hoch | eingespielt |
 | 93 | zimtsterne | FEST_NEU | Weihnachtsbäckerei | Ausstechen, weiß glasieren, Stern für Stern aufs Blech | Fable xhigh | gebaut |
