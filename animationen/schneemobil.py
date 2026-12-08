@@ -1,86 +1,91 @@
-"""Schneemobil: Weite verschneite Ebene im hohen Norden unter klarem Himmel, tief am Horizont eine
-blasse Wintersonne hinter flachen Fjällhügeln. Ein knallgelbes Schneemobil mit roter Seite, Kufe und
-Raupe saust von links nach rechts, auf dem Sitz der Fahrer in roter Jacke mit weißem Helm und
-blauem Visier; hinter der Raupe weht eine lange Schneefahne. Es klettert eine Schneewelle hinauf,
-hebt ab (die Federung streckt sich), fliegt ein Stück, landet federnd und lässt den Schnee nach
-beiden Seiten spritzen. Die Kamera zieht mit: der Boden mit Welle und Markierstangen wandert nach
-links, die Hügel hinten nur halb so schnell (Parallaxe), die Sonne steht fest. Hinter dem
-Schneemobil bleibt eine dunkle Spur, über der Welle eine Lücke; danach verweht der Wind die Spur
-langsam in Stufen, ein paar Flocken treiben über die Ebene. Die Runde geht ohne Sprung in sich
-über – 255 Bilder.
+"""Schneemobil: Polarnacht auf der weiten Schnee-Ebene. Ein rotes Schneemobil mit gelbem Streifen
+füllt ein Drittel des Bildes: der Fahrer in grüner Jacke mit weißem Helm und blauem Visier sitzt
+vorgebeugt am Lenker, vorn die weiße Kufe, hinten die Raupe, und hinter der Raupe steht eine hohe
+weiße Schneefahne. Die Kamera fährt mit, das Schneemobil bleibt die ganze Runde im Bild und hüpft
+über kleine Buckel: vorn huschen Markierstangen vorbei, dahinter ziehen Tannen und eine rote Hütte
+mit hellem Fenster, ganz hinten langsam die Fjällhügel unter Mond und Sternen. Zweimal kommt von
+rechts eine Schneewelle: das Schneemobil zieht vor, klettert mit der Nase voran hinauf, fliegt in
+weitem Bogen (unten bleibt sein Schatten, die Fahne reißt ab, die Spur auch), setzt mit der Raupe
+zuerst auf, der Fahrer duckt sich, und der Schnee spritzt nach hinten und vorn. Die Runde geht ohne
+Sprung in sich über – 255 Bilder.
 
-Anders als Pistenraupe (Nacht, Hang, Cordspur), Schneepflug (Dorfstraße) und Hundeschlitten
-(Gespann bleibt stehen, Landschaft zieht vorbei): hier fährt das Fahrzeug selbst durchs Bild, die
-Kamera folgt nur halb, und es gibt einen Sprung.
+Anders als Pistenraupe (Hang, Cordspur), Schneepflug (Dorfstraße) und Hundeschlitten (Gespann):
+hier ist das Fahrzeug groß und schnell, und es springt.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Himmel und Ebene in waagerechten Bändern, die Hügel
-als Muster von 32 Spalten, das um genau eine Musterlänge weiterzieht (der Boden um zwei Stangen-
-abstände), die Welle liegt am Anfang und am Ende der Runde außerhalb des Bildes, die Schneefahne
-besteht aus wenigen weißen Flecken, die Spur ist eine einzige Zeile und verweht in Blöcken.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert, und jede Spalte, die anders ist als ihre Nachbarin, kostet
+etwa 10 Bytes. Darum ist das Schneemobil aus Spaltenpaaren gebaut, die Schneefahne aus fünf
+Blöcken von drei gleichen Spalten, die Hügel haben breite Stufen, der Mond ist ein Quadrat, und es
+gibt nur vier Tannen und zwei Sterne. Der Boden zieht je Bild zwei Spalten (510 je Runde), die
+Tannen eine, die Hügel eine alle drei Bilder – alles geht in 255 Bildern genau auf.
 """
 import math
 
-from basis import HAUT, WEISS, Bild, dimmen
+from basis import WEISS, Bild
 
 NAME = "schneemobil"
 TITEL = "Schneemobil im hohen Norden"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-HIMMEL = [(0, 8, 46), (0, 8, 46), (0, 8, 46), (0, 26, 86), (0, 26, 86),
-          (14, 52, 124), (14, 52, 124), (80, 74, 150), (80, 74, 150)]   # Zeilen 0–8: klar, unten heller
-SONNE = (255, 175, 60)
-KAMM = (120, 136, 192)                         # Hügelkamm hinten
-FERN = (36, 48, 98)                            # Hügel, dunkel (große Fläche)
-HORIZONT = (104, 116, 170)                     # Zeile 9: ferne Ebene, etwas heller
-EBENE = (74, 86, 138)                          # Ebene, gedämpft (große Fläche)
-KANTE = (215, 225, 250)                        # Kamm der Schneewelle
-WELLE_FARBE = (128, 140, 192)
-SPUR = [(34, 42, 88), (50, 60, 108), (62, 74, 124)]   # frische Spur, dann zwei Stufen beim Verwehen
-STANGE = (150, 150, 170)
-STANGE_KOPF = (240, 20, 20)
+HIMMEL = (0, 4, 36)
 STERN = (255, 240, 200)
-STERNE = [(9, 0, 0, 51), (31, 1, 20, 85)]      # x, y, Phase, Periode (teilt 255)
+STERN_MATT = (120, 112, 96)
+STERNE = [(7, 1, 0, 51), (42, 0, 20, 85)]      # x, y, Phase, Periode (teilt 255)
+MOND = (240, 230, 170)
+FERN = (26, 36, 88)                            # Fjällhügel, dunkel (große Fläche)
+KAMM = (104, 120, 180)                         # verschneiter Kamm
+HORIZONT = (112, 124, 178)                     # ferner Rand der Ebene
+EBENE = (66, 78, 130)                          # Ebene, gedämpft (große Fläche)
+WELLE = (150, 164, 214)                        # Schneewelle
+KANTE = (228, 236, 255)                        # ihr Kamm
+SPUR = (38, 46, 94)                            # Raupenspur und Schatten
+TANNE = (0, 95, 35)
+HUETTE = (150, 0, 20)
+FENSTER = (255, 190, 40)
+STANGE = (150, 150, 170)
+STANGE_KOPF = (255, 40, 0)
+STAUB = [WEISS, (190, 205, 240), (122, 136, 190)]      # Schneefahne: frisch, älter, verweht
 
-GELB = (255, 205, 0)                           # Schneemobil
-ROT = (235, 15, 10)
-JACKE = (230, 0, 40)
-HELM = (235, 238, 248)
-VISIER = (0, 150, 255)
-SCHEIBE = (70, 130, 190)
-SITZ = (22, 22, 30)
-KETTE = (58, 58, 74)
-GLIED = (140, 140, 160)
-KUFE = (170, 170, 192)
-
-# Schneemobil (Blick nach rechts), 14 breit, 8 hoch: Zeilen 0–5 Aufbau, 6–7 Fahrwerk.
-# h Helm, v Visier, g Gesicht, j Jacke, a Arm, w Scheibe, s Sitz, y gelb, r rot, k Raupe, l Kufe
-AUFBAU = [".....hhh......",
-          ".....hvv......",
-          "....jjjg.w....",
-          "...jjjjaaww...",
-          "..sssjjyyyyyy.",
-          ".rrrryyyyyyrr."]
-FAHRWERK = [".kkkkkkk..l..l",
-            "..kkkkk.lllll."]
-FARBEN = {"h": HELM, "v": VISIER, "g": HAUT, "j": JACKE, "a": JACKE, "w": SCHEIBE, "s": SITZ,
-          "y": GELB, "r": ROT, "k": KETTE, "l": KUFE}
+# Schneemobil mit Fahrer (Blick nach rechts), 22 breit, 10 hoch. Nachbarspalten sind möglichst
+# paarweise gleich (das spart Speicher).
+# h Helm, v Visier, j Jacke und Arm, p Hose und Stiefel, w Scheibe, r rot, y Streifen,
+# l Scheinwerfer, k Raupe, c Kufe und Strebe
+MOBIL = [".....hh...............",
+         "....hhhhvv............",
+         "....hhhhvv............",
+         "....jjjj....ww........",
+         "..jjjjjjjjjjww........",
+         "..jjjjjj....rrrrrr....",
+         "rrpppppppprrrrrrrrll..",
+         "rrrrrrrrppyyyyyyyyrr..",
+         "kkkkkkkkkk..cc......cc",
+         "kkkkkkkkkk..cccccccc.."]
+FARBEN = {"h": (240, 242, 250), "v": (0, 130, 255), "j": (0, 205, 80), "p": (30, 60, 200),
+          "w": (70, 170, 230), "r": (235, 14, 8), "y": (255, 205, 0), "l": (255, 240, 150),
+          "k": (58, 58, 74), "c": (236, 240, 255)}
+BREIT = 22
+HECK, BUG = 5, 17                              # Spalten, auf denen Raupe und Kufe aufliegen
+# Schneefahne: Blöcke von drei Spalten hinter der Raupe, vom Heck nach hinten:
+# (oberste Zeile über dem Boden, Höhe, Farbe aus STAUB) – ein Bogen, der steigt und wieder fällt
+FAHNE = [(2, 3, 0), (4, 4, 0), (6, 4, 1), (5, 3, 2), (3, 2, 2)]
+SPRITZER = [3, 5, 6, 6, 5, 4, 3, 2, 1, 1]      # Höhe des Schnees bei der Landung, Bild für Bild
 
 # ── Ablauf ─────────────────────────────────────────────────────────
 RUNDE = 255
-LOS, ENDE = 8, 150                             # Kamera zieht von LOS bis ENDE mit
-WEG = 80                                       # so weit zieht der Boden (zwei Stangenabstände)
-TEMPO = 1.2                                    # Schneemobil, Spalten je Bild (in der Welt)
-X_START = -16
-BODEN = 14                                     # Zeile, auf der die Kufe aufsetzt
-WELLE_X = 66                                   # Welle in der Welt: am Anfang rechts, am Ende links außerhalb
-WELLE = [1, 1, 2, 2, 3, 3, 3, 2, 1]
-ABSPRUNG = WELLE_X + 5                         # hier verlässt die Mitte des Schneemobils den Kamm
-STEIG, FALL = 1.0, 1 / 6                       # Wurf: Anfangsgeschwindigkeit, Schwerkraft
-STANGEN = 40                                   # Markierstangen alle 40 Spalten
-HUEGEL = [1, 1, 2, 2, 3, 3, 4, 4, 4, 3, 3, 2, 2, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 2, 2, 1, 1, 0, 0, 0, 1, 1]
-VERWEHT = 92                                   # in so vielen Bildern nach ENDE ist die Spur fort
+TEMPO = 2                                      # Boden: Spalten je Bild
+WELT = RUNDE * TEMPO                           # nach 510 Spalten ist der Boden wieder derselbe
+BODEN = 14                                     # Zeile, auf der Raupe und Kufe laufen
+X0, VOR = 20, 5                                # Platz im Bild; vor dem Sprung zieht es so weit vor
+# Wellen: Bild des Absprungs, Länge und Höhe der Rampe, Steigen und Schwerkraft im Flug
+WELLEN = [(70, 18, 3, 0.36, 0.032), (190, 12, 2, 0.30, 0.040)]
+HOPSER = (4, 5, 21, 22, 38, 39)                 # kleine Buckel: so oft je 51 Bilder hüpft es eine Zeile
+STANGEN = 102                                  # Markierstangen alle 102 Spalten
+TANNEN = [40, 82, 125, 133]                # in der mittleren Ebene (255 Spalten je Runde)
+HUETTE_X = 205
+# Fjällhügel: (Höhe, Breite), zusammen 85 Spalten, breite Stufen
+HUEGEL = [h for h, b in [(1, 17), (2, 20), (3, 14), (2, 12), (1, 12), (0, 10)]
+          for _ in range(b)]
 
 
 def glatt(t):
@@ -88,132 +93,148 @@ def glatt(t):
     return t * t * (3 - 2 * t)
 
 
-def kamera(f):
-    return WEG * glatt((f - LOS) / (ENDE - LOS))
+def flugdauer(hoch, steig, fall):
+    """Bilder vom Absprung bis zum Aufsetzen (aufgerundet)."""
+    return math.ceil((steig + math.sqrt(steig ** 2 + 2 * fall * hoch)) / fall)
 
 
-def welt_x(f):
-    return X_START + TEMPO * (f - LOS)
+SPRUENGE = [(ab, ab + flugdauer(hoch, steig, fall), lang, hoch, steig, fall)
+            for ab, lang, hoch, steig, fall in WELLEN]
 
 
-def boden(gx):
-    i = gx - WELLE_X
-    return WELLE[i] if 0 <= i < len(WELLE) else 0
+def platz(f):
+    """Linke Spalte des Schneemobils: vor der Welle zieht es vor, nach der Landung fällt es zurück."""
+    f %= RUNDE
+    d = max(glatt((f - (ab - 48)) / 40) * (1 - glatt((f - land - 5) / 40)) for ab, land, *_ in SPRUENGE)
+    return X0 + round(VOR * d)
 
 
-T_AB = LOS + (ABSPRUNG - 7 - X_START) / TEMPO        # Absprung (Bildnummer, nicht ganzzahlig)
-H_AB = boden(ABSPRUNG)
-FLUG = (STEIG + math.sqrt(STEIG ** 2 + 2 * FALL * H_AB)) / FALL
-T_LAND = T_AB + FLUG
+# Kamm jeder Welle in der Welt: dort steht die Raupe im Bild des Absprungs
+KAEMME = [TEMPO * ab + platz(ab) + HECK for ab, *_ in SPRUENGE]
 
 
-def hoehe(f):
-    """Höhe des Schneemobils über der Ebene und ob es fliegt."""
-    if T_AB <= f < T_LAND:
-        t = f - T_AB
-        return H_AB + STEIG * t - FALL * t * t / 2, True
-    return boden(round(welt_x(f)) + 7), False
+def welle(wx):
+    """Höhe der Schneewelle an der Weltspalte wx (0 = Ebene)."""
+    wx %= WELT
+    for kamm, (_, _, lang, hoch, _, _) in zip(KAEMME, SPRUENGE):
+        d = wx - (kamm - lang)
+        if 0 < d <= lang:
+            return math.ceil(d * hoch / lang)
+    return 0
 
 
-def zufall(n):
-    return (n * 2654435761 >> 7) % 1000 / 1000
+def lage(f):
+    """Höhe der Raupe über der Ebene, wie weit die Nase höher steht, ob es fliegt, Bilder seit der Landung."""
+    f %= RUNDE
+    xr = TEMPO * f + platz(f) + HECK
+    seit = 99
+    for kamm, (ab, land, lang, hoch, steig, fall) in zip(KAEMME, SPRUENGE):
+        if ab < f < land:
+            t = f - ab
+            h = max(0.0, hoch + steig * t - fall * t * t / 2)
+            return h, (2 if t < 0.35 * (land - ab) else 1), True, 99
+        if land <= f < land + 12:
+            seit = f - land
+        if kamm - lang - (BUG - HECK) < xr <= kamm:           # Nase oder Raupe auf der Rampe
+            hinten = welle(xr)
+            vorn = welle(xr + BUG - HECK) if xr + BUG - HECK <= kamm else hinten + 2
+            return hinten, vorn - hinten, False, 99
+    ruhig = all(not ab - 14 < f < land + 10 for ab, land, *_ in SPRUENGE)
+    return (1 if ruhig and f % 51 in HOPSER else 0), (1 if seit < 2 else 0), False, seit
 
 
-def spur_stufe(gx, f):
-    """0, 1, 2 = Spur in Stufen verweht, 3 = fort; None = hier fuhr keiner (oder es flog)."""
-    gelegt = LOS + (gx - X_START - 1) / TEMPO       # Heck der Raupe erreicht die Spalte
-    if gelegt > f or gelegt < LOS + 12 / TEMPO and gx < X_START + 13:
-        return None
-    if T_AB <= LOS + (gx - 4 - X_START) / TEMPO < T_LAND:
-        return None                                  # über der Welle in der Luft
-    alter = (f - gelegt) / 170
-    wind = (f - ENDE) / VERWEHT
-    p = max(alter, wind) + (zufall(gx // 3) - 0.5) * 0.3
-    return min(3, max(0, int(p * 3.4)))
-
-
-def flocken(f, liste):
-    """Schneefahne: alle zwei Bilder ein Fleck am Heck, er steigt, wird blass und bleibt zurück."""
-    for e in range(int(f) - 17, int(f) + 1):
-        if e % 2 or e < LOS or welt_x(e) > 150 or T_AB - 1 <= e < T_LAND:
-            continue
-        a = f - e
-        z = zufall(e)
-        gx = welt_x(e) + 1 - a * 0.35 - z * 2
-        gy = BODEN - 1 - boden(round(gx)) - min(5, a * (0.28 + 0.14 * z))
-        liste.append((gx, gy, 1.0 if a < 6 else 0.7 if a < 11 else 0.45))
-    a = f - T_LAND                                   # Landung: Schnee spritzt nach beiden Seiten
-    if 0 <= a < 10:
-        x0 = welt_x(T_LAND)
-        for k, (vx, vy) in enumerate([(-0.9, 1.1), (-0.5, 1.4), (-1.4, 0.7), (0.6, 1.2), (1.1, 0.8)]):
-            gx = x0 + (1 if vx < 0 else 12) + vx * a
-            gy = BODEN - 1 - vy * a + 0.12 * a * a
-            if gy <= BODEN - 1:
-                liste.append((gx, gy, 1.0 if a < 5 else 0.6))
-
-
-def kulisse(bild, f, kam):
-    for y, farbe in enumerate(HIMMEL):
-        bild.rechteck(0, y, 64, 1, farbe)
+def kulisse(bild, f):
     for x, y, phase, periode in STERNE:
-        bild.setze(x, y, dimmen(STERN, 0.7 if (f + phase) % periode < periode * 0.6 else 0.35))
-    bild.figur(45, 4, [".ss.", "ssss", "ssss"], {"s": SONNE})          # tiefe Wintersonne hinter den Hügeln
-    versatz = round(kam * len(HUEGEL) / WEG)        # Hügel ziehen um genau eine Musterlänge
-    for x in range(64):
-        h = HUEGEL[(x + versatz) % len(HUEGEL)]
+        bild.setze(x, y, STERN if (f + phase) % periode < periode * 0.6 else STERN_MATT)
+    bild.rechteck(55, 1, 3, 3, MOND)
+    for x in range(64):                                    # Fjäll, ganz langsam
+        h = HUEGEL[(x + f // 3) % len(HUEGEL)]
         if h:
             bild.setze(x, 9 - h, KAMM)
             bild.rechteck(x, 10 - h, 1, h - 1, FERN)
     bild.rechteck(0, 9, 64, 1, HORIZONT)
     bild.rechteck(0, 10, 64, 6, EBENE)
-    k = round(kam)
-    for gx in range(k - 1, k + 65):                 # Boden: Stangen, Welle
-        x = gx - k
-        if gx % STANGEN == 20:
+    for tx in TANNEN:                                      # Tannen und Hütte, halb so schnell wie der Boden
+        x = (tx - f) % RUNDE - 8
+        bild.figur(x, 5, [".e.", ".t.", "ttt", "ttt", ".t."], {"t": TANNE, "e": KANTE})
+    x = (HUETTE_X - f) % RUNDE - 10
+    bild.figur(x, 6, ["..eeee..", ".eeeeee.", ".rrrrrr.", ".rfrrrr."], {"e": KANTE, "r": HUETTE, "f": FENSTER})
+    for x in range(64):                                    # Boden: Stangen, Wellen
+        wx = (TEMPO * f + x) % WELT
+        if wx % STANGEN < 1:
             bild.setze(x, 10, STANGE_KOPF)
-            bild.setze(x, 11, STANGE)
-        g = boden(gx)
-        if g:
-            bild.setze(x, BODEN - g, KANTE)
-            bild.rechteck(x, BODEN - g + 1, 1, g, WELLE_FARBE)
-    for gx in range(k - 1, k + 65):                 # Spur
-        s = spur_stufe(gx, f)
-        if s is not None and s < 3:
-            bild.setze(gx - k, BODEN - boden(gx), SPUR[s])
+            bild.rechteck(x, 11, 1, 3, STANGE)
+        h = welle(wx)
+        if h:
+            bild.setze(x, BODEN + 1 - h, KANTE)
+            bild.rechteck(x, BODEN + 2 - h, 1, h - 1, WELLE)
+        elif welle(wx - 1) or welle(wx - 2):                 # Schatten hinter dem Kamm
+            bild.setze(x, BODEN, SPUR)
 
 
-def schneemobil(bild, f, kam):
-    wx = welt_x(f)
-    x = round(wx - kam)
-    if x < -15 or x > 64:
-        return
-    h, fliegt = hoehe(f)
-    oben = BODEN - 7 - round(h)
-    nach = f - T_LAND
-    fahr_y = oben + 6 + (1 if fliegt and f - T_AB > 1 else 0)       # in der Luft streckt sich die Federung
-    auf_y = oben + (1 if 0 <= nach < 4 else 0)                      # beim Landen federt der Aufbau ein
-    bild.figur(x, auf_y, AUFBAU, FARBEN)
-    bild.figur(x, fahr_y, FAHRWERK, FARBEN)
-    for dx in range(2, 7):                                         # Glieder der Raupe laufen um
-        if (dx + f) % 3 == 0:
-            bild.setze(x + dx, fahr_y + 1, GLIED)
+def spur(bild, f):
+    """Raupenspur links vom Schneemobil; wo es flog, reißt sie ab."""
+    for x in range(0, platz(f) + 1):
+        wx = (TEMPO * f + x) % WELT
+        frei = True
+        for kamm, (ab, land, lang, *_) in zip(KAEMME, SPRUENGE):
+            gelandet = TEMPO * land + platz(land) + HECK
+            if kamm - lang < wx <= gelandet:
+                frei = False
+        if frei:
+            bild.setze(x, BODEN, SPUR)
+
+
+def schneemobil(bild, f):
+    x0 = platz(f)
+    h, nase, fliegt, seit = lage(f)
+    if fliegt:                                             # Schatten auf dem Schnee
+        bild.rechteck(x0 + 2, BODEN, 16, 1, SPUR)
+    ducken = 1 if 2 <= seit < 6 else 0
+    for dx in range(BREIT):
+        teil = 0 if dx <= 9 else 0.5 if dx <= 17 else 1    # Heck mit Fahrer, Haube, Nase
+        auf = math.floor(h + nase * teil + 0.5)
+        for dy in range(10):
+            c = MOBIL[dy][dx]
+            if c == ".":
+                continue
+            bild.setze(x0 + dx, BODEN - 9 + dy + (1 if ducken and dy < 4 else 0) - auf, FARBEN[c])
+
+
+def schnee(bild, f):
+    """Schneefahne hinter der Raupe und der Schnee, der bei der Landung aufspritzt."""
+    x0 = platz(f)
+    flug = seit = None
+    for ab, land, *_ in SPRUENGE:
+        if ab < f < land:
+            flug = f - ab
+        if land <= f < land + 10:
+            seit = f - land
+    for k, (oben, hoch, farbe) in enumerate(FAHNE):
+        if flug is not None and 3 * k < 2 * flug or seit is not None and 3 * k > 2 * seit:
+            continue                                       # in der Luft reißt die Fahne ab, danach wächst sie neu
+        x = x0 - 3 * k - 3
+        oben += welle(TEMPO * f + x + 1) + round(0.8 * math.sin(2 * math.pi * (k / 3 - f / 5)))
+        bild.rechteck(x, BODEN - oben, 3, hoch, STAUB[farbe])
+    if seit is not None:                                   # Landung: Schnee spritzt nach hinten und vorn
+        hoch = SPRITZER[seit]
+        farbe = STAUB[0 if seit < 5 else 1]
+        hinten = platz(f - seit) - 2 - round(seit * 1.5)
+        vorn = platz(f - seit) + 21 + seit // 2
+        bild.rechteck(hinten, BODEN + 1 - hoch, 2, hoch, farbe)
+        bild.rechteck(vorn, BODEN + 1 - hoch, 2, hoch, farbe)
+        if hoch > 2:
+            bild.rechteck(hinten - 2, BODEN + 3 - hoch, 2, hoch - 2, farbe)
+            bild.rechteck(vorn + 2, BODEN + 3 - hoch, 2, hoch - 2, farbe)
 
 
 def bilder():
     liste = []
     for f in range(RUNDE):
-        bild = Bild()
-        kam = kamera(f)
-        kulisse(bild, f, kam)
-        schneemobil(bild, f, kam)
-        flecken = []
-        flocken(f, flecken)
-        for gx, gy, hell in flecken:
-            bild.setze(gx - kam, gy, dimmen(WEISS, hell))
-        if ENDE + 10 <= f < RUNDE - 4:                             # Wind treibt ein paar Flocken
-            for k, start in enumerate((ENDE + 10, ENDE + 50)):
-                t = f - start
-                if 0 <= t < 80:
-                    bild.setze(66 - t * 0.9, 12 + k - (t // 6) % 2, dimmen(WEISS, 0.55))
+        bild = Bild(HIMMEL)
+        kulisse(bild, f)
+        spur(bild, f)
+        schneemobil(bild, f)
+        schnee(bild, f)
         liste.append(bild)
     return liste

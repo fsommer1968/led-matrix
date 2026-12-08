@@ -427,7 +427,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | Spatzen baden im Schnee | 70.7 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | Elch im tiefen Schnee | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | Orcas zwischen den Schollen | 59.5 |
-| [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | Schneemobil im hohen Norden | 72.2 |
+| [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | Schneemobil im hohen Norden | 75.4 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | Huskywelpen toben im Schnee | 75.3 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | Der Hufschmied | 75.2 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | Flammkuchen aus dem Holzofen | 74.7 |
@@ -448,7 +448,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Weihnachten | Das Glöckchen klingelt | 67.0 |
 | [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Weihnachten | Familie singt am Christbaum | 74.9 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Weihnachten | Papa im Papierberg | 75.2 |
-| [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Weihnachten | Ochs und Esel an der Krippe | 73.9 |
+| [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Weihnachten | Ochs und Esel an der Krippe | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Weihnachten | Hirten am Feuer sehen den Stern | 70.3 |
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | Silvester | Kinoabend auf dem Sofa | 72.1 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | Silvester | Reste essen | 74.2 |

@@ -426,7 +426,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | sparrows bathing in snow | 70.7 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | elk in deep snow | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 59.5 |
-| [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 72.2 |
+| [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 75.4 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 75.3 |
 | [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 75.2 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 74.7 |
@@ -447,7 +447,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Christmas | the bell rings for presents | 67.0 |
 | [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Christmas | family singing by the tree | 74.9 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Christmas | dad buried in wrapping paper | 75.2 |
-| [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 73.9 |
+| [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Christmas | shepherds' fire and the star | 70.3 |
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | New Year's Eve | movie night | 72.1 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | late-night leftovers | 74.2 |

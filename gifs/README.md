@@ -284,9 +284,9 @@ Kinder spielen auf einer kleinen Bühne das Krippenspiel: Josef, Maria, ein Enge
 Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und der Baum leuchtet von unten nach oben auf. Zuletzt strahlt der Stern und die Familie jubelt.  
 *Christmas Eve in the dark living room: dad plugs in the fairy lights and the tree lights up from the bottom to the top. Finally the star shines and the family cheers.*
 
-**[`ochs_und_esel`](ochs_und_esel_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/ochs_und_esel_64x16_vorschau.gif)  
-Heilige Nacht im Stall: Ochs und Esel schauen über die Krippe und wärmen sie mit ihrem Atem. Der Stern leuchtet herein.  
-*Holy Night in the stable: the ox and the donkey look over the manger and warm it with their breath. The star shines in.*
+**[`ochs_und_esel`](ochs_und_esel_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/ochs_und_esel_64x16_vorschau.gif)  
+Im dunklen Stall neigt links der Ochse seinen großen braunen Kopf mit hellem Horn zur Krippe, rechts der graue Esel mit langen Ohren und weißem Maul; dazwischen liegt das gewickelte Kind auf dem Stroh unter dem Fenster mit dem Stern. Erst haucht der Ochse seine Atemwolken über die Krippe, dann der Esel, und das Stroh leuchtet wärmer auf. Zuletzt atmen beide zugleich, die Wolken treffen sich über dem Kind, der Stern strahlt auf, sein Lichtstrahl fällt herein und färbt den Atem golden, dann wird es wieder still.  
+*In the dark stable the ox bows its big brown head with a pale horn towards the manger from the left, the grey donkey with long ears and a white muzzle from the right; between them the swaddled child lies on the straw beneath the window with the star. First the ox breathes clouds over the manger, then the donkey, and the straw glows warmer. Finally both breathe at once, the clouds meet above the child, the star flares, its beam falls in and turns the breath golden, then all is still again.*
 
 **[`orgel`](orgel_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/orgel_64x16_vorschau.gif)  
 Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. Es wird gespielt: Die Pfeifen leuchten im Takt eines Chorals und mehrerer Läufe auf.  
@@ -696,9 +696,9 @@ Nach dem Tauwetter steht ein halb zerlaufener Schneemann in Pfützen. Nachts fri
 Unter der Schneedecke gräbt eine Maus einen Gang, das Hügelchen wandert mit. Sie schaut heraus, knabbert ein Samenkorn und taucht ab, als eine Eule vorbeifliegt.  
 *A mouse burrows a tunnel under the snow, the little bump moving along with it. It peeks out, nibbles a seed and dives back down as an owl flies past.*
 
-**[`schneemobil`](schneemobil_64x16.gif)** · 72.2 KB · [Vorschau / preview](../vorschau/schneemobil_64x16_vorschau.gif)  
-Ein gelbes Schneemobil saust über die weite verschneite Ebene im hohen Norden. Es springt über eine Schneewelle und zieht eine lange Schneefahne hinter sich her.  
-*A yellow snowmobile races across the wide snowy plain of the far north. It jumps over a snow ridge, trailing a long plume of snow.*
+**[`schneemobil`](schneemobil_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/schneemobil_64x16_vorschau.gif)  
+Ein großes rotes Schneemobil mit gelbem Streifen und einem Fahrer in grüner Jacke mit weißem Helm saust durch die Polarnacht und bleibt die ganze Runde im Bild; hinter der Raupe steht eine weiße Schneefahne, während Markierstangen, Tannen, eine rote Hütte und die Fjällhügel unter dem Mond vorbeiziehen. Zweimal kommt eine Schneewelle: Das Schneemobil klettert mit der Nase voran hinauf, fliegt in weitem Bogen über seinen Schatten und landet so, dass der Schnee nach hinten und vorn spritzt.  
+*A big red snowmobile with a yellow stripe and a rider in a green jacket and white helmet races through the polar night and stays in view for the whole loop; a white plume of snow stands behind the track while marker poles, fir trees, a red cabin and the fjell hills under the moon drift past. Twice a snow drift comes along: the snowmobile climbs it nose first, flies in a wide arc above its shadow and lands so that snow sprays out behind and in front.*
 
 **[`schneepflug`](schneepflug_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/schneepflug_64x16_vorschau.gif)  
 Nachts fährt ein orangefarbener Schneepflug mit Blinklicht die Dorfstraße entlang. Er schiebt den Schnee zu einem Wall zur Seite, dahinter ist die Straße frei.  

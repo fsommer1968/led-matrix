@@ -1,240 +1,220 @@
-"""Ochs und Esel: Nahaufnahme im Stall in der Heiligen Nacht. In der Mitte steht die Krippe mit
-gelbem Stroh, aus dem ein schwacher warmer Schein dringt. Links schaut ein großer dunkler
-Ochsenkopf mit hellen Hörnern vor dem Heustapel herein, rechts ein grauer Eselkopf mit langen
-Ohren. Beide atmen abwechselnd über die Krippe, die Atemwölkchen ziehen hinüber, steigen auf und
-färben sich im Schein golden; der Ochse blinzelt gemächlich, der Esel wackelt mit den Ohren.
-Durch die Lücke im Dach funkelt der Stern; sein Strahl wird stärker, fällt auf die Krippe und
-lässt sie hell aufleuchten, dann wird er wieder schwächer. Anfang und Ende zeigen denselben
-ruhigen Stall, 255 Bilder.
+"""Ochs und Esel: dunkler Stall in der Heiligen Nacht. Von links neigt der Ochse seinen großen Kopf
+zur Krippe (helles Horn, blasses Maul), von rechts der graue Esel mit langen Ohren und weißem Maul;
+zwischen ihnen steht die Krippe mit Stroh und dem gewickelten Kind, darüber das Fenster mit dem
+Stern. Erst haucht der Ochse seinen Atem über die Krippe, dann der Esel, zuletzt beide zusammen:
+Die Wolken treffen sich über dem Kind, der Stern strahlt auf, sein Licht fällt herein, färbt den
+Atem golden und lässt das Stroh leuchten. Dann wird es wieder still – 255 Bilder, Anfang = Ende.
+Beim Einatmen ziehen die Tiere den Kopf einen Pixel zurück, beim Ausatmen schieben sie ihn vor;
+dazwischen blinzeln sie, der Esel zuckt mit dem Ohr, der Stern funkelt.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ist das Bild spiegelgleich um die Mitte gebaut
-(Heu, Strohboden, Dachlücke, Stern, Strahl, Krippe), beide Köpfe schauen von vorn und sind in
-sich spiegelgleich, und fast alles ist aus Paaren gleicher Spalten gezeichnet: eine wiederholte
-Spalte kostet kaum etwas. Darum auch kantige Köpfe, Augen und Nüstern in denselben Spalten, ein
-Stern, der die schmale Dachlücke ausfüllt, und Strahl und Schein in wenigen deutlichen Stufen.
-Stallholz und Ochsenfell sind sehr dunkel, damit sie auf den LEDs braun statt orange leuchten;
-der Ochse hebt sich vom helleren Heustapel ab, das Stroh ist gelb, nicht orange.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Teuer ist jede Spalte, die anders aussieht als ihre
+Nachbarin; billig ist eine Spalte, die der Nachbarin gleicht oder nur um einen Pixel verschoben
+ist. Darum schwarzer Grund ohne Wand und Boden, die Köpfe als geneigte Bänder mit Stufen alle
+vier Spalten, gerade Hälse, Auge und Horn dort, wo ohnehin eine Stufe liegt, Wolken mit flacher
+Ober- und Unterkante, ein einziger Stern. Fell und Holz sind sehr dunkel (auf den LEDs braun
+statt orange), das Helle tragen Horn, Maul, Atem und Stern.
 """
-import math
-
-from basis import Bild, dimmen, mischen
+from basis import HAUT, WEISS, Bild, dimmen
 
 NAME = "ochs_und_esel"
 TITEL = "Ochs und Esel an der Krippe"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
+FELL = (70, 26, 4)                             # Ochsenkopf (dunkel, sonst orange)
+NACKEN = (33, 11, 0)                           # Hals des Ochsen, eine Stufe dunkler
+HORN = (230, 220, 170)
+MAUL = (170, 125, 105)
+ESELGRAU = (95, 95, 110)
+ESELHALS = (45, 45, 55)
+MEHLMAUL = (215, 215, 225)
+DUNKEL = (0, 0, 0)                             # Nüstern, Eselauge
+HOLZ = (49, 19, 0)                             # Krippe und Fensterrahmen
+STROH = [(150, 115, 0), (215, 170, 0), (255, 215, 60)]              # Ruhe, gewärmt, im Sternlicht
+WINDEL = (225, 225, 235)
+HIMMEL = (0, 0, 70)
+STERNGELB = (255, 225, 90)
+STERNGOLD = (200, 150, 0)
+STRAHL = [(150, 120, 30), (70, 56, 10)]        # Lichtstrahl: Mitte, Rand
+ATEM = (190, 205, 255)
+ATEM_GOLD = (255, 225, 150)
 
-# ── Farben ─────────────────────────────────────────────────────────
-WAND = (33, 11, 0)                             # Stallbretter (sehr dunkles Braun)
-HIMMEL = (0, 0, 45)
-STERN = (255, 240, 200)
-STERN_GELB = (255, 210, 0)
-HEU = (80, 64, 0)                              # Heustapel hinter den Tieren (gedämpftes Gelb)
-STROH = (230, 190, 0)                          # Stroh in der Krippe: gelb, nicht orange
-STROH_HELL = (255, 235, 90)
-KRIPPE = (66, 30, 4)
-SCHEIN = [(60, 46, 0), (85, 66, 0), (115, 90, 4), (150, 120, 8)]   # Schein über dem Stroh je Strahlstufe
-STRAHL = [None, (75, 68, 30), (115, 105, 55), (165, 155, 95)]   # Sternstrahl in drei Stufen
-SAUM = (75, 68, 30)                            # Saum des vollen Strahls
-FELL = (66, 30, 4)                             # Ochse
-OHR = (49, 19, 0)
-HORN = (215, 205, 165)
-MAUL = (125, 100, 100)
-NUESTER = (25, 15, 15)
-AUGE = (0, 0, 0)
-ESEL = (95, 95, 108)
-SCHOPF = (45, 45, 55)
-ESEL_MAUL = (175, 175, 188)
-ATEM = (200, 205, 225)
+# Ochse, Blick nach rechts: h Horn, f Kopf, d Hals, m Maul, n Nüster, w Auge
+OCHSE = [
+    ".......hh..............",
+    "......hh...............",
+    "....hhh................",
+    "..ffffffffff...........",
+    "ddddffffffffffff.......",
+    "ddddfffffffwffffff.....",
+    "ddddffffffffffffffffff.",
+    "ddddffffffffffffffmmmm.",
+    "ddddffffffffffffffmmmmm",
+    "ddddffffffffffffffmmmnm",
+    "ddddffffffffffffffmmmmm",
+    "dddd........ffffffmmmmm",
+    "dddd............ffmmmm.",
+    "dddd...................",
+    "dddd...................",
+    "dddd...................",
+]
+# Esel, Blick nach links: g Kopf, d Hals, m Mehlmaul, n Nüster, w Auge
+ESEL = [
+    ".............gg.gg.....",
+    ".............gg.gg.....",
+    ".............gg.gg.....",
+    ".............gg.gg.....",
+    "............ggggggggddd",
+    "........ggggggggggggddd",
+    "....ggggggggggggggggddd",
+    ".mmmgggggggwggggggggddd",
+    "mmmmggggggggggggggggddd",
+    "mnmmggggggggggggggggddd",
+    "mmmmggggggggggggggddddd",
+    ".mmmgggg..........ddddd",
+    "..................ddddd",
+    "..................ddddd",
+    "..................ddddd",
+    "..................ddddd",
+]
+ESEL_OHR = [                                   # Ohr zuckt: das vordere Ohr kippt nach vorn
+    "............gg..gg.....",
+    "............gg..gg.....",
+]
+MITTE = [                                      # ab x = 26: Fenster (b Himmel), Krippe (h Kind, w Windel)
+    "kbbbbbbbbbbbk",
+    "kbbbbbbbbbbbk",
+    "kbbbbbbbbbbbk",
+    "kbbbbbbbbbbbk",
+    "kbbbbbbbbbbbk",
+    "kkkkkkkkkkkkk",
+    ".............",
+    ".............",
+    ".............",
+    ".............",
+    "...hhwwwww...",
+    "...hhwwwww...",
+    "sssssssssssss",
+    "kkkkkkkkkkkkk",
+    "kkkkkkkkkkkkk",
+    ".............",
+]
+STERN_X, STERN_Y = 32, 2
+# Atemwolke in drei Größen (flache Kanten: wenige verschiedene Spalten), dazu die Helligkeit
+WOLKE = [([".x.", "xxx", ".x."], 1.0),
+         ([".xx.", "xxxx", "xxxx", ".xx."], 0.6),
+         ([".xxx.", "xxxxx", "xxxxx", ".xxx."], 0.32)]
+GOLD_HELL = {1.0: 1.0, 0.6: 0.8, 0.32: 0.55}   # im Sternlicht bleiben die Wolken heller
 
-
-def spiegel(bild, x, y, farbe):
-    """Setzt den Punkt und sein Spiegelbild (Bildmitte zwischen Spalte 31 und 32)."""
-    bild.setze(x, y, farbe)
-    bild.setze(63 - x, y, farbe)
-
-
-def doppelt(zeilen):
-    """Jedes Zeichen wird zwei Spalten breit: gleiche Nachbarspalten packen sich fast umsonst."""
-    return ["".join(c * 2 for c in z) for z in zeilen]
-
-
-# ── Figuren ────────────────────────────────────────────────────────
-# Ochse von vorn, in Doppelspalten: h Horn, o Ohr, f Fell, a Auge, m Maul, n Nüster
-OCHSE = doppelt([
-    "h......h",
-    "h......h",
-    "hh....hh",
-    ".hffffh.",
-    "offffffo",
-    ".ffffff.",
-    ".faffaf.",
-    ".ffffff.",
-    ".ffffff.",
-    ".ffffff.",
-    ".mmmmmm.",
-    ".mnmmnm.",
-    "..mmmm..",
-    "..ffff..",
-    "..ffff..",
-])
-OCHSE_X, OCHSE_Y = 2, 1
-OCHSE_NASE = (OCHSE_X + 12, OCHSE_Y + 11)      # rechts an der Nüster (zur Krippe hin)
-
-# Esel von vorn, in Doppelspalten: g Fell, d Stirnschopf, a Auge, m helles Maul;
-# die Ohren kommen eigens dazu (sie wackeln)
-ESEL_KOPF = doppelt([
-    ".ggdgg.",
-    "ggggggg",
-    "gagggag",
-    ".ggggg.",
-    "..ggg..",
-    "..ggg..",
-    ".mmmmm.",
-    ".mmmmm.",
-    "..mmm..",
-    "..ggg..",
-    "..ggg..",
-])
-ESEL_X, ESEL_Y = 47, 5
-ESEL_NASE = (ESEL_X + 1, ESEL_Y + 7)           # links am Maul (zur Krippe hin)
-OHR_LAENGE = 5
-
-# ── Zeitplan ───────────────────────────────────────────────────────
-ATEM_TAKT = 51                                 # 5 Atemzüge je Tier, um einen halben Takt versetzt
-ATEM_DAUER = 30
-# Wölkchen wächst: Punkte (dx in Zugrichtung, dy nach unten) je Stufe
-WOLKE = [[(0, 0)], [(0, 0), (1, 0)], [(0, 0), (1, 0), (2, 0), (1, -1), (2, -1)],
-         [(0, 0), (1, 0), (2, 0), (3, 0), (1, -1), (2, -1)]]
-
-
-def strahl_staerke(f):
-    """0 … 3: Sternstrahl in deutlichen Stufen, anfangs schwach, in der Mitte der Runde voll."""
-    w = 0.5 - 0.5 * math.cos(2 * math.pi * f / RUNDE)
-    return min(3, int(w * 4.4))
-
-
-def hintergrund(bild):
-    bild.rechteck(0, 4, 21, 12, HEU)                             # Heustapel links und rechts
-    bild.rechteck(43, 4, 21, 12, HEU)
-    bild.rechteck(21, 14, 22, 2, HEU)                            # Stroh am Boden
-    bild.rechteck(29, 0, 6, 3, HIMMEL)                           # Lücke im Dach
+# Ablauf: Beginn eines Atemzugs (EIN Bilder einatmen, dann AUS Bilder ausatmen), Zahl der Wolken
+OCHSE_ATMET = [(8, 4), (166, 4)]
+ESEL_ATMET = [(88, 4), (166, 4)]
+EIN, AUS = 12, 28
+ABSTAND, LEBEN = 8, 32                         # Wolken eines Atemzugs: Abstand, Lebensdauer
+OCHSE_BLINZELT = [(78, 81), (150, 153)]
+ESEL_BLINZELT = [(2, 5), (62, 65), (158, 161)]
+ESEL_ZUCKT = [(52, 58), (136, 142)]
+STERN_STARK = (196, 244)                       # der Stern strahlt auf, sein Licht fällt herein
+GLUT = [(40, 78, 1), (120, 158, 1), (198, 204, 1), (204, 240, 2), (240, 248, 1)]
 
 
-def stern(bild, f):
-    """Stern in der Dachlücke, zwei Spalten breit (spiegelgleich), funkelt ruhig."""
-    stufe = (f // 5) % 3                                          # 15 Bilder je Funkeln, 17 in der Runde
-    arm = dimmen(STERN_GELB, (1.0, 0.65, 0.4)[stufe])
-    spiegel(bild, 31, 1, STERN)
-    spiegel(bild, 31, 0, arm)
-    spiegel(bild, 31, 2, arm)
-    spiegel(bild, 30, 1, arm)
-    spiegel(bild, 29, 1, arm)
+def in_zeit(f, spannen):
+    return any(a <= f < b for a, b in spannen)
 
 
-def strahl(bild, s):
-    """Lichtstrahl von der Dachlücke hinab auf das Stroh, zwei Spalten breit; voll mit Saum."""
-    if s == 0:
-        return
-    kern = STRAHL[s]
-    for y in range(3, 6):
-        spiegel(bild, 31, y, kern)
-    if s == 3:
-        for y in (4, 5):
-            spiegel(bild, 30, y, SAUM)
-            spiegel(bild, 29, y, SAUM)
+def stufe(f, tabelle):
+    for a, b, s in tabelle:
+        if a <= f < b:
+            return s
+    return 0
 
 
-def krippe(bild, s):
-    """Krippe aus Brettern auf kurzen Beinen, ein Haufen gelbes Stroh obenauf und warmer Schein.
-    Alles in Doppelspalten und spiegelgleich."""
-    h = (0.3, 0.5, 0.75, 1.0)[s]
-    schein = SCHEIN[s]
-    stroh = dimmen(STROH, 0.75 + 0.25 * h)
-    mitte = mischen(STROH, STROH_HELL, h)
-    spiegel(bild, 31, 6, mitte)                                    # Strohhaufen, innen am hellsten
-    for x in (29, 30, 31):
-        spiegel(bild, x, 7, mitte)
-        spiegel(bild, x, 8, mitte)
-    for x in (25, 26, 27, 28):                                     # Schein über dem Stroh
-        spiegel(bild, x, 7, schein)
-    for x in range(23, 29):
-        spiegel(bild, x, 8, stroh)
-    for x in (23, 24):
-        spiegel(bild, x, 7, stroh)                                 # Halme stehen über den Rand
-    if s == 3:                                                     # im vollen Sternlicht leuchtet sie auf
-        spiegel(bild, 29, 6, schein)
-        spiegel(bild, 30, 6, schein)
-    for x in range(23, 32):
-        spiegel(bild, x, 9, KRIPPE)
-    for y in (10, 11):
-        for x in range(25, 32):
-            spiegel(bild, x, y, KRIPPE)
-    for y in (12, 13):                                             # Beine
-        spiegel(bild, 25, y, KRIPPE)
-        spiegel(bild, 26, y, KRIPPE)
+def kopf_versatz(f, atemzuege):
+    """Beim Einatmen zieht das Tier den Kopf einen Pixel zurück (-1), beim Ausatmen schiebt es ihn
+    zur Krippe (+1); dazwischen kurz die Ruhelage, damit es kein Sprung um zwei Pixel wird."""
+    for start, _ in atemzuege:
+        t = f - start
+        if 0 <= t < EIN - 2:
+            return -1
+        if EIN <= t < EIN + AUS:
+            return 1
+    return 0
+
+
+def mitte(bild, f, glut, stark):
+    bild.figur(26, 0, MITTE, {"k": HOLZ, "b": HIMMEL, "h": HAUT, "w": WINDEL, "s": STROH[glut]})
+    x, y = STERN_X, STERN_Y
+    funkelt = 20 <= f % 51 < 28
+    if stark:                                                        # breite Strahlen, Licht fällt herein
+        for d in (-3, -2, 2, 3):
+            bild.setze(x + d, y, STERNGELB if abs(d) == 2 else STERNGOLD)
+        for d in (-2, 2):
+            bild.setze(x, y + d, STERNGELB)
+        for dx, dy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+            bild.setze(x + dx, y + dy, STERNGOLD)
+        bild.rechteck(x - 1, 6, 3, 4, STRAHL[1])
+        bild.rechteck(x, 6, 1, 4, STRAHL[0])
+    elif funkelt:
+        for d in (-2, 2):
+            bild.setze(x + d, y, STERNGOLD)
+            bild.setze(x, y + d, STERNGOLD)
+    for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+        bild.setze(x + dx, y + dy, STERNGELB)
+    bild.setze(x, y, WEISS)
+    if glut == 2:                                                    # Schein um den Kopf des Kindes
+        for hx, hy in ((28, 10), (29, 9), (30, 9)):
+            bild.setze(hx, hy, STERNGELB)
+
+
+def wolken(bild, f, atemzuege, x_start, richtung, gold):
+    """Atemwolken: lösen sich vor dem Maul, ziehen über die Krippe, steigen, wachsen, verblassen."""
+    liste = []
+    for start, anzahl in atemzuege:
+        for k in range(anzahl):
+            alter = f - (start + EIN + 1 + ABSTAND * k)
+            if 0 <= alter < LEBEN:
+                liste.append((alter, k))
+    for alter, k in sorted(liste, reverse=True):                     # die frischen, hellen zuoberst
+        p = alter / LEBEN
+        weg = (6 + 2 * (k % 2)) * (1 - (1 - p) ** 2)                 # schnell los, dann langsamer
+        zeilen, hell = WOLKE[0 if alter < 7 else (1 if alter < 19 else 2)]
+        breite = len(zeilen[0])
+        cx = x_start + richtung * weg
+        x0 = round(cx - breite / 2 + (0.5 if richtung < 0 else 0))
+        y0 = round(9 - 3.0 * p - len(zeilen) / 2)
+        if gold and 27 <= cx <= 37:                                  # im Sternlicht über der Krippe
+            farbe = dimmen(ATEM_GOLD, GOLD_HELL[hell])
+        else:
+            farbe = dimmen(ATEM, hell)
+        bild.figur(x0, y0, zeilen, {"x": farbe})
 
 
 def ochse(bild, f):
-    zu = f % 85 in (60, 61, 62) or f in (148, 149)                 # Blinzeln, einmal ganz gemächlich
-    bild.figur(OCHSE_X, OCHSE_Y, OCHSE, {"h": HORN, "o": OHR, "f": FELL, "m": MAUL, "n": NUESTER,
-                                         "a": FELL if zu else AUGE})
-
-
-def ohr(bild, x, neigung, rechts):
-    """Eselsohr, zwei gleiche Spalten mit dunkler Spitze, unten am Kopf angesetzt;
-    neigung kippt die Spitze um so viele Pixel nach außen (0 = aufrecht)."""
-    for r in range(OHR_LAENGE):
-        versatz = round(neigung * (OHR_LAENGE - 1 - r) / (OHR_LAENGE - 1)) * (1 if rechts else -1)
-        farbe = SCHOPF if r == 0 else ESEL
-        bild.setze(x + versatz, ESEL_Y - OHR_LAENGE + r, farbe)
-        bild.setze(x + 1 + versatz, ESEL_Y - OHR_LAENGE + r, farbe)
+    zeilen = [z[0] + z for z in OCHSE]                               # Rand für den Versatz
+    auge = FELL if in_zeit(f, OCHSE_BLINZELT) else WEISS
+    bild.figur(-1 + kopf_versatz(f, OCHSE_ATMET), 0, zeilen,
+               {"f": FELL, "d": NACKEN, "h": HORN, "m": MAUL, "n": DUNKEL, "w": auge})
 
 
 def esel(bild, f):
-    bild.figur(ESEL_X, ESEL_Y, ESEL_KOPF, {"g": ESEL, "d": SCHOPF, "m": ESEL_MAUL, "a": AUGE})
-    # Ohren wackeln zu festen Zeiten: erst das linke, später beide
-    links = rechts = 0
-    if 70 <= f < 94:
-        links = (1, 2, 1, 0, 1, 2)[(f - 70) // 4]
-    if 175 <= f < 203:
-        rechts = (1, 3, 1, 0, 1, 3, 1)[(f - 175) // 4]
-        links = (0, 0, 1, 2, 1, 0, 0)[(f - 175) // 4]
-    ohr(bild, ESEL_X + 4, links, False)
-    ohr(bild, ESEL_X + 8, rechts, True)
-
-
-def atem(bild, f, nase, richtung, start):
-    """Atemwölkchen: quillt aus der Nüster, zieht schräg hinauf über die Krippe, wird größer
-    und verblasst; über dem Stroh färbt es sich im Schein golden."""
-    t = (f - start) % ATEM_TAKT
-    if t >= ATEM_DAUER:
-        return
-    x = nase[0] + richtung * (t // 2)
-    y = nase[1] - min(7, (t + 1) // 3)                           # steigt, über der Krippe waagerecht
-    hell = 1.0 if t < 12 else (0.8 if t < 20 else (0.55 if t < 26 else 0.3))
-    for dx, dy in WOLKE[min(3, t // 5)]:
-        px, py = x + richtung * dx, y + dy
-        farbe = mischen(ATEM, STROH, 0.4) if 23 <= px <= 40 and py <= 8 else ATEM
-        alt = bild.hole(px, py)
-        if alt is not None:
-            bild.setze(px, py, mischen(alt, farbe, hell))
+    zeilen = list(ESEL)
+    if in_zeit(f, ESEL_ZUCKT):
+        zeilen[0:2] = ESEL_OHR
+    zeilen = [z + z[-1] for z in zeilen]                             # Rand für den Versatz
+    auge = ESELGRAU if in_zeit(f, ESEL_BLINZELT) else DUNKEL
+    bild.figur(41 - kopf_versatz(f, ESEL_ATMET), 0, zeilen,
+               {"g": ESELGRAU, "d": ESELHALS, "m": MEHLMAUL, "n": DUNKEL, "w": auge})
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        bild = Bild(WAND)
-        hintergrund(bild)
-        s = strahl_staerke(f)
-        stern(bild, f)
-        strahl(bild, s)
-        krippe(bild, s)
+    for f in range(255):
+        bild = Bild()
+        stark = STERN_STARK[0] <= f < STERN_STARK[1]
+        mitte(bild, f, stufe(f, GLUT), stark)
+        wolken(bild, f, OCHSE_ATMET, 24, 1, stark)
+        wolken(bild, f, ESEL_ATMET, 39, -1, stark)
         ochse(bild, f)
         esel(bild, f)
-        atem(bild, f, OCHSE_NASE, 1, 0)
-        atem(bild, f, ESEL_NASE, -1, ATEM_TAKT // 2)
         liste.append(bild)
     return liste

@@ -166,7 +166,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 134 | spatzenbad | WINTER_NEU | Tiere im Winterwald | Spatzen baden im Pulverschnee, plustern sich, Schneewolken | Opus 5.5 hoch | eingespielt |
 | 135 | elch | WINTER_NEU | Hoher Norden | Elch stapft durch tiefen Schnee, schüttelt das Geweih, Schnee rieselt | Opus 5.5 hoch | eingespielt |
 | 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Fable xhigh | gebaut |
-| 137 | schneemobil | WINTER_NEU | Hoher Norden | Schneemobil saust über die Ebene, springt über eine Welle, Schneefahne | Opus 5.5 hoch | eingespielt |
+| 137 | schneemobil | WINTER_NEU | Hoher Norden | Schneemobil saust über die Ebene, springt über eine Welle, Schneefahne | Fable xhigh | gebaut |
 | 138 | huskywelpen | WINTER_NEU | Hoher Norden | Huskywelpen tollen im Schnee, einer zieht am Schwanz der Mutter | Opus 5.5 hoch | eingespielt |
 | 139 | schmied | FEST_NEU | Weihnachtsmarkt | Schmied am Mittelaltermarkt hämmert ein Hufeisen, Funken sprühen, es zischt im Wasser | Opus 5.5 hoch | eingespielt |
 | 140 | flammkuchen | FEST_NEU | Weihnachtsmarkt | Holzofen, Flammkuchen wird eingeschossen, Blasen werfen, kommt knusprig heraus | Opus 5.5 hoch | eingespielt |
@@ -187,7 +187,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 155 | glocke_bescherung | WEIHNACHT_NEU | Heiligabend zu Hause | Glöckchen klingelt, die Wohnzimmertür geht auf, Kinder stürmen staunend hinein | Opus 5.5 hoch | eingespielt |
 | 156 | familie_singt | WEIHNACHT_NEU | Heiligabend zu Hause | Familie singt am Baum, Opa mit Gitarre, Noten steigen, der Hund heult mit | Opus 5.5 hoch | eingespielt |
 | 157 | papierberg | WEIHNACHT_NEU | Heiligabend zu Hause | Nach der Bescherung wächst der Geschenkpapierberg, Papa verschwindet darin | Opus 5.5 hoch | eingespielt |
-| 158 | ochs_und_esel | WEIHNACHT_NEU | Heilige Nacht | Ochs und Esel im Stall wärmen mit ihrem Atem die Krippe, der Stern leuchtet herein | Opus 5.5 hoch | eingespielt |
+| 158 | ochs_und_esel | WEIHNACHT_NEU | Heilige Nacht | Ochs und Esel im Stall wärmen mit ihrem Atem die Krippe, der Stern leuchtet herein | Fable xhigh | gebaut |
 | 159 | hirtenfeuer | WEIHNACHT_NEU | Heilige Nacht | Hirten am Lagerfeuer, Funken steigen, ein heller Stern zieht über den Himmel | Opus 5.5 hoch | eingespielt |
 | 160 | kinoabend | SILVESTER_NEU | Zwischen den Jahren | Familie auf dem Sofa, Popcorn fliegt, das Licht des Fernsehers flackert auf den Gesichtern | Opus 5.5 hoch | eingespielt |
 | 161 | reste_essen | SILVESTER_NEU | Zwischen den Jahren | Kühlschrank geht auf, Berge von Resten, Papa balanciert einen Turm aus Dosen | Opus 5.5 hoch | eingespielt |
