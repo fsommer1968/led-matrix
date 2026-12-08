@@ -1,286 +1,271 @@
-"""Lichterduell im verschneiten Dorf: Zwei gleiche Häuser stehen sich gegenüber, dazwischen ein
-Strommast mit Sicherungskasten, an dem beide Hausleitungen hängen. Vor jedem Haus steht sein
-Nachbar (links rote Mütze, rechts grüne). Abwechselnd schmücken sie auf und reißen jedes Mal
-„Tadaa!“ die Arme hoch: links die Dachkette in Gold, rechts eine bunte Dachkette mit
-Eiszapfen-Lichtern, links Fenster- und Türrahmen, rechts ein Leucht-Schneemann im Garten, links ein
-großes Leucht-Rentier, rechts ein Lichtervorhang über die ganze Fassade, links ein Stern auf dem
-Schornstein, und alles links funkelt, rechts eine Kette an der Stromleitung bis zum Mast. Dann blinkt alles
-um die Wette, immer schneller, das Licht flackert, der Kasten glüht rot – Funke, Knall: alles
-schlagartig aus, auch die Fenster. Nur Mond und Sterne bleiben, von den Nachbarn sieht man bloß
-noch die Augen. Klick, eine Taschenlampe: Der linke leuchtet suchend herum, erwischt den rechten,
-findet den Kasten und legt die Sicherung wieder ein – die Fenster gehen an, sonst nichts. Anfang
-und Ende zeigen dasselbe Bild – 255 Bilder.
+"""Lichterduell im verschneiten Dorf: Zwei gleiche Giebelhäuser stehen sich gegenüber, davor ihre
+Nachbarn – links in Rot mit gelber Mütze, rechts in Blau mit türkiser. Beide Häuser hängen über
+Dachständer und Leitung am selben Mast mit dem Sicherungskasten in der Mitte. Abwechselnd stecken
+die zwei am eigenen Haus etwas ein und reißen dann die Arme hoch, jeder mehr als der andere
+(links warme Farben, rechts kalte):
 
-0–10     Ruhe: Fensterlicht, beide Nachbarn
-10–106   acht Schritte im Wechsel (alle 12 Bilder), das Neue blitzt kurz weiß auf
-106–132  Duell: die Häuser blinken im Wechsel, immer schneller; ab 122 Flackern, Kasten rot
-132      Funke am Kasten, ab 135 alles dunkel (Augen blinzeln)
-166–220  Taschenlampe sucht: Himmel, rechtes Haus, rechter Nachbar, Kasten
-212      Sicherung rein, Fenster an; 220 Lampe aus; bis 254 Ruhe wie am Anfang
+  links   goldene Kette am Dachrand
+  rechts  bunte Kette am Dachrand, dazu ein Stern auf dem First
+  links   auch ein Stern, dazu ein Lichternetz über die ganze Wand
+  rechts  auch ein Netz, dazu Lichter an der Leitung bis zum Mast
+  links   auch die Leitung, und das ganze Haus blinkt
+  rechts  blinkt dagegen
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ist das rechte Haus eine verschobene Kopie des linken mit
-Treppengiebel aus Spaltenpaaren, die
-Leitungen laufen waagerecht, die Dachketten sitzen auf der Schneekante, die Lichter schalten in Gruppen statt
-einzeln zu flimmern, wenige Sterne, kein Schneefall. Leuchtfiguren sind nur zu sehen, solange sie
-leuchten. Die Haustür ist sehr dunkles Holz (Braun leuchtet auf den LEDs sonst orange).
+Die Häuser blinken im Wechsel, immer schneller, die Lampe am Kasten geht von Grün über Gelb auf
+Rot, das Licht flackert – Funke am Kasten, alles ist schlagartig dunkel, auch die Fenster. Nur Mond
+und Sterne bleiben, vom Schnee am Boden ein Schimmer, am Kasten blinkt es rot, von den Nachbarn
+sieht man bloß die Augen. Der linke knipst eine Taschenlampe an, geht zum Kasten und legt die
+Sicherung wieder ein: Die Fenster leuchten, sonst nichts. Anfang und Ende zeigen dasselbe Bild –
+255 Bilder.
+
+0–5      Ruhe: Fensterlicht, beide Nachbarn schauen sich an
+6–101    sechs Schritte zu 16 Bildern: 4 Bilder einstecken, dann jubeln; das Neue blitzt weiß auf
+78–137   Blinken im Wechsel (rechts ab 90), halbe Periode 3, 2, 1 Bilder
+138–141  Flackern, 142–145 Funke, ab 144 dunkel; Augen ab 150
+196–221  Taschenlampe, Weg zum Kasten; 222 Sicherung drin, Fenster an
+226–231  zurück, ab 232 Ruhe wie am Anfang
+
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Gemessen hat geholfen: beide Häuser mit derselben Wandfarbe (das rechte
+ist dann eine Kopie des linken), Treppengiebel aus Spaltenpaaren, Lichter nur in jeder zweiten
+Spalte und im Netz je Zeile eine Farbe, die Leitung nur in der Lücke zwischen den Häusern, der Mond
+aus drei gleichen Spalten über der Lücke statt über einem Dach, wenige Sterne, kein Schneefall. Im
+Dunkeln sind die Häuser ganz weg; dieses Drittel der Runde kostet fast nichts. Die Wände sind
+gedämpft, damit die Lichter die Farbe tragen.
 """
-import math
-
-from basis import (B, BLAU, BRAUN, GELB, GOLD, HAUT, NACHTBLAU, ROT, WEISS, Bild, dimmen)
+from basis import (B, GELB, GOLD, HAUT, HELLBLAU, LILA, NACHTBLAU, ORANGE, PINK, ROT, TUERKIS,
+                   WEISS, Bild, dimmen)
 
 NAME = "lichterduell"
 TITEL = "Lichterduell der Nachbarn"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-KANTE = (215, 225, 250)                        # Schnee: Oberkante
-BODEN = (105, 118, 165)                        # Schnee darunter, gedämpft
-WAND = (44, 38, 52)
-DACH = (34, 28, 46)
-KAMIN = (58, 40, 50)
-FENSTER = (120, 75, 20)                        # warmes Fensterlicht
-FENSTER_AUS = (14, 14, 30)
-TUER = BRAUN
-MAST = (80, 80, 95)
-KABEL = (50, 50, 64)
-KASTEN = (100, 100, 115)
-MOND = (240, 230, 175)
+DACH = (190, 200, 235)                         # Schnee auf Dach und Boden
+BODEN = (78, 90, 140)
+DACH_NACHT = (56, 60, 80)                      # ohne Strom: nur ein Schimmer
+BODEN_NACHT = (26, 30, 48)
+WAND = (58, 18, 12)                            # beide Häuser gleich und gedämpft
+FENSTER = (255, 170, 40)
+MAST = (50, 50, 62)
+DRAHT = (40, 40, 52)
+KASTEN = (74, 74, 92)
+MOND = (240, 230, 170)
 STERN = (255, 240, 200)
-GRUEN = (0, 220, 60)
-EIS = (150, 210, 255)
-WARM = (255, 215, 140)
-LICHTWEISS = (210, 220, 255)
-KEGEL = (70, 66, 30)                           # Lichtkegel der Taschenlampe
-LAMPE = (255, 240, 170)
+AUGE = (50, 25, 10)
+AUGEN_NACHT = (220, 220, 255)
+HOSE = (60, 60, 85)
+STRAHL = (140, 130, 50)
+LAMPE = (255, 240, 160)
+ANZEIGE_GRUEN = (0, 220, 60)
+STERNE = [(5, 1, 17, 85), (26, 1, 0, 51), (60, 1, 30, 85)]      # x, y, Phase, Periode (teilt 255)
 
-STERNE = [(20, 1, 85, 0.1), (46, 3, 51, 0.6), (37, 0, 85, 0.55)]
+# Nachbarn: Mütze, Jacke
+NACHBARN = [(GELB, ROT), (TUERKIS, (0, 90, 255))]
+# Lichter je Haus: Dachkette, Stern, Netz (zwei Farben), Leitung (zwei Farben)
+KETTE = [[GOLD, dimmen(GOLD, 0.4)], [HELLBLAU, PINK, (60, 255, 60)]]
+FIRSTSTERN = [GELB, (200, 230, 255)]
+NETZ = [(ROT, GELB), (LILA, HELLBLAU)]
+LEITUNG = [(ORANGE, GELB), (PINK, TUERKIS)]
 
-# ── Gelände ────────────────────────────────────────────────────────
-MAST_X = 31                                    # Mast 31…32
-KABEL_Y = 6
-KASTEN_X, KASTEN_Y = 30, 10                    # Sicherungskasten 4×4 am Mastfuß
-LINKS_X, RECHTS_X = 26, 35                     # Nachbarn (3 breit)
-RENTIER_X = 15
-SCHNEEMANN_X = 42
+# ── Ablauf ─────────────────────────────────────────────────────────
+SCHRITTE = [6, 22, 38, 54, 70, 86]             # Beginn der sechs Schritte, links fängt an
+SCHRITT, STECKEN = 16, 4
+# ab wann ein Teil leuchtet: Kette, Stern, Netz, Leitung
+EIN = [{"kette": 10, "stern": 42, "netz": 46, "leitung": 74},
+       {"kette": 26, "stern": 30, "netz": 58, "leitung": 62}]
+BLINK = [78, 90]                               # ab hier blinkt das ganze Haus
+FLACKERN, FUNKE, DUNKEL = 138, 142, 144
+AUGEN_AUF, LAMPE_AN, KLICK, ZURUECK, RUHE = 150, 196, 222, 226, 232
 
-
-def dach_oben(x):
-    """Oberste Dachzeile des linken Hauses (Spalten 0…13): Treppengiebel aus Spaltenpaaren,
-    First 6/7 in Zeile 2 (gleiche Nachbarspalten sparen Speicher)."""
-    return 2 + 2 * abs(x // 2 - 3)
-
-
-VERSATZ = 50                                   # das rechte Haus ist eine verschobene Kopie
-
-
-def haus(bild, links, licht):
-    """Ein Haus; das rechte ist eine Kopie des linken (kostet so fast nichts)."""
-    v = 0 if links else VERSATZ
-    for x in range(14):
-        oben = dach_oben(x)
-        bild.setze(x + v, oben, KANTE)
-        for y in range(oben + 1, 9):
-            bild.setze(x + v, y, DACH)
-    for x in (4, 5):                                               # Schornstein
-        bild.rechteck(x + v, 2, 1, 2, KAMIN)
-        bild.setze(x + v, 1, KANTE)
-    bild.rechteck(1 + v, 9, 12, 5, WAND)
-    fenster = FENSTER if licht else FENSTER_AUS
-    for fx in (2, 10):
-        bild.rechteck(fx + v, 10, 2, 2, fenster)
-    bild.rechteck(6 + v, 5, 2, 1, fenster)                         # Giebelfenster
-    bild.rechteck(6 + v, 10, 2, 4, TUER)
+XH = [1, 44]                                   # linke Kante der Häuser (19 Spalten, First in der Mitte)
+XN = [20, 37]                                  # linke Kante der Nachbarn (7 Spalten, Körper in der Mitte)
 
 
-# ── Lichter: (x, y, Farbe) je Gruppe ──────────────────────────────
-def _gruppen():
-    g = {}
-    v = VERSATZ
-    bunt = [ROT, GRUEN, BLAU, GELB]
-    g["l_dach"] = [(x, dach_oben(x), GOLD) for x in range(14)]               # auf der Schneekante
-    g["r_dach"] = [(x + v, dach_oben(x), bunt[x // 2 % 4]) for x in range(14)]
-    g["r_traufe"] = [(x + v, 9, EIS) for x in range(1, 13)]
-    g["l_fenster"] = ([(x, y, ROT) for x in (2, 3, 10, 11) for y in (9, 12)]
-                      + [(6, 9, GRUEN), (7, 9, GRUEN)])
-    schneemann = [".rrr.", "rrrrr", ".www.", ".wan.", ".sss.", ".www.", "wwwww", "wwwww", ".www."]
-    farben = {"r": ROT, "w": LICHTWEISS, "a": BLAU, "n": GOLD, "s": ROT}
-    g["r_schneemann"] = [(SCHNEEMANN_X + dx, 5 + dy, farben[c]) for dy, z in enumerate(schneemann)
-                         for dx, c in enumerate(z) if c != "."]
-    rentier = ["......a.a",                                        # blickt zum Nachbarn, n = rote Nase
-               ".......a.",
-               "......hhn",
-               "bbbbbbh..",
-               "bbbbbb...",
-               "bb..bb...",
-               "bb..bb..."]
-    g["l_rentier"] = [(RENTIER_X + dx, 7 + dy, ROT if c == "n" else WARM) for dy, z in enumerate(rentier)
-                      for dx, c in enumerate(z) if c != "."]
-    g["r_vorhang"] = [(x + v, y, EIS if (x // 2 + y) % 2 else LICHTWEISS) for x in range(1, 13) for y in (12, 13)]
-    g["l_stern"] = [(4, 0, GELB), (5, 0, GELB), (4, 1, WEISS), (5, 1, WEISS)]
-    g["r_kabel"] = [(x, KABEL_Y + 1, bunt[(x // 2) % 4]) for x in (34, 36, 38, 40, 48)]
-    return g
+def _seiten():
+    """Welches Haus beim Blinken gerade leuchtet (0 links, 1 rechts); der Wechsel wird schneller."""
+    folge, f, seite = {}, BLINK[0], 0
+    for dauer in [3] * 12 + [2] * 8 + [1] * 8:
+        for _ in range(dauer):
+            folge[f] = seite
+            f += 1
+        seite ^= 1
+    return folge
 
 
-GRUPPEN = _gruppen()
-# Reihenfolge des Schmückens: (Bild, Gruppen, wer)
-SCHRITTE = [(10, ["l_dach"], "l"), (22, ["r_dach", "r_traufe"], "r"), (34, ["l_fenster"], "l"),
-            (46, ["r_schneemann"], "r"), (58, ["l_rentier"], "l"), (70, ["r_vorhang"], "r"),
-            (82, ["l_stern"], "l"), (94, ["r_kabel"], "r")]
-REIHE = [name for _, namen, _ in SCHRITTE for name in namen]
-DUELL, FLACKERN, KNALL, DUNKEL = 106, 122, 132, 135
-LAMPE_AN, SICHERUNG, LAMPE_AUS = 166, 212, 220
+SEITE = _seiten()
+
+# ── Figuren (Blick nach rechts), 7 breit ───────────────────────────
+STEH = ["..mmm..", "..mmm..", "..hha..", "..hhh..", "..jjj..", "..jjj..", "..bbb..", "..b.b.."]
+GEH = [STEH, STEH[:7] + ["..bb..."]]
+STECK = ["..mmm..", "..mmm..", "..hha..", "..hhh..", "..jjjjg", "..jjj..", "..bbb..", "..b.b.."]
+STECK_GEH = [STECK, STECK[:7] + ["..bb..."]]
+JUBEL_HOCH = ["g.mmm.g", ".jmmmj.", "..hha..", "..hhh..", "..jjj..", "..jjj..", "..bbb..", "..b.b.."]
+JUBEL_TIEF = ["..mmm..", "..mmm..", "g.hha.g", ".jhhhj.", "..jjj..", "..jjj..", "..bbb..", "..b.b.."]
 
 
-# ── Nachbarn ───────────────────────────────────────────────────────
-NACHBAR = ["mmm", "hha", "jjj", "jjj", "bbb", "bbb"]              # Blick nach rechts, Zeilen 8…13
-HOSE = (40, 40, 70)
-NACHBARN = {"l": (LINKS_X, False, {"m": ROT, "h": HAUT, "a": (40, 20, 10), "j": BLAU, "b": HOSE}),
-            "r": (RECHTS_X, True, {"m": GRUEN, "h": HAUT, "a": (40, 20, 10), "j": (170, 0, 220), "b": HOSE})}
+def first(c):
+    """Dachlinie des Hauses: First in Spalte 9, nach außen alle zwei Spalten eine Stufe tiefer."""
+    return 3 + (abs(c - 9) + 1) // 2
 
 
-def nachbar(bild, wer, arme=False, nur_augen=False, augen_zu=False):
-    x, spiegeln, farben = NACHBARN[wer]
-    if nur_augen:                                                  # im Dunkeln: nur zwei Augen
-        if not augen_zu:
-            bild.setze(x, 9, dimmen(WEISS, 0.7))
-            bild.setze(x + 2, 9, dimmen(WEISS, 0.7))
-        return
-    bild.figur(x, 8, NACHBAR, farben, spiegeln=spiegeln)
-    if arme:                                                       # „Tadaa!“
-        for ax in (x - 1, x + 3):
-            bild.setze(ax, 9, farben["j"])
-            bild.setze(ax, 8, HAUT)
+def im_fenster(c, y):
+    return ((3 <= c <= 6 or 12 <= c <= 15) and 10 <= y <= 12) or (8 <= c <= 10 and 6 <= y <= 7)
 
 
-# ── Taschenlampe ───────────────────────────────────────────────────
-HAND = (LINKS_X + 3, 10)
-# (Bild, Zielpunkt) – dazwischen wird der Winkel gleitend verschoben
-ZIELE = [(LAMPE_AN, (40, 1)), (177, (54, 3)), (186, (60, 10)), (194, (37, 9)), (201, (37, 9)),
-         (207, (32, 12)), (LAMPE_AUS, (32, 12))]
-
-
-def lampen_winkel(f):
-    for (f0, z0), (f1, z1) in zip(ZIELE, ZIELE[1:]):
-        if f0 <= f <= f1:
-            t = (f - f0) / max(1, f1 - f0)
-            t = t * t * (3 - 2 * t)
-            a0 = math.atan2(z0[1] - HAND[1], z0[0] - HAND[0])
-            a1 = math.atan2(z1[1] - HAND[1], z1[0] - HAND[0])
-            return a0 + (a1 - a0) * t
-    return 0.0
-
-
-def kegel(bild, f):
-    """Lichtkegel: nur auf Himmel und Schnee, Objekte bleiben, wie sie sind."""
-    w = lampen_winkel(f)
-    hx, hy = HAND
-    for y in range(16):
-        for x in range(hx + 1, B):
-            d = math.hypot(x - hx, y - hy)
-            if d > 12:
-                continue
-            a = math.atan2(y - hy, x - hx)
-            if abs(a - w) < 0.16 + 0.5 / max(d, 1):
-                c = bild.hole(x, y)
-                if c == NACHTBLAU:
-                    bild.setze(x, y, KEGEL)
-                elif c in (KANTE, BODEN):
-                    bild.setze(x, y, WEISS)
-    bild.setze(hx, hy, LAMPE)
-
-
-def im_kegel(f, x, y):
-    if not LAMPE_AN <= f < LAMPE_AUS:
+def leuchtet(s, f):
+    """Ob die Lichter von Haus s im Bild f an sind (im Blinken nur die halbe Zeit)."""
+    if f >= DUNKEL:
         return False
-    hx, hy = HAND
-    return abs(math.atan2(y - hy, x - hx) - lampen_winkel(f)) < 0.3
+    if BLINK[s] <= f < FLACKERN:
+        return SEITE[f] == s
+    return True
 
 
-# ── Bilder ─────────────────────────────────────────────────────────
-def lampenfarbe(f, name, nr, x, y, eigen, seit):
-    """Farbe einer Lampe in Bild f (None = aus)."""
-    if f - seit < 2:
-        return WEISS                                               # geht an: kurz weiß aufblitzen
-    links = name.startswith("l_")
-    gruppe = REIHE.index(name)
-    if f < DUELL:
-        if name == "r_schneemann" and nr < 8 and (f // 8) % 2:     # Hut blinkt sacht
+def himmel(bild, f):
+    bild.rechteck(35, 0, 3, 3, MOND)                                 # drei gleiche Spalten: billig
+    for x, y, phase, periode in STERNE:
+        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+
+
+def haus(bild, s, hell, flacker):
+    if not hell:                                                     # ohne Strom ist es weg
+        return
+    x0 = XH[s]
+    for c in range(19):
+        y0 = first(c)
+        bild.setze(x0 + c, y0, DACH)
+        if 1 <= c <= 17:
+            bild.rechteck(x0 + c, y0 + 1, 1, 13 - y0, WAND)
+    licht = dimmen(FENSTER, flacker)
+    bild.rechteck(x0 + 3, 10, 4, 3, licht)
+    bild.rechteck(x0 + 12, 10, 4, 3, licht)
+    bild.rechteck(x0 + 8, 6, 3, 2, licht)
+
+
+def lichter(bild, s, f, flacker):
+    """Alles, was der Nachbar s bis zum Bild f eingesteckt hat."""
+    x0 = XH[s]
+    takt = f // 5
+
+    def farbe(teil, f_normal):
+        """Farbe eines Teils: noch aus (None), frisch eingesteckt (weiß) oder seine Farbe."""
+        if f < EIN[s][teil]:
             return None
-        if f >= 82 and links and (gruppe + f // 4) % 2:            # links funkeln die Ketten im Wechsel
-            return WEISS if name != "l_rentier" else eigen
-        if f >= 94 and not links and (gruppe + f // 5) % 2:       # rechts blinken die Gruppen im Wechsel
-            return None
-        return eigen
-    if f < FLACKERN:                                               # im Wechsel, immer schneller
-        takt = 6 if f < DUELL + 8 else 3
-        an = ((f - DUELL) // takt) % 2 == (0 if links else 1)
-        return eigen if an else None
-    if f - FLACKERN in (3, 6, 8):                                  # Flackern: Gruppen springen
-        return None
-    return (WEISS if (gruppe + f) % 3 == 0 else eigen) if (gruppe + f // 2) % 2 else dimmen(eigen, 0.5)
+        if f < EIN[s][teil] + 2:
+            return WEISS
+        return dimmen(f_normal, flacker)
+
+    for i, c in enumerate(range(1, 18, 2)):                          # Kette unter der Dachkante
+        bild.setze(x0 + c, first(c) + 1, farbe("kette", KETTE[s][(i + takt) % len(KETTE[s])]))
+    stern = farbe("stern", FIRSTSTERN[s])
+    if stern:
+        bild.setze(x0 + 9, 1, stern)
+        for dx, dy in (((0, -1), (0, 1), (-1, 0), (1, 0)) if takt % 2 else
+                       ((-1, -1), (1, -1), (-1, 1), (1, 1))):
+            bild.setze(x0 + 9 + dx, 1 + dy, stern)
+    for c in range(1, 18, 2):                                        # Netz: jede zweite Spalte und Zeile
+        for y in range(first(c) + 3, 14):
+            if y % 2 and not im_fenster(c, y):
+                bild.setze(x0 + c, y, farbe("netz", NETZ[s][(y // 2 + takt) % 2]))
+    for i, x in enumerate(range(21, 30, 2)):                         # Lichter an der Leitung
+        bild.setze(x if s == 0 else 63 - x, 4, farbe("leitung", LEITUNG[s][(i + takt) % 2]))
+
+
+def mast(bild, f, hell):
+    if hell:
+        bild.rechteck(31, 3, 2, 11, MAST)
+        bild.rechteck(19, 4, 12, 1, DRAHT)                           # Leitung vom Dachständer zum Mast
+        bild.rechteck(33, 4, 12, 1, DRAHT)
+        bild.rechteck(19, 5, 1, 3, DRAHT)                            # Dachständer an den Hausecken
+        bild.rechteck(44, 5, 1, 3, DRAHT)
+    if hell or f >= LAMPE_AN:                                        # im Dunkeln erst im Lampenlicht
+        bild.rechteck(30, 8, 4, 4, KASTEN if hell else dimmen(KASTEN, 0.7))
+    if f < BLINK[0] or f >= KLICK:
+        anzeige = ANZEIGE_GRUEN
+    elif f < SCHRITTE[5] + SCHRITT:
+        anzeige = GELB
+    elif f < DUNKEL:
+        anzeige = ROT if (f // 2) % 2 == 0 else ORANGE
+    else:                                                            # Störung: rot, blinkt langsam
+        anzeige = (150, 0, 0) if (f // 6) % 2 == 0 else None
+    bild.rechteck(31, 9, 2, 2, anzeige)
+
+
+def funke(bild, k):
+    """Vier Bilder: Kasten weiß, Strahlen in acht Richtungen laufen nach außen und verglühen."""
+    bild.rechteck(30, 8, 4, 4, [WEISS, WEISS, GELB, (150, 70, 0)][k])
+    weiten = [[], [0, 1], [1, 2, 3], [3, 4]][k]
+    farbe = [None, WEISS, GELB, (160, 80, 0)][k]
+    for dx in (-1, 0, 1):
+        for dy in (-1, 0, 1):
+            if dx or dy:
+                bx = 29 if dx < 0 else 34 if dx > 0 else (31 if dy < 0 else 32)
+                by = 7 if dy < 0 else 12 if dy > 0 else (9 if dx < 0 else 10)
+                for i in weiten:
+                    if by + dy * i < 14:
+                        bild.setze(bx + dx * i, by + dy * i, farbe)
+
+
+def nachbar(bild, s, f):
+    muetze, jacke = NACHBARN[s]
+    farben = {"m": muetze, "j": jacke, "h": HAUT, "a": AUGE, "g": HAUT, "b": HOSE}
+    zeilen, zur_mitte, dx, dy = STEH, True, 0, 0
+    schritt = next((i for i, start in enumerate(SCHRITTE) if start <= f < start + SCHRITT), None)
+    k = f - SCHRITTE[schritt] if schritt is not None else 0
+    if AUGEN_AUF <= f < KLICK and not (s == 0 and f >= LAMPE_AN):    # im Dunkeln nur die Augen
+        zu = [(160, 161, 178, 179), (150, 151, 152, 168, 169, 186, 187)][s]
+        if f not in zu:
+            blick = (1 if s == 0 else -1) if (f >= LAMPE_AN or 170 <= f < 184) else 0
+            for ax in (2, 4):
+                bild.setze(XN[s] + ax + blick, 8, AUGEN_NACHT)
+        return
+    if DUNKEL <= f < KLICK and not (s == 0 and f >= LAMPE_AN):
+        return
+    if s == 0 and LAMPE_AN <= f < ZURUECK:                           # mit der Taschenlampe zum Kasten
+        dx = max(0, min(3, (f - LAMPE_AN - 2) // 4))
+        zeilen = STECK_GEH[(f // 2) % 2] if LAMPE_AN + 2 <= f < LAMPE_AN + 14 else STECK
+        if f < KLICK:
+            farben = {z: dimmen(c, 0.55) for z, c in farben.items()}
+            farben["g"] = LAMPE
+            for x in range(XN[0] + dx + 7, 30):
+                bild.setze(x, 10, STRAHL)
+    elif s == 0 and ZURUECK <= f < RUHE:                             # zurück an den Platz
+        dx = 3 - (f - ZURUECK) // 2
+        zeilen, zur_mitte = GEH[f % 2], False
+    elif schritt is not None and schritt % 2 == s and k < STECKEN:   # steckt am eigenen Haus ein
+        zeilen, zur_mitte = STECK, False
+        if k == STECKEN - 1:
+            bild.setze(19 if s == 0 else 44, 10, GELB)
+    elif BLINK[s] <= f < FLACKERN:                                   # springt im Takt des eigenen Hauses
+        zeilen, dy = (JUBEL_HOCH, -1) if SEITE[f] == s else (JUBEL_TIEF, 0)
+    elif schritt is not None and schritt % 2 == s:                   # jubelt über das Neue
+        zeilen, dy = (JUBEL_HOCH, -1) if (k // 2) % 2 == 0 else (JUBEL_TIEF, 0)
+    elif schritt is not None and k >= 12:                            # der andere dreht sich schon zum Haus
+        zur_mitte = False
+    elif FUNKE <= f < DUNKEL:                                        # Schreck
+        dy = -1
+    spiegeln = zur_mitte == (s == 1)                                 # Figuren sind nach rechts gezeichnet
+    bild.figur(XN[s] + (dx if s == 0 else -dx), 6 + dy, zeilen, farben, spiegeln)
 
 
 def bilder():
     liste = []
     for f in range(255):
+        hell = f < DUNKEL or f >= KLICK
+        flacker = 0.4 if FLACKERN <= f < FUNKE and f % 2 == 0 else 1.0
         bild = Bild(NACHTBLAU)
-        for x, y, periode, phase in STERNE:
-            t = abs((f / periode + phase) % 1 - 0.5)
-            if t < 0.13:
-                bild.setze(x, y, STERN if t < 0.07 else dimmen(STERN, 0.5))
-        bild.kreis(41, 2, 1.6, MOND)
-        strom = not (DUNKEL <= f < SICHERUNG)
-        haus(bild, True, strom)
-        haus(bild, False, strom)
-        bild.rechteck(14, KABEL_Y, 17, 1, KABEL)                   # Leitungen zum Mast
-        bild.rechteck(33, KABEL_Y, 17, 1, KABEL)
-        bild.rechteck(MAST_X, 4, 2, 6, MAST)
-        bild.rechteck(0, 14, B, 1, KANTE)
-        bild.rechteck(0, 15, B, 1, BODEN)
-        # Sicherungskasten mit Kontrolllicht
-        dunkel = DUNKEL <= f < SICHERUNG and not im_kegel(f, KASTEN_X + 2, KASTEN_Y + 2)
-        bild.rechteck(KASTEN_X, KASTEN_Y, 4, 4, dimmen(KASTEN, 0.4) if dunkel else KASTEN)
-        if FLACKERN <= f < KNALL:
-            kontroll = ROT if f % 2 else (120, 0, 0)
-        elif KNALL <= f < SICHERUNG:
-            kontroll = None
-        else:
-            kontroll = GRUEN
-        bild.setze(KASTEN_X + 1, KASTEN_Y + 1, kontroll)
-        bild.setze(KASTEN_X + 2, KASTEN_Y + 1, kontroll)
-        # Lichter
-        if f < DUNKEL:
-            for f0, namen, _ in SCHRITTE:
-                if f < f0:
-                    break
-                for name in namen:
-                    for nr, (x, y, eigen) in enumerate(GRUPPEN[name]):
-                        bild.setze(x, y, lampenfarbe(f, name, nr, x, y, eigen, f0))
-        # Knall: Funke am Kasten
-        if KNALL <= f < DUNKEL + 1:
-            r = f - KNALL + 1
-            cx, cy = KASTEN_X + 1.5, KASTEN_Y - 1
-            for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1), (1, 1), (-1, -1), (1, -1), (-1, 1)):
-                bild.setze(cx + dx * r, cy + dy * r, GELB if r < 3 else dimmen(GELB, 0.5))
-            bild.setze(cx, cy, WEISS)
-        # Nachbarn
-        jubelt = {w: any(f0 <= f < f0 + 8 for f0, _, wer in SCHRITTE if wer == w) for w in "lr"}
-        if DUELL <= f < KNALL:                                     # im Duell abwechselnd
-            jubelt = {"l": (f // 4) % 2 == 0, "r": (f // 4) % 2 == 1}
-        if strom or f >= SICHERUNG:
-            nachbar(bild, "l", jubelt["l"])
-            nachbar(bild, "r", jubelt["r"] or SICHERUNG <= f < SICHERUNG + 6)
-        else:
-            erwischt = im_kegel(f, RECHTS_X + 1, 9)
-            nachbar(bild, "l", nur_augen=f < LAMPE_AN, augen_zu=f % 40 < 3)
-            if f >= LAMPE_AN:
-                nachbar(bild, "l")
-            if erwischt:
-                nachbar(bild, "r", arme=True)
-            else:
-                nachbar(bild, "r", nur_augen=True, augen_zu=(f + 17) % 40 < 3)
-        if LAMPE_AN <= f < LAMPE_AUS:
-            kegel(bild, f)
+        himmel(bild, f)
+        bild.rechteck(0, 14, B, 1, DACH if hell else DACH_NACHT)
+        bild.rechteck(0, 15, B, 1, BODEN if hell else BODEN_NACHT)
+        mast(bild, f, hell)
+        for s in (0, 1):
+            haus(bild, s, hell, flacker)
+            if leuchtet(s, f):
+                lichter(bild, s, f, flacker)
+        for s in (0, 1):
+            nachbar(bild, s, f)
+        if FUNKE <= f < FUNKE + 4:
+            funke(bild, f - FUNKE)
         liste.append(bild)
     return liste

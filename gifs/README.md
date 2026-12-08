@@ -62,9 +62,9 @@ Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder a
 Am Weihnachtsmarktstand schiebt der Bäcker einen Flammkuchen in den Holzofen. Er wirft Blasen und kommt knusprig heraus.  
 *At the Christmas market stall the baker slides a tarte flambée into the wood-fired oven. It bubbles and comes out crispy.*
 
-**[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
-Im großen Kupferkessel rührt der Händler Mandeln in kochendem Zucker, bis sie glänzend karamellisieren. Eine Duftwolke steigt auf, und ein Kind bekommt eine Tüte.  
-*In a big copper pan the vendor stirs almonds in boiling sugar until they turn glossy and caramelised. A cloud of aroma rises and a child gets a bag.*
+**[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
+Im Marktstand rührt der Händler mit roter Mütze hinter der großen Kupferpfanne über der blauen Gasflamme die Mandeln im Kreis, kleine Duftwölkchen steigen auf und eine rosa Duftwolke zieht nach rechts, wo ein Kind schnuppert, hüpft und zur Theke rennt. Der Händler schöpft dreimal Mandeln in die rot-weiß gestreifte Spitztüte im Ständer, reicht sie dem Kind und winkt. Das Kind geht mit der vollen Tüte davon, der Händler steckt eine neue Tüte auf und rührt weiter.  
+*Inside the market stall the vendor in a red cap stands behind the big copper pan over the blue gas flame and stirs the almonds in circles, small puffs of scent rise and a pink scent cloud drifts to the right, where a child sniffs, hops and runs to the counter. The vendor scoops almonds three times into the red-and-white striped paper cone in its stand, hands it to the child and waves. The child walks off with the full cone, the vendor puts up a new cone and goes back to stirring.*
 
 **[`geschenkband`](geschenkband_64x16.gif)** · 59.7 KB · [Vorschau / preview](../vorschau/geschenkband_64x16_vorschau.gif)  
 Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge rutscht ihm über den Kopf, er wickelt sich selbst ein und kullert als Päckchen mit Schleife davon.  
@@ -114,9 +114,9 @@ Auf dem Küchentisch schieben zwei Kinderhände die Hälften einer großen Lebku
 Am Marktstand verziert die Bäckerin ein großes Lebkuchenherz mit Zuckerguss-Kringeln (ohne Schrift). Die Kundin bekommt es überreicht und strahlt.  
 *At the market stall the baker decorates a big gingerbread heart with icing squiggles (no writing). She hands it to the customer, who beams.*
 
-**[`lichterduell`](lichterduell_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
-Zwei Nachbarn überbieten sich mit Weihnachtsbeleuchtung, jedes Mal mit erhobenen Armen. Am Strommast zwischen den Häusern fliegt am Ende die Sicherung raus, und alles ist dunkel.  
-*Two neighbours try to outdo each other with Christmas lights, raising their arms in triumph each time. In the end the fuse on the pole between the houses blows and everything goes dark.*
+**[`lichterduell`](lichterduell_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
+Zwei gleiche verschneite Giebelhäuser, davor die Nachbarn in Rot und in Blau, dazwischen der Mast mit dem Sicherungskasten: Abwechselnd stecken sie Lichter ein und jubeln – Dachkette, Stern auf dem First, Lichternetz über die Wand, Lichter an der Leitung, links in warmen, rechts in kalten Farben –, bis beide Häuser immer schneller um die Wette blinken. Dann funkt es am Kasten und alles ist dunkel: Man sieht nur Mond, Sterne und zwei Augenpaare, bis der linke Nachbar mit der Taschenlampe zum Kasten geht und die Sicherung wieder einlegt.  
+*Two identical snowy gabled houses, their owners in red and in blue in front, and between them the pole with the fuse box: taking turns they plug in more and more lights and cheer – a string along the roof, a star on the ridge, a net of lights across the wall, lights along the power line, warm colours on the left, cold ones on the right – until both houses flash against each other faster and faster. Then the fuse box sparks and everything goes dark: only the moon, the stars and two pairs of eyes remain, until the left neighbour walks to the box with a torch and puts the fuse back in.*
 
 **[`lichterkette_entwirren`](lichterkette_entwirren_64x16.gif)** · 75.8 KB · [Vorschau / preview](../vorschau/lichterkette_entwirren_64x16_vorschau.gif)  
 In der Weihnachtsstube mit Fenster, Truhe und Tannenbaum hält Papa das Knäuel der Lichterkette, kratzt sich am Kopf und zerrt dreimal an beiden Enden, bis der Knoten platzt und er sich beim Drehen selbst von den Beinen bis zum Kopf einwickelt. Er zappelt, die Kette flackert kurz, dann leuchten Baum, Stern, das Kabel am Boden und der eingewickelte Papa bunt, und er hüpft mit erhobenen Händen. Zum Schluss geht das Licht aus, die Schlingen rutschen zu Boden und Papa hebt das Knäuel wieder auf.  
