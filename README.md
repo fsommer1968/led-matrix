@@ -400,7 +400,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | Eisvogel am Eisloch | 66.1 |
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | Raben streiten um die Nuss | 63.7 |
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | Dachs schaut aus dem Bau | 68.3 |
-| [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | Eisbrecher im Packeis | 57.6 |
+| [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | Eisbrecher im Packeis | 75.4 |
 | [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | Polarfuchs im Schneesturm | 56.7 |
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | Gedränge auf der Scholle | 74.5 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | Rentierherde im hohen Norden | 71.7 |
@@ -424,7 +424,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | Buntspecht findet eine Larve | 71.2 |
 | [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | Otter auf der Schneerutsche | 73.8 |
 | [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | Schwan auf dem Eis | 74.3 |
-| [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | Spatzen baden im Schnee | 70.7 |
+| [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | Spatzen baden im Schnee | 73.2 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | Elch im tiefen Schnee | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | Orcas zwischen den Schollen | 59.5 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | Schneemobil im hohen Norden | 75.4 |

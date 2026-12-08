@@ -1,305 +1,313 @@
-"""Spatzenbad: Nahaufnahme einer Pulverschneefläche an einem sonnigen Wintertag, oben blauer
-Himmel mit Sonne und rechts ein kahler, verschneiter Zweig. Vier kleine runde Spatzen (graue
-Kappe, schwarzer Kehlfleck, helle Wangen) hüpfen von beiden Seiten herbei, wühlen sich in den
-Pulverschnee und schlagen mit den Flügeln, dass kleine Schneewölkchen stieben; dazwischen plustern
-sie sich kugelrund auf und schütteln sich. Einer wühlt zu wild, purzelt einmal rundherum und schaut
-sich verdutzt um. Zum Schluss fliegen alle auf den Zweig, plustern sich dort noch einmal (Schnee
-rieselt herab) und fliegen davon. Anfang und Ende zeigen dieselbe leere Schneefläche – 255 Bilder.
+"""Spatzenbad: zwei dicke Spatzen (graue Kappe, weiße Wange, schwarzer Latz) am verschneiten
+Waldrand. Der linke hüpft in den Pulverschnee, taucht ein und flattert, dass Schneewolken nach
+beiden Seiten stieben; dann plustert er sich zur Kugel auf und schüttelt sich. Der rechte hat
+aufgeplustert zugesehen, hüpft jetzt herbei und badet auch, der erste macht noch einmal mit – beide
+flattern, plustern sich, schütteln sich und hüpfen an ihre Plätze zurück. Die Runde geht ohne
+Sprung in sich über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum Himmel und Schnee in waagerechten Streifen (gleiche
-Spalten), der Zweig aus waagerechten Stücken, kein Schneefall; Schneewolken nur als wenige weiße
-Flecken, ein paar Glitzerpunkte. Rücken und Flügel der Spatzen sehr dunkel (Braun leuchtet auf den
-LEDs sonst orange), so stehen sie als dunkle Kugeln gut sichtbar vor dem hellen Schnee.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum ein ruhiger, dunkler Grund in waagerechten Streifen
+(Himmel, glatter Waldsaum, Schnee in zwei Tönen), kein Schneefall; die Bytes gehen
+in die beiden großen Spatzen und ihre Schneewolken. Rücken und Schwanz sehr dunkel (Braun leuchtet
+auf den LEDs sonst orange), der hochgeschlagene Flügel zeigt die helle Unterseite.
 """
-import math
+import random
 
-from basis import BRAUN, HELLBRAUN, SCHWARZ, WEISS, Bild
+from basis import B, SCHWARZ, WEISS, Bild
 
 NAME = "spatzenbad"
 TITEL = "Spatzen baden im Schnee"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# sonniger Tag: je Zeile eine Farbe, in deutlichen Stufen, zum Horizont heller
-HIMMEL = [(30, 70, 170)] * 3 + [(55, 100, 200)] * 3 + [(95, 135, 220)] * 2
-SONNE = (255, 235, 140)
-KANTE = (225, 232, 255)                        # Oberkante der Schneefläche (Zeile 8)
-SCHNEE_OBEN = (160, 172, 220)                  # Zeilen 9–11
-SCHNEE_UNTEN = (122, 136, 192)                 # Zeilen 12–15, große Fläche gedämpft
-WALL = (225, 232, 255)                         # aufgeworfener Schnee vor einem badenden Spatz
-WOLKE = WEISS                                  # Schneewölkchen
-KRUEMEL = (235, 240, 255)
-ZWEIG = HELLBRAUN                              # kahler Zweig, sehr dunkel vor hellem Himmel
+HIMMEL = (0, 12, 50)
+WALD = (0, 40, 20)                             # Waldsaum hinten, Zeilen 3 bis 5, ohne Spitzen (gleiche Spalten)
+KANTE = (215, 225, 250)                        # Oberkante der Schneefläche (Zeile 6), auch der Schneewall
+SCHNEE_OBEN = (85, 98, 150)                    # große Fläche gedämpft
+SCHNEE_UNTEN = (66, 78, 125)
+HELL = (185, 197, 235)                         # Schneestaub, zweite Stufe
+MATT = (125, 140, 195)                         # Schneestaub, dritte Stufe
+DUNST = (60, 72, 115)                          # letzter Rest einer Schneewolke vor dem Wald
+BODEN = 12                                     # Zeile, auf der die Füße stehen
 
-SCHNEE_Y = 8
+FARBEN = {"k": (120, 125, 140),                # graue Kappe
+          "n": (75, 30, 4),                    # kastanienbrauner Nacken
+          "w": (235, 235, 245),                # Wange
+          "a": SCHWARZ, "l": SCHWARZ,          # Auge, Latz
+          "g": (230, 150, 0),                  # Schnabel
+          "b": (170, 162, 148),                # Bauch
+          "r": (66, 38, 9), "t": (66, 38, 9),  # Rücken, Schwanz
+          "d": (26, 10, 0),                    # dunkle Flügelstreifen
+          "u": (160, 150, 135),                # helle Flügelunterseite
+          "f": (120, 60, 20)}                  # Füße
 
-SPATZ = {"c": (95, 95, 108),                   # graue Kappe
-         "w": (235, 235, 240),                 # helle Wange
-         "e": SCHWARZ, "b": SCHWARZ,           # Auge, Kehlfleck
-         "k": (45, 45, 55),                    # Schnabel
-         "r": BRAUN,                           # Rücken, sehr dunkel
-         "t": BRAUN,                           # Schwanz
-         "f": (66, 30, 4),                     # Flügel, eine Spur heller
-         "u": (135, 132, 130),                 # grauer Bauch
-         "l": (50, 35, 25)}                    # Beine
+# Blick nach rechts, alle 12 breit (gespiegelt für den Blick nach links); der dunkle Flügelfleck
+# ist ein Block aus gleichen Spalten statt schräger Streifen (spart Bytes)
+STEHT = ["......kkkk..",
+         ".....nwwawg.",
+         ".....nwwwl..",
+         ".t..rrrwwll.",
+         ".tt.rddrblb.",
+         "..ttrddrbbb.",
+         "...trrrbbbb.",
+         ".....rbbbb..",
+         ".......f.f.."]
+FLIEGT = STEHT[:8] + ["......f.f..."]                                # im Hüpfer: Füße nach hinten
+KUGEL = [".....kkkk...",                                             # aufgeplustert, acht Zeilen, sitzt auf
+         "...rnwwawg..",
+         "..rrnwwwlb..",
+         ".rrrrrwllbb.",
+         "trrddrbbbbb.",
+         ".rrddrbbbbb.",
+         "..rrrbbbbb..",
+         "...rbbbbb..."]
+KUGEL_B = ["....kkkkk...",                                           # beim Schütteln: Federn stehen ab
+           "..r.nwwawg..",
+           ".rrrnwwwlbb.",
+           "rrrrrrwllbb.",
+           ".rrddrbbbbbb",
+           "trrddrbbbbb.",
+           ".rrrrbbbbbb.",
+           "..rrbbbbb..."]
+# im Bad (neun Zeilen, die unterste liegt hinter dem Schneewall)
+BAD_AUF = ["...uu.......",                                           # Flügel hochgeschlagen
+           "...uuu......",
+           "....uu.kkkk.",
+           "t...runwwawg",
+           "tt.rrrnwwwl.",
+           ".ttrrrrwwll.",
+           "..trrrrbllb.",
+           "..rrrrrbbbb.",
+           "...rrrbbbbb."]
+BAD_AB = ["............",                                            # Flügel in den Schnee geschlagen
+          "............",
+          ".......kkkk.",
+          "t.....nwwawg",
+          "tt.rrrnwwwl.",
+          ".ttrrrrwwll.",
+          "ddddddrbllb.",
+          ".ddddrrbbbb.",
+          "...rrrbbbbb."]
+TAUCHT = ["............",                                            # Kopf voran in den Schnee, Schwanz hoch
+          "tt..........",
+          ".tt.........",
+          "..ttrr......",
+          "..trrrr.....",
+          "..rrrrrkkk..",
+          "..rrrrnkkkk.",
+          "...rrrnwwaw.",
+          "....rrnwwwlg"]
+WALL_A = [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]                        # Schneewall vor dem Badenden: Höhe je Spalte
+WALL_B = [1, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 1]
+WALL_FLACH = [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+GROSS = [".ooo.", "ooooo", "ooooo", ".ooo."]
+WOLKEN = [(["oo", "oo"], WEISS), ([".oo.", "oooo", "oooo"], WEISS), (GROSS, WEISS), (GROSS, HELL),
+          ([".ooo.", "ooooo", ".ooo."], MATT), ([".ooo.", ".ooo."], DUNST)]                # je drei Bilder
 
-# Figuren (Blick nach rechts), 8 Spalten breit, unterste Zeile = Fußzeile.
-# c Kappe, w Wange, e Auge, k Schnabel, b Kehlfleck, r Rücken, t Schwanz, f Flügel, u Bauch, l Bein
-SITZT = ["....ccc.",
-         "...cwwek",
-         "..rrwbb.",
-         ".trfbbu.",
-         "trrfuuu.",
-         "..rruu.."]
-GUCKT = ["........",                           # Kopf gesenkt (pickt im Schnee)
-         "........",
-         "..rrccc.",
-         ".trcwwek",
-         "trrfubb.",
-         "..rruu.."]
-PLUSTER = [".....cccc.",                       # kugelrund aufgeplustert
-           "....cwwwek",
-           "..rrrrwbbb",
-           ".trrffbbuu",
-           "trrrffuuuu",
-           "..rrruuuu."]
-SCHUETTELT = ["....cccc..",                    # Kopf zur Seite geworfen
-              "...cwwwek.",
-              "..rrrrwbbb",
-              ".trrffbbuu",
-              "trrrffuuuu",
-              "..rrruuuu."]
-BAD_A = ["f...ccc.",                           # im Schnee, Flügel hoch
-         "ff.cwwek",
-         ".frrwbb.",
-         ".trfbbu.",
-         "trrfuuu.",
-         "..rruu.."]
-BAD_B = ["....ccc.",                           # im Schnee, Flügel schlagen seitlich
-         "...cwwek",
-         "ffrrwbbf",
-         ".trfbbu.",
-         "trrfuuu.",
-         "..rruu.."]
-FLIEGT_A = ["..fff....",
-            "...fff.cc",
-            "ttrrrrwek",
-            "...ruubb.",
-            "........."]
-FLIEGT_B = [".......cc",
-            "ttrrrrwek",
-            "...fffbb.",
-            "...ff....",
-            "........."]
-
-
-def drehen(zeilen):
-    """Figur um 90° im Uhrzeigersinn drehen (für den Purzelbaum)."""
-    h, b = len(zeilen), len(zeilen[0])
-    return ["".join(zeilen[h - 1 - c][r] for c in range(h)) for r in range(b)]
-
-
-PURZEL = [SITZT]
-for _ in range(3):
-    PURZEL.append(drehen(PURZEL[-1]))
-
-
-# Spatzen: von wo, Badeplatz x, Fußzeile, Start des Herbeihüpfens, Platz auf dem Zweig, Blick dort
-SPATZEN = [
-    {"von": -9, "x": 9, "fuss": 14, "start": 0, "ast": 21, "ast_links": False},
-    {"von": -9, "x": 21, "fuss": 14, "start": 12, "ast": 32, "ast_links": False},
-    {"von": 72, "x": 37, "fuss": 14, "start": 4, "ast": 43, "ast_links": True},
-    {"von": 72, "x": 50, "fuss": 14, "start": 16, "ast": 54, "ast_links": True},
-]
-# Was jeder Spatz auf dem Badeplatz tut: (Beginn, Tätigkeit, Dauer)
-PROGRAMM = [
-    [(34, "baden", 26), (66, "plustern", 20), (112, "baden", 24), (150, "plustern", 20)],
-    [(58, "baden", 22), (86, "plustern", 18), (112, "baden", 10), (122, "purzeln", 30),
-     (168, "plustern", 16)],
-    [(50, "baden", 24), (92, "plustern", 20), (128, "baden", 22), (151, "plustern", 16)],
-    [(46, "plustern", 16), (74, "baden", 24), (132, "baden", 22), (164, "plustern", 18)],
-]
-PURZEL_WEG = 6                                 # so weit rollt der Purzler nach rechts
-AUF_AST = [186, 190, 194, 198]                 # Abflug zum Zweig
-ANFLUG = 16
-AST_PLUSTER = (214, 228)                       # auf dem Zweig noch einmal aufplustern
-FORT = [230, 234, 238, 242]                    # Abflug aus dem Bild
-FORTFLUG = 12
-AST_FUSS = 5                                   # Fußzeile auf dem Zweig
-
-
-def grund(bild):
-    for y, farbe in enumerate(HIMMEL):
-        bild.rechteck(0, y, 64, 1, farbe)
-    bild.rechteck(3, 0, 4, 5, SONNE)                                # Sonne: nur zwei Spaltenarten
-    bild.rechteck(2, 1, 1, 3, SONNE)
-    bild.rechteck(7, 1, 1, 3, SONNE)
-    bild.rechteck(0, SCHNEE_Y, 64, 1, KANTE)
-    bild.rechteck(0, 9, 64, 3, SCHNEE_OBEN)
-    bild.rechteck(0, 12, 64, 4, SCHNEE_UNTEN)
+HEIM, MITTE, BAD = 3, 9, 16                    # linke Spalte des linken Spatzes; der rechte ist gespiegelt
+SCHUEBE_A = [(38, 56), (62, 80), (86, 98), (150, 168), (172, 188)]   # Flatter-Schübe des linken
+SCHUEBE_B = [(130, 148), (152, 168), (172, 188)]                     # … und des rechten
+SCHUETTELN_A = [(100, 118), (130, 134), (190, 206)]
+SCHUETTELN_B = [(190, 204)]
 
 
 def schnee_farbe(y):
-    return KANTE if y <= SCHNEE_Y else (SCHNEE_OBEN if y < 12 else SCHNEE_UNTEN)
+    return KANTE if y == 6 else SCHNEE_OBEN if y < 13 else SCHNEE_UNTEN
 
 
-def zweig(bild):
-    """Kahler Zweig von rechts, mit Schneeauflage; die Spitze biegt sich nach oben."""
-    bild.rechteck(19, 6, 45, 1, ZWEIG)
-    bild.rechteck(19, 5, 45, 1, KANTE)
-    bild.rechteck(18, 3, 1, 3, ZWEIG)                                # Spitze biegt sich nach oben
-    bild.setze(18, 2, KANTE)
+def grund(bild):
+    bild.rechteck(0, 3, B, 3, WALD)
+    for y in range(6, 16):
+        bild.rechteck(0, y, B, 1, schnee_farbe(y))
 
 
-GLITZER = [(14, 10, 0, 51), (30, 13, 17, 51), (44, 9, 30, 85), (58, 11, 60, 85)]
+def hupf(t, n, von, nach, hoch=3):
+    """Hüpfer in n Bildern: Spalte und Höhe (negativ = oben)."""
+    a = t / n
+    return von + round((nach - von) * a), -round(hoch * 4 * a * (1 - a))
 
 
-def glitzern(bild, f):
-    for x, y, phase, periode in GLITZER:
-        if (f + phase) % periode < 3 and bild.hole(x, y) == schnee_farbe(y):
-            bild.setze(x, y, WEISS)
+def im_bad(f, schuebe):
+    """Pose im Bad: in einem Schub erst eintauchen, dann flattern; dazwischen sitzt er still."""
+    for von, bis in schuebe:
+        if von <= f < bis:
+            if f - von < 3:
+                return "taucht"
+            return "auf" if (f - von - 3) // 2 % 2 == 0 else "ab"
+    return "ruhe"
 
 
-def spatz(bild, x, fuss, figur, links=False):
-    """Spatz mit Mitte bei x + 4 (breitere Figuren wachsen nach beiden Seiten)."""
-    x -= (len(figur[0]) - 8) // 2
-    bild.figur(round(x), round(fuss) - len(figur) + 1, figur, SPATZ, spiegeln=links)
+def kugel(f, schuetteln):
+    for von, bis in schuetteln:
+        if von <= f < bis:
+            return ("kugel_b" if (f - von) // 2 % 2 == 0 else "kugel", (f - von) // 2 % 2)
+    return ("kugel", 0)
 
 
-def wolke(bild, x, y, alter, richtung):
-    """Schneewölkchen: erst ein Fleck, dann zerstiebend nach oben und zur Seite."""
-    if alter < 0 or alter > 5:
-        return
-    if alter < 2:
-        bild.rechteck(x, y - alter, 2, 1, WOLKE)
-    elif alter < 4:
-        bild.setze(x + richtung * (alter - 1), y - alter, WOLKE)
-        bild.setze(x + 1 - richtung, y - alter - 1, WOLKE)
+def hin(f, start):
+    """Zwei Hüpfer vom Platz ins Bad und einsinken (30 Bilder ab start): Pose, x, dy, tief."""
+    t = f - start
+    if t < 8:
+        return ("fliegt",) + hupf(t, 8, HEIM, MITTE) + (0,)
+    if t < 12:
+        return "steht", MITTE, 0, 0
+    if t < 20:
+        return ("fliegt",) + hupf(t - 12, 8, MITTE, BAD) + (0,)
+    if t < 24:
+        return "steht", BAD, 0, 0
+    return "steht", BAD, 0, 1 if t < 26 else 2
+
+
+def zurueck(f, start):
+    """Umdrehen und zwei Hüpfer zurück (ab start, 31 Bilder): Pose, x, dy, tief, gespiegelt."""
+    t = f - start
+    if t < 4:
+        return "steht", BAD, 0, 0, False
+    if t < 8:                                                        # dreht sich im Hüpfer um
+        return "fliegt", BAD, -(1, 2, 2, 1)[t - 4], 0, t >= 6
+    if t < 16:
+        return ("fliegt",) + hupf(t - 8, 8, BAD, MITTE) + (0, True)
+    if t < 20:
+        return "steht", MITTE, 0, 0, True
+    if t < 28:
+        return ("fliegt",) + hupf(t - 20, 8, MITTE, HEIM) + (0, True)
+    return "steht", HEIM, 0, 0, True
+
+
+def linker(f):
+    """Pose, x, dy, tief (0–2 Zeilen eingesunken), gespiegelt."""
+    if f < 10:
+        return "steht", HEIM, 0, 0, False
+    if f < 38:
+        return hin(f, 10) + (False,)
+    if f < 98:
+        return im_bad(f, SCHUEBE_A), BAD, 0, 2, False
+    if f < 100:
+        return "steht", BAD, 0, 1, False
+    if f < 146:                                                      # plustert sich, schüttelt sich, sieht zu
+        pose, dx = kugel(f, SCHUETTELN_A)
+        return pose, BAD + dx, 0, 0, False
+    if f < 150:
+        return "steht", BAD, 0, 1 if f < 148 else 2, False
+    if f < 188:
+        return im_bad(f, SCHUEBE_A), BAD, 0, 2, False
+    if f < 190:
+        return "steht", BAD, 0, 1, False
+    if f < 212:
+        pose, dx = kugel(f, SCHUETTELN_A)
+        return pose, BAD + dx, 0, 0, False
+    if f < 243:
+        return zurueck(f, 212)
+    if f < 247:
+        return "steht", HEIM, 0, 0, True
+    if f < 251:                                                      # dreht sich wieder zum Schnee
+        return "fliegt", HEIM, -(1, 2, 2, 1)[f - 247], 0, f < 249
+    return "steht", HEIM, 0, 0, False
+
+
+def rechter(f):
+    """Wie linker(), in den Spalten des linken gerechnet; bilder() spiegelt ihn nach rechts."""
+    if f < 44:
+        pose, dx = kugel(f, [(22, 26)])                              # sitzt aufgeplustert, ruckt einmal
+        return pose, HEIM + dx, 0, 0, False
+    if f < 100:                                                      # wird neugierig, hüpft auf der Stelle
+        if 66 <= f < 70 or 88 <= f < 92:
+            return "fliegt", HEIM, -(1, 2, 2, 1)[(f - 66) % 22], 0, False
+        return "steht", HEIM, 0, 0, False
+    if f < 130:
+        return hin(f, 100) + (False,)
+    if f < 188:
+        return im_bad(f, SCHUEBE_B), BAD, 0, 2, False
+    if f < 190:
+        return "steht", BAD, 0, 1, False
+    if f < 208:
+        pose, dx = kugel(f, SCHUETTELN_B)
+        return pose, BAD + dx, 0, 0, False
+    if f < 239:                                                      # etwas früher zurück als der linke
+        return zurueck(f, 208)
+    if f < 243:
+        return "steht", HEIM, 0, 0, True
+    if f < 247:
+        return "fliegt", HEIM, -(1, 2, 2, 1)[f - 243], 0, f < 245
+    return "kugel", HEIM, 0, 0, False
+
+
+POSEN = {"steht": STEHT, "fliegt": FLIEGT, "kugel": KUGEL, "kugel_b": KUGEL_B,
+         "auf": BAD_AUF, "ab": BAD_AB, "taucht": TAUCHT}
+
+
+def spatz(bild, f, zustand, rechts):
+    pose, x, dy, tief, gespiegelt = zustand
+    flattert = pose in ("auf", "ab")
+    if pose == "ruhe":
+        pose = "steht"
+    zeilen = POSEN[pose]
+    if pose in ("auf", "ab", "taucht"):                              # unterste Zeile liegt hinter dem Wall,
+        oben = BODEN - 9 - (pose == "auf")                           # beim Aufschlagen hebt es ihn eine Zeile
     else:
-        bild.setze(x + richtung * 3, y - alter + 1, KRUEMEL)
+        oben = BODEN - len(zeilen) + 1 + dy + min(tief, 1)
+    if rechts:
+        x, gespiegelt = B - 12 - x, not gespiegelt
+    bild.figur(x, oben, zeilen, FARBEN, gespiegelt)
+    if tief:                                                         # Schnee verdeckt, was eingesunken ist
+        for xx in range(x, x + 12):
+            for y in range(BODEN, 16):
+                bild.setze(xx, y, schnee_farbe(y))
+        wall = WALL_FLACH if tief == 1 else WALL_B if flattert and f // 2 % 2 else WALL_A
+        for k, hoehe in enumerate(wall):
+            for j in range(hoehe):
+                bild.setze(x + k, BODEN - 1 - j, KANTE)
 
 
-def _hupfen(von, nach, t):
-    """Herbeihüpfen: alle fünf Bilder ein Sprung um vier Spalten. Liefert x, Höhe, angekommen?"""
-    weite = abs(nach - von)
-    k, u = divmod(t, 5)
-    if 4 * k >= weite:
-        return nach, 0, True
-    schritt = min(4 * k + (4 * (u + 1) / 3 if u < 3 else 4), weite)
-    hoch = (1, 2, 1, 0, 0)[u]
-    return von + (schritt if nach > von else -schritt), hoch, False
+def _staub():
+    """Schneestaub (einzelne Körner auf Wurfbahnen) und Schneewolken, die beim Flattern aufstieben."""
+    z = random.Random(8)
+    koerner, wolken = [], []
+    for rechts, schuebe, schuetteln in ((False, SCHUEBE_A, SCHUETTELN_A), (True, SCHUEBE_B, SCHUETTELN_B)):
+        mitte = (B - 12 - BAD if rechts else BAD) + 5.5
+        for von, bis in schuebe:
+            for f in range(von + 3, bis):
+                seite = 1 if f % 2 else -1
+                koerner.append((f, mitte + seite * 4, BODEN - 2, seite * z.uniform(0.3, 0.9), z.uniform(0.9, 1.6)))
+                if (f - von) % 3 == 0:                               # dazu Körner hoch über den Rücken
+                    koerner.append((f, mitte + z.uniform(-2, 1), BODEN - 5, z.uniform(-0.35, 0.35), z.uniform(1.0, 1.5)))
+                if (f - von - 3) % 7 == 0:
+                    wolken.append((f, mitte - 6, -1))
+                    wolken.append((f, mitte + 6, 1))
+        for von, bis in schuetteln:                                  # beim Schütteln fällt Schnee aus dem Gefieder
+            for f in range(von, bis, 2):
+                seite = 1 if f // 2 % 2 else -1
+                koerner.append((f, mitte + seite * 5, BODEN - 5, seite * z.uniform(0.3, 0.7), z.uniform(0.2, 0.7)))
+    return koerner, wolken
 
 
-def _flug(von, nach, a, bogen):
-    e = a * a * (3 - 2 * a)
-    return von[0] + (nach[0] - von[0]) * e, von[1] + (nach[1] - von[1]) * e - bogen * math.sin(math.pi * a)
+KOERNER, WOLKEN_ZEIT = _staub()
 
 
-def zeichne_spatz(bild, i, f, vorn):
-    s, programm = SPATZEN[i], PROGRAMM[i]
-    links_rein = s["von"] > s["x"]
-    platz = s["x"]
-    for beginn, was, dauer in programm:                              # nach dem Purzeln liegt er weiter rechts
-        if was == "purzeln" and f >= beginn + 12:
-            platz = s["x"] + PURZEL_WEG
-    # zum Zweig und fort
-    if f >= FORT[i]:
-        a = (f - FORT[i]) / FORTFLUG
-        if a > 1:
-            return
-        x, y = _flug((s["ast"], AST_FUSS), (72, -3), a, 1.5)
-        spatz(bild, x, y, (FLIEGT_A, FLIEGT_B)[(f // 2) % 2])
-        return
-    if f >= AUF_AST[i] + ANFLUG:                                     # sitzt auf dem Zweig
-        if AST_PLUSTER[0] + i <= f < AST_PLUSTER[1] + i:
-            u = f - AST_PLUSTER[0] - i
-            figur = SCHUETTELT if 4 <= u < 10 and u % 2 else PLUSTER
-            spatz(bild, s["ast"], AST_FUSS, figur, s["ast_links"])
-            if 5 <= u < 12:                                          # Schnee rieselt vom Zweig
-                for k in (1, 6):
-                    bild.setze(s["ast"] + k, 7 + (u - 5) * 1.3, KRUEMEL)
-        else:
-            spatz(bild, s["ast"], AST_FUSS, SITZT, s["ast_links"])
-        return
-    if f >= AUF_AST[i]:                                              # fliegt hinauf
-        a = (f - AUF_AST[i]) / ANFLUG
-        x, y = _flug((platz, s["fuss"]), (s["ast"], AST_FUSS), a, 3)
-        spatz(bild, x, y, (FLIEGT_A, FLIEGT_B)[(f // 2) % 2], s["ast"] < platz)
-        if f - AUF_AST[i] < 4:                                       # Schnee stiebt beim Abheben
-            wolke(bild, platz + 2, s["fuss"], f - AUF_AST[i], -1)
-        return
-    t = f - s["start"]
-    if t < 0:
-        return
-    x, hoch, da = _hupfen(s["von"], s["x"], t)
-    if not da:
-        spatz(bild, x, s["fuss"] - hoch, SITZT, links_rein)
-        if hoch == 0 and t % 5 == 3:                                 # Landung stäubt
-            bild.setze(x + 3, s["fuss"] + 1, KRUEMEL)
-        return
-    blick = links_rein
-    for beginn, was, dauer in programm:
-        u = f - beginn
-        if was == "baden" and 0 <= u < dauer + 6:                    # Wölkchen klingen nach
-            for w in range(3, dauer - 3, 4):
-                seite = 1 if (w // 4) % 2 else -1
-                wx = platz + (8 if seite > 0 else -1)                 # abwechselnd links und rechts
-                wolke(bild, wx, s["fuss"] - 1, u - w, seite)
-        if not 0 <= u < dauer:
+def staub(bild, f):
+    for start, x, seite in WOLKEN_ZEIT:
+        alter = f - start
+        if 0 <= alter < 18:                                          # wächst, treibt zur Seite und steigt vor den Wald
+            form, farbe = WOLKEN[alter // 3]
+            cx, unten = x + seite * 0.45 * alter, BODEN - 2 - (alter + 1) // 3
+            bild.figur(round(cx - len(form[0]) / 2), unten - len(form) + 1, form, {"o": farbe})
+    for start, x, y, vx, vy in KOERNER:
+        t = f - start
+        if t < 0 or t > 24:
             continue
-        if was == "baden":
-            sinken = min(3, 1 + u // 2, 1 + (dauer - 1 - u) // 2)       # sinkt ein, taucht wieder auf
-            figur = SITZT if sinken == 1 else (BAD_A, BAD_B)[(u // 2) % 2]
-            spatz(bild, platz, s["fuss"] + sinken, figur, blick)
-            vorn.append((platz, s["fuss"]))
-            return
-        if was == "plustern":
-            figur = PLUSTER if u >= 2 else SITZT
-            if 8 <= u < 14 and u % 2:                                # schüttelt sich
-                figur = SCHUETTELT
-            spatz(bild, platz, s["fuss"], figur, blick)
-            if 9 <= u < 14:
-                for k, (ox, oy) in enumerate(((-1, -4), (8, -3), (3, -6))):
-                    bild.setze(platz + ox + (u - 9) * (1 if ox > 3 else -1) * (k != 2),
-                               s["fuss"] + oy - (u - 9) * (k == 2), KRUEMEL)
-            return
-        if was == "purzeln":
-            if u < 12:                                               # einmal rundherum
-                stufe = u // 3
-                rx = s["x"] + PURZEL_WEG * u / 12
-                spatz(bild, rx, s["fuss"] - (1 if stufe in (1, 2) else 0), PURZEL[stufe])
-                if u % 3 == 0:
-                    wolke(bild, round(rx) - 1, s["fuss"], 0, -1)
-            elif u < 16:
-                wolke(bild, round(platz) - 2, s["fuss"], u - 12 + 2, -1)
-                spatz(bild, platz, s["fuss"], SITZT, False)
-            else:                                                    # verdutzt umschauen
-                spatz(bild, platz, s["fuss"], SITZT, ((u - 16) // 3) % 2 == 0)
-            return
-    # sonst sitzen und ab und zu in den Schnee picken
-    figur = GUCKT if (f + i * 7) % 19 < 3 else SITZT
-    spatz(bild, platz, s["fuss"], figur, blick)
-
-
-def schneewall(bild, x, fuss):
-    """Aufgeworfener Pulverschnee vor dem badenden Spatz: deckt seinen Bauch zu."""
-    for dx in range(-1, 9):
-        bild.setze(x + dx, fuss + 1, WALL)
-        for y in range(fuss + 2, 16):
-            bild.setze(x + dx, y, schnee_farbe(y))
+        yy = y - vy * t + 0.08 * t * t
+        if yy > BODEN - 1:                                           # gelandet
+            continue
+        a = t * 0.08 / vy                                            # Anteil der Flugzeit
+        bild.setze(x + vx * t, yy, WEISS if a < 0.45 else HELL if a < 0.8 else MATT)
 
 
 def bilder():
     liste = []
     for f in range(255):
-        bild = Bild()
+        bild = Bild(HIMMEL)
         grund(bild)
-        zweig(bild)
-        glitzern(bild, f)
-        vorn = []
-        for i in range(len(SPATZEN)):
-            zeichne_spatz(bild, i, f, vorn)
-        for x, fuss in vorn:
-            schneewall(bild, x, fuss)
+        staub(bild, f)
+        spatz(bild, f, linker(f), False)
+        spatz(bild, f, rechter(f), True)
         liste.append(bild)
     return liste

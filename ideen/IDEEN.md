@@ -139,7 +139,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 107 | eisvogel | WINTER_NEU | Tiere im Winterwald | Eisvogel am gefrorenen Bach taucht ins Eisloch und kommt mit Fisch zurück | Fable xhigh | eingespielt |
 | 108 | raben | WINTER_NEU | Tiere im Winterwald | Zwei Raben streiten um eine Nuss, ein dritter schnappt sie weg | Fable xhigh | eingespielt |
 | 109 | dachs | WINTER_NEU | Tiere im Winterwald | Dachs schaut verschlafen aus dem Bau, Schnee fällt ihm auf die Nase, er taucht ab | Opus 5.5 hoch | eingespielt |
-| 110 | eisbrecher | WINTER_NEU | Hoher Norden | Schiff bricht durchs Eis, Schollen schieben sich weg, Robben springen beiseite | Opus 5.5 hoch | eingespielt |
+| 110 | eisbrecher | WINTER_NEU | Hoher Norden | Schiff bricht durchs Eis, Schollen schieben sich weg, Robben springen beiseite | Fable xhigh | gebaut |
 | 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Fable xhigh | eingespielt |
 | 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Fable xhigh | eingespielt |
 | 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Opus 5.5 hoch | eingespielt |
@@ -163,7 +163,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 131 | specht | WINTER_NEU | Tiere im Winterwald | Buntspecht hämmert am Stamm, Rinde fliegt, er findet eine Larve | Opus 5.5 hoch | eingespielt |
 | 132 | fischotter | WINTER_NEU | Tiere im Winterwald | Fischotter rutschen bäuchlings die Schneeböschung hinab ins Wasser, immer wieder | Fable xhigh | eingespielt |
 | 133 | schwaene | WINTER_NEU | Tiere im Winterwald | Schwäne auf dem eisfreien Seeufer, einer schlittert aufs Eis und landet unelegant | Opus 5.5 hoch | eingespielt |
-| 134 | spatzenbad | WINTER_NEU | Tiere im Winterwald | Spatzen baden im Pulverschnee, plustern sich, Schneewolken | Opus 5.5 hoch | eingespielt |
+| 134 | spatzenbad | WINTER_NEU | Tiere im Winterwald | Spatzen baden im Pulverschnee, plustern sich, Schneewolken | Fable xhigh | gebaut |
 | 135 | elch | WINTER_NEU | Hoher Norden | Elch stapft durch tiefen Schnee, schüttelt das Geweih, Schnee rieselt | Opus 5.5 hoch | eingespielt |
 | 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Fable xhigh | eingespielt |
 | 137 | schneemobil | WINTER_NEU | Hoher Norden | Schneemobil saust über die Ebene, springt über eine Welle, Schneefahne | Fable xhigh | eingespielt |

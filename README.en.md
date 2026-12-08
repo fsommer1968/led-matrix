@@ -399,7 +399,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`eisvogel`](vorschau/eisvogel_64x16_vorschau.gif) | Winter | kingfisher at the ice hole | 66.1 |
 | [`raben`](vorschau/raben_64x16_vorschau.gif) | Winter | ravens quarrel over a nut | 63.7 |
 | [`dachs`](vorschau/dachs_64x16_vorschau.gif) | Winter | badger peeks out of its sett | 68.3 |
-| [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | icebreaker | 57.6 |
+| [`eisbrecher`](vorschau/eisbrecher_64x16_vorschau.gif) | Winter | icebreaker | 75.4 |
 | [`polarfuchs`](vorschau/polarfuchs_64x16_vorschau.gif) | Winter | arctic fox in a snowstorm | 56.7 |
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | walrus slides off the floe | 74.5 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | reindeer herd on the tundra | 71.7 |
@@ -423,7 +423,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | woodpecker | 71.2 |
 | [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | otters sliding | 73.8 |
 | [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | swan on the ice | 74.3 |
-| [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | sparrows bathing in snow | 70.7 |
+| [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | sparrows bathing in snow | 73.2 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | elk in deep snow | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 59.5 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 75.4 |

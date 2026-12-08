@@ -388,9 +388,9 @@ Eine Eisbärin und ihr Junges schlafen auf einer Scholle im dunklen Polarmeer. D
 Am Sprossenfenster der Weihnachtsstube wachsen Eisblumen, bis beide Flügel zugefroren sind. Ein Kind haucht ein Guckloch hinein und schaut hinaus ins verschneite Dorf.  
 *Frost flowers grow on the window of the Christmas parlour until both panes are frozen over. A child breathes a peephole into the frost and looks out at the snowy village.*
 
-**[`eisbrecher`](eisbrecher_64x16.gif)** · 57.6 KB · [Vorschau / preview](../vorschau/eisbrecher_64x16_vorschau.gif)  
-Ein roter Eisbrecher schiebt sich zur blauen Stunde durch die geschlossene Eisfläche. Sein Bug kracht aufs Eis, Schollen schieben sich weg, und Robben springen beiseite.  
-*A red icebreaker pushes through the solid ice at twilight. Its bow crashes down onto the ice, floes slide aside and seals jump out of the way.*
+**[`eisbrecher`](eisbrecher_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/eisbrecher_64x16_vorschau.gif)  
+Ein roter Eisbrecher mit weißem Aufbau und gelben Fenstern steht groß im Bild, das Eis kommt ihm unter Mond und Sternen entgegen: Fünfmal je Runde schiebt sich der Bug auf die hellblaue Eisdecke, hebt sich und kracht mit Gischt hinunter, die Schollen kippen und treiben am Rumpf entlang nach hinten. Zwei Robben dösen an ihrem Eisloch, schrecken hoch, springen nacheinander kopfüber hinein, tauchen unter dem Schiff durch und stecken hinter dem Heck die Köpfe aus dem Wasser; später folgt eine dritte allein.  
+*A red icebreaker with a white superstructure and yellow windows fills the picture while the ice comes towards it under moon and stars: five times per loop the bow rides up onto the light blue ice sheet, rises and crashes down in spray, and the floes tilt and drift aft along the hull. Two seals doze at their ice hole, startle, dive in head first one after the other, swim under the ship and pop their heads out of the water behind the stern; later a third one follows on its own.*
 
 **[`eishockey`](eishockey_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/eishockey_64x16_vorschau.gif)  
 Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken gegen eine grüne. Es gibt Pässe, Tore zwischen zwei Stiefeln, Jubel und einen Sturz auf den Hosenboden.  
@@ -748,9 +748,9 @@ Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hin
 Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit über den Aufsprunghang. Er landet im Telemark, und die Zuschauer jubeln mit ihm.  
 *At night a ski jumper sets off from the Black Forest ski jump and flies far down the landing slope. He lands in telemark style and the spectators cheer with him.*
 
-**[`spatzenbad`](spatzenbad_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/spatzenbad_64x16_vorschau.gif)  
-Vier kleine Spatzen hüpfen in den Pulverschnee und baden darin. Sie plustern sich und schlagen mit den Flügeln, dass kleine Schneewolken stieben.  
-*Four little sparrows hop into the powder snow and bathe in it. They fluff up and flap their wings, sending up little clouds of snow.*
+**[`spatzenbad`](spatzenbad_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/spatzenbad_64x16_vorschau.gif)  
+Zwei dicke Spatzen mit grauer Kappe, weißer Wange und schwarzem Latz sitzen im Schnee vor einem dunklen Waldsaum. Der linke hüpft in den Pulverschnee, taucht ein und flattert, dass weiße Schneewolken nach beiden Seiten stieben, dann plustert er sich zur Kugel auf und schüttelt sich. Der rechte hüpft dazu, beide baden gemeinsam in einer großen Schneewolke, plustern sich auf und hüpfen an ihre Plätze zurück.  
+*Two plump sparrows with grey caps, white cheeks and black bibs sit in the snow in front of a dark forest edge. The left one hops into the powder snow, dives in and flutters so that white clouds of snow burst out to both sides, then fluffs up into a ball and shakes itself. The right one hops over, both bathe together in a big cloud of snow, fluff up and hop back to their places.*
 
 **[`specht`](specht_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/specht_64x16_vorschau.gif)  
 Ein Buntspecht krallt sich an einen dunklen Baumstamm und hämmert, dass die Rinde fliegt. Er findet eine Larve und fliegt im Wellenflug davon.  
