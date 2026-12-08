@@ -158,7 +158,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 126 | uhrmacher | HEIMAT | Schwarzwald | Uhrmacher setzt ein Uhrwerk zusammen, Zahnräder greifen, das Pendel schwingt los | Opus 5.5 hoch | eingespielt |
 | 127 | hornschlitten | HEIMAT | Schwarzwald | Hornschlittenrennen: vier Männer lenken den Holzschlitten ins Tal, Kurve, Sturz in den Schnee | Fable xhigh | eingespielt |
 | 128 | schinken_raeuchern | HEIMAT | Schwarzwald | Räucherkammer im Schwarzwaldhaus, Schinken hängen im Rauch, der Bauer schaut nach | Fable xhigh | eingespielt |
-| 129 | bergwacht | HEIMAT | Schwarzwald | Bergwacht bringt einen Skifahrer mit dem Akja ins Tal, Blaulicht am Hang | Fable xhigh | gebaut |
+| 129 | bergwacht | HEIMAT | Schwarzwald | Bergwacht bringt einen Skifahrer mit dem Akja ins Tal, Blaulicht am Hang | Fable xhigh | eingespielt |
 | 130 | thermalbad | SILVESTER_NEU | Zwischen den Jahren | Dampfendes Thermalbecken im Schnee, Badende mit Schneemützen, eine Flocke landet auf der Nase | Opus 5.5 hoch | eingespielt |
 | 131 | specht | WINTER_NEU | Tiere im Winterwald | Buntspecht hämmert am Stamm, Rinde fliegt, er findet eine Larve | Opus 5.5 hoch | eingespielt |
 | 132 | fischotter | WINTER_NEU | Tiere im Winterwald | Fischotter rutschen bäuchlings die Schneeböschung hinab ins Wasser, immer wieder | Fable xhigh | eingespielt |
@@ -184,7 +184,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 152 | geschenke_verstecken | FEST_NEU | Weihnachtsstube | Mama versteckt Geschenke im Schrank, die Tür springt auf, alles fällt heraus, das Kind kommt | Fable xhigh | eingespielt |
 | 153 | christbaumkugel_spiegel | FEST_NEU | Weihnachtsstube | Kind schaut in die Christbaumkugel, das Gesicht spiegelt sich verzerrt, es lacht | Opus 5.5 hoch | eingespielt |
 | 154 | katze_im_karton | FEST_NEU | Weihnachtsstube | Großes Geschenk wird ausgepackt, die Katze sitzt lieber im leeren Karton | Fable xhigh | eingespielt |
-| 155 | glocke_bescherung | WEIHNACHT_NEU | Heiligabend zu Hause | Glöckchen klingelt, die Wohnzimmertür geht auf, Kinder stürmen staunend hinein | Fable xhigh | gebaut |
+| 155 | glocke_bescherung | WEIHNACHT_NEU | Heiligabend zu Hause | Glöckchen klingelt, die Wohnzimmertür geht auf, Kinder stürmen staunend hinein | Fable xhigh | eingespielt |
 | 156 | familie_singt | WEIHNACHT_NEU | Heiligabend zu Hause | Familie singt am Baum, Opa mit Gitarre, Noten steigen, der Hund heult mit | Opus 5.5 hoch | eingespielt |
 | 157 | papierberg | WEIHNACHT_NEU | Heiligabend zu Hause | Nach der Bescherung wächst der Geschenkpapierberg, Papa verschwindet darin | Opus 5.5 hoch | eingespielt |
 | 158 | ochs_und_esel | WEIHNACHT_NEU | Heilige Nacht | Ochs und Esel im Stall wärmen mit ihrem Atem die Krippe, der Stern leuchtet herein | Fable xhigh | eingespielt |
