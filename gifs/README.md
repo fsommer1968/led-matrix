@@ -256,9 +256,9 @@ Heiligabend: Opa schlägt die Gitarre an, die Familie singt am leuchtenden Chris
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  
 *The festive table with a red cloth and candles, a golden-brown goose in the middle. It is carved slice by slice and served with dumplings and red cabbage.*
 
-**[`glocke_bescherung`](glocke_bescherung_64x16.gif)** · 67.0 KB · [Vorschau / preview](../vorschau/glocke_bescherung_64x16_vorschau.gif)  
-Zwei Kinder im Schlafanzug warten vor der Wohnzimmertür, eins lauscht am Schlüsselloch. Das Glöckchen bimmelt, die Tür geht auf, und sie stürmen staunend zum Christbaum.  
-*Two children in pyjamas wait outside the living-room door, one listening at the keyhole. The little bell rings, the door opens and they rush in to the Christmas tree in wonder.*
+**[`glocke_bescherung`](glocke_bescherung_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/glocke_bescherung_64x16_vorschau.gif)  
+Drei Kinder schleichen im dunklen Flur vor die geschlossene Wohnzimmertür, unter der Licht hervorschimmert, und zappeln vor Ungeduld. Das goldene Glöckchen am Türrahmen läutet, die Flügeltür schwingt auf und gibt den Blick auf den Christbaum mit Kerzen und Geschenken frei. Die Kinder reißen staunend die Arme hoch, stürmen hinein und hüpfen um den Baum, dann schließt sich die Tür hinter ihnen.  
+*Three children tiptoe through the dark hallway to the closed living-room door, with light glowing underneath, and fidget impatiently. The golden bell at the door frame rings, the double door swings open and reveals the Christmas tree with candles and presents. The children throw up their arms in amazement, storm inside and hop around the tree, then the door closes behind them.*
 
 **[`hirten`](hirten_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/hirten_64x16_vorschau.gif)  
 Hirten sitzen mit ihren Schafen am Lagerfeuer, da wird es hell und ein Engel erscheint. Der Stern geht auf, und die Hirten ziehen mit den Schafen hinterher.  
@@ -348,9 +348,9 @@ Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcke
 Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die Kugeln heran und Lametta glitzert. Zum Schluss schwebt der Stern auf die Spitze und Geschenke landen unter dem Baum.  
 *A bare fir tree gets decorated: first the fairy lights, then the baubles fly in and tinsel glitters. Finally the star floats onto the top and presents land under the tree.*
 
-**[`bergwacht`](bergwacht_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/bergwacht_64x16_vorschau.gif)  
-Im Abendrot bringen zwei Bergretter einen verunglückten Skifahrer im orangen Akja ins Tal. Das Blaulicht blinkt am Hang.  
-*At sunset two mountain rescuers bring an injured skier down the slope in an orange rescue sled. A blue light flashes on the slope.*
+**[`bergwacht`](bergwacht_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/bergwacht_64x16_vorschau.gif)  
+Nachts am verschneiten Hang setzt unten ein Rettungswagen mit rotem Kreuz rückwärts ins Bild, sein Blaulicht blitzt und färbt den Schnee blau. Zwei Bergwachtleute in roten Jacken bringen auf Skiern den orangen Akja mit dem Skifahrer unter der gelben Rettungsdecke den Hang herunter und verschwinden mit ihm durch die hell erleuchtete Hecktür. Die Tür schließt sich, der Wagen fährt mit Blaulicht davon, und der Hang liegt wieder still unter den Sternen.  
+*At night on a snowy slope a rescue vehicle with a red cross backs into view at the bottom, its blue light flashing and turning the snow blue. Two mountain rescuers in red jackets ski down the slope with the orange rescue sled carrying the skier under a yellow rescue blanket and disappear with it through the brightly lit rear door. The door closes, the vehicle drives off with its blue light flashing, and the slope lies quiet under the stars again.*
 
 **[`bobfahren`](bobfahren_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/bobfahren_64x16_vorschau.gif)  
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  

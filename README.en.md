@@ -418,7 +418,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | clockmaker assembles a movement | 74.2 |
 | [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | horn-sledge race | 71.7 |
 | [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | smoking Black Forest ham | 74.9 |
-| [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | mountain rescue with the Akja | 73.9 |
+| [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | mountain rescue with the Akja | 75.1 |
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | New Year's Eve | thermal pool in the snow | 74.2 |
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | woodpecker | 71.2 |
 | [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | otters sliding | 73.8 |
@@ -444,7 +444,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`geschenke_verstecken`](vorschau/geschenke_verstecken_64x16_vorschau.gif) | Advent | hiding the presents | 74.8 |
 | [`christbaumkugel_spiegel`](vorschau/christbaumkugel_spiegel_64x16_vorschau.gif) | Advent | reflection in a bauble | 74.3 |
 | [`katze_im_karton`](vorschau/katze_im_karton_64x16_vorschau.gif) | Advent | cat in the box | 70.2 |
-| [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Christmas | the bell rings for presents | 67.0 |
+| [`glocke_bescherung`](vorschau/glocke_bescherung_64x16_vorschau.gif) | Christmas | the bell rings for presents | 75.1 |
 | [`familie_singt`](vorschau/familie_singt_64x16_vorschau.gif) | Christmas | family singing by the tree | 74.9 |
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Christmas | dad buried in wrapping paper | 75.2 |
 | [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 74.9 |

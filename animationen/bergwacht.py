@@ -1,212 +1,204 @@
-"""Bergwacht im Abendrot: Ein Skihang im Schwarzwald in der Abenddämmerung, der Himmel geht in
-deutlichen Stufen von Nachtblau über Violett ins Abendrot über, oben am Hang steht eine Tanne.
-Zwei Bergretter in roten Jacken mit weißem Kreuz bringen einen verunglückten Skifahrer im orangen
-Akja ins Tal: Der vordere fährt zwischen den Holmen und zieht, der hintere hängt am Bremsseil und
-lehnt sich zurück. Sie fahren kontrolliert in drei Etappen hinab, bei jedem Abbremsen stiebt hinten
-Schnee auf; der Skifahrer liegt in eine goldene Rettungsdecke gepackt im Akja und winkt. Unten im
-Tal wartet das Pistenfahrzeug der Bergwacht mit Rettungskabine, sein Blaulicht kreist und wirft
-blaue Blitze auf den Schnee am Hang. Bei der Ankunft geht die Hecktür auf, der Skifahrer hebt den
-Daumen, der vordere Retter winkt dem Fahrer, dann verschwinden alle drei in der warm erleuchteten
-Kabine, und die Tür schließt sich. Anfang und Ende zeigen dasselbe Bild – 255 Bilder (Geschichte
-„Schwarzwald“).
+"""Bergwacht: Nacht am Skihang. Unten im Tal setzt der Rettungswagen rückwärts an den Auslauf,
+sein Blaulicht blitzt und färbt den Schnee am Hang blau. Von oben bringen zwei Bergwachtleute auf
+Skiern (rote Jacken, weiße Helme) den Akja herunter: einer vorn an den Holmen, einer hinten am
+Bremsseil, im orangen Akja liegt der Skifahrer unter der gelben Rettungsdecke. Unten geht die Tür
+auf, warmes Licht fällt heraus, Retter und Akja verschwinden im Wagen, die Tür schließt sich und der
+Wagen fährt mit Blaulicht davon. Dann liegt der Hang still unter den Sternen – 255 Bilder, die
+Runde geht ohne Sprung in sich über (erstes und letztes Bild zeigen den leeren Hang).
 
-0–150    Abfahrt in drei Etappen (Anfahren, Gleiten, Abbremsen), der Skifahrer winkt
-150–160  Halt neben dem Wagen; 152–158 geht die Hecktür auf
-160–195  der Skifahrer hebt den Daumen, der vordere Retter winkt dem Fahrer
-195–232  einer nach dem anderen in den Wagen; 232–240 schließt sich die Tür
-Blaulicht: fünf Phasen zu je drei Bildern (15 teilt 255), in der hellsten blitzt der Hang blau
-
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein Himmel in waagerechten Streifen, der Hang fällt
-in Stufen zu je vier Spalten, eine schlanke Tanne, ein Stern, kein Schneefall und kein Bergrücken
-(der kostete 4 KB); das Fahrzeug aus Rechtecken mit vielen gleichen Nachbarspalten und einer Kette
-als durchgehendem Band (Räder kosteten fast 30 Bytes je Bild). Der Blitz am Hang ändert nur die
-Farbe der Hangkante. Haut blass wie HAUT, keine Schrift, keine Zeichen außer dem weißen Kreuz auf
-den Jacken.
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum einfarbiger Nachthimmel mit drei Sternen, ein Hang in sechs breiten
+Stufen, zwei schlanke Tannen, der Wagen als ruhige Fläche; das Blaulicht färbt nur ganze Abschnitte
+der Schneekante um (kein Verlauf). Braun kommt nicht vor (leuchtet auf den LEDs orange).
 """
-import math
-
-from basis import B, HAUT, WEISS, Bild, dimmen
+from basis import B, GELB, HAUT, NACHTBLAU, ROT, Bild, dimmen
 
 NAME = "bergwacht"
 TITEL = "Bergwacht bringt Skifahrer ins Tal"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# Abendhimmel: je Zeile eine Farbe, in deutlichen Stufen, unten Abendrot
-HIMMEL = ([(14, 18, 66)] * 3 + [(36, 30, 100)] * 3 + [(78, 46, 116)] * 2
-          + [(140, 66, 96)] * 2 + [(205, 100, 56)] * 6)
-KANTE = (205, 215, 245)                        # Oberkante des Hangs
-HANG = (82, 90, 140)                           # darunter gedämpft (große Fläche)
-BLITZ_KANTE = (110, 170, 255)                  # Blaulicht auf dem Schnee
-TANNE = (0, 70, 34)
-STAMM = (33, 11, 0)
+KANTE = (215, 225, 250)                        # Oberkante des Hangs
+HANG = (78, 90, 140)                           # darunter gedämpft (große Fläche)
+KANTE_NAH, KANTE_FERN = (60, 120, 255), (130, 165, 255)              # Schneekante im Blaulicht
+HANG_NAH = (30, 55, 190)
+TANNE = (0, 95, 35)
 STERN = (255, 240, 200)
+STERNE = [(11, 2, 0, 51), (29, 1, 20, 85), (45, 3, 40, 51)]          # x, y, Phase, Periode (teilt 255)
+TANNEN = [(20, 7), (35, 6)]                    # Fuß x, Höhe
+STUFEN = [5, 10, 16, 23, 31, 40]               # ab diesen Spalten liegt der Hang je eine Zeile tiefer
 
-# Bergretter (Blick nach rechts): k Helm, h Haut, r rote Jacke, w weißes Kreuz, b Hose; die Ski
-# zeichnet figur_am_hang
-JACKE = (255, 0, 0)
-HELM = (225, 228, 240)
-HOSE = (30, 30, 52)
-SKI = (255, 190, 0)
-SEIL = (150, 150, 170)
-HOLM = (120, 120, 140)
-RETTER = [".kk", ".hh", "rwr", "www", "rwr", "bbb", "b.b"]
-RETTER_HINTEN = ["kk.", "hh.", "rwr", "www", "rwr", "bbb", "b.b"]       # lehnt sich zurück
-RETTER_WINKT = [".kkh", ".hhh", "rwr.", "www.", "rwr.", "bbb.", "b.b."]
-RETTER_FARBEN = {"k": HELM, "h": HAUT, "r": JACKE, "w": WEISS, "b": HOSE}
+HELM = (255, 255, 255)
+AUGE = (50, 25, 10)
+HOSE = (0, 60, 255)
+SKI = (150, 150, 175)
+AKJA = (255, 80, 0)
+MUETZE = (0, 230, 110)
+HOLM = (150, 150, 175)
+SEIL = (150, 130, 90)
+STAUB = (170, 180, 215)
 
-# Akja (Blick nach rechts), 10 breit: m Helm des Skifahrers, h Gesicht, g Rettungsdecke, o Akja
-AKJA = ["..mm......", "..hh......", ".gggggggo.", "oooooooooo", ".oooooooo."]
-AKJA_FARBEN = {"m": (0, 80, 255), "h": HAUT, "g": (255, 170, 0), "o": (255, 80, 0)}
-ARM_X = 5                                      # Spalte des winkenden Arms im Akja
+# Retter auf Skiern (Blick nach rechts, talwärts), 5 breit: Helm, Gesicht, rote Jacke, blaue Hose, Ski.
+# Der vordere greift nach hinten an die Holme, der hintere nach vorn ans Bremsseil; in der zweiten
+# Haltung federn die Knie (nach jeder Stufe im Hang), die dritte ist der Gleitschritt im Tal.
+VORN = [[".www.", ".hha.", ".rrr.", ".rrr.", "rrrr.", ".bbb.", ".b.b.", "sssss"],
+        [".....", ".www.", ".hha.", ".rrr.", "rrrr.", ".bbb.", ".bbb.", "sssss"],
+        [".www.", ".hha.", ".rrr.", ".rrr.", "rrrr.", ".bbb.", ".bb..", "sssss"]]
+HINTEN = [[".www.", ".hha.", ".rrr.", ".rrr.", ".rrrr", ".bbb.", ".b.b.", "sssss"],
+          [".....", ".www.", ".hha.", ".rrr.", ".rrrr", ".bbb.", ".bbb.", "sssss"],
+          [".www.", ".hha.", ".rrr.", ".rrr.", ".rrrr", ".bbb.", ".bb..", "sssss"]]
+# Akja von der Seite, 12 breit: Wanne (o) mit hochgezogenem Bug, darin der Skifahrer – Mütze (m),
+# Gesicht (h), Rettungsdecke (g)
+AKJA_BILD = [".mhgggggg...", "omhggggggg.o", "oooooooooooo", ".oooooooooo."]
+FARBEN = {"w": HELM, "h": HAUT, "a": AUGE, "r": ROT, "b": HOSE, "s": SKI,
+          "o": AKJA, "m": MUETZE, "g": GELB}
 
-# Pistenfahrzeug der Bergwacht (Rettungskabine mit Hecktür links, Fahrerhaus rechts)
-WAGEN_X = 50
-WAGEN = (175, 180, 196)
-STREIFEN = (220, 0, 0)
-KETTE = (36, 36, 46)
-FENSTER = (90, 110, 150)
-INNEN = (255, 200, 110)                        # warmes Licht hinter der Hecktür
-BLAU_AN, BLAU_HALB, BLAU_AUS = (40, 110, 255), (0, 40, 170), (0, 16, 70)
+# Rettungswagen von der Seite, Heck links, Fahrerhaus rechts außerhalb des Bildes; Zeilen 2 bis 13.
+# L Blaulicht, D verschneites Dach, t Hecktür, W Aufbau, K rotes Kreuz, S Leuchtstreifen, R Rad
+WAGEN_X = 52
+WAGEN = ["....LL......",
+         "....LL......",
+         "DDDDDDDDDDDD",
+         "ttWWWWWWWWWW",
+         "ttWWWWWKWWWW",
+         "ttWWWWKKKWWW",
+         "ttWWWWWKWWWW",
+         "ttWWWWWWWWWW",
+         "ttSSSSSSSSSS",
+         "ttWWWWWWWWWW",
+         "uuWRRRWWWWWW",
+         "...RRR......"]
+AUFBAU = (150, 155, 175)
+DACH = (215, 225, 250)
+DACH_BLAU = (110, 150, 255)
+STREIFEN = (255, 50, 0)
+RAD = (55, 55, 65)
+STOSS = (75, 75, 90)
+INNEN = (255, 185, 60)                         # Licht aus der offenen Hecktür
+BLAU_AN, BLAU_AUS, BLAU_HOF = (70, 140, 255), (0, 20, 95), (0, 35, 150)
 
-# Zeitplan
-P0, P_HALT, P_WEG = -4, 45, 69                 # Spalte des vorderen Retters
-ABFAHRT, HALT, TUER_AUF, DAUMEN, DAUMEN_ENDE, EINSTEIGEN, TUER_ZU, TUER_FERTIG = (
-    150, 150, 152, 165, 195, 195, 232, 240)
+# Ablauf
+START = 8                                      # die Retter erscheinen oben links
+WEG_HANG, WEG_ENDE = 46, 82                    # Hang mit 1/2 Pixel je Bild, im Tal mit 1/3
+IM_WAGEN = START + WEG_HANG * 2 + (WEG_ENDE - WEG_HANG) * 3          # Bild 208: alle sind drin
+TUER_AUF, TUER_ZU = 26, IM_WAGEN + 2
+ABFAHRT, WEG = IM_WAGEN + 8, 21                # der Wagen fährt ab und ist nach 21 Bildern fort
+ANKUNFT = 19                                   # so lange setzt er am Anfang rückwärts heran
 
 
 def hang_y(x):
-    """Oberkante des Hangs: oben links Zeile 3, alle vier Spalten eine Zeile tiefer, ab 34 flach."""
-    return max(3, min(12, 4 + (x - 2) // 4))
+    """Oberkante des Hangs: oben flach, dann sechs Stufen, unten der Auslauf im Tal."""
+    return 8 + sum(1 for s in STUFEN if x >= s)
 
 
-def team_x(f):
-    """Spalte des vorderen Retters: drei Etappen mit Anfahren und Abbremsen, dann in den Wagen."""
+def wagen_dx(f):
+    """Verschiebung des Wagens nach rechts (12 = ganz aus dem Bild), None = fort."""
+    if f < ANKUNFT:                                                  # setzt zurück, wird langsamer
+        return round(12 * (1 - (f + 1) / ANKUNFT) ** 2)
     if f < ABFAHRT:
-        u = f / ABFAHRT
-        return P0 + (P_HALT - P0) * (u - math.sin(6 * math.pi * u) / (6 * math.pi))
-    if f < EINSTEIGEN:
-        return P_HALT
-    u = min(1.0, (f - EINSTEIGEN) / (TUER_ZU - EINSTEIGEN))
-    return P_HALT + (P_WEG - P_HALT) * u
+        return 0
+    if f < ABFAHRT + WEG:                                            # fährt an, wird schneller
+        return round(12 * ((f - ABFAHRT + 1) / WEG) ** 2)
+    return None
 
 
-def bremst(f):
-    """Bremst gerade ab (zweite Hälfte jeder Etappe)?"""
-    if f >= ABFAHRT:
-        return False
-    w = (6 * math.pi * f / ABFAHRT) % (2 * math.pi)
-    return 3.6 < w < 5.8
+def weg(f):
+    """Strecke der Retter seit dem Start in Pixeln."""
+    t = f - START
+    if t < WEG_HANG * 2:
+        return t // 2
+    return WEG_HANG + (t - WEG_HANG * 2) // 3
 
 
-def figur_am_hang(bild, x0, zeilen, farben, grenze):
-    """Starre Figur, deren Fußzeile über der Hangkante ihrer mittleren Spalte steht; die Ski folgen
-    Spalte für Spalte dem Hang. Nichts rechts von grenze (dort ist der Wagen)."""
-    boden = hang_y(x0 + 1) - 1                                       # Zeile der Ski
+def retter(bild, x, zeilen, grenze):
+    """Retter mit der Körpermitte auf dem Hang; x = linke Spalte des Körpers."""
+    unten = hang_y(x + 1) - 1
     for dy, zeile in enumerate(zeilen):
         for dx, c in enumerate(zeile):
-            if c != "." and x0 + dx < grenze:
-                bild.setze(x0 + dx, boden - len(zeilen) + dy, farben[c])
-    for x in range(x0, x0 + 4):
-        if x < grenze:
-            bild.setze(x, hang_y(x) - 1, SKI)
+            if c != "." and x - 1 + dx < grenze:
+                bild.setze(x - 1 + dx, unten - 7 + dy, FARBEN[c])
 
 
-def akja(bild, x0, f, grenze):
-    """Akja Spalte für Spalte auf dem Hang, mit winkendem Arm (oder Daumen hoch)."""
-    for dx in range(len(AKJA[0])):
+def akja(bild, x0, grenze):
+    """Der Akja sitzt Spalte für Spalte auf dem Hang auf (knickt über die Stufen)."""
+    for dx in range(12):
         x = x0 + dx
         if x >= grenze:
-            continue
-        boden = hang_y(x)
-        for dy, zeile in enumerate(AKJA):
+            break
+        for dy, zeile in enumerate(AKJA_BILD):
             if zeile[dx] != ".":
-                bild.setze(x, boden - len(AKJA) + dy, AKJA_FARBEN[zeile[dx]])
-    x = x0 + ARM_X
-    y = hang_y(x) - 4                                                # über der Decke
-    if DAUMEN <= f < DAUMEN_ENDE:                                    # Daumen hoch
-        punkte = [(0, 0), (0, -1), (1, -1), (0, -2)]
-    elif f < HALT:                                                   # winkt
-        punkte = [(0, 0), (-1, -1) if (f // 5) % 2 else (1, -1)]
-    else:
-        punkte = []
-    for dx, dy in punkte:
-        if x + dx < grenze:
-            bild.setze(x + dx, y + dy, HAUT)
+                bild.setze(x, hang_y(x) - 4 + dy, FARBEN[zeile[dx]])
 
 
-def wagen(bild, f):
-    """Pistenfahrzeug der Bergwacht: hinten die Rettungskabine mit Hecktür, vorn das Fahrerhaus,
-    darunter die Kette (ein durchgehendes Band, kostet kaum Speicher)."""
-    x0 = WAGEN_X
-    bild.rechteck(x0, 5, 9, 6, WAGEN)                                # Rettungskabine
-    bild.rechteck(x0 + 9, 7, 4, 4, WAGEN)                            # Fahrerhaus
-    bild.rechteck(x0 + 10, 7, 2, 2, FENSTER)
-    bild.rechteck(x0, 9, 13, 1, STREIFEN)
-    bild.rechteck(x0, 11, 13, 2, KETTE)                              # Kette
-    # Hecktür: geht auf (warmes Licht), schließt sich wieder
-    if TUER_AUF <= f < TUER_FERTIG:
-        if f < TUER_AUF + 3 or f >= TUER_FERTIG - 3:
-            bild.rechteck(x0, 5, 1, 4, INNEN)                        # halb offen
-        else:
-            bild.rechteck(x0, 5, 3, 4, INNEN)
-            bild.rechteck(x0 - 1, 5, 1, 4, WAGEN)                    # aufgeklappter Flügel
-    # Blaulicht: fünf Phasen zu je drei Bildern
-    phase = (f // 3) % 5
-    links, rechts = [(BLAU_AN, BLAU_HALB), (BLAU_AN, BLAU_AN), (BLAU_HALB, BLAU_AN),
-                     (BLAU_AUS, BLAU_HALB), (BLAU_AUS, BLAU_AUS)][phase]
-    bild.setze(x0 + 4, 4, links)
-    bild.setze(x0 + 5, 4, rechts)
-    if phase == 1:                                                   # Blitz
-        bild.setze(x0 + 3, 4, BLAU_HALB)
-        bild.setze(x0 + 6, 4, BLAU_HALB)
-        bild.setze(x0 + 4, 3, BLAU_HALB)
-        bild.setze(x0 + 5, 3, BLAU_HALB)
-
-
-def tanne(bild, x):
-    """Schlanke Tanne in Stufen (drei Spalten, die äußeren gleich), Schneehaube, Stamm."""
+def tanne(bild, x, hoehe):
+    """Schlanke Tanne: alle drei Zeilen eine Stufe breiter, Schneehaube."""
     fuss = hang_y(x)
-    for k, breit in enumerate([1, 3, 1, 3, 3]):
-        bild.rechteck(x - breit // 2, fuss - 6 + k, breit, 1, TANNE)
-    bild.setze(x, fuss - 1, STAMM)
-    bild.setze(x, fuss - 7, KANTE)
+    for k in range(hoehe):
+        halb = min(2, (k + 1) // 3)
+        bild.rechteck(x - halb, fuss - hoehe + k, 2 * halb + 1, 1, TANNE)
+    bild.setze(x, fuss - hoehe, KANTE)
+
+
+def wagen(bild, dx, blitz, tuer):
+    """Rettungswagen; tuer = Zahl der offenen Türspalten (0 bis 2)."""
+    farben = {"L": BLAU_AN if blitz else BLAU_AUS, "D": DACH_BLAU if blitz else DACH, "W": AUFBAU,
+              "K": ROT, "S": STREIFEN, "R": RAD, "u": STOSS}
+    for dy, zeile in enumerate(WAGEN):
+        for k, c in enumerate(zeile):
+            if c == "t":
+                if k >= 2 - tuer:                                    # offen: Innenlicht bleibt stehen
+                    continue
+                c = "W"
+            if c != ".":
+                bild.setze(WAGEN_X + dx + k, 2 + dy, farben[c])
+    if blitz:                                                        # Lichthof um die Leuchte
+        for k, dy in ((3, 0), (6, 0), (3, 1), (6, 1), (4, -1), (5, -1)):
+            bild.setze(WAGEN_X + dx + k, 2 + dy, BLAU_HOF)
 
 
 def bilder():
     liste = []
     for f in range(255):
-        bild = Bild()
-        for y, farbe in enumerate(HIMMEL):
-            bild.rechteck(0, y, B, 1, farbe)
-        bild.setze(22, 1, dimmen(STERN, 1.0 if f % 51 < 34 else 0.6))     # Abendstern
-        blitz = (f // 3) % 5 == 1                                    # wie die Blitzphase in wagen()
-        for x in range(B):
+        bild = Bild(NACHTBLAU)
+        dx = wagen_dx(f)
+        blitz = dx is not None and dx < 8 and f % 10 in (0, 1, 3, 4)  # Doppelblitz, einmal je Sekunde
+        licht_x = WAGEN_X + 4 + (dx or 0)
+        for x, y, phase, periode in STERNE:                          # wenige Sterne, funkeln langsam
+            bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+        for x, hoehe in TANNEN:
+            tanne(bild, x, hoehe)
+        for x in range(B):                                           # Hang, im Blitz abschnittsweise blau
             y0 = hang_y(x)
-            nah = blitz and 28 <= x < WAGEN_X
-            bild.setze(x, y0, BLITZ_KANTE if nah else KANTE)
-            bild.rechteck(x, y0 + 1, 1, 15 - y0, HANG)
-        tanne(bild, 10)
-        p = round(team_x(f))
-        grenze = WAGEN_X - 1 if f >= HALT else B                     # hinter der Hecktür verschwunden
-        winkt = DAUMEN + 6 <= f < DAUMEN_ENDE - 4 and (f // 6) % 2
-        figur_am_hang(bild, p, RETTER_WINKT if winkt else RETTER, RETTER_FARBEN, grenze)
-        # Holme vom Akja zum vorderen Retter, Seil vom hinteren Retter zum Akja
-        hand = hang_y(p + 1) - 5
-        for dx in (1, 2):
-            if p - dx < grenze:
-                bild.setze(p - dx, round(hand + (hang_y(p - 3) - 3 - hand) * dx / 3), HOLM)
-        akja(bild, p - 12, f, grenze)
-        hinten = p - 17
-        figur_am_hang(bild, hinten, RETTER_HINTEN if f < HALT else RETTER, RETTER_FARBEN, grenze)
-        hand = hang_y(hinten + 1) - 5
-        for dx in (3, 4):
-            if hinten + dx < grenze:
-                bild.setze(hinten + dx, round(hand + (hang_y(p - 12) - 3 - hand) * (dx - 2) / 3), SEIL)
-        if bremst(f):                                                # Schnee stiebt beim Bremsen
-            for k in range(3):
-                sx = hinten + 3 + k
-                bild.setze(sx, hang_y(sx) - 1 - (k + f) % 2, dimmen(WEISS, 0.9 - k * 0.2))
-        wagen(bild, f)
+            nah, fern = blitz and x >= licht_x - 13, blitz and x >= licht_x - 30
+            bild.setze(x, y0, KANTE_NAH if nah else KANTE_FERN if fern else KANTE)
+            for y in range(y0 + 1, 16):
+                bild.setze(x, y, HANG_NAH if nah else HANG)
+
+        tuer = 0
+        if TUER_AUF <= f < TUER_ZU + 2:                              # Tür geht in zwei Schritten auf und zu
+            tuer = 1 if f < TUER_AUF + 2 or f >= TUER_ZU else 2
+            bild.rechteck(WAGEN_X + 2 - tuer, 5, tuer, 7, INNEN)
+
+        if START <= f < IM_WAGEN:                                    # Retter und Akja
+            s = weg(f)
+            grenze = WAGEN_X + 2                                     # dahinter im Wagen verschwunden
+            xv = s - 5                                               # vorderer Retter
+            xa = xv - 14                                             # Akja
+            xh = xa - 6                                              # hinterer Retter
+            im_tal = xh >= STUFEN[-1]
+            for x, haltungen in ((xh, HINTEN), (xv, VORN)):
+                stufe = hang_y(x + 1) != hang_y(x - 1)               # eben über eine Stufe: Knie federn
+                schritt = x >= STUFEN[-1] + 2 and (f // 6) % 2      # im Tal: Gleitschritt
+                retter(bild, x, haltungen[2 if schritt else 1 if stufe else 0], grenze)
+            for x, hoch in ((xh + 4, 4), (xh + 5, 3), (xv - 2, 4)):   # Bremsseil und Holm
+                if 0 <= x < grenze:
+                    bild.setze(x, hang_y(x) - hoch, SEIL if x < xa else HOLM)
+            akja(bild, xa, grenze)
+            if not im_tal and xh > 2:                                # Schnee stäubt hinter den Bremsskiern
+                for k in range(2):
+                    sx = xh - 3 - k * 2 - f % 2
+                    bild.setze(sx, hang_y(sx) - 1 - (k + f // 2) % 2 * k, dimmen(STAUB, 1 - k * 0.35))
+
+        if dx is not None:
+            wagen(bild, dx, blitz, tuer)
         liste.append(bild)
     return liste
