@@ -34,9 +34,9 @@ Ein Adventskalender, der jeden Tag neu erzeugt wird. Das heutige Türchen zitter
 Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze, draußen schneit es. Die Knospen schwellen und gehen nacheinander in weiß-rosa Blüten auf, die Blütenblätter sinken auf die Fensterbank.  
 *A cherry branch stands in a vase on the windowsill next to a burning candle while it snows outside. The buds swell and open one by one into white and pink blossoms, and the petals drift down onto the sill.*
 
-**[`bratwurststand`](bratwurststand_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/bratwurststand_64x16_vorschau.gif)  
-Am Schwenkgrill brutzeln Würste über der Glut, der Griller wendet sie. Eine Wurst rollt herunter – und der Hund wartet schon.  
-*Sausages sizzle over the embers on the swinging grill and the cook turns them. One sausage rolls off – and the dog is already waiting.*
+**[`bratwurststand`](bratwurststand_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/bratwurststand_64x16_vorschau.gif)  
+Auf dem Weihnachtsmarkt brutzeln drei braune Würste auf dem Grill über roter Glut, Rauch steigt auf, links wartet ein kleiner weißer Hund mit braunem Ohr und wedelt. Der Griller mit Kochmütze legt mit der Zange eine rohe Wurst nach und schiebt die Reihe weiter, da kippt die vorderste Wurst über die Kante und purzelt dem Hund vor die Pfoten. Der Hund schnappt sie, frisst sie auf und leckt sich die Schnauze, der Griller geht zurück zur Bude mit der rot-weißen Markise, und die neue Wurst wird braun.  
+*At the Christmas market three brown sausages sizzle on the grill over red embers, smoke rises, and on the left a small white dog with a brown ear waits and wags its tail. The vendor in a chef hat adds a raw sausage with his tongs and pushes the row along, so the front sausage tips over the edge and tumbles down right in front of the dog. The dog grabs it, eats it up and licks its muzzle, the vendor walks back to the stall with the red and white awning, and the new sausage turns brown.*
 
 **[`christbaumkauf`](christbaumkauf_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/christbaumkauf_64x16_vorschau.gif)  
 Abends auf dem Christbaummarkt: Eine Familie kommt im kleinen roten Auto und sucht sich unter den verschneiten Tannen einen Baum aus. Der Vater schüttelt ihn, dass der Schnee rieselt, und der Baum wird eingenetzt und aufs Auto geladen.  
@@ -158,9 +158,9 @@ Zwei Wichtel werfen Geschenke auf den Schlitten des Weihnachtsmanns, der Stapel 
 Der schmutzige rote Schlitten fährt durch die Waschanlage im Wichteldorf. Schaum, Bürsten und Wasser – und glänzend rollt er wieder heraus.  
 *Santa's dirty red sleigh goes through the car wash in the elf village. Foam, brushes and water – and it rolls out gleaming.*
 
-**[`schmied`](schmied_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
-Am Mittelaltermarkt hält der Schmied eine Stange in die Glut und hämmert ein Hufeisen, Funken sprühen. Zum Schluss zischt es im Wasser.  
-*At the medieval market the blacksmith heats a bar in the forge and hammers out a horseshoe as sparks fly. Finally it hisses in the water.*
+**[`schmied`](schmied_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
+Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die auflodernden Flammen, bis er gelb glüht, und schlägt ihn dann am Amboss mit sechs Hammerschlägen unter sprühenden Funken zum Hufeisen. Er taucht das rot glühende Eisen in den Wassertrog, Dampf zischt auf, dann hält er das stahlblaue Hufeisen blinkend hoch und wirft es in die Kiste. Zum Schluss geht er zurück zur Esse und schiebt den nächsten Stab in die Glut.  
+*A blacksmith in a green tunic holds an iron bar into the flaring flames of the stone forge until it glows yellow, then hammers it on the anvil into a horseshoe with six blows while sparks fly. He plunges the red-hot shoe into the water trough, steam hisses up, then he holds up the steel-blue horseshoe as it glints and tosses it into the crate. Finally he walks back to the forge and pushes the next bar into the embers.*
 
 **[`spekulatius`](spekulatius_64x16.gif)** · 57.7 KB · [Vorschau / preview](../vorschau/spekulatius_64x16_vorschau.gif)  
 Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen Windmühle und Pferd. Im Ofen backen sie von blass zu goldgelb.  

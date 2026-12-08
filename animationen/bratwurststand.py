@@ -1,333 +1,240 @@
-"""Bratwurststand: Abend auf dem Weihnachtsmarkt. An einem Galgen hängt über der Holzkohle der
-Schwenkgrill, darauf brutzeln vier dunkelrote Würste mit hellen Grillstreifen, die Glut leuchtet
-kräftig rot, Rauch steigt in wenigen Stufen auf. Der Griller mit Kochmütze steht neben dem Rost und
-wendet die Würste mit der langen Zange, hinter ihm die kleine Bude mit Lämpchen und der Schüssel mit
-frischen Würsten. Links wartet schon ein Dackel mit rotem Halsband. Der Griller gibt dem Rost einen
-Schubs, er schwingt weit aus und kippt dabei, die vordere Wurst rollt Stück für Stück über den Rand
-und fällt – der Dackel springt hoch, schnappt sie im Flug und trottet mit wedelndem Schwanz
-zufrieden davon. Der Griller schaut verdutzt hinterher (die Mütze hüpft), holt aus der Schüssel
-eine rohe Wurst, legt sie auf und wendet weiter; sie bräunt, der Dackel kommt zurück und wartet
-wieder. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Bratwurststand: Abend auf dem Weihnachtsmarkt. Links sitzt ein weißer Hund mit braunem Ohr und
+rotem Halsband und wedelt, in der Mitte steht der Grill – drei braune Würste auf dem Rost über
+roter Glut, Rauch steigt in kleinen Wolken auf –, rechts die Bude mit rot-weißer Markise, Lampe und
+einem Häufchen roher Würste auf dem Tresen. Der Griller mit Kochmütze holt mit der Zange eine helle,
+rohe Wurst, legt sie rechts auf den Rost und schiebt die Reihe nach: Die vorderste Wurst kippt über
+die Kante, überschlägt sich, hüpft einmal auf und rollt dem Hund vor die Pfoten. Dem Griller hüpft
+vor Schreck die Mütze, der Hund ist längst aufgesprungen, schnappt die Wurst, setzt sich und frisst
+sie Stück für Stück, leckt sich die Schnauze und wartet wieder. Der Griller geht zurück an den
+Tresen, die neue Wurst bräunt in drei Stufen. Die Runde geht ohne Sprung in sich über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein Galgen aus geraden Balken statt eines Dreibeins
-(schräge Beine kosteten über 60 Bytes je Bild), senkrechte Ketten, quer gestreifte Würste (schräge
-Streifen machen jede Spalte anders), eine einfarbig atmende Glut mit zwei Flämmchen, glatter
-Schneeboden, die Bude aus gleichen Spalten, zwei Lämpchen, kein Stern, kein Schneefall, zwei kleine
-Rauchfahnen; in Ruhe hängt die Zange senkrecht vor der Schürze. Jede neue Spaltenform kostet rund
-fünf Bytes. Das Pendeln des Rosts läuft im Takt 17, Glut, Rauch und Lämpchen in Takten, die in 255
-aufgehen (die Glut behält am Rundenende einen Takt länger ihre Farbe); die alten Würste werden in der
-Runde je zweimal gewendet, die frische einmal.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum ein ruhiger, fast schwarzer Grund mit einer Bodenzeile,
+Würste mit Glanz oben und dunkler Unterseite statt senkrechter Grillstreifen (vier gleiche Spalten),
+die Glut als eine Zeile, die im Ganzen atmet, drei kleine Rauchwolken genau über den Würsten, Hund
+und Griller mit paarweise gleichen Spalten, die Bude aus wenigen Spaltenformen. Der Hund ist weiß mit
+braunem Ohr: Dackelbraun verschwände auf dem dunklen Grund oder leuchtete orange wie die Würste.
+Alle Takte (Rauch 51, Glut 15, Schwanz 17) gehen in 255 auf.
 """
-import math
-
-from basis import B, GELB, HAUT, HELLBLAU, NACHTBLAU, ROT, WEISS, Bild
+from basis import B, HAUT, NACHTBLAU, ROT, WEISS, Bild
 
 NAME = "bratwurststand"
 TITEL = "Bratwurst für den Dackel"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-RUNDE = 255
+# ── Farben ─────────────────────────────────────────────────────────
+BODEN = (60, 68, 105)                          # Schneezeile, gedämpft
+HOLZ = (49, 19, 0)                             # Tresen, Wand und Pfosten (auf den LEDs Holzbraun)
+MARKISE_R = (200, 0, 0)
+MARKISE_W = (170, 170, 170)
+LAMPE = (255, 190, 40)
+ROST = (120, 120, 135)
+WANNE = (48, 48, 58)
+GLUT = [(255, 30, 0), (255, 30, 0), (255, 95, 0)]                    # atmet im Takt 15
+FLAMME = (255, 200, 0)
+RAUCH = [(100, 100, 115), (62, 62, 74), (36, 36, 44)]
+ZANGE = (150, 150, 170)
+HEMD = (220, 20, 10)
+SCHUERZE = (215, 215, 225)
+HOSE = (40, 60, 160)
+AUGE = (50, 25, 10)
+FELL = (210, 210, 220)
+OHR = (70, 30, 5)
+ZUNGE = (255, 70, 120)
+# Wurst in vier Stufen: roh, angebraten, braun, knusprig (oben Glanz, unten dunkel) – je
+# (oben, Mitte, unten). Keine senkrechten Grillstreifen: Sie kosteten 17 Bytes je Bild.
+ROH = (215, 160, 150)
+STUFEN = [(ROH, ROH, ROH), ((225, 120, 60),) * 3, ((165, 58, 0),) * 3,
+          ((225, 95, 10), (165, 58, 0), (85, 26, 0))]
 
-# Farben (Holz und Fell sehr dunkel, sonst leuchten sie auf den LEDs orange)
-KANTE = (150, 160, 200)                        # Schnee: Oberkante, darunter gedämpft
-BODEN = (95, 105, 155)
-DACHSCHNEE = (190, 200, 235)
-BALKEN = (66, 34, 8)                           # Dachrand und Pfosten
-WAND = (33, 11, 0)                             # Rückwand der Bude
-TRESEN = (90, 46, 10)
-FRONT = (49, 19, 0)
-SCHUESSEL = (130, 135, 165)
-KETTE = (105, 105, 125)
-GALGEN = (80, 80, 100)                         # Eisen
-ROST = (165, 165, 185)
-SCHALE = (60, 60, 75)                          # Feuerschale
-GLUT = [(120, 0, 0), (210, 0, 0), (255, 40, 0)]                      # drei deutliche Stufen
-FLAMME = (255, 120, 0)
-WURST = (140, 0, 18)                           # dunkelrot …
-STREIFEN = (255, 140, 110)                     # … mit hellen Grillstreifen
-ROH = (230, 120, 130)                          # frische Wurst, blass
-HALB = (190, 40, 55)
-RAUCH = [(175, 175, 195), (110, 110, 130), (60, 60, 75)]               # frisch, mittel, verweht
-ZANGE = (180, 180, 200)
-HOSE = (40, 40, 60)
-LAMPEN = [GELB, HELLBLAU, ROT]
+# ── Figuren ────────────────────────────────────────────────────────
+WURST = [".HHHH.", "WWWWWW", ".DDDD."]
+SCHRAEG = ["...HH", "..HWW", ".HWD.", "HWD..", "WD..."]                # linkes Ende unten
+HOCH = [".W.", "HWD", "HWD", "HWD", "HWD", ".W."]
 
-# Lage
-BODEN_Y = 11                                   # Schneekante, darunter Boden
-ROST_L, ROST_R, ROST_Y = 13, 33, 7             # Rost (pendelt um dx)
-SLOTS = [14, 19, 24, 29]                       # Würste: linke Spalte (4 breit, 2 hoch), auf dem Rost
-MAST = 36                                      # Galgen: Mast, oben der Arm nach links
-HUETTE = 47                                    # linker Pfosten der Bude
-SCHUESSEL_X = 51
-G_RUHE = 39                                    # Griller: Spalte der Nase in Ruhe (Blick nach links)
-D_X = 1                                        # Dackel wartet hier (linke Spalte)
+# Griller, Blick nach links; Spalte 0 bleibt frei (dort setzt der Arm an), der Körper beginnt in Spalte 1
+# (Spalten 2 und 3 sind gleich: breiter Stand, Schürze über drei Spalten)
+GRILLER = [".wwww", ".wwww", ".www.", ".ahh.", ".hhh.", ".rrrr", ".sssr", ".sssr", ".sssr"]
+BEINE = [[".bbbb", ".b..b", ".b..b"], [".bbbb", "..bb.", "..bb."]]
 
-# Wurstmuster: zwei Seiten, s = Grillstreifen (quer, wie die Stäbe des Rosts), r = Wurst
-SEITE = [["rsrr", "rsrr"], ["rrsr", "rrsr"]]
-WURST_GLATT = ["rrrr", "rrrr"]
+# Hund, Blick nach rechts; der Rücken fällt in Stufen von zwei gleichen Spalten
+SITZ = [".....bww..", ".....bwkww", ".....bwwww", ".....ccc..", "...wwwww..", ".wwwwwww..",
+        ".wwwwwww..", ".wwww.ww.."]
+STEH = ["......bww..", "......bwkww", "......bwwww", ".wwwwwccc..", ".wwwwwwww..", ".ww...ww...",
+        ".ww...ww..."]
+BEUG = [".............", ".............", ".............", ".wwwwwww.....", ".wwwwwwcbww..",
+        ".ww...wcbwkww", ".ww...ww.wwww"]
 
-# Griller (Blick nach links), 5 breit, Zeilen 2 bis 15: m Kochmütze, h Gesicht, a Auge, j Jacke,
-# s Schürze, b Hose
-GRILLER = [".mmmm", ".mmmm", ".mmmm", ".ahhh", "hhhhh", ".hhhh", ".jjjj", ".ssss", ".ssss", ".ssss",
-           ".ssss", ".bbbb", ".bbbb", ".bbbb"]
-G_FARBEN = {"m": WEISS, "h": HAUT, "a": (40, 20, 10), "j": ROT, "s": (175, 180, 210), "b": HOSE,
-            "o": (90, 0, 0), "w": WEISS, "H": (49, 19, 0)}
+HUND_X = 0
+ROST_Y = 10                                    # Würste liegen in den Zeilen 7–9
+PLATZ = [19, 26, 33, 40]                       # linke Kante der vier Plätze auf dem Rost
+HEIM = 54                                      # Griller am Tresen
 
-# Dackel (Blick nach rechts), 10 breit, 5 hoch: f Fell, d dunkel (Ohr, Läufe), r Halsband, a Auge
-DACKEL = [".......fa.", "t.....rfff", ".ffffffd..", ".ffffff...", ".d.d.d.d.."]
-DACKEL_B = [".......fa.", "......rfff", "tffffffd..", ".ffffff...", ".d.d.d.d.."]
-DACKEL_TROTT = [".......fa.", "t.....rfff", ".ffffffd..", ".ffffff...", "..dd..dd.."]
-DACKEL_SPRUNG = [".......fa.", "......rfff", "tffffffd..", ".ffffff...", "d.......d."]
-D_FARBEN = {"f": (49, 19, 0), "t": (49, 19, 0), "d": (33, 11, 0), "r": (255, 0, 40), "a": (0, 0, 0)}
-
-# Zeitplan
-WENDEN = [(6, 3), (22, 2), (38, 1), (190, 3), (206, 0), (222, 2), (238, 1)]   # Bild, Wurst
-WENDE_DAUER = 14
-T_SCHUBS = 54                                  # Zange schiebt den Rost an
-T_WEIT, T_RUHIG, T_STILL = 62, 92, 122         # Ausschlag wächst, bleibt, klingt ab
-T_ROLLT = 70                                   # ab hier rollt die vordere Wurst, wenn der Rost kippt
-T_HOLT = 130                                   # Griller holt eine frische Wurst aus der Schüssel
-T_LEGT = 164                                   # … legt sie auf
-T_HALB = 188                                   # die frische Wurst bräunt, beim Wenden (206) ist sie gar
-T_KOMMT, T_DA = 192, 232                       # Dackel kommt zurück
+# Ablauf (Bildnummern)
+HOLEN, GRIFF, TRAGEN, GEHEN, LEGEN, SCHIEBEN, FERTIG = 40, 44, 55, 63, 71, 79, 100
+ZURUECK, DAHEIM = 119, 151
+KIPPT = SCHIEBEN + 15                          # die vorderste Wurst kippt über die Kante
+SCHNAPP, FRISST, SATT, RUHE = 111, 121, 169, 200
 
 
-def ausschlag(f):
-    if f < T_WEIT:
-        return 1
-    if f < T_WEIT + 8:
-        return 1 + 2 * (f - T_WEIT) / 8
-    if f < T_RUHIG:
-        return 3
-    if f < T_STILL:
-        return 3 - 2 * (f - T_RUHIG) / (T_STILL - T_RUHIG)
-    return 1
+def wurst(bild, x, y, stufe, form=WURST, spiegeln=False):
+    oben, mitte, unten = STUFEN[stufe]
+    bild.figur(x, y, form, {"H": oben, "W": mitte, "D": unten}, spiegeln)
 
 
-def pendel(f):
-    return round(ausschlag(f) * math.sin(2 * math.pi * f / 17))
+def bude(bild):
+    for x in range(50, B):                                           # Markise, drei Spalten je Streifen
+        farbe = MARKISE_R if (x - 50) // 3 % 2 == 0 else MARKISE_W
+        bild.rechteck(x, 0, 1, 2, farbe)
+    bild.rechteck(50, 2, 3, 7, HOLZ)                                 # Seitenwand und Pfosten, so breit
+    bild.rechteck(62, 2, 2, 7, HOLZ)                                 # wie die roten Streifen darüber
+    bild.rechteck(50, 9, 14, 6, HOLZ)                                # Tresen
+    bild.rechteck(59, 3, 3, 2, LAMPE)                                # Lampe genau über den rohen Würsten:
+    bild.rechteck(59, 7, 3, 2, ROH)                                  # drei gleiche Spalten
 
 
-def kippt(f):
-    return pendel(f) <= -2
+def grill(bild, f):
+    bild.rechteck(18, 13, 1, 2, WANNE)                               # Beine an den Enden (die Spalten
+    bild.rechteck(45, 13, 1, 2, WANNE)                               # unter den Würsten bleiben gleich)
+    bild.rechteck(18, 12, 28, 1, WANNE)
+    bild.setze(18, 11, WANNE)
+    bild.setze(45, 11, WANNE)
+    bild.rechteck(19, 11, 26, 1, GLUT[f // 5 % 3])
+    bild.rechteck(18, ROST_Y, 28, 1, ROST)
+    for k, x in enumerate((25, 32, 39)):                             # Fett tropft: kurze Flamme im Rost
+        if (f + 17 * k) % 51 in (3, 4, 5):
+            bild.setze(x, ROST_Y, FLAMME)
 
 
-def roll_verlauf():
-    """Rollweg der vorderen Wurst je Bild (Spalten nach links) und das Bild, in dem sie abfällt."""
-    weg, w, fall = [], 0, None
-    for f in range(RUNDE):
-        if fall is None and f >= T_ROLLT and kippt(f) and f % 3 == 0:
-            w -= 1                                                   # eine Spalte je drei Bilder
-            if w <= -4:
-                fall = f
-        weg.append(w)
-    return weg, fall
+def rauch(bild, f):
+    """Drei Wolken, je eine über jeder Wurst: Sie bleiben über den vier gleichen mittleren Spalten
+    der Wurst (kostet nur eine neue Spaltenform), werden dabei breiter und blasser."""
+    for k in range(3):
+        phase = (f + 17 * k) % 51
+        if phase >= 36:
+            continue
+        schritt = phase // 6                                         # 0…5
+        dx, breite = ((2, 2), (2, 2), (1, 3), (2, 3), (1, 4), (1, 4))[schritt]
+        bild.rechteck(PLATZ[k] + dx, 4 - schritt, breite, 2, RAUCH[schritt // 2])
 
 
-ROLLWEG, T_FAELLT = roll_verlauf()
-FALL_X = SLOTS[0] + pendel(T_FAELLT) - 4       # linke Spalte der Wurst beim Abrollen
-FALL_Y = ROST_Y - 1                            # obere Zeile (gekippt)
+def wuerste(bild, f):
+    """Würste auf dem Rost und die, die herunterfällt."""
+    if f < LEGEN:
+        for k in range(3):
+            wurst(bild, PLATZ[k], 7, 3)
+        return
+    if f >= FERTIG:
+        neu = 0 if f < 140 else 1 if f < 180 else 2 if f < 215 else 3
+        wurst(bild, PLATZ[0], 7, 3)
+        wurst(bild, PLATZ[1], 7, 3)
+        wurst(bild, PLATZ[2], 7, neu)
+    else:
+        p = max(0, (f - SCHIEBEN) // 3)                              # Reihe rückt 7 Pixel nach links
+        wurst(bild, PLATZ[3] - p, 7, 0)
+        wurst(bild, PLATZ[2] - p, 7, 3)
+        wurst(bild, PLATZ[1] - p, 7, 3)
+        if f < KIPPT:
+            wurst(bild, PLATZ[0] - p, 7, 3)
+    # die Wurst, die über die Kante geht: kippt, überschlägt sich, hüpft und liegt vor dem Hund
+    if KIPPT <= f < KIPPT + 3:
+        wurst(bild, 13, 7, 3, SCHRAEG)
+    elif KIPPT + 3 <= f < KIPPT + 6:
+        wurst(bild, 13, 8, 3, HOCH)
+    elif KIPPT + 6 <= f < KIPPT + 9:
+        wurst(bild, 11, 10, 3, SCHRAEG, spiegeln=True)
+    elif KIPPT + 9 <= f < KIPPT + 12:
+        wurst(bild, 11, 12, 3)
+    elif KIPPT + 12 <= f < KIPPT + 15:
+        wurst(bild, 10, 11, 3)
+    elif KIPPT + 15 <= f < FRISST:
+        wurst(bild, 10, 12, 3)
 
 
-def fall_pos(t):
-    return FALL_X - 0.25 * t, FALL_Y + 0.2 * t * t
+def griller(bild, f):
+    """Stellung je Bild: Ort, Blick, Arm (ruhe, tief, hoch), Ärmellänge, Schritt, Mützenhüpfer."""
+    xs, rechts, arm, n, schritt, huepf = HEIM, False, "ruhe", 1, 0, 0
+    if HOLEN <= f < TRAGEN:
+        rechts = True
+        arm = "tief" if f >= GRIFF else "ruhe"
+    elif TRAGEN <= f < LEGEN:
+        xs = HEIM - max(0, min(2, (f - GEHEN + 1) // 4))
+        arm, n = "hoch", 2
+        schritt = (f // 4) % 2 if f >= GEHEN else 0
+    elif LEGEN <= f < FERTIG:
+        p = max(0, (f - SCHIEBEN) // 3)
+        xs, n = (52 - p, 2) if p < 7 else (46, 3)
+        arm = "tief"
+        schritt = (p % 2) if 0 < p < 7 else 0
+    elif FERTIG <= f < ZURUECK:
+        xs = 46
+        huepf = 1 if f in range(103, 107) or f in range(111, 115) else 0
+    elif ZURUECK <= f < DAHEIM:
+        xs = 46 + (f - ZURUECK + 1) // 4
+        rechts = True
+        schritt = (f // 4) % 2
+    farben = {"w": WEISS, "h": HAUT, "a": AUGE, "r": HEMD, "s": SCHUERZE, "b": HOSE}
+    bild.figur(xs - 1, 6, GRILLER[3:], farben, rechts)
+    bild.figur(xs - 1, 3 - huepf, GRILLER[:3], farben, rechts)
+    bild.figur(xs - 1, 12, BEINE[schritt], farben, rechts)
+    r = 1 if rechts else -1                                          # Richtung des Arms
+    a = xs + 3 if rechts else xs - 1                                 # erste Spalte vor dem Körper
+    if arm == "tief":                                              # Arm waagerecht in Rosthöhe
+        for i in range(n):
+            bild.setze(a + r * i, 8, HEMD)
+        bild.setze(a + r * n, 8, HAUT)
+        for i in range(5):
+            bild.setze(a + r * (n + 1 + i), 8, ZANGE)
+    elif arm == "hoch":                                              # Arm schräg hoch, Wurst an der Zange
+        bild.setze(a, 8, HEMD)
+        bild.setze(a + r, 7, HEMD)
+        bild.setze(a + 2 * r, 6, HAUT)
+        wurst(bild, xs - 12, 5, 0)
+        for i in range(5):
+            bild.setze(a + r * (3 + i), 6, ZANGE)
 
 
-# Fangen: der Dackel springt so ab, dass sein Maul (Spalte 8 bis 11, Zeile 2 der Figur) die Wurst trifft
-T_FANG = T_FAELLT + next(t for t in range(20) if fall_pos(t)[1] >= 8)
-FANG_X = round(fall_pos(T_FANG - T_FAELLT)[0]) - 8      # linke Spalte des Dackels beim Fang
-FANG_Y = round(fall_pos(T_FANG - T_FAELLT)[1]) - 2      # oberste Zeile beim Fang
-T_SPRUNG = T_FANG - 3
-T_LANDET = T_FANG + 4
-T_TROTTET = T_LANDET + 14                      # trottet davon
-T_VERDUTZT = T_FANG + 40
-
-
-def wende_zustand(f, i):
-    """→ (Seite, angehoben?) der Wurst i; jede Wurst wird in der Runde gerade oft gewendet."""
-    seite, hoch = 0, 0
-    for start, k in WENDEN:
-        if k == i and i > 0:
-            t = f - start
-            if t >= 8:
-                seite ^= 1
-            elif 6 <= t < 8:
-                hoch = 1
-        elif k == i and 6 <= f - start < 8:
-            hoch = 1
-    return seite, hoch
-
-
-def mischen_xy(a, b, t):
-    return a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t
-
-
-RUHE_SPITZE = (G_RUHE, 12)                     # Zange hängt vor der Schürze
-
-
-def zange(f, dx):
-    """→ (Nase des Grillers, Zangenspitze (x, y), dreht sich zur Schüssel?)."""
-    for start, k in WENDEN:
-        t = f - start
-        if 0 <= t < WENDE_DAUER:
-            ziel = (SLOTS[k] + dx + 2, 5)
-            stand = G_RUHE - (4 if k < 2 else 3 if k == 2 else 1)
-            if t < 4:                                                # geht hin, Zange hoch
-                a = t / 4
-                return round(G_RUHE + (stand - G_RUHE) * a), mischen_xy(RUHE_SPITZE, (ziel[0], 4), a), False
-            if t < 10:                                               # greift, hebt, wendet, legt ab
-                return stand, (ziel[0], 4 if 6 <= t < 8 else 5), False
-            a = (t - 10) / 4
-            return round(stand + (G_RUHE - stand) * a), mischen_xy((ziel[0], 5), RUHE_SPITZE, a), False
-    t = f - T_SCHUBS
-    if 0 <= t < 10:                                                  # schubst den Rost am rechten Ende an
-        x = ROST_R + dx + 1 + (-1 if 3 <= t < 6 else 0)
-        return G_RUHE, (x, ROST_Y), False
-    t = f - T_HOLT
-    if 0 <= t < 14:                                                  # dreht sich zur Schüssel um
-        return G_RUHE, (SCHUESSEL_X + 2, 5 if 4 <= t < 9 else 4), True
-    if T_HOLT + 14 <= f < T_LEGT + 4:                                # geht mit der rohen Wurst zum Rost
-        a = min(1, (f - T_HOLT - 14) / (T_LEGT - T_HOLT - 14))
-        return round(G_RUHE - 3 * a), (round(SLOTS[0] + dx + 2 + (1 - a) * 8), 4), False
-    t = f - (T_LEGT + 4)
-    if 0 <= t < 6:
-        a = t / 6
-        return round(G_RUHE - 3 + 3 * a), mischen_xy((SLOTS[0] + dx + 2, 4), RUHE_SPITZE, a), False
-    return G_RUHE, RUHE_SPITZE, False
-
-
-def wurst(bild, x, y, muster, farbe_r):
-    for dy, zeile in enumerate(muster):
-        for dx, c in enumerate(zeile):
-            if c != ".":
-                bild.setze(x + dx, y + dy, STREIFEN if c == "s" else farbe_r)
-
-
-def hintergrund(bild, f):
-    """Bude, Boden, Galgen, Feuerschale mit Glut."""
-    bild.rechteck(HUETTE - 1, 0, B - HUETTE + 1, 1, DACHSCHNEE)
-    bild.rechteck(HUETTE - 1, 1, B - HUETTE + 1, 1, BALKEN)
-    bild.rechteck(HUETTE + 1, 2, B - HUETTE - 2, 6, WAND)
-    for k, x in enumerate((HUETTE + 5, HUETTE + 7)):               # zwei Lämpchen, ruhen abwechselnd
-        bild.setze(x, 2, LAMPEN[k] if (f // 17) % 5 != k else (60, 50, 30))
-    for x in (HUETTE, B - 1):
-        bild.rechteck(x, 2, 1, 9, BALKEN)
-    bild.rechteck(HUETTE, 8, B - HUETTE, 1, TRESEN)
-    bild.rechteck(HUETTE, 9, B - HUETTE, 2, FRONT)
-    bild.rechteck(SCHUESSEL_X, 7, 4, 1, SCHUESSEL)                  # Schüssel mit frischen Würsten
-    bild.rechteck(0, BODEN_Y, B, 1, KANTE)
-    bild.rechteck(0, BODEN_Y + 1, B, 16 - BODEN_Y - 1, BODEN)
-    bild.rechteck(MAST, 0, 1, BODEN_Y, GALGEN)                       # Galgen
-    bild.rechteck(ROST_L - 1, 0, MAST - ROST_L + 1, 1, GALGEN)
-    bild.rechteck(ROST_L + 1, 10, ROST_R - ROST_L - 1, 1, SCHALE)    # Feuerschale
-    bild.rechteck(ROST_L + 1, 9, ROST_R - ROST_L - 1, 1, GLUT[1 + (f // 17) % 2])   # Glut atmet
-    for k, x in enumerate((ROST_L + 5, ROST_L + 12)):                # zwei Flämmchen züngeln
-        if (f // 3 + 2 * k) % 5 < 2:
-            bild.setze(x + (f // 15) % 2, 8, FLAMME)
+def hund(bild, f):
+    farben = {"w": FELL, "b": OHR, "k": (0, 0, 0), "c": ROT, "t": FELL}
+    x = HUND_X
+    if 86 <= f < SCHNAPP:                                            # aufgesprungen, wedelt schnell
+        bild.figur(x, 8, STEH, farben)
+        bild.setze(x, 10, FELL)
+        bild.setze(x, 9 if f // 2 % 2 else 11, FELL)
+    elif SCHNAPP <= f < FRISST:                                      # Kopf unten an der Wurst
+        bild.figur(x, 8, BEUG, farben)
+        bild.setze(x, 10, FELL)
+        bild.setze(x, 9 if f // 2 % 2 else 11, FELL)
+    else:
+        if FRISST <= f < SATT:                                       # Wurst im Maul, wird kürzer
+            k = max(0, (f - 129) // 8)
+            for dy, zeile in enumerate(WURST):
+                for dx, c in enumerate(zeile):
+                    if c != "." and 9 - k + dx >= 10:
+                        bild.setze(9 - k + dx, 8 + dy, STUFEN[3]["HWD".index(c)])
+        bild.figur(x, 7, SITZ, farben)
+        schnell = FRISST <= f < RUHE
+        hoch = f // 2 % 2 if schnell else f % 17 >= 9
+        if hoch:
+            bild.setze(x, 12, FELL)
+            bild.setze(x, 11, FELL)
+        else:
+            bild.setze(x, 14, FELL)
+        if SATT <= f < RUHE and f // 4 % 2:                          # leckt sich die Schnauze
+            bild.setze(x + 9, 9, ZUNGE)
+            bild.setze(x + 10, 8, ZUNGE)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(NACHTBLAU)
-        hintergrund(bild, f)
-        dx = pendel(f)
-        schief = kippt(f)
-
-        # Rost an zwei Ketten (pendelt, kippt bei großem Ausschlag links ab)
-        mitte = (ROST_L + ROST_R) // 2 + dx
-        links_y = ROST_Y + (1 if schief else 0)
-        bild.rechteck(ROST_L + dx + 1, 1, 1, links_y - 1, KETTE)
-        bild.rechteck(ROST_R + dx - 1, 1, 1, ROST_Y - 1, KETTE)
-        bild.rechteck(ROST_L + dx, links_y, mitte - ROST_L - dx, 1, ROST)
-        bild.rechteck(mitte, ROST_Y, ROST_R + dx - mitte + 1, 1, ROST)
-
-        # Würste
-        for i, sx in enumerate(SLOTS):
-            x = sx + dx
-            y = ROST_Y - 2 + (1 if schief and x < mitte else 0)
-            seite, hoch = wende_zustand(f, i)
-            farbe, muster = WURST, SEITE[seite]
-            if i == 0:
-                if T_FAELLT <= f < T_LEGT:
-                    continue                                          # liegt nicht auf dem Rost
-                if T_ROLLT <= f < T_FAELLT:
-                    x += ROLLWEG[f]
-                    muster = SEITE[(-ROLLWEG[f]) % 2]                 # rollt: Streifen wandern
-                elif T_LEGT <= f < WENDEN[4][0] + 8:                  # frisch aufgelegt, bräunt
-                    farbe, muster = (ROH if f < T_HALB else HALB), WURST_GLATT
-            wurst(bild, x, y - hoch, muster, farbe)
-
-        # Rauch: zwei Fahnen, je 17 Bilder, steigt in drei Stufen und verweht nach rechts
-        for quelle, phase in ((1, 0), (3, 8)):
-            t = (f + phase) % 17
-            ry = ROST_Y - 3 - t // 4
-            if ry >= 1:
-                rx = SLOTS[quelle] + dx + 1 + t // 6
-                bild.setze(rx, ry, RAUCH[min(2, t // 6)])
-
-        # Fallende Wurst (überschlägt sich)
-        if T_FAELLT <= f < T_FANG:
-            px, py = fall_pos(f - T_FAELLT)
-            muster = ["rs..", ".rr."] if (f - T_FAELLT) % 2 else SEITE[1]
-            wurst(bild, round(px), round(py), muster, WURST)
-
-        dackel(bild, f)
-        griller(bild, f, dx)
+        bild.rechteck(0, 15, B, 1, BODEN)
+        bude(bild)
+        grill(bild, f)
+        rauch(bild, f)
+        wuerste(bild, f)
+        griller(bild, f)
+        hund(bild, f)
         liste.append(bild)
     return liste
-
-
-def dackel(bild, f):
-    wedelt = (f // 4) % 2
-    if T_SPRUNG <= f < T_LANDET:                                     # springt und schnappt
-        t = f - T_SPRUNG
-        hoehe = [1, 2, 3, 3, 2, 1, 0][t]
-        x = round(D_X + (FANG_X - D_X) * min(1, t / 3))
-        y = BODEN_Y - round((BODEN_Y - FANG_Y) * hoehe / 3)
-        bild.figur(x, y, DACKEL_SPRUNG, D_FARBEN)
-        if f >= T_FANG:
-            wurst(bild, x + 8, y + 2, ["rsrr"], WURST)
-        return
-    if T_LANDET <= f < T_TROTTET:                                    # steht stolz mit der Wurst
-        bild.figur(FANG_X, BODEN_Y, DACKEL if (f // 2) % 2 else DACKEL_B, D_FARBEN)
-        wurst(bild, FANG_X + 8, BODEN_Y + 2, ["rsrr"], WURST)
-        return
-    if T_TROTTET <= f < T_KOMMT:                                     # trottet nach links davon
-        x = round(FANG_X - (f - T_TROTTET) * 0.3)
-        if x > -11:
-            bild.figur(x, BODEN_Y, DACKEL_TROTT if (f // 3) % 2 else DACKEL_B, D_FARBEN, spiegeln=True)
-            wurst(bild, x - 2, BODEN_Y + 2, ["rrsr"], WURST)
-        return
-    if T_KOMMT <= f < T_DA:                                          # kommt zurück
-        x = round(-11 + (D_X + 11) * (f - T_KOMMT) / (T_DA - T_KOMMT))
-        bild.figur(x, BODEN_Y, DACKEL_TROTT if (f // 3) % 2 else DACKEL, D_FARBEN)
-        return
-    bild.figur(D_X, BODEN_Y, DACKEL if wedelt else DACKEL_B, D_FARBEN)  # wartet und wedelt
-
-
-def griller(bild, f, dx):
-    nase, (zx, zy), rechts = zange(f, dx)
-    zeilen = list(GRILLER)
-    if T_FANG <= f < T_VERDUTZT:                                     # verdutzt: große Augen, Mund offen
-        zeilen[3] = ".wahh"
-        zeilen[5] = ".ohhh"
-    if rechts:
-        bild.figur(nase, 2, zeilen, G_FARBEN, spiegeln=True)
-        hand, schritt = nase + 5, 1
-    else:
-        if T_FANG <= f < T_FANG + 6:                                 # die Mütze hüpft
-            bild.figur(nase, 1, zeilen[:3] + [".HHHH"], G_FARBEN)
-            bild.figur(nase, 5, zeilen[3:], G_FARBEN)
-        else:
-            bild.figur(nase, 2, zeilen, G_FARBEN)
-        hand, schritt = nase - 1, -1
-    if (zx, zy) == RUHE_SPITZE:                                      # in Ruhe: Zange hängt vor der Schürze
-        bild.setze(nase, 9, HAUT)
-        bild.rechteck(nase, 10, 1, 3, ZANGE)
-        return
-    bild.setze(hand, 9, HAUT)
-    bild.linie(hand + schritt, 9, round(zx), round(zy), ZANGE)
-    if T_HOLT + 9 <= f < T_LEGT:                                     # rohe Wurst in der Zange
-        bild.rechteck(round(zx) - 1, round(zy) + 1, 4, 1, ROH)

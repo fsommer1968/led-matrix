@@ -1,413 +1,291 @@
-"""Schmied am Mittelaltermarkt: Abends unter dem Vordach eines Marktstands (Tannengirlande mit einem
-Lämpchen) steht links die gemauerte Esse mit Rauchabzug. Der Schmied (rotes Kopftuch, sehr dunkle
-Lederschürze, kräftige nackte Arme) hält mit der Zange eine dunkelrot glühende Stange in die Kohlen
-und pumpt mit dem Blasebalg – mit jedem Stoß wird die Glut heller, Funken stieben, das Eisen glüht
-rot, orange, gelb. Er zieht es heraus, dreht sich zum Amboss, nimmt den Hammer und schlägt im Takt
-(bei jedem Schlag sprühen ein paar Funken in Bögen), dann biegt er es mit vier Schlägen zum Hufeisen
-und hält es rotglühend hoch. Am Wassereimer taucht er es ein – es brodelt, eine Dampfwolke zischt
-auf, das Eisen ist grau. Er zeigt das fertige Hufeisen, das Kind unter den Zuschauern läuft herbei,
-bekommt es geschenkt, trägt es stolz über dem Kopf zurück und hüpft vor Freude, bevor es das
-Hufeisen einsteckt. Der Schmied geht zurück zur Esse, deren Glut inzwischen wieder ruhig glimmt, und
-zieht die nächste Stange aus der Glut. Das Kind hält sich beim Hämmern die Ohren zu, beim glühenden
-Hufeisen staunen Kind und Mutter (rote Kapuze), beim Dampf reißt das Kind die Arme hoch, die Mutter
-klatscht. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Schmied am Mittelaltermarkt: Links brennt die gemauerte Esse mit Rauchfang, in der Mitte steht
+der Amboss, rechts der Löschtrog mit Wasser und die Kiste für die fertigen Eisen; unter dem
+Vordach hängt eine Laterne. Der Schmied (grünes Wams, dunkle Lederschürze, nackte Arme) hält einen
+Eisenstab mit der Zange in die Glut – dreimal lodern die Flammen auf, der Stab glüht dunkelrot,
+rot, orange, gelb. Er schwenkt ihn zum Amboss, greift den Hammer und schlägt sechsmal zu: Bei jedem
+Schlag sprühen Funken in Bögen, der Stab biegt sich erst zum flachen Bogen, dann zum Hufeisen und
+kühlt dabei von Gelb nach Rot ab. Mit der Zange trägt er das Eisen zum Trog und taucht es ein – das
+Wasser brodelt, Dampfwolken zischen auf. Stahlblau zieht er das Hufeisen heraus, hält es hoch (es
+blinkt zweimal) und wirft es im Bogen in die Kiste. Dann geht er zurück zur Esse, greift den Stab,
+der auf dem Herd bereitliegt, und schiebt ihn in die Glut. Die Runde geht ohne Sprung in sich
+über – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum ein dunkler Hintergrund, Dach, Girlande und Boden als
-durchgehende Zeilen, nur ein Lämpchen, Esse, Amboss und Eimer aus gleichen Nachbarspalten, die Glut
-nur in vier deutlichen Stufen, je Hammerschlag höchstens drei Funken, wenige Dampfballen und nur zwei
-Zuschauer, die Mutter einfarbig rot und halb hinter dem Kind (jede eigene Spalte kostet in jedem
-Bild). Leder und Holz bleiben sehr dunkel (Braun leuchtet auf den LEDs sonst orange), Glut, Eisen
-und Funken dürfen kräftig gelb und orange sein.
+Sparsam gezeichnet (08.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum ein dunkler Grund, Vordach und Boden als durchgehende
+Zeilen, Esse, Amboss, Trog und Kiste aus gleichen Nachbarspalten, die Flammen in Spaltenpaaren und
+wenigen deutlichen Stufen, je Schlag höchstens sieben Funken, wenige Dampfballen und nur eine
+Laterne statt einer Wimpelkette (jeder Wimpel kostet in jedem Bild). Leder und Holz bleiben sehr
+dunkel (Braun leuchtet auf den LEDs sonst orange); Glut, Eisen und Funken dürfen kräftig leuchten,
+sie tragen die Handlung.
 """
-from basis import GELB, GOLD, HAUT, NACHTBLAU, ORANGE, ROT, WEISS, Bild
+import random
+
+from basis import HAUT, NACHTBLAU, WEISS, Bild
 
 NAME = "schmied"
 TITEL = "Der Hufschmied"
-MODELL = "Opus 5.5 hoch"
-
-RUNDE = 255
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-DACH = (70, 12, 12)                            # Vordach des Marktstands (große Fläche, gedämpft)
-GIRLANDE = (0, 80, 28)
-LICHTER = [40]                                 # Lämpchen an der Girlande
-BODEN = (70, 74, 105)                          # festgetretener Schnee, eine Zeile
-STEIN = (62, 64, 80)                           # Esse und Rauchfang
-STEIN_HELL = (120, 122, 140)
-KERN = (255, 245, 170)                         # hellste Glut
-GLUT_ROT = (235, 45, 0)
-DUNKELGLUT = (140, 12, 0)
-EISEN = (110, 112, 130)                        # kaltes Eisen
-ZANGE = (150, 150, 175)
-HAMMERKOPF = (175, 175, 195)
-HOLZ = (66, 38, 9)                             # Stiele, Bretter, Kanten (sehr dunkel)
-LEDER = (33, 11, 0)                            # Blasebalg
-DAUBE = (49, 19, 0)                            # Eimer
-WASSER = (0, 40, 125)
-AMBOSS = (85, 85, 102)
-AMBOSS_HELL = (150, 150, 170)
-DAMPF = [WEISS, (160, 165, 185), (85, 90, 112)]                      # frisch, mittel, verweht
-SCHUERZE = (45, 16, 0)
-HOSE = (60, 60, 78)
-TUCH = (170, 0, 20)
-AUGE = (50, 25, 10)
-MUND = (90, 20, 20)
+BODEN = (60, 66, 100)                          # festgetretener Schnee, eine Zeile
+STEIN = (40, 42, 58)                           # Esse und Rauchfang (große Fläche, gedämpft)
+STEIN_HELL = (86, 90, 112)
+FLAMME = [(255, 200, 0), (255, 100, 0), (215, 30, 0)]                 # Kern, Mitte, Spitze
+KOHLE = {1: ((120, 10, 0), (215, 30, 0)), 2: ((215, 30, 0), (255, 100, 0)),
+         3: ((255, 100, 0), (255, 200, 0))}
+KALT = (95, 100, 125)                          # Eisen, kalt
+DUNKELGLUT = (150, 15, 0)
+ROTGLUT = (240, 45, 0)
+ORANGEGLUT = (255, 110, 0)
+GELBGLUT = (255, 200, 0)
+WEISSGLUT = (255, 240, 150)
+STAHL = (150, 172, 220)                        # fertiges Hufeisen
+FUNKE = [(255, 250, 190), (255, 200, 0), (255, 100, 0), (170, 20, 0)]
+AMBOSS_HELL = (125, 130, 156)
+AMBOSS = (84, 88, 110)
+HOLZ = (62, 30, 4)
+BAND = (84, 88, 110)                           # Eisenreif am Trog
+WASSER = (0, 70, 200)
+WASSER_HELL = (0, 190, 255)
+DAMPF = [(225, 232, 255), (140, 150, 185), (70, 78, 110)]
+ZANGE = (120, 124, 150)
+HAMMER = (200, 206, 232)
+STIEL = (80, 42, 8)
+DACH = (96, 8, 14)                             # Vordach, eine Zeile (gedämpft)
+LATERNE = (255, 170, 0)
 
-# Glut in vier Stufen: (obere Brocken, Glutbett, Mitte des Glutbetts)
-GLUT = [(DUNKELGLUT, GLUT_ROT, GLUT_ROT), (GLUT_ROT, ORANGE, ORANGE),
-        (ORANGE, GELB, GELB), (GELB, GELB, KERN)]
+# Schmied (Blick nach rechts), 5 breit, Kopf in Zeile 4, Stiefel in Zeile 14
+FARBEN = {"k": (70, 28, 0), "h": HAUT, "a": (50, 25, 10), "b": (70, 28, 0), "t": (0, 150, 60),
+          "l": (66, 30, 4), "p": (50, 70, 115), "s": (62, 30, 4)}
+KOERPER = [".kkk.", ".hha.", ".hbb.", "ttttt", "ttlll", "ttlll", "ttlll", ".tlll"]
+BEINE = [[".p.p.", ".p.p.", ".ssss"],          # steht
+         [".ppp.", ".p.p.", "ss.ss"],          # Schritt
+         ["..p..", "..p..", "..ss."]]          # Beine nebeneinander
 
-# ── Orte ───────────────────────────────────────────────────────────
-ESSE_X = 14                                    # Schmied an der Esse (linke Spalte)
-AMBOSS_X = 16                                  # … am Amboss
-EIMER_X = 22                                   # … am Eimer
-REICH_X = 25                                   # … wenn er dem Kind das Hufeisen reicht
-X_AMBOSS, Y_AMBOSS = 22, 11                    # Amboss: Spalten 22–28, Oberkante Zeile 11
-X_EIMER = 30                                   # Eimer: Spalten 30–34, Wasser in Zeile 11
-
-# Schmied (Blick nach rechts), Spalten 0–4, Zeilen 4–14: t Kopftuch, h Haut, a Auge, w Hemd,
-# s Schürze, b Hose. Die Arme (oben an den Schultern) zeichnet jede Haltung selbst.
-SCHMIED = [".ttt.", ".hha.", ".hhh.", "hsssh", ".sss.", ".sss.", ".sss.", ".sss.", ".sss."]
-BEINE = [[".bbb.", ".b.b."], [".bb..", ".b.b."], ["..bb.", ".b.b."]]  # stehen, Schritt, Schritt
-S_FARBEN = {"t": TUCH, "h": HAUT, "a": AUGE, "s": SCHUERZE, "b": HOSE}
-S_Y = 4
-
-# Eisenformen, unterste Zeile zuletzt: Stange, gestreckt, angebogen, Hufeisen
-STANGE, LANG = ["XXXX"], ["XXXXX"]
-BOGEN, HUFEISEN = ["X..X", ".XX."], ["X..X", "X..X", ".XX."]
-
-# Zeitplan der Runde
-PUMPEN = [5, 15, 25, 35]                       # Blasebalg gedrückt ab diesen Bildern (je 5 Bilder)
-T_RAUS, T_DREHT, T_GEHT, T_HAMMER = 45, 48, 50, 57
-TAKT = 8                                       # ein Hammerschlag: hoch, Mitte, Schlag, Mitte, hoch
-T_BIEGEN, T_ZEIGT, T_ZUM_EIMER, T_TAUCHT = 121, 153, 163, 173
-T_IM_WASSER, T_HEBT, T_GRAU, T_ZUM_KIND = 178, 191, 197, 207
-T_REICHT, T_GENOMMEN, T_ZURUECK, T_ESSE = 213, 216, 219, 241
-
-# Zuschauer (Blick nach links): Kind und Mutter
-KIND_X, KIND_VORN, FRAU_X = 46, 39, 48               # die Mutter steht hinter dem Kind
-KIND = ["..w", "mmm", "ahh", "hhh", "jjj", "jjj", "bbb"]                                # Zeilen 7–13
-KIND_BEINE = [["b.b"], [".b."]]
-K_FARBEN = {"w": WEISS, "m": (0, 150, 255), "h": HAUT, "a": AUGE, "j": GOLD, "b": (0, 40, 170)}
-K_Y = 7
-FRAU = [".rr", "rrr", "ahr", "hhr", "rrr", "rrr", "rrr", "rrr", "rrr", "rrr", "rrr", "rrr"]  # Zeilen 3–14
-F_FARBEN = {"r": ROT, "h": HAUT, "a": AUGE, "b": HOSE}
-T_KIND_LOS, T_KIND_DA = T_ZUM_KIND, T_REICHT                        # Kind läuft zum Schmied
-T_KIND_ZURUECK, T_KIND_HEIM, T_EINGESTECKT = 219, 232, 246          # … zurück, steckt es ein
+X_ESSE, X_AMBOSS, X_TROG = 15, 20, 39          # linke Kante des Schmieds an den drei Plätzen
+HIEBE = [60, 72, 84, 96, 108, 120]             # Bilder, in denen der Hammer trifft
+DAMPFBALLEN = [(154, 50, -1), (156, 53, 1), (159, 51, 0), (163, 53, 1), (167, 50, -1),
+               (172, 52, 0), (177, 51, 1)]     # Start, Spalte, Drift
+WURF = [(51, 2), (53, 1), (55, 1), (57, 3), (58, 6), (58, 9), (58, 12)]   # ab Bild 206
 
 
-def _sanft(a):
-    a = max(0.0, min(1.0, a))
-    return a * a * (3 - 2 * a)
+def glut_stufe(f):
+    """1 glimmt, 2 brennt, 3 lodert (drei Stöße aus dem Blasebalg, solange der Stab im Feuer liegt)."""
+    if f >= 244 or f < 40:
+        return 3 if 3 <= f < 40 and (f - 3) % 13 < 7 else 2
+    return 1
 
 
-def _gehen(f, von, bis, a, b):
-    """Gang von Spalte von nach bis zwischen den Bildern a und b; liefert Spalte und Schrittbild."""
-    x = round(von + (bis - von) * _sanft((f - a + 1) / (b - a)))
-    return x, (1 + (f // 2) % 2) if a <= f < b - 1 else 0
+def esse(bild, f):
+    bild.rechteck(0, 0, 3, 15, STEIN)                                # Kaminwand
+    bild.rechteck(3, 1, 7, 2, STEIN)                                 # Rauchfang
+    bild.rechteck(3, 9, 11, 6, STEIN)                                # Herd
+    bild.rechteck(10, 8, 4, 1, KALT)                                 # der nächste Stab liegt bereit
+    stufe, takt = glut_stufe(f), f // 3
+    hoehen = {1: [1, 0, 1, 0, 1], 2: [2, 3, 1, 3, 2], 3: [3, 4, 2, 4, 3]}[stufe]
+    for i in range(3):                                               # je zwei gleiche Spalten
+        h = hoehen[(i * 2 + takt) % 5]
+        for x in (3 + 2 * i, 4 + 2 * i):
+            bild.setze(x, 9, KOHLE[stufe][(i + takt) % 2])
+            for k in range(h):
+                bild.setze(x, 8 - k, FLAMME[2] if k == h - 1 else FLAMME[1] if k == h - 2 else FLAMME[0])
 
 
-# ── Esse und Blasebalg ─────────────────────────────────────────────
-def _glutstufe(f):
-    """Mit jedem Stoß des Blasebalgs eine Stufe heller, danach langsam wieder ruhig."""
-    if f < T_RAUS:
-        return min(3, sum(1 for p in PUMPEN if f >= p))
-    return 3 if f < 62 else (2 if f < 88 else (1 if f < 125 else 0))
+def amboss(bild):
+    bild.rechteck(28, 10, 11, 1, AMBOSS_HELL)                        # Bahn mit Horn nach rechts
+    bild.rechteck(28, 11, 9, 1, AMBOSS)
+    bild.rechteck(31, 12, 4, 1, AMBOSS)
+    bild.rechteck(30, 13, 6, 1, AMBOSS)
+    bild.rechteck(30, 14, 6, 1, HOLZ)                                # Holzklotz
 
 
-def _esse(bild, f):
-    bild.rechteck(3, 0, 3, 4, STEIN)                                # Rauchabzug durchs Dach
-    bild.rechteck(0, 9, 8, 1, STEIN_HELL)                           # Esse mit heller Oberkante
-    bild.rechteck(0, 10, 8, 5, STEIN)
-    stufe = _glutstufe(f)
-    oben, bett, mitte = GLUT[stufe]
-    bild.rechteck(1, 8, 7, 1, bett)                                 # Glutbett, die Mitte heller
-    bild.rechteck(3, 8, 3, 1, mitte)
-    bild.rechteck(2, 7, 5, 1, oben)                                 # Kohlen obenauf
-    if stufe >= 2:                                                  # Flämmchen über der hellen Glut
-        bild.setze(4 + (1 if (f // 4) % 3 == 1 else 0), 6, ORANGE)
-    for p in PUMPEN:                                                # jeder Stoß wirbelt zwei Funken auf
-        for k, (x0, drift) in enumerate([(3, 0.3), (5, -0.2)]):
-            t = f - p - k * 2
-            if 0 <= t < 5:
-                bild.setze(x0 + drift * t, 6 - t, GELB if t < 3 else ORANGE)
+def hammer_steht(bild):
+    bild.rechteck(26, 10, 1, 3, STIEL)                               # steht auf dem Kopf neben dem Amboss
+    bild.rechteck(25, 13, 3, 2, HAMMER)
 
 
-def _blasebalg(bild, f):
-    """Liegt rechts neben der Esse, der Griff steht in Spalte 13; liefert, wo die Hand greift."""
-    deckel = 12 if any(p <= f < p + 5 for p in PUMPEN) else 11
-    bild.rechteck(9, 14, 4, 1, HOLZ)                                # Bodenbrett
-    bild.rechteck(9, deckel + 1, 4, 13 - deckel, LEDER)             # Leder dazwischen
-    bild.rechteck(9, deckel, 5, 1, HOLZ)                            # Deckel mit Griff
-    return 13, deckel - 1
+def trog_wasser(bild, f):
+    for x in range(48, 56):
+        brodelt = 154 <= f < 180 and (x + f // 2) % 3 == 0
+        bild.setze(x, 10, WEISS if brodelt else WASSER_HELL if 154 <= f < 180 else WASSER)
 
 
-# ── Amboss und Eimer ───────────────────────────────────────────────────
-def _amboss(bild, hammer_liegt):
-    x, y = X_AMBOSS, Y_AMBOSS
-    bild.rechteck(x, y, 7, 1, AMBOSS_HELL)                          # Bahn
-    bild.rechteck(x + 2, y + 1, 3, 3, AMBOSS)                       # Fuß
-    if hammer_liegt:                                                # Hammer liegt auf der Bahn
-        bild.rechteck(x + 3, y - 1, 3, 1, HOLZ)
-        bild.setze(x + 6, y - 1, HAMMERKOPF)
+def trog_und_kiste(bild):
+    bild.setze(47, 10, HOLZ)
+    bild.setze(56, 10, HOLZ)
+    bild.rechteck(47, 11, 10, 4, HOLZ)
+    bild.rechteck(47, 12, 10, 1, BAND)
+    bild.rechteck(59, 10, 2, 1, KALT)                                # fertige Eisen schauen heraus
+    bild.rechteck(62, 10, 2, 1, KALT)
+    bild.rechteck(58, 11, 6, 4, HOLZ)
+    bild.rechteck(58, 11, 6, 1, BAND)
 
 
-def _eimer(bild, f):
-    x = X_EIMER
-    bild.rechteck(x, 11, 5, 1, WASSER)
-    bild.rechteck(x, 12, 5, 3, DAUBE)
-    if T_IM_WASSER - 2 <= f < T_HEBT + 2:                           # das Wasser zischt und blubbert
-        bild.setze(x + 1 + (f % 3), 11, WEISS)
+def dach(bild):
+    bild.rechteck(3, 0, 61, 1, DACH)                                 # Vordach des Marktstands
+    bild.rechteck(44, 1, 2, 2, LATERNE)                              # Laterne hängt am Balken
 
 
-# ── Eisen und Werkzeug ─────────────────────────────────────────────
-def _eisen(bild, x, y, form, farbe, links=False):
-    """Eisen mit der unteren Zeile in y; nach rechts ab Spalte x (links=True: endet in Spalte x)."""
-    if links:
-        x = x - len(form[0]) + 1
-    bild.figur(x, y - len(form) + 1, form, {"X": farbe})
+def schmied(bild, x0, rechts, schritt):
+    bild.figur(x0, 4, KOERPER + BEINE[schritt], FARBEN, spiegeln=not rechts)
 
 
-def _farbe_eisen(f):
-    """In der Glut dunkelrot, rot, orange, gelb; beim Schmieden kühlt es ab, im Wasser wird es grau.
-    Die nächste Stange liegt schon in der Glut, wenn der Schmied zurückkommt."""
-    if f >= T_ESSE:
-        return DUNKELGLUT
-    if f >= T_IM_WASSER + 2:
-        return EISEN
-    if f < 16:
-        return DUNKELGLUT
-    if f < 26:
-        return GLUT_ROT
-    if f < 36:
-        return ORANGE
-    if f < 89:
-        return GELB
-    if f < 137:
-        return ORANGE
-    return GLUT_ROT if f < 170 else DUNKELGLUT
-
-
-def _hammer(bild, hand, kopf):
-    """Stiel von der Hand zum Kopf, der Kopf zwei Felder groß; die Hand obenauf."""
-    (hx, hy), (k1, k2) = hand, kopf
-    bild.linie(hx, hy, k1[0], k1[1], HOLZ)
-    bild.setze(*k1, HAMMERKOPF)
-    bild.setze(*k2, HAMMERKOPF)
-    bild.setze(hx, hy, HAUT)
-
-
-def _haut(bild, punkte):
-    for x, y in punkte:
-        bild.setze(x, y, HAUT)
-
-
-def _zange(bild, hand, ende):
-    bild.setze(*hand, HAUT)
-    bild.linie(hand[0] + (1 if ende[0] > hand[0] else -1), hand[1], ende[0], ende[1], ZANGE)
-
-
-# ── Schmied ────────────────────────────────────────────────────────
-def _figur(bild, x0, rechts, schritt=0):
-    bild.figur(x0, S_Y, SCHMIED + BEINE[schritt], S_FARBEN, spiegeln=not rechts)
-
-
-def _schlag(t):
-    """Hammer und Arm im Takt: 0 hoch, 1 Mitte, 2 Schlag."""
-    return [0, 0, 1, 2, 2, 1, 0, 0][t % TAKT]
-
-
-def _am_amboss(bild, f, form, farbe):
-    x0 = AMBOSS_X
-    _figur(bild, x0, True)
-    _haut(bild, [(x0 + 4, 8)])                                      # Zangenarm
-    _zange(bild, (x0 + 5, 9), (x0 + 7, 10))
-    _eisen(bild, x0 + 8, 10, form, farbe)
-    stufe = _schlag(f - T_HAMMER)
-    if stufe == 0:                                                  # weit ausgeholt
-        _haut(bild, [(x0 + 4, 6), (x0 + 4, 5)])
-        _hammer(bild, (x0 + 4, 4), ((x0 + 4, 2), (x0 + 5, 2)))
-    elif stufe == 1:
-        _haut(bild, [(x0 + 5, 6)])
-        _hammer(bild, (x0 + 6, 5), ((x0 + 8, 4), (x0 + 8, 5)))
-    else:                                                           # Schlag aufs Eisen
-        _haut(bild, [(x0 + 5, 8)])
-        _hammer(bild, (x0 + 6, 8), ((x0 + 9, 8), (x0 + 9, 9)))
-
-
-def _funken(bild, f):
-    """Bei jedem Schlag ein paar Funken in Bögen (wenige, damit es ruhig bleibt)."""
-    for n in range((T_ZEIGT - T_HAMMER) // TAKT):
-        hit = T_HAMMER + n * TAKT + 3
-        t = f - hit
-        if not 0 <= t < 7:
-            continue
-        for k in range(3 if hit < T_BIEGEN else 2):
-            vx = [1.3, -0.9, 0.6][(k + n) % 3] * (1 if (n + k) % 2 == 0 else 1.2)
-            vy = [1.4, 1.1, 1.7][(k + 2 * n) % 3]
-            y = 9 - vy * t + 0.32 * t * t
-            if y < 11:
-                bild.setze(AMBOSS_X + 9 + vx * t, y, GELB if t < 3 else ORANGE)
-
-
-def _schmied(bild, f):
-    """Zeichnet den Schmied mit Zange, Hammer und Eisen; liefert, ob der Hammer auf dem Amboss liegt."""
-    farbe = _farbe_eisen(f)
-    gx, gy = _blasebalg(bild, f)
-    if f < T_RAUS or f >= T_ESSE:                                   # an der Esse: Eisen in der Glut, pumpen
-        x0 = ESSE_X
-        _figur(bild, x0, False)
-        t = 99 if f < T_RAUS else f - T_ESSE
-        if t < 4:                                                   # stochert nach der nächsten Stange,
-            _zange(bild, (x0 - 1, 9), (9, 8))                       # die schon in der Glut liegt
-        else:                                                       # … und zieht sie obenauf
-            sy = 8 if t < 7 else 7
-            _zange(bild, (x0 - 1, 9 if t < 7 else 8), (9, sy))
-            _eisen(bild, 8, sy, STANGE, farbe, links=True)
-        _haut(bild, [(x0, 8), (x0, 9), (gx, gy)])                   # zweite Hand am Griff des Blasebalgs
-        return True
-    if f < T_DREHT:                                                 # zieht das Eisen heraus …
-        x0 = ESSE_X
-        _figur(bild, x0, False)
-        _haut(bild, [(x0, 8), (x0, 9)])
-        _zange(bild, (x0 - 1, 8), (10, 8))
-        _eisen(bild, 9 + f - T_RAUS + 1, 8, STANGE, farbe, links=True)
-        return True
-    if f < T_HAMMER:                                                # … dreht sich und trägt es zum Amboss
-        x0, s = _gehen(f, ESSE_X, AMBOSS_X, T_GEHT, T_HAMMER) if f >= T_GEHT else (ESSE_X, 0)
-        _figur(bild, x0, True, s)
-        _haut(bild, [(x0 + 4, 8), (x0, 8), (x0, 9)])
-        _zange(bild, (x0 + 5, 9), (x0 + 7, 9))
-        _eisen(bild, x0 + 8, 9, STANGE, farbe)
-        return True
-    if f < T_ZEIGT:                                                 # hämmert, dann biegt er das Hufeisen
-        n = (f - T_HAMMER) // TAKT                                  # der wievielte Schlag
-        da = (f - T_HAMMER) % TAKT >= 3                             # dieser Schlag hat schon getroffen
-        if f < T_BIEGEN:
-            form = STANGE if n + da < 4 else LANG
-        else:
-            m = n - (T_BIEGEN - T_HAMMER) // TAKT + da
-            form = LANG if m < 1 else (BOGEN if m < 3 else HUFEISEN)
-        _am_amboss(bild, f, form, farbe)
-        return False
-    if f < T_ZUM_KIND:
-        if f < T_ZUM_EIMER:                                         # hält das glühende Hufeisen hoch
-            x0, s, hand, y = AMBOSS_X, 0, (AMBOSS_X + 5, 6), 5
-        elif f < T_TAUCHT:                                          # trägt es zum Eimer
-            x0, s = _gehen(f, AMBOSS_X, EIMER_X, T_ZUM_EIMER, T_TAUCHT)
-            hand, y = (x0 + 5, 8), 8
-        else:                                                       # taucht es ins Wasser und hebt es wieder
-            x0, s = EIMER_X, 0
-            if f < T_IM_WASSER:
-                y = 8 + min(4, f - T_TAUCHT)
-            elif f < T_HEBT:
-                y = 13
-            else:
-                y = max(8, 13 - (f - T_HEBT + 1))
-            hand = (x0 + 5, 8 if y < 11 else 9)
-            if f >= T_GRAU and (f - T_GRAU) // 3 % 2 == 0:          # zeigt es stolz: kurz höher
-                y, hand = 7, (x0 + 5, 7)
-        _figur(bild, x0, True, s)
-        _haut(bild, [(x0 + 4, 7), (x0 + 4, 8), (x0, 8), (x0, 9)])
-        _zange(bild, hand, (hand[0] + 2, min(y, hand[1] + 2)))
-        _eisen(bild, hand[0] + 3, y, HUFEISEN, farbe)
-        return True
-    if f < T_ZURUECK:                                               # reicht es dem Kind
-        x0, s = _gehen(f, EIMER_X, REICH_X, T_ZUM_KIND, T_REICHT)
-        _figur(bild, x0, True, s)
-        _haut(bild, [(x0 + 4, 7), (x0 + 4, 8), (x0, 8), (x0, 9)])
-        _zange(bild, (x0 + 5, 9), (x0 + 9, 9))
-        if f < T_GENOMMEN:
-            _eisen(bild, x0 + 10, 9, HUFEISEN, farbe)
-        return True
-    x0, s = _gehen(f, REICH_X, ESSE_X, T_ZURUECK, T_ESSE)           # zurück zur Esse
-    _figur(bild, x0, False, s)
-    _haut(bild, [(x0, 8), (x0 + 4, 8), (x0 + 4, 9)])
-    _zange(bild, (x0 - 1, 9), (x0 - 3, 9))
-    return True
-
-
-# ── Dampf ──────────────────────────────────────────────────────────
-DAMPFBALLEN = [(T_TAUCHT + 3, 31, 0.15), (T_TAUCHT + 5, 33, 0.35), (T_TAUCHT + 8, 32, 0.25),
-               (T_TAUCHT + 11, 31, 0.4), (T_TAUCHT + 14, 33, 0.3)]
-
-
-def _dampf(bild, f):
-    for start, x0, drift in DAMPFBALLEN:
-        t = f - start
-        if not 0 <= t < 16:
-            continue
-        x, y = round(x0 + drift * t), round(9 - 0.55 * t)
-        farbe = DAMPF[0 if t < 5 else (1 if t < 11 else 2)]
-        if t < 3:
-            bild.setze(x, y, farbe)
-        else:                                                       # ein kleines Wölkchen (Kreuz)
-            bild.rechteck(x - 1, y, 3, 1, farbe)
-            bild.rechteck(x, y - 1, 1, 3, farbe)
-
-
-# ── Zuschauer ──────────────────────────────────────────────────────
-def _kind(bild, f, staunen, haemmern):
-    if T_KIND_LOS <= f < T_KIND_DA:
-        x, s = _gehen(f, KIND_X, KIND_VORN, T_KIND_LOS, T_KIND_DA)
-    elif T_KIND_DA <= f < T_KIND_ZURUECK:
-        x, s = KIND_VORN, 0
-    elif T_KIND_ZURUECK <= f < T_KIND_HEIM:
-        x, s = _gehen(f, KIND_VORN, KIND_X, T_KIND_ZURUECK, T_KIND_HEIM)
+def eisen(bild, x, y, form, farbe, richtung=1):
+    """Werkstück ab Spalte x (in Blickrichtung), Oberkante y: 0 Stab, 1 flacher Bogen, 2 Hufeisen."""
+    if form == 0:
+        punkte = [(d, 0) for d in range(5)]
     else:
-        x, s = KIND_X, 0
-    hoch = T_GENOMMEN <= f < T_KIND_HEIM and x < KIND_X - 2         # trägt das Hufeisen über dem Kopf,
-    vorn = T_GENOMMEN <= f < T_EINGESTECKT and not hoch             # … bei der Mutter vor der Brust
-    y = K_Y - (1 if vorn and f >= T_KIND_HEIM and (f // 3) % 2 else 0)  # und hüpft vor Freude
-    zurueck = s > 0 and f >= T_KIND_ZURUECK                         # auf dem Rückweg Blick nach rechts
-    bild.figur(x, y, KIND + KIND_BEINE[1 if s == 1 else 0], K_FARBEN, spiegeln=zurueck)
-    if staunen or haemmern:
-        bild.setze(x, y + 3, MUND)
-    if vorn:
-        _eisen(bild, x - 1, y + 5, HUFEISEN, EISEN)
-        bild.setze(x - 1, y + 5, HAUT)
-    elif haemmern:                                                  # hält sich die Ohren zu
-        bild.setze(x - 1, y + 2, HAUT)
-        bild.setze(x + 3, y + 2, HAUT)
-    elif T_IM_WASSER <= f < T_GRAU or hoch:                         # reißt die Arme hoch
-        for dx in (-1, 3):
-            bild.setze(x + dx, y, HAUT)
-            bild.setze(x + dx, y + 1, K_FARBEN["j"])
-        if hoch:
-            _eisen(bild, x, y - 1, HUFEISEN, EISEN)
-    elif T_REICHT <= f < T_GENOMMEN:                                # greift nach dem Hufeisen
-        bild.setze(x - 1, y + 2, HAUT)
+        punkte = [(1, 0), (2, 0), (3, 0)] + [(d, 1 + k) for d in (0, 4) for k in range(form)]
+    for d, dy in punkte:
+        bild.setze(x + d * richtung, y + dy, farbe)
 
 
-def _zuschauer(bild, f):
-    staunen = T_ZEIGT <= f < T_ZUM_EIMER + 4 or T_IM_WASSER <= f < T_GRAU
-    haemmern = T_HAMMER <= f < T_ZEIGT
-    bild.figur(FRAU_X, 3, FRAU, F_FARBEN)                            # Mutter hinter dem Kind
-    if staunen or (haemmern and (f - T_HAMMER) % TAKT in (3, 4, 5)):
-        bild.setze(FRAU_X, 6, MUND)
-    if staunen:
-        bild.setze(FRAU_X - 1, 6, HAUT)                             # Hand vor den Mund
-    elif T_GRAU <= f < T_KIND_HEIM:                                 # klatscht
-        bild.setze(FRAU_X - 1, 5 + (f // 2) % 2, HAUT)
-    _kind(bild, f, staunen, haemmern)
+def zange(bild, x0, rechts, y, form=None, farbe=None, schub=0):
+    """Arm, Zange und Werkstück vor dem Schmied; y ist die Oberkante des Werkstücks."""
+    r = 1 if rechts else -1
+    vorn = (x0 + 4 if rechts else x0) + schub * r
+    zy = y if not form else y + 1                                    # die Zange greift den Schenkel
+    if y >= 9:                                                       # schräg hinunter in den Trog
+        bild.setze(vorn + r, 8, HAUT)
+        bild.setze(vorn + 2 * r, 9, HAUT)
+        for d, dy in ((3, 9), (4, 9), (5, 10)):
+            bild.setze(vorn + d * r, dy, ZANGE)
+    else:
+        bild.linie(vorn + r, 7 if zy < 8 else 8, vorn + 2 * r, zy, HAUT)
+        for d in (3, 4, 5):
+            bild.setze(vorn + d * r, zy, ZANGE)
+    if form is not None:
+        eisen(bild, vorn + 6 * r, y, form, farbe, r)
+
+
+def stab_hoch(bild, x0, rechts, farbe):
+    """Stab senkrecht an der Zange (beim Umdrehen und beim Aufnehmen vom Vorrat)."""
+    r = 1 if rechts else -1
+    vorn = x0 + 4 if rechts else x0
+    bild.setze(vorn + r, 7, HAUT)
+    bild.setze(vorn + 2 * r, 7, HAUT)
+    bild.setze(vorn + 3 * r, 7, ZANGE)
+    bild.rechteck(vorn + 3 * r, 2, 1, 5, farbe)
+
+
+def hammer_arm(bild, pose, oben=9):
+    """Hammerarm am Amboss: 'hoch', 'mitte' oder 'unten' (trifft das Werkstück mit Oberkante oben)."""
+    v = X_AMBOSS + 4
+    if pose == "hoch":
+        bild.rechteck(v + 1, 3, 1, 4, HAUT)
+        bild.setze(v + 1, 2, STIEL)
+        bild.rechteck(v, 0, 3, 2, HAMMER)
+    elif pose == "mitte":
+        for d in (1, 2, 3):
+            bild.setze(v + d, 7 - d, HAUT)
+        bild.setze(v + 4, 3, STIEL)
+        bild.rechteck(v + 5, 1, 3, 2, HAMMER)
+    else:
+        bild.linie(v + 1, 7, v + 3, oben - 1, HAUT)
+        bild.rechteck(v + 4, oben - 1, 3, 1, STIEL)
+        bild.rechteck(v + 7, oben - 2, 3, 2, HAMMER)
+
+
+def funken(bild, f):
+    for i, hieb in enumerate(HIEBE):
+        t = f - hieb
+        if 0 <= t <= 8:
+            z = random.Random(100 + i)
+            oben = 8 - (0 if i < 1 else 1 if i < 3 else 2)
+            for _ in range(7 if i < 4 else 5):
+                vx, vy = z.choice([-0.7, 0.5, 0.8, 1.1, 1.5, 1.9]), -z.uniform(0.8, 1.8)
+                y = oben + vy * t + 0.13 * t * t
+                if y < 14.5:
+                    bild.setze(32 + vx * t, y, FUNKE[min(t // 2, 3)])
+
+
+def dampf(bild, f):
+    for start, cx, drift in DAMPFBALLEN:
+        a = f - start
+        if 0 <= a < 16:
+            bild.kreis(cx + drift * (a // 5), 9 - a * 0.6, 0.5 + a * 0.09, DAMPF[min(a // 5, 2)])
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(NACHTBLAU)
-        bild.rechteck(0, 0, 64, 1, DACH)
-        bild.rechteck(0, 1, 64, 1, GIRLANDE)
-        for x in LICHTER:
-            bild.setze(x, 1, GOLD)
         bild.rechteck(0, 15, 64, 1, BODEN)
-        _esse(bild, f)
-        hammer_liegt = _schmied(bild, f)
-        _amboss(bild, hammer_liegt)
-        _eimer(bild, f)
-        _dampf(bild, f)
-        _funken(bild, f)
-        _zuschauer(bild, f)
+        dach(bild)
+        esse(bild, f)
+        trog_wasser(bild, f)
+        dampf(bild, f)
+
+        # wo der Schmied steht und wohin er schaut
+        if f < 43 or f >= 237:
+            x0, rechts, schritt = X_ESSE, False, 0
+        elif f < 49:
+            x0, rechts, schritt = X_ESSE + f - 43, True, 1 + f // 2 % 2
+        elif f < 132:
+            x0, rechts, schritt = X_AMBOSS, True, 0
+        elif f <= 150:
+            x0, rechts, schritt = X_AMBOSS + f - 131, True, 1 + f // 2 % 2
+        elif f < 213:
+            x0, rechts, schritt = X_TROG, True, 0
+        else:
+            x0, rechts, schritt = X_TROG - (f - 212), False, 1 + f // 2 % 2
+        if x0 in (X_ESSE, X_AMBOSS, X_TROG):
+            schritt = 0
+        schmied(bild, x0, rechts, schritt)
+        amboss(bild)
+        if f < 52 or f >= 125:
+            hammer_steht(bild)
+
+        # Zange, Werkstück, Hammer
+        if f >= 244 or f < 40:                                       # Stab liegt in der Glut
+            if f >= 244 or f < 8:
+                farbe = KALT
+            else:
+                farbe = [DUNKELGLUT, ROTGLUT, ORANGEGLUT, GELBGLUT, WEISSGLUT][min(4, (f - 8) // 7)]
+            zange(bild, x0, rechts, 8, 0, farbe)
+        elif f < 42:                                                 # herausziehen
+            zange(bild, x0, rechts, 8, 0, WEISSGLUT, schub=39 - f)
+        elif f < 44:                                                 # im Bogen hinüberschwenken
+            stab_hoch(bild, x0, rechts, WEISSGLUT)
+        elif f < 50:
+            zange(bild, x0, rechts, 8, 0, WEISSGLUT)
+        elif f < 128:                                                # auf dem Amboss
+            hiebe = (f - 60) // 12 + 1 if f >= 60 else 0
+            form = 0 if hiebe < 2 else 1 if hiebe < 4 else 2
+            farbe = [WEISSGLUT, GELBGLUT, GELBGLUT, ORANGEGLUT, ORANGEGLUT, ROTGLUT, ROTGLUT][hiebe]
+            if f in HIEBE:
+                farbe = WEISS                                        # Aufblitzen beim Schlag
+            zange(bild, x0, rechts, 9 - form, form, farbe)
+            if 52 <= f < 125:
+                t = (f - 60) % 12
+                pose = "mitte" if f < 54 or t in (3, 4, 11) else "unten" if t < 3 else "hoch"
+                hammer_arm(bild, pose, 9 - form)
+        elif f < 206:                                                # zum Trog tragen, löschen, zeigen
+            hoehe = {128: 6, 152: 6, 153: 7, 154: 8, 155: 9, 156: 10, 179: 10, 180: 9, 181: 8,
+                     182: 6, 183: 4, 204: 4, 205: 5}
+            y = hoehe.get(f, 5 if f < 152 else 11 if f < 179 else 3)
+            zange(bild, x0, rechts, y, 2, ROTGLUT if f < 156 else DUNKELGLUT if f < 157 else STAHL)
+            if f in (188, 189, 190, 196, 197, 198):                  # der blanke Stahl blinkt
+                bild.setze(50, 3, WEISS)
+                if f in (189, 197):
+                    for dx, dy in ((0, -1), (-1, 0), (1, 0), (0, 1)):
+                        bild.setze(50 + dx, 3 + dy, WEISS)
+        elif f < 237:                                                # Wurf in die Kiste, zurück zur Esse
+            if f < 213:
+                eisen(bild, *WURF[f - 206], 2, STAHL)
+            zange(bild, x0, rechts, 4 if f < 209 else 6 if f < 211 else 8)
+        elif f < 240:                                                # greift den Stab, der bereitliegt
+            zange(bild, x0, rechts, 8)
+        else:                                                        # und schiebt ihn in die Glut
+            zange(bild, x0, rechts, 8, 0, KALT, schub=max(f - 244, -3))
+
+        trog_und_kiste(bild)
+        funken(bild, f)
+        if 154 <= f < 160:                                           # Wasser spritzt
+            t = f - 154
+            for vx in (-1, 1.2):
+                bild.setze(51 + vx * (t + 1), 9 - 2 * t + 0.5 * t * t, WASSER_HELL)
+        if f in (212, 213):                                          # das Eisen klirrt in die Kiste
+            bild.setze(60, 9, WEISS)
         liste.append(bild)
     return liste

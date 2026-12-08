@@ -428,9 +428,9 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 59.5 |
 | [`schneemobil`](vorschau/schneemobil_64x16_vorschau.gif) | Winter | snowmobile | 75.4 |
 | [`huskywelpen`](vorschau/huskywelpen_64x16_vorschau.gif) | Winter | husky puppies | 71.4 |
-| [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 75.2 |
+| [`schmied`](vorschau/schmied_64x16_vorschau.gif) | Advent | blacksmith at the market | 74.0 |
 | [`flammkuchen`](vorschau/flammkuchen_64x16_vorschau.gif) | Advent | tarte flambée from the wood oven | 73.7 |
-| [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | sausage stall and a waiting dog | 75.9 |
+| [`bratwurststand`](vorschau/bratwurststand_64x16_vorschau.gif) | Advent | sausage stall and a waiting dog | 75.0 |
 | [`zauberer`](vorschau/zauberer_64x16_vorschau.gif) | Advent | magician and rabbit | 73.7 |
 | [`springerle`](vorschau/springerle_64x16_vorschau.gif) | Advent | Springerle cookies | 45.8 |
 | [`linzer_augen`](vorschau/linzer_augen_64x16_vorschau.gif) | Advent | Linzer cookies with faces | 47.7 |
