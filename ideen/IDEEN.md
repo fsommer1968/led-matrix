@@ -177,13 +177,13 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 145 | teig_naschen | FEST_NEU | Weihnachtsbäckerei | Kind nascht heimlich Teig, Mama dreht sich um, Kind pfeift unschuldig | Fable xhigh | eingespielt |
 | 146 | geschenkerutsche | FEST_NEU | Beim Weihnachtsmann | Pakete sausen über eine lange Rutsche ins Lager, ein Wichtel rutscht mit | Opus 5.5 hoch | eingespielt |
 | 147 | schlitten_waschanlage | FEST_NEU | Beim Weihnachtsmann | Der Schlitten fährt durch die Waschanlage, Bürsten, Schaum, glänzend wieder heraus | Fable xhigh | eingespielt |
-| 148 | rentier_schmiede | FEST_NEU | Beim Weihnachtsmann | Rentier bekommt neue Hufeisen, probiert sie mit einem Steptanz aus | Fable xhigh | gebaut |
+| 148 | rentier_schmiede | FEST_NEU | Beim Weihnachtsmann | Rentier bekommt neue Hufeisen, probiert sie mit einem Steptanz aus | Fable xhigh | eingespielt |
 | 149 | schneeballkanone | WINTER_NEU | Kinder im Schnee | Kinder bauen eine Schneeballkanone, sie schießt, trifft den Schneemann am Hut | Fable xhigh | eingespielt |
 | 150 | schneefrau | WINTER_NEU | Kinder im Schnee | Kinder bauen dem Schneemann eine Schneefrau, beide bekommen Schals, ein Herz | Opus 5.5 hoch | eingespielt |
 | 151 | lupe_schneeflocke | WINTER_NEU | Kinder im Schnee | Kind fängt eine Flocke auf dem Handschuh, unter der Lupe wird sie zum großen Kristall | Opus 5.5 hoch | eingespielt |
 | 152 | geschenke_verstecken | FEST_NEU | Weihnachtsstube | Mama versteckt Geschenke im Schrank, die Tür springt auf, alles fällt heraus, das Kind kommt | Fable xhigh | eingespielt |
 | 153 | christbaumkugel_spiegel | FEST_NEU | Weihnachtsstube | Kind schaut in die Christbaumkugel, das Gesicht spiegelt sich verzerrt, es lacht | Opus 5.5 hoch | eingespielt |
-| 154 | katze_im_karton | FEST_NEU | Weihnachtsstube | Großes Geschenk wird ausgepackt, die Katze sitzt lieber im leeren Karton | Fable xhigh | gebaut |
+| 154 | katze_im_karton | FEST_NEU | Weihnachtsstube | Großes Geschenk wird ausgepackt, die Katze sitzt lieber im leeren Karton | Fable xhigh | eingespielt |
 | 155 | glocke_bescherung | WEIHNACHT_NEU | Heiligabend zu Hause | Glöckchen klingelt, die Wohnzimmertür geht auf, Kinder stürmen staunend hinein | Opus 5.5 hoch | eingespielt |
 | 156 | familie_singt | WEIHNACHT_NEU | Heiligabend zu Hause | Familie singt am Baum, Opa mit Gitarre, Noten steigen, der Hund heult mit | Opus 5.5 hoch | eingespielt |
 | 157 | papierberg | WEIHNACHT_NEU | Heiligabend zu Hause | Nach der Bescherung wächst der Geschenkpapierberg, Papa verschwindet darin | Opus 5.5 hoch | eingespielt |
