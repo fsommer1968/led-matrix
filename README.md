@@ -450,7 +450,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`papierberg`](vorschau/papierberg_64x16_vorschau.gif) | Weihnachten | Papa im Papierberg | 75.7 |
 | [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Weihnachten | Ochs und Esel an der Krippe | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Weihnachten | Hirten am Feuer sehen den Stern | 75.1 |
-| [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | Silvester | Kinoabend auf dem Sofa | 72.1 |
+| [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | Silvester | Kinoabend auf dem Sofa | 75.9 |
 | [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | Silvester | Reste essen | 66.2 |
 | [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | Silvester | Silvesterlauf mit Stirnlampen | 74.5 |
 | [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | Silvester | Rakete geht daneben | 71.1 |

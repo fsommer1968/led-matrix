@@ -1,226 +1,276 @@
-"""Kinoabend zwischen den Jahren: Blick vom Fernseher aus ins dunkle Wohnzimmer auf das Sofa. Papa,
-zwei Kinder und Mama sitzen nebeneinander, zwischen den Kindern steht die große Popcornschüssel, aus
-der sie abwechselnd naschen. Das Licht des Fernsehers taucht Gesichter, Sofa und Wand abwechselnd in
-Blau, Grün und Rot. Dann wird es dunkel und spannend, die Kinder halten den Atem an, das Kind links
-greift schon nach dem Kissen – ein greller Blitz: Alle zucken zusammen, das Popcorn fliegt hoch, das
-Kind versteckt sich hinter dem Kissen und linst erst nach einer Weile darüber. Danach lachen alle
-und schauen weiter. 255 Bilder, die Runde schließt ohne Sprung (beginnt und endet mit ruhigem
-Zuschauen im blauen Licht).
+"""Kinoabend zwischen den Jahren: links läuft der Fernseher, rechts sitzt die Familie unter einer
+Decke auf dem Sofa (Vater, Tochter, Popcorn-Eimer, Sohn, Mutter), die Gesichter zum Fernseher
+gedreht und im flackernden Licht des Films.
+Ablauf der Runde (255 Bilder, schließt ohne Sprung):
+  1. ruhiger Film (blauer Himmel, Wiese): der Sohn wirft sich Popcorn in den Mund, die Tochter nascht,
+  2. es wird dunkel und spannend (zwei Augen im Dunkeln), die Tochter hält sich die Hand vors Gesicht,
+  3. Schreck: der Bildschirm blitzt, ein rotes Monster – alle fahren hoch, der Eimer springt
+     und das Popcorn fliegt in hohem Bogen durchs Zimmer,
+  4. es regnet auf Köpfe, Armlehnen und Decke, der Film wird hell (Sonnenaufgang), alle lachen,
+  5. sie sammeln das Popcorn ein und werfen es Stück für Stück in den Eimer zurück.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Das Fernsehlicht färbt nur die Farben um, nicht die Formen –
-ein Farbwechsel des ganzen Bildes kostet darum nichts. Wand, Lehne, Armlehnen und Couchtisch sind
-einfarbige Flächen bis an den Rand, die Oberkörper Rechtecke mit gleichen Spalten, Köpfe drei bis
-fünf Spalten breit, nur sechs Popcornflocken fliegen.
+Sparsam gezeichnet: Die Matrix komprimiert jedes Bild einzeln und spaltenweise. Darum schwarze
+Wand, Sofa und Decke in waagerechten Flächen (alle Spalten gleich), Beine unter der Decke, Köpfe
+mit nur einer besonderen Spalte (Auge und Mund vorn). Das Flackern kostet nichts, weil es nur die
+Farbe der Haut, der Sofakante und des Scheins um den Fernseher ändert (deutliche Stufen, keine
+Verläufe). Haare und Holz dunkel, damit sie auf den LEDs nicht orange leuchten.
 """
-from basis import HAUT, HELLBRAUN, Bild
+from basis import HAUT, Bild
 
 NAME = "kinoabend"
 TITEL = "Kinoabend auf dem Sofa"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-# ── Grundfarben (wie im weißen Fernsehlicht; das Licht tönt sie) ──
-WAND = (34, 34, 46)                            # dunkles Wohnzimmer
-LEHNE = (96, 86, 110)                          # Sofa: gedämpft, nimmt die Farbe des Lichts an
-KANTE = (140, 128, 156)                        # Oberkanten von Lehne, Armlehnen und Sitz
-SITZ = (70, 62, 82)
-TISCH = HELLBRAUN                              # Couchtisch vorn: Holz sehr dunkel (leuchtet sonst orange)
-TISCH_KANTE = (66, 28, 4)
+# ── Ablauf ─────────────────────────────────────────────────────────
+DUNKEL, SCHRECK, MONSTER, SONNE, WIESE = 74, 112, 115, 131, 206     # Schnitte im Film
+LACHEN, LACH_ENDE = 134, 164
+AUFRAEUMEN = 168                               # ab hier fliegt alle fünf Bilder ein Korn zurück
+
+# ── Farben ─────────────────────────────────────────────────────────
+HAUT_GRUND = tuple(round(c * 0.5) for c in HAUT)   # Haut im dunklen Zimmer; der Film legt sein Licht darauf
 AUGE = (40, 20, 10)
-ZU = (150, 110, 90)                            # zusammengekniffenes Auge beim Lachen
-MUND = (130, 0, 25)
-SCHUESSEL = (230, 0, 20)
-RAND = (235, 235, 245)
-POPCORN = (255, 245, 200)
-KISSEN = (0, 205, 170)                        # türkis: hebt sich von Haar und Pulli ab
-KISSEN_NAHT = (0, 120, 100)
+MUND = (110, 0, 0)
+SOFA = (34, 22, 84)
+ARMLEHNE = (48, 32, 112)
+KANTE = (60, 40, 130)
+DECKE = (125, 0, 25)
+SAUM = (210, 50, 70)
+HOLZ = (60, 25, 0)
+RAHMEN = (45, 45, 60)
+KORN = (255, 235, 150)
+EIMER_ROT = (230, 0, 0)
+EIMER_WEISS = (225, 225, 225)
 
-# Personen: Mitte, Kopfzeile, Haar, Pullover, Kopf, Breite des Oberkörpers
-PAPA = (12, 1, (150, 150, 160), (0, 140, 60), "papa", 7)
-KIND_A = (23, 4, (230, 70, 0), (0, 80, 255), "kind", 5)           # links neben der Schüssel, rotblond
-KIND_B = (36, 4, (82, 46, 10), (180, 0, 255), "kind2", 5)         # rechts, dunkles Haar
-MAMA = (49, 1, (240, 200, 70), (230, 0, 120), "mama", 7)
-
-# Köpfe: h Haar, s Haut, a Auge, m Mund (zu: Haut, offen: dunkel)
-KOEPFE = {
-    "papa": [".hhh.", "hhhhh", "sasas", "sssss", ".sms."],
-    "mama": [".hhh.", "hhhhh", "hasah", "hsssh", "hsmsh"],
-    "kind": ["hhh", "hhh", "asa", "sms"],
-    "kind2": ["hhh", "asa", "sss", "sms"],
+# Schein des Films: Farbe, Stärke, Flimmerstufen, Bilder je Stufe
+LICHT = {
+    "wiese": ((40, 110, 255), 0.5, (1.0, 0.75, 0.5), 4),
+    "dunkel": ((130, 0, 255), 0.2, (1.0, 0.7, 0.45), 4),
+    "blitz": ((255, 255, 255), 0.75, (1.0, 1.0, 1.0), 1),
+    "monster": ((255, 20, 0), 0.6, (1.0, 0.75, 0.5), 2),
+    "sonne": ((255, 160, 30), 0.55, (1.0, 0.78, 0.56), 4),
 }
+ZUFALL = [int(z) for z in "0010210010201201" * 4]                 # Flimmerstufe je Schritt, unregelmäßig
 
-# ── Fernsehlicht: Faktor je Farbkanal (1 = weißes Licht) ──
-BLAU_L = (0.25, 0.5, 1.0)
-GRUEN_L = (0.3, 1.0, 0.45)
-ROT_L = (1.0, 0.35, 0.45)
-WEISS_L = (1.0, 1.0, 1.0)
-# (ab Bild, Licht, Helligkeit); die Runde beginnt und endet blau
-LICHT = [(0, BLAU_L, 1.0), (24, GRUEN_L, 1.0), (40, BLAU_L, 1.0), (50, ROT_L, 1.0), (66, BLAU_L, 1.0),
-         (84, GRUEN_L, 1.0), (106, ROT_L, 1.0), (118, BLAU_L, 1.0),
-         (136, BLAU_L, 0.75), (146, BLAU_L, 0.55),                   # es wird dunkel und spannend
-         (158, WEISS_L, 1.15), (161, ROT_L, 1.0), (164, WEISS_L, 1.0), (166, ROT_L, 1.0),   # Blitz
-         (176, GRUEN_L, 1.0), (196, ROT_L, 1.0), (210, GRUEN_L, 1.0), (226, BLAU_L, 1.0)]
-FLACKERN = (5, 31, 77, 97, 129, 186, 217, 238)                      # hier flackert das Bild kurz dunkler
+# ── Fernseher: Bildschirm 10×7 ─────────────────────────────────────
+F_MONSTER = ["rrrrrrrrr", "rkkrrrkkr", "rkkrrrkkr", "rrrrrrrrr", "rwkwkwkwr", "rkwkwkwkr", "rrrrrrrrr"]
+F_SONNE = [".yyyy.", "yyyyyy", "yyyyyy"]
+F_FARBEN = {"b": (0, 70, 220), "g": (0, 150, 40), "y": (255, 210, 0), "r": (230, 0, 0), "k": (0, 0, 0),
+            "w": (255, 255, 255), "o": (255, 100, 0), "v": (22, 0, 45)}
 
-# ── Ablauf ──
-SPANNUNG, KNALL = 146, 158
-SPRUNG = 5                                     # so lange sind alle hochgezuckt
-STAUNEN_BIS = 176                              # Münder offen
-KISSEN_GREIFT, VERSTECKT, LINST, KISSEN_WEG = 148, 159, 184, 198
-LACHEN, LACHEN_BIS = 198, 232
-# Naschen: (Person, Bild) – die Hand wandert von der Schüssel zum Mund und zurück
-NASCHEN = [("a", 10), ("b", 34), ("a", 62), ("b", 92), ("a", 116), ("b", 240), ("a", 214)]
-NASCH_DAUER = 12
-BLINZELN = {"papa": (20, 120, 236), "mama": (44, 100, 190), "a": (74,), "b": (8, 130)}
+# ── Familie ────────────────────────────────────────────────────────
+# Köpfe zum Fernseher gedreht: vordere Spalte mit Auge (a) und Mund (m), dahinter Wange, hinten Haar
+GROSS = [".hhhh.", ".sssh.", ".assh.", ".mssh.", "jjjjjj", "jjjjjj", "jjjjjj", "jjjjjj", "jjjjjj"]
+MUTTER = ["hhhh.", "sssh.", "assh.", "mssh.", "jjjhj", "jjjhj", "jjjhj", "jjjjj", "jjjjj"]    # langes Haar
+MAEDCHEN = ["hhhh", "sssh", "assh", "mssh", "jjjh", "jjjh", "jjjj"]         # langes Haar
+JUNGE = ["hhhh", "sssh", "assh", "mssh", "jjjj", "jjjj", "jjjj"]
 
-SCHUESSEL_X, SCHUESSEL_Y = 27, 8               # linke Spalte, Zeile des Popcornhaufens
-# Popcornflocken: Startspalte, Weite nach links/rechts, Höhe, Dauer
-FLOCKEN = [(28, -4, 7, 18), (29, 2, 8, 20), (30, -1, 9, 22), (31, 5, 7, 19), (29, -6, 6, 17), (32, 1, 8, 21)]
+# x, Kopf oben, Oberkörper, Breite, Schulterhöhe, Haar, Pulli, Verzögerung beim Schreck
+VATER, TOCHTER, SOHN, MAMA = 0, 1, 2, 3
+PERSONEN = [
+    dict(x=23, y=1, oben=GROSS, breit=6, schulter=5, spaet=1, farben={"h": (66, 28, 0), "j": (0, 160, 40)}),
+    dict(x=31, y=3, oben=MAEDCHEN, breit=4, schulter=7, spaet=0, farben={"h": (235, 170, 0), "j": (255, 0, 150)}),
+    dict(x=43, y=3, oben=JUNGE, breit=4, schulter=7, spaet=0, farben={"h": (70, 30, 0), "j": (0, 180, 255)}),
+    dict(x=52, y=1, oben=MUTTER, breit=5, schulter=5, spaet=2, farben={"h": (200, 45, 0), "j": (160, 0, 255)}),
+]
+HOCH_GROSS = [1, 1, 1, 1, 1, 1, 1]             # Hochfahren beim Schreck (Pixel je Bild)
+HOCH_KIND = [1, 2, 2, 2, 2, 1, 1]
+LACH_PHASE = [0, 3, 1, 4]
+BLINZELN = [(20, 228), (60, 180), (4, 90, 240), (36, 196)]
 
-
-def licht(f):
-    l, h = BLAU_L, 1.0
-    for ab, ll, hh in LICHT:
-        if f >= ab:
-            l, h = ll, hh
-    if any(0 <= f - k < 2 for k in FLACKERN):
-        h *= 0.75
-    return l, h
-
-
-def toenen(farbe, l, h):
-    return tuple(min(255, round(c * (0.4 + 0.6 * k) * h)) for c, k in zip(farbe, l))
-
-
-class Getoent(Bild):
-    """Bild, dessen Farben beim Setzen vom Fernsehlicht getönt werden."""
-    def __init__(self, l, h):
-        self.l, self.h = l, h
-        super().__init__(toenen(WAND, l, h))
-
-    def setze(self, x, y, farbe):
-        if farbe is not None:
-            farbe = toenen(farbe, self.l, self.h)
-        super().setze(x, y, farbe)
-
-
-def sofa(bild):
-    bild.rechteck(5, 6, 54, 1, KANTE)                                # Rückenlehne mit heller Oberkante
-    bild.rechteck(5, 7, 54, 5, LEHNE)
-    for x in (0, 59):                                                # Armlehnen bis an den Rand
-        bild.rechteck(x, 9, 5, 1, KANTE)
-        bild.rechteck(x, 10, 5, 3, LEHNE)
-    bild.rechteck(5, 12, 54, 1, KANTE)                               # Sitzkante
-    bild.rechteck(0, 13, 64, 2, SITZ)                                # Front des Sofas
-    bild.rechteck(0, 15, 64, 1, WAND)
+# ── Popcorn ────────────────────────────────────────────────────────
+# Landeplatz, Person darunter (wackelt mit), Flugdauer, Bogenhöhe,
+# Rückwurf: (Werfer, Seite, Ärmel-Pixel, Hand) – None: fällt in den Eimer zurück oder hinter die Lehne
+KOERNER = [
+    ((24, 0), VATER, 22, 3, (VATER, "l", [(22, 4), (22, 3), (22, 2), (22, 1)], (23, 0))),
+    ((20, 7), None, 26, 4, (VATER, "l", [(22, 6)], (21, 7))),
+    ((30, 5), None, 18, 2.5, None),
+    ((29, 9), None, 24, 5, (TOCHTER, "l", [(30, 8)], (30, 9))),
+    ((32, 2), TOCHTER, 16, 3, (TOCHTER, "l", [(30, 6), (30, 5), (30, 4), (30, 3)], (31, 2))),
+    ((44, 2), SOHN, 17, 3, (SOHN, "l", [(42, 6), (42, 5), (42, 4), (42, 3)], (43, 2))),
+    ((49, 9), None, 23, 4.5, (SOHN, "r", [(47, 8)], (48, 9))),
+    ((50, 5), None, 19, 3, None),
+    ((53, 0), MAMA, 22, 3, (MAMA, "l", [(51, 4), (51, 3), (51, 2), (51, 1)], (52, 0))),
+    ((57, 5), None, 24, 3.5, None),
+    ((60, 7), None, 27, 4.5, (MAMA, "r", [(57, 6), (58, 6)], (59, 7))),
+    ((38, 5), None, 20, 5, None),
+    ((40, 5), None, 25, 6, None),
+    ((39, 5), None, 15, 2.5, None),
+]
+REIHENFOLGE = [1, 8, 4, 10, 5, 3, 0, 6]                    # so wird eingesammelt
+RUECK = {k: AUFRAEUMEN + 5 * i for i, k in enumerate(REIHENFOLGE)}
+WUERFE = (10, 44, 222)                             # der Sohn wirft sich ein Korn in den Mund
+NASCHEN = 28                                   # die Tochter greift in den Eimer
+ERSTARRT = 84                                  # die Hand des Sohns bleibt im Eimer stecken
+AUGEN_ZU = 96                                  # die Tochter hält sich die Hand vors Gesicht
 
 
-def tisch(bild):
-    bild.rechteck(16, 14, 32, 1, TISCH_KANTE)                        # Couchtisch ganz vorn
-    bild.rechteck(16, 15, 32, 1, TISCH)
+def szene(f):
+    if f < DUNKEL or f >= WIESE:
+        return "wiese"
+    if f < SCHRECK:
+        return "dunkel"
+    if f < MONSTER:
+        return "blitz"
+    return "monster" if f < SONNE else "sonne"
 
 
-def person(bild, f, plan, wer):
-    mitte, y0, haar, pulli, kopf, breite = plan
-    zeilen = KOEPFE[kopf]
-    hoch = 0
-    if KNALL <= f < KNALL + SPRUNG:                                  # zucken zusammen
-        hoch = 1
-    elif LACHEN <= f < LACHEN_BIS:                                   # lachen: wippen reihum
-        versatz = {"papa": 0, "a": 2, "b": 4, "mama": 1}[wer]
-        hoch = 1 if (f + versatz) // 3 % 2 else 0
-    y = y0 - hoch
-    offen = KNALL <= f < STAUNEN_BIS or (LACHEN <= f < LACHEN_BIS and (f + len(wer)) // 4 % 2 == 0)
-    farben = {"h": haar, "s": HAUT, "a": AUGE, "m": MUND if offen else HAUT}
-    if LACHEN <= f < LACHEN_BIS:
-        farben["a"] = ZU
-    elif any(0 <= f - k < 2 for k in BLINZELN[wer]):
-        farben["a"] = ZU
-    if SPANNUNG <= f < KNALL and wer in ("a", "b"):                  # Kinder halten den Atem an
-        farben["m"] = MUND
-    breit = len(zeilen[0])
-    # Oberkörper vom Kinn bis zum Sitz, damit beim Zucken keine Lücke entsteht
-    oben = y + len(zeilen)
-    bild.rechteck(mitte - breite // 2, oben, breite, 12 - oben, pulli)
-    if kopf == "mama":                                               # lange Haare über den Schultern
-        bild.rechteck(mitte - 2, oben, 1, 2, haar)
-        bild.rechteck(mitte + 2, oben, 1, 2, haar)
-    bild.figur(mitte - breit // 2, y, zeilen, farben)
-    return y
+def schein(grund, f, anteil=1.0):
+    """Grundfarbe plus Licht des Films (flimmert in drei deutlichen Stufen)."""
+    farbe, staerke, stufen, halt = LICHT[szene(f)]
+    s = staerke * stufen[ZUFALL[(f // halt) % len(ZUFALL)]] * anteil
+    return tuple(min(255, round(g + c * s)) for g, c in zip(grund, farbe))
 
 
-def hand_naschen(bild, f, wer, plan, kopf_y):
-    """Hand von der Schüssel zum Mund (drei Stellungen hin, eine am Mund, zurück)."""
-    for w, ab in NASCHEN:
-        u = f - ab
-        if w != wer or not 0 <= u < NASCH_DAUER:
-            continue
-        mitte = plan[0]
-        seite = 1 if wer == "a" else -1                              # zur Schüssel hin
-        mund_y = kopf_y + 3
-        wege = [(seite * 3, 8), (seite * 2, mund_y + 2), (seite * 1, mund_y + 1), (0, mund_y + 1)]
-        stufe = min(u, NASCH_DAUER - 1 - u, 3 * 3) // 3
-        dx, y = wege[min(stufe, 3)]
-        bild.setze(mitte + dx, y, HAUT)
-        if stufe == 3:                                               # am Mund: kaut
-            bild.setze(mitte, mund_y, MUND if u % 2 else HAUT)
+def flug(x0, y0, x1, y1, bogen, s):
+    """Wurfbahn von (x0, y0) nach (x1, y1), in der Mitte um `bogen` Pixel höher."""
+    return round(x0 + (x1 - x0) * s), round(y0 + (y1 - y0) * s - 4 * bogen * s * (1 - s))
 
 
-def schuessel(bild, f):
-    x, y = SCHUESSEL_X, SCHUESSEL_Y
-    leer = KNALL <= f < KNALL + 22                                   # kurz weniger drin
-    if not leer:
-        bild.rechteck(x + 1, y, 5, 1, POPCORN)                       # Haufen
-    bild.rechteck(x, y + 1, 7, 1, RAND)
-    bild.rechteck(x, y + 2, 7, 2, SCHUESSEL)
-    bild.rechteck(x + 1, y + 4, 5, 1, SCHUESSEL)
-    if leer:
-        bild.rechteck(x + 2, y, 3, 1, POPCORN)
+def rueckflug(k):
+    """Dauer und Bogen des Rückwurfs in den Eimer."""
+    (x, y) = KOERNER[k][0]
+    return 10 + abs(x - 39) // 4, max(2, (y + 5) / 2 - 1)
 
 
-def flocken(bild, f):
-    u = f - KNALL
-    for x0, weite, hoehe, dauer in FLOCKEN:
-        if 0 <= u < dauer:
-            t = u / dauer
-            x = x0 + weite * t
-            y = SCHUESSEL_Y - 4 * hoehe * t * (1 - t)
-            bild.setze(x, y, POPCORN)
+def fernseher(bild, f):
+    bild.rechteck(1, 2, 12, 10, RAHMEN)                              # Rahmen nur oben und unten sichtbar
+    bild.rechteck(1, 12, 12, 4, HOLZ)                                # Lowboard, so breit wie der Fernseher
+    s = szene(f)
+    if s == "wiese":                                                 # Himmel, Wiese, Sonne, Wolke zieht
+        bild.rechteck(1, 3, 12, 6, F_FARBEN["b"])
+        bild.rechteck(1, 9, 12, 2, F_FARBEN["g"])
+        bild.rechteck(10, 4, 2, 2, F_FARBEN["y"])
+        bild.rechteck(2 + ((f - WIESE) % 255) // 25, 5, 3, 1, F_FARBEN["w"])
+    elif s == "dunkel":
+        bild.rechteck(1, 3, 12, 8, F_FARBEN["v"])
+        t = f - DUNKEL
+        if t >= 8 and t % 13 != 0:                                   # zwei Augen im Dunkeln, kommen näher
+            gross = 1 + (t >= 20)
+            for x in (6 - gross, 8):
+                bild.rechteck(x, 6, gross, 1 + (t >= 30), F_FARBEN["y"])
+    elif s == "blitz":
+        bild.rechteck(1, 3, 12, 8, F_FARBEN["w"])
+    elif s == "monster":
+        bild.rechteck(1, 3, 12, 8, F_FARBEN["r"])
+        bild.figur(2 + (f // 2) % 2, 3, F_MONSTER, F_FARBEN)         # zittert
+    else:
+        bild.rechteck(1, 3, 12, 6, F_FARBEN["o"])
+        bild.figur(4, max(5, 8 - (f - SONNE) // 12), F_SONNE, F_FARBEN)          # die Sonne geht auf
+        bild.rechteck(1, 9, 12, 2, F_FARBEN["g"])
 
 
-def kissen(bild, f, kind_y):
-    mitte = KIND_A[0]
-    if f < KISSEN_GREIFT or f >= KISSEN_WEG + 8:                     # liegt neben dem Kind
-        bild.rechteck(16, 8, 4, 4, KISSEN)
-        return
-    if f < VERSTECKT:                                                # vor der Brust umklammert
-        y = 8
-    elif f < LINST:                                                  # versteckt: nur der Schopf schaut heraus
-        y = kind_y + 1
-    elif f < KISSEN_WEG:                                             # linst darüber
-        y = kind_y + 3
-    else:                                                            # sinkt zurück auf den Schoß
-        y = min(8, kind_y + 3 + (f - KISSEN_WEG) // 2)
-    bild.rechteck(mitte - 2, y, 5, 4, KISSEN)
-    bild.setze(mitte - 2, y + 3, KISSEN_NAHT)
-    bild.setze(mitte - 3, y + 1, HAUT)                               # Hände halten es
-    bild.setze(mitte + 3, y + 1, HAUT)
+def sofa(bild, f):
+    kante = schein(KANTE, f, 0.35)
+    bild.rechteck(22, 5, 38, 5, SOFA)                                # Lehne
+    bild.rechteck(22, 5, 38, 1, kante)
+    bild.rechteck(22, 10, 38, 6, DECKE)                              # Decke über allen Beinen
+    bild.rechteck(22, 10, 38, 1, SAUM)                               # umgeschlagener Saum
+    for x in (19, 60):                                               # Armlehnen
+        bild.rechteck(x, 8, 3, 8, ARMLEHNE)
+        bild.rechteck(x, 8, 3, 1, kante)
+
+
+def haltung(i, f):
+    """→ hoch (Pixel), Mund offen, beide Arme oben."""
+    p = PERSONEN[i]
+    t = f - SCHRECK - p["spaet"]
+    folge = HOCH_KIND if p["schulter"] == 7 else HOCH_GROSS
+    if 0 <= t < 20:
+        return (folge[t] if t < len(folge) else 0), True, t < 14
+    if LACHEN <= f < LACH_ENDE:
+        oben = ((f + LACH_PHASE[i]) // 3) % 2
+        return oben, bool(oben), False
+    return 0, False, False
+
+
+def person(bild, i, f, hoch, mund, arme):
+    p = PERSONEN[i]
+    x, y, n = p["x"], p["y"], len(p["oben"])
+    haut = schein(HAUT_GRUND, f)
+    zu = any(b <= f < b + 2 for b in BLINZELN[i]) or (i == TOCHTER and AUGEN_ZU <= f < SCHRECK)
+    farben = dict(p["farben"], s=haut, m=MUND if mund else haut, a=haut if zu else AUGE)
+    for k in range(hoch):                                            # Rumpf streckt sich
+        bild.rechteck(x, y + n - 1 - k, p["breit"], 1, farben["j"])
+    bild.figur(x, y - hoch, p["oben"], farben)
+    for aermel, hand in arme.values():
+        for ax, ay in aermel:
+            bild.setze(ax, ay, farben["j"])
+        bild.setze(*hand, haut)
+
+
+def eimer(bild, stufe, hoch):
+    y = 7 - hoch
+    for k in range(5):                                               # rot-weiß gestreift
+        bild.rechteck(37 + k, y, 1, 4, EIMER_ROT if k % 2 == 0 else EIMER_WEISS)
+    if stufe >= 1:
+        bild.rechteck(37, y - 1, 5, 1, KORN)
+    if stufe >= 2:                                                   # zwei Höcker auf den weißen Streifen
+        bild.setze(38, y - 2, KORN)
+        bild.setze(40, y - 2, KORN)
 
 
 def bilder():
     liste = []
     for f in range(255):
-        bild = Getoent(*licht(f))
-        sofa(bild)
-        papa_y = person(bild, f, PAPA, "papa")
-        mama_y = person(bild, f, MAMA, "mama")
-        a_y = person(bild, f, KIND_A, "a")
-        b_y = person(bild, f, KIND_B, "b")
-        schuessel(bild, f)
-        hand_naschen(bild, f, "a", KIND_A, a_y)
-        hand_naschen(bild, f, "b", KIND_B, b_y)
-        kissen(bild, f, a_y)
-        flocken(bild, f)
-        tisch(bild)
+        bild = Bild()
+        fernseher(bild, f)
+        sofa(bild, f)
+
+        # ── Arme: Schreck, Naschen, Einsammeln ──
+        zustand = [haltung(i, f) for i in range(4)]
+        arme = [{}, {}, {}, {}]
+        for i, (hoch, _, beide) in enumerate(zustand):
+            if beide:
+                p = PERSONEN[i]
+                for seite, ax in (("l", p["x"] - 1), ("r", p["x"] + p["breit"])):
+                    ys = p["schulter"] - hoch
+                    arme[i][seite] = ([(ax, ys), (ax, ys - 1)], (ax, ys - 2))
+        mund = [z[1] for z in zustand]
+        if ERSTARRT <= f < SCHRECK or any(w <= f < w + 9 for w in WUERFE):
+            arme[SOHN]["l"] = ([(42, 7)], (42, 6))                   # Hand im Eimer
+        for w in WUERFE:                                             # Mund auf, fangen, kauen
+            if w + 10 <= f < w + 22 or (w + 22 <= f < w + 32 and (f // 2) % 2):
+                mund[SOHN] = True
+        if NASCHEN <= f < NASCHEN + 6:
+            arme[TOCHTER]["r"] = ([(35, 7)], (36, 6))
+        if NASCHEN + 6 <= f < NASCHEN + 16 and (f // 2) % 2:
+            mund[TOCHTER] = True
+        if AUGEN_ZU <= f < SCHRECK:
+            arme[TOCHTER]["l"] = ([(30, 7), (30, 6)], (30, 5))
+        for k, c in RUECK.items():
+            if c - 5 <= f <= c + 1:
+                wer, seite, aermel, hand = KOERNER[k][4]
+                arme[wer][seite] = (aermel, hand)
+        for i in range(4):
+            person(bild, i, f, zustand[i][0], mund[i], arme[i])
+
+        # ── Eimer und Popcorn ──
+        zurueck = 0
+        fliegt = []
+        for k, (ziel, wer, dauer, bogen, rueck) in enumerate(KOERNER):
+            start = SCHRECK + k % 4
+            if f < start:
+                continue
+            if f < start + dauer:
+                fliegt.append(flug(37 + k % 5, 5, *ziel, bogen, (f - start) / dauer))
+            elif rueck is None:
+                zurueck += 1
+            else:
+                c = RUECK[k]
+                dauer2, bogen2 = rueckflug(k)
+                if f < c:
+                    fliegt.append((ziel[0], ziel[1] - (zustand[wer][0] if wer is not None else 0)))
+                elif f < c + dauer2:
+                    fliegt.append(flug(*ziel, 38 + k % 3, 5, bogen2, (f - c) / dauer2))
+                else:
+                    zurueck += 1
+        stufe = 2 if f < SCHRECK or zurueck == len(KOERNER) else (1 if zurueck >= 3 else 0)
+        t = f - SCHRECK
+        eimer(bild, stufe, [1, 2, 3, 3, 2, 1][t] if 0 <= t < 6 else 0)
+        for w in WUERFE:
+            if w + 6 <= f < w + 22:
+                fliegt.append(flug(42, 5, 43, 6, 5.5, (f - w - 6) / 16))
+        for x, y in fliegt:
+            bild.setze(x, y, KORN)
         liste.append(bild)
     return liste

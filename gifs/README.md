@@ -882,9 +882,9 @@ Silvesternacht im Wohnzimmer: Kind und Hund sitzen vor dem großen blauen Sofa, 
 Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zum neuen Jahr, Funken sprühen und die neue Zahl leuchtet im Konfetti.  
 *The year number sits in the windows of a counter. The last wheel rolls over to the new year, sparks fly and the new number shines amid confetti.*
 
-**[`kinoabend`](kinoabend_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/kinoabend_64x16_vorschau.gif)  
-Zwischen den Jahren sitzt die Familie mit Popcorn auf dem Sofa. Das Licht des Fernsehers flackert in Blau, Grün und Rot über die Gesichter.  
-*Between Christmas and New Year the family sits on the sofa with popcorn. The TV light flickers blue, green and red over their faces.*
+**[`kinoabend`](kinoabend_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/kinoabend_64x16_vorschau.gif)  
+Links läuft der Fernseher, rechts sitzt die Familie unter einer roten Decke auf dem Sofa, den gestreiften Popcorn-Eimer in der Mitte; das Licht des Films flackert blau, violett, rot und warm auf den Gesichtern, und der Sohn wirft sich Popcorn in den Mund. Als im dunklen Film ein rotes Monster aufblitzt, fahren alle hoch, der Eimer springt und das Popcorn fliegt im hohen Bogen durchs Zimmer und landet auf Köpfen, Armlehnen und Decke. Beim Sonnenaufgang im Film lachen alle und werfen die Körner Stück für Stück zurück in den Eimer.  
+*The TV plays on the left while the family sits under a red blanket on the sofa on the right, the striped popcorn bucket in the middle; the light of the film flickers blue, violet, red and warm on their faces, and the son tosses popcorn into his mouth. When a red monster flashes up in the dark film, everyone jumps, the bucket leaps and the popcorn flies in a high arc through the room, landing on heads, armrests and blanket. As the sun rises in the film they all laugh and throw the pieces back into the bucket one by one.*
 
 **[`kirchturm`](kirchturm_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/kirchturm_64x16_vorschau.gif)  
 Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glocke schlägt zwölfmal, und hinter den Dächern steigen Raketen auf.  

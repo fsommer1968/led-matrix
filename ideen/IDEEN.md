@@ -189,7 +189,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 157 | papierberg | WEIHNACHT_NEU | Heiligabend zu Hause | Nach der Bescherung wächst der Geschenkpapierberg, Papa verschwindet darin | Fable xhigh | eingespielt |
 | 158 | ochs_und_esel | WEIHNACHT_NEU | Heilige Nacht | Ochs und Esel im Stall wärmen mit ihrem Atem die Krippe, der Stern leuchtet herein | Fable xhigh | eingespielt |
 | 159 | hirtenfeuer | WEIHNACHT_NEU | Heilige Nacht | Hirten am Lagerfeuer, Funken steigen, ein heller Stern zieht über den Himmel | Fable xhigh | eingespielt |
-| 160 | kinoabend | SILVESTER_NEU | Zwischen den Jahren | Familie auf dem Sofa, Popcorn fliegt, das Licht des Fernsehers flackert auf den Gesichtern | Opus 5.5 hoch | eingespielt |
+| 160 | kinoabend | SILVESTER_NEU | Zwischen den Jahren | Familie auf dem Sofa, Popcorn fliegt, das Licht des Fernsehers flackert auf den Gesichtern | Fable xhigh | gebaut |
 | 161 | reste_essen | SILVESTER_NEU | Zwischen den Jahren | Kühlschrank geht auf, Berge von Resten, Papa balanciert einen Turm aus Dosen | Fable xhigh | eingespielt |
 | 162 | silvesterlauf | SILVESTER_NEU | Silvesternacht | Läufer mit Mützen und Stirnlampen beim Silvesterlauf durch den Schnee, Zieljubel | Fable xhigh | eingespielt |
 | 163 | rakete_kippt | SILVESTER_NEU | Silvesternacht | Rakete in der Flasche kippt um, zischt waagerecht davon, alle springen zur Seite | Fable xhigh | eingespielt |
