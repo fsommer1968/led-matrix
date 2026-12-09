@@ -46,7 +46,7 @@ WEIHNACHTEN = ["weihnacht_bunt", "krippe", "hohoho", "stille_nacht", "schneemann
                "hirten", "baum_schmuecken", "geschenkeberg", "rentier"]
 SILVESTER = ["feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel"]
 # Erzgebirge, Schwarzwald und Katze: im allgemeinen Wechsel und an Weihnachten
-HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_baum", "pyramide", "raeuchermann", "glasblaeser", "schneesturm", "nachtwaechter", "turmblasen", "skispringen", "schwarzwaldbahn", "uhrentraeger", "baeckerei", "schlepplift", "kuhstall", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern"]
+HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_baum", "pyramide", "raeuchermann", "glasblaeser", "schneesturm", "nachtwaechter", "turmblasen", "skispringen", "schwarzwaldbahn", "uhrentraeger", "baeckerei", "schlepplift", "kuhstall", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern", "koehler"]
 ALLGEMEIN += HEIMAT
 WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
@@ -77,7 +77,7 @@ GESCHICHTEN = [
     ("Tiere im Winterwald", ["futterhaus", "rotkehlchen", "eichhoernchen", "hermelin", "winterwald",
                              "schneehase", "igel", "eule", "sternschnuppen", "schneeflocken", "futterkrippe", "fuchs_mausen", "wildschweine", "schneemaus", "auerhahn", "gaemse", "hirsch", "eisvogel", "dachs", "raben", "specht", "fischotter", "spatzenbad", "schwaene", "luchs"]),
     ("Schwarzwald", ["holzfaeller", "muehle", "wasserfall", "glasblaeser", "kuckucksuhr", "schneesturm",
-                     "schwarzwald", "schwarzwaldbahn", "uhrentraeger", "kuhstall", "schlepplift", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern"]),
+                     "schwarzwald", "schwarzwaldbahn", "uhrentraeger", "kuhstall", "schlepplift", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern", "koehler"]),
     ("Weihnachtsstube", ["barbarazweig", "kerze", "schwibbogen", "pyramide", "nussknacker", "raeuchermann",
                          "katze_baum", "kamin", "spieluhr", "modellbahn", "weihnachtskarte", "kranz_binden", "vorlesen", "lichterkette_entwirren", "eisblumen", "stiefel_putzen", "plattenspieler", "kaminholz", "geschenke_verstecken", "christbaumkugel_spiegel", "katze_im_karton", "oma_strickt"]),
     ("Hoher Norden", ["hundeschlitten", "eisbaer", "pinguine", "polarlicht", "eisangeln", "robbe", "wal", "eisbrecher", "polarfuchs", "rentierherde", "walross", "elch", "orca", "schneemobil", "huskywelpen"]),

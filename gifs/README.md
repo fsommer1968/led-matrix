@@ -548,6 +548,10 @@ Eine dicke rote Kerze brennt ruhig auf einem Tannenkranz, ihr warmer Schein atme
 Eine Schwarzwälder Kirschtorte im Anschnitt: Ein Stück wird abgeschnitten und Bissen um Bissen gegessen, bis nur Krümel bleiben. Dann dreht sich die Tortenplatte, und ein frischer Teller kommt.  
 *A Black Forest gateau, already cut: a slice is served and eaten bite by bite until only crumbs remain. Then the cake stand turns and a fresh plate arrives.*
 
+**[`koehler`](koehler_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/koehler_64x16_vorschau.gif)  
+Auf einer verschneiten Lichtung steht neben einer Tanne ein flacher, rauchender Kohlenmeiler, durch dessen Decke es dunkelrot glimmt. Der Köhler mit blauem Kittel, Filzhut und rotem Halstuch sticht mit seiner langen Stange erst links, dann rechts je zwei Luftlöcher in die Flanke: Funken sprühen, die Löcher leuchten gelb auf, die Glut wandert von Ritze zu Ritze und der ganze Meiler färbt sich rot, bis auch der Scheitel aufglüht und dicker Rauch quillt. Er stützt sich auf die Stange, sieht zu und geht zur Tanne zurück, während die Glut wieder zusammensinkt.  
+*In a snowy clearing next to a fir tree stands a low, smoking charcoal kiln with a dark red glimmer showing through its earth cover. The charcoal burner in a blue smock, felt hat and red neckerchief uses his long pole to poke two air holes into the flank on the left and then two on the right: sparks fly, the holes flare up yellow, the glow spreads from crack to crack and the whole kiln turns red until the top glows as well and thick smoke billows out. He leans on his pole, watches and walks back to the fir while the glow dies down again.*
+
 **[`kuckucksuhr`](kuckucksuhr_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/kuckucksuhr_64x16_vorschau.gif)  
 Eine Schwarzwälder Kuckucksuhr mit verschneitem Dach hängt an der Stubenwand, das Pendel schwingt. Zur vollen Stunde springt das Türchen auf und der Kuckuck ruft.  
 *A Black Forest cuckoo clock with a snowy roof hangs on the parlour wall, its pendulum swinging. On the hour the little door springs open and the cuckoo calls.*
