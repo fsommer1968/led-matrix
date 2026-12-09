@@ -720,9 +720,9 @@ Ein Schwarzwaldhaus mit warmen Fenstern steht im Schneesturm, die Tannen biegen 
 Zwei Kinder mit Bommelmütze und Schaufel knien links und rechts vor einer hohen Schneewand und graben sich Stich für Stich hinein, die Schneebrocken fliegen hinter ihnen aus dem Loch. In der Mitte bricht die letzte Schicht, die beiden jubeln mit erhobenen Armen und klatschen ab. Danach krabbeln sie hinaus, winken und gehen heim; in der Nacht mit Mond, Sternen und Flocken weht der Tunnel wieder zu.  
 *Two children in bobble hats kneel with their shovels on the left and right of a tall snow wall and dig their way in stroke by stroke, lumps of snow flying out of the hole behind them. In the middle the last layer breaks, the two cheer with raised arms and high-five. Then they crawl back out, wave and walk home; at night, with moon, stars and snowflakes, the tunnel drifts shut again.*
 
-**[`schwaene`](schwaene_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/schwaene_64x16_vorschau.gif)  
-Zwei Schwäne gleiten über das offene Wasser des Sees. Einer stemmt sich aufs Eis, schlittert unelegant und landet auf dem Bauch.  
-*Two swans glide across the open water of the lake. One heaves itself onto the ice, skids clumsily and lands on its belly.*
+**[`schwaene`](schwaene_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/schwaene_64x16_vorschau.gif)  
+Zwei weiße Schwäne schwimmen nachts im offenen Wasser vor dem Waldsaum und neigen die Hälse zum Herz. Einer nimmt flügelschlagend Anlauf, fliegt über die Eiskante, schlittert auf orangen Füßen übers Eis und plumpst auf den Hintern, Füße in der Luft, gelbe Sterne kreisen um seinen Kopf, während der andere mit den Flügeln schlägt. Dann steht er auf, watschelt zurück, rutscht ins Wasser und schwimmt wieder zum Partner.  
+*Two white swans swim at night in the open water in front of the tree line and bend their necks into a heart. One takes a flapping run-up, flies over the edge of the ice, skids across it on orange feet and plops onto its bottom, feet in the air, yellow stars circling its head, while the other one flaps its wings. Then it gets up, waddles back, slips into the water and swims back to its partner.*
 
 **[`schwarzwald`](schwarzwald_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schwarzwald_64x16_vorschau.gif)  
 Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit Bollenhut kommt mit der Laterne heim. Darüber erscheint Buchstabe für Buchstabe „SCHWARZWALD“ in Bollenhut-Rot.  

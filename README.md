@@ -423,7 +423,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | Silvester | Abends im Thermalbad | 74.8 |
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | Buntspecht findet eine Larve | 71.2 |
 | [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | Otter auf der Schneerutsche | 73.8 |
-| [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | Schwan auf dem Eis | 74.3 |
+| [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | Schwan auf dem Eis | 73.4 |
 | [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | Spatzen baden im Schnee | 73.2 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | Elch im tiefen Schnee | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | Orcas zwischen den Schollen | 59.5 |

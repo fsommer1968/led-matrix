@@ -422,7 +422,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | New Year's Eve | thermal pool in the snow | 74.8 |
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | woodpecker | 71.2 |
 | [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | otters sliding | 73.8 |
-| [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | swan on the ice | 74.3 |
+| [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | swan on the ice | 73.4 |
 | [`spatzenbad`](vorschau/spatzenbad_64x16_vorschau.gif) | Winter | sparrows bathing in snow | 73.2 |
 | [`elch`](vorschau/elch_64x16_vorschau.gif) | Winter | elk in deep snow | 74.7 |
 | [`orca`](vorschau/orca_64x16_vorschau.gif) | Winter | orcas and a penguin | 59.5 |
