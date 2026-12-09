@@ -171,7 +171,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 139 | schmied | FEST_NEU | Weihnachtsmarkt | Schmied am Mittelaltermarkt hämmert ein Hufeisen, Funken sprühen, es zischt im Wasser | Fable xhigh | eingespielt |
 | 140 | flammkuchen | FEST_NEU | Weihnachtsmarkt | Holzofen, Flammkuchen wird eingeschossen, Blasen werfen, kommt knusprig heraus | Fable xhigh | eingespielt |
 | 141 | bratwurststand | FEST_NEU | Weihnachtsmarkt | Grill mit Würsten, Rauch, eine Wurst rollt herunter, der Hund wartet schon | Fable xhigh | eingespielt |
-| 142 | zauberer | FEST_NEU | Weihnachtsmarkt | Zauberer zieht ein Kaninchen aus dem Zylinder, es hat eine Weihnachtsmütze auf | Fable xhigh | gebaut |
+| 142 | zauberer | FEST_NEU | Weihnachtsmarkt | Zauberer zieht ein Kaninchen aus dem Zylinder, es hat eine Weihnachtsmütze auf | Fable xhigh | eingespielt |
 | 143 | springerle | FEST_NEU | Weihnachtsbäckerei | Badische Springerle: Teig ins Bildmodel, über Nacht trocknen, im Ofen gehen sie auf (Füßchen) | Fable xhigh | eingespielt |
 | 144 | linzer_augen | FEST_NEU | Weihnachtsbäckerei | Marmelade auf Plätzchen, Deckel mit Loch drauf, Puderzucker, rote Augen leuchten | Fable xhigh | eingespielt |
 | 145 | teig_naschen | FEST_NEU | Weihnachtsbäckerei | Kind nascht heimlich Teig, Mama dreht sich um, Kind pfeift unschuldig | Fable xhigh | eingespielt |
