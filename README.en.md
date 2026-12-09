@@ -454,6 +454,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run | 74.5 |
 | [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | New Year's Eve | the rocket tips over | 71.1 |
 | [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | New Year's Eve | midnight bell | 74.9 |
+| [`geschenke_vertauscht`](vorschau/geschenke_vertauscht_64x16_vorschau.gif) | Christmas | swapped christmas presents | 74.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

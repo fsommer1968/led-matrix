@@ -455,6 +455,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | Silvester | Silvesterlauf mit Stirnlampen | 74.5 |
 | [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | Silvester | Rakete geht daneben | 71.1 |
 | [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | Silvester | Mitternachtsglocke | 74.9 |
+| [`geschenke_vertauscht`](vorschau/geschenke_vertauscht_64x16_vorschau.gif) | Weihnachten | Vertauschte Geschenke | 74.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

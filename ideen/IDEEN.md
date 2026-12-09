@@ -203,7 +203,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 165 | geschenke_vertauscht | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund packt eine Krawatte aus, Opa einen Knochen, beide schauen sich an und tauschen |  | offen |
+| 165 | geschenke_vertauscht | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund packt eine Krawatte aus, Opa einen Knochen, beide schauen sich an und tauschen | Fable xhigh | gebaut |
 | 166 | oma_strickt | FEST_NEU | Weihnachtsstube | Oma strickt im Sessel, der Schal wird länger und länger, die Katze jagt das Wollknäuel |  | offen |
 | 167 | rentier_tankstelle | FEST_NEU | Beim Weihnachtsmann | Der Schlitten hält an der Tankstelle, aus der Zapfsäule kommen Karotten, die Rentiere kauen |  | offen |
 | 168 | troete | SILVESTER_NEU | Silvesternacht | Die Papiertröte rollt sich aus und trifft den Nachbarn an der Nase, er trötet zurück |  | offen |
