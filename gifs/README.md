@@ -134,6 +134,10 @@ Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt si
 Der Nikolaus mit Mitra und goldenem Stab stapft mit seinem Sack durch den Schnee. Er wirft Äpfel, Nüsse und Mandarinen in drei Stiefel und winkt zum Abschied.  
 *St Nicholas with his mitre and golden crozier trudges through the snow with his sack. He tosses apples, nuts and tangerines into three boots and waves goodbye.*
 
+**[`oma_strickt`](oma_strickt_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/oma_strickt_64x16_vorschau.gif)  
+Die Oma sitzt im Sessel und strickt, der rot-grün geringelte Schal wächst von den Nadeln über den Boden durch die Stube, an der Wand brennt eine Kerze. Die weiße Katze jagt das rote Wollknäuel hin und zurück und tappt es mit der Pfote an. Am Ende packt sie das Schal-Ende und läuft damit hinaus, die Oma reißt die Arme hoch und fängt einen neuen Schal an.  
+*Grandma sits in her armchair knitting while the red and green striped scarf grows from her needles across the floor of the room, a candle burning on the wall. The white cat chases the red ball of wool there and back and paws at it. In the end it grabs the end of the scarf and runs off with it, grandma throws up her arms and starts a new scarf.*
+
 **[`plattenspieler`](plattenspieler_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/plattenspieler_64x16_vorschau.gif)  
 Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen auf. Die Katze wippt erst im Takt und tanzt dann mit.  
 *On the sideboard the tone arm lowers onto a record and colourful notes rise. The cat first sways in time and then dances along.*
