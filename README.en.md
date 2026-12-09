@@ -376,7 +376,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | frost flowers and a peephole | 74.7 |
 | [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | boots for St Nicholas | 67.5 |
 | [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | record player and dancing cat | 72.3 |
-| [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | grandpa fetches firewood | 73.5 |
+| [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | grandpa fetches firewood | 73.9 |
 | [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | candle dipping at the market | 65.9 |
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | candied almonds | 75.6 |
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 75.2 |

@@ -377,7 +377,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | Guckloch in die Eisblumen | 74.7 |
 | [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | Stiefel putzen für den Nikolaus | 67.5 |
 | [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | Plattenspieler und tanzende Katze | 72.3 |
-| [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | Opa legt Holz nach | 73.5 |
+| [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | Opa legt Holz nach | 73.9 |
 | [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | Kerzenziehen am Markt | 65.9 |
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | Gebrannte Mandeln | 75.6 |
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | Kinderkarussell | 75.2 |

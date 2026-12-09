@@ -500,9 +500,9 @@ Ein Kind baut aus Schneeblöcken Reihe für Reihe ein Iglu und kriecht hinein. D
 Ein prasselndes Kaminfeuer, Strümpfe am Sims und flackernde Kerzen. Draußen schneit es, und unter dem Tannenbaum tauchen nach und nach Geschenke auf.  
 *A crackling fire, stockings on the mantelpiece and flickering candles. It snows outside, and presents gradually appear under the Christmas tree.*
 
-**[`kaminholz`](kaminholz_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/kaminholz_64x16_vorschau.gif)  
-Im Kamin glimmt nur noch ein schwaches Feuer, die Katze schläft davor. Opa bringt Scheite aus der Winternacht herein, das Feuer lodert auf und die Katze streckt sich wohlig.  
-*Only a weak fire glows in the fireplace while the cat sleeps in front of it. Grandpa brings in logs from the winter night, the fire blazes up and the cat stretches contentedly.*
+**[`kaminholz`](kaminholz_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/kaminholz_64x16_vorschau.gif)  
+Nachts in der Stube glimmt im Kamin nur noch die Glut, die weiße Katze schläft auf dem roten Teppich; die Tür geht auf, Opa trägt zwei Scheite aus der Schneenacht herein, bückt sich und legt sie nach. Das Feuer lodert hoch auf, die Stube wird warm und hell, Opa wärmt sich die Hände, und die Katze steht auf und streckt sich lang. Dann geht Opa neues Holz holen, das Feuer brennt herunter und die Katze rollt sich wieder ein.  
+*At night only embers glow in the fireplace of the parlour and the white cat sleeps on the red rug; the door opens, Grandpa carries two logs in from the snowy night, bends down and puts them on the fire. The fire blazes up, the room turns warm and bright, Grandpa warms his hands, and the cat gets up and has a long stretch. Then Grandpa goes to fetch more wood, the fire burns down and the cat curls up again.*
 
 **[`katze_baum`](katze_baum_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/katze_baum_64x16_vorschau.gif)  
 Eine graue Katze schleicht zum Christbaum und schlägt nach einer roten Kugel. Dann springt sie in den Baum, der Baum schwankt, die Kugel kullert davon – und nur noch zwei gelbe Augen schauen heraus.  

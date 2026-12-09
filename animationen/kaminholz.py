@@ -1,303 +1,270 @@
-"""Kaminholz: Abend in der Weihnachtsstube. Im Kamin glimmt nur noch ein schwaches Feuer, die
-Stube liegt im kühlen Blau, vor dem Kamin schläft die Katze eingerollt. Rechts geht die Tür auf,
-Opa kommt mit einem Armvoll Scheiten aus der Winternacht herein, kniet sich vor den Kamin und legt
-drei Scheite nach. Das Feuer lodert auf, das Licht in der Stube wird Stufe für Stufe wärmer; die
-Katze wacht auf, streckt sich ausgiebig, macht einen Buckel und rollt sich wieder ein. Opa setzt
-sich in den Sessel, hält die Hände ans Feuer und nickt ein. Als das Holz zu Glut heruntergebrannt
-ist und es kühler wird, steht er auf und geht wieder hinaus, neues Holz holen.
-Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Kaminholz: Weihnachtsstube bei Nacht, im Kamin glimmt nur noch die Glut, die Katze schläft auf
+dem roten Teppich. Die Tür geht auf, draußen liegt blau der Schnee, Opa trägt zwei Scheite herein,
+bückt sich vor dem Kamin und legt sie nach. Das Feuer lodert auf, die Stube wird warm und hell, Opa
+wärmt sich die Hände – und die Katze steht auf und streckt sich lang (Pfoten vor, Hinterteil hoch).
+Dann geht Opa neues Holz holen, das Feuer brennt herunter, die Katze rollt sich wieder ein.
+255 Bilder, die Runde geht ohne Sprung in sich über.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbige Wand (das wärmere Licht ist nur ein
-anderer Wandton und kostet nichts), Tannengirlande als durchgehende Zeile
-(ohne Kugeln: zwei Kugeln kosteten 5 KB), Natursteinkamin mit
-breiten gleichen Pfeilern und nur einer Lagerfuge, das Feuer aus sieben Zungen von zwei Spalten mit
-fünf Höhen, die Scheite im Feuer im selben Zweierraster und ohne helle Stirnseiten, Sessel und Tür
-aus Rechtecken, die Katze ohne Streifen, kein Christbaum (hätte ein Viertel des Speichers gekostet).
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum einfarbige Wand in zwei Zonen (am Kamin heller), Kamin aus wenigen
+gleichen Spalten (Pfeiler drei breit, Esse so breit wie der Kamin, Girlande so breit wie der
+Sims), Flammen als sechs Zungen aus je zwei gleichen Spalten, Glut und Scheite im selben Raster,
+der Widerschein am Boden genau so breit wie der Kamin. Das Flackern kostet nichts (jedes Bild wird
+für sich gespeichert), teuer wären nur viele verschiedene Spalten in einem Bild.
 """
-import math
 import random
 
-from basis import GELB, HAUT, NACHTBLAU, WEISS, Bild, mischen
+from basis import B, DUNKELROT, HAUT, SCHNEE, Bild
 
 NAME = "kaminholz"
 TITEL = "Opa legt Holz nach"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-# Licht in vier Stufen: kühles Blau bei schwacher Glut, warmes Rot, wenn das Feuer lodert
-WAND_KALT, WAND_WARM = (16, 22, 62), (92, 30, 22)
-BODEN_KALT, BODEN_WARM = (40, 40, 70), (150, 60, 20)
-STEIN = (95, 95, 108)
-FUGE = (58, 58, 70)
-RUSS = (6, 2, 0)                               # Rückwand der Feueröffnung
-SIMS = (49, 19, 0)                             # HELLBRAUN: Holz leuchtet orange, darum sehr dunkel
-RINDE = (49, 19, 0)
-SCHNITT = (82, 36, 6)                          # helle Stirnseite der Scheite (Helligkeitsstufe 10)
-GLUT_ROT = (150, 15, 0)
-GLUT_DUNKEL = (90, 8, 0)
-FLAMME_ROT = (235, 60, 0)
-FLAMME_ORANGE = (255, 150, 0)
-FLAMME_GELB = (255, 225, 90)
-GIRLANDE = (0, 110, 35)
-SESSEL = (0, 85, 40)                           # dunkelgrüner Samt
-SESSEL_DUNKEL = (0, 42, 20)
-TUER = (45, 17, 0)                             # bei 67 % Helligkeit noch nicht schwarz
-RAHMEN = (80, 34, 5)
-KLINKE = (255, 190, 0)
-STROHSTERN = (255, 200, 60)
-SCHNEE_DRAUSSEN = (190, 200, 235)
-HAAR = (200, 200, 215)
-AUGE = (40, 20, 10)
-JACKE = (175, 20, 25)                          # rote Strickjacke
-HOSE = (55, 60, 100)
-SCHUH = (20, 20, 32)
-FELL = (55, 22, 2)                             # Katze: sehr dunkles Braun, liegt vor grauem Stein
-FELL_DUNKEL = (16, 5, 0)
-KATZENAUGE = (120, 220, 0)
-KATZENNASE = (255, 80, 130)
+WAND = [(12, 0, 30), (34, 4, 14), (56, 13, 0)]      # dunkel, Schein, heller Feuerschein (klare Stufen)
+BODEN = [(45, 16, 0), (66, 25, 0), (98, 38, 0)]      # Dielen, im Schein je eine Stufe heller als die Wand
+TEPPICH = DUNKELROT
+STEIN = (62, 62, 76)
+ESSE = (40, 40, 52)
+SIMS = (125, 125, 140)
+GIRLANDE = (0, 110, 30)
+SCHLEIFE = (230, 0, 20)
+HERD = [(46, 46, 58), (105, 36, 0), (165, 58, 0), (125, 42, 0)]   # Boden vor dem Feuer: kalt, Schein, hell, hell flackernd
+TUER = (58, 22, 0)
+KNAUF = (230, 160, 0)
+DRAUSSEN = (0, 22, 85)
+SPROSSE = (58, 22, 0)
+FENSTERBANK = (120, 130, 170)                       # Schnee auf dem Sims
+FLAMME_GELB = (255, 200, 0)
+FLAMME_ORANGE = (255, 90, 0)
+FLAMME_ROT = (200, 0, 0)
+GLUT = [(255, 70, 0), (170, 20, 0)]
+HOLZ = (66, 30, 5)                                   # frisches Scheit (auf den LEDs Holzbraun)
+HOLZ_ENDE = (150, 105, 55)                           # helle Schnittfläche
+KOHLE = (95, 6, 0)                                   # brennendes Scheit: dunkel vor den Flammen
+FUNKE = (255, 230, 120)
+HAAR = (205, 205, 220)
+AUGE = (50, 25, 10)
+JACKE = (0, 140, 40)
+HOSE = (0, 50, 170)
+SCHUH = (80, 80, 92)
+FELL = (215, 215, 230)
+KATZENAUGE = (0, 220, 60)
+LID = (110, 110, 130)
 
-# ── Lage ───────────────────────────────────────────────────────────
-KX0, KX1 = 3, 38                               # Kamin (Stein) von Spalte bis Spalte, Zeilen 5–14
-OX, OB, OY = 14, 14, 7                         # Feueröffnung: links, Breite, oberste Zeile (bis 14)
-ZUNGEN = OB // 2                               # Flammenzungen, je 2 Spalten
-ZUNGEN_HOEHEN = (0, 1, 2, 4, 6)                # nur diese Höhen: gleiche Zungen wiederholen sich öfter
-SCHEITE = [(14, 13, 6), (22, 13, 6), (18, 12, 6)]   # im Feuer: x, Zeile, Länge (im Zweierraster)
-KERZE_X = 34                                   # Kerze auf dem Sims (2 Spalten)
-TX = 57                                        # Tür: Rahmen 57 und 63, Blatt 58–62, Zeilen 3–14
-SX = 43                                        # Sessel ab Spalte 43 (Lehne rechts, Blick zum Feuer)
-KATZE_X = 4                                    # Katze vor dem linken Kaminpfeiler
+OPA_FARBEN = {"w": HAAR, "b": HAAR, "h": HAUT, "a": AUGE, "j": JACKE, "p": HOSE, "s": SCHUH}
+KATZEN_FARBEN = {"c": FELL, "e": FELL, "t": FELL, "a": KATZENAUGE, "l": LID}
+
+# ── Raum ───────────────────────────────────────────────────────────
+FENSTER_X, FENSTER_B = 12, 7                         # Fenster mit Kreuz: Zeilen 5–9, Schnee auf dem Sims in Zeile 10
+ZONE = FENSTER_X + FENSTER_B                         # ab hier (Fensterkante) reicht der Feuerschein eine Stufe weiter
+TUER_X, TUER_B, TUER_Y = 1, 7, 3                     # Tür: Spalten 1–7, Zeilen 3–14
+KAMIN_X0, KAMIN_X1 = 30, 49                          # Kamin außen
+OEFFNUNG_X0, OEFFNUNG_X1 = 33, 46                    # Öffnung, Zeilen 6–14
+ZUNGEN = [34, 36, 38, 40, 42, 44]                    # linke Spalte je Flammenzunge (zwei Spalten breit)
+TEPPICH_X = 51
+PROFIL = [0.45, 0.8, 1.0, 0.85, 0.95, 0.5]           # Höhe je Zunge: in der Mitte am höchsten
+_z = random.Random(11)
+FLACKERN = [[_z.choice((-1, 0, 0, 1)) for _ in range(85)] for _ in ZUNGEN]   # 85 × 3 Bilder = eine Runde
 
 # ── Ablauf ─────────────────────────────────────────────────────────
-T_TUER_AUF, T_HEREIN, T_TUER_ZU = 10, 15, 32
-X_TUER, X_KNIE, X_SITZ = 57, 29, 43            # Opa: in der Tür, vor dem Kamin, im Sessel (linke Spalte)
-T_KNIE = T_HEREIN + 2 * (X_TUER - X_KNIE)      # 71: kniet nieder
-LEGEN = 12                                     # Bilder je Scheit
-T_LEGEN = T_KNIE + 3                           # 74
-T_AUF = T_LEGEN + 3 * LEGEN + 2                # 112: steht wieder auf
-T_SESSEL = T_AUF + 3                           # dreht sich um und geht zum Sessel
-T_SITZT = T_SESSEL + 2 * (X_SITZ - X_KNIE)     # 143
-T_HAENDE = T_SITZT + 6                         # hält die Hände ans Feuer
-T_NICKT = T_SITZT + 32                         # nickt ein
-T_STEHT = 200                                  # steht auf …
-T_GEHT = T_STEHT + 3                           # … und geht hinaus
-T_TUER2 = T_GEHT + 2 * (X_TUER - 5 - X_SITZ)   # 221: Tür geht auf
-T_WEG = T_GEHT + 2 * (64 - X_SITZ)             # 245: draußen, die Tür fällt zu
-
-# Feuer: Glut – lodert nach dem Nachlegen auf – brennt herunter – Glut
-F_AUF, F_VOLL, F_AB, F_GLUT = T_LEGEN + 6, T_AUF + 20, 185, 246
-
-# Katze
-T_WACH, T_STEH, T_STRECK, T_BUCKEL, T_LEGT, T_ROLLT, T_SCHLAEFT = 135, 143, 149, 163, 175, 183, 191
+TUER_AUF, TUER_ZU = 4, 32                            # Tür für den Hinweg
+OPA_KOMMT, TEMPO = 8, 0.5
+OPA_X0, OPA_X1 = -4, 24                              # linke Spalte der Figur: hinter der Tür, vor dem Kamin
+OPA_DA = OPA_KOMMT + int((OPA_X1 - OPA_X0) / TEMPO)  # 64
+BUECKEN, AUFRICHTEN = 72, 106
+REICHT = [78, 94]                                    # Arm mit Scheit ausgestreckt (4 Bilder), dann fliegt es (2)
+LANDET = [84, 100]
+WAERMEN_BIS, OPA_GEHT = 142, 148
+OPA_WEG = OPA_GEHT + int((OPA_X1 - OPA_X0 + 1) / TEMPO)   # 206
+TUER_AUF2, TUER_ZU2 = 172, 204                       # Tür für den Rückweg
+# Scheite im Feuer: liegt ab, zerfällt bei, linke Spalte, Zeile (sechs Spalten lang, im Zungenraster)
+SCHEITE = [(LANDET[0], 234, 36, 13), (LANDET[1], 222, 38, 12)]
+KATZE_WACH, KATZE_AUF, KATZE_STRECKT, KATZE_FERTIG, KATZE_LIEGT, KATZE_SCHLAEFT = 60, 114, 124, 154, 164, 214
 
 # ── Figuren ────────────────────────────────────────────────────────
-# Opa (Blick nach links), 10 Zeilen ab Zeile 5: g Haar, h Haut, a Auge, w Schnurrbart, j Jacke,
-# p Hose, s Schuh, L Rinde, e Stirnseite der Scheite
-OPA_KOPF = ["...ggg.", "..hhhg.", "..ahhg.", "..wwhj."]
-OPA_HOLZ = ["eLLLejj", ".eLLLej", ".hh.jjj", "...jjjj"]          # Armvoll Scheite vor der Brust
-OPA_LEER = ["...jjjj", "...jjjj", "...hjjj", "...jjjj"]
-OPA_BEINE = [["...p..p", "..ss.ss"], ["....pp.", "...sss."]]     # Schritt: auseinander, zusammen
-# kniend, 8 Zeilen ab Zeile 7; der Arm wird eigens gezeichnet
-OPA_KNIET = ["...ggg.", "..hhhg.", "..ahhg.", "..wwjjj", "...jjjj", "...jjjj", "..ppppp", "..pp.ss"]
-# sitzend im Sessel (Blick nach links): Kopf und Rumpf 5 Zeilen ab Zeile 6, Beine 4 Zeilen ab Zeile 11
-OPA_OBEN = ["....ggg.", "...hhhg.", "...ahhg.", "...wwjj.", "....jjjj"]
-OPA_UNTEN = ["pppppjjj", "pp......", "pp......", "ss......"]
-OPA_FARBEN = {"g": HAAR, "h": HAUT, "a": AUGE, "w": HAAR, "j": JACKE, "p": HOSE, "s": SCHUH,
-              "L": RINDE, "e": SCHNITT}
+# Opa (Blick nach rechts), zehn Zeilen: w Haar, h Haut, a Auge, b Bart, j Jacke, p Hose, s Schuh
+OPA_KOPF = [".www", "wwhh", "wwah", ".bbb"]
+OPA_GEHT_A = OPA_KOPF + [".jjj", ".jjj", ".jjj", ".ppp", ".p.p", ".s.s"]
+OPA_GEHT_B = OPA_KOPF + [".jjj", ".jjj", ".jjj", ".ppp", ".pp.", ".ss."]
+OPA_ARM_A = OPA_KOPF + [".jjj", ".jjj", ".jjh", ".ppp", ".p.p", ".s.s"]      # Hand schwingt vor …
+OPA_ARM_B = OPA_KOPF + [".jjj", ".jjj", ".hjj", ".ppp", ".pp.", ".ss."]      # … und zurück
+OPA_WAERMT_A = OPA_KOPF + [".jjjjh", ".jjj..", ".jjj..", ".ppp..", ".p.p..", ".s.s.."]
+OPA_WAERMT_B = OPA_KOPF + [".jjj..", ".jjjjh", ".jjj..", ".ppp..", ".p.p..", ".s.s.."]
+OPA_BUECKT = ["", "", "...www", "..wwhh", "..wwah", ".jjbbb", ".jjjj.", ".ppp..", ".p.p..", ".s.s.."]
+OPA_Y = 5                                            # Kopf in Zeile 5, Schuhe in Zeile 14
 
-# Katze (Kopf links, zum Feuer hin): k Fell, d geschlossenes Auge, a Auge, n Nase
-KATZE_RUND = ["k.k.....", "kdkkkkkk", "kkkkkkkk"]                 # eingerollt, 3 Zeilen
-KATZE_LIEGT = ["k.k.....", "kak.....", "kkkkkkkk", "kkkkkkkk"]   # liegt, Kopf hoch
-KATZE_STEHT = ["k.k......", "kak.....k", "nkkkkkkkk", ".kkkkkkk.", ".k.k..k.k"]
-KATZE_STRECKT = ["........k", "......kkk", ".k.k.kkkk", ".kakkk.k.", "kkkk...k."]   # vorn tief, Po hoch
-KATZE_BUCKEL = ["...kkk...", "k.kkkkkk.", "kakk...kk", "nk.....kk", ".k.....k."]
-KATZE_FARBEN = {"k": FELL, "d": FELL_DUNKEL, "a": KATZENAUGE, "n": KATZENNASE}
+# Katze (Blick nach links zum Feuer), unterste Zeile ist Zeile 14: c Fell, e Ohr, t Schwanz, a Auge, l Lid
+KATZE_SCHLAF = ["e.e.ccccc.", "clcccccccc", "cccccccccc"]
+KATZE_ATMET = ["....cccc.."] + KATZE_SCHLAF
+KATZE_LIEGEND = ["e.e.......", "ccc.......", "cac.cccc..", "ccccccccc.", "cccccccccc"]
+KATZE_STEHT = ["e.e......t", "ccc......t", "cac......t", "ccccccccct", ".cccccccc.", ".c.c..c.c."]
+# gestreckt: Pfoten weit vor, Kopf tief, Rücken steigt zum Hinterteil an, Schwanz hoch
+KATZE_STRECKEN = ["............t", ".........cccc", ".......cccccc", ".e.e.cccc..cc", ".cccccc....cc", ".cac.......cc",
+                  "cccccc....ccc"]
+KATZE_STRECKEN_2 = ["...........t."] + KATZE_STRECKEN[1:]
+KATZE_X = 53                                         # gestreckt reicht sie zwei Spalten weiter vor
 
 
 def staerke(f):
-    """Stärke des Feuers: 0.25 (Glut) bis 1."""
-    if f < F_AUF or f >= F_GLUT:
+    """Feuer: 0,25 = Glut mit Flämmchen, 1,0 = lodert."""
+    if f < LANDET[0]:
         return 0.25
-    if f < F_VOLL:
-        return 0.25 + 0.75 * (f - F_AUF) / (F_VOLL - F_AUF)
-    if f < F_AB:
+    if f < LANDET[1]:
+        return 0.4
+    if f < 124:
+        return 0.4 + 0.6 * (f - LANDET[1]) / (124 - LANDET[1])
+    if f < 186:
         return 1.0
-    return 1.0 - 0.75 * (f - F_AB) / (F_GLUT - F_AB)
+    if f < 246:
+        return 1.0 - 0.75 * (f - 186) / 60
+    return 0.25
 
 
-def licht(f):
-    """Wärme des Lichts in vier deutlichen Stufen (0 kühl … 3 warm), folgt dem Feuer."""
-    return min(3, max(0, round((staerke(f) - 0.25) / 0.75 * 3.4)))
+def stufe(s):
+    return 0 if s < 0.45 else 1 if s < 0.75 else 2
 
 
-def feuer_folge(n):
-    """Höhe jeder Flammenzunge je Bild, in der Mitte am höchsten, mit der Stärke des Feuers."""
-    z = random.Random(87)
-    folge = []
-    for f in range(n):
-        s = staerke(f)
-        hoehen = []
-        for j in range(ZUNGEN):
-            rand = abs(j - (ZUNGEN - 1) / 2) / (ZUNGEN / 2)
-            grund = (1 - 0.7 * rand * rand) * (5.0 + 1.5 * math.sin(f * 0.6 + j * 1.7))
-            soll = s * (grund + z.choice((-1, 0, 0, 1)))
-            hoehen.append(min(ZUNGEN_HOEHEN, key=lambda h: abs(h - soll)))
-        folge.append(hoehen)
-    return folge
+def tuer_offen(f):
+    """0 = zu, 1 = halb, 2 = offen."""
+    for auf, zu in ((TUER_AUF, TUER_ZU), (TUER_AUF2, TUER_ZU2)):
+        if auf <= f < zu + 6:
+            return 1 if f < auf + 3 or f >= zu + 3 else 2 if f < zu else 1
+    return 0
 
 
-FEUER_FOLGE = feuer_folge(255)
+def raum(bild, f, s):
+    st = stufe(s)
+    bild.rechteck(0, 0, ZONE, 15, WAND[max(0, st - 1)])              # bei der Tür bleibt es dunkler
+    bild.rechteck(ZONE, 0, B - ZONE, 15, WAND[st])
+    bild.rechteck(0, 15, ZONE, 1, BODEN[max(0, st - 1)])
+    bild.rechteck(ZONE, 15, B - ZONE, 1, BODEN[st])
+    bild.rechteck(TEPPICH_X, 15, B - TEPPICH_X, 1, TEPPICH)
+    bild.rechteck(FENSTER_X, 5, FENSTER_B, 5, DRAUSSEN)             # Fenster in die Schneenacht
+    bild.rechteck(FENSTER_X, 7, FENSTER_B, 1, SPROSSE)
+    bild.rechteck(FENSTER_X + FENSTER_B // 2, 5, 1, 5, SPROSSE)
+    bild.rechteck(FENSTER_X, 10, FENSTER_B, 1, FENSTERBANK)
+    # Tür: zu = Holz mit Knauf, offen = Blick in die Schneenacht, das Türblatt schmal am Rand
+    offen = tuer_offen(f)
+    blatt = (TUER_B, 3, 1)[offen]
+    bild.rechteck(TUER_X, TUER_Y, TUER_B, 12, DRAUSSEN)
+    bild.rechteck(TUER_X, 13, TUER_B, 2, SCHNEE)
+    bild.rechteck(TUER_X, TUER_Y, blatt, 12, TUER)
+    if not offen:
+        bild.setze(TUER_X + TUER_B - 2, 9, KNAUF)
 
 
-def zunge(bild, x, h):
-    """Eine Flammenzunge, 2 Spalten breit, h Zeilen hoch ab Zeile 14: unten gelb, darüber orange
-    und rot, die Spitze dunkelrot."""
-    gelb, orange = h // 3, (h + 1) // 3
-    for k in range(h):
-        farbe = (FLAMME_GELB if k < gelb else FLAMME_ORANGE if k < gelb + orange
-                 else FLAMME_ROT if k < h - 1 or h < 3 else GLUT_ROT)
-        bild.rechteck(x, 14 - k, 2, 1, farbe)
+def kamin(bild, f, s):
+    st = stufe(s)
+    bild.rechteck(KAMIN_X0, 0, KAMIN_X1 - KAMIN_X0 + 1, 4, ESSE)    # Esse so breit wie der Kamin: keine eigenen Spalten
+    bild.rechteck(KAMIN_X0, 5, KAMIN_X1 - KAMIN_X0 + 1, 10, STEIN)
+    bild.rechteck(KAMIN_X0 - 1, 4, KAMIN_X1 - KAMIN_X0 + 3, 1, SIMS)
+    bild.rechteck(KAMIN_X0 - 1, 3, KAMIN_X1 - KAMIN_X0 + 3, 1, GIRLANDE)
+    for x in (KAMIN_X0 - 1, KAMIN_X1 + 1):                           # rote Schleifen an den Enden der Girlande
+        bild.setze(x, 3, SCHLEIFE)
+        bild.setze(x, 5, SCHLEIFE)
+    bild.rechteck(OEFFNUNG_X0, 6, OEFFNUNG_X1 - OEFFNUNG_X0 + 1, 9, (0, 0, 0))
+    hell = st if st < 2 else 2 + (FLACKERN[0][(f // 3) % 85] > 0)    # Widerschein am Boden, flackert nur ganz hell
+    bild.rechteck(KAMIN_X0, 15, KAMIN_X1 - KAMIN_X0 + 1, 1, HERD[hell])
+    for i, x in enumerate(ZUNGEN):
+        h = round(PROFIL[i] * s * 7 + FLACKERN[i][((f + 2 * i) // 3) % 85])
+        h = max(0, min(7, h))
+        for k in range(h):
+            if k == h - 1 and h >= 2:
+                farbe = FLAMME_ROT
+            elif k >= h * 0.4 or s < 0.45:
+                farbe = FLAMME_ORANGE
+            else:
+                farbe = FLAMME_GELB
+            bild.rechteck(x, 13 - k, 2, 1, farbe)
+        bild.rechteck(x, 14, 2, 1, GLUT[(f // 8 + i) % 2])
+    for liegt, zerfaellt, x, y in SCHEITE:
+        if liegt <= f < zerfaellt:
+            bild.rechteck(x, y, 6, 1, HOLZ if f < liegt + 14 else KOHLE)
+    for landet in LANDET:                                            # Funken stieben, wenn ein Scheit landet
+        t = f - landet
+        if 0 <= t < 5:
+            bild.setze(37 + t // 2, 11 - t, FUNKE)
+            bild.setze(42 - t // 2, 12 - t, FUNKE)
 
 
-def scheit(bild, x, y, laenge, glut=0.0, enden=True):
-    """Ein Scheit, eine Zeile hoch; in der Hand mit hellen Stirnseiten, im Feuer ohne (sonst passt
-    es nicht ins Zweierraster der Zungen), dort glüht es zuletzt rot."""
-    bild.rechteck(x, y, laenge, 1, mischen(RINDE, GLUT_ROT, glut))
-    if enden:
-        bild.setze(x, y, SCHNITT)
-        bild.setze(x + laenge - 1, y, SCHNITT)
+def scheit(bild, x, y):
+    bild.rechteck(x, y, 4, 1, HOLZ)
+    bild.setze(x + 4, y, HOLZ_ENDE)
 
 
-def gelegt(f):
-    """Wie viele Scheite schon im Feuer liegen."""
-    if f < T_LEGEN:
-        return 0
-    return min(3, (f - T_LEGEN + LEGEN // 2) // LEGEN)
-
-
-def raum(bild, f):
-    w = licht(f) / 3
-    bild.rechteck(0, 0, 64, 15, mischen(WAND_KALT, WAND_WARM, w))
-    bild.rechteck(0, 15, 64, 1, mischen(BODEN_KALT, BODEN_WARM, w))
-    bild.rechteck(0, 0, 64, 1, GIRLANDE)                      # Tannengirlande unter der Decke
-
-
-def kamin(bild, f):
-    bild.rechteck(KX0, 5, KX1 - KX0 + 1, 10, STEIN)
-    bild.rechteck(KX0, 9, KX1 - KX0 + 1, 1, FUGE)
-    bild.rechteck(OX, OY, OB, 15 - OY, RUSS)
-    bild.rechteck(OX, 14, OB, 1, GLUT_ROT if (f // 7) % 3 else GLUT_DUNKEL)   # die alte Glut
-    for j, h in enumerate(FEUER_FOLGE[f]):
-        zunge(bild, OX + 2 * j, h)
-    for i, (x, y, laenge) in enumerate(SCHEITE[:gelegt(f)]):
-        glut = 0.0
-        if f >= F_AB:                                         # das Holz brennt zu Glut herunter
-            glut = min(1.0, max(0.0, (f - F_AB - i * 8) / 30))
-            if f >= 222 + (2 - i) * 7:                        # das oberste Scheit zuerst
-                continue
-        scheit(bild, x, y, laenge, round(glut * 2) / 2, enden=False)
-    bild.rechteck(KX0 - 1, 4, KX1 - KX0 + 3, 1, SIMS)          # Sims
-    bild.rechteck(KERZE_X, 2, 2, 2, WEISS)                    # dicke Kerze auf dem Sims
-    bild.setze(KERZE_X + (f // 4) % 3 // 2, 1, GELB if (f // 3) % 5 else (255, 120, 0))
-
-
-def tuer(bild, f):
-    """Tür rechts: Blatt mit Klinke; offen sieht man hinaus in die Winternacht."""
-    if T_TUER_AUF <= f < T_TUER_ZU + 6:
-        offen = min(3, (f - T_TUER_AUF) // 2 + 1, (T_TUER_ZU + 6 - f) // 2 + 1)
-    elif T_TUER2 <= f < T_WEG + 6:
-        offen = min(3, (f - T_TUER2) // 2 + 1, (T_WEG + 6 - f) // 2 + 1)
-    else:
-        offen = 0
-    bild.rechteck(TX, 3, 7, 12, RAHMEN)
-    if offen:
-        bild.rechteck(TX + 1, 4, 5, 11, NACHTBLAU)
-        bild.rechteck(TX + 1, 13, 5, 2, SCHNEE_DRAUSSEN)
-        for x, y in ((TX + 2, 0), (TX + 4, 5)):               # zwei Flocken draußen
-            bild.setze(x, (y + f // 3) % 9 + 4, SCHNEE_DRAUSSEN)
-        breite = (5, 3, 2, 1)[offen]
-        bild.rechteck(TX + 6 - breite, 4, breite, 11, TUER)
-    else:
-        bild.rechteck(TX + 1, 4, 5, 11, TUER)
-        bild.setze(TX + 1, 9, KLINKE)
-        bild.figur(TX + 2, 5, [".s.", "sss", ".s."], {"s": STROHSTERN})     # Strohstern an der Tür
-
-
-def sessel(bild):
-    """Ohrensessel mit Volant bis zum Boden: hohe Lehne rechts, Armlehne und Sitz als ein Block
-    (lauter gleiche Spalten), eine dunkle Naht unter dem Sitzkissen."""
-    bild.rechteck(SX + 9, 5, 3, 10, SESSEL)                   # Lehne
-    bild.rechteck(SX, 9, 9, 6, SESSEL)                        # Armlehne, Sitz, Volant
-    bild.rechteck(SX, 12, 12, 1, SESSEL_DUNKEL)
-
-
-def opa_steht(bild, x, holz, schritt, spiegeln=False):
-    zeilen = OPA_KOPF + (OPA_HOLZ if holz else OPA_LEER) + OPA_BEINE[schritt]
-    bild.figur(x, 5, zeilen, OPA_FARBEN, spiegeln)
+def figur_ab(bild, x0, y0, zeilen, farben, spiegeln=False, ab=0):
+    """Wie Bild.figur, zeichnet aber nur Spalten ab `ab` (Opa kommt hinter dem Türrahmen hervor)."""
+    breite = max(len(z) for z in zeilen)
+    for dy, zeile in enumerate(zeilen):
+        for dx, c in enumerate(zeile):
+            x = x0 + (breite - 1 - dx if spiegeln else dx)
+            if c != "." and x >= ab:
+                bild.setze(x, y0 + dy, farben[c])
 
 
 def opa(bild, f):
-    if T_HEREIN <= f < T_KNIE:                                # herein mit dem Holz
-        t = f - T_HEREIN
-        opa_steht(bild, X_TUER - t // 2, True, (t // 3) % 2)
-    elif T_KNIE <= f < T_AUF:                                 # kniet und legt nach
-        bild.figur(X_KNIE, 7, OPA_KNIET, OPA_FARBEN)
-        rest = 3 - gelegt(f)
-        t = f - T_LEGEN
-        if 0 <= t < 3 * LEGEN:
-            i, u = divmod(t, LEGEN)
-            x, y, laenge = SCHEITE[i]
-            weit = min(1.0, min(u, LEGEN - u) / (LEGEN / 2) * 1.3)     # Hand fährt hin und zurück
-            hx = round(X_KNIE + 2 - (X_KNIE + 2 - (x + laenge)) * weit)
-            bild.rechteck(hx, 11, X_KNIE + 3 - hx, 1, JACKE)
-            bild.setze(hx, 11, HAUT)
-            if u < LEGEN // 2:                                # mit dem Scheit in der Hand
-                scheit(bild, hx - laenge + 1, 12, laenge)
-                rest -= 1
-        for k in range(rest):                                 # die übrigen im anderen Arm
-            scheit(bild, X_KNIE + 3, 11 - k, 3)
-    elif T_AUF <= f < T_SITZT:                                # dreht sich um, zum Sessel
-        t = max(0, f - T_SESSEL)
-        opa_steht(bild, X_KNIE + t // 2, False, (t // 3) % 2, spiegeln=True)
-    elif T_SITZT <= f < T_STEHT:
-        nickt = T_NICKT <= f < T_STEHT - 6 and (f - T_NICKT) % 24 < 14
-        bild.figur(X_SITZ, 6 + nickt, OPA_OBEN, OPA_FARBEN)
-        bild.figur(X_SITZ, 11, OPA_UNTEN, OPA_FARBEN)
-        if T_HAENDE <= f < T_HAENDE + 18:                     # Hände ans Feuer, reibt sie
-            bild.rechteck(X_SITZ + 1, 10, 3, 1, JACKE)
-            bild.setze(X_SITZ + (f // 2) % 2, 10, HAUT)
-        else:                                                 # Hand auf dem Knie
-            bild.setze(X_SITZ + 3, 10, HAUT)
-    elif T_STEHT <= f < T_WEG:                                # hinaus, neues Holz holen
-        t = max(0, f - T_GEHT)
-        opa_steht(bild, X_SITZ + t // 2, False, (t // 3) % 2, spiegeln=True)
+    if f < OPA_KOMMT:                                                # noch draußen beim Holz
+        return
+    if f < OPA_DA:                                      # trägt zwei Scheite herein
+        x = OPA_X0 + int((f - OPA_KOMMT) * TEMPO)
+        figur_ab(bild, x, OPA_Y, (OPA_GEHT_A, OPA_GEHT_B)[(f // 4) % 2], OPA_FARBEN, ab=TUER_X)
+        for y in (10, 11):
+            for dx in range(5):
+                if x + 2 + dx >= TUER_X:
+                    bild.setze(x + 2 + dx, y, HOLZ_ENDE if dx == 4 else HOLZ)
+    elif f < BUECKEN:                                                # steht vor dem Kamin
+        x = OPA_X1
+        bild.figur(x, OPA_Y, OPA_GEHT_A, OPA_FARBEN)
+        scheit(bild, x + 2, 10)
+        scheit(bild, x + 2, 11)
+    elif f < AUFRICHTEN:                                             # bückt sich und legt nach
+        x = OPA_X1
+        bild.figur(x, OPA_Y, OPA_BUECKT, OPA_FARBEN)
+        im_arm = 2 - sum(f >= r for r in REICHT)                     # Scheite, die er noch hält
+        reicht = any(r <= f < r + 9 for r in REICHT)                 # Arm vorgestreckt (auch kurz danach)
+        if reicht:
+            bild.setze(x + 5, 11, JACKE)
+            bild.setze(x + 6, 11, HAUT)
+        for n, r in enumerate(REICHT):
+            if r <= f < r + 4:                                       # Scheit in der Hand über der Glut
+                scheit(bild, x + 7, 11)
+            elif r + 4 <= f < LANDET[n]:                             # es fällt ins Feuer
+                scheit(bild, SCHEITE[n][2] - 2, SCHEITE[n][3] - 1)
+        if im_arm == 2:
+            scheit(bild, x + 4, 11)
+            scheit(bild, x + 4, 12)
+        elif im_arm == 1:
+            scheit(bild, x + 4, 12 if reicht else 11)
+    elif f < WAERMEN_BIS:                                            # wärmt sich die Hände
+        bild.figur(OPA_X1, OPA_Y, (OPA_WAERMT_A, OPA_WAERMT_B)[((f - AUFRICHTEN) // 7) % 2], OPA_FARBEN)
+    elif f < OPA_GEHT:                                               # dreht sich um
+        bild.figur(OPA_X1, OPA_Y, OPA_GEHT_A, OPA_FARBEN, spiegeln=f >= WAERMEN_BIS + 3)
+    elif f < OPA_WEG:                                                # geht neues Holz holen
+        x = OPA_X1 - int((f - OPA_GEHT) * TEMPO)
+        figur_ab(bild, x, OPA_Y, (OPA_ARM_A, OPA_ARM_B)[(f // 4) % 2], OPA_FARBEN, spiegeln=True, ab=TUER_X)
 
 
 def katze(bild, f):
-    if T_WACH <= f < T_STEH or T_LEGT <= f < T_ROLLT:
-        zeilen, y = KATZE_LIEGT, 11
-    elif T_STRECK <= f < T_BUCKEL:
-        zeilen, y = KATZE_STRECKT, 10
-    elif T_BUCKEL <= f < T_BUCKEL + 8:
-        zeilen, y = KATZE_BUCKEL, 10
-    elif T_STEH <= f < T_LEGT:
-        zeilen, y = KATZE_STEHT, 10
-    else:
-        zeilen, y = KATZE_RUND, 12
-    bild.figur(KATZE_X, y, zeilen, KATZE_FARBEN)
-    if T_ROLLT <= f < T_SCHLAEFT:                             # eingerollt, die Augen noch offen
-        bild.setze(KATZE_X + 1, 13, KATZENAUGE)
+    if KATZE_WACH <= f < KATZE_AUF or KATZE_LIEGT <= f < KATZE_SCHLAEFT:
+        zeilen, x = KATZE_LIEGEND, KATZE_X
+    elif KATZE_AUF <= f < KATZE_STRECKT or KATZE_FERTIG <= f < KATZE_LIEGT:
+        zeilen, x = KATZE_STEHT, KATZE_X
+    elif KATZE_STRECKT <= f < KATZE_FERTIG:
+        zeilen, x = (KATZE_STRECKEN, KATZE_STRECKEN_2)[((f - KATZE_STRECKT) // 8) % 2], KATZE_X - 2
+    else:                                                            # schläft und atmet ruhig
+        zeilen, x = (KATZE_SCHLAF, KATZE_ATMET)[((f + 42) // 14) % 2], KATZE_X
+    bild.figur(x, 15 - len(zeilen), zeilen, KATZEN_FARBEN)
 
 
 def bilder():
     liste = []
     for f in range(255):
+        s = staerke(f)
         bild = Bild()
-        raum(bild, f)
-        kamin(bild, f)
-        tuer(bild, f)
-        sessel(bild)
-        opa(bild, f)
+        raum(bild, f, s)
+        kamin(bild, f, s)
         katze(bild, f)
+        opa(bild, f)
         liste.append(bild)
     return liste
