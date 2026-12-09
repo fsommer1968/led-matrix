@@ -1,307 +1,292 @@
-"""Christbaum nadelt: Zwischen den Jahren im Wohnzimmer. Der Christbaum lässt in Schüben grüne
-Nadeln rieseln, unter ihm wächst ein Häufchen. Die rote Katze sitzt daneben, schaut zu und tippt
-mit der Pfote, dann duckt sie sich, springt mitten hinein und wirbelt die Nadeln auf, sie liegen
-über den ganzen Teppich verstreut; der Baum wird dabei immer kahler. Da kommt Papa mit dem roten
-Staubsauger, die Katze sträubt das Fell und flüchtet nach rechts. Papa saugt alles weg, streift
-im Vorbeigehen den Baum – der schwankt, die blaue Kugel wackelt, und hinter ihm rieseln schon
-wieder ein paar Nadeln. Zum Schluss kommt die Katze von links zurück (einmal ums Haus) und setzt
-sich auf ihren Platz. Die Runde geht ohne Sprung in sich über – 255 Bilder.
+"""Der Christbaum nadelt (zwischen den Jahren): Der Baum steht links im Zimmer und wirft in drei
+Schüben Nadeln ab, mit jedem Schub werden Zweigspitzen kahl. Die Katze kommt hinter dem Baum
+hervor, sieht dem zweiten Schub zu, springt in den Nadelhaufen und wirft die Nadeln durch die
+Luft, dann angelt sie nach der roten Kugel – der Baum wackelt und der dritte, große Schub rieselt
+auf sie herab. Sie schüttelt sich, da kommt von rechts der Staubsauger: Buckel, Flucht hinter den
+Baum, und der Sauger zieht einmal quer durchs Zimmer und nimmt alle Nadeln mit – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbige Wand und Teppich, der Baum in einer Farbe,
-wenige Lichter, je Schub nur drei bis vier rieselnde Nadeln zugleich; das Häufchen ist eine
-Höhenkarte (höchstens zwei Zeilen). Die kahlen Stellen am Baumrand wachsen zu, während Papa
-davor vorbeigeht – so schließt die Runde, ohne dass man es sieht.
+Die Runde schließt ohne Sprung: Am Ende ist der Boden sauber und das Zimmer leer wie am Anfang;
+die kahlen Spitzen sind wieder grün, sobald die Person mit dem Sauger vor ihnen vorbeigegangen ist
+(der Wechsel geschieht verdeckt).
+
+Sparsam gezeichnet: einfarbige Wand, zwei Zeilen Boden, ein Fenster mit zwei langsamen Flocken;
+Nadeln sind einzelne Pixel, die nur im Flug wechseln, sonst still liegen.
 """
 import math
 
-from basis import B, GELB, HAUT, PINK, Bild, dimmen
+from basis import GELB, GOLD, HAUT, HELLBLAU, PINK, ROT, SCHNEE, B, Bild
 
 NAME = "christbaum_nadelt"
 TITEL = "Der Christbaum nadelt"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-WAND = (12, 8, 30)
-TEPPICH = (50, 40, 72)                         # Zeilen 14–15, gedämpft
-TANNE = (0, 105, 30)
-STAMM = (49, 19, 0)
-STAENDER = (95, 95, 110)
-NADEL = (90, 230, 40)                          # rieselt: hellgrün
-HAUFEN = (110, 150, 0)                         # liegt: trocken, gelblich grün
-LICHT = (255, 200, 80)
-SILBER = (200, 210, 240)
-NACHT = (0, 0, 60)
-SCHNEE_SIMS = (150, 160, 200)
-KUGEL = (0, 160, 255)                          # die wackelnde Kugel
-FELL = (255, 95, 0)                            # rote Katze (leuchtet orange)
-STREIFEN = (120, 35, 0)
-AUGE = (170, 255, 60)
-HAAR = (120, 120, 135)                         # Papa: graue Haare, blauer Pulli, Jogginghose
-PULLI = (0, 70, 220)
-HOSE = (70, 70, 90)
-SCHUH = (150, 0, 30)
-SAUGER = (255, 0, 0)
-ROHR = (150, 150, 170)
-SCHLAUCH = (85, 85, 100)
-DUESE = (120, 120, 135)
-RAD = (60, 60, 70)
+WAND = (20, 6, 26)                             # dunkles Pflaume, kaum sichtbar
+DIELE = (60, 26, 4)                            # Boden: zwei Zeilen Holz, sehr dunkel (sonst orange)
+DIELE_UNTEN = (33, 11, 0)
+TANNE = (0, 110, 32)
+ZWEIG = (70, 34, 6)                            # kahle Spitze
+STAMM = (66, 38, 9)
+NADEL = (150, 215, 30)                         # trockene Nadel: gelbgrün, hebt sich vom Baum ab
+FELL = (255, 105, 0)
+WEISS_FELL = (235, 225, 205)
+AUGE = (0, 0, 0)
+RAHMEN = (62, 62, 96)
+SIMS = (110, 110, 150)
+NACHT = (0, 8, 52)
+ROHR = (140, 140, 165)
+DUESE = (200, 200, 225)
+SCHLAUCH = (90, 90, 115)
+PULLI = HELLBLAU
+HOSE = (64, 64, 120)
+HAAR = (190, 140, 30)
 
-M = 40                                         # linke der beiden mittleren Spalten des Baums
-# halbe Breite je Zeile (Zeile 1…11): Spalten M − k … M + 1 + k, vier Etagen
-STUFEN = [0, 1, 2, 1, 2, 3, 4, 3, 4, 5, 6]
-KUGELN = [(0, 4, PINK), (2, 9, SILBER), (-3, 10, PINK)]                # 2×2: x − M, y
-LICHTER = [(1, 2, 0), (-2, 5, 1), (3, 6, 2), (-1, 8, 0), (5, 10, 1), (0, 11, 2)]   # x − M, y, Gruppe
-HX, HY = M - 5, 8                              # die blaue Kugel hängt an der Spitze des Zweigs darüber
-BODEN = 13                                     # unterste Zeile über dem Teppich
+BX = 13                                        # Mitte des Baums
+BODEN = 13                                     # unterste Zeile über den Dielen
+# Baum: Zeile → halbe Breite (drei Stufen), Zeile 13 ist der Stamm
+REIHEN = {2: 0, 3: 1, 4: 2, 5: 1, 6: 2, 7: 3, 8: 4, 9: 2, 10: 3, 11: 5, 12: 6}
+KUGELN = [(12, 4, PINK), (14, 7, HELLBLAU), (11, 8, GOLD), (13, 10, ROT), (9, 12, HELLBLAU), (15, 12, GELB)]
+PENDEL = (18, 9)                               # rote Kugel an der Spitze der mittleren Stufe (2×2)
 
-# kahle Stellen am Baumrand (Zweigspitzen verlieren ihre Nadeln): (ab Bild, x, y);
-# jede wächst zu, sobald Papa sie verdeckt
-KAHL = [(24, M + 6, 11), (24, M + 7, 11), (30, M - 4, 7), (30, M - 3, 7),
-        (66, M - 5, 10), (66, M - 4, 10), (72, M + 5, 9), (72, M + 4, 9), (79, M - 3, 6),
-        (139, M - 6, 11), (139, M - 5, 11), (144, M + 4, 6)]
+# ── Ablauf ─────────────────────────────────────────────────────────
+SCHUB1, SCHUB2, RUETTELN, SCHUB3 = 6, 56, 134, 136
+KOMMT, HALT, DREHT, SITZT_AB, LAUERT_AB, SPRINGT, SPIELT = 20, 55, 62, 66, 80, 88, 93
+TATZE_BEI = [95, 100, 105, 110, 115]           # Hiebe in den Nadelhaufen
+STEHT_AB = 120
+HIEB_BEI = [122, 127, 132]                     # Hiebe nach der Kugel
+DUCKT, SCHUETTELT, RUHIG, SCHAUT, BUCKELT, FLIEHT = 136, 156, 166, 176, 179, 188
+SAUGER = 168                                   # Düse erscheint rechts, ein Pixel je Bild nach links
 
-# Ablauf (Bildnummern)
-SCHUB1, SCHUB2, SCHUB3 = 20, 62, 136
-PFOTE = [(46, 52), (84, 90)]                   # tippt nach einer Nadel
-SCHLEICHT, DUCKT, SPRINGT, LANDET = 54, 92, 104, 112
-FAUCHT, FLIEHT = 152, 160
-PAPA_AB, PAPA_TEMPO = 138, 0.72
-KOMMT_ZURUECK, SITZT_WIEDER = 216, 246
-SITZ_X, NAH_X, HAUFEN_X = 16, 22, 31           # Plätze der Katze
+# Schübe: (Quelle x, y am Baum, wird kahl, Landespalte oder Platz auf der Katze)
+SCHUEBE = [
+    (SCHUB1, 2, [(17, 8, 1, 21), (19, 12, 1, 23), (15, 4, 1, 20), (16, 7, 0, 25), (18, 11, 0, 22),
+                 (9, 8, 1, 10), (16, 10, 0, 16), (17, 12, 0, 24), (7, 12, 1, 5)]),
+    (SCHUB2, 2, [(16, 7, 1, 22), (18, 11, 1, 24), (14, 3, 1, 21), (15, 6, 0, 26), (18, 12, 1, 23),
+                 (16, 11, 0, 17), (10, 7, 1, 9), (16, 8, 1, 25), (15, 8, 0, 20)]),
+    (SCHUB3, 1, [(17, 12, 1, 29), (11, 4, 1, 19), (16, 10, 1, (22, 8)), (15, 7, 0, 30), (8, 11, 1, 6),
+                 (16, 11, 1, 28), (14, 5, 1, (25, 10)), (17, 11, 1, 31), (15, 10, 0, 18), (14, 9, 0, 15),
+                 (10, 10, 1, 8), (15, 11, 0, (26, 11)), (12, 6, 0, 32), (16, 12, 1, 20), (15, 9, 1, 33)]),
+]
+# Die Katze schlägt Nadeln aus dem Haufen: (Bild, aus Spalte, nach Spalte)
+WUERFE = [(97, 22, 32), (102, 23, 17), (107, 21, 34), (112, 24, 36), (117, 22, 31)]
+ABSCHUETTELN = [(157, 30), (159, 19), (161, 34)]                     # Nadeln aus dem Fell: Bild, Landespalte
 
-# Katze (Blick nach rechts): k Fell, d Streifen, a Auge, t Schwanz
-SITZT = ["....k.k", "....kkk", "....kak", "...kkk.", "..kdkdk", "tkkdkkk"]
-TATZE = ["....k.k", "....kkk", "....kakk", "...kkk.k", "..kdkd..", "tkkdkkk."]
-DUCKT_FIG = [["......k.k", "......kak", "tkkdkdkkk", ".kk...kk."],
-             ["......k.k", "t.....kak", ".kkdkdkkk", ".kk...kk."]]
-SPRUNG = ["......k.k", "tt....kak", "..kdkdkk.", ".k.....k."]
-TOBT = [["..k..k...", "tkdkdkkkk", "..kkkkkak"],
-        ["...k..k..", ".kdkdkkkk", "tkkkkkkak"]]
-FAUCHT_FIG = ["t........", "t.....k.k", "t.kkk.kak", ".kkkkkkk.", ".kdkdkkk.", ".k.k..k.k"]
-RENNT = [["t.......k.k", ".tkkdkdkkak", ".kk.....kk.", "k.........k"],
-         ["........k.k", "ttkkdkdkkak", "...kk.kk...", "....kk....."]]
-GEHT = [["t......k.k", "t......kak", ".kkdkdkkk.", ".kkkkkkk..", ".k.k..k.k."],
-        ["t......k.k", ".t.....kak", ".kkdkdkkk.", ".kkkkkkk..", "..kk..kk.."]]
-KATZE = {"k": FELL, "d": STREIFEN, "a": AUGE, "t": FELL}
+# ── Katze (alle Figuren mit Blick nach rechts; t Schwanz, w weiß, a Auge) ──
+GEHT = [["t.......e.e", "t.......fff", "t.......faf", ".ffffffffff", ".fffffffff.", ".f.f...f.f.", ".f.f...f.f."],
+        ["t.......e.e", "t.......fff", ".t......faf", ".ffffffffff", ".fffffffff.", "..ff...ff..", ".f..f.f..f."]]
+SITZT = [[".....e.e", ".....fff", ".....faf", "...fffff", "..ffffwf", "..ffffwf", "ttffff.f"],
+         [".....e.e", ".....fff", ".....faf", "...fffff", "..ffffwf", "t.ffffwf", ".tffff.f"]]
+TATZE = [[".....e.e..", ".....fff..", ".....faf..", "...fffffff", "..ffffw...", "..ffffw...", "ttffff.f.."],
+         [".....e.e..", ".....fff..", ".....faf..", "...fffff..", "..ffffwf..", "..ffffwfff", "ttffff...."]]
+LAUERT = [["........e.e", ".ff.....fff", "tffffffffaf", "t.fffffffff", "..ff....ff."],
+          [".fff....e.e", "tfff....fff", "tffffffffaf", "..fffffffff", "..ff....ff."]]
+SPRUNG = [".........e.e", "........ffff", "t.fffffffaff", ".tfffffff..f", ".f.........."]
+STEHT = [["..e.e..", "..fff..", "..faf..", "..fffff", "..fwf..", "..fwf..", ".tfff..", "t.f.f..", "t.f.f.."],
+         ["..e.e..", "..fff..", "..faf..", "..fff..", "..fwfff", "..fwf..", ".tfff..", "t.f.f..", "t.f.f.."]]
+BUCKEL = ["t..fff....", "t.fffffe.e", "tfffffffff", ".ffffffaff", ".ff...ff..", ".f.....f..", ".f.....f.."]
+RENNT = [[".........e.e", "tt.......fff", "..tffffffaff", "...fffffff..", ".ff.......ff"],
+         ["........e.e.", "t.......fff.", ".tfffffffaf.", "..fffffff...", "...ff.ff...."]]
+KATZE_FARBEN = {"f": FELL, "t": FELL, "e": FELL, "w": WEISS_FELL, "a": AUGE}
 
-# Papa (Blick nach rechts): h Haar, s Haut, a Auge, j Pulli, b Hose, f Hausschuhe, g Hand
-PAPA = [[".hh.", "hhs.", "hsa.", "jjj.", "jjjj", "jjjg", "jjj.", "bbb.", "bbb.", "b..b", "f..f"],
-        [".hh.", "hhs.", "hsa.", "jjj.", "jjjj", "jjjg", "jjj.", "bbb.", "bbb.", ".bb.", ".ff."]]
-PAPA_FARBEN = {"h": HAAR, "s": HAUT, "a": (40, 20, 10), "j": PULLI, "b": HOSE, "f": SCHUH, "g": HAUT}
-PAPA_Y = 3
-
-
-def versatz(y, dx):
-    """Der Baum schwankt um den Fuß: unterste Etage fest, Mitte um dx, Spitze doppelt."""
-    return 0 if y >= 9 else dx if y >= 5 else 2 * dx
-
-
-def papa_x(f):
-    return round(-6 + (f - PAPA_AB) * PAPA_TEMPO)
+# ── Person mit Bodenstaubsauger (Blick nach links); Spalte 0 ist die Düsenspitze ──
+PERSON = [["..hhh.", "..ash.", "..ssh.", ".jjjjj", ".jjjjj", ".jjjjj", "sjjjjj", ".jjjjj", "..bbb.", "..bbb.",
+           "..b.b.", ".bb.b."],
+          ["..hhh.", "..ash.", "..ssh.", ".jjjjj", ".jjjjj", ".jjjjj", "sjjjjj", ".jjjjj", "..bbb.", "..bbb.",
+           "..bbb.", "..bb.."]]
+PERSON_FARBEN = {"h": HAAR, "a": AUGE, "s": HAUT, "j": PULLI, "b": HOSE}
+KESSEL = [".rrrr.", "rrrrrr", "rrrrrr", ".o..o."]
+KESSEL_FARBEN = {"r": ROT, "o": ROHR}
 
 
-def papa_deckt(f, x, y):
-    """Verdeckt Papa (Körper) in Bild f das Pixel (x, y)?"""
-    if f < PAPA_AB:
-        return False
-    px, zeilen = papa_x(f), PAPA[(f // 4) % 2]
-    dy, dx = y - PAPA_Y, x - px
-    return 0 <= dy < len(zeilen) and 0 <= dx < 4 and zeilen[dy][dx] != "."
+def duese(f):
+    """Spalte der Düsenspitze; vor dem Auftritt weit rechts außerhalb."""
+    return B - (f - SAUGER) if f >= SAUGER else 999
 
 
-ANSTOSS = None                                 # Bild, in dem Papa den Baum streift (unten berechnet)
-for _f in range(PAPA_AB, 255):
-    if papa_x(_f) + 3 >= M - 4:
-        ANSTOSS = _f
-        break
-
-
-def schwanken(f):
-    for start in (LANDET, ANSTOSS):
-        t = f - start
-        if 0 <= t < 12:
-            return 1 if (t // 2) % 2 == 0 else -1
-        if 12 <= t < 24:
-            return (1, 0, -1, 0)[((t - 12) // 3) % 4]
+def ruck(f):
+    """Der Baum ruckt bei jedem Schub um ein Pixel; beim dritten zerrt die Katze an der Kugel."""
+    for start in (SCHUB1, SCHUB2):
+        if f - start in (0, 1, 4, 5):
+            return 1
+    u = f - RUETTELN
+    if 0 <= u < 14:
+        return (1, 1, 0, 0, -1, -1, 0, 0, 1, 1, 0, 0, -1, 0)[u]
     return 0
 
 
-def pendel(f):
-    """Auslenkung der blauen Kugel in Spalten (klingt ab)."""
-    for start, weite, dauer in ((LANDET + 2, 1, 16), (ANSTOSS + 2, 2, 30)):
-        t = f - start
-        if 0 <= t < dauer:
-            return round(weite * (1 - t / dauer) * math.sin(2 * math.pi * t / 8))
-    return 0
+def _lebenslaeufe():
+    """Jede Nadel als Folge von Wegen (t0, t1, von, nach, bogen, im Fell); dazu die kahlen Stellen
+    (x, y) → ab Bild."""
+    stapel, nadeln, kahl = {}, [], {}
+
+    def platz(x):
+        """Nächster freier Platz ab Spalte x: unter dem Baum einer je Spalte, sonst bis drei übereinander."""
+        while abs(x - BX) <= 1 or stapel.get(x, 0) >= (1 if abs(x - BX) <= 6 else 3):
+            x += 1
+        stapel[x] = stapel.get(x, 0) + 1
+        return (x, BODEN + 1 - stapel[x])
+
+    def oberste(x):
+        ort = (x, BODEN + 1 - stapel[x])
+        stapel[x] -= 1
+        return next(n for n in nadeln if n[-1][3] == ort)
+
+    ereignisse = []
+    for start, abstand, liste in SCHUEBE:
+        for i, (sx, sy, wird_kahl, ziel) in enumerate(liste):
+            ereignisse.append((start + 2 + i * abstand, "fall", (sx, sy, wird_kahl, ziel)))
+    ereignisse += [(t, "wurf", (von, nach)) for t, von, nach in WUERFE]
+    fell = []                                                        # Nadeln, die auf der Katze liegen
+    for t, art, daten in sorted(ereignisse, key=lambda e: e[0]):
+        if art == "fall":
+            sx, sy, wird_kahl, ziel = daten
+            if wird_kahl:
+                kahl[(sx, sy)] = t
+            auf_katze = isinstance(ziel, tuple)
+            nach = ziel if auf_katze else platz(ziel)
+            nadel = [(t, t + round(6 + (nach[1] - sy) * 1.1), (sx, sy), nach, 0, auf_katze)]
+            nadeln.append(nadel)
+            if auf_katze:
+                fell.append(nadel)
+        else:
+            von, nach = daten
+            nadel = oberste(von)
+            nadel.append((t, t + 9, nadel[-1][3], platz(nach), 5, False))
+    for nadel, (t, nach) in zip(fell, ABSCHUETTELN):
+        nadel.append((t, t + 7, nadel[-1][3], platz(nach), 3, False))
+    return nadeln, kahl
 
 
-# ── Nadeln: rieseln, liegen, wirbeln, werden gesaugt ────────────────
-# eine fallende Nadel: (Startbild, x, y); sie fällt mit 0,5 Zeilen je Bild und pendelt leicht
-START_HAUFEN = {36: 1, 38: 1, 43: 1, 45: 1}
-FALLEN = [(20, 37, 7), (23, 44, 9), (27, 35, 10), (31, 46, 8), (36, 41, 6), (39, 33, 11),
-          (62, 36, 9), (64, 43, 7), (67, 38, 10), (70, 47, 10), (73, 34, 8), (76, 45, 9),
-          (79, 40, 6), (82, 30, 11),
-          (136, 37, 8), (139, 44, 10), (142, 35, 9), (146, 42, 7)]
+NADELN, KAHL = _lebenslaeufe()
 
 
-def _fall_bahn(t0, x, y0):
-    """Positionen einer fallenden Nadel je Bild ab t0, bis sie unten ist."""
-    bahn, k = [], 0
-    while True:
-        y = y0 + k * 0.5
-        if y >= BODEN:
-            return bahn
-        sx = x + (1 if (k // 3) % 4 == 1 else -1 if (k // 3) % 4 == 3 else 0)
-        bahn.append((t0 + k, sx, int(y)))
-        k += 1
+def nadel_ort(nadel, f):
+    """(x, y, fliegt) oder None, solange die Nadel noch am Baum hängt oder schon aufgesaugt ist."""
+    ort = None
+    for t0, t1, von, nach, bogen, im_fell in nadel:
+        if f < t0:
+            break
+        if f >= t1:
+            ort = (nach[0], nach[1], im_fell)                        # liegt (im Fell: vor der Katze)
+        else:
+            a = (f - t0) / (t1 - t0)
+            x = von[0] + (nach[0] - von[0]) * a
+            y = von[1] + (nach[1] - von[1]) * a ** 1.3 - bogen * math.sin(math.pi * a)
+            ort = (round(x), round(y), True)
+    if ort and not ort[2]:
+        d = duese(f) - ort[0]
+        if d <= 1:
+            return None                                              # aufgesaugt
+        if d <= 3:
+            return (ort[0] + d - 1, BODEN, True)                     # wird zur Düse gezogen
+    return ort
 
 
-def _simulieren():
-    """Häufchen (x → Höhe) und fliegende Nadeln für jedes Bild."""
-    flug = []                                  # (Bild → (x, y)), Landeplatz x, Landebild
-    for t0, x, y0 in FALLEN:
-        bahn = _fall_bahn(t0, x, y0)
-        flug.append(({t: (bx, by) for t, bx, by in bahn}, x, bahn[-1][0] + 1))
-    for i, x in enumerate(sorted(START_HAUFEN)):    # Anstoß: rieseln hinter Papa auf den gesaugten Boden
-        t0 = ANSTOSS + 2 + i * 3
-        bahn = _fall_bahn(t0, x, 9 + i % 2)
-        flug.append(({t: (bx, by) for t, bx, by in bahn}, x, bahn[-1][0] + 1))
-    haufen = dict(START_HAUFEN)
-    zustaende = []
-    wirbel = []
-    for f in range(255):
-        if f == LANDET:                        # die Katze landet: alles fliegt auf und verteilt sich
-            alle = sorted(x for x, h in haufen.items() for _ in range(h))
-            haufen = {}
-            ziele = [20 + sum((2, 1, 3, 2, 2, 1, 3)[j % 7] for j in range(i)) for i in range(len(alle))]
-            for i, x in enumerate(alle):
-                ziel = ziele[i % len(ziele)]
-                dauer = 10 + i % 4 * 2
-                hoehe = 3 + (i * 7) % 4
-                bahn = {}
-                for k in range(dauer):
-                    s = k / dauer
-                    bahn[f + k] = (round(x + (ziel - x) * s), round(BODEN - hoehe * 4 * s * (1 - s)))
-                wirbel.append((bahn, ziel, f + dauer))
-        for bahn, x, ende in flug + wirbel:
-            if f == ende:
-                haufen[x] = haufen.get(x, 0) + 1
-        if f >= PAPA_AB:                       # die Düse saugt, was unter ihr liegt
-            d = papa_x(f) + 7
-            for x in (d - 1, d, d + 1, d + 2):
-                haufen.pop(x, None)
-        fliegend = [bahn[f] for bahn, x, ende in flug + wirbel if f in bahn]
-        zustaende.append((dict(haufen), fliegend))
-    assert not any(kahl_offen(254, x, y, t0) for t0, x, y in KAHL)
-    assert zustaende[-1][0] == START_HAUFEN and not zustaende[-1][1], zustaende[-1]
-    return zustaende
-
-
-# ── Zeichnen ───────────────────────────────────────────────────────
-def kahl_offen(f, x, y, t0):
-    """Ist die kahle Stelle in Bild f zu sehen? Ab t0 offen, bis Papa sie zum ersten Mal verdeckt."""
-    if f < t0:
-        return False
-    for g in range(max(t0, PAPA_AB), f + 1):
-        if papa_deckt(g, x + versatz(y, schwanken(g)), y):
-            return False
-    return True
-
-
-def baum(bild, f, dx):
-    for r, k in enumerate(STUFEN):
-        y = 1 + r
-        bild.rechteck(M - k + versatz(y, dx), y, 2 + 2 * k, 1, TANNE)
-    for t0, x, y in KAHL:
-        if kahl_offen(f, x, y, t0):
-            bild.setze(x + versatz(y, dx), y, WAND)
-    bild.rechteck(M + 2 * dx, 0, 2, 1, GELB)                         # Stern auf der Spitze
+def baum(bild, f):
+    dx = ruck(f)
+    for y, halb in REIHEN.items():
+        for x in range(BX - halb, BX + halb + 1):
+            ab = KAHL.get((x, y))
+            # kahl, bis die Person (ihre geschlossene Spalte, Düse + 9) davor steht
+            ist_kahl = ab is not None and ab <= f < SAUGER + B + 9 - x
+            bild.setze(x + dx, y, ZWEIG if ist_kahl else TANNE)
     for x, y, farbe in KUGELN:
-        bild.rechteck(M + x + versatz(y, dx), y, 2, 2, farbe)
-    for x, y, gruppe in LICHTER:                                     # Lichterkette: eine Gruppe ruht
-        bild.setze(M + x + versatz(y, dx), y, dimmen(LICHT, 0.4) if (f // 17) % 3 == gruppe else LICHT)
-    kx = HX + versatz(HY, dx) + pendel(f)                            # die blaue Kugel hängt am Zweig
-    bild.rechteck(kx, HY, 2, 2, KUGEL)
-    bild.rechteck(M - 1, 12, 4, 2, STAENDER)
-    bild.rechteck(M, 12, 2, 1, STAMM)
+        bild.setze(x + dx, y, farbe)
+    bild.setze(BX + dx, 0, GOLD)                                     # Stern
+    bild.rechteck(BX - 1 + dx, 1, 3, 1, GOLD)
+    bild.rechteck(BX - 1, BODEN, 3, 1, STAMM)
+    stoss = -1 if any(0 <= f - t < 3 for t in HIEB_BEI) else 0       # die Kugel pendelt vom Hieb weg
+    bild.rechteck(PENDEL[0] + dx + stoss, PENDEL[1], 2, 2, ROT)
 
 
-def fenster(bild):
-    """Fenster links: draußen Nacht, Schnee auf dem Sims."""
-    bild.rechteck(4, 3, 8, 6, NACHT)
-    bild.rechteck(4, 8, 8, 1, SCHNEE_SIMS)
+def fenster(bild, f):
+    bild.rechteck(46, 2, 11, 8, RAHMEN)
+    bild.rechteck(47, 3, 4, 6, NACHT)
+    bild.rechteck(52, 3, 4, 6, NACHT)
+    bild.rechteck(46, 9, 11, 1, SIMS)
+    for x, phase, runde in ((48, 0, 51), (54, 30, 85)):
+        y = 2 + (f + phase) % runde * 8.5 / runde                    # langsame Flocken hinter der Scheibe
+        if 3 <= round(y) <= 8:
+            bild.setze(x, round(y), SCHNEE)
 
 
-def katze(bild, x0, zeilen, unten=BODEN):
-    bild.figur(x0, unten - len(zeilen) + 1, zeilen, KATZE)
+def katze(f):
+    """(Figur, x, gespiegelt, hinter dem Baum) oder None; gespiegelt = Blick nach links."""
+    if f < KOMMT:
+        return None
+    if f < HALT:
+        return GEHT[(f // 3) % 2], f - KOMMT - 11, False, True
+    if f < DREHT:
+        return GEHT[0], 24, False, False
+    if f < SITZT_AB:
+        return GEHT[0], 24, True, False
+    if f < LAUERT_AB:
+        return SITZT[(f // 6) % 2], 25, True, False
+    if f < SPRINGT:
+        return LAUERT[(f // 2) % 2], 25, True, False
+    if f < SPIELT:
+        return SPRUNG, 25 - (f - SPRINGT), True, False
+    if f < STEHT_AB - 2:
+        for t in TATZE_BEI:
+            if 0 <= f - t < 4:
+                return TATZE[(f - t) // 2], 21, True, False
+        return SITZT[0], 23, True, False
+    if f < STEHT_AB:
+        return SITZT[0], 22, True, False
+    if f < DUCKT:
+        return STEHT[1 if any(0 <= f - t < 2 for t in HIEB_BEI) else 0], 20, True, False
+    if f < SCHUETTELT:
+        return SITZT[0], 21, True, False
+    if f < RUHIG:
+        return SITZT[0], 21 + f % 2, True, False                    # schüttelt sich
+    if f < SCHAUT:
+        return SITZT[(f // 6) % 2], 21, True, False
+    if f < BUCKELT:
+        return SITZT[0], 21, False, False
+    if f < FLIEHT:
+        return BUCKEL, 20, False, False
+    x = 20 - 2 * (f - FLIEHT)
+    return (RENNT[(f // 2) % 2], x, True, True) if x > -13 else None
 
 
-def katze_zeichnen(bild, f):
-    if f < SCHLEICHT or f >= SITZT_WIEDER:                           # sitzt auf ihrem Platz
-        figur = TATZE if any(a <= f < b for a, b in PFOTE) else SITZT
-        katze(bild, SITZ_X, figur)
-        if f % 15 < 5:                                               # Schwanzspitze zuckt
-            bild.setze(SITZ_X, BODEN, WAND)
-            bild.setze(SITZ_X, BODEN - 1, FELL)
-    elif f < SCHLEICHT + 8:                                          # rückt näher heran
-        x = SITZ_X + round((NAH_X - SITZ_X) * (f - SCHLEICHT) / 8)
-        katze(bild, x - 2, GEHT[(f // 2) % 2])
-    elif f < DUCKT:
-        figur = TATZE if any(a <= f < b for a, b in PFOTE) else SITZT
-        katze(bild, NAH_X, figur)
-    elif f < SPRINGT:                                                # duckt sich, wackelt mit dem Po
-        katze(bild, NAH_X - 1, DUCKT_FIG[((f - DUCKT) // 2) % 2 if f >= DUCKT + 3 else 0])
-    elif f < LANDET:                                                 # Sprung ins Häufchen
-        s = (f - SPRINGT) / (LANDET - SPRINGT)
-        x = round(NAH_X - 1 + (HAUFEN_X - NAH_X + 1) * s)
-        katze(bild, x, SPRUNG, round(BODEN - 5 * 4 * s * (1 - s)))
-    elif f < FAUCHT:                                                 # tobt in den Nadeln
-        katze(bild, HAUFEN_X, TOBT[(f // 4) % 2])
-    elif f < FLIEHT:                                                 # hört den Sauger: Fell gesträubt
-        katze(bild, HAUFEN_X, FAUCHT_FIG)
-    else:                                                            # flüchtet nach rechts
-        x = HAUFEN_X + round((f - FLIEHT) * 2.2)
-        if x < B:
-            katze(bild, x, RENNT[(f // 2) % 2])
-        if KOMMT_ZURUECK <= f:                                       # … und kommt von links zurück
-            x = round(-10 + (SITZ_X + 10) * (f - KOMMT_ZURUECK) / (SITZT_WIEDER - KOMMT_ZURUECK))
-            katze(bild, x, GEHT[(f // 3) % 2])
+def katze_zeichnen(bild, k):
+    figur, x, gespiegelt, _ = k
+    y = BODEN + 1 - len(figur)
+    if figur is SPRUNG:
+        y -= {25: 1, 24: 3, 23: 3, 22: 2}.get(x, 0)                  # Bogen des Sprungs
+    bild.figur(x, y, figur, KATZE_FARBEN, spiegeln=gespiegelt)
 
 
-def papa_zeichnen(bild, f):
-    if f < PAPA_AB:
+def sauger(bild, f):
+    n = duese(f)
+    if n > B:
         return
-    x = papa_x(f)
-    if x - 9 >= B:
-        return
-    ruckeln = (f // 2) % 2                                           # der Sauger brummt
-    bild.rechteck(x - 9, 10 + ruckeln, 5, 3 - ruckeln, SAUGER)       # Kessel, dahinter
-    bild.rechteck(x - 8, 9 + ruckeln, 3, 1, SAUGER)
-    bild.setze(x - 9, BODEN, RAD)
-    bild.setze(x - 5, BODEN, RAD)
-    for sx, sy in ((x - 4, 10), (x - 3, 9), (x - 2, 8), (x - 1, 8)):  # Schlauch zur Hand
-        bild.setze(sx, sy, SCHLAUCH)
-    for sx, sy in ((x + 4, 9), (x + 5, 10), (x + 5, 11), (x + 6, 12)):  # Rohr zur Düse
-        bild.setze(sx, sy, ROHR)
-    bild.rechteck(x + 6, BODEN, 3, 1, DUESE)
-    bild.figur(x, PAPA_Y, PAPA[(f // 4) % 2], PAPA_FARBEN)
+    bild.linie(n + 14, 9, n + 12, 7, SCHLAUCH)                       # Schlauch vom Kessel zur Hand
+    bild.figur(n + 15, 10, KESSEL, KESSEL_FARBEN)
+    bild.linie(n + 3, 12, n + 7, 8, ROHR)                            # Saugrohr
+    bild.rechteck(n, BODEN, 4, 1, DUESE)
+    bild.figur(n + 7, 2, PERSON[(f // 4) % 2], PERSON_FARBEN)
 
 
 def bilder():
-    zustaende = _simulieren()
     liste = []
     for f in range(255):
         bild = Bild(WAND)
-        bild.rechteck(0, 14, B, 2, TEPPICH)
-        fenster(bild)
-        dx = schwanken(f)
-        baum(bild, f, dx)
-        haufen, fliegend = zustaende[f]
-        for x, h in haufen.items():
-            bild.rechteck(x, BODEN - h + 1, 1, h, HAUFEN)
-        katze_zeichnen(bild, f)
-        for x, y in fliegend:
-            bild.setze(x, y, NADEL)
-        papa_zeichnen(bild, f)
+        fenster(bild, f)
+        bild.rechteck(0, 14, B, 1, DIELE)
+        bild.rechteck(0, 15, B, 1, DIELE_UNTEN)
+        k = katze(f)
+        if k and k[3]:                                               # läuft hinter dem Baum durch
+            katze_zeichnen(bild, k)
+        baum(bild, f)
+        orte = [o for o in (nadel_ort(n, f) for n in NADELN) if o]
+        for x, y, fliegt in orte:                                    # liegende Nadeln (die Katze sitzt darauf)
+            if not fliegt:
+                bild.setze(x, y, NADEL)
+        if k and not k[3]:
+            katze_zeichnen(bild, k)
+        for x, y, fliegt in orte:                                    # fallende und geworfene davor
+            if fliegt:
+                bild.setze(x, y, NADEL)
+        sauger(bild, f)
         liste.append(bild)
     return liste

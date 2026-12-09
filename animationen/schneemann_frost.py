@@ -1,369 +1,376 @@
-"""Nachtfrost: Abend nach dem Tauwetter – ein schiefer, halb zerlaufener Schneemann steht in
-Pfützen, von der Nase tropft es. Die Nacht kommt, der Mond geht auf, Frost glitzert, die Pfützen
-frieren vom Rand her zu hellblauen Eisflächen, und der Schneemann richtet sich knirschend in zwei
-Rucken wieder auf. Am Morgen kommen drei Kinder gerannt und schlittern jubelnd über das Eis: eines
-dreht mitten auf der Bahn eine Pirouette, eines plumpst auf den Hosenboden – der Schneemann grinst
-breit. Dann rennen alle davon, die Sonne wärmt, das Eis taut wieder zu Pfützen, der Schneemann
-sackt zusammen, und es wird Abend wie am Anfang. Kein Text – 255 Bilder.
+"""Nachtfrost: Am Abend nach dem Tauwetter hängt der große Schneemann schief und zusammengesackt
+in seiner Pfütze, der Hut rutscht, von der Möhrennase tropft es, daneben steht ein Teich aus
+Schmelzwasser. Die Nacht kommt, der Mond zieht über den Himmel, und der Frost kriecht glitzernd von
+beiden Ufern über das Wasser, bis alles Eis ist. Die Pfütze unter dem Schneemann friert fest, er
+richtet sich in drei Rucken wieder auf, an der Nase hängt ein Eiszapfen. Am Morgen geht die Sonne
+auf, und drei Kinder kommen angeschlittert: das erste bis vor den Schneemann, das zweite dreht eine
+Pirouette, das dritte rudert mit den Armen und landet auf dem Hosenboden. Der Schneemann winkt.
+Dann schlittern alle drei hintereinander davon, die Sonne sinkt, das Eis taut von der Mitte her
+wieder auf, und der Schneemann sackt zusammen wie am Anfang. Kein Text – 255 Bilder.
 
-0–36     Abend, der Schneemann hängt schief, Tropfen fallen in die Pfütze
-36–118   Nacht: Mond, drei Sterne; 64–96 frieren die Pfützen, Frost glitzert
-90/100   der Schneemann richtet sich in zwei Rucken auf, Eiskrümel springen ab
-118–134  Morgendämmerung, die Sonne geht auf
-132–212  die Kinder schlittern (160–180 Pirouette, 196 plumpst eines), der Schneemann grinst
-208–250  die Kinder rennen nach rechts davon; 222–248 taut das Eis, der Schneemann sackt zusammen
+0–40     Abend: schiefer Schneemann wackelt, drei Tropfen fallen, Wellen auf dem Wasser
+12–34    es wird Nacht, 22–106 zieht der Mond von links nach rechts
+40–88    der Teich friert von den Ufern zur Mitte; 56/68/80 richtet sich der Schneemann auf
+94–112   Morgen, 104–250 zieht die Sonne
+108–198  die Kinder schlittern (158–176 Pirouette, 176 Sturz), der Schneemann winkt
+198–224  alle drei schlittern nach rechts davon
+220–252  das Eis taut, 234/242/250 sackt der Schneemann zusammen
 
-Die Runde schließt ohne Sprung: Bild 254 ist wieder Abend mit Pfützen und schiefem Schneemann,
-die Tropfen fallen im Takt von 17 Bildern (Teiler von 255).
+Die Runde schließt ohne Sprung: Bild 254 ist wieder Abend mit Wasser und schiefem Schneemann;
+Tropfen (17 Bilder), Wellen (15) und Wackeln sind auf die Runde abgestimmt.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbiger Himmel in wenigen deutlichen Stufen,
-Boden und Eis als waagerechte Bänder, Kinder drei Spalten breit, drei Sterne, sparsames Glitzern;
-Hut und Äste sehr dunkel (Braun leuchtet auf den LEDs sonst orange).
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert. Darum einfarbiger Himmel, Schnee und Teich als waagerechte Bänder, drei
+Sterne, wenige Glanzlichter; die Bytes gehen an den Schneemann und die Kinder.
 """
-from basis import B, GELB, HAUT, NACHTBLAU, ORANGE, PINK, ROT, WEISS, Bild, dimmen
+from basis import B, GELB, HAUT, NACHTBLAU, ORANGE, PINK, ROT, WEISS, Bild, mischen
 
 NAME = "schneemann_frost"
 TITEL = "Nachtfrost am Schneemann"
-MODELL = "Opus 5.5 hoch"
-
-RUNDE = 255
-BODEN = 13                                     # Oberkante des Bodens
-FUSS = 12                                      # unterste Zeile der Figuren
+MODELL = "Fable xhigh"
 
 # ── Farben ─────────────────────────────────────────────────────────
-ABEND = (30, 12, 50)
-DAEMMER = (14, 5, 36)
-FRUEH = (75, 30, 55)                           # Morgenrot
-MORGEN = (25, 45, 105)
-TAG = (20, 55, 120)
-SPAET = (40, 30, 85)
-# Himmel je Abschnitt: (bis Bild, Farbe, Helligkeit des Bodens)
-HIMMEL = [(24, ABEND, 0.7), (36, DAEMMER, 0.6), (118, NACHTBLAU, 0.5), (126, FRUEH, 0.7),
-          (134, MORGEN, 0.85), (228, TAG, 1.0), (240, SPAET, 0.8), (RUNDE, ABEND, 0.7)]
-KANTE = (190, 200, 235)                        # Schneeoberfläche
-SCHNEE_UNTEN = (78, 90, 140)
-WASSER = (15, 45, 120)                         # Pfütze
-WASSER_UNTEN = (5, 25, 80)
-EIS = (120, 210, 255)                          # gefrorene Pfütze
-EIS_UNTEN = (40, 130, 220)
-TROPFEN = (120, 220, 255)
-SCHNEEBALL = (235, 240, 255)
-SCHATTEN = (150, 165, 215)
-KOHLE = (0, 0, 0)
-HUT = (40, 15, 0)                              # sehr dunkles Braun …
-HUTBAND = ROT                                  # … mit rotem Band, damit er sich vom Nachthimmel abhebt
-ZWEIG = (55, 22, 0)
+ABEND = (38, 10, 45)                           # Himmel nach dem Tauwetter
+ROSA = (60, 18, 50)                            # Morgenrot
+TAG = (6, 28, 85)
+GLUT = (62, 16, 30)                            # Sonnenuntergang
+KANTE_NACHT, KANTE_TAG = (95, 105, 160), (185, 195, 235)      # Oberkante des Schnees
+SCHNEE_NACHT, SCHNEE_TAG = (38, 46, 86), (70, 82, 130)        # Schneefläche, gedämpft
+WASSER = (0, 22, 78)
+WELLE = (25, 70, 150)
+EIS = (45, 115, 180)
+EIS_HELL = (150, 205, 250)
+KOERPER = (225, 232, 255)                      # Schneemann
+SCHATTEN = (120, 135, 195)
+HUT = (170, 0, 30)
+SCHAL = (0, 190, 60)
+AST = (70, 36, 8)                              # dunkel, sonst leuchtet es orange
 MOND = (240, 230, 170)
-SONNE = (255, 200, 40)
 STERN = (255, 240, 200)
-MONDSICHEL = [".mm", "mm.", "mm.", ".mm"]
-SONNENBALL = [".ss.", "ssss", "ssss", ".ss."]
-STERNE = [(25, 1, 0, 17), (38, 4, 6, 17), (47, 0, 11, 17)]          # x, y, Phase, Periode
-GLITZER = [(5, 13, 0), (22, 13, 3), (29, 14, 6), (41, 13, 2), (52, 13, 5), (11, 9, 4), (36, 14, 8)]
+HOSE = (36, 28, 36)
+AUGE = (50, 25, 10)
 
-# Pfützen (Spalten von–bis, je zwei Zeilen tief); die erste liegt um den Fuß des Schneemanns
-PFUETZEN = [(2, 16), (19, 30), (34, 47)]
-FRIERT, GEFROREN = 64, 96                      # Eis wächst vom Rand zur Mitte
-TAUT, GETAUT = 222, 248                        # Wasser breitet sich von der Mitte aus
+STERNE = [(20, 1, 0, 34), (39, 7, 9, 51), (60, 4, 20, 34)]         # x, y, Phase, Periode
 
-CX = 9                                         # Mitte des Schneemanns
+# ── Teich ──────────────────────────────────────────────────────────
+TEICH = {12: (22, 59), 13: (20, 61), 14: (21, 60)}            # Zeile → erste, letzte Spalte
+MITTE = 40.5
+ZACKEN = {12: 0.0, 13: -3.0, 14: -1.0}                         # die mittlere Zeile friert voraus
+GLANZ = [(28, 12), (27, 13), (50, 13), (49, 14)]
+FUNKEN = [(24, 13), (36, 12), (49, 14), (58, 13), (31, 14), (46, 12)]
+PFUETZE = (1, 18)                              # unter dem Schneemann, Zeile 14
+
+# ── Kinder: Mütze, Jacke, Schal ────────────────────────────────────
+KINDER = [(ROT, (0, 100, 255), GELB), (PINK, (0, 190, 70), ORANGE), (GELB, (190, 40, 255), (0, 220, 220))]
+
+# alle Figuren 7 breit, 8 hoch, Blick nach links; g Handschuh, s Schal, b Bein
+GLEIT_A = ["..mmm..", "..mmm..", "..ahh..", "..sssss", "gjjjjjg", "..jjj..", ".bb.b..", "bb...b."]
+GLEIT_B = ["..mmm..", "..mmm..", "..ahh.g", "..sssj.", ".jjjj..", "g.jjj..", ".bb.b..", "bb...b."]
+GLEIT_C = ["..mmm..", "..mmm..", "g.ahh..", ".jsssss", "..jjjj.", "..jjj.g", ".bb.b..", "bb...b."]
+GLEITEN = [GLEIT_A, GLEIT_B, GLEIT_A, GLEIT_C]
+STEHT = ["..mmm..", "..mmm..", "..aha..", "..sss..", ".jjjjj.", ".gjjjg.", "..b.b..", "..b.b.."]
+JUBEL = ["g.mmm.g", ".jmmmj.", "..aha..", "..sss..", "..jjj..", "..jjj..", "..b.b..", "..b.b.."]
+DREH_SEITE = ["..mmm..", "..mmm..", "..ahh..", "..ssss.", "gjjjjjg", "..jjj..", "..bb...", "...b..."]
+DREH_VORN = ["..mmm..", "..mmm..", "..aha..", "..sss..", "gjjjjjg", "..jjj..", "...b...", "...b..."]
+DREH_RUECK = ["..mmm..", "..mmm..", "..mmm..", "..sss..", "gjjjjjg", "..jjj..", "...b...", "...b..."]
+STURZ = ["...mmm.", "g..mmmg", ".j.ahhj", "..jsss.", "...jjj.", "..bjjj.", ".bb....", "bb....."]
+SITZT_A = [".......", ".......", ".......", "..mmm..", "..mmm..", "g.ahh.g", ".jsssj.", "bbbjjj."]
+SITZT_B = [".......", ".......", ".......", "..mmm..", "..mmm..", "..ahh..", "..sssj.", "bbbjjjg"]
+
+KIND_Y = 6                                     # Oberkante der Kinder, Füße auf Zeile 13
+START1, START2, START3, ABFAHRT = 108, 130, 160, 198
+HALT1, HALT2, HALT3 = 21, 31, 45               # hier bleiben die drei stehen
 
 
-def zustand(f):
-    for bis, farbe, hell in HIMMEL:
-        if f < bis:
-            return farbe, hell
-    return HIMMEL[-1][1:]
+def stufe(a, b, t, n=4):
+    """Mischt in deutlichen Stufen (feine Verläufe sieht man auf der Matrix nicht)."""
+    return mischen(a, b, round(max(0.0, min(1.0, t)) * n) / n)
 
 
-# ── Hintergrund ────────────────────────────────────────────────────
-def himmel(bild, f):
-    if 40 <= f < 116:                                                # Mond geht auf und unter
-        y = 3 + max(0, 46 - f) // 2 + max(0, f - 110) // 2
-        bild.figur(54, y - 1, MONDSICHEL, {"m": MOND})
-        for x, y0, phase, periode in STERNE:
-            if (f + phase) % periode < 12:
-                bild.setze(x, y0, STERN if (f + phase) % periode < 8 else dimmen(STERN, 0.5))
-    if 120 <= f < 244:                                               # Sonne steigt und sinkt
-        y = 2 + max(0, 128 - f) // 2 + max(0, f - 232) // 2
-        bild.figur(55, y - 1, SONNENBALL, {"s": SONNE})
+def himmel(f):
+    if f < 12:
+        return ABEND
+    if f < 34:
+        return stufe(ABEND, NACHTBLAU, (f - 12) / 22)
+    if f < 92:
+        return NACHTBLAU
+    if f < 101:
+        return stufe(NACHTBLAU, ROSA, (f - 92) / 9, 3)
+    if f < 112:
+        return stufe(ROSA, TAG, (f - 101) / 11, 3)
+    if f < 212:
+        return TAG
+    if f < 236:
+        return stufe(TAG, GLUT, (f - 212) / 24)
+    return stufe(GLUT, ABEND, (f - 236) / 18)
+
+
+def licht(f):
+    """Helligkeit des Schnees: 0 Nacht, 1 Tag, am Abend dazwischen."""
+    if f < 12:
+        return 0.5
+    if f < 34:
+        return 0.5 - 0.5 * (f - 12) / 22
+    if f < 94:
+        return 0.0
+    if f < 112:
+        return (f - 94) / 18
+    if f < 220:
+        return 1.0
+    return 1.0 - 0.5 * (f - 220) / 34
 
 
 def eis_anteil(f):
-    """0 = Wasser, 1 = ganz gefroren."""
-    if f < FRIERT or f >= GETAUT:
+    if f < 40:
         return 0.0
-    if f < GEFROREN:
-        return (f - FRIERT) / (GEFROREN - FRIERT)
-    if f < TAUT:
+    if f < 88:
+        return (f - 40) / 48
+    if f < 220:
         return 1.0
-    return 1 - (f - TAUT) / (GETAUT - TAUT)
+    if f < 252:
+        return 1.0 - (f - 220) / 32
+    return 0.0
 
 
-def boden(bild, f, hell):
-    bild.rechteck(0, BODEN, B, 1, dimmen(KANTE, hell))
-    bild.rechteck(0, BODEN + 1, B, 3, dimmen(SCHNEE_UNTEN, hell))
+def ist_eis(x, y, anteil):
+    if anteil <= 0:
+        return False
+    return abs(x - MITTE) >= 23 * (1 - anteil) + ZACKEN[y]
+
+
+def gestirn(bild, f):
+    if 22 <= f < 106:                                                # Mondsichel
+        t = (f - 22) / 84
+        x, y = round(28 + 28 * t), round(2 + 9 * (2 * t - 1) ** 2)
+        bild.figur(x - 1, y - 2, [".mm.", "mm..", "mm..", "mm..", ".mm."], {"m": MOND})
+    if 104 <= f < 250:                                               # Sonne, abends rot
+        t = (f - 104) / 146
+        x, y = round(22 + 36 * t), round(1 + 10 * (2 * t - 1) ** 4)       # flacher Bogen über den Köpfen
+        farbe = (255, 190, 40) if f < 208 else stufe((255, 190, 40), (230, 50, 0), (f - 208) / 30, 3)
+        bild.figur(x - 2, y - 1, [".ss.", "ssss", "ssss", ".ss."], {"s": farbe})
+
+
+def boden(bild, f):
+    hell = round(licht(f) * 4) / 4
+    kante, schnee = mischen(KANTE_NACHT, KANTE_TAG, hell), mischen(SCHNEE_NACHT, SCHNEE_TAG, hell)
+    bild.rechteck(0, 11, B, 1, kante)
+    bild.rechteck(0, 12, B, 4, schnee)
     anteil = eis_anteil(f)
-    for von, bis in PFUETZEN:
-        halb = (bis - von + 1) / 2
-        mitte = (von + bis) / 2
-        for x in range(von, bis + 1):
-            vom_rand = halb - abs(x - mitte)                         # 0.5 am Rand … halb in der Mitte
-            if f < TAUT:
-                eis = vom_rand <= anteil * halb + 0.5 and anteil > 0
+    friert = 40 <= f < 88
+    for y, (x0, x1) in TEICH.items():
+        for x in range(x0, x1 + 1):
+            if not ist_eis(x, y, anteil):
+                bild.setze(x, y, WASSER)
+            elif not ist_eis(x + (1 if x < MITTE else -1), y, anteil):   # Rand des Eises
+                bild.setze(x, y, WEISS if friert and (f + y) % 2 == 0 else EIS_HELL)
             else:
-                eis = abs(x - mitte) >= (1 - anteil) * halb - 0.5 and anteil > 0
-            if eis:                                                  # Eis leuchtet auch nachts hell
-                bild.setze(x, BODEN, dimmen(EIS, max(hell, 0.85)))
-                bild.setze(x, BODEN + 1, dimmen(EIS_UNTEN, max(hell, 0.85)))
-            else:
-                bild.setze(x, BODEN, dimmen(WASSER, max(hell, 0.7)))
-                bild.setze(x, BODEN + 1, dimmen(WASSER_UNTEN, max(hell, 0.7)))
-        if anteil == 0 and hell < 0.8:                               # Himmel spiegelt sich
-            bild.setze(round(mitte), BODEN, dimmen(SCHATTEN, 0.8))
-    if 70 <= f < 124:                                                # Frost glitzert
-        for x, y, phase in GLITZER:
-            if (f + phase * 3) % 11 < 2:
+                bild.setze(x, y, EIS)
+    for k, (x, y) in enumerate([(28, 12), (47, 14)]):    # Wellen auf dem Wasser
+        x += (f // 5 + k) % 3 * (1 if k % 2 else -1)
+        for dx in range(3):
+            if bild.hole(x + dx, y) == WASSER:
+                bild.setze(x + dx, y, WELLE)
+    for x, y in GLANZ:                                               # fester Glanz auf dem Eis
+        if bild.hole(x, y) == EIS:
+            bild.setze(x, y, EIS_HELL)
+    if 56 <= f < 108:                                                # Frost funkelt in der Nacht
+        for k, (x, y) in enumerate(FUNKEN):
+            if (f + k * 5) % 30 < 2 and bild.hole(x, y) == EIS:
                 bild.setze(x, y, WEISS)
-    if 134 <= f < TAUT and (f // 3) % 9 < 2:                         # Sonne blitzt auf dem Eis
-        bild.setze(24 + (f // 27) % 3 * 7, BODEN, WEISS)
-
-
-def tropfen(bild, f, neigung):
-    """Von der Nase tropft es, solange der Schneemann taut (Takt 17 teilt 255)."""
-    if neigung < 2 or FRIERT - 4 <= f < TAUT:                       # bei Frost tropft nichts
-        return
-    t = f % 17
-    nase_x, nase_y = CX + neigung + 3, 6
-    if t < 7:
-        bild.setze(nase_x, nase_y + 1 + t, TROPFEN)
-    elif t < 10:                                                     # Ring in der Pfütze
-        bild.setze(nase_x - 1, BODEN, TROPFEN)
-        bild.setze(nase_x + 1, BODEN, TROPFEN)
+    pfuetze_eis = 50 <= f < 234                                      # Pfütze unter dem Schneemann
+    bild.rechteck(PFUETZE[0], 14, PFUETZE[1] - PFUETZE[0] + 1, 1, EIS if pfuetze_eis else WASSER)
+    if 50 <= f < 54:
+        bild.setze(PFUETZE[0] + (f - 50) * 5, 14, WEISS)
 
 
 # ── Schneemann ─────────────────────────────────────────────────────
-def neigung_bei(f):
-    """2 = schief und eingesackt, 1 = halb, 0 = aufrecht."""
-    if f < 90 or f >= 246:
+def schieflage(f):
+    """0 aufrecht … 3 zusammengesackt."""
+    if f < 56 or f >= 250:
+        return 3
+    if f < 68 or f >= 242:
         return 2
-    if f < 100 or f >= 236:
+    if f < 80 or f >= 234:
         return 1
     return 0
 
 
-def kugel(bild, x0, y0, zeilen):
-    bild.figur(x0, y0, zeilen, {"w": SCHNEEBALL, "s": SCHATTEN})
+def kopf_dx(f):
+    lage = schieflage(f)
+    if lage == 3 and f < 56 and f % 16 >= 8:                         # wackelt, solange es taut
+        return 2
+    return lage
+
+
+def nasenspitze(f):
+    lage, kdx = schieflage(f), kopf_dx(f)
+    sink = (0, 1, 1, 2)[lage]
+    return 13 + kdx, 6 + sink + (1 if lage == 3 else 0)
+
+
+def ball(bild, zeilen):
+    for y, x0, x1 in zeilen:
+        for x in range(x0, x1 + 1):
+            bild.setze(x, y, KOERPER)
 
 
 def schneemann(bild, f):
-    n = neigung_bei(f)
-    m = 1 if n else 0                                                # Versatz der mittleren Kugel
-    sack = 1 if n == 2 else 0                                        # eingesackt: alles oben tiefer
-    kugel(bild, CX - 4, 9, [".wwwwwww.", "wwwwwwwws", "wwwwwwwws", ".wwwwwss."])
-    if sack:
-        kugel(bild, CX - 3 + m, 7, ["wwwwwws", ".wwwss."])
+    lage, kdx = schieflage(f), kopf_dx(f)
+    sink = (0, 1, 1, 2)[lage]
+    bdx = (0, 0, 1, 1)[lage]
+    sdx = (kdx + bdx + 1) // 2
+    # untere Kugel: beim Tauen flacher und breiter
+    if lage == 0:
+        unten = [(10, 5, 13), (11, 4, 14), (12, 4, 14), (13, 5, 13)]
+    elif lage < 3:
+        unten = [(11, 5, 13), (12, 4, 14), (13, 3, 15)]
     else:
-        kugel(bild, CX - 3 + m, 6, [".wwwww.", "wwwwwws", ".wwwws."])
-    for y in (7 + sack, 10):                                         # Knöpfe
-        bild.setze(CX + (m if y < 9 else 0), y, KOHLE)
-    hx, ky = CX + n, 3 + sack                                        # Kopf
-    kugel(bild, hx - 2, ky, [".www.", "wwwws", ".wws."])
-    zu = f % 50 < 2 and n == 0                                       # blinzelt
-    for dx in (-1, 1):
-        bild.setze(hx + dx, ky, SCHATTEN if zu else KOHLE)
-    if n == 2:                                                       # Nase hängt
-        bild.linie(hx + 1, ky + 1, hx + 2, ky + 1, ORANGE)
-        bild.setze(hx + 3, ky + 2, ORANGE)
+        unten = [(12, 4, 14), (13, 3, 15)]
+    ball(bild, unten)
+    bild.rechteck(unten[-1][1], 13, unten[-1][2] - unten[-1][1] + 1, 1, SCHATTEN)   # Schatten unten
+    ball(bild, [(8 + sink, 6 + bdx, 12 + bdx), (9 + sink, 6 + bdx, 12 + bdx)])
+    ball(bild, [(y + sink, 7 + kdx, 11 + kdx) for y in (4, 5, 6)])
+    bild.setze(10 + bdx, 9 + sink, (0, 0, 0))                        # Knöpfe
+    bild.setze(10, unten[1][0], (0, 0, 0))
+    bild.setze(9 + kdx, 5 + sink, (0, 0, 0))                         # Augen
+    bild.setze(11 + kdx, 5 + sink, (0, 0, 0))
+    bild.rechteck(7 + sdx, 7 + sink, 5, 1, SCHAL)                    # Schal mit Zipfel hinten
+    bild.setze(7 + sdx, 8 + sink, SCHAL)
+    bild.setze(7 + sdx, 9 + sink, SCHAL)
+    # Hut: rutscht beim Tauen nach vorn
+    hdx = kdx + (1 if lage == 3 else 0)
+    cdx = kdx + (0, 0, 1, 2)[lage]
+    bild.rechteck(7 + hdx, 3 + sink, 5, 1, HUT)
+    bild.rechteck(8 + cdx, 1 + sink, 3, 1, HUT)
+    bild.rechteck(8 + cdx, 2 + sink, 3, 1, GELB)
+    # Möhre, hängt beim Tauen; nachts Eiszapfen daran
+    nx, ny = nasenspitze(f)
+    bild.setze(nx - 1, 6 + sink, ORANGE)
+    bild.setze(nx, ny, ORANGE)
+    if 50 <= f < 236:
+        bild.setze(nx, ny + 1, EIS_HELL)
+    # Äste
+    y = 8 + sink
+    if lage >= 2:                                                    # hängen herunter
+        arme = [(5 + bdx, y + 1), (4 + bdx, y + 2), (13 + bdx, y + 1), (14 + bdx, y + 2)]
     else:
-        bild.linie(hx + 1, ky + 1, hx + 3, ky + 1, ORANGE)
-    grinst = 150 <= f < 216
-    if grinst:                                                       # breites Grinsen
-        bild.linie(hx - 1, ky + 2, hx + 1, ky + 2, KOHLE)
-        bild.setze(hx - 2, ky + 1, KOHLE)
-    elif n == 2:
-        bild.setze(hx - 1, ky + 2, KOHLE)
-    else:
-        bild.setze(hx, ky + 2, KOHLE)
-    # Hut: aufrecht gerade, eingesackt verrutscht und schief
-    hut_x = hx + (1 if n else 0)
-    bild.rechteck(hut_x - 1, ky - 3, 3, 1, HUT)
-    bild.rechteck(hut_x - 1, ky - 2, 3, 1, HUTBAND)
-    if n:
-        bild.rechteck(hut_x - 2, ky - 1, 3, 1, HUT)
-        bild.setze(hut_x + 1, ky - 1, HUT)
-        bild.setze(hut_x + 2, ky, HUT)
-    else:
-        bild.rechteck(hut_x - 2, ky - 1, 5, 1, HUT)
-    # Äste: aufrecht schräg nach oben, halb waagerecht, eingesackt hängend
-    if n == 0:
-        winkt = 1 if grinst and (f // 6) % 2 else 0
-        bild.linie(CX - 4, 8, CX - 6, 6, ZWEIG)
-        bild.setze(CX - 7, 5 - winkt, ZWEIG)
-        bild.setze(CX - 7, 6, ZWEIG)
-        bild.linie(CX + 4, 8, CX + 6, 6, ZWEIG)
-        bild.setze(CX + 7, 5, ZWEIG)
-    elif n == 1:
-        bild.linie(CX - 4, 8, CX - 7, 8, ZWEIG)
-        bild.linie(CX + 4 + m, 8, CX + 7 + m, 8, ZWEIG)
-    else:
-        bild.linie(CX - 4, 8, CX - 6, 10, ZWEIG)
-        bild.setze(CX - 7, 10, ZWEIG)
-        bild.linie(CX + 4 + m, 8, CX + 6 + m, 10, ZWEIG)
-    # Eiskrümel springen beim Aufrichten ab
-    for ruck in (90, 100):
-        t = f - ruck
-        if 0 <= t < 5:
-            for sx, sy in ((-1, -1), (1, -1), (-1, 0), (1, 1)):
-                bild.setze(CX + sx * (5 + t), 8 + sy * t // 2 + t // 3, EIS if t % 2 else WEISS)
+        links = [(5, y), (4, y - 1), (3, y - 2)]
+        rechts = [(13, y), (14, y - 1), (15, y - 2)]
+        if 116 <= f < 218:                                           # winkt den Kindern, Arme im Wechsel
+            if (f // 8) % 2:
+                links = [(5, y), (4, y), (3, y)]
+            else:
+                rechts = [(13, y), (14, y), (15, y)]
+        arme = links + rechts
+    for x, y in arme:
+        bild.setze(x, y, AST)
+    for start in (56, 68, 80):                                       # Eis knirscht beim Aufrichten
+        if start <= f < start + 4:
+            k = (f - start) % 2
+            for x, y in [(2 + k, 9 - k), (16 - k, 3 + k * 2), (17, 10 + k)]:
+                bild.setze(x, y, WEISS)
 
 
-# ── Kinder (Punktlisten, Spalte 0–2 = Körper, Blick nach links) ────
-KOEPFE = {"links": "ahh", "rechts": "hha", "vorn": "aha", "hinten": "mmm"}
-BEINE = {
-    "steh": [(0, 5), (2, 5), (0, 6), (2, 6)],
-    "lauf_a": [(0, 5), (1, 5), (2, 5), (-1, 6), (2, 6)],
-    "lauf_b": [(0, 5), (1, 5), (2, 5), (0, 6), (3, 6)],
-    "gleit": [(0, 5), (1, 5), (2, 5), (-1, 6), (0, 6), (2, 6), (3, 6)],
-    "eins": [(0, 5), (1, 5), (2, 5), (1, 6), (3, 4)],               # Pirouette: ein Bein angewinkelt
-    "sprung": [(0, 4), (2, 4), (0, 5), (2, 5)],
-}
-ARME = {"waag": [(0, 0), (1, 0)], "hoch": [(0, -1), (1, -2)], "schraeg": [(0, 0), (1, -1)],
-        "tief": [(0, 1)], "keine": []}
-
-
-def kind_punkte(kopf, beine, arm_v="keine", arm_h="keine"):
-    p = []
-    for dy, zeile in enumerate(["mmm", KOEPFE[kopf], "sss", "jjj", "jjj"]):
-        p += [(dx, dy, c) for dx, c in enumerate(zeile)]
-    p += [(dx, dy, "b") for dx, dy in BEINE[beine]]
-    for arm, schulter, seite in ((arm_v, -1, -1), (arm_h, 3, 1)):    # vorn = links
-        for k, (ox, oy) in enumerate(ARME[arm]):
-            p.append((schulter + seite * ox, 3 + oy, "g" if k == len(ARME[arm]) - 1 else "j"))
-    return p
-
-
-def zeichne(bild, x, punkte, farben, links=True, hoch=0):
-    for dx, dy, c in punkte:
-        bild.setze(x + (dx if links else 2 - dx), FUSS - 6 + dy - hoch, farben[c])
-
-
-SITZT = ["...mmm", "...ahh", "...sss", "g..jjj", "bbbjjj"]          # auf dem Hosenboden, Zeilen 8–12
-
-
-def zwischen(tabelle, f):
-    for (f0, x0), (f1, x1) in zip(tabelle, tabelle[1:]):
-        if f0 <= f <= f1:
-            return x0 + (x1 - x0) * (f - f0) / max(1, f1 - f0)
-    return tabelle[-1][1]
-
-
-def gleiten(f0, f1, x0, x1, f):
-    """Bremsende Rutschpartie von x0 nach x1."""
-    t = min(1, max(0, (f - f0) / (f1 - f0)))
-    return x0 + (x1 - x0) * (1 - (1 - t) ** 2)
-
-
-#      Mütze, Gesicht, Schal/Handschuh, Jacke
-KINDER = [{"m": ROT, "s": GELB, "j": (0, 90, 255)},
-          {"m": PINK, "s": (255, 120, 0), "j": (0, 170, 60)},
-          {"m": GELB, "s": (0, 220, 220), "j": (170, 30, 255)}]
-for k in KINDER:
-    k.update({"h": HAUT, "a": (50, 25, 10), "g": k["s"], "b": (40, 45, 80)})
-
-RENNT_AB = [214, 210, 206]                     # wann jedes Kind nach rechts davonrennt
-
-
-def lauf(f):
-    return "lauf_a" if (f // 3) % 2 else "lauf_b"
-
-
-def wegrennen(bild, f, k, x_start):
-    t = f - RENNT_AB[k]
-    x = round(x_start + 1.6 * t)
-    if x < B + 2:
-        zeichne(bild, x, kind_punkte("rechts", lauf(f)), KINDER[k], links=False)
-
-
-def kind_1(bild, f):
-    """Rennt als erstes herein, schlittert bis vor den Schneemann und jubelt."""
-    if f < 132:
+def tropfen(bild, f):
+    """Alle 17 Bilder fällt ein Tropfen von der Nase in die Pfütze (nur solange es taut)."""
+    p = f % 17
+    if f >= 51 or p >= 7:
         return
-    if f >= RENNT_AB[0]:
-        return wegrennen(bild, f, 0, 20)
-    if f < 142:
-        zeichne(bild, round(zwischen([(132, 64), (142, 47)], f)), kind_punkte("links", lauf(f)), KINDER[0])
-    elif f < 164:
-        zeichne(bild, round(gleiten(142, 164, 47, 20, f)), kind_punkte("links", "gleit", "waag", "waag"), KINDER[0])
-    else:
-        jubel = 164 <= f < 176 or 196 <= f < 206
-        if jubel:
-            hoch = (f // 3) % 2
-            zeichne(bild, 20, kind_punkte("rechts", "sprung" if hoch else "steh", "hoch", "hoch"),
-                    KINDER[0], hoch=hoch)
-        else:
-            zeichne(bild, 20, kind_punkte("rechts", "steh"), KINDER[0])
+    x, y0 = nasenspitze(f - p)
+    if p < 2:                                                        # hängt an der Nase
+        nx, ny = nasenspitze(f)
+        bild.setze(nx, ny + 1, EIS_HELL)
+    elif p < 5:                                                      # fällt
+        bild.setze(x, y0 + p, EIS_HELL)
+    else:                                                            # platscht in die Pfütze
+        bild.setze(x - 1, 14, WELLE)
+        bild.setze(x + 1, 14, WELLE)
 
 
-PIROUETTE = ["links", "vorn", "rechts", "hinten"]
+# ── Kinder ─────────────────────────────────────────────────────────
+def abfahrt(f, x0):
+    t = f - ABFAHRT
+    return x0 + round(t * t / 8 if t < 8 else 8 + (t - 8) * 2)
 
 
-def kind_2(bild, f):
-    """Schlittert auf die Bahn, dreht eine Pirouette und gleitet weiter."""
-    if f < 146:
-        return
-    if f >= RENNT_AB[1]:
-        return wegrennen(bild, f, 1, 30)
-    if f < 156:
-        zeichne(bild, round(zwischen([(146, 64), (156, 47)], f)), kind_punkte("links", lauf(f)), KINDER[1])
-    elif f < 162:
-        zeichne(bild, round(zwischen([(156, 47), (162, 41)], f)), kind_punkte("links", "gleit", "waag", "waag"), KINDER[1])
-    elif f < 182:                                                    # Pirouette
-        blick = PIROUETTE[((f - 162) // 2) % 4]
-        arme = ("hoch", "hoch") if f >= 176 else ("waag", "waag")
-        zeichne(bild, round(zwischen([(162, 41), (182, 38)], f)), kind_punkte(blick, "eins", *arme), KINDER[1])
-    elif f < 194:
-        zeichne(bild, round(gleiten(182, 194, 38, 30, f)), kind_punkte("links", "gleit", "waag", "schraeg"), KINDER[1])
-    else:
-        lacht = 196 <= f < 206 and (f // 3) % 2
-        zeichne(bild, 30, kind_punkte("links", "sprung" if lacht else "steh", "hoch" if lacht else "keine",
-                                      "hoch" if lacht else "keine"), KINDER[1], hoch=1 if lacht else 0)
+def kind1(f):
+    if f < START1:
+        return None
+    if f < 138:
+        t = (f - START1) / 30
+        return round(HALT1 + 43 * (1 - t) ** 2), 0, GLEITEN[(f // 3) % 4], False
+    if f < 152:                                                      # angekommen: hüpft
+        return (HALT1, -1, JUBEL, False) if (f - 138) // 4 % 2 == 0 else (HALT1, 0, STEHT, False)
+    if 158 <= f < 176:                                               # klatscht zur Pirouette
+        return HALT1, 0, JUBEL if (f // 6) % 2 else STEHT, False
+    if 180 <= f < 194:                                               # lacht über den Sturz
+        return (HALT1, -1, JUBEL, False) if f // 4 % 2 else (HALT1, 0, STEHT, False)
+    if f < ABFAHRT:
+        return HALT1, 0, STEHT, False
+    return abfahrt(f, HALT1), 0, GLEITEN[(f // 3) % 4], True
 
 
-def kind_3(bild, f):
-    """Kommt zuletzt, rudert mit den Armen und plumpst auf den Hosenboden."""
-    if f < 172:
-        return
-    if f >= RENNT_AB[2]:
-        return wegrennen(bild, f, 2, 41)
-    if f < 182:
-        zeichne(bild, round(zwischen([(172, 64), (182, 52)], f)), kind_punkte("links", lauf(f)), KINDER[2])
-    elif f < 194:                                                    # rudert wild
-        arme = [("hoch", "tief"), ("waag", "waag"), ("tief", "hoch"), ("waag", "schraeg")][(f // 2) % 4]
-        zeichne(bild, round(zwischen([(182, 52), (194, 42)], f)), kind_punkte("links", "gleit", *arme), KINDER[2])
-    elif f < 196:                                                    # Beine fliegen nach vorn
-        zeichne(bild, 41, kind_punkte("links", "lauf_a", "hoch", "hoch"), KINDER[2], hoch=1)
-    elif f < 203:
-        bild.figur(38, 8, SITZT, KINDER[2])
-        if f < 200:                                                  # Schnee stäubt
-            for sx, sy in ((37, 11), (45, 11), (36, 10), (46, 10))[:2 + (f > 197) * 2]:
-                bild.setze(sx, sy, WEISS)
-    else:                                                            # steht auf, klopft sich ab
-        zeichne(bild, 41, kind_punkte("links", "steh", "tief", "keine"), KINDER[2])
+def kind2(f):
+    if f < START2:
+        return None
+    if f < 158:
+        t = (f - START2) / 28
+        return round(HALT2 + 33 * (1 - t) ** 2), 0, GLEITEN[(f // 3 + 1) % 4], False
+    if f < 176:                                                      # Pirouette, anderthalb Drehungen
+        k = (f - 158) // 3 % 4
+        return HALT2, 0, (DREH_SEITE, DREH_VORN, DREH_SEITE, DREH_RUECK)[k], k == 2
+    if 182 <= f < 194:
+        return (HALT2, -1, JUBEL, False) if f // 4 % 2 == 0 else (HALT2, 0, STEHT, False)
+    if f < ABFAHRT:
+        return HALT2, 0, STEHT, False
+    return abfahrt(f, HALT2), 0, GLEITEN[(f // 3 + 1) % 4], True
+
+
+def kind3(f):
+    if f < START3:
+        return None
+    t = f - START3
+    if t < 8:
+        return round(64 - 1.25 * t), 0, GLEITEN[(f // 3 + 2) % 4], False
+    if t < 16:                                                       # rudert mit den Armen
+        return round(54 - 0.75 * (t - 8)), 0, (GLEIT_B, GLEIT_C)[(f // 2) % 2], False
+    if t < 19:
+        return 48 - (t - 16), 0, STURZ, False
+    if t < 29:                                                       # sitzt und rutscht aus
+        return (46, 45, 45, 44, 44, 44, 44, 44, 44, 44)[t - 19], 0, SITZT_A, False
+    if t < 34:
+        return 44, 0, SITZT_B, False
+    if f < ABFAHRT:
+        return HALT3, 0, STEHT, False
+    return abfahrt(f, HALT3), 0, GLEITEN[(f // 3 + 2) % 4], True
+
+
+def kinder(bild, f):
+    for (muetze, jacke, schal), kind in zip(KINDER, (kind1, kind2, kind3)):
+        pose = kind(f)
+        if pose is None or pose[0] >= B:
+            continue
+        x, dy, zeilen, spiegeln = pose
+        farben = {"m": muetze, "h": HAUT, "a": AUGE, "j": jacke, "s": schal, "g": schal, "b": HOSE}
+        bild.figur(x, KIND_Y + dy, zeilen, farben, spiegeln)
+        if zeilen is SITZT_A and (f - START3) < 22:                  # Eis stäubt beim Aufprall
+            bild.setze(x - 1, 12, WEISS)
+            bild.setze(x + 7, 12, WEISS)
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
-        farbe, hell = zustand(f)
-        bild = Bild(farbe)
-        himmel(bild, f)
-        boden(bild, f, hell)
+    for f in range(255):
+        grund = himmel(f)
+        bild = Bild(grund)
+        if 34 <= f < 98:                                             # drei Sterne, funkeln langsam
+            for x, y, phase, periode in STERNE:
+                hell = (f + phase) % periode < periode * 0.6
+                bild.setze(x, y, STERN if hell else mischen(NACHTBLAU, STERN, 0.5))
+        gestirn(bild, f)
+        boden(bild, f)
         schneemann(bild, f)
-        tropfen(bild, f, neigung_bei(f))
-        kind_1(bild, f)
-        kind_2(bild, f)
-        kind_3(bild, f)
+        tropfen(bild, f)
+        kinder(bild, f)
         liste.append(bild)
     return liste

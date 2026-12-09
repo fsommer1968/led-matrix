@@ -408,19 +408,19 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | Silvester | Drei Könige folgen dem Stern | 74.8 |
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | Silvester | Der Hund fürchtet das Feuerwerk | 73.7 |
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | Silvester | Berliner mit Senf | 73.8 |
-| [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | Silvester | Konfettikanone | 71.0 |
+| [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | Silvester | Konfettikanone | 75.5 |
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 74.7 |
-| [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 71.2 |
+| [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 73.7 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | Silvester | Fondue-Abend | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 73.2 |
 | [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | Schirm für den Schneemann | 71.2 |
-| [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 68.4 |
+| [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 75.9 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | Trachtenkapelle im Schnee | 74.0 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | Der Uhrmacher | 74.2 |
 | [`hornschlitten`](vorschau/hornschlitten_64x16_vorschau.gif) | Winter | Hornschlittenrennen | 71.7 |
 | [`schinken_raeuchern`](vorschau/schinken_raeuchern_64x16_vorschau.gif) | Winter | Schinken im Rauch | 74.9 |
 | [`bergwacht`](vorschau/bergwacht_64x16_vorschau.gif) | Winter | Bergwacht bringt Skifahrer ins Tal | 75.1 |
-| [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | Silvester | Abends im Thermalbad | 74.2 |
+| [`thermalbad`](vorschau/thermalbad_64x16_vorschau.gif) | Silvester | Abends im Thermalbad | 74.8 |
 | [`specht`](vorschau/specht_64x16_vorschau.gif) | Winter | Buntspecht findet eine Larve | 71.2 |
 | [`fischotter`](vorschau/fischotter_64x16_vorschau.gif) | Winter | Otter auf der Schneerutsche | 73.8 |
 | [`schwaene`](vorschau/schwaene_64x16_vorschau.gif) | Winter | Schwan auf dem Eis | 74.3 |

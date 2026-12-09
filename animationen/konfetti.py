@@ -1,267 +1,302 @@
-"""Konfettikanone: In der Silvesternacht stehen drei Partygäste mit spitzen Partyhütchen
-nebeneinander. Der linke hält eine gestreifte Konfettikanone hoch, die beiden anderen halten sich
-schon die Ohren zu. Er zieht unten an der Schnur – PENG, es blitzt, und eine bunte Wolke aus
-Konfetti spritzt hoch, drei Luftschlangen ringeln sich durchs Bild. Dann rieselt das Konfetti
-langsam herab und bleibt auf Hütchen, Köpfen und Schultern liegen, die Luftschlangen hängen sich
-über Hut und Schultern. Alle sind bunt gesprenkelt und lachen, der rechte holt Luft und niest eine
-Ladung Konfetti aus; zum Schluss schütteln sich alle, das Konfetti fällt herunter, und die Kanone
-ist wieder bereit – 255 Bilder, die Runde geht ohne Sprung in sich über.
+"""Konfettikanone: Links hebt einer das dicke gelbe Rohr und zählt damit an (drei Nicker), die Frau
+hält sich die Ohren zu, das Kind hüpft vor Aufregung. Knall mit Blitz an der Mündung: ein Fächer
+bunter Schnipsel und zwei Luftschlangen schießen im Bogen über alle hinweg, eine dritte rutscht nur
+aus dem Rohr und baumelt dort. Das Konfetti trudelt herunter und bleibt auf Hüten, Schultern und
+Kleidern liegen, der Boden wird bunt, alle drei hüpfen mit erhobenen Armen, Frau und Kind halten
+ihre Luftschlange in der Hand. Am Ende schütteln sich alle, die Schnipsel fallen ab und verlöschen,
+das Rohr sinkt, und das Kind hüpft schon wieder: nochmal! – 255 Bilder, die Runde schließt in der
+Ruhe davor.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbiger Nachthimmel mit drei ruhigen Sternen,
-Gäste nur bis zur Hüfte (der Körper ist ein Block mit gleichen Spalten), Kanone quer gestreift
-(beide Spalten gleich) und nur 30 große Schnipsel (2×1 oder 1×2, dazu vier zum Niesen), die
-langsam rieseln.
+Sparsam gezeichnet: Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln und
+spaltenweise komprimiert, und schon drei Figuren mit Rohr kosten mehr als die Hälfte. Darum kein
+Boden und keine Sterne (die Unterkante ist der Boden), Arme nur, wenn sie etwas tun, das Rohr in
+Stufen von zwei gleichen Spalten, die Luftschlangen als senkrechte Wellen in zwei Spalten, und das
+Konfetti am Boden wiederholt sich alle 16 Spalten (kostet fertig kaum mehr als ein Viertel). Jeder
+Schnipsel hat ein festes Ziel (Figur oder Boden), damit am Ende wirklich alle voll sind.
 """
 import math
 import random
 
-from basis import (BLAU, GELB, GOLD, H, HAUT, HELLBLAU, LILA, ORANGE, PINK, ROT, TUERKIS, WEISS,
-                   Bild)
+from basis import B, GELB, HAUT, HELLBLAU, HELLGRUEN, NACHTBLAU, ORANGE, PINK, ROT, WEISS, Bild, dimmen
 
 NAME = "konfetti"
 TITEL = "Konfettikanone"
-MODELL = "Opus 5.5 hoch"
-
-HIMMEL = (2, 0, 26)
-BLITZHIMMEL = (40, 30, 70)                     # PENG: der Himmel leuchtet kurz auf
-STERN = (200, 190, 150)
-STERNE = [(19, 1), (41, 2), (60, 0)]
-AUGE = (0, 0, 0)                               # Augen: LED aus
-MUND = (120, 0, 10)
-BOMMEL = GOLD
-SCHNUR = (200, 200, 200)
-KANONE = (ROT, GOLD)                           # Streifen der Röhre
+MODELL = "Fable xhigh"
 
 RUNDE = 255
-OHREN = (28, 58)                               # Mitte und rechts halten sich die Ohren zu
-ZIEHEN = (22, 46)                              # links zieht an der Schnur
-PENG = 46
-LACHEN = (150, 214)
-NIESEN = 186                                   # rechts: Luft holen …, dann HATSCHI
-SCHUETTELN = (214, 228)
-ZURUECK = (240, 252)                           # die Hand an der Schnur geht wieder hoch
+HEBEN, OHREN, KNALL, JUBEL = 8, 22, 50, 54     # Rohr heben, Ohren zuhalten, Schuss, Arme hoch
+SCHUETTELN, SENKEN, LEER = 166, 184, 226       # abschütteln, Rohr senken, alles verloschen
+NOCHMAL = 232                                  # das Kind hüpft schon wieder
 
-# Gäste: linke Spalte (5 breit), Hut, Hemd, Lachtakt
-GAESTE = [(5, PINK, BLAU, 0), (30, GELB, LILA, 1), (50, TUERKIS, ROT, 0)]
-OBEN = 3                                       # Hutspitze in Ruhe
-MUENDUNG = (12.5, 6.0)                         # oben aus der Kanone
+AUGE = (50, 25, 10)
+HOSE = (50, 50, 85)
+RAUCH = (90, 90, 100)
 
-FARBEN = [ROT, GELB, BLAU, PINK, (0, 220, 60), ORANGE, HELLBLAU, LILA, WEISS]
+# Figuren: 5 Spalten (0 und 4 nur für Rock und Arme), die Füße stehen auf der Unterkante.
+# t Hutspitze, u Hut, k Haar, a Auge, f Haut, j Jacke/Kleid, b Hose
+SCHUETZE = ["..t..", ".uuu.", ".kkk.", ".ffa.", ".fff.", ".jjj.", ".jjj.", ".jjj.", ".jjj.",
+            ".bbb.", ".b.b.", ".b.b."]
+FRAU = ["..t..", ".uuu.", ".kkk.", ".afa.", ".fff.", ".jjj.", ".jjj.", ".jjj.", ".jjj.",
+        "jjjjj", "jjjjj", ".f.f."]
+KIND = ["..t..", ".uuu.", ".afa.", ".fff.", ".jjj.", ".jjj.", ".jjj.", ".bbb.", ".b.b."]
 
-
-def gast_lage(i, f):
-    """Spalte und Hutspitze des Gasts i im Bild f (wippt beim Lachen, schüttelt sich)."""
-    x, _, _, takt = GAESTE[i]
-    t = OBEN
-    if LACHEN[0] <= f < LACHEN[1]:
-        t -= ((f - LACHEN[0]) // 3 + takt) % 2
-    if i == 2 and NIESEN <= f < NIESEN + 16:
-        u = f - NIESEN
-        t = OBEN - (1 if u < 9 else 0) + (1 if 9 <= u < 13 else 0)
-    if SCHUETTELN[0] <= f < SCHUETTELN[1]:
-        x += (1, 0, -1, 0)[((f - SCHUETTELN[0]) // 2 + i) % 4]
-    return x, t
-
-
-def gast(bild, maske, i, f):
-    x, t = gast_lage(i, f)
-    _, hut, hemd, _ = GAESTE[i]
-    teile = []
-    teile.append((x + 2, t, BOMMEL))
-    teile.append((x + 2, t + 1, hut))
-    teile += [(x + k, t + 2, hut) for k in (1, 2, 3)]
-    teile += [(x + k, t + 3 + r, HAUT) for k in (1, 2, 3) for r in range(3)]
-    for y in range(t + 6, H):
-        teile += [(x + k, y, hemd) for k in range(5)]
-    lacht = LACHEN[0] <= f < LACHEN[1] or (i == 2 and NIESEN + 9 <= f < NIESEN + 13)
-    for xx, yy, farbe in teile:
-        bild.setze(xx, yy, farbe)
-        maske.add((xx, yy))
-    bild.setze(x + 1, t + 4, AUGE)
-    bild.setze(x + 3, t + 4, AUGE)
-    if lacht:
-        bild.setze(x + 2, t + 5, MUND)
-    if i > 0 and OHREN[0] <= f < OHREN[1]:                           # Hände an den Ohren
-        for s in (x, x + 4):                                         # Arm hoch, Hand am Ohr
-            bild.setze(s, t + 3, HAUT)
-            bild.rechteck(s, t + 4, 1, 2, hemd)
-            maske.update({(s, t + 3), (s, t + 4), (s, t + 5)})
-    if i == 0:                                                       # die Kanone vor der rechten Schulter
-        ruck = 1 if PENG <= f < PENG + 3 else 0
-        for k in range(4):
-            for s in (12, 13):
-                bild.setze(s, t + 4 + k + ruck, KANONE[k % 2])
-                maske.add((s, t + 4 + k + ruck))
-        bild.setze(x + 5, t + 6, hemd)                               # Arm zur Kanone
-        bild.setze(x + 6, t + 6, HAUT)
-        if ZIEHEN[0] <= f < ZIEHEN[1]:
-            zug = min(3, (f - ZIEHEN[0]) // 6)
-        elif ZIEHEN[1] <= f < ZURUECK[0]:
-            zug = 3
-        elif ZURUECK[0] <= f < ZURUECK[1]:
-            zug = 3 - (f - ZURUECK[0]) // 4
-        else:
-            zug = 0
-        unten = t + 8 + ruck
-        for y in range(unten, unten + 1 + zug):                      # Schnur und ziehende Hand
-            bild.setze(13 if zug < 3 else 12, y, SCHNUR)
-        bild.setze(12, unten + 1 + zug, HAUT)
-
-
-# Luftschlangen: Farbe, Gast, Landung (Bild), Ringel, Bogenhöhe, Ausflug zur Seite, Hängeform relativ zu Gast-Spalte
-# und Hutspitze (in Reihenfolge des Abrollens)
-LUFTSCHLANGEN = [
-    (PINK, 1, 104, 2, 4, 0, [(3, 0), (4, 1), (4, 2), (5, 3), (5, 4), (4, 5), (5, 6)]),       # über den Hut
-    (GELB, 2, 128, 3, 3, 0, [(-1, 6), (0, 6), (1, 6), (2, 6), (3, 6), (4, 6), (5, 7), (5, 8), (4, 9)]),      # wie ein Schal
-    (HELLBLAU, 0, 146, 4, 3, 34, [(1, 0), (0, 1), (-1, 2), (0, 3), (-1, 4), (0, 5), (-1, 6)]),  # zurück auf den Schützen
+# haften: Schnipsel, die auf der Figur liegen bleiben (Spalte, Zeile im Sprite, Farbe)
+LEUTE = [
+    dict(x=3, zeilen=SCHUETZE, schulter=5,
+         farben={"t": GELB, "u": ROT, "k": (200, 70, 0), "a": AUGE, "f": HAUT, "j": (0, 50, 200), "b": HOSE},
+         haften=[(3, 1, HELLGRUEN), (1, 2, GELB), (1, 6, PINK), (3, 8, GELB), (2, 9, ORANGE)]),
+    dict(x=33, zeilen=FRAU, schulter=5,
+         farben={"t": WEISS, "u": HELLBLAU, "k": (230, 170, 30), "a": AUGE, "f": HAUT, "j": (110, 0, 170)},
+         haften=[(1, 2, ROT), (0, 5, GELB), (4, 5, HELLGRUEN), (2, 7, ORANGE), (3, 6, HELLBLAU),
+                 (1, 9, GELB)]),
+    dict(x=50, zeilen=KIND, schulter=4,
+         farben={"t": GELB, "u": PINK, "a": AUGE, "f": HAUT, "j": (220, 70, 0), "b": (0, 40, 150)},
+         haften=[(1, 1, HELLGRUEN), (0, 4, HELLBLAU), (4, 4, GELB), (2, 5, WEISS), (1, 6, HELLGRUEN),
+                 (3, 7, ROT)]),
 ]
-SPUR = 7                                       # so viele Punkte hat die fliegende Luftschlange
+# Boden: Muster, das sich alle 16 Spalten wiederholt (Spalte im Muster, Farbe, Breite)
+MUSTER = [(1, ROT, 1), (4, GELB, 2), (8, HELLBLAU, 1), (11, PINK, 1), (13, HELLGRUEN, 2)]
+
+ROHR_X, ROHR_Y, ROHR_LANG = 7, 9, 8            # hinteres Ende (Schütze bei x = 3), Oberkante dort
+MX, MY = 16, 4                                 # vor der Mündung, wenn das Rohr oben ist
+
+# Luftschlangen im Flug: Farbe, Start, Flugdauer, Ziel der Flugbahn, Figur, Lage am Ende (Spalte,
+# Zeile im Sprite) vom vorderen Ende (unten) zum hinteren (oben, in der erhobenen Hand)
+SCHLANGEN = [
+    (HELLGRUEN, KNALL + 1, 10, (43, 4), 1,
+     [(7, 10), (7, 9), (8, 8), (7, 7), (7, 6), (8, 5), (7, 4), (7, 3), (6, 2)]),
+    (PINK, KNALL + 1, 14, (55, 5), 2,
+     [(-3, 8), (-3, 7), (-4, 6), (-3, 5), (-3, 4), (-4, 3), (-3, 2), (-2, 1)]),
+]
+# die dritte rutscht nur aus der Mündung und baumelt dort (von oben nach unten)
+BAUMELN = [(15, 7), (15, 8), (16, 9), (15, 10), (15, 11), (16, 12), (15, 13), (15, 14)]
 
 
-def schlangen_punkt(start, ziel, s, ringel, bogen, ausflug):
-    """Kopf der Luftschlange beim Anteil s des Flugs: Bogen nach oben (und zur Seite hinaus und
-    zurück), die Ringel werden zum Ende kleiner."""
-    x = start[0] + (ziel[0] - start[0]) * s + ausflug * math.sin(math.pi * s)
-    y = start[1] + (ziel[1] - start[1]) * s - bogen * math.sin(math.pi * s)
-    r = 2.2 * (1 - s)
-    w = 2 * math.pi * ringel * s
-    return round(x + r * math.sin(w)), round(y - r + r * math.cos(w))
+def oben(p):
+    return 16 - len(p["zeilen"])
 
 
-def luftschlangen(bild, f, lagen):
-    for farbe, i, landung, ringel, bogen, ausflug, form in LUFTSCHLANGEN:
-        gx, gt = lagen[i]
-        if f < PENG:
+def lage(k, f):
+    """Versatz (ox, oy) und Arme der Figur k im Bild f."""
+    ox = oy = 0
+    arme = None
+    if k == 0:                                                       # Schütze: Rückstoß, dann hüpfen
+        if KNALL <= f < KNALL + 4:
+            ox = -1
+        elif JUBEL + 6 <= f < SCHUETTELN:
+            arme = "hinten"                                          # reckt die freie Hand hoch
+            if (f // 5) % 2:
+                oy = -1
+    elif f < KNALL:
+        if k == 1 and f >= OHREN:                                    # hält sich die Ohren zu
+            arme = "ohr"
+        if k == 2 and 14 <= f and (f // 4) % 2:                      # das Kind hüpft vor Aufregung
+            oy = -1
+    elif f < JUBEL:                                                  # beide zucken zusammen
+        oy = -1
+        arme = "ohr" if k == 1 else None
+    elif f < SCHUETTELN:                                             # Jubel: Arme hoch, hüpfen
+        arme = "auf"
+        if ((f + 3 * k) // 5) % 2:
+            oy = -1
+    if SCHUETTELN <= f < SCHUETTELN + 16:                            # alle schütteln sich
+        ox = (1, 0, -1, 0)[((f - SCHUETTELN + k) // 2) % 4]
+    if k == 2 and f >= NOCHMAL and (f // 4) % 2:                     # „nochmal!“
+        oy = -1
+    return ox, oy, arme
+
+
+def person(bild, p, ox, oy, arme):
+    x0, y0 = p["x"] + ox, oben(p) + oy
+    bild.figur(x0, y0, p["zeilen"], p["farben"])
+    s = y0 + p["schulter"]
+    aermel = p["farben"]["j"]
+    if arme in ("auf", "hinten"):                                    # schräg nach oben außen
+        for x, aus in ((x0, -1), (x0 + 4, 1))[:1 if arme == "hinten" else 2]:
+            bild.setze(x, s, aermel)
+            bild.setze(x + aus, s - 1, aermel)
+            bild.setze(x + 2 * aus, s - 2, HAUT)
+    elif arme == "ohr":
+        for x in (x0, x0 + 4):
+            bild.rechteck(x, s - 1, 1, 2, aermel)
+            bild.setze(x, s - 2, HAUT)
+
+
+def rohr_stufe(f):
+    """0 waagerecht, 1 halb, 2 oben (zum Schuss)."""
+    if f < HEBEN or f >= SENKEN + 4:
+        return 0
+    if f < HEBEN + 4 or f >= SENKEN:
+        return 1
+    if 4 < KNALL - f <= 22 and (KNALL - f) % 7 < 3:                  # zählt mit dem Rohr an: drei, zwei, eins
+        return 1
+    return 2
+
+
+def rohr(bild, f, ox, oy):
+    """Gelbes Rohr mit rotem Griff und weißer Mündung, zwei Pixel dick."""
+    teiler = (99, 4, 2)[rohr_stufe(f)]
+    for i in range(ROHR_LANG):
+        farbe = ROT if i < 2 else (WEISS if i >= ROHR_LANG - 2 else GELB)
+        bild.rechteck(ROHR_X + ox + i, ROHR_Y + oy - i // teiler, 1, 2, farbe)
+
+
+def schnipsel_liste():
+    """Jeder Schnipsel: Start, Scheitel, Ziel, Zeiten; fest gewürfelt."""
+    z = random.Random(2027)
+    liste = []
+
+    def neu(xe, ye, farbe, figur=None, breit=1):
+        xa = max(MX - 4.0, xe + z.uniform(-3, 3))
+        ya = min(z.uniform(0.0, 4.5), ye - 3.0)
+        liste.append(dict(t0=KNALL + z.choice((0, 0, 1, 1, 2, 3)), xa=xa, ya=ya, xe=xe, ye=ye,
+                          tb=round(6 + abs(xe - MX) / 5 + z.uniform(0, 2)),
+                          tf=round((ye - ya) / z.uniform(0.26, 0.42)),
+                          amp=z.uniform(0.8, 1.5), per=z.uniform(14, 22), ph=z.uniform(0, 6.28),
+                          farbe=farbe, figur=figur, breit=breit,
+                          ab=SCHUETTELN + 2 + z.randrange(12), seite=z.choice((-1, 1)),
+                          weg=z.randrange(SENKEN, LEER - 2)))
+
+    for k, p in enumerate(LEUTE):
+        for dx, dy, farbe in p["haften"]:
+            neu(p["x"] + dx, oben(p) + dy, farbe, k)
+    for x0 in range(0, B, 16):
+        for dx, farbe, breit in MUSTER:
+            if not 4 <= x0 + dx <= 5:                                # unter den Füßen des Schützen
+                neu(x0 + dx, 15, farbe, breit=breit)
+    return liste
+
+
+def schnipsel_ort(s, f):
+    """(x, y, Zustand) – 'flug', 'haftet' oder 'boden'; None vor dem Knall und nach dem Verlöschen."""
+    t = f - s["t0"]
+    if t < 0 or f >= s["weg"]:
+        return None
+    if t < s["tb"]:                                                  # Schuss: schnell hinaus, dann langsamer
+        u = 1 - (1 - t / s["tb"]) ** 2
+        return MX + (s["xa"] - MX) * u, MY + (s["ya"] - MY) * u, "flug"
+    t -= s["tb"]
+    if t < s["tf"]:                                                  # trudelt herunter
+        v = t / s["tf"]
+        wackeln = s["amp"] * math.sin(t / s["per"] * 2 * math.pi + s["ph"]) * min(1, 4 * v, 5 * (1 - v))
+        return s["xa"] + (s["xe"] - s["xa"]) * v + wackeln, s["ya"] + (s["ye"] - s["ya"]) * v, "flug"
+    if s["figur"] is None:
+        return s["xe"], 15, "boden"
+    if f < s["ab"]:
+        return s["xe"], s["ye"], "haftet"
+    y = s["ye"] + 0.6 * (f - s["ab"])                                # abgeschüttelt: fällt neben die Figur
+    ziel_x = LEUTE[s["figur"]]["x"] + (-1 if s["seite"] < 0 else 5)
+    if y >= 15:
+        return ziel_x, 15, "boden"
+    a = (y - s["ye"]) / (15 - s["ye"])
+    return s["xe"] + (ziel_x - s["xe"]) * a, y, "flug"
+
+
+def bahn(ziel):
+    """Flugbogen von der Mündung zum Ziel als Punkte im Abstand von etwa 1 Pixel, leicht geschlängelt."""
+    x0, y0, (x2, y2) = MX, MY, ziel
+    x1, y1 = (x0 + x2) / 2, -3.5
+    roh = []
+    for n in range(401):
+        s = n / 400
+        roh.append(((1 - s) ** 2 * x0 + 2 * s * (1 - s) * x1 + s * s * x2,
+                    (1 - s) ** 2 * y0 + 2 * s * (1 - s) * y1 + s * s * y2))
+    punkte, weg = [roh[0]], 0.0
+    for a, b in zip(roh, roh[1:]):
+        weg += math.hypot(b[0] - a[0], b[1] - a[1])
+        if weg >= len(punkte):
+            punkte.append((b[0], b[1] + 1.0 * math.sin(len(punkte) * 1.2)))
+    return punkte
+
+
+def schlange(bild, f, farbe, start, dauer, ziel, k, liegt, lagen):
+    t = f - start
+    if t < 0 or f >= LEER - 10:
+        return
+    punkte = bahn(ziel)
+    kopf = (len(punkte) - 1) * (1 - (1 - min(1.0, t / dauer)) ** 2)
+    flug = [punkte[int(kopf - j)] if kopf - j >= 0 else None for j in range(len(liegt))]
+    p = LEUTE[k]
+    fest = [(p["x"] + dx, oben(p) + dy + lagen[k][1]) for dx, dy in liegt]
+    sinkt = dauer < t < dauer + 12
+    if t <= dauer:
+        orte = flug
+    elif sinkt:                                                      # sinkt in die erhobene Hand
+        e = ((t - dauer) / 12) ** 1.6
+        orte = [(a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e) for a, b in zip(flug, fest)]
+    elif f < SCHUETTELN:
+        orte = fest
+    else:                                                            # fällt beim Schütteln zu Boden
+        orte = [(x, min(15, y + 0.7 * (f - SCHUETTELN))) for x, y in fest]
+    if f >= LEER - 14:
+        farbe = dimmen(farbe, 0.4)
+    letzter = None
+    for ort in orte:
+        if ort is None:
             continue
-        if f < landung:                                              # fliegt und ringelt sich
-            ruhe = GAESTE[i][0]
-            ziel = (ruhe + form[0][0], OBEN + form[0][1])
-            punkte = []
-            for k in range(SPUR):
-                s = (f - k - PENG) / (landung - PENG)
-                if s >= 0:
-                    punkte.append(schlangen_punkt(MUENDUNG, ziel, s, ringel, bogen, ausflug))
-            for a, b in zip(punkte, punkte[1:]):
-                bild.linie(a[0], a[1], b[0], b[1], farbe)
-            if len(punkte) == 1:
-                bild.setze(punkte[0][0], punkte[0][1], farbe)
-            continue
-        n = min(len(form), (f - landung) // 2 + 1)                   # rollt sich ab
-        weg = f - SCHUETTELN[0] - i * 2
-        dy = 0 if weg < 0 else round(0.04 * weg * weg + 0.3 * weg)   # abgeschüttelt: fällt herunter
-        dx = 0 if weg < 0 else (1 if i == 2 else -1) * min(3, weg // 4)
-        for rx, ry in form[:n]:
-            bild.setze(gx + rx + dx, gt + ry + dy, farbe)
+        x, y = round(ort[0]), round(ort[1])
+        if letzter and sinkt:
+            bild.linie(letzter[0], letzter[1], x, y, farbe)
+        bild.setze(x, y, farbe)
+        letzter = (x, y)
 
 
-class Schnipsel:
-    def __init__(self, z, k):
-        self.farbe = FARBEN[k % len(FARBEN)]
-        self.start = PENG + z.randrange(4)
-        self.x0, self.y = MUENDUNG
-        self.ziel = ZIELE[k % len(ZIELE)] + z.choice([-0.4, 0, 0.4])
-        weit = abs(self.ziel - self.x0)
-        self.vy = -(0.95 + weit * 0.008 + z.uniform(0, 0.15))     # weite Schnipsel fliegen höher
-        self.dauer = 50 + weit * 0.6
-        self.fall = z.uniform(0.13, 0.19)
-        self.phase = z.uniform(0, 6.3)
-        self.zustand = "warten"
-        self.halt = None
-        self.fan = z.uniform(-2.5, 2.5)                              # die Wolke quillt erst auf
-        self.alt = None                                              # zuletzt gezeichnete Spalte
+def baumeln(bild, f):
+    """Die dritte Luftschlange rutscht aus der Mündung und pendelt dort."""
+    t = f - (KNALL + 5)
+    if t < 0 or f >= LEER - 8:
+        return
+    farbe = dimmen(HELLBLAU, 0.4) if f >= LEER - 12 else HELLBLAU
+    for x, y in BAUMELN[:t]:
+        if f >= SENKEN:                                              # Rohr senkt sich: sie fällt zu Boden
+            y = min(15, y + 0.7 * (f - SENKEN))
+        elif (f // 12) % 2:
+            x = 31 - x                                               # pendelt: Wellen gespiegelt
+        bild.setze(x, y, farbe)
 
 
-ANZAHL = 30
-NIES_ANZAHL = 4
-# Zielspalten: vor allem Hüte und Schultern, ein paar fallen dazwischen durch
-ZIELE = [5, 7, 9, 30, 32, 34, 50, 52, 54, 4, 8, 29, 33, 49, 53, 20, 41, 60, 6, 31, 51, 24, 45, 1,
-         10, 35, 55, 15, 38, 58]
-
-
-def schnipsel_zellen(x, y, quer):
-    x, y = int(round(x)), int(round(y))
-    return [(x, y), (x + 1, y)] if quer else [(x, y), (x, y + 1)]
+def blitz(bild, f):
+    t = f - KNALL
+    if t == 0:
+        bild.rechteck(MX - 1, MY - 1, 3, 3, WEISS)
+        for dx, dy in ((2, 0), (0, -2), (0, 2), (2, -2)):
+            bild.setze(MX + dx, MY + dy, GELB)
+    elif t == 1:
+        bild.rechteck(MX - 1, MY - 1, 3, 3, GELB)
+        for dx, dy in ((2, -2), (3, 0), (2, 2), (0, -2)):
+            bild.setze(MX + dx, MY + dy, WEISS)
+    elif t == 2:
+        for dx, dy in ((3, -3), (4, 0), (3, 3), (0, -3), (1, 0)):
+            bild.setze(MX + dx, MY + dy, ORANGE)
+    elif 4 <= t < 16:                                                # Rauchwölkchen steigt auf
+        bild.setze(MX - 1 + t // 6, MY - 1 - (t - 4) // 4, RAUCH)
 
 
 def bilder():
-    z = random.Random(2027)
-    schnipsel = [Schnipsel(z, k) for k in range(ANZAHL)]
-    for k in range(NIES_ANZAHL):                                     # HATSCHI: aus der Nase
-        s = Schnipsel(z, k + 3)
-        s.zustand, s.start = "nies", NIESEN + 9
-        s.vx, s.vy = (-0.5, 0.45, 0.8, -0.25)[k], (-0.6, -0.8, -0.45, -0.9)[k]
-        schnipsel.append(s)
+    schnipsel = schnipsel_liste()
     liste = []
     for f in range(RUNDE):
-        bild = Bild(BLITZHIMMEL if f == PENG else HIMMEL)
-        for sx, sy in STERNE:
-            bild.setze(sx, sy, STERN)
-        maske = set()
-        for i in range(3):
-            gast(bild, maske, i, f)
-        lagen = [gast_lage(i, f) for i in range(3)]
-        if PENG <= f < PENG + 3:                                     # Mündungsblitz
-            mx, my = 12, lagen[0][1] + 3
-            for dx, dy in ((0, 0), (1, 0), (0, -1), (1, -1), (-1, 0), (2, 0), (0, -2), (1, -2)):
-                bild.setze(mx + dx, my + dy, WEISS if f - PENG < 2 else GELB)
-        luftschlangen(bild, f, lagen)
-        for s in schnipsel:
-            if s.zustand == "warten" and f >= s.start:
-                s.zustand = "flug"
-            if s.zustand == "nies" and f >= s.start:
-                s.zustand = "faellt"
-                s.x, s.y = lagen[2][0] + (5 if s.vx > 0 else -2), lagen[2][1] + 5   # neben dem Gesicht
-            if s.zustand == "flug":
-                u = min(1.0, (f - s.start) / s.dauer)               # erst hoch, dann zur Seite
-                glatt = u * u * (3 - 2 * u)
-                auf = 1 - math.exp(-(f - s.start) / 4)
-                s.x = s.x0 + s.fan * auf * (1 - glatt) + (s.ziel - s.x0) * glatt
-                if s.vy < s.fall:
-                    s.vy = min(s.fall, s.vy + 0.07)
-                s.y += s.vy
-                quer = int((f + s.phase * 3) // 7) % 2 == 0
-                zx = s.x + 0.7 * math.sin(f / 9 + s.phase)
-                zellen = schnipsel_zellen(zx, s.y, quer)
-                if s.alt is not None and any(c in maske for c in zellen):
-                    zx = s.alt                                       # nicht seitlich in einen Gast hinein
-                    zellen = schnipsel_zellen(zx, s.y, quer)
-                s.alt = zx
-                if s.vy > 0 and any((cx, cy + 1) in maske for cx, cy in zellen):
-                    # gelandet: welcher Gast trägt es? Es legt sich flach hin.
-                    cx = zellen[0][0]
-                    i = min(range(3), key=lambda j: abs(lagen[j][0] + 2 - cx))
-                    unten = max(cy for _, cy in zellen)
-                    s.zustand = "liegt"
-                    s.halt = (i, cx - lagen[i][0], unten - lagen[i][1], True)
-                elif s.y > H + 1:
-                    s.zustand = "weg"
-                else:
-                    for cx, cy in zellen:
-                        bild.setze(cx, cy, s.farbe)
-            if s.zustand == "liegt":
-                i, dx, dy, quer = s.halt
-                gx, gt = lagen[i]
-                niest = i == 2 and NIESEN + 9 <= f < SCHUETTELN[0] and dy < 4
-                if niest or f >= SCHUETTELN[0] + s.phase * 1.2:
-                    s.zustand = "faellt"
-                    s.x, s.y = gx + dx, gt + dy
-                    if niest:                                        # HATSCHI: fliegt hoch und zur Seite
-                        s.vy, s.vx = -0.7, (dx - 2) * 0.35 + 0.3 * math.cos(s.phase * 5)
-                    else:
-                        s.vy, s.vx = 0.1, 0.4 * math.cos(s.phase * 5)
-                else:
-                    for cx, cy in schnipsel_zellen(gx + dx, gt + dy, quer):
-                        bild.setze(cx, cy, s.farbe)
-            if s.zustand == "faellt":
-                s.x += s.vx
-                s.vx *= 0.92
-                s.vy = min(0.6, s.vy + 0.06)
-                s.y += s.vy
-                if s.y > H + 1:
-                    s.zustand = "weg"
-                else:
-                    for cx, cy in schnipsel_zellen(s.x, s.y, True):
-                        bild.setze(cx, cy, s.farbe)
+        bild = Bild(NACHTBLAU)
+        lagen = [lage(k, f) for k in range(len(LEUTE))]
+        orte = [schnipsel_ort(s, f) for s in schnipsel]
+        for s, ort in zip(schnipsel, orte):                          # am Boden: hinter den Füßen
+            if ort and ort[2] == "boden":
+                farbe = dimmen(s["farbe"], 0.4) if f >= s["weg"] - 4 else s["farbe"]
+                bild.rechteck(round(ort[0]), 15, s["breit"], 1, farbe)
+        baumeln(bild, f)
+        for k, p in enumerate(LEUTE):
+            ox, oy, arme = lagen[k]
+            person(bild, p, ox, oy, arme)
+        rohr(bild, f, lagen[0][0], lagen[0][1])
+        for s, ort in zip(schnipsel, orte):                          # auf den Figuren
+            if ort and ort[2] == "haftet":
+                ox, oy, _ = lagen[s["figur"]]
+                bild.setze(ort[0] + ox, ort[1] + oy, s["farbe"])
+        for farbe, start, dauer, ziel, k, liegt in SCHLANGEN:
+            schlange(bild, f, farbe, start, dauer, ziel, k, liegt, lagen)
+        for s, ort in zip(schnipsel, orte):                          # in der Luft: vor allem
+            if ort and ort[2] == "flug":
+                bild.setze(ort[0], ort[1], s["farbe"])
+        blitz(bild, f)
         liste.append(bild)
     return liste
