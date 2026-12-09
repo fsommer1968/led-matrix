@@ -222,9 +222,9 @@ In der Poststube endet oben links eine dicke Rohrpost-Röhre. Ein Wunschzettel s
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
 
-**[`zauberer`](zauberer_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/zauberer_64x16_vorschau.gif)  
-Auf der kleinen Bühne tippt ein Zauberer mit dem Stab auf seinen Zylinder, Funken stieben. Er zieht ein Kaninchen heraus – und es trägt eine Weihnachtsmütze.  
-*On the little stage a magician taps his top hat with his wand and sparks fly. He pulls out a rabbit – wearing a Santa hat.*
+**[`zauberer`](zauberer_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/zauberer_64x16_vorschau.gif)  
+Auf der kleinen Bühne mit rotem Vorhang und Christbaum nimmt der Zauberer im violetten Frack seinen großen Zylinder ab, stellt ihn kopfüber aufs Tischchen, rührt mit dem Zauberstab darüber und tippt zweimal auf die Krempe. Dann zieht er an der Bommel ein weißes Kaninchen mit roter Weihnachtsmütze heraus, dessen lange Ohren hochschnellen, während Sterne blitzen und er die Arme ausbreitet. Zum Schluss drückt er es zurück in den Hut und setzt ihn wieder auf.  
+*On a small stage with red curtains and a Christmas tree, the magician in a purple tailcoat takes off his big top hat, sets it upside down on a little table, stirs his wand above it and taps the brim twice. Then he pulls a white rabbit in a red Santa hat out by the pompom; its long ears spring up while stars flash and he spreads his arms. Finally he pushes it back into the hat and puts the hat back on.*
 
 **[`zimtsterne`](zimtsterne_64x16.gif)** · 52.6 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
 Blick von oben auf den Backtisch: Der blanke Ausstecher senkt sich auf die dunkle Teigbahn, trägt einen großen sechszackigen Stern heraus und lässt ein Sternloch zurück. Von oben läuft weißer Guss über den Stern, dann schiebt ihn der Heber aufs Blech, Stern für Stern. Liegen drei, funkeln sie kurz, das Blech fährt in den glühenden Ofen und ein leeres kommt nach.  
