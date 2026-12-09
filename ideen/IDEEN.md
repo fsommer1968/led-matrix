@@ -144,7 +144,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Fable xhigh | eingespielt |
 | 113 | rentierherde | WINTER_NEU | Hoher Norden | Rentierherde zieht unter Nordlicht über die Tundra, der Hirte auf Skiern | Fable xhigh | eingespielt |
 | 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Fable xhigh | eingespielt |
-| 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Fable xhigh | gebaut |
+| 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Fable xhigh | eingespielt |
 | 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Fable xhigh | eingespielt |
 | 117 | berliner_senf | SILVESTER_NEU | Silvesternacht | Berliner auf dem Teller, einer mit Senf, ein Gesicht verzieht sich | Fable xhigh | eingespielt |
 | 118 | konfetti | SILVESTER_NEU | Silvesternacht | Konfettikanone, Luftschlangen, alle voller Konfetti | Fable xhigh | eingespielt |
