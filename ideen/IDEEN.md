@@ -162,7 +162,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 130 | thermalbad | SILVESTER_NEU | Zwischen den Jahren | Dampfendes Thermalbecken im Schnee, Badende mit Schneemützen, eine Flocke landet auf der Nase | Fable xhigh | eingespielt |
 | 131 | specht | WINTER_NEU | Tiere im Winterwald | Buntspecht hämmert am Stamm, Rinde fliegt, er findet eine Larve | Opus 5.5 hoch | eingespielt |
 | 132 | fischotter | WINTER_NEU | Tiere im Winterwald | Fischotter rutschen bäuchlings die Schneeböschung hinab ins Wasser, immer wieder | Fable xhigh | eingespielt |
-| 133 | schwaene | WINTER_NEU | Tiere im Winterwald | Schwäne auf dem eisfreien Seeufer, einer schlittert aufs Eis und landet unelegant | Fable xhigh | gebaut |
+| 133 | schwaene | WINTER_NEU | Tiere im Winterwald | Schwäne auf dem eisfreien Seeufer, einer schlittert aufs Eis und landet unelegant | Fable xhigh | eingespielt |
 | 134 | spatzenbad | WINTER_NEU | Tiere im Winterwald | Spatzen baden im Pulverschnee, plustern sich, Schneewolken | Fable xhigh | eingespielt |
 | 135 | elch | WINTER_NEU | Hoher Norden | Elch stapft durch tiefen Schnee, schüttelt das Geweih, Schnee rieselt | Opus 5.5 hoch | eingespielt |
 | 136 | orca | WINTER_NEU | Hoher Norden | Zwei Orcas springen zwischen Schollen, ein Pinguin auf der Scholle schaut verdutzt | Fable xhigh | eingespielt |
