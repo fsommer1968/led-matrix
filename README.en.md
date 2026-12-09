@@ -381,7 +381,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`gebrannte_mandeln`](vorschau/gebrannte_mandeln_64x16_vorschau.gif) | Advent | candied almonds | 75.6 |
 | [`kinderkarussell`](vorschau/kinderkarussell_64x16_vorschau.gif) | Advent | children's carousel | 75.2 |
 | [`kasperle`](vorschau/kasperle_64x16_vorschau.gif) | Advent | puppet theatre with a little dragon | 70.1 |
-| [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.2 |
+| [`lebkuchenherz`](vorschau/lebkuchenherz_64x16_vorschau.gif) | Advent | decorating a gingerbread heart | 73.6 |
 | [`zimtsterne`](vorschau/zimtsterne_64x16_vorschau.gif) | Advent | cinnamon stars | 52.6 |
 | [`lebkuchenhaus_bauen`](vorschau/lebkuchenhaus_bauen_64x16_vorschau.gif) | Advent | building a gingerbread house | 69.1 |
 | [`vanillekipferl`](vorschau/vanillekipferl_64x16_vorschau.gif) | Advent | vanilla crescents in sugar | 73.7 |
@@ -450,7 +450,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`ochs_und_esel`](vorschau/ochs_und_esel_64x16_vorschau.gif) | Christmas | ox and donkey at the manger | 74.9 |
 | [`hirtenfeuer`](vorschau/hirtenfeuer_64x16_vorschau.gif) | Christmas | shepherds' fire and the star | 75.1 |
 | [`kinoabend`](vorschau/kinoabend_64x16_vorschau.gif) | New Year's Eve | movie night | 72.1 |
-| [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | late-night leftovers | 74.2 |
+| [`reste_essen`](vorschau/reste_essen_64x16_vorschau.gif) | New Year's Eve | late-night leftovers | 66.2 |
 | [`silvesterlauf`](vorschau/silvesterlauf_64x16_vorschau.gif) | New Year's Eve | New Year's Eve run | 74.5 |
 | [`rakete_kippt`](vorschau/rakete_kippt_64x16_vorschau.gif) | New Year's Eve | the rocket tips over | 71.1 |
 | [`mitternachtsglocke`](vorschau/mitternachtsglocke_64x16_vorschau.gif) | New Year's Eve | midnight bell | 74.9 |
