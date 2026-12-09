@@ -292,9 +292,9 @@ Im dunklen Stall neigt links der Ochse seinen großen braunen Kopf mit hellem Ho
 Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. Es wird gespielt: Die Pfeifen leuchten im Takt eines Chorals und mehrerer Läufe auf.  
 *A church organ with silver pipes, a fir garland and two red candles. Music plays: the pipes light up in time with a chorale and several runs.*
 
-**[`papierberg`](papierberg_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/papierberg_64x16_vorschau.gif)  
-Nach der Bescherung werfen die Kinder das Geschenkpapier über die Schulter – genau dahin, wo Papa sitzt. Der Papierberg wächst, bis Papa ganz darin verschwindet.  
-*After the gift-giving the children throw the wrapping paper over their shoulders – right where dad is sitting. The pile grows until dad disappears completely.*
+**[`papierberg`](papierberg_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/papierberg_64x16_vorschau.gif)  
+Wohnzimmer am Heiligabend: Links am Christbaum kniet ein Kind, reißt Päckchen um Päckchen auf und wirft das zerknüllte Geschenkpapier in hohem Bogen zu Papa im Sessel, um den der bunte Berg Stück für Stück wächst, bis er die Arme hochreißt und ganz darin verschwindet. Oben schauen nur noch zwei winkende Hände heraus, dann wackelt der Berg und platzt, das Papier fliegt nach allen Seiten davon, Papa jubelt mit hochgereckten Armen und das Kind hüpft. Zum Schluss sitzt er wieder ruhig da und das nächste Päckchen liegt bereit.  
+*Living room on Christmas Eve: by the tree on the left a child kneels, tears open parcel after parcel and throws the crumpled wrapping paper in a high arc at Dad in his armchair, where the colourful pile grows piece by piece until he throws up his arms and disappears in it completely. Only two waving hands stick out at the top, then the pile wobbles and bursts, the paper flies off in all directions, Dad cheers with his arms stretched up and the child hops. In the end he sits calmly again and the next parcel is waiting.*
 
 **[`schneemann`](schneemann_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/schneemann_64x16_vorschau.gif)  
 Drei Schneekugeln rollen herein und stapeln sich zum Schneemann. Er bekommt Hut, Augen, Karottennase und einen bunten Schal, winkt, und daneben läuft „FROHES FEST“ durch.  
