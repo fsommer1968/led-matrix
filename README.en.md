@@ -464,6 +464,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`bausatz_puff`](vorschau/bausatz_puff_64x16_vorschau.gif) | Christmas | the kit goes poof | 74.3 |
 | [`gedicht_aufsagen`](vorschau/gedicht_aufsagen_64x16_vorschau.gif) | Christmas | the christmas poem | 74.4 |
 | [`opa_marschmusik`](vorschau/opa_marschmusik_64x16_vorschau.gif) | Christmas | grandpa plays marching music | 74.8 |
+| [`riesenschneeball`](vorschau/riesenschneeball_64x16_vorschau.gif) | Winter | the giant snowball | 69.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
