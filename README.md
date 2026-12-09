@@ -458,6 +458,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`geschenke_vertauscht`](vorschau/geschenke_vertauscht_64x16_vorschau.gif) | Weihnachten | Vertauschte Geschenke | 74.3 |
 | [`oma_strickt`](vorschau/oma_strickt_64x16_vorschau.gif) | Advent | Omas langer Schal | 74.1 |
 | [`maus_lebkuchenhaus`](vorschau/maus_lebkuchenhaus_64x16_vorschau.gif) | Advent | Maus im Lebkuchenhaus | 68.6 |
+| [`rentier_tankstelle`](vorschau/rentier_tankstelle_64x16_vorschau.gif) | Advent | Rentiere tanken Karotten | 75.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
