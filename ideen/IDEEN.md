@@ -210,7 +210,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 169 | luchs | WINTER_NEU | Tiere im Winterwald | Luchs mit Pinselohren schleicht geduckt durch den Schnee, springt – der Schneehase schlägt einen Haken und entwischt | Fable xhigh | eingespielt |
 | 170 | maus_lebkuchenhaus | FEST_NEU | Weihnachtsbäckerei | Eine Maus knabbert sich eine Tür ins Lebkuchenhaus, zieht ein, im Fenster geht Licht an | Fable xhigh | eingespielt |
 | 270 | lametta | WEIHNACHT_NEU | Heiligabend zu Hause | Opa hängt Lametta an den Christbaum, immer mehr, bis der Baum ganz silbern ist und sich unter der Last neigt | Fable xhigh | eingespielt |
-| 271 | opa_marschmusik | WEIHNACHT_NEU | Heiligabend zu Hause | Opa legt eine Platte auf und marschiert dirigierend um den Christbaum, die Familie hält sich die Ohren zu, die Kugeln wackeln | Fable xhigh | gebaut |
+| 271 | opa_marschmusik | WEIHNACHT_NEU | Heiligabend zu Hause | Opa legt eine Platte auf und marschiert dirigierend um den Christbaum, die Familie hält sich die Ohren zu, die Kugeln wackeln | Fable xhigh | eingespielt |
 | 272 | bausatz_puff | WEIHNACHT_NEU | Heiligabend zu Hause | Papa baut den neuen Bausatz vom Gabentisch zusammen, es blinkt, macht Puff, eine Rauchwolke steigt auf, alle haben rußige Gesichter | Fable xhigh | eingespielt |
 | 273 | gedicht_aufsagen | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind soll vor dem Christbaum ein Gedicht aufsagen, stockt, streckt die Zunge heraus und rennt zu den Geschenken, Opa lacht | Fable xhigh | eingespielt |
 | 171 | koehler | HEIMAT | Schwarzwald | Köhler am rauchenden Kohlenmeiler im Schnee, er sticht Luftlöcher, drinnen leuchtet die Glut auf |  | offen |
