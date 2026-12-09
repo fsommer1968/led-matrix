@@ -206,7 +206,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 165 | geschenke_vertauscht | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund packt eine Krawatte aus, Opa einen Knochen, beide schauen sich an und tauschen | Fable xhigh | eingespielt |
 | 166 | oma_strickt | FEST_NEU | Weihnachtsstube | Oma strickt im Sessel, der Schal wird länger und länger, die Katze jagt das Wollknäuel | Fable xhigh | eingespielt |
 | 167 | rentier_tankstelle | FEST_NEU | Beim Weihnachtsmann | Der Schlitten hält an der Tankstelle, aus der Zapfsäule kommen Karotten, die Rentiere kauen | Fable xhigh | eingespielt |
-| 168 | troete | SILVESTER_NEU | Silvesternacht | Die Papiertröte rollt sich aus und trifft den Nachbarn an der Nase, er trötet zurück | Fable xhigh | gebaut |
+| 168 | troete | SILVESTER_NEU | Silvesternacht | Die Papiertröte rollt sich aus und trifft den Nachbarn an der Nase, er trötet zurück | Fable xhigh | eingespielt |
 | 169 | luchs | WINTER_NEU | Tiere im Winterwald | Luchs mit Pinselohren schleicht geduckt durch den Schnee, springt – der Schneehase schlägt einen Haken und entwischt |  | offen |
 | 170 | maus_lebkuchenhaus | FEST_NEU | Weihnachtsbäckerei | Eine Maus knabbert sich eine Tür ins Lebkuchenhaus, zieht ein, im Fenster geht Licht an | Fable xhigh | eingespielt |
 | 270 | lametta | WEIHNACHT_NEU | Heiligabend zu Hause | Opa hängt Lametta an den Christbaum, immer mehr, bis der Baum ganz silbern ist und sich unter der Last neigt |  | offen |
