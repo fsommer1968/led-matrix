@@ -463,6 +463,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`luchs`](vorschau/luchs_64x16_vorschau.gif) | Winter | Luchs und Schneehase | 67.2 |
 | [`lametta`](vorschau/lametta_64x16_vorschau.gif) | Weihnachten | Zu viel Lametta | 74.7 |
 | [`bausatz_puff`](vorschau/bausatz_puff_64x16_vorschau.gif) | Weihnachten | Papas Bausatz macht Puff | 74.3 |
+| [`gedicht_aufsagen`](vorschau/gedicht_aufsagen_64x16_vorschau.gif) | Weihnachten | Das Gedicht | 74.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
