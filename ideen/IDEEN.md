@@ -208,7 +208,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 167 | rentier_tankstelle | FEST_NEU | Beim Weihnachtsmann | Der Schlitten hält an der Tankstelle, aus der Zapfsäule kommen Karotten, die Rentiere kauen |  | offen |
 | 168 | troete | SILVESTER_NEU | Silvesternacht | Die Papiertröte rollt sich aus und trifft den Nachbarn an der Nase, er trötet zurück |  | offen |
 | 169 | luchs | WINTER_NEU | Tiere im Winterwald | Luchs mit Pinselohren schleicht geduckt durch den Schnee, springt – der Schneehase schlägt einen Haken und entwischt |  | offen |
-| 170 | maus_lebkuchenhaus | FEST_NEU | Weihnachtsbäckerei | Eine Maus knabbert sich eine Tür ins Lebkuchenhaus, zieht ein, im Fenster geht Licht an |  | offen |
+| 170 | maus_lebkuchenhaus | FEST_NEU | Weihnachtsbäckerei | Eine Maus knabbert sich eine Tür ins Lebkuchenhaus, zieht ein, im Fenster geht Licht an | Fable xhigh | gebaut |
 | 270 | lametta | WEIHNACHT_NEU | Heiligabend zu Hause | Opa hängt Lametta an den Christbaum, immer mehr, bis der Baum ganz silbern ist und sich unter der Last neigt |  | offen |
 | 271 | opa_marschmusik | WEIHNACHT_NEU | Heiligabend zu Hause | Opa legt eine Platte auf und marschiert dirigierend um den Christbaum, die Familie hält sich die Ohren zu, die Kugeln wackeln |  | offen |
 | 272 | bausatz_puff | WEIHNACHT_NEU | Heiligabend zu Hause | Papa baut den neuen Bausatz vom Gabentisch zusammen, es blinkt, macht Puff, eine Rauchwolke steigt auf, alle haben rußige Gesichter |  | offen |
