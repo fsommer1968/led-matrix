@@ -248,6 +248,10 @@ Blick von oben auf den Backtisch: Der blanke Ausstecher senkt sich auf die dunkl
 Heiligabend in der dunklen Stube: Opa zündet mit dem langen Anzündstab die echten Wachskerzen am Christbaum an, eine nach der anderen. Das Enkelkind kommt staunend herein, der Wassereimer steht bereit, und am Ende löscht er die Kerzen mit dem Löschhütchen.  
 *Christmas Eve in the dark living room: grandpa lights the real wax candles on the tree one by one with a long taper. The grandchild comes in amazed, the water bucket stands ready, and at the end he snuffs the candles out.*
 
+**[`bausatz_puff`](bausatz_puff_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/bausatz_puff_64x16_vorschau.gif)  
+Papa setzt am Gabentisch neben dem Christbaum aus drei Teilen einen Roboter zusammen, die Lampen blinken, er reckt stolz die Arme und die beiden Kinder hüpfen. Dann blinkt es immer schneller und rot, es blitzt, und eine graue Rauchwolke quillt über die ganze Familie und steigt auf. Zurück bleiben drei rußschwarze Gesichter mit weißen Augen und zu Berge stehenden Haaren, die Teile plumpsen zurück in die Kiste und alle wischen sich das Gesicht wieder sauber.  
+*At the gift table next to the Christmas tree, Dad assembles a robot from three parts, its lights blink, he proudly raises his arms and the two children jump for joy. Then the blinking gets faster and turns red, there is a flash, and a grey cloud of smoke billows over the whole family and rises. Three soot-black faces with white eyes and hair standing on end are left behind, the parts plop back into the box and everyone wipes their face clean again.*
+
 **[`bescherung`](bescherung_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/bescherung_64x16_vorschau.gif)  
 Zwei Kinder im Schlafanzug warten ungeduldig vor der geschlossenen Wohnzimmertür, eins späht durchs Schlüsselloch. Das Glöckchen klingelt, die Tür schwingt auf, und der Christbaum strahlt mit Kerzen und Geschenken.  
 *Two children in pyjamas wait impatiently outside the closed living-room door, one peeking through the keyhole. The little bell rings, the door swings open and the Christmas tree shines with candles and presents.*

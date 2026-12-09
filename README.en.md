@@ -461,6 +461,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`troete`](vorschau/troete_64x16_vorschau.gif) | New Year's Eve | blower on the nose | 74.3 |
 | [`luchs`](vorschau/luchs_64x16_vorschau.gif) | Winter | lynx and snow hare | 67.2 |
 | [`lametta`](vorschau/lametta_64x16_vorschau.gif) | Christmas | too much tinsel | 74.7 |
+| [`bausatz_puff`](vorschau/bausatz_puff_64x16_vorschau.gif) | Christmas | the kit goes poof | 74.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
