@@ -284,6 +284,10 @@ Heiligabend neben dem Christbaum: Der Hund stupst den Deckel von seinem Paket un
 Drei Kinder schleichen im dunklen Flur vor die geschlossene Wohnzimmertür, unter der Licht hervorschimmert, und zappeln vor Ungeduld. Das goldene Glöckchen am Türrahmen läutet, die Flügeltür schwingt auf und gibt den Blick auf den Christbaum mit Kerzen und Geschenken frei. Die Kinder reißen staunend die Arme hoch, stürmen hinein und hüpfen um den Baum, dann schließt sich die Tür hinter ihnen.  
 *Three children tiptoe through the dark hallway to the closed living-room door, with light glowing underneath, and fidget impatiently. The golden bell at the door frame rings, the double door swings open and reveals the Christmas tree with candles and presents. The children throw up their arms in amazement, storm inside and hop around the tree, then the door closes behind them.*
 
+**[`herbergssuche`](herbergssuche_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/herbergssuche_64x16_vorschau.gif)  
+Josef mit dem Wanderstab und Maria auf dem Esel ziehen durch die Winternacht; Josef klopft an zwei Türen, und beide Wirte schütteln den Kopf. Der zweite Wirt streckt dann den Arm mit der Laterne aus und zeigt zum Stall mit Strohgiebel, Krippe und Stern, zu dem die drei weiterziehen.  
+*Joseph with his staff and Mary on the donkey travel through the winter night; Joseph knocks at two doors, and both innkeepers shake their heads. The second innkeeper then stretches out his arm with the lantern and points to the stable with its thatched gable, manger and star, and the three move on towards it.*
+
 **[`hirten`](hirten_64x16.gif)** · 72.1 KB · [Vorschau / preview](../vorschau/hirten_64x16_vorschau.gif)  
 Hirten sitzen mit ihren Schafen am Lagerfeuer, da wird es hell und ein Engel erscheint. Der Stern geht auf, und die Hirten ziehen mit den Schafen hinterher.  
 *Shepherds sit by the campfire with their sheep when it grows bright and an angel appears. The star rises and the shepherds follow it with their flock.*

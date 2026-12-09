@@ -215,7 +215,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 273 | gedicht_aufsagen | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind soll vor dem Christbaum ein Gedicht aufsagen, stockt, streckt die Zunge heraus und rennt zu den Geschenken, Opa lacht | Fable xhigh | eingespielt |
 | 171 | koehler | HEIMAT | Schwarzwald | Köhler am rauchenden Kohlenmeiler im Schnee, er sticht Luftlöcher, drinnen leuchtet die Glut auf | Fable xhigh | gebaut |
 | 172 | riesenschneeball | WINTER_NEU | Kinder im Schnee | Kinder rollen eine Schneekugel den Hang hinab, sie wird riesig und nimmt alle drei mit | Fable xhigh | gebaut |
-| 173 | herbergssuche | WEIHNACHT_NEU | Heilige Nacht | Maria auf dem Esel und Josef klopfen an Türen, Kopfschütteln, der letzte Wirt zeigt mit der Laterne zum Stall |  | offen |
+| 173 | herbergssuche | WEIHNACHT_NEU | Heilige Nacht | Maria auf dem Esel und Josef klopfen an Türen, Kopfschütteln, der letzte Wirt zeigt mit der Laterne zum Stall | Fable xhigh | gebaut |
 | 174 | weihnachtsmann_urlaub | SILVESTER_NEU | Zwischen den Jahren | Nach dem Fest liegt der Weihnachtsmann im Liegestuhl am Strand, die Rentiere planschen im Meer |  | offen |
 | 175 | glockenspiel | FEST_NEU | Weihnachtsmarkt | Die Rathausuhr schlägt, Türchen gehen auf, die Figuren des Glockenspiels drehen ihre Runde |  | offen |
 | 176 | wolf | WINTER_NEU | Hoher Norden | Wolf heult auf dem Hügel vor dem Vollmond, von ferne antwortet ein zweiter und kommt dazu |  | offen |

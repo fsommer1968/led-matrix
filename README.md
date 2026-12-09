@@ -467,6 +467,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`opa_marschmusik`](vorschau/opa_marschmusik_64x16_vorschau.gif) | Weihnachten | Opas Marschmusik | 74.8 |
 | [`riesenschneeball`](vorschau/riesenschneeball_64x16_vorschau.gif) | Winter | Der Riesenschneeball | 69.8 |
 | [`koehler`](vorschau/koehler_64x16_vorschau.gif) | Winter | Der Köhler am Meiler | 74.4 |
+| [`herbergssuche`](vorschau/herbergssuche_64x16_vorschau.gif) | Weihnachten | Herbergssuche in Bethlehem | 74.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
