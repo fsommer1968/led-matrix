@@ -822,9 +822,9 @@ Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die
 
 ## Silvester / New Year's Eve
 
-**[`berliner_senf`](berliner_senf_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/berliner_senf_64x16_vorschau.gif)  
-Am Silvestertisch beißen vier Leute nacheinander in Berliner, rote Marmelade spritzt. Einer erwischt den mit Senf – sein Gesicht verzieht sich, und alle lachen.  
-*At the New Year's Eve table four people take turns biting into doughnuts and red jam squirts out. One gets the mustard-filled one – his face screws up and everyone laughs.*
+**[`berliner_senf`](berliner_senf_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/berliner_senf_64x16_vorschau.gif)  
+Links steht ein Teller mit drei Berlinern unter einer Schnur mit drei Lampions, rechts sitzt einer mit Partyhütchen: Den ersten Berliner beißt er an, rote Marmelade, er kaut mit lachenden Augen und vollen Backen. Aus dem zweiten quillt gelber Senf – das Kauen stockt, die Augen werden groß, das Gesicht läuft grün an und verzieht sich, die Zunge hängt heraus, Tränen fliegen, der Kopf schüttelt sich und der Berliner fällt aus der Hand. Der Teller fährt hinaus, ein frischer mit drei Berlinern kommt herein und das Lächeln kehrt zurück.  
+*On the left a plate with three jam doughnuts sits under a string with three lanterns, on the right someone in a party hat: he bites into the first doughnut, red jam, and chews with laughing eyes and full cheeks. Yellow mustard oozes out of the second one – the chewing stops, his eyes widen, his face turns green and scrunches up, the tongue hangs out, tears fly, the head shakes and the doughnut drops from his hand. The plate slides away, a fresh one with three doughnuts comes in and the smile returns.*
 
 **[`brettspiel`](brettspiel_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/brettspiel_64x16_vorschau.gif)  
 Spieleabend zwischen den Jahren: Vater, Mutter und Tochter würfeln am Tisch. Die Tochter wirft den Kegel des Vaters vom Brett und jubelt, der Vater läuft rot an und dampft – und rächt sich in der nächsten Runde.  

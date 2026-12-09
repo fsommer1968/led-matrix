@@ -407,7 +407,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | Silvester | Sternsinger ziehen von Tür zu Tür | 75.5 |
 | [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | Silvester | Drei Könige folgen dem Stern | 74.8 |
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | Silvester | Der Hund fürchtet das Feuerwerk | 73.7 |
-| [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | Silvester | Berliner mit Senf | 73.8 |
+| [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | Silvester | Berliner mit Senf | 73.9 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | Silvester | Konfettikanone | 75.5 |
 | [`neujahrsschwimmen`](vorschau/neujahrsschwimmen_64x16_vorschau.gif) | Silvester | Neujahrsschwimmen im eisigen See | 74.7 |
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 73.7 |

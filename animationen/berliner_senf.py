@@ -1,272 +1,263 @@
-"""Berliner mit Senf: Silvesternacht, Nahaufnahme am Tisch. Auf dem Teller liegen fünf goldgelbe
-Berliner mit Puderzucker, dahinter sitzen vier Leute, hinten ein breites dunkles Fenster. Nacheinander
-greifen die Hände zu, führen den Berliner vor den Mund und beißen hinein – rote Marmelade spritzt,
-die Gesichter strahlen. Der Rotschopf links greift ein zweites Mal zu und erwischt den letzten:
-Gelber Senf quillt heraus, das Gesicht wird grün und verzieht sich, die Augen tränen, aus den Ohren
-steigen Rauchwölkchen, der Berliner fällt auf den Teller, und die anderen lachen sich schief. Dann
-steigen im Fenster die Raketen, eine Hand von oben nimmt den Senfberliner fort und legt fünf
-frische auf den Teller – die Runde geht ohne Sprung in sich über. 255 Bilder.
+"""Berliner mit Senf: Silvesternacht, Nahaufnahme am Tisch. Links steht ein Teller mit drei großen
+Berlinern (Zuckerhaube, heller Ring), rechts sitzt einer mit Partyhütchen und schaut sie an. Er
+greift den ersten, beißt hinein – rote Marmelade, die Augen lachen, die Backen sind voll. Dann der
+zweite: Aus dem Biss quillt gelber Senf. Das Kauen stockt, die Augen werden groß, das Gesicht läuft
+grün an und verzieht sich, die Zunge hängt heraus, Tränen fliegen, der Kopf schüttelt sich, der
+Berliner fällt aus der Hand. Der Teller wird weggezogen, ein frischer mit drei Berlinern kommt
+herein, das Lächeln kehrt zurück – die Runde geht ohne Sprung in sich über. Über dem Teller hängt
+eine Schnur mit drei Lampions. 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbige Wand, Tisch und Tellerrand, das Fenster
-reicht über alle fünf Plätze (so gleichen sich die Spalten der Berliner), alle Köpfe und Berliner
-aus derselben Form, die beiden äußeren Gäste sind Zwillinge in gleichen Farben, Arme als gerade
-Linien, Raketen nur im Fenster. Die Berliner sind goldgelb statt braun und der Tisch sehr dunkel,
-weil Braun auf den LEDs orange leuchtet.
+Sparsam gezeichnet (09.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum einfarbige Wand, Tischtuch in zwei Zeilen, alle
+Berliner aus derselben Form mit vier gleichen Mittelspalten, ein einziges großes Gesicht statt
+einer Tischrunde, Arm als eine Linie, nur drei Lampions (eine Wimpelkette mit neun Wimpeln kostete
+36000 Bytes, fünf Lampions lagen über der Grenze). Der Teig ist goldorange statt braun (Braun
+leuchtet auf den LEDs ohnehin orange), das Tischtuch dunkelrot, damit der helle Teller davorsteht.
 """
-from basis import B, BRAUN, HAUT, HELLBRAUN, WEISS, Bild, mischen
+import math
+
+from basis import GELB, HAUT, HELLBLAU, PINK, SCHWARZ, WEISS, Bild, dimmen
 
 NAME = "berliner_senf"
 TITEL = "Berliner mit Senf"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
-WAND = (10, 8, 30)                             # Zimmerwand bei Nacht (große Fläche, dunkel)
-RAHMEN = (70, 75, 110)                         # Fensterrahmen
-HIMMEL = (0, 0, 14)
-TISCH = BRAUN
-TISCHKANTE = HELLBRAUN
-TELLER = (165, 175, 215)
-TELLER_FUSS = (80, 85, 120)
-TEIG = (240, 170, 15)                          # goldgelb, nicht braun
-RING = (255, 225, 110)                         # heller Ring um den Bauch
-ZUCKER = WEISS
-MARMELADE = (230, 0, 25)
-SENF = (200, 230, 0)                           # grünlich gelb, hebt sich vom Teig ab
-GRUENGESICHT = (60, 200, 40)
-TRAENE = (0, 130, 255)
-RAUCH = (120, 120, 140)
-AUGE = (0, 0, 0)
-MUND = (130, 20, 30)
-ZUNGE = (255, 60, 90)
-AERMEL = (220, 220, 235)                       # die Hand von oben (Bluse)
+WAND = (8, 6, 30)                              # Zimmer bei Nacht (große Fläche, fast schwarz)
+TISCH_KANTE = (120, 0, 30)                     # Tischtuch, obere Zeile
+TISCH = (60, 0, 18)
+TELLER = (190, 200, 235)
+TELLER_FUSS = (95, 100, 135)
+TEIG = (190, 85, 0)
+RING = (245, 205, 115)                         # heller Ring um die Mitte des Berliners
+MARMELADE = (235, 0, 45)
+SENF = (255, 225, 0)
+HAAR = (125, 30, 0)
+HEMD = (0, 70, 235)
+HUT = (0, 200, 255)
+MUND = (130, 0, 25)                            # offener Mund
+ZUNGE = (255, 45, 95)
+WANGE = (240, 110, 120)
+GRUEN1 = (165, 195, 105)                       # das Gesicht läuft in zwei deutlichen Stufen grün an
+GRUEN2 = (80, 200, 55)
+SCHNUR = (70, 70, 85)
+SCHNUR_BIS = 46
+# drei Lampions an der Schnur, gedämpft; jeder kostet rund 11 Bytes je Bild, darum nicht mehr
+LAMPIONS = [(5 + 18 * k, dimmen(c, 0.55)) for k, c in enumerate((PINK, HELLBLAU, GELB))]
 
-# Leute: Kopf links (5 breit), Haar, Hemd, Seite zum Teller
-LEUTE = [(2, (220, 180, 30), (0, 70, 230), 1),
-         (9, (200, 50, 0), (200, 0, 40), 1),         # der Rotschopf, isst den Senfberliner
-         (50, (130, 130, 145), (140, 0, 220), -1),
-         (57, (220, 180, 30), (0, 70, 230), -1)]       # Zwilling des ersten (kostet fast nichts)
-OPFER = 1
+BERLINER = ["..zzzz..", ".tttttt.", "tttttttt", "rrrrrrrr", "tttttttt", ".tttttt."]
+ANGEBISSEN = ["..zzz", ".tttt", "tttff", "rrrff", "tttff", ".tttt"]          # rechts fehlt der Biss, f Füllung
+KOPF = ["..hhhhhhhhh..", "hhhHHHHHHHhhh", "hHHHHHHHHHHHh", "hHHHHHHHHHHHh", ".HHHHHHHHHHH.",
+        ".HHHHHHHHHHH.", ".HHHHHHHHHHH.", ".HHHHHHHHHHH.", "..HHHHHHHHH..", "...HHHHHHH..."]   # ab Zeile 2
+HUETCHEN = ["..p..", ".kkk.", "qqqqq"]
 
-# Berliner von vorn: Zucker obenauf, Teig, heller Ring, Teig; angebissen von oben (m = Füllung)
-BERLINER = [".zgz.", "ggggg", "rrrrr", ".ggg."]
-BISS1 = ["z...z", "gmmmg", "rrrrr", ".ggg."]
-BISS2 = [".....", ".....", "rmmmr", ".ggg."]
-FAECHER = [17 + 6 * s for s in range(5)]               # linke Spalte der fünf Plätze
-FENSTER = (16, 47)                                     # Fenster: linke und rechte Rahmenspalte
-OBEN = 7                                               # oberste Zeile eines Berliners auf dem Teller
-VOR_MUND, AM_MUND = 6, 4                               # Zeile des gehaltenen Berliners, beim Beißen
-
-# Essen: Person, Platz, Start
-ESSEN = [(0, 0, 4), (3, 4, 32), (1, 1, 60), (2, 3, 88)]
-SENF_START = 118
-SENF_PLATZ = 2
-BISS = 16                                              # so lange nach Start bis zum ersten Biss
-GRUEN_AB, GRUEN_BIS = SENF_START + BISS, 202
-LACHEN_AB, LACHEN_BIS = SENF_START + BISS + 3, 188
-WEG = 196                                              # Hand von oben holt den Senfberliner
-NEU = 208                                              # … und legt ab hier fünf frische hin
-RAKETEN = [(146, 23, (255, 0, 160)), (160, 40, (0, 200, 255)), (174, 31, (255, 210, 0)),
-           (188, 43, (0, 230, 80)), (203, 21, (255, 0, 160)), (216, 35, (255, 120, 0)),
-           (230, 26, (0, 200, 255))]
-# Spritzer: Versatz je Bild (nach außen, nach oben); Senf spritzt weiter und länger
-SPRITZER = [(0, 0), (1, -1), (1, -2), (2, -2), (2, -1), (3, 0)]
-SENFSPRITZER = [(0, 0), (1, -1), (2, -2), (2, -3), (3, -3), (4, -2), (4, -1), (5, 0)]
+KOPF_X = 47                                    # linke Spalte des Kopfes (13 breit)
+SCHULTER = (45, 11)
+PLAETZE = (3, 12, 21)                          # linke Spalten der drei Berliner auf dem Teller
+AM_MUND, ABSTAND = 45, 38                      # Berliner beim Biss und danach vor dem Gesicht gehalten
+ERSTER, ZWEITER = 10, 88                       # Griff nach dem Marmeladen- und nach dem Senfberliner
+STOCKT, GRUEN, ERHOLT = 130, 142, 190          # Kauen stockt, Gesicht verzieht sich, es lässt nach
+RAUS, REIN, DA = 200, 220, 237                 # Teller fährt hinaus, frischer herein, steht wieder
 
 
-def berliner(bild, x, y, zeilen=BERLINER, fuell=MARMELADE):
-    bild.figur(x, y, zeilen, {"z": ZUCKER, "g": TEIG, "r": RING, "m": fuell})
+def berliner(bild, x, y, fuell=None):
+    """Berliner 8×6 mit der linken oberen Ecke (x, y); mit fuell angebissen (Füllung im Biss)."""
+    farben = {"z": WEISS, "t": TEIG, "r": RING, "f": fuell}
+    bild.figur(x, y, ANGEBISSEN if fuell else BERLINER, farben)
 
 
-def kopf(bild, x, y, haar, haut, art, f, p):
-    """Kopf von vorn (5×6), y = Haarzeile."""
-    bild.rechteck(x + 1, y, 3, 1, haar)
-    bild.rechteck(x, y + 1, 5, 4, haut)
-    bild.setze(x, y + 1, haar)
-    bild.setze(x + 4, y + 1, haar)
-    bild.rechteck(x + 1, y + 5, 3, 1, haut)
-    if not (art == "ruhig" and (f + 23 * p) % 85 in (40, 41)):     # ab und zu blinzeln
-        bild.setze(x + 1, y + 2, AUGE)
-        bild.setze(x + 3, y + 2, AUGE)
-    if art == "ruhig":
-        bild.rechteck(x + 1, y + 4, 3, 1, MUND)
-    elif art == "kauen":
-        if f % 4 < 2:
-            bild.rechteck(x + 1, y + 4, 3, 1, MUND)
-        else:
-            bild.setze(x + 2, y + 4, MUND)
-    elif art == "freude":                                            # breites Lächeln
-        bild.setze(x, y + 3, MUND)
-        bild.setze(x + 4, y + 3, MUND)
-        bild.rechteck(x + 1, y + 4, 3, 1, MUND)
-    elif art == "lachen":                                            # Mund weit offen
-        bild.rechteck(x + 1, y + 3, 3, 2, MUND)
-        bild.setze(x + 2, y + 4, ZUNGE)
-    elif art == "senf":                                              # verzogen: Mundwinkel hängen, zittern
-        w = f // 3 % 2
-        bild.rechteck(x + 1, y + 3 + w, 3, 1, MUND)
-        bild.setze(x, y + 4, MUND)
-        bild.setze(x + 4, y + 4, MUND)
+def augen(bild, x, art):
+    """Beide Augen (je 3 breit, Zeilen 4–5; groß und zugekniffen ab Zeile 3)."""
+    for ax, rechts in ((x + 2, False), (x + 8, True)):
+        if art in ("links", "mitte"):
+            bild.rechteck(ax, 4, 3, 2, WEISS)
+            bild.rechteck(ax + (0 if art == "links" else 1), 4, 1, 2, SCHWARZ)
+        elif art == "zu":
+            bild.rechteck(ax, 5, 3, 1, SCHWARZ)
+        elif art == "froh":                                          # lachende Bögen
+            for dx, dy in ((0, 5), (1, 4), (2, 5)):
+                bild.setze(ax + dx, dy, SCHWARZ)
+        elif art == "gross":
+            bild.rechteck(ax, 3, 3, 3, WEISS)
+            bild.setze(ax + 1, 4, SCHWARZ)
+        elif art == "kneif":                                         # > <
+            for dx, dy in ((0, 3), (1, 3), (2, 4), (0, 5), (1, 5)):
+                bild.setze(ax + (2 - dx if rechts else dx), dy, SCHWARZ)
+        elif art == "matt":                                          # schweres Lid
+            bild.rechteck(ax, 4, 3, 1, SCHWARZ)
+            bild.rechteck(ax, 5, 3, 1, WEISS)
+            bild.setze(ax, 5, SCHWARZ)
 
 
-def hand(bild, schulter, ziel, hemd):
-    bild.linie(*schulter, *ziel, hemd)
-    bild.setze(*ziel, HAUT)
+def mund(bild, x, art, zunge=0):
+    """Mund in den Spalten 4–8 des Kopfes, Zeilen 8–10."""
+    if art == "lacheln":
+        for dx, dy in ((4, 8), (5, 9), (6, 9), (7, 9), (8, 8)):
+            bild.setze(x + dx, dy, SCHWARZ)
+    elif art == "offen":
+        bild.rechteck(x + 5, 8, 3, 3, MUND)
+    elif art == "kau1":
+        bild.rechteck(x + 5, 9, 3, 1, SCHWARZ)
+    elif art == "kau2":
+        bild.rechteck(x + 4, 8, 5, 1, SCHWARZ)
+    elif art == "o":
+        bild.rechteck(x + 5, 8, 3, 2, MUND)
+    elif art == "wellig":
+        for dx in range(5):
+            bild.setze(x + 4 + dx, 8 + dx % 2, SCHWARZ)
+    elif art == "baeh":
+        bild.rechteck(x + 4, 8, 5, 1, SCHWARZ)
+        bild.rechteck(x + 5, 9, 3, zunge, ZUNGE)
 
 
-def spritzer(bild, x, y, a, farbe, bahn):
-    """Zwei Spritzer fliegen aus dem Biss nach links und rechts."""
-    if a < len(bahn):
-        dx, dy = bahn[a]
-        bild.setze(x + 1 - dx, y + dy, farbe)
-        bild.setze(x + 3 + dx, y + dy, farbe)
+def kopf(bild, x, haut, auge, mundart, hut=0, wangen=False, dick=False, zunge=0, senf=False):
+    """Kopf mit Partyhütchen; x linke Spalte, hut = Versatz des Hütchens beim Schütteln."""
+    bild.figur(x, 2, KOPF, {"h": HAAR, "H": haut})
+    bild.figur(x + 4 + hut, 0, HUETCHEN, {"p": PINK, "k": HUT, "q": PINK})
+    if dick:                                                         # volle Backen
+        bild.rechteck(x, 7, 1, 2, haut)
+        bild.rechteck(x + 12, 7, 1, 2, haut)
+    if wangen:
+        bild.rechteck(x + 1, 7, 2, 1, WANGE)
+        bild.rechteck(x + 10, 7, 2, 1, WANGE)
+    augen(bild, x, auge)
+    mund(bild, x, mundart, zunge)
+    if senf:
+        bild.setze(x + 4, 9, SENF)
 
 
-def essen(bild, p, platz, t, senf=False):
-    """Arm, Hand und Berliner eines Essers (t = Bilder seit dem Zugreifen); liefert den Ausdruck."""
-    hx, _, hemd, seite = LEUTE[p]
-    schulter = (hx + 5, 8) if seite > 0 else (hx - 1, 8)
-    sx = FAECHER[platz]
-    griff = (sx + 2, OBEN + 3)                                       # unter dem Berliner
-    if t < 6:                                                        # greift zum Teller
-        a = t / 6
-        hand(bild, schulter, (round(schulter[0] + (griff[0] - schulter[0]) * a),
-                              round(schulter[1] + (griff[1] - schulter[1]) * a)), hemd)
-        return "ruhig"
-    if t < 14:                                                       # hebt ihn vor den Mund
-        a = (t - 6) / 8
-        x, y = round(sx + (hx - sx) * a), round(OBEN + (VOR_MUND - OBEN) * a)
-        berliner(bild, x, y)
-        hand(bild, schulter, (x + 2, min(y + 4, OBEN + 3)), hemd)
-        return "ruhig"
+def arm(bild, ax, ay):
+    """Ärmel von der Schulter bis (ax, ay), zwei Zeilen dick."""
+    if ax < SCHULTER[0]:
+        bild.linie(ax, ay, SCHULTER[0], SCHULTER[1], HEMD)
+        bild.linie(ax, ay + 1, SCHULTER[0], SCHULTER[1] + 1, HEMD)
+
+
+def hand(bild, x, y):
+    bild.rechteck(x, y, 3, 2, HAUT)
+
+
+def essen(bild, t, platz, senf):
+    """Hand und Berliner ab dem Griff (t Bilder seit Beginn). Liefert True, solange der Berliner
+    noch auf dem Teller liegt."""
     fuell = SENF if senf else MARMELADE
-    if senf and t >= BISS:                                           # Senf! Lässt ihn fallen
-        u = t - BISS
-        spritzer(bild, hx, VOR_MUND, u, SENF, SENFSPRITZER)
-        if u < 2:
-            berliner(bild, hx, VOR_MUND, BISS1, SENF)
-            hand(bild, schulter, (hx + 2, VOR_MUND + 4), hemd)
-        elif u < 8:
-            a = (u - 2) / 6
-            berliner(bild, round(hx + (sx - hx) * a), round(VOR_MUND + (OBEN - VOR_MUND) * a ** 2), BISS1, SENF)
-        return "senf"
-    if t < 48:
-        stufen = [(BISS, 28, BERLINER, BISS1), (28, 40, BISS1, BISS2), (40, 48, BISS2, None)]
-        for von, bis, vorher, nachher in stufen:
-            if von - 2 <= t < bis:
-                break
-        if t < von:                                                  # beißt zu
-            berliner(bild, hx, AM_MUND, vorher, fuell)
-            hand(bild, schulter, (hx + 2, AM_MUND + 4), hemd)
-            return "ruhig"
-        a = t - von
-        if nachher:
-            berliner(bild, hx, VOR_MUND, nachher, fuell)
-            hand(bild, schulter, (hx + 2, VOR_MUND + 4), hemd)
-            spritzer(bild, hx, VOR_MUND, a, fuell, SPRITZER)
-        return "freude" if a < 8 and nachher else "kauen"
-    return "ruhig"
+    if t < 0:
+        return True
+    if t < 10:                                                       # Hand fährt zum Berliner
+        hx = round(43 + (platz + 1 - 43) * (t + 1) / 10)
+        arm(bild, hx + 2, 11)
+        hand(bild, hx, 11)
+        return True
+    weg = False                                                      # Berliner ganz gegessen oder gefallen
+    if t < 26:                                                       # zum Mund heben
+        p = (t - 10) / 15
+        q = p * p * (3 - 2 * p)
+        bx, by, biss = round(platz + (AM_MUND - platz) * q), round(7 - p - 3 * math.sin(math.pi * p)), False
+    elif t < 30:                                                     # Biss
+        bx, by, biss = AM_MUND, 6, t >= 28
+    elif t < 34:                                                     # zurück, Füllung zeigt sich
+        bx, by, biss = AM_MUND - round((AM_MUND - ABSTAND) * (t - 29) / 4), 6, True
+    elif not senf:
+        if t < 46:
+            bx, by, biss = ABSTAND, 6, True
+        elif t < 52:                                                 # der Rest verschwindet im Mund
+            bx, by, biss = ABSTAND + round((AM_MUND + 2 - ABSTAND) * (t - 45) / 6), 6, True
+        else:
+            weg = True
+            bx, by = max(40, AM_MUND + 2 - 2 * (t - 51)), 6 + min(1, t - 52)
+            if t >= 58:
+                return False
+    else:
+        zittern = (t // 2) % 2 if t >= STOCKT - ZWEITER + 4 else 0
+        if t < GRUEN - ZWEITER:
+            bx, by, biss = ABSTAND, 6 + zittern, True
+            if t >= 37:                                              # Senf tropft
+                k = (t - 37) % 9
+                bild.setze(bx + 5, by + 3 + k, SENF)
+        else:                                                        # fällt aus der Hand
+            k = t - (GRUEN - ZWEITER)
+            if k < 7:
+                berliner(bild, ABSTAND, 6 + round(0.45 * (k + 1) ** 2), fuell)
+            weg = True
+            bx, by = ABSTAND + min(4, k), 6 + min(1, k)
+            if k >= 6:
+                return False
+    if weg:                                                          # leere Hand geht zurück
+        arm(bild, bx + 3, min(by + 5, 11))
+        hand(bild, bx + 1, by + 4)
+        return False
+    arm(bild, bx + 3, min(by + 5, 11))
+    berliner(bild, bx, by, fuell if biss else None)
+    hand(bild, bx + 1, by + 4)
+    return False
 
 
-def rakete(bild, f, start, x, farbe):
-    t = f - start
-    if 0 <= t < 6:                                                   # steigt
-        y = 4 - t * 3 // 6
-        bild.setze(x, y, (255, 230, 160))
-        if y + 1 <= 4:
-            bild.setze(x, y + 1, (160, 80, 0))
-    elif 6 <= t < 17:                                                # platzt: Sternchen ziehen auseinander
-        r = min(3, (t - 4) // 2)
-        hell = 1.0 if t < 12 else (0.55 if t < 15 else 0.3)
-        c = tuple(round(v * hell) for v in farbe)
-        if t < 8:
-            bild.setze(x, 2, WEISS)
-        for dx, dy in ((r, 0), (-r, 0), (0, r), (0, -r), (r - 1, r - 1), (1 - r, r - 1),
-                       (r - 1, 1 - r), (1 - r, 1 - r)):
-            px, py = x + dx, 2 + dy
-            if FENSTER[0] < px < FENSTER[1] and 0 <= py <= 4:
-                bild.setze(px, py, c)
-
-
-def hand_von_oben(bild, f):
-    """Holt den Senfberliner und legt danach fünf frische auf den Teller (je 8 Bilder)."""
-    for start, s, holen in [(WEG, SENF_PLATZ, True)] + [(NEU + 8 * s, s, False) for s in range(5)]:
+def gesicht(f):
+    """Ausdruck im Bild f: Hautfarbe, Augen, Mund und Zusätze."""
+    z = dict(haut=HAUT, auge="links", mundart="lacheln")
+    kau = "kau1" if (f // 3) % 2 else "kau2"
+    for start, senf in ((ERSTER, False), (ZWEITER, True)):
         t = f - start
-        if not 0 <= t < 8:
-            continue
-        sx = FAECHER[s]
-        if t < 4:                                                    # herab
-            y = OBEN - (4 - t) * 3
-        else:                                                        # wieder hinauf
-            y = OBEN - (t - 4) * 4
-        if (holen and t >= 4) or (not holen and t < 4):
-            berliner(bild, sx, y, BISS1 if holen else BERLINER, SENF)
-        if y > 1:
-            bild.rechteck(sx + 2, 0, 1, y - 1, AERMEL)
-        bild.setze(sx + 2, y - 1, HAUT)
+        if 20 <= t < 28:                                             # Mund geht auf
+            z.update(mundart="offen")
+        elif 28 <= t < 34 + (12 if not senf else 8):                 # kauen, schmeckt
+            z.update(auge="froh", mundart=kau, wangen=True)
+        if not senf and 46 <= t < 52:
+            z.update(auge="links", mundart="offen", wangen=True)
+        elif not senf and 52 <= t < 70:                              # volle Backen
+            z.update(auge="froh", mundart=kau, wangen=True, dick=True)
+    if 5 <= f < 7 or 82 <= f < 84:
+        z.update(auge="zu")
+    if STOCKT - 4 <= f < STOCKT:                                     # da stimmt was nicht
+        z.update(auge="mitte", mundart="kau1", senf=True)
+    elif STOCKT <= f < GRUEN:                                        # erstarrt
+        z.update(auge="gross", mundart="o", senf=True, haut=GRUEN1 if f >= STOCKT + 6 else HAUT)
+    elif GRUEN <= f < ERHOLT:                                        # das Gesicht verzieht sich
+        z.update(haut=GRUEN2, auge="kneif", mundart="wellig" if f < GRUEN + 8 else "baeh",
+                 zunge=2 + (f // 4) % 2, senf=f < GRUEN + 8)
+    elif ERHOLT <= f < RAUS + 6:                                     # erschöpft, Farbe kehrt zurück
+        z.update(haut=GRUEN1 if f < ERHOLT + 7 else HAUT, auge="matt", mundart="baeh", zunge=2)
+    elif RAUS + 6 <= f < DA + 9:                                     # schaut dem Teller nach, misstrauisch
+        z.update(auge="links" if f < REIN else ("gross" if f < DA else "links"), mundart="kau1")
+    return z
 
 
 def bilder():
     liste = []
     for f in range(255):
         bild = Bild(WAND)
-        # Fenster mit Nachthimmel und Raketen
-        bild.rechteck(FENSTER[0], 0, FENSTER[1] - FENSTER[0] + 1, 6, RAHMEN)
-        bild.rechteck(FENSTER[0] + 1, 0, FENSTER[1] - FENSTER[0] - 1, 5, HIMMEL)
-        for start, x, farbe in RAKETEN:
-            rakete(bild, f, start, x, farbe)
-        # Tisch und Teller
-        bild.rechteck(0, 11, B, 1, TISCHKANTE)
-        bild.rechteck(0, 12, B, 4, TISCH)
-        bild.rechteck(14, 11, 36, 1, TELLER)
-        bild.rechteck(16, 12, 32, 1, TELLER_FUSS)
-        # Berliner auf dem Teller
-        for s, sx in enumerate(FAECHER):
-            genommen = [start for _, platz, start in ESSEN if platz == s]
-            if s == SENF_PLATZ:
-                genommen.append(SENF_START)
-            da = not (genommen and f >= genommen[0] + 6) or f >= NEU + 8 * s + 4
+        bild.rechteck(0, 0, SCHNUR_BIS, 1, SCHNUR)                   # Lampionkette über dem Teller
+        for x, farbe in LAMPIONS:
+            bild.rechteck(x, 1, 4, 2, farbe)
+        # Kopf und Hemd
+        schuetteln = (0, 1, 0, -1)[(f // 2) % 4] if GRUEN + 2 <= f < ERHOLT - 3 else 0
+        bild.rechteck(KOPF_X - 2, 12, 17, 1, HEMD)
+        bild.rechteck(KOPF_X - 3, 13, 19, 1, HEMD)
+        z = gesicht(f)
+        kopf(bild, KOPF_X + schuetteln, hut=-schuetteln, **z)
+        if GRUEN + 6 <= f < ERHOLT:                                  # Tränen fliegen nach beiden Seiten
+            for seite in (-1, 1):
+                k = (f + (0 if seite < 0 else 4)) % 8
+                bild.rechteck(KOPF_X + 6 + seite * (6 + round(k * 0.6)), 6 + round(k * k * 0.1), 1, 2, HELLBLAU)
+        # Teller: fährt mit dem Rest hinaus und kommt voll wieder herein
+        if f < RAUS:
+            tx = 0
+        elif f < REIN:
+            tx = -min(34, 2 * (f - RAUS + 1))
+        else:
+            tx = -max(0, 34 - 2 * (f - REIN + 1))
+        bild.rechteck(1 + tx, 13, 30, 1, TELLER)
+        bild.setze(tx, 12, TELLER)
+        bild.setze(31 + tx, 12, TELLER)
+        voll = f >= REIN
+        liegt = [True, voll or f < ZWEITER + 10, voll or f < ERSTER + 10]
+        for x, da in zip(PLAETZE, liegt):
             if da:
-                berliner(bild, sx, OBEN)
-        if SENF_START + BISS + 8 <= f < WEG + 4:                     # angebissen zurück auf dem Teller
-            berliner(bild, FAECHER[SENF_PLATZ], OBEN, BISS1, SENF)
-        # Leute
-        lachen = LACHEN_AB <= f < LACHEN_BIS
-        for p, (hx, haar, hemd, seite) in enumerate(LEUTE):
-            haut, art, x, y = HAUT, "ruhig", hx, 1
-            if p == OPFER and GRUEN_AB <= f < GRUEN_BIS:
-                u = f - GRUEN_AB
-                haut = GRUENGESICHT if 2 <= u < GRUEN_BIS - GRUEN_AB - 6 else mischen(HAUT, GRUENGESICHT, 0.5)
-                if u < GRUEN_BIS - GRUEN_AB - 14:
-                    art = "senf"
-                    if u < 14:                                       # schüttelt sich
-                        x += (f // 2 % 2) * 2 - 1
-            elif p != OPFER and lachen:
-                art = "lachen"
-                y = 1 - (f // 3 + (p == 2)) % 2                      # hüpfen vor Lachen (Zwillinge im Gleichtakt)
-            bild.rechteck(hx - 1, 6, 7, 5, hemd)
-            mahlzeiten = [(platz, f - start, False) for q, platz, start in ESSEN if q == p]
-            if p == OPFER:
-                mahlzeiten.append((SENF_PLATZ, f - SENF_START, True))
-            vorn = [(platz, t, senf) for platz, t, senf in mahlzeiten if 0 <= t < 48]
-            ausdruck = None
-            for platz, t, senf in vorn:                              # erst den Ausdruck bestimmen
-                probe = Bild()
-                ausdruck = essen(probe, p, platz, t, senf)
-            if art == "ruhig" and ausdruck:
-                art = ausdruck
-            kopf(bild, x, y, haar, haut, art, f, p)
-            for platz, t, senf in vorn:                              # Berliner und Hand vor dem Kopf
-                essen(bild, p, platz, t, senf)
-            if art == "senf":
-                u = f - GRUEN_AB
-                for k, ax in enumerate((x, x + 4)):                  # Tränen kullern
-                    v = (u + k * 3) % 7
-                    if v < 5:
-                        bild.setze(ax, y + 3 + v, TRAENE)
-                for k, ox in enumerate((x - 2, x + 5)):              # Rauch aus den Ohren
-                    v = (u + k * 4) % 8
-                    if u >= 4 and v < 6:
-                        bild.rechteck(ox, y + 2 - v // 2, 2 if v < 4 else 1, 1, WEISS if v < 2 else RAUCH)
-        hand_von_oben(bild, f)
+                berliner(bild, x + tx, 7)
+        essen(bild, f - ERSTER, PLAETZE[2], False)
+        essen(bild, f - ZWEITER, PLAETZE[1], True)
+        # Tisch zuletzt: der fallende Berliner verschwindet dahinter
+        bild.rechteck(0, 14, 64, 1, TISCH_KANTE)
+        bild.rechteck(0, 15, 64, 1, TISCH)
+        bild.rechteck(5 + tx, 14, 22, 1, TELLER_FUSS)
         liste.append(bild)
     return liste

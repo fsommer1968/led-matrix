@@ -146,7 +146,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 114 | sternsinger | SILVESTER_NEU | Sternsinger (neu) | Kinder mit Stern und Kronen ziehen von Tür zu Tür, die Tür geht auf, Münze in die Dose | Fable xhigh | eingespielt |
 | 115 | drei_koenige | SILVESTER_NEU | Sternsinger (neu) | Drei Könige auf Kamelen folgen dem Stern über die Dünen | Opus 5.5 hoch | eingespielt |
 | 116 | hund_versteckt | SILVESTER_NEU | Silvesternacht | Hund versteckt sich beim Feuerwerk unterm Sofa, das Kind tröstet ihn mit einer Decke | Fable xhigh | eingespielt |
-| 117 | berliner_senf | SILVESTER_NEU | Silvesternacht | Berliner auf dem Teller, einer mit Senf, ein Gesicht verzieht sich | Opus 5.5 hoch | eingespielt |
+| 117 | berliner_senf | SILVESTER_NEU | Silvesternacht | Berliner auf dem Teller, einer mit Senf, ein Gesicht verzieht sich | Fable xhigh | gebaut |
 | 118 | konfetti | SILVESTER_NEU | Silvesternacht | Konfettikanone, Luftschlangen, alle voller Konfetti | Fable xhigh | eingespielt |
 | 119 | neujahrsschwimmen | SILVESTER_NEU | Silvesternacht | Badegäste mit Mützen rennen in den eisigen See und sofort wieder heraus | Fable xhigh | eingespielt |
 | 120 | christbaum_nadelt | SILVESTER_NEU | Zwischen den Jahren | Der Baum nadelt in Schüben, die Katze spielt damit, der Staubsauger kommt | Fable xhigh | eingespielt |
