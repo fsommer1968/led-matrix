@@ -144,6 +144,7 @@ def _um(d, h, m, s=0):
 ADVENTE = [_um(d, 5, 30) for d in adventssonntage(JAHR)]
 START = ADVENTE[0] - datetime.timedelta(days=7)                  # eine Woche vor dem 1. Advent
 NIKOLAUS = datetime.date(JAHR, 12, 6)
+HEILIGABEND = datetime.date(JAHR, 12, 24)
 WEIHNACHT_AB = _um(datetime.date(JAHR, 12, 25), 5, 30)
 SILVESTER_AB = _um(datetime.date(JAHR, 12, 27), 5, 30)
 SILVESTER_TAG = datetime.date(JAHR, 12, 31)
@@ -160,7 +161,7 @@ def sichtbar(t):
 
 
 def fest(t, woche):
-    """Fester Platz (Kranz, Kalender, Nikolaus, Silvester-Abend) oder None."""
+    """Fester Platz (Kranz, Kalender, Nikolaus, Heiligabend, Silvester-Abend) oder None."""
     if t.date() == SILVESTER_TAG:                               # zu Mitternacht hin
         if (t.hour, t.minute) == (23, 0):
             return "feuerwerk"
@@ -170,6 +171,8 @@ def fest(t, woche):
     if woche is None or woche < 0:
         return None
     kranz = f"advent{woche + 1}"
+    if t.date() == HEILIGABEND and t.hour >= 17 and t.minute == 30:   # Bescherung, stündlich zur halben
+        return "bescherung"                                     # Stunde (Kranz und Kalender: volle)
     if t.date() == NIKOLAUS:                                    # Nikolaus und 2. Advent
         if hm in ((7, 0), (8, 0)) or (t.hour >= 16 and t.minute == 30):
             return "nikolaus"

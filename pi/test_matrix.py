@@ -181,6 +181,18 @@ class Jahr(unittest.TestCase):
         self.assertEqual(pe.neues_jahr(dt.date(2026, 11, 24)), 2027)
         self.assertEqual(pe.neues_jahr(dt.date(2027, 1, 5)), 2027)
 
+    def test_bescherung_an_heiligabend(self):
+        import datetime as dt
+        import plan_erzeugen as pe
+        for ab, liste in pe.plan():
+            for k, n in enumerate(liste):
+                t = ab + k * pe.SCHRITT
+                if t.date() == pe.HEILIGABEND and pe.sichtbar(t) and t.hour >= 17 and t.minute == 30:
+                    self.assertEqual(n, "bescherung", t)
+        abend = [dt.datetime(pe.JAHR, 12, 24, h, 30, tzinfo=pe.Z) for h in (17, 18, 19, 20)]
+        self.assertTrue(all(pe.sichtbar(t) for t in abend))
+        self.assertEqual(pe.fest(dt.datetime(pe.JAHR, 12, 24, 17, 0, tzinfo=pe.Z), 3), "adventskalender")
+
     def test_weihnachten_zeigt_alles_was_es_nur_dann_gibt(self):
         import plan_erzeugen as pe
         advent = set(pe.ALLGEMEIN + pe.ADVENT_EXTRA)

@@ -209,6 +209,10 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 168 | troete | SILVESTER_NEU | Silvesternacht | Die Papiertröte rollt sich aus und trifft den Nachbarn an der Nase, er trötet zurück |  | offen |
 | 169 | luchs | WINTER_NEU | Tiere im Winterwald | Luchs mit Pinselohren schleicht geduckt durch den Schnee, springt – der Schneehase schlägt einen Haken und entwischt |  | offen |
 | 170 | maus_lebkuchenhaus | FEST_NEU | Weihnachtsbäckerei | Eine Maus knabbert sich eine Tür ins Lebkuchenhaus, zieht ein, im Fenster geht Licht an |  | offen |
+| 270 | lametta | WEIHNACHT_NEU | Heiligabend zu Hause | Opa hängt Lametta an den Christbaum, immer mehr, bis der Baum ganz silbern ist und sich unter der Last neigt |  | offen |
+| 271 | opa_marschmusik | WEIHNACHT_NEU | Heiligabend zu Hause | Opa legt eine Platte auf und marschiert dirigierend um den Christbaum, die Familie hält sich die Ohren zu, die Kugeln wackeln |  | offen |
+| 272 | bausatz_puff | WEIHNACHT_NEU | Heiligabend zu Hause | Papa baut den neuen Bausatz vom Gabentisch zusammen, es blinkt, macht Puff, eine Rauchwolke steigt auf, alle haben rußige Gesichter |  | offen |
+| 273 | gedicht_aufsagen | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind soll vor dem Christbaum ein Gedicht aufsagen, stockt, streckt die Zunge heraus und rennt zu den Geschenken, Opa lacht |  | offen |
 | 171 | koehler | HEIMAT | Schwarzwald | Köhler am rauchenden Kohlenmeiler im Schnee, er sticht Luftlöcher, drinnen leuchtet die Glut auf |  | offen |
 | 172 | riesenschneeball | WINTER_NEU | Kinder im Schnee | Kinder rollen eine Schneekugel den Hang hinab, sie wird riesig und nimmt alle drei mit |  | offen |
 | 173 | herbergssuche | WEIHNACHT_NEU | Heilige Nacht | Maria auf dem Esel und Josef klopfen an Türen, Kopfschütteln, der letzte Wirt zeigt mit der Laterne zum Stall |  | offen |
