@@ -296,6 +296,10 @@ Der Stern von Bethlehem zieht über den Himmel und bleibt über dem Stall stehen
 Kinder spielen auf einer kleinen Bühne das Krippenspiel: Josef, Maria, ein Engel und ein Kind als Schaf. Das Schaf steht verkehrt herum, bis Josef mit dem Stab klopft, und das Publikum klatscht.  
 *Children perform the nativity play on a little stage: Joseph, Mary, an angel and a child dressed as a sheep. The sheep faces the wrong way until Joseph taps it with his staff, and the audience applauds.*
 
+**[`lametta`](lametta_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/lametta_64x16_vorschau.gif)  
+Opa steht in der Stube am Christbaum, nimmt Büschel um Büschel Lametta vom Haufen zu seinen Füßen und wirft sie auf den Baum, bis der ganz silbern ist und sich zu ihm neigt. Opa reißt die Arme hoch und weicht zurück, das Lametta rutscht in einem Schwung vom Baum und fließt zurück auf den Haufen, der Baum schnellt grün zurück. Opa kratzt sich am Kopf, zuckt die Schultern und fängt von vorn an.  
+*Grandpa stands by the Christmas tree in the parlour, takes bunch after bunch of tinsel from the heap at his feet and throws it onto the tree until it is all silver and leans towards him. He throws up his arms and steps back, the tinsel slides off in one go and flows back onto the heap, and the tree springs back green. Grandpa scratches his head, shrugs and starts all over again.*
+
 **[`lichterbaum`](lichterbaum_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/lichterbaum_64x16_vorschau.gif)  
 Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und der Baum leuchtet von unten nach oben auf. Zuletzt strahlt der Stern und die Familie jubelt.  
 *Christmas Eve in the dark living room: dad plugs in the fairy lights and the tree lights up from the bottom to the top. Finally the star shines and the family cheers.*
