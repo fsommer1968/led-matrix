@@ -1,128 +1,164 @@
-"""Sternsinger: Nacht in der Wüste. Oben rechts zieht ein großer heller Stern mit langem Schweif
-voran (seine Strahlen pulsieren, das Schweifende flackert), darunter reiten die drei Könige in
-roten, grünen und blauen Gewändern mit goldenen Kronen auf ihren Kamelen im Gänsemarsch hinterher,
-als Silhouetten vor dem Sternenhimmel. Die Kamele gehen im wiegenden Passgang: die Beine greifen
-aus, der Rumpf sinkt und hebt sich, der Kopf nickt, die Könige beugen sich im Takt nach vorn. Die
-Dünen ziehen unter ihnen durch – hinten dunkelviolett und langsam, vorn nachtblau und schneller –,
-und wo die vordere Düne sich aufwölbt, heben sich die Kamele mit dem Sand und senken sich wieder.
+"""Sternsinger: Die drei Könige reiten bei Nacht auf ihren Kamelen durch die Wüste, dem Stern nach.
+Rechts oben steht der große Stern mit seinem Schweif, links ziehen die drei im Gänsemarsch über die
+Dünen: vorn der Alte im roten Gewand mit weißem Bart, dann der Grüne, hinten der Blaue mit grauem
+Bart, jeder mit goldener Krone, die Kamele hell sandfarben vor dem Nachthimmel. Vier Schritte:
+1. Die Karawane reitet, die Dünen ziehen unter ihr durch, jedes Kamel steigt und sinkt mit dem Sand.
+2. An der hohen Düne halten sie an – der vordere König steht oben auf dem Kamm, die anderen
+   gestaffelt darunter.
+3. Der Stern strahlt auf (lange und schräge Strahlen, der Dünenkamm wird hell), nacheinander heben
+   die Könige den Arm und zeigen hinauf.
+4. Die Arme sinken, die Kamele setzen sich wieder in Gang und es geht weiter dem Stern nach.
 
-Die Kamera reist mit der Karawane: Die vordere Düne zieht in einer Runde um 128 Spalten nach
-links (ihr Muster wiederholt sich alle 128 Spalten), die hinteren um 64 (Muster alle 64 Spalten),
-der Gang hat 68 Schritte je Runde, alles Blinken hat Perioden, die 255 teilen – darum schließt
-die Runde ohne Sprung – 255 Bilder.
+Die Kamera reist mit: Die Düne zieht in einer Runde um genau 96 Spalten nach links (ihr Muster
+wiederholt sich nach 96 Spalten), der Schritt der Kamele hängt am Weg, Funkeln und Atmen des
+Schweifs haben Perioden, die 255 teilen – darum schließt die Runde ohne Sprung – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbiger Himmel, zwei Dünen aus je einer Farbe in
-langen, flachen Wellen (viele gleiche Nachbarspalten), vier Sterne, die nur zeitweise leuchten,
-der Schweif waagerecht in drei Stufen, die Kamele blockig (je zwei gleiche Spalten für Höcker und
-Beine, drei für den König) und im Gleichschritt, nur der mittlere ist einen halben Takt versetzt.
-Die sandbraunen Kamele sind sehr dunkel gehalten (Braun leuchtet auf den LEDs sonst orange) und
-stehen vor dem schwarzblauen Himmel; die Dünen sind nachtblau und violett, nicht sandfarben.
+Sparsam gezeichnet (09.12.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird einzeln
+und spaltenweise komprimiert. Drei verschiedene Reiter wären zu teuer, darum sind die drei Kamele
+dieselbe Zeichnung im Gleichschritt (nur Gewand, Bart und Arm unterscheiden sich, der König hat drei
+gleiche Spalten) und der Kompressor kopiert das zweite und dritte vom ersten. Damit das auch klappt,
+wenn sie verschieden hoch stehen, ist die Düne ein Band aus Kamm und zwei Zeilen Sand, das nach
+unten ins Dunkel verläuft; darunter steht wieder die Himmelsfarbe. So ist ein höher stehendes Kamel
+im Datenstrom dasselbe Kamel, nur um ein Pixel verschoben. Aus demselben Grund gibt es keine zweite
+Düne dahinter und nur drei kleine Sterne. Die Kamele sind hell (dunkles Braun wäre vor dem
+Nachthimmel nicht zu sehen), der Sand gedämpft.
 """
-import math
-
-from basis import B, HAUT, HELLBRAUN, Bild, dimmen
+from basis import B, GELB, HAUT, NACHTBLAU, ROT, Bild, mischen
 
 NAME = "drei_koenige"
 TITEL = "Drei Könige folgen dem Stern"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 RUNDE = 255
-VERSATZ = [0, 2, 0]                            # Schrittversatz der drei Kamele im Passgang
+REITEN_BIS, HALT_AB, HALT_BIS, RAMPE = 87, 97, 150, 10   # reiten, bremsen, Halt, anlaufen, reiten
+STRECKE = 96                                   # Spalten, die die Düne je Runde wandert
 
-HIMMEL = (0, 0, 22)                            # Nachthimmel, einfarbig
-FERN = (40, 20, 70)                            # ferne Dünen: dunkles Violett
-NAH = (10, 26, 90)                             # nahe Düne: Nachtblau, eine Stufe heller
+KAMEL = (176, 132, 80)                         # hell sandfarben, steht vor dem Nachthimmel
+KAMEL_FERN = (96, 66, 34)                      # Beine der abgewandten Seite, Schwanz
+SAND = (70, 50, 12)                            # Sand unter dem Kamm, gedämpft
+SAND_TIEF = (36, 25, 6)                        # … und darunter verläuft er ins Dunkel
+KAMM = (128, 98, 34)                           # Dünenkamm im Sternenlicht
+KAMM_HELL = (215, 175, 80)                     # … wenn der Stern aufstrahlt
+DECKE = (120, 0, 95)                           # Satteldecke, bei allen gleich
+KERN = (255, 255, 235)
+SCHWEIF = [(255, 215, 110), (150, 105, 30)]
+STERNCHEN = (255, 240, 200)
+STERNE = [(14, 0, 0, 51), (47, 8, 20, 85), (62, 9, 9, 51)]    # x, y, Phase, Periode
+STERN_X, STERN_Y = 57, 3
+BART_WEISS, BART_GRAU = (235, 235, 245), (120, 120, 135)
 
-KAMEL = HELLBRAUN                              # sandbraun, auf den LEDs sehr dunkel halten
-KRONE = (255, 185, 0)
-GEWAENDER = [(230, 0, 0), (0, 175, 40), (0, 70, 255)]
+# Könige von hinten nach vorn: x des Kamels, Gewand, Bart, Arm hoch von … bis
+KOENIGE = [(1, (0, 70, 255), BART_GRAU, 116, 141),
+           (17, (0, 190, 30), HAUT, 111, 143),
+           (33, ROT, BART_WEISS, 106, 145)]
 
-STERN = (255, 245, 210)
-SCHWEIF = [(255, 225, 140), (150, 120, 60), (70, 55, 30)]
-STERNE = [(9, 1, 0, 17), (27, 0, 6, 15), (40, 1, 20, 51),
-          (62, 6, 9, 17)]                       # x, y, Phase, Periode (teilt 255)
-
-# Kamel mit König (Blick nach rechts), 12 breit; k Kamel, m Gewand. Blockig gezeichnet, damit
-# viele Nachbarspalten gleich sind (Höcker und Hinterbeine je zwei gleiche Spalten, der König drei).
-RUMPF = ["...mmm....",
-         ".kkmmmkk..",
-         ".kkmmmkk.k",
-         "kkkkkkkkkk",
-         ".kkkkkkkk."]
-KOPF = ["kk.", "kkk"]                          # Kopf am Hals (Spalten 9–11)
-OBEN = ["ccc", "hhh"]                          # Krone und Gesicht des Königs
-GERADE = ".kk...kk...."                        # Beine im Stand
-WEIT = "kk.....kk..."                          # Beine ausgreifend (Passgang)
+# Kamel, Blick nach rechts, ohne Beine (die folgen dem Sand): c Fell, t Schwanz
+KAMEL_HOCH = [".........cc.", ".........ccc", ".........cc.", "......c.cc..",
+              ".ccccccccc..", "tccccccccc..", "tccccccccc.."]
+KAMEL_NICKT = ["............", ".........cc.", ".........ccc", "......c.cc..",
+               ".ccccccccc..", "tccccccccc..", "tccccccccc.."]
+# König (ab Kamel-Spalte 3, drei gleiche Spalten): g Krone, h Haut, b Bart, r Gewand, d Decke
+KOENIG = ["g.g..", "ggg..", "hhh..", "bbb..", "rrrh.", "rrr..", "rrr..", "ddd.."]
+KOENIG_ZEIGT = ["g.g..", "ggg..", "hhh..", "bbb.h", "rrrr.", "rrr..", "rrr..", "ddd.."]
+# Schritt im Passgang: Versatz der zugewandten Beine (die abgewandten gegenläufig), 0 = beieinander
+SCHRITT = [1, 0, -1, 0]
 
 
-def fern_y(x):
-    """Ferne Dünen: eine lange Welle je 64 Spalten, Zeilen 9 bis 11."""
-    return 10 + round(1.2 * math.sin(2 * math.pi * x / 64))
+def _tempo(f):
+    if f < REITEN_BIS or f >= HALT_BIS + RAMPE:
+        return 1.0
+    if f < HALT_AB:
+        return (HALT_AB - f - 0.5) / RAMPE
+    if f < HALT_BIS:
+        return 0.0
+    return (f - HALT_BIS + 0.5) / RAMPE
 
 
-def nah_y(x):
-    """Nahe Düne, auf der die Karawane reitet: ein flacher Buckel je 128 Spalten, Zeilen 12 bis 14."""
-    return 13 + round(0.7 * math.sin(2 * math.pi * x / 128))
+def _wege():
+    """Zurückgelegter Weg je Bild in Spalten (eine halbe Spalte je Bild); nach 255 Bildern genau STRECKE."""
+    summe, wege = 0.0, []
+    for f in range(RUNDE):
+        wege.append(summe)
+        summe += _tempo(f)
+    return [round(w * STRECKE / summe, 3) for w in wege]
+
+
+WEG = _wege()
+PROFIL = ((14, 13), (20, 12), (30, 11), (36, 12), (60, 13), (76, 12), (93, 11))
+
+
+def kamm_y(wx):
+    """Kamm der Düne: eine kleine und eine hohe Düne mit steiler Leeseite, Muster 96 Spalten."""
+    wx %= 96
+    for bis, y in PROFIL:
+        if wx < bis:
+            return y
+    return 12
+
+
+def glanz(f):
+    """0 … 1: wie stark der Stern während des Halts aufstrahlt."""
+    if f < 100 or f >= 150:
+        return 0.0
+    return min(1.0, (f - 99) / 8, (150 - f) / 8)
 
 
 def stern(bild, f):
-    """Großer Stern oben rechts mit Schweif nach hinten (links); er wiegt sich leicht. Der Schweif
-    liegt in einer Zeile (gleiche Nachbarspalten), drei Stufen, sein Ende flackert in der Länge."""
-    sx = 56 + round(math.sin(2 * math.pi * f / RUNDE))
-    sy = 2
-    lang = 10 + (0, 1, 0, -1, 0)[(f // 3) % 5]                      # 85 Takte je Runde
-    for k in range(lang):
-        bild.setze(sx - 2 - k, sy, SCHWEIF[0 if k < 4 else (1 if k < 8 else 2)])
-    strahl = (1, 2, 2)[(f // 5) % 3]                                # Strahlen pulsieren (51 Takte)
-    for d in range(1, strahl + 1):
-        for dx, dy in ((d, 0), (-d, 0), (0, d), (0, -d)):
-            bild.setze(sx + dx, sy + dy, STERN if d == 1 else SCHWEIF[1])
-    bild.setze(sx, sy, (255, 255, 255))
+    g = glanz(f)
+    lang = (f % 17) < 9                                              # Funkeln: lange Strahlen oder schräge
+    hell = 4 + (f % 17) // 6 if g == 0 else 7                        # heller Teil des Schweifs atmet
+    for x in range(46, 56):                                          # Schweif nach links
+        bild.setze(x, STERN_Y, SCHWEIF[0] if 56 - x <= hell else SCHWEIF[1])
+    for x in (54, 55):
+        bild.setze(x, STERN_Y - 1, SCHWEIF[1])
+        bild.setze(x, STERN_Y + 1, SCHWEIF[1])
+    n = 4 if g > 0.6 else 3 if (lang or g > 0) else 2
+    for i in range(1, n + 1):
+        for dx, dy in ((0, -1), (0, 1), (1, 0)):
+            bild.setze(STERN_X + dx * i, STERN_Y + dy * i, SCHWEIF[0])
+    schraeg = 2 if g > 0.6 else 1 if (not lang or g > 0) else 0
+    for i in range(1, schraeg + 1):
+        for dx, dy in ((1, -1), (1, 1), (-1, -1), (-1, 1)):
+            bild.setze(STERN_X + dx * i, STERN_Y + dy * i, SCHWEIF[0])
+    bild.setze(STERN_X, STERN_Y, KERN)
+    bild.setze(STERN_X - 1, STERN_Y, KERN)
 
 
-def kamel(bild, x0, boden, schritt, gewand):
-    """Kamel mit König; boden = oberste Sandzeile unter den Füßen, schritt 0–3 (Passgang).
-    In den Schritten 1 und 3 greifen die Beine aus und der Rumpf sinkt eine Zeile; in Schritt 1
-    beugt sich der König nach vorn und das Kamel nickt, in Schritt 3 hebt es den Kopf wieder."""
-    tief = schritt % 2
-    y0 = boden - 9 + tief                                           # Zeile der Krone
-    bild.figur(x0, y0 + 2, RUMPF, {"k": KAMEL, "m": gewand})
-    kopf = y0 + 2 - (schritt == 3)                                  # nach dem Nicken hebt er den Kopf
-    bild.figur(x0 + 9, kopf, KOPF, {"k": KAMEL})
-    bild.rechteck(x0 + 9, kopf + 2, 1, y0 + 4 - kopf - 2, KAMEL)    # Hals
-    vor = schritt == 1
-    bild.figur(x0 + 3 + vor, y0, OBEN, {"c": KRONE, "h": HAUT})
-    if vor:                                                         # Gewand folgt der Beuge
-        bild.setze(x0 + 6, y0 + 2, gewand)
-    beine = [GERADE, GERADE, GERADE] if not tief else [GERADE, WEIT]
-    bild.figur(x0, y0 + 7, beine, {"k": KAMEL})
+def kamel(bild, x0, weg, versatz, nickt, koenig, gewand, bart):
+    def boden(x):
+        return kamm_y(x + weg) - 1                                   # unterste freie Zeile über dem Sand
+
+    y0 = (boden(x0 + 1) + boden(x0 + 8) + 1) // 2 - 9                # Rumpf in der Mitte zwischen den Füßen
+    for huefte in (1, 8):
+        for v, farbe in ((-versatz, KAMEL_FERN), (versatz, KAMEL)):  # abgewandtes Bein zuerst
+            x = x0 + huefte + v
+            bild.setze(x0 + huefte, y0 + 7, farbe)
+            for y in range(y0 + 8, boden(x) + 1):                    # jedes Bein reicht bis auf seinen Sand
+                bild.setze(x, y, farbe)
+    bild.figur(x0, y0, KAMEL_NICKT if nickt else KAMEL_HOCH, {"c": KAMEL, "t": KAMEL_FERN})
+    bild.figur(x0 + 3, y0 - 1, koenig, {"g": GELB, "h": HAUT, "b": bart, "r": gewand, "d": DECKE})
 
 
 def bilder():
     liste = []
     for f in range(RUNDE):
-        bild = Bild(HIMMEL)
-        for x, y, phase, periode in STERNE:                         # Sterne blinken auf und verlöschen
-            t = (f + phase) % periode / periode
-            if t < 0.55:
-                bild.setze(x, y, dimmen(STERN, 0.9 if 0.15 < t < 0.4 else 0.4))
+        bild = Bild(NACHTBLAU)
+        weg = int(WEG[f])
+        g = glanz(f)
+        for x, y, phase, periode in STERNE:                          # wenige Sterne, funkeln langsam
+            hell = (f + phase) % periode < periode * 0.6
+            bild.setze(x, y, STERNCHEN if hell else mischen(STERNCHEN, NACHTBLAU, 0.6))
         stern(bild, f)
-        # ferne Dünen: in einer Runde um 64 Spalten weiter
-        s_fern = round(f * 64 / RUNDE)
-        for x in range(B):
-            y0 = fern_y(x + s_fern)
-            bild.rechteck(x, y0, 1, 16 - y0, FERN)
-        # nahe Dünen: in einer Runde um 128 Spalten weiter
-        s_nah = round(f * 128 / RUNDE)
-        for x in range(B):
-            y0 = nah_y(x + s_nah)
-            bild.rechteck(x, y0, 1, 16 - y0, NAH)
-        # Karawane im Gänsemarsch: 68 Schritte je Runde
-        for i, gewand in enumerate(GEWAENDER):
-            x0 = 7 + i * 14
-            schritt = (f * 68 // RUNDE + VERSATZ[i]) % 4
-            boden = nah_y(x0 + 5 + s_nah)
-            kamel(bild, x0, boden, schritt, gewand)
+        kamm = mischen(KAMM, KAMM_HELL, round(g * 2) / 2)
+        for x in range(B):                                           # Düne: heller Kamm, zwei Zeilen Sand
+            y0 = kamm_y(x + weg)
+            bild.setze(x, y0, kamm)
+            bild.setze(x, y0 + 1, SAND)
+            bild.setze(x, y0 + 2, SAND_TIEF)
+        steht = HALT_AB <= f < HALT_BIS
+        takt = int(WEG[f] / 2) % 4                                   # alle drei im Gleichschritt
+        for x0, gewand, bart, arm_ab, arm_bis in KOENIGE:
+            kamel(bild, x0, weg, 0 if steht else SCHRITT[takt], takt >= 2 and not steht,
+                  KOENIG_ZEIGT if arm_ab <= f < arm_bis else KOENIG, gewand, bart)
         liste.append(bild)
     return liste

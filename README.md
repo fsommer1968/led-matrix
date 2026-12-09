@@ -405,7 +405,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`walross`](vorschau/walross_64x16_vorschau.gif) | Winter | Gedränge auf der Scholle | 74.5 |
 | [`rentierherde`](vorschau/rentierherde_64x16_vorschau.gif) | Winter | Rentierherde im hohen Norden | 75.7 |
 | [`sternsinger`](vorschau/sternsinger_64x16_vorschau.gif) | Silvester | Sternsinger ziehen von Tür zu Tür | 75.5 |
-| [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | Silvester | Drei Könige folgen dem Stern | 74.8 |
+| [`drei_koenige`](vorschau/drei_koenige_64x16_vorschau.gif) | Silvester | Drei Könige folgen dem Stern | 75.1 |
 | [`hund_versteckt`](vorschau/hund_versteckt_64x16_vorschau.gif) | Silvester | Der Hund fürchtet das Feuerwerk | 73.7 |
 | [`berliner_senf`](vorschau/berliner_senf_64x16_vorschau.gif) | Silvester | Berliner mit Senf | 73.9 |
 | [`konfetti`](vorschau/konfetti_64x16_vorschau.gif) | Silvester | Konfettikanone | 75.5 |

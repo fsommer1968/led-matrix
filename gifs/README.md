@@ -838,9 +838,9 @@ Der Christbaum links im Zimmer wirft in drei Schüben gelbgrüne Nadeln ab und b
 Große Ziffern zählen von 10 bis 0 herunter, die Farbe wandert von Blau nach Rot. Die Null zerplatzt in ein Feuerwerk, dann erscheinen „PROSIT“ und „NEUJAHR“.  
 *Big digits count down from 10 to 0 while the colour shifts from blue to red. The zero bursts into fireworks, followed by “PROSIT” and “NEUJAHR” (Happy New Year).*
 
-**[`drei_koenige`](drei_koenige_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/drei_koenige_64x16_vorschau.gif)  
-Die drei Könige reiten nachts auf ihren Kamelen durch die Wüste. Über ihnen zieht ein großer Stern mit langem Schweif voran.  
-*The three kings ride their camels through the desert at night. A big star with a long tail leads the way above them.*
+**[`drei_koenige`](drei_koenige_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/drei_koenige_64x16_vorschau.gif)  
+Die drei Könige in Rot, Grün und Blau mit goldenen Kronen reiten auf hellen Kamelen im Gänsemarsch über die Dünen, rechts oben zieht der Stern mit seinem Schweif voran. An der hohen Düne halten sie an, der Stern strahlt auf, der Dünenkamm wird hell und die Könige zeigen nacheinander hinauf; dann reiten sie weiter.  
+*The three kings in red, green and blue with golden crowns ride pale camels in single file across the dunes, with the star and its tail leading the way at the upper right. At the tall dune they halt, the star flares up, the crest of the dune lights up and the kings point up at it one after another; then they ride on.*
 
 **[`feuerwerk`](feuerwerk_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/feuerwerk_64x16_vorschau.gif)  
 Über der Stadt steigen Raketen auf und platzen als Kugeln, Ringe, Goldregen und Herzen. In der Mitte ordnen sich die Funken zur neuen Jahreszahl.  
