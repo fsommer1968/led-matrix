@@ -138,7 +138,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 106 | hirsch | WINTER_NEU | Tiere im Winterwald | Hirsch mit Geweih tritt aus dem Wald, Atem dampft, Schnee fällt vom Geweih | Opus 5.5 hoch | eingespielt |
 | 107 | eisvogel | WINTER_NEU | Tiere im Winterwald | Eisvogel am gefrorenen Bach taucht ins Eisloch und kommt mit Fisch zurück | Fable xhigh | eingespielt |
 | 108 | raben | WINTER_NEU | Tiere im Winterwald | Zwei Raben streiten um eine Nuss, ein dritter schnappt sie weg | Fable xhigh | eingespielt |
-| 109 | dachs | WINTER_NEU | Tiere im Winterwald | Dachs schaut verschlafen aus dem Bau, Schnee fällt ihm auf die Nase, er taucht ab | Fable xhigh | gebaut |
+| 109 | dachs | WINTER_NEU | Tiere im Winterwald | Dachs schaut verschlafen aus dem Bau, Schnee fällt ihm auf die Nase, er taucht ab | Fable xhigh | eingespielt |
 | 110 | eisbrecher | WINTER_NEU | Hoher Norden | Schiff bricht durchs Eis, Schollen schieben sich weg, Robben springen beiseite | Fable xhigh | eingespielt |
 | 111 | polarfuchs | WINTER_NEU | Hoher Norden | Weißer Polarfuchs im Schneesturm, nur Augen und Nase sichtbar, dann ein Sprung | Fable xhigh | eingespielt |
 | 112 | walross | WINTER_NEU | Hoher Norden | Walrosse auf der Scholle, eines will hinauf und rutscht ab | Fable xhigh | eingespielt |
