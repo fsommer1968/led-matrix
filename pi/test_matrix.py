@@ -181,6 +181,18 @@ class Jahr(unittest.TestCase):
         self.assertEqual(pe.neues_jahr(dt.date(2026, 11, 24)), 2027)
         self.assertEqual(pe.neues_jahr(dt.date(2027, 1, 5)), 2027)
 
+    def test_weihnachten_zeigt_alles_was_es_nur_dann_gibt(self):
+        import plan_erzeugen as pe
+        advent = set(pe.ALLGEMEIN + pe.ADVENT_EXTRA)
+        nur = [n for n in dict.fromkeys(pe.WEIHNACHTEN) if n not in advent]
+        self.assertTrue(nur)
+        ab, liste = pe.plan()[5]
+        self.assertEqual(ab, pe.WEIHNACHT_AB)
+        gezeigt = {n for k, n in enumerate(liste) if pe.sichtbar(ab + k * pe.SCHRITT)}
+        self.assertEqual([n for n in nur if n not in gezeigt], [])
+        geordnet = pe.weihnachten_ordnen(pe.WEIHNACHTEN)
+        self.assertEqual(sorted(geordnet), sorted(set(pe.WEIHNACHTEN)))        # nichts verloren, nichts doppelt
+
 
 class AnzeigeOhneSteckdose(unittest.TestCase):
     def test_nur_ohne_steckdose(self):

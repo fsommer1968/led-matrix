@@ -101,6 +101,23 @@ def ordnen(pool):
     return geordnet + [n for n in pool if n not in geordnet]
 
 
+def weihnachten_ordnen(pool):
+    """Vorrat der Weihnachts-Phase: zuerst die Geschichten, die es nur an Weihnachten gibt.
+
+    Die zwei Feiertage haben nur rund 60 sichtbare Plätze, der Vorrat ist größer. In der gewöhnlichen
+    Geschichten-Reihenfolge standen die reinen Weihnachts-Animationen (Bescherung, Christmette,
+    Krippenspiel …) hinten und bekamen in der ganzen Saison keinen Platz (09.12.2026). Deshalb:
+    jede Geschichte, in der etwas nur im Weihnachts-Vorrat steht, kommt vollständig nach vorn, dann
+    der Rest wie gewohnt."""
+    geordnet = ordnen(pool)
+    advent = set(ALLGEMEIN + ADVENT_EXTRA)
+    vorn = [n for _, namen in GESCHICHTEN if any(m in geordnet and m not in advent for m in namen)
+            for n in namen if n in geordnet]
+    vorn += [n for n in geordnet if n not in advent]            # ohne Geschichte, nur an Weihnachten
+    vorn = list(dict.fromkeys(vorn))
+    return vorn + [n for n in geordnet if n not in vorn]
+
+
 def neues_jahr(heute=None):
     """Das Jahr, das an Silvester beginnt (ab Juli das folgende); MATRIX_JAHR setzt es fest."""
     if os.environ.get("MATRIX_JAHR"):
@@ -200,7 +217,7 @@ def plan():
     for w, ab in enumerate(ADVENTE):
         bis = ADVENTE[w + 1] if w + 1 < len(ADVENTE) else WEIHNACHT_AB
         phasen.append((ab, phase_liste(ab, bis, ordnen(ALLGEMEIN + ADVENT_EXTRA), w, zaehler)))
-    phasen.append((WEIHNACHT_AB, phase_liste(WEIHNACHT_AB, SILVESTER_AB, ordnen(WEIHNACHTEN), None, [0])))
+    phasen.append((WEIHNACHT_AB, phase_liste(WEIHNACHT_AB, SILVESTER_AB, weihnachten_ordnen(WEIHNACHTEN), None, [0])))
     phasen.append((SILVESTER_AB, phase_liste(SILVESTER_AB, ENDE, ordnen(SILVESTER), -1, [0])))
     return phasen
 
