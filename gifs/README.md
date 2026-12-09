@@ -552,6 +552,10 @@ Ein Lebkuchenhaus mit Zuckerguss, bunten Bonbons und Lichterkette am Dach. Ein L
 Ein dunkles Haus wird Licht für Licht geschmückt: Dachkante, Fenster, Tür, Tanne und Leucht-Rentier. Dann blinkt und läuft alles in bunten Mustern.  
 *A dark house is decorated light by light: roof edge, windows, door, fir tree and a light-up reindeer. Then everything flashes and chases in colourful patterns.*
 
+**[`luchs`](luchs_64x16.gif)** · 67.2 KB · [Vorschau / preview](../vorschau/luchs_64x16_vorschau.gif)  
+Ein weißer Schneehase hoppelt auf die verschneite Lichtung und mümmelt, hinter ihm schleicht ein sandgelber, getupfter Luchs mit Pinselohren tief geduckt heran und erstarrt, als der Hase Männchen macht. Der Luchs springt im hohen Bogen, der Hase flitzt zum Rand, und beim zweiten Sprung schlägt er einen Haken und saust unter dem fliegenden Luchs hindurch davon. Der Luchs bremst im stiebenden Schnee, schaut ihm nach, setzt sich verdutzt hin und trottet mit hängendem Kopf hinterher, ein Windstoß verweht die Spuren.  
+*A white snow hare hops into the snowy clearing and nibbles while a sandy, spotted lynx with tufted ears creeps up behind it, crouched low, and freezes when the hare sits up. The lynx leaps in a high arc, the hare darts to the edge, and at the second leap it doubles back and races away underneath the flying lynx. The lynx skids to a halt in a spray of snow, looks after it, sits down baffled and trots off with its head hanging, and a gust of wind blows the tracks away.*
+
 **[`lupe_schneeflocke`](lupe_schneeflocke_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/lupe_schneeflocke_64x16_vorschau.gif)  
 Eine Schneeflocke landet auf dem Fäustling eines Kindes. Unter der großen Lupe wird sie zu einem funkelnden sechsstrahligen Eiskristall, und das Kind staunt.  
 *A snowflake lands on a child's mitten. Under the big magnifying glass it becomes a sparkling six-pointed ice crystal and the child is amazed.*

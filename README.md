@@ -460,6 +460,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`maus_lebkuchenhaus`](vorschau/maus_lebkuchenhaus_64x16_vorschau.gif) | Advent | Maus im Lebkuchenhaus | 68.6 |
 | [`rentier_tankstelle`](vorschau/rentier_tankstelle_64x16_vorschau.gif) | Advent | Rentiere tanken Karotten | 75.7 |
 | [`troete`](vorschau/troete_64x16_vorschau.gif) | Silvester | Tröte auf die Nase | 74.3 |
+| [`luchs`](vorschau/luchs_64x16_vorschau.gif) | Winter | Luchs und Schneehase | 67.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
