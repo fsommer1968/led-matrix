@@ -152,7 +152,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 120 | christbaum_nadelt | SILVESTER_NEU | Zwischen den Jahren | Der Baum nadelt in Schüben, die Katze spielt damit, der Staubsauger kommt | Fable xhigh | eingespielt |
 | 121 | fondue | SILVESTER_NEU | Zwischen den Jahren | Fonduetopf, Brot fällt von der Gabel, alle fischen | Fable xhigh | eingespielt |
 | 122 | puzzle | SILVESTER_NEU | Zwischen den Jahren | Familie puzzelt, das letzte Teil fehlt, die Katze liegt darauf | Fable xhigh | eingespielt |
-| 123 | tauwetter | WINTER_NEU | Tauwetter (neu) | Schneemann schmilzt im Regen, die Kinder halten ihm schnell einen Schirm hin | Opus 5.5 hoch | eingespielt |
+| 123 | tauwetter | WINTER_NEU | Tauwetter (neu) | Schneemann schmilzt im Regen, die Kinder halten ihm schnell einen Schirm hin | Fable xhigh | gebaut |
 | 124 | schneemann_frost | WINTER_NEU | Tauwetter (neu) | Nachtfrost: Pfützen frieren, der Schneemann steht wieder fest, alle schlittern | Fable xhigh | eingespielt |
 | 125 | trachtenkapelle | HEIMAT | Schwarzwald | Blaskapelle in Tracht spielt im Schnee, Tuba bläst Schnee vom Dach, Noten steigen | Fable xhigh | eingespielt |
 | 126 | uhrmacher | HEIMAT | Schwarzwald | Uhrmacher setzt ein Uhrwerk zusammen, Zahnräder greifen, das Pendel schwingt los | Opus 5.5 hoch | eingespielt |

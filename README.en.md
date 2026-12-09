@@ -412,7 +412,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | New Year's Eve | the tree drops its needles | 73.7 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | New Year's Eve | cheese fondue | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | New Year's Eve | jigsaw and the missing piece | 73.2 |
-| [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | thaw – an umbrella for the snowman | 71.2 |
+| [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | thaw – an umbrella for the snowman | 69.8 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | night frost revives the snowman | 75.9 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | brass band in traditional dress | 74.0 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | clockmaker assembles a movement | 74.2 |

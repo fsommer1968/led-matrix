@@ -413,7 +413,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`christbaum_nadelt`](vorschau/christbaum_nadelt_64x16_vorschau.gif) | Silvester | Der Christbaum nadelt | 73.7 |
 | [`fondue`](vorschau/fondue_64x16_vorschau.gif) | Silvester | Fondue-Abend | 74.9 |
 | [`puzzle`](vorschau/puzzle_64x16_vorschau.gif) | Silvester | Das letzte Puzzleteil | 73.2 |
-| [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | Schirm für den Schneemann | 71.2 |
+| [`tauwetter`](vorschau/tauwetter_64x16_vorschau.gif) | Winter | Schirm für den Schneemann | 69.8 |
 | [`schneemann_frost`](vorschau/schneemann_frost_64x16_vorschau.gif) | Winter | Nachtfrost am Schneemann | 75.9 |
 | [`trachtenkapelle`](vorschau/trachtenkapelle_64x16_vorschau.gif) | Winter | Trachtenkapelle im Schnee | 74.0 |
 | [`uhrmacher`](vorschau/uhrmacher_64x16_vorschau.gif) | Winter | Der Uhrmacher | 74.2 |

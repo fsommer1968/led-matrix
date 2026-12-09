@@ -764,9 +764,9 @@ Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenste
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
 *A clear winter night over the forest: stars twinkle and the crescent moon crosses the sky. Shooting stars streak past while a fox trots through the snow.*
 
-**[`tauwetter`](tauwetter_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
-Es regnet, und der Schneemann sackt traurig in sich zusammen, unter ihm wächst eine Pfütze. Zwei Kinder halten ihm schnell einen roten Schirm hin.  
-*It's raining and the snowman sags sadly while a puddle grows beneath him. Two children quickly hold a red umbrella over him.*
+**[`tauwetter`](tauwetter_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
+Ein großer Schneemann mit Zylinder steht zwischen zwei Tannen, im einsetzenden Regen wird er traurig und sackt Stufe um Stufe zusammen, bis nur noch der Kopf in einer blauen Pfütze steht. Ein Kind im gelben Regenmantel rennt herbei und winkt, das zweite hält den großen roten Schirm schräg über ihn; im Trockenen lacht er wieder und bekommt Schnee angepackt, bis er wieder ganz ist. Dann hört der Regen auf, der Schirm geht zu, die Kinder hüpfen und laufen heim.  
+*A tall snowman in a top hat stands between two fir trees; as the rain sets in he turns sad and sinks step by step until only his head is left in a blue puddle. A child in a yellow raincoat runs up and waves, a second one tilts a big red umbrella over him; in the dry he smiles again and gets snow packed on until he is whole. Then the rain stops, the umbrella closes, and the children hop and run home.*
 
 **[`trachtenkapelle`](trachtenkapelle_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/trachtenkapelle_64x16_vorschau.gif)  
 Neben einem verschneiten Schwarzwaldhaus spielen drei Musikanten in Tracht (dunkler Hut, rote Weste, weiße Ärmel) mit großer Trommel, Trompete und goldener Tuba, wippen im Takt und lassen bunte Noten in den Nachthimmel steigen. Dann holt der Tubist Luft und bläst mit rotem Kopf einen gewaltigen Ton: Schallbögen fegen den Schnee vom Dach, das kahl dasteht, die anderen fahren zusammen. Es beginnt zu schneien, die Kapelle spielt weiter und das Dach wird wieder weiß.  
