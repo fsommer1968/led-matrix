@@ -458,6 +458,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`oma_strickt`](vorschau/oma_strickt_64x16_vorschau.gif) | Advent | grandma knits a scarf | 74.1 |
 | [`maus_lebkuchenhaus`](vorschau/maus_lebkuchenhaus_64x16_vorschau.gif) | Advent | mouse in gingerbread house | 68.6 |
 | [`rentier_tankstelle`](vorschau/rentier_tankstelle_64x16_vorschau.gif) | Advent | reindeer refuel with carrots | 75.7 |
+| [`troete`](vorschau/troete_64x16_vorschau.gif) | New Year's Eve | blower on the nose | 74.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

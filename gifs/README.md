@@ -990,6 +990,10 @@ Drei Badende mit bunten Wollmützen und Schneehauben dösen im dampfenden, türk
 Auf dem gedeckten Silvestertisch wird die Tischbombe gezündet. Puff – Konfetti und Luftschlangen fliegen, und Hufeisen, Kleeblatt und Glücksschwein purzeln auf den Tisch.  
 *A table bomb is lit on the laid New Year's Eve table. Pop – confetti and streamers fly, and a horseshoe, a clover and a lucky pig tumble onto the table.*
 
+**[`troete`](troete_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/troete_64x16_vorschau.gif)  
+Zwei Nachbarn mit Partyhütchen stehen sich im Profil gegenüber: Der linke bläst die Backe auf, seine rosa-gelbe Papiertröte rollt sich quer durchs Bild aus und trifft den rechten auf die Nase, die rot aufleuchtet. Der linke lacht, der rechte hebt seine türkis-lila Tröte an den Mund und trötet zurück. Jetzt hat der linke die rote Nase und setzt wieder an.  
+*Two neighbours in party hats face each other in profile: the one on the left puffs his cheek, his pink and yellow paper blower unrolls right across the picture and hits the other on the nose, which lights up red. The left one laughs, the right one lifts his turquoise and purple blower to his mouth and toots back. Now the left one has the red nose and takes aim again.*
+
 **[`wachsgiessen`](wachsgiessen_64x16.gif)** · 53.9 KB · [Vorschau / preview](../vorschau/wachsgiessen_64x16_vorschau.gif)  
 Der Silvesterbrauch mit Wachs statt Blei: Ein Wachsstück schmilzt im Löffel über der Kerze. Es zischt ins Wasser, erstarrt zu einer Figur und wird herausgehoben und gedeutet.  
 *The New Year's Eve custom with wax instead of lead: a piece of wax melts in a spoon over a candle. It hisses into the water, sets into a shape and is lifted out to be read.*
