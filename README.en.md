@@ -467,6 +467,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`riesenschneeball`](vorschau/riesenschneeball_64x16_vorschau.gif) | Winter | the giant snowball | 69.8 |
 | [`koehler`](vorschau/koehler_64x16_vorschau.gif) | Winter | the charcoal burner | 74.4 |
 | [`herbergssuche`](vorschau/herbergssuche_64x16_vorschau.gif) | Christmas | seeking shelter in bethlehem | 74.8 |
+| [`weihnachtsmann_urlaub`](vorschau/weihnachtsmann_urlaub_64x16_vorschau.gif) | New Year's Eve | santa at the beach | 75.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

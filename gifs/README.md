@@ -1030,6 +1030,10 @@ Zwei Nachbarn mit Partyhütchen stehen sich im Profil gegenüber: Der linke blä
 Der Silvesterbrauch mit Wachs statt Blei: Ein Wachsstück schmilzt im Löffel über der Kerze. Es zischt ins Wasser, erstarrt zu einer Figur und wird herausgehoben und gedeutet.  
 *The New Year's Eve custom with wax instead of lead: a piece of wax melts in a spoon over a candle. It hisses into the water, sets into a shape and is lifted out to be read.*
 
+**[`weihnachtsmann_urlaub`](weihnachtsmann_urlaub_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/weihnachtsmann_urlaub_64x16_vorschau.gif)  
+Der Weihnachtsmann liegt bei Sonnenuntergang mit Mütze, Sonnenbrille und roter Badehose auf einer grünen Liege am Strand und trinkt Saft, im Meer köpfen sich zwei Rentiere einen bunten Wasserball zu und spritzen bei jedem Sprung. Der Ball landet ihm im hohen Bogen auf dem Bauch, er fährt hoch und schimpft mit der Faust, die Rentiere tauchen ab, bis nur noch die Geweihe aus dem Wasser schauen. Dann legt er sich wieder hin, die Rentiere tauchen auf und stupsen den Ball zurück ins Spiel.  
+*At sunset Santa lies on a green lounger on the beach in his hat, sunglasses and red swim trunks, sipping juice, while two reindeer in the sea head a colourful beach ball back and forth and splash with every jump. The ball lands on his belly in a high arc, he jolts up and shakes his fist, and the reindeer duck until only their antlers stick out of the water. Then he lies back again, the reindeer resurface and nudge the ball back into play.*
+
 **[`wunderkerzen`](wunderkerzen_64x16.gif)** · 57.4 KB · [Vorschau / preview](../vorschau/wunderkerzen_64x16_vorschau.gif)  
 In der Silvesternacht halten drei Hände Wunderkerzen. Sie zeichnen nacheinander Herz, Stern, Spirale und Kleeblatt als Leuchtspur in die Luft.  
 *Three hands hold sparklers on New Year's Eve. One after another they draw a heart, a star, a spiral and a clover as glowing trails in the air.*
