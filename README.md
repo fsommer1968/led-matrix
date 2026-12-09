@@ -375,7 +375,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | Papa entwirrt die Lichterkette | 75.8 |
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | Lichterduell der Nachbarn | 75.3 |
 | [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | Guckloch in die Eisblumen | 74.7 |
-| [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | Stiefel putzen für den Nikolaus | 72.0 |
+| [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | Stiefel putzen für den Nikolaus | 67.5 |
 | [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | Plattenspieler und tanzende Katze | 72.3 |
 | [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | Opa legt Holz nach | 73.5 |
 | [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | Kerzenziehen am Markt | 65.9 |

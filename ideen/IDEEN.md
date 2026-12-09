@@ -114,7 +114,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 82 | lichterkette_entwirren | FEST_NEU | Weihnachtsstube | Papa entwirrt die Lichterkette, verheddert sich selbst, am Ende leuchtet alles | Fable xhigh | eingespielt |
 | 83 | lichterduell | FEST_NEU | Im verschneiten Dorf | Zwei Nachbarn überbieten sich mit Lichtern, am Ende fliegt die Sicherung raus | Fable xhigh | eingespielt |
 | 84 | eisblumen | WINTER_NEU | Weihnachtsstube | Eisblumen wachsen an der Scheibe, ein Kind haucht ein Guckloch hinein | Opus 5.5 hoch | eingespielt |
-| 85 | stiefel_putzen | FEST_NEU | Weihnachtsstube | Kind putzt am Abend vor dem 6.12. die Stiefel, morgens sind sie voller Süßigkeiten | Opus 5.5 hoch | eingespielt |
+| 85 | stiefel_putzen | FEST_NEU | Weihnachtsstube | Kind putzt am Abend vor dem 6.12. die Stiefel, morgens sind sie voller Süßigkeiten | Fable xhigh | gebaut |
 | 86 | plattenspieler | FEST_NEU | Weihnachtsstube | Schallplatte dreht sich, Noten steigen auf, die Katze tanzt mit | Opus 5.5 hoch | eingespielt |
 | 87 | kaminholz | WINTER_NEU | Weihnachtsstube | Opa trägt Scheite herein, das Feuer lodert auf, die Katze streckt sich | Opus 5.5 hoch | eingespielt |
 | 88 | kerzenziehen | FEST_NEU | Weihnachtsmarkt | Kinder tauchen am Stand Kerzen in bunte Wachsbäder, Schicht für Schicht | Fable xhigh | eingespielt |

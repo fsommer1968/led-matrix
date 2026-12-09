@@ -374,7 +374,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`lichterkette_entwirren`](vorschau/lichterkette_entwirren_64x16_vorschau.gif) | Advent | dad tangled in the fairy lights | 75.8 |
 | [`lichterduell`](vorschau/lichterduell_64x16_vorschau.gif) | Advent | neighbours' Christmas-light duel | 75.3 |
 | [`eisblumen`](vorschau/eisblumen_64x16_vorschau.gif) | Winter | frost flowers and a peephole | 74.7 |
-| [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | boots for St Nicholas | 72.0 |
+| [`stiefel_putzen`](vorschau/stiefel_putzen_64x16_vorschau.gif) | Advent | boots for St Nicholas | 67.5 |
 | [`plattenspieler`](vorschau/plattenspieler_64x16_vorschau.gif) | Advent | record player and dancing cat | 72.3 |
 | [`kaminholz`](vorschau/kaminholz_64x16_vorschau.gif) | Winter | grandpa fetches firewood | 73.5 |
 | [`kerzenziehen`](vorschau/kerzenziehen_64x16_vorschau.gif) | Advent | candle dipping at the market | 65.9 |

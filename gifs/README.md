@@ -182,9 +182,9 @@ Zwei Hände drücken ein dunkles Holzmodel mit Herz, Stern und Tanne auf den Tei
 Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und plant die Route für Heiligabend. Mit dem goldenen Zeigestab tippt er Stern um Stern an, und eine Punktlinie leuchtet auf.  
 *Santa sits with his glasses in front of a big star chart planning the route for Christmas Eve. He taps star after star with a golden pointer and a dotted line lights up.*
 
-**[`stiefel_putzen`](stiefel_putzen_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/stiefel_putzen_64x16_vorschau.gif)  
-Am Abend vor dem Nikolaustag putzt ein Kind seine Stiefel blank und stellt sie vor die Tür. Am Morgen sind sie voller Süßigkeiten, und das Kind jubelt.  
-*On the evening before St Nicholas' Day a child polishes its boots and puts them outside the door. In the morning they are full of sweets and the child cheers.*
+**[`stiefel_putzen`](stiefel_putzen_64x16.gif)** · 67.5 KB · [Vorschau / preview](../vorschau/stiefel_putzen_64x16_vorschau.gif)  
+Abends kniet ein Kind in der Stube vor zwei großen blauen Winterstiefeln und wischt erst den einen, dann von der anderen Seite den zweiten sauber, bis sie blitzen; dann geht es hinaus und das Licht geht aus. In der Nacht kommt der Nikolaus mit Mitra und Stab und wirft Zuckerstange, Stern, Mandarine und Apfel im Bogen in die Stiefel. Am Morgen steht die Sonne im Fenster, das Kind kommt im Schlafanzug und hüpft vor den vollen Stiefeln vor Freude.  
+*In the evening a child kneels in the parlour in front of two big blue winter boots and wipes first one, then from the other side the second one clean until they sparkle; then it leaves and the light goes out. At night St Nicholas arrives with mitre and crozier and tosses a candy cane, a star, a mandarin and an apple in an arc into the boots. In the morning the sun is in the window, the child comes in pyjamas and jumps for joy in front of the filled boots.*
 
 **[`strohsterne`](strohsterne_64x16.gif)** · 51.7 KB · [Vorschau / preview](../vorschau/strohsterne_64x16_vorschau.gif)  
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
