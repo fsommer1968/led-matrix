@@ -1,249 +1,221 @@
-"""Dachs im Bau: Winternacht, ein verschneiter Erdhügel, oben ein Baumstamm, dessen dicke, verschneite
-Wurzel sich über den dunklen Eingang des Baus legt und zu beiden Seiten den Hügel hinabläuft. Erst
-glimmen zwei Augen im Dunkeln, dann schiebt der Dachs langsam den schwarz-weiß gestreiften Kopf
-heraus, blinzelt verschlafen, gähnt und schnuppert. Eine dicke Flocke trudelt herab und landet ihm
-genau auf der Nase – er schielt sie an, holt Luft und niest, dass der Schnee stiebt und von der
-Wurzel rieselt; beleidigt legt er die Ohren an und taucht ab. Später lugt er noch einmal kurz mit
-Ohren und Augen heraus, schaut nach links und rechts und verschwindet wieder. Anfang und Ende zeigen
-denselben leeren Bau, 255 Bilder.
+"""Dachs im Bau: Winternacht am verschneiten Hang, links der Bau – ein dunkles Loch mit Erdrand.
+Im Dunkeln glimmt ein Auge, dann schiebt sich der Dachs langsam heraus: der große weiße Kopf mit dem
+schwarzen Streifen von der Nase über das Auge bis zum Ohr, dahinter der graue Rücken. Er döst im
+Stehen, gähnt weit und nickt kurz ein. Eine dicke Flocke trudelt vom Himmel und setzt sich ihm genau
+auf die Nase: Er reißt das Auge auf, schnuppert, holt Luft und niest, dass der Schnee stiebt,
+schüttelt den Kopf und zieht sich in den Bau zurück. Das Auge glimmt noch einmal, dann ist das Loch
+wieder leer wie am Anfang – 255 Bilder.
 
-Sparsam gezeichnet (29.11.2026): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
-einzeln und spaltenweise komprimiert. Darum einfarbiger Himmel, Hügel und Wurzel in Stufen von
-zwei und mehr gleichen Spalten und links wie rechts gleich (gespiegelte Spalten kosten fast
-nichts), eine Mondsichel, zwei Sterne, nur wenige Flocken, die vor dem Himmel fallen.
-Wurzel und Stamm sind sehr dunkel, damit sie auf den LEDs braun statt orange leuchten. Das Bauloch
-ist dunkle Erde statt Schwarz: so heben sich die schwarzen Streifen des weißen Dachskopfes ab, und
-der graue Nacken füllt den Eingang.
+Sparsam gezeichnet (09.12.2026, Neubau): Die Matrix speichert nur 80 KB je Animation, jedes Bild wird
+einzeln und spaltenweise komprimiert. Darum ein Hang in einer gedämpften Farbe mit heller Kante in
+wenigen breiten Stufen (jede Stufe kostet in jedem Bild rund zehn Bytes), ein Loch mit zwölf
+gleichen Spalten, eine Tanne, eine Mondsichel, zwei Sterne und nur fünf kleine Flocken. Der Rücken
+hat überall dieselbe Spalte. Die Bytes gehen an die Hauptfigur: Der Kopf ist 15 Pixel breit und 9 hoch
+und steht im Profil vor dem gedämpften Schnee, damit Weiß und Schwarz beide zu sehen sind (das Loch
+dahinter ist schwarz, dort zeigt sich der graue Rücken).
 """
 import math
 
-from basis import B, NACHTBLAU, SCHWARZ, WEISS, Bild, dimmen
+from basis import B, H, HELLBRAUN, NACHTBLAU, SCHWARZ, WEISS, Bild, dimmen
 
 NAME = "dachs"
 TITEL = "Dachs schaut aus dem Bau"
-MODELL = "Opus 5.5 hoch"
+MODELL = "Fable xhigh"
 
 HIMMEL = NACHTBLAU
 KANTE = (215, 225, 250)                        # Oberkante des Schnees
-SCHNEE = (78, 90, 140)                         # darunter gedämpft (große Fläche)
+SCHNEE = (56, 66, 110)                         # Hang, gedämpft und eher dunkel (große Fläche)
+ERDE = HELLBRAUN                               # Rand des Baus
 FLOCKE = (150, 160, 200)
 STERN = (255, 240, 200)
-STERNE = [(17, 1, 0, 51), (52, 0, 30, 85)]          # x, y, Phase, Periode (teilen 255)
 MOND = (240, 230, 170)
-MOND_FIGUR = [".mm", "m..", "m..", ".mm"]           # schmale Sichel
-STAMM = (66, 30, 4)
-BORKE = (33, 11, 0)
-WURZEL = (66, 30, 4)
-LOCH = (33, 11, 0)                             # dunkle Erde im Bau: die schwarzen Streifen heben sich ab
-FELL = (105, 105, 120)                         # grauer Nacken und Rücken
-OHR = (130, 130, 145)
-AUGE_HALB = (110, 110, 125)                    # verschlafen: nur ein Schimmer
-AUGE_AUF = (235, 235, 255)
-MAUL = (255, 40, 80)
-GLIMMEN = (120, 120, 60)                       # Augen im Dunkeln
+TANNE = (0, 95, 35)
+FELL_HELL = (150, 150, 168)                    # Rücken: oben hell, zum Bauch hin dunkel
+FELL = (95, 95, 108)
+FELL_DUNKEL = (50, 50, 60)
+MAUL = (255, 50, 80)
+AUGE_HALB = (150, 100, 30)                     # verschlafen
+AUGE_AUF = (255, 210, 60)
+AUGE_WEIT = (255, 255, 170)                    # erschrocken
 
-RUNDE = 255
-BODEN_Y = 14                                   # Boden vor dem Eingang: hier endet das Loch
-MITTE = 31                                     # Mitte von Stamm, Wurzel und Eingang
+STERNE = [(22, 0, 0, 32), (44, 2, 13, 40)]     # x, y, Phase, Periode
+FLOCKEN = [(3, 3, 2.0, 1), (31, 4, 11.0, 2), (43, 3, 6.0, 1), (54, 4, 15.0, 2), (62, 3, 18.0, 1)]   # x, Runden, Phase, Schwanken
+MOND_X, TANNE_X = 50, 59
 
-# Drehbuch
-GLIMMT, GLIMMT_AUS = 8, 26                     # Augen im Dunkeln
-HOCH, OBEN = 28, 60                            # der Kopf kommt heraus (vier Bilder je Zeile)
-GAEHNT, GAEHNT_AUS = 74, 92
-SCHNUPPERT, SCHNUPPERT_AUS = 98, 120
-FLOCKE_AB, LANDET = 100, 132                   # die dicke Flocke trudelt herab
-HOLT_LUFT, NIEST = 150, 158
-TAUCHT, WEG = 172, 196                         # beleidigt hinab
-LUGT, LUGT_AB, LUGT_WEG = 216, 242, 252     # zweites, kurzes Herausschauen (oben ab 226)
-TIEF = 8                                       # so weit unten ist der Kopf ganz verborgen
+# Bau: Erdrand Spalten 9–26, innen 10–25, reicht bis zum unteren Bildrand
+LOCH_L, LOCH_R, LOCH_OBEN = 10, 25, 5
+KOPF_Y = 6                                     # oberste Zeile des Kopfes (Ohr)
+X_DRIN, X_HALB, X_DRAUSSEN = 9, 17, 25         # linke Spalte des Kopfes: im Dunkeln, halb, ganz heraus
 
-# Kopf von vorn, 9 breit: e Ohr, w weiß, k schwarz, n Nase
-KOPF = ["e.......e",
-        "wkkwwwkkw",
-        "wkkwwwkkw",
-        "wkkwwwkkw",
-        ".wkkwkkw.",
-        "..wkwkw..",
-        "...knk..."]
-KOPF_FARBEN = {"e": OHR, "w": WEISS, "k": SCHWARZ, "n": SCHWARZ}
+# Dachs im Profil, Blick nach rechts: 20 Spalten Rücken (füllt den Gang auch beim Niesen), 15 Spalten Kopf.
+# h, g, d Fell (hell, mittel, dunkel), k schwarz, w weiß, a Auge, n Nase, r Maul
+RUECKEN = ["....................",
+           "hhhhhhhhhhhhhhhhhh..",
+           "gggggggggggggggggggg",
+           "gggggggggggggggggggg",
+           "gggggggggggggggggggg",
+           "dddddddddddddddddddd",
+           "kkkkkkkkkkkkkkkkkkkk",
+           "kkkkkkkkkkkkkkkkkkkk",
+           "kkkkkkkkkkkkkkkkkkkk",
+           "...................."]
+KOPF = ["..kw...........",
+        ".kkkwwww.......",
+        "wwkkkkwwwww....",
+        "wwwkkakkkwwww..",
+        "wwwwwkkkkkkwwnn",
+        "wwwwwwwwkkkwwnn",
+        "wwwwwwwwwwwww..",
+        "kkwwwwwww......",
+        "kkkkkkk........",
+        ".kkkkk........."]
+# Maul halb und weit offen (Zeilen 6 bis 8 des Kopfes)
+KOPF_HALB = KOPF[:6] + ["wwwwwwwwwrrrr..",
+                        "kkwwwwwwwwwww..",
+                        "kkkkkkk........"] + KOPF[9:]
+KOPF_WEIT = KOPF[:6] + ["wwwwwwwwrrrrr..",
+                        "kkwwwwwwwrrrw..",
+                        "kkkkkkwwwwww..."] + KOPF[9:]
+KOEPFE = {"zu": KOPF, "halb": KOPF_HALB, "weit": KOPF_WEIT}
+
+# Ablauf (Bildnummern)
+AUGE_AN, RAUS, HALT, WEITER, DRAUSSEN = 12, 32, 46, 54, 66
+GAEHNEN, GAEHNEN_ENDE = 76, 100
+FLOCKE_AB, LANDET = 104, 150
+SCHNUPPERN, LUFT, NIESEN, SCHUETTELN, SCHAUT = 158, 172, 180, 184, 200
+ZURUECK, WEG, AUGE_NOCHMAL, AUGE_AUS = 207, 221, 227, 237
+# die dicke Flocke: Kreuz und Stern im Wechsel (sie trudelt), auf der Nase ein Kreuz
+KREUZ = [(0, 0), (-1, 0), (1, 0), (0, -1), (0, 1)]
+STERNCHEN = [(0, 0), (-1, -1), (1, -1), (-1, 1), (1, 1)]
+# Schnee, der beim Niesen von der Nase stiebt: Tempo nach rechts und nach unten
+STAUB = [(2.0, -0.9), (1.6, -0.3), (2.4, -0.1), (1.3, 0.4), (2.1, 0.5), (1.0, -0.7), (2.8, -0.5)]
 
 
-def wurzel_y(d):
-    """Oberste Zeile der Wurzel im Abstand d von der Mitte oder None: vom Stammfuß waagerecht über
-    den Eingang, dann zu beiden Seiten in Zweierstufen den Hügel hinab, bis sie in der Erde
-    verschwindet."""
-    if 4 <= d <= 8:
-        return 3
-    if 9 <= d <= 16:
-        return 4 + (d - 9) // 2
-    return None
+def kante_y(x):
+    """Oberkante des Hangs: links die Kuppe über dem Bau, nach rechts in breiten Stufen hinunter."""
+    return 1 if x < 26 else min(8, 2 + (x - 26) // 5)
 
 
-def huegel_y(d):
-    """Oberkante des Hügels (wo keine Wurzel liegt): links und rechts gleich, die gespiegelten
-    Spalten kosten fast nichts."""
-    for bis, y in ((20, 7), (24, 8), (28, 10)):
-        if d <= bis:
-            return y
-    return 12
+def im_loch(x, y):
+    """Innenraum des Baus (die oberen Ecken sind abgerundet)."""
+    if not LOCH_L <= x <= LOCH_R:
+        return False
+    return y >= LOCH_OBEN + (1 if x < LOCH_L + 2 or x > LOCH_R - 2 else 0)
 
 
-def im_loch(d, y):
-    """Der Eingang unter der Wurzel: oben gewölbt, unten auf dem Boden."""
-    return 6 <= y < BODEN_Y and d <= (3 if y == 6 else 5 if y == 7 else 6)
-
-
-def landschaft(bild, f):
-    for x, y, phase, periode in STERNE:
-        bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
-    bild.figur(6, 1, MOND_FIGUR, {"m": MOND})
-    for x in range(B):
-        d = abs(x - MITTE)
-        w = wurzel_y(d)
-        oben = 2 if d <= 3 else w - 1 if w is not None else huegel_y(d)
-        bild.setze(x, oben, KANTE)
-        bild.rechteck(x, oben + 1, 1, 15 - oben, SCHNEE)
-        if d <= 3:                                                   # Stamm, oben aus dem Bild
-            bild.rechteck(x, 0, 1, 5, BORKE if d == 3 else STAMM)
-        if w is not None:                                            # Wurzel, oben verschneit
-            bild.rechteck(x, w, 1, 2, WURZEL)
-        for y in range(6, BODEN_Y):
-            if im_loch(d, y):
-                bild.setze(x, y, LOCH)
-        if d <= 7:
-            bild.setze(x, BODEN_Y, KANTE)                            # Schneelippe vor dem Eingang
+def weich(t):
+    """0 → 1, langsam an und aus."""
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
 
 
 def zustand(f):
-    """Lage des Kopfes (Zeilen unter der Ruhelage), Augen, Blick, Maul, Ohren, Nase verschneit."""
-    tief, augen, blick, maul, ohren, flocke = TIEF, "halb", (0, 0), False, True, False
-    if HOCH <= f < OBEN:
-        tief = TIEF - (f - HOCH) // 4
-    elif OBEN <= f < TAUCHT:
-        tief = 0
-    elif TAUCHT <= f < WEG:
-        tief = min(TIEF, (f - TAUCHT) // 3)
-    elif LUGT <= f < LUGT_WEG:
-        tief = max(3, TIEF - (f - LUGT) // 2) if f < LUGT_AB else min(TIEF, 3 + (f - LUGT_AB) // 2)
-    t = f
-    if 64 <= t < 67 or 70 <= t < 72 or 94 <= t < 96:                 # blinzelt
-        augen = "zu"
-    if GAEHNT <= t < GAEHNT_AUS:                                     # gähnt mit geschlossenen Augen
-        augen = "zu"
-        tief = -1
-        maul = 77 <= t < 89
-    if SCHNUPPERT <= t < SCHNUPPERT_AUS:                             # schnuppert: der Kopf wippt
-        tief = -((t - SCHNUPPERT) // 3 % 2)
-        blick = (0, -1)
-    if 112 <= t < LANDET:                                            # sieht die Flocke kommen
-        augen = "auf"
-        blick = (1, -1) if t < 122 else (0, 0)
-    if LANDET <= t < NIEST:
-        flocke = True
-        augen = "auf"
-        blick = (0, 1)                                               # schielt auf die Nase
-        if 141 <= t < 143:
-            augen = "zu"
-    if HOLT_LUFT <= t < NIEST:                                       # holt Luft …
-        augen, tief, blick = "zu", -1, (0, 0)
-    if NIEST <= t < NIEST + 4:                                       # … und niest
-        augen, tief = "zu", 1
-    if NIEST + 4 <= t < WEG:                                         # beleidigt
-        augen, ohren = ("zu" if 166 <= t < 168 else "halb"), False
-    if LUGT <= t < LUGT_WEG:
-        augen = "auf" if t < 238 else "halb"
-        blick = (-1, 0) if t < 231 else (1, 0) if t < 238 else (0, 0)
-        if 234 <= t < 236:
-            augen = "zu"
-    return tief, augen, blick, maul, ohren, flocke
+    """Dachs im Bild f → (x, dy, auge, maul); x = linke Spalte des Kopfes, None = nicht zu sehen."""
+    if f < RAUS:                                                     # im Dunkeln, das Auge glimmt
+        return (None, 0, "halb" if f >= AUGE_AN and not 18 <= f <= 20 else "zu", "zu")
+    if f < HALT:                                                     # erstes Stück heraus
+        return (X_DRIN + round((X_HALB - X_DRIN) * weich((f - RAUS) / (HALT - 1 - RAUS))), 0, "halb", "zu")
+    if f < WEITER:                                                   # bleibt stehen und döst
+        return (X_HALB, 0, "zu", "zu")
+    if f < DRAUSSEN:                                                 # ganz heraus
+        return (X_HALB + round((X_DRAUSSEN - X_HALB) * weich((f - WEITER) / (DRAUSSEN - 1 - WEITER))),
+                0, "halb", "zu")
+    if f < GAEHNEN:
+        return (X_DRAUSSEN, 0, "halb" if f < 70 else "zu", "zu")
+    if f < GAEHNEN_ENDE:                                             # gähnt: Kopf hoch, Maul weit auf
+        t = f - GAEHNEN
+        if t < 3 or 18 <= t < 21:
+            return (X_DRAUSSEN, 0, "zu", "halb")
+        if t < 18:
+            return (X_DRAUSSEN, -1, "zu", "weit")
+        return (X_DRAUSSEN, 0, "zu", "zu")
+    if f < 108:
+        return (X_DRAUSSEN, 0, "halb", "zu")
+    if f < 118:                                                      # nickt ein
+        return (X_DRAUSSEN, 1 if f >= 110 else 0, "zu", "zu")
+    if f < 132:
+        return (X_DRAUSSEN, 0, "halb", "zu")
+    if f < SCHNUPPERN:                                               # sieht die Flocke kommen, sie landet
+        return (X_DRAUSSEN, 0, "auf" if f < LANDET else "weit", "zu")
+    if f < LUFT:                                                     # die Nase zuckt
+        return (X_DRAUSSEN, -1 if (f - SCHNUPPERN) % 6 < 2 else 0, "weit", "zu")
+    if f < NIESEN:                                                   # holt Luft: Kopf zurück und hoch
+        t = f - LUFT
+        return (X_DRAUSSEN - min(3, t // 2 + 1), -1, "weit", "halb" if t < 4 else "weit")
+    if f < SCHUETTELN:                                               # niest: Kopf nach vorn und unten
+        return (X_DRAUSSEN + 3, 1, "zu", "halb")
+    if f < SCHAUT:                                                   # schüttelt sich
+        t = f - SCHUETTELN
+        return (X_DRAUSSEN + ((1 if (t // 2) % 2 == 0 else -1) if t < 10 else 0), 0, "zu", "zu")
+    if f < ZURUECK:
+        return (X_DRAUSSEN, 0, "halb", "zu")
+    if f < WEG:                                                      # taucht ab
+        return (X_DRAUSSEN - round((X_DRAUSSEN - X_DRIN) * weich((f - ZURUECK) / (WEG - 1 - ZURUECK))),
+                0, "halb", "zu")
+    glimmt = AUGE_NOCHMAL <= f < AUGE_AUS and not 231 <= f <= 232
+    return (None, 0, "halb" if glimmt else "zu", "zu")
 
 
-def dachs(bild, f):
-    tief, augen, blick, maul, ohren, flocke = zustand(f)
-    x0, y0 = MITTE - 4, 6 + tief
-    if GLIMMT <= f < GLIMMT_AUS and not 17 <= f < 19:                # zwei Augen glimmen im Dunkeln
-        for dx in (-2, 2):
-            bild.setze(MITTE + dx, 12, GLIMMEN)
-    if tief >= TIEF:
-        return
-    punkte = []
-    for y in range(y0 + 4, BODEN_Y):                                 # Nacken hinter dem Kopf
-        for x in range(MITTE - 5, MITTE + 6):
-            punkte.append((x, y, FELL))
-    for dy, zeile in enumerate(KOPF):
-        for dx, z in enumerate(zeile):
-            if z == "e" and not ohren:
-                continue
-            if z != ".":
-                punkte.append((x0 + dx, y0 + dy, KOPF_FARBEN[z]))
-    if not ohren:                                                    # angelegte Ohren
-        punkte += [(x0, y0 + 1, FELL), (x0 + 8, y0 + 1, FELL)]
-    if augen != "zu":
-        farbe = AUGE_AUF if augen == "auf" else AUGE_HALB
-        bx, by = blick
-        if by == 1:                                                  # schielt hinab auf die Nase
-            spalten = (3, 5)
-        else:                                                        # im schwarzen Streifen
-            spalten = {-1: (1, 6), 0: (2, 6), 1: (2, 7)}[bx]
-        for ax in spalten:
-            punkte.append((x0 + ax, y0 + 3 + by, farbe))
-    if maul:
-        punkte += [(x0 + 3, y0 + 7, MAUL), (x0 + 4, y0 + 7, MAUL), (x0 + 5, y0 + 7, MAUL),
-                   (x0 + 4, y0 + 8, MAUL)]
-    if flocke:
-        punkte += [(x0 + 4, y0 + 6, WEISS), (x0 + 5, y0 + 6, WEISS), (x0 + 5, y0 + 5, WEISS)]
-    for x, y, farbe in punkte:
-        if y < BODEN_Y:
-            bild.setze(x, y, farbe)
-
-
-def dicke_flocke(bild, f):
-    """Die eine dicke Flocke: trudelt von rechts oben auf die Nase."""
-    if not FLOCKE_AB <= f < LANDET:
-        return
-    t = (f - FLOCKE_AB) / (LANDET - FLOCKE_AB)
-    x = round(52 + (MITTE + 1 - 52) * t + 2 * math.sin(t * 9))
-    y = round(-1 + 13 * t)
-    bild.setze(x, y, WEISS)
-    if t > 0.3:
-        bild.setze(x + 1, y, WEISS)
-
-
-def niesen(bild, f):
-    """Beim Niesen stiebt der Schnee in einem Fächer von der Nase, und von der bebenden Wurzel
-    rieseln drei Brocken herab."""
-    t = f - NIEST
-    if 0 <= t < 9:
-        for vx, vy in ((-1.6, -0.6), (-1.0, -1.2), (0.4, -1.5), (1.1, -1.1), (1.7, -0.5), (-0.3, -1.6)):
-            x = MITTE + 1 + vx * (t + 1)
-            y = 13 + vy * (t + 1) + 0.12 * t * t
-            bild.setze(x, y, WEISS if t < 5 else FLOCKE)
-    for dx, verzug in ((-6, 1), (5, 2), (8, 4)):
-        y = 3 + t - verzug
-        if 3 <= y < BODEN_Y:
-            bild.setze(MITTE + dx, y, KANTE)
-
-
-FLOCKEN = [(3, 0.0, 5), (13, 0.4, 4), (25, 0.15, 6), (38, 0.7, 5), (55, 0.55, 4), (61, 0.85, 6)]
-
-
-def flocken(bild, f):
-    """Wenige Flocken, nur vor dem Himmel; Tempo so, dass die Runde aufgeht."""
-    for x, phase, n in FLOCKEN:
-        y = (phase * 20 + f * 20 * n / RUNDE) % 20 - 2
-        dx = round(math.sin(2 * math.pi * (f * 3 / RUNDE + phase)))
-        if bild.hole(x + dx, y) == HIMMEL:
-            bild.setze(x + dx, y, FLOCKE)
+def dachs(bild, x0, dy, auge, maul):
+    """Zeichnet Rücken und Kopf; sichtbar ist nur, was im Loch steckt oder rechts davon herausschaut.
+    Tief im Bau ist der Dachs noch dunkel."""
+    hell = 0.3 if x0 <= X_DRIN + 1 else 0.6 if x0 <= X_DRIN + 4 else 1.0
+    farben = {"h": dimmen(FELL_HELL, hell), "g": dimmen(FELL, hell), "d": dimmen(FELL_DUNKEL, hell),
+              "k": SCHWARZ, "w": dimmen(WEISS, hell), "n": SCHWARZ, "r": MAUL,
+              "a": {"zu": SCHWARZ, "halb": AUGE_HALB, "auf": AUGE_AUF, "weit": AUGE_WEIT}[auge]}
+    kopf = KOEPFE[maul]
+    for zeile in range(len(kopf)):
+        for dx, c in enumerate(RUECKEN[zeile] + kopf[zeile]):
+            x, y = x0 - len(RUECKEN[0]) + dx, KOPF_Y + dy + zeile
+            if c != "." and x >= LOCH_L and (x > LOCH_R or im_loch(x, y)):
+                bild.setze(x, y, farben[c])
 
 
 def bilder():
     liste = []
-    for f in range(RUNDE):
+    for f in range(255):
         bild = Bild(HIMMEL)
-        landschaft(bild, f)
-        flocken(bild, f)
-        dachs(bild, f)
-        dicke_flocke(bild, f)
-        niesen(bild, f)
+        for x, y, phase, periode in STERNE:                          # zwei Sterne, funkeln langsam
+            bild.setze(x, y, dimmen(STERN, 1.0 if (f + phase) % periode < periode * 0.6 else 0.5))
+        bild.kreis(MOND_X, 2, 2.2, MOND)                             # Mondsichel
+        bild.kreis(MOND_X + 1.3, 1.4, 1.9, HIMMEL)
+        for k, halb in enumerate((0, 0, 1, 1, 2, 2)):                # Tanne am Hang mit Schneespitze
+            bild.rechteck(TANNE_X - halb, kante_y(TANNE_X) - 6 + k, 2 * halb + 1, 1, TANNE if k else KANTE)
+        for x in range(B):                                           # Hang
+            y0 = kante_y(x)
+            bild.setze(x, y0, KANTE)
+            bild.rechteck(x, y0 + 1, 1, H - y0 - 1, SCHNEE)
+        for x in range(LOCH_L - 1, LOCH_R + 2):                      # Bau: Erdrand, innen schwarz
+            for y in range(LOCH_OBEN - 1, H):
+                if im_loch(x, y):
+                    bild.setze(x, y, SCHWARZ)
+                elif im_loch(x, y + 1) or im_loch(x - 1, y) or im_loch(x + 1, y):
+                    bild.setze(x, y, ERDE)
+        for x, runden, phase, schwanken in FLOCKEN:                  # wenige kleine Flocken
+            y = (phase + f * runden * 20 / 255) % 20 - 2
+            fx = x + round(math.sin(2 * math.pi * f * schwanken / 255 + phase))
+            if bild.hole(fx, y) in (HIMMEL, SCHNEE):
+                bild.setze(fx, y, FLOCKE)
+
+        x0, dy, auge, maul = zustand(f)
+        if x0 is None:                                               # nur das Auge im Dunkeln
+            if auge != "zu":
+                bild.setze(X_DRIN + 5, KOPF_Y + 3, AUGE_HALB)
+        else:
+            dachs(bild, x0, dy, auge, maul)
+
+        if FLOCKE_AB <= f < LANDET:                                  # die dicke Flocke trudelt herab
+            t = (f - FLOCKE_AB) / (LANDET - FLOCKE_AB)
+            fx = X_DRAUSSEN + 14 + round(1.4 * math.sin(t * 3 * math.pi))
+            for dx, dy2 in (KREUZ if (f // 4) % 2 or f >= LANDET - 4 else STERNCHEN):
+                bild.setze(fx + dx, round(-2 + 10 * t) + dy2, WEISS)
+        elif LANDET <= f < NIESEN:                                   # und sitzt auf der Nase
+            for dx, dy2 in KREUZ:
+                bild.setze(x0 + 14 + dx, KOPF_Y + dy + 2 + dy2, WEISS)
+        elif NIESEN <= f < NIESEN + 13:                              # der Schnee stiebt davon
+            a = f - NIESEN
+            for vx, vy in STAUB:
+                bild.setze(X_DRAUSSEN + 17 + vx * a, KOPF_Y + 5 + vy * a + 0.05 * a * a,
+                           WEISS if a < 7 else FLOCKE)
         liste.append(bild)
     return liste
