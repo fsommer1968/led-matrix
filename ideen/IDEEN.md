@@ -116,7 +116,7 @@ unverändert, geschenk_testen (Hund, Tannen) und glueckspilz (Marienkäfer, Rake
 | 84 | eisblumen | WINTER_NEU | Weihnachtsstube | Eisblumen wachsen an der Scheibe, ein Kind haucht ein Guckloch hinein | Opus 5.5 hoch | eingespielt |
 | 85 | stiefel_putzen | FEST_NEU | Weihnachtsstube | Kind putzt am Abend vor dem 6.12. die Stiefel, morgens sind sie voller Süßigkeiten | Fable xhigh | eingespielt |
 | 86 | plattenspieler | FEST_NEU | Weihnachtsstube | Schallplatte dreht sich, Noten steigen auf, die Katze tanzt mit | Opus 5.5 hoch | eingespielt |
-| 87 | kaminholz | WINTER_NEU | Weihnachtsstube | Opa trägt Scheite herein, das Feuer lodert auf, die Katze streckt sich | Fable xhigh | gebaut |
+| 87 | kaminholz | WINTER_NEU | Weihnachtsstube | Opa trägt Scheite herein, das Feuer lodert auf, die Katze streckt sich | Fable xhigh | eingespielt |
 | 88 | kerzenziehen | FEST_NEU | Weihnachtsmarkt | Kinder tauchen am Stand Kerzen in bunte Wachsbäder, Schicht für Schicht | Fable xhigh | eingespielt |
 | 89 | gebrannte_mandeln | FEST_NEU | Weihnachtsmarkt | Kupferpfanne, der Händler rührt, Duftwolke, die Tüte wird gefüllt | Fable xhigh | eingespielt |
 | 90 | kinderkarussell | FEST_NEU | Weihnachtsmarkt | Kleines Karussell mit Feuerwehrauto, Pferd und Schwan, Kinder winken | Fable xhigh | eingespielt |
