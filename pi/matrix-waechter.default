@@ -7,6 +7,10 @@ MATRIX_GIF=/opt/matrix/gifs/weihnacht_bunt_64x16.gif
 # Tempo 1–75 (iPhone-App: 75) und Helligkeit 0–100 (fest, wenn MATRIX_HELL_TAG leer ist)
 MATRIX_TEMPO=75
 MATRIX_HELL=67
+# Pipelining: so viele Bilder gleichzeitig unterwegs, 1–4 (1 = auf jede Quittung warten wie bis
+# 04.12.2026; gemessen 2 → 9,7 und 3 → 9,1 statt 16,5 s). Sofort zurücknehmen, ohne Neustart:
+#   echo 1 > /var/lib/matrix-waechter/fenster      (Datei löschen = wieder dieser Wert)
+MATRIX_FENSTER=3
 # Sekunden zwischen den Suchen; nach Fehlschlägen verdoppelt bis MATRIX_PAUSE_MAX
 MATRIX_SCAN_ABSTAND=30
 MATRIX_PAUSE_MAX=600

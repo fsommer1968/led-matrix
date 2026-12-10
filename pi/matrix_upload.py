@@ -18,10 +18,14 @@ Befehle über 509 Bytes werden in Stücke geteilt (Paketkopf 41 statt 01):
   erstes Stück  [41][seq][00 00][Gesamtlänge-1 BE16][Stücklänge BE16] + 501 Bytes
   weitere       [41][seq][Nr BE16, beim letzten | 0x8000][Stücklänge BE16] + bis 503 Bytes
 
-Aufruf:  matrix_upload.py [-n NAME] [--tempo 75] [--hell 100] GIF
+Pipelining: bis zu MATRIX_FENSTER Bilder (Standard 1) gehen raus, bevor die Quittung des ersten da
+ist; scheitert es, lädt hochladen() sofort noch einmal ohne (siehe fenster_lesen).
+
+Aufruf:  matrix_upload.py [-n NAME] [--tempo 75] [--hell 100] [--fenster 2] GIF
 """
 import argparse
 import asyncio
+import collections
 import hashlib
 import logging
 import os
@@ -30,7 +34,7 @@ import sys
 import time
 
 import a2pl
-from matrix_spieler import BREITE, HOEHE, SCHREIBEN, ZEITLIMIT, Matrix, hsv16
+from matrix_spieler import BREITE, HOEHE, SCHREIBEN, STATUS, ZEITLIMIT, Matrix, antwort, hsv16
 
 log = logging.getLogger("matrix-upload")
 STUECK = 509          # MTU 512 - 3
@@ -116,16 +120,9 @@ async def senden_gross(m, befehl):
 
 
 async def quittung(m, praefix, zeit=10):
-    """Wartet auf eine Antwort, deren Inhalt mit praefix beginnt (Statusmeldungen überspringen)."""
-    ende = time.monotonic() + zeit
-    while True:
-        rest = ende - time.monotonic()
-        if rest <= 0:
-            raise TimeoutError(f"keine Quittung {praefix.hex()}")
-        raw = await asyncio.wait_for(m.rx.get(), rest)
-        inner = raw[8:] if raw[0] & 0x01 else raw[7:]
-        if inner.startswith(praefix):
-            return inner
+    """Wartet auf eine Quittung, deren Inhalt mit praefix beginnt. Die Antwort auf die Statusabfrage
+    (15 ea 81) ist keine: Seit dem Verbinden ohne feste Pause kann sie mitten im Upload eintreffen."""
+    return await antwort(m.rx, praefix, zeit, ohne=STATUS)
 
 
 # Höchstens so viele komprimierte Bytes je Animation (23.11.2026): Die Matrix speichert nur
@@ -181,7 +178,67 @@ def vorrat_anlegen(gif, ordner=None):
     return True
 
 
-async def hochladen(m, bilder, tempo=75, hell=100, komprimiert=None):
+# Pipelining (04.12.2026 gemessen, Krippe 75 KB): Fenster 1 = auf jede Quittung warten 16,5 s,
+# Fenster 2 = 9,7 s, Fenster 3 = 9,1 s, alle Quittungen richtig; seit 10.12.2026 läuft Fenster 3.
+# Kopf, Tabelle, Bild 1 (dort löscht
+# die Matrix ihren Speicher) und Ende bleiben einzeln. Zurücknehmen sofort, ohne Neustart:
+# echo 1 > /var/lib/matrix-waechter/fenster  (Datei löschen = wieder MATRIX_FENSTER)
+FENSTER = os.environ.get("MATRIX_FENSTER", "1")
+FENSTER_DATEI = os.environ.get("MATRIX_FENSTER_DATEI", "/var/lib/matrix-waechter/fenster")
+FENSTER_MAX = 4
+
+
+def fenster_lesen(datei=None, standard=None):
+    """Bilder gleichzeitig unterwegs (1–4): Datei vor MATRIX_FENSTER, Unsinn → 1."""
+    for quelle in (datei or FENSTER_DATEI, None):
+        try:
+            if quelle:
+                with open(quelle, encoding="utf-8") as f:
+                    wert = f.read().strip()
+            else:
+                wert = FENSTER if standard is None else standard
+            return max(1, min(FENSTER_MAX, int(wert)))
+        except (OSError, ValueError):
+            continue
+    return 1
+
+
+async def _uebertragen(m, komprimiert, fenster):
+    """Alle Befehle senden; bis zu fenster Bilder ohne Quittung unterwegs. Liefert je Bild die Zeit
+    vom Senden bis zur Quittung. Bei Fenster > 1 muss jede Quittung genau die erwartete sein."""
+    while not m.rx.empty():
+        m.rx.get_nowait()
+    offen = collections.deque()                 # (erwartete Quittung, Sendezeit, ist Bild)
+    je_bild = []
+
+    async def eine():
+        erwartet, ts, bild = offen.popleft()
+        if fenster == 1:
+            await quittung(m, erwartet)         # wie bis 04.12.2026
+        else:
+            q = await quittung(m, b"\x15\xea")
+            if not q.startswith(erwartet):
+                raise RuntimeError(f"Quittung {q.hex()} statt {erwartet.hex()}")
+        if bild:
+            je_bild.append(time.monotonic() - ts)
+
+    for b in upload_befehle(komprimiert):
+        bild = b[1] == 0x03
+        einzeln = not bild or b[2:4] == b"\x00\x01"
+        if einzeln:
+            while offen:
+                await eine()
+        ts = time.monotonic()
+        await senden_gross(m, b)
+        offen.append((b"\x15" + b[:2] + (b"\x00" + b[3:4] if bild else b""), ts, bild))
+        while offen and (einzeln or len(offen) >= fenster):
+            await eine()
+    while offen:
+        await eine()
+    return je_bild
+
+
+async def hochladen(m, bilder, tempo=75, hell=100, komprimiert=None, fenster=None):
     if not 1 <= len(bilder) <= MAX_BILDER:
         raise ValueError(f"{len(bilder)} Bilder – die Matrix nimmt 1 bis {MAX_BILDER}")
     t0 = time.monotonic()
@@ -194,27 +251,27 @@ async def hochladen(m, bilder, tempo=75, hell=100, komprimiert=None):
     if sum(map(len, komprimiert)) > MAX_BYTES:
         raise ValueError(f"{sum(map(len, komprimiert))} Bytes – die Matrix verkraftet höchstens "
                          f"etwa {MAX_BYTES} (sonst ist die Animation kaputt)")
-    while not m.rx.empty():
-        m.rx.get_nowait()
+    fenster = fenster_lesen() if fenster is None else max(1, min(FENSTER_MAX, fenster))
     t1 = time.monotonic()                       # ab hier nur Übertragung (ohne Komprimieren)
-    je_bild = []                                # Senden bis Quittung je Bild (ea 03), in s
-    for b in upload_befehle(komprimiert):
-        ts = time.monotonic()
-        await senden_gross(m, b)
-        erwartet = b"\x15" + b[:2] + (b"\x00" + b[3:4] if b[1] == 0x03 else b"")
-        await quittung(m, erwartet)
-        if b[1] == 0x03:
-            je_bild.append(time.monotonic() - ts)
+    try:
+        je_bild = await _uebertragen(m, komprimiert, fenster)
+    except (TimeoutError, asyncio.TimeoutError, RuntimeError) as e:
+        if fenster == 1:
+            raise
+        log.warning("Pipelining mit Fenster %d gescheitert (%s) – noch einmal ohne", fenster, e)
+        await asyncio.sleep(2)
+        fenster, t1 = 1, time.monotonic()
+        je_bild = await _uebertragen(m, komprimiert, 1)
     await m.senden(bytes([0xE2, 0x09, 0x01, tempo, hell, 0x00]))
     log.info("Hochgeladen in %.1f s: %s", time.monotonic() - t0,
              upload_zeile(len(bilder), sum(map(len, komprimiert)), time.monotonic() - t1, je_bild,
-                          getattr(m, "rssi", None), tempo, hell))
+                          getattr(m, "rssi", None), tempo, hell, fenster))
 
 
 LAHM = 0.2      # s: Bilder, die länger brauchen, werden mit Nummer im Journal genannt
 
 
-def upload_zeile(bilder, n, dauer, je_bild, rssi, tempo, hell):
+def upload_zeile(bilder, n, dauer, je_bild, rssi, tempo, hell, fenster=1):
     """Rest der Journalzeile: Rate, Zeit je Bild (Ø/max; gleichbleibend ~65–70 ms = Grenze der
     Matrix, stark schwankend = eher Funk) und RSSI – nur eine Momentaufnahme beim Suchen."""
     langsam = max(range(len(je_bild)), key=je_bild.__getitem__) if je_bild else 0
@@ -228,7 +285,7 @@ def upload_zeile(bilder, n, dauer, je_bild, rssi, tempo, hell):
         zeit += "langsamste: " + ", ".join(f"Bild {i + 1} {1000 * je_bild[i]:.0f} ms" for i in top) + ", "
     return (f"{bilder} Bilder, {n} Bytes, {n / max(dauer, 0.001) / 1000:.1f} KB/s, {zeit}"
             f"RSSI beim Suchen {f'{rssi} dBm' if rssi is not None else 'unbekannt'}, "
-            f"Tempo {tempo}, Helligkeit {hell}")
+            f"Tempo {tempo}, Helligkeit {hell}, Fenster {fenster}")
 
 
 async def _main():
@@ -245,6 +302,7 @@ async def _main():
     p.add_argument("-n", "--name", default=os.environ.get("MATRIX_NAME", ""))
     p.add_argument("--tempo", type=int, default=75)
     p.add_argument("--hell", type=int, default=100)
+    p.add_argument("--fenster", type=int, help="Bilder gleichzeitig unterwegs (Standard: MATRIX_FENSTER)")
     p.add_argument("-v", "--verbose", action="store_true")
     a = p.parse_args()
     logging.basicConfig(level=logging.DEBUG if a.verbose else logging.INFO,
@@ -253,7 +311,7 @@ async def _main():
     m = Matrix(a.name)
     await m.verbinden()
     try:
-        await hochladen(m, bilder, a.tempo, a.hell)
+        await hochladen(m, bilder, a.tempo, a.hell, fenster=a.fenster)
         await asyncio.sleep(2)
     finally:
         await m.trennen()

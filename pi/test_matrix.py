@@ -231,10 +231,137 @@ class UploadZeile(unittest.TestCase):
         z = mu.upload_zeile(255, 71668, 17.0, [0.066, 0.064, 0.074], -54, 75, 100)
         self.assertEqual(z, "255 Bilder, 71668 Bytes, 4.2 KB/s, je Bild Ø 68 ms / max 74 ms (Bild 3), "
                             "langsamste: Bild 3 74 ms, Bild 1 66 ms, Bild 2 64 ms, "
-                            "RSSI beim Suchen -54 dBm, Tempo 75, Helligkeit 100")
+                            "RSSI beim Suchen -54 dBm, Tempo 75, Helligkeit 100, Fenster 1")
         z = mu.upload_zeile(4, 1000, 1.0, [0.06, 0.63, 0.06, 0.25], -54, 75, 50)
         self.assertIn("max 630 ms (Bild 2), über 200 ms: Bild 2 4, langsamste: Bild 2 630 ms, Bild 4 250 ms", z)
         self.assertIn("RSSI beim Suchen unbekannt", mu.upload_zeile(1, 10, 1.0, [], None, 75, 50))
+
+
+class Verbinden(unittest.TestCase):
+    """Handschlag ohne feste Pause: weiter, sobald die Antwort auf die Statusabfrage da ist."""
+
+    def verbinden(self, antwortet, warten):
+        import asyncio
+        import time
+        import types
+        from unittest import mock
+        gesendet = []
+
+        class Client:
+            is_connected = True
+
+            def __init__(self, dev, timeout=None):
+                pass
+
+            async def connect(self):
+                pass
+
+            async def start_notify(self, _c, melden):
+                self.melden = melden
+
+            async def write_gatt_char(self, _c, paket, response):
+                gesendet.append(paket[8:])
+                if antwortet and paket[9:11] == b"\xea\x81":
+                    self.melden(None, bytes.fromhex("050480" + "00001a001b15ea810100"))
+
+        class Scanner:
+            @staticmethod
+            async def find_device_by_filter(_f, timeout):
+                return types.SimpleNamespace(name="IOTBT1A2", address="00:00:00:00:00:00")
+        bleak = types.SimpleNamespace(BleakClient=Client, BleakScanner=Scanner)
+        t0 = time.monotonic()
+        with mock.patch.dict(sys.modules, bleak=bleak), mock.patch.object(sp, "STATUS_WARTEN", warten), \
+                mock.patch.object(sp, "intervall_verkuerzen"):
+            asyncio.run(sp.Matrix("IOTBT1A2").verbinden())
+        return gesendet, time.monotonic() - t0
+
+    def test_antwort_da_keine_pause(self):
+        gesendet, dauer = self.verbinden(True, 3)
+        self.assertLess(dauer, 1)
+        self.assertEqual([g[:3] for g in gesendet],
+                         [b"\x0c", b"\x0a\x10\x14", b"\x0a\xea\x81", b"\x0a\x71\x23"])
+
+    def test_keine_antwort_trotzdem_weiter(self):
+        with self.assertLogs("matrix-spieler", "WARNING"):
+            gesendet, _ = self.verbinden(False, 0.05)
+        self.assertEqual(gesendet[-1], b"\x0a\x71\x23")
+
+
+class Pipelining(unittest.TestCase):
+    """Upload mit Fenster: Reihenfolge, höchstens fenster Bilder offen, Rückfall bei falscher Quittung."""
+
+    class Matrix:
+        def __init__(self, falsch_bei=None):
+            import asyncio
+            self.rx, self.offen, self.max_offen, self.log, self.falsch_bei = asyncio.Queue(), 0, 0, [], falsch_bei
+
+        async def senden(self, befehl):
+            self.log.append(befehl[:2].hex())
+
+    async def senden_gross(self, m, b):
+        import asyncio
+        m.log.append(b[:4].hex() if b[1] == 3 else b[:2].hex())
+        bild = b[1] == 3
+        m.offen += bild
+        m.max_offen = max(m.max_offen, m.offen)
+        q = b"\x15" + b[:2] + (b"\x00" + b[3:4] if bild else b"")
+        if bild and m.falsch_bei == int.from_bytes(b[2:4], "big"):
+            m.falsch_bei = None                             # nur beim ersten Versuch
+            q = b"\x15\xea\x03\x00\x63"
+
+        def quittieren():
+            m.offen -= bild
+            m.rx.put_nowait(bytes(7) + q)
+        asyncio.get_running_loop().call_later(0.002, quittieren)
+
+    def lauf(self, m, fenster):
+        import asyncio
+        from unittest import mock
+        with mock.patch.object(mu, "senden_gross", self.senden_gross), self.assertLogs("matrix-upload") as lg:
+            asyncio.run(mu.hochladen(m, [bytes(2048)] * 6, komprimiert=[bytes(10)] * 6, fenster=fenster))
+        return lg.output
+
+    def test_fenster_2(self):
+        m = self.Matrix()
+        out = self.lauf(m, 2)
+        self.assertEqual(m.max_offen, 2)
+        self.assertEqual(m.log[:3], ["ea01", "ea02", "ea030001"])
+        self.assertEqual(m.log[-2:], ["ea04", "e209"])
+        self.assertIn("Fenster 2", out[-1])
+
+    def test_fenster_1_wie_bisher(self):
+        m = self.Matrix()
+        self.lauf(m, 1)
+        self.assertEqual(m.max_offen, 1)
+
+    def test_falsche_quittung_neu_ohne_pipelining(self):
+        m = self.Matrix(falsch_bei=4)
+        out = self.lauf(m, 3)
+        self.assertTrue(any("gescheitert" in z for z in out))
+        self.assertIn("Fenster 1", out[-1])
+        self.assertEqual(m.log.count("ea01"), 2)
+
+    def test_statusantwort_ist_keine_quittung(self):
+        """Die Antwort auf die Statusabfrage (15 ea 81) darf mitten im Upload kommen."""
+        import asyncio
+
+        async def ablauf():
+            m = self.Matrix()
+            m.rx.put_nowait(bytes(7) + b"\x15\xea\x81\x01")
+            m.rx.put_nowait(bytes(7) + b"\x15\xea\x03\x00\x02")
+            return await mu.quittung(m, b"\x15\xea", 1)
+        self.assertEqual(asyncio.run(ablauf()), b"\x15\xea\x03\x00\x02")
+
+    def test_fenster_lesen(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            datei = os.path.join(d, "fenster")
+            self.assertEqual(mu.fenster_lesen(datei, "2"), 2)          # ohne Datei: MATRIX_FENSTER
+            self.assertEqual(mu.fenster_lesen(datei, "9"), 4)
+            self.assertEqual(mu.fenster_lesen(datei, "x"), 1)
+            with open(datei, "w") as f:
+                f.write("1\n")
+            self.assertEqual(mu.fenster_lesen(datei, "2"), 1)          # Datei geht vor
 
 
 class Startzeile(unittest.TestCase):

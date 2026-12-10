@@ -40,6 +40,8 @@ PIXEL = BREITE * HOEHE
 SCHREIBEN = "0000ff01-0000-1000-8000-00805f9b34fb"
 MELDUNG = "0000ff02-0000-1000-8000-00805f9b34fb"
 PAUSE = 0.03        # zwischen unbestätigten Befehlen eines Bildes
+STATUS = b"\x15\xea\x81"      # Antwort auf die Statusabfrage beim Verbinden
+STATUS_WARTEN = 3   # s höchstens darauf warten (bis 10.12.2026 immer 3,5 s Pause)
 ZEITLIMIT = 10      # s je Bluetooth-Schritt; ohne Limit kann eine Antwort ewig ausbleiben
 
 log = logging.getLogger("matrix-spieler")
@@ -112,6 +114,20 @@ def gif_laden(pfad):
 
 
 # ── Bluetooth ──────────────────────────────────────────────────────
+async def antwort(rx, praefix, zeit, ohne=None):
+    """Wartet bis zu `zeit` s auf eine Antwort der Matrix, deren Inhalt mit `praefix` beginnt;
+    andere (Statusmeldungen) und solche, die mit `ohne` beginnen, werden übersprungen."""
+    ende = time.monotonic() + zeit
+    while True:
+        rest = ende - time.monotonic()
+        if rest <= 0:
+            raise TimeoutError(f"keine Antwort {praefix.hex()}")
+        raw = await asyncio.wait_for(rx.get(), rest)
+        inner = raw[8:] if raw[0] & 0x01 else raw[7:]
+        if inner.startswith(praefix) and not (ohne and inner.startswith(ohne)):
+            return inner
+
+
 def intervall_verkuerzen(adresse, min_int=6, max_int=12):
     """Verbindungsintervall auf 7,5–15 ms (Einheit 1,25 ms) stellen (Wunsch der Matrix)."""
     try:
@@ -162,10 +178,14 @@ class Matrix:
         ts = bytes([0x10, 0x14, jetzt.year - 2000, jetzt.month, jetzt.day, jetzt.hour,
                     jetzt.minute, jetzt.second, jetzt.isoweekday(), 0x00, 0x0F])
         await self._roh(b"\x0c")
-        await asyncio.sleep(0.5)
         await self.senden(ts + bytes([sum(ts) & 0xFF]))
         await self.senden(b"\xea\x81\x8a\x8b\x59")
-        await asyncio.sleep(3)          # Matrix braucht nach der Statusabfrage etwas Zeit
+        # Die App sendet nach dem Handschlag sofort weiter (Mitschnitt 23.11.2026), die Antwort
+        # kommt nach ~60 ms; bleibt sie aus, geht es nach STATUS_WARTEN trotzdem weiter.
+        try:
+            await antwort(self.rx, STATUS, STATUS_WARTEN)
+        except (TimeoutError, asyncio.TimeoutError):
+            log.warning("Keine Antwort auf die Statusabfrage – mache trotzdem weiter")
         await self.senden(b"\x71\x23")  # an
         intervall_verkuerzen(dev.address)
 

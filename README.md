@@ -149,6 +149,7 @@ Nach Änderungen gilt:
 | Schaltsteckdose (optional) | `MATRIX_STECKDOSE` | `http://192.0.2.10`; leer = keine (dann Bluetooth-Schaltung) |
 | Neustart über Steckdose | `MATRIX_NEUSTART_NACH`, `MATRIX_AUS_SEKUNDEN`, `MATRIX_NEUSTART_ABSTAND` | `3` Fehlschläge, `10` s aus, höchstens alle `900` s |
 | Größengrenze | `MATRIX_MAX_BYTES` | `78000` – größere Animationen werden nicht hochgeladen (siehe [Grenzen](#grenzen-und-stolperfallen)) |
+| Pipelining | `MATRIX_FENSTER` | `3` – so viele Bilder gehen raus, bevor die Quittung des ersten da ist (1–4; 1 = einzeln). Sofort zurück ohne Neustart: `echo 1 > /var/lib/matrix-waechter/fenster` |
 | Suche | `MATRIX_SCAN_ABSTAND`, `MATRIX_PAUSE_MAX` | `30` s zwischen Suchen, bei Fehlern bis `600` s |
 | Wechselplan | `MATRIX_GIF_WECHSEL`, `MATRIX_GIFS…` | vom Planer erzeugt, siehe [Wechselplan](#wechselplan) |
 
@@ -563,6 +564,9 @@ Rot = `01FF`, Weiß = `001F`.
 Die Matrix quittiert jeden Schritt (`15 ea 01 00`, `15 ea 02 00`, `15 ea 03 00 NN`,
 `15 ea 04 00`). Befehle über 509 Bytes werden gestückelt (Paketkopf `41`, Stücknummer mit Bit 15
 beim letzten). Die Bilddauer aus dem GIF wird nicht übertragen – die Matrix spielt im festen Takt.
+Auf jede Quittung zu warten ist langsam (~16,5 s für 75 KB); mit zwei Bildern gleichzeitig unterwegs
+(Pipelining) dauerte es 9,7 s, mit dreien 9,1 s. Kopf, Tabelle, Bild 1 (dort löscht die Matrix ihren Speicher, ~0,65 s)
+und Ende bleiben einzeln; bei einer falschen Quittung wird ohne Pipelining wiederholt.
 
 **Live-Zeichnen** geht auch (`e2 0b HSV` füllt alles, `e2 0c 90 HSV Maske` setzt Pixel einer
 Farbe), schafft aber nur 3–7 Befehle pro Sekunde – für Animationen zu langsam.
