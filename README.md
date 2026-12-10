@@ -151,6 +151,7 @@ Nach Änderungen gilt:
 | Größengrenze | `MATRIX_MAX_BYTES` | `78000` – größere Animationen werden nicht hochgeladen (siehe [Grenzen](#grenzen-und-stolperfallen)) |
 | Pipelining | `MATRIX_FENSTER` | `3` – so viele Bilder gehen raus, bevor die Quittung des ersten da ist (1–4; 1 = einzeln). Sofort zurück ohne Neustart: `echo 1 > /var/lib/matrix-waechter/fenster` |
 | Suche | `MATRIX_SCAN_ABSTAND`, `MATRIX_PAUSE_MAX` | `30` s zwischen Suchen, bei Fehlern bis `600` s |
+| Seite zwischendurch | `MATRIX_HINWEIS`, `MATRIX_HINWEIS_ALLE`, `MATRIX_HINWEIS_DAUER` | leer = aus; sonst Name eines GIFs, das alle `30` min `120` s lang läuft (z. B. Lauftext mit der Rufnummer für [Wünsche](pi/WUNSCH.md)) |
 | Wechselplan | `MATRIX_GIF_WECHSEL`, `MATRIX_GIFS…` | vom Planer erzeugt, siehe [Wechselplan](#wechselplan) |
 
 **Zeitplan prüfen** (zeigt Sonnenzeiten, Ein-Zeiten und Helligkeit der nächsten Tage):

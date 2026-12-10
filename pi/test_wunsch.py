@@ -460,6 +460,55 @@ class Zeiten(unittest.TestCase):
             self.assertGreaterEqual(time.monotonic() - t0, 0.3)
 
 
+class Hinweis(unittest.TestCase):
+    """Seite zwischendurch (MATRIX_HINWEIS): alle 30 min 2 min lang, ein Wunsch geht vor."""
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.pfad = os.path.join(d.name, "wunsch.json")
+        for name in ("wunschnummer", "feuerwerk"):
+            open(os.path.join(d.name, name + "_64x16.gif"), "w").close()
+        for ziel, name, wert in ((mw, "GIF_ORDNER", d.name), (mw, "HINWEIS", "wunschnummer"), (mw, "HINWEIS_ALLE", 30),
+                                 (mw, "HINWEIS_DAUER", 120), (zp, "WUNSCH", self.pfad), (zp, "ENDE", ""),
+                                 (mw, "PHASEN", [("2026-11-22 05:30", ["a"]), ("2026-12-31 23:59:18", ["b"])])):
+            p = mock.patch.object(ziel, name, wert)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def laeuft(self, text):
+        g = mw.sonder_gif(dt.datetime.fromisoformat(text).replace(tzinfo=Z))
+        return g and os.path.basename(g).removesuffix("_64x16.gif")
+
+    def test_alle_dreissig_minuten(self):
+        for uhr, soll in (("19:27:49", False), ("19:27:50", True), ("19:29:59", True), ("19:30:00", False),
+                          ("19:45:00", False), ("19:57:49", False), ("19:58:00", True), ("20:00:00", False)):
+            with self.subTest(uhr=uhr):
+                self.assertEqual(self.laeuft("2026-12-10T" + uhr), "wunschnummer" if soll else None)
+
+    def test_nicht_wenn_die_matrix_aus_ist(self):
+        self.assertIsNone(self.laeuft("2026-12-10T12:28:30"))
+        self.assertIsNone(self.laeuft("2026-12-10T21:58:30"))
+
+    def test_wunsch_geht_vor(self):
+        bis = dt.datetime(2026, 12, 10, 19, 29, tzinfo=Z).timestamp()
+        with open(self.pfad, "w") as f:
+            json.dump({"name": "feuerwerk", "bis": bis}, f)
+        self.assertEqual(self.laeuft("2026-12-10T19:28:30"), "feuerwerk")
+        self.assertEqual(self.laeuft("2026-12-10T19:29:30"), "wunschnummer")
+
+    def test_neujahrsgruss_geht_vor(self):
+        with mock.patch.object(zp, "soll_an", lambda t, **k: True):
+            self.assertEqual(self.laeuft("2026-12-31T23:28:30"), "wunschnummer")
+            self.assertIsNone(self.laeuft("2026-12-31T23:58:30"))
+            self.assertIsNone(self.laeuft("2026-12-31T23:59:30"))
+
+    def test_aus_oder_gif_fehlt(self):
+        for name in ("", "fehlt"):
+            with mock.patch.object(mw, "HINWEIS", name):
+                self.assertIsNone(self.laeuft("2026-12-10T19:28:30"))
+
+
 class WaechterSchleife(unittest.TestCase):
     """main() des Wächters mit nachgebauter Matrix: Plan → Wunsch → neuer Wunsch → Plan."""
 

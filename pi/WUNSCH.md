@@ -32,5 +32,14 @@ Anruf → Anrufbeantworter → matrix_wunsch.py (alle 15 s) → Whisper → KI �
 3. `lokal/wunsch.env` anlegen (Vorlage `pi/matrix-wunsch.env.beispiel`, ohne Passwörter).
 4. `werkzeug/wunsch_einspielen.sh zugang`, dann `werkzeug/wunsch_einspielen.sh`.
 
+## Rufnummer anzeigen
+
+Eine Seite mit der Rufnummer läuft alle 30 Minuten 2 Minuten lang (xx:28–xx:30 und xx:58–xx:00, dann wechselt
+der Plan ohnehin). Ein laufender Wunsch geht vor. Die Nummer ist privat und bleibt in `lokal/`:
+
+1. Text in `lokal/wunschnummer.txt`, dann `animationen/wunschnummer.py` aufrufen → `lokal/gifs/wunschnummer_64x16.gif`.
+2. GIF nach `/opt/matrix/gifs/` kopieren und mit `matrix_upload.py --vorrat` vorbereiten.
+3. `MATRIX_HINWEIS=wunschnummer` in `lokal/matrix.env` und `/etc/default/matrix-waechter`, Dienst neu starten.
+
 Mitlesen: `journalctl -u matrix-wunsch -f`. Alles zurück: `werkzeug/wunsch_einspielen.sh zurueck`.
 Tests: `python3 -m unittest pi/test_wunsch.py`.

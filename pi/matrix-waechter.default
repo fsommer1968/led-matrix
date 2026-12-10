@@ -11,6 +11,11 @@ MATRIX_HELL=67
 # 04.12.2026; gemessen 2 → 9,7 und 3 → 9,1 statt 16,5 s). Sofort zurücknehmen, ohne Neustart:
 #   echo 1 > /var/lib/matrix-waechter/fenster      (Datei löschen = wieder dieser Wert)
 MATRIX_FENSTER=3
+# Seite zwischendurch, z. B. der Lauftext mit der Rufnummer für Wünsche (animationen/wunschnummer.py):
+# Name des GIFs, alle … Minuten, … Sekunden lang (endet zur vollen/halben Stunde). Leer = aus.
+MATRIX_HINWEIS=
+MATRIX_HINWEIS_ALLE=30
+MATRIX_HINWEIS_DAUER=120
 # Sekunden zwischen den Suchen; nach Fehlschlägen verdoppelt bis MATRIX_PAUSE_MAX
 MATRIX_SCAN_ABSTAND=30
 MATRIX_PAUSE_MAX=600

@@ -65,6 +65,14 @@ PHASEN = [(GIFS_START, GIFS)] + [
 ANZEIGE = os.environ.get("MATRIX_ANZEIGE_STAND", "/var/lib/matrix-waechter/anzeige")
 HOCHLADEN_MAX = int(os.environ.get("MATRIX_HOCHLADEN_MAX", "150"))   # s je Versuch
 
+# Seite zwischendurch (10.12.2026, Lauftext mit der Rufnummer für Wünsche): alle HINWEIS_ALLE min
+# HINWEIS_DAUER s lang, und zwar so, dass sie zur vollen/halben Stunde endet: Dann wechselt der Plan
+# ohnehin, es kostet also nur einen Upload mehr. MATRIX_HINWEIS leer = aus.
+HINWEIS = os.environ.get("MATRIX_HINWEIS", "")
+HINWEIS_ALLE = int(os.environ.get("MATRIX_HINWEIS_ALLE", "30"))
+HINWEIS_DAUER = int(os.environ.get("MATRIX_HINWEIS_DAUER", "120"))
+HINWEIS_VORLAUF = 10            # s früher anfangen: so lange dauern Verbinden und Hochladen
+
 log = logging.getLogger("matrix-waechter")
 
 
@@ -186,26 +194,48 @@ WUNSCH_VOR_PHASE = 120          # s vor einem Phasenbeginn gehört die Matrix wi
 WUNSCH_NACH_PHASE = 900         # … und so lange danach (der Neujahrsgruß geht vor)
 
 
+def phase_geht_vor(jetzt, phasen=None):
+    """True um einen Phasenbeginn herum: dann gilt nur der Plan."""
+    return any(-WUNSCH_VOR_PHASE <= (jetzt - _zeit(ab, jetzt.tzinfo)).total_seconds() < WUNSCH_NACH_PHASE
+               for ab, liste in (PHASEN if phasen is None else phasen)[1:] if liste)
+
+
 def wunsch_gif(jetzt=None, phasen=None):
     """Pfad der per Anruf gewünschten Animation (matrix_wunsch.py), die jetzt laufen soll, oder None."""
     import datetime
     jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
     name = matrix_zeitplan.wunsch_lesen(jetzt)
-    if not name or not matrix_zeitplan.soll_an(jetzt):
+    if not name or not matrix_zeitplan.soll_an(jetzt) or phase_geht_vor(jetzt, phasen):
         return None
-    for ab, liste in (PHASEN if phasen is None else phasen)[1:]:
-        if liste and -WUNSCH_VOR_PHASE <= (jetzt - _zeit(ab, jetzt.tzinfo)).total_seconds() < WUNSCH_NACH_PHASE:
-            return None
     pfad = gif_pfad(name)
     return pfad if os.path.exists(pfad) else None
 
 
-async def schlafen(sekunden, wunsch):
-    """Wie asyncio.sleep, endet aber sofort, wenn ein Wunsch kommt, wechselt oder ausläuft
-    (wunsch: Ergebnis von wunsch_gif() zu Beginn der Runde)."""
+def hinweis_gif(jetzt=None, phasen=None):
+    """Pfad der Seite zwischendurch (MATRIX_HINWEIS), wenn sie jetzt laufen soll, sonst None."""
+    import datetime
+    if not HINWEIS:
+        return None
+    jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
+    takt = HINWEIS_ALLE * 60
+    noch = takt - (jetzt.hour * 3600 + jetzt.minute * 60 + jetzt.second) % takt
+    if noch > HINWEIS_DAUER + HINWEIS_VORLAUF or not matrix_zeitplan.soll_an(jetzt) or phase_geht_vor(jetzt, phasen):
+        return None
+    pfad = gif_pfad(HINWEIS)
+    return pfad if os.path.exists(pfad) else None
+
+
+def sonder_gif(jetzt=None):
+    """Was jetzt statt des Plans laufen soll: ein Wunsch, sonst die Seite zwischendurch, sonst None."""
+    return wunsch_gif(jetzt) or hinweis_gif(jetzt)
+
+
+async def schlafen(sekunden, sonder):
+    """Wie asyncio.sleep, endet aber sofort, wenn ein Wunsch oder die Seite zwischendurch kommt,
+    wechselt oder ausläuft (sonder: Ergebnis von sonder_gif() zu Beginn der Runde)."""
     ende = time.monotonic() + sekunden
     while (rest := ende - time.monotonic()) > 0:
-        if wunsch_gif() != wunsch:
+        if sonder_gif() != sonder:
             return
         await asyncio.sleep(min(1.0, rest))
 
@@ -443,6 +473,8 @@ async def main():
     matrix_zeitplan.log_einrichten()
     namen = [g for _a, liste in PHASEN for g in liste]
     alle = list(dict.fromkeys(gif_pfad(g) for g in namen)) or [GIF]
+    if HINWEIS:
+        alle = list(dict.fromkeys(alle + [gif_pfad(HINWEIS)]))
     cache = {}                                  # nur das aktuelle GIF, siehe gif_holen
     da = gifs_pruefen(alle)
     if not da:
@@ -458,6 +490,8 @@ async def main():
                     f"Phasen, Wechsel {wechsel_text(GIF_WECHSEL)}, jetzt {os.path.basename(gif_jetzt())}")
     else:
         gif_text = GIF
+    if HINWEIS:
+        gif_text += f", alle {HINWEIS_ALLE} min {HINWEIS_DAUER} s lang {os.path.basename(gif_pfad(HINWEIS))}"
     import datetime
     an = matrix_zeitplan.an_text(datetime.datetime.now(matrix_zeitplan.ZONE).date())
     log.info("Matrix-Wächter gestartet, Matrix heute an %s (nur dann Uploads), %s, Tempo %d, "
@@ -478,6 +512,7 @@ async def main():
         if wunsch != letzter_wunsch:
             log.info("Wunsch: %s", os.path.basename(wunsch) if wunsch else "vorbei, weiter nach Plan")
             letzter_wunsch = wunsch
+        sonder = sonder_gif(jetzt)
         name = None
         if not stromlos_nach_zeitplan(jetzt):
             try:
@@ -489,7 +524,7 @@ async def main():
         if beginn and (beginn - jetzt).total_seconds() <= 20:   # Phasenbeginn sekundengenau
             await asyncio.sleep(max(0.0, (beginn - datetime.datetime.now(zone)).total_seconds()))
             log.info("Phasenbeginn %s", beginn.strftime("%d.%m.%Y %H:%M:%S"))
-        pfad = wunsch_gif() or gif_jetzt()
+        pfad = sonder_gif() or gif_jetzt()
         daten = gif_holen(pfad, cache)          # liest neu, wenn sich die Datei geändert hat
         if name and daten is None:              # fehlt/zu groß: nichts hochladen
             name = None
@@ -514,7 +549,7 @@ async def main():
                         log.error("%s ist komprimiert %d Bytes, zu groß (höchstens %d) – übersprungen",
                                   os.path.basename(pfad), sum(map(len, komprimiert)), MAX_BYTES)
                         gemeldet = "gross " + pfad
-                    await schlafen(naechste_pause(0), wunsch)
+                    await schlafen(naechste_pause(0), sonder)
                     continue
                 log.info("%s: lade %s hoch (%s)", name, os.path.basename(pfad), soll)
                 if await einmal_hochladen(name, komprimiert, hell):
@@ -537,13 +572,13 @@ async def main():
                 letzter_neustart, fehlversuche = time.monotonic(), 0
                 continue
         pause = naechste_pause(fehlversuche)
-        if wunsch and not name:                 # Matrix nicht gefunden: den Wunsch bald noch einmal versuchen
+        if sonder and not name:                 # Matrix nicht gefunden: bald noch einmal versuchen
             pause = min(pause, 5)
         jetzt = datetime.datetime.now(zone)
         beginn = naechster_phasenbeginn(jetzt)
         if beginn:                              # rechtzeitig vorher suchen
             pause = min(pause, max(1.0, (beginn - jetzt).total_seconds() - SCAN_DAUER - 6))
-        await schlafen(pause, wunsch)
+        await schlafen(pause, sonder)
 
 
 if __name__ == "__main__":
