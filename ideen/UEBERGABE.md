@@ -23,6 +23,7 @@ python3 -m venv .venv && .venv/bin/pip install pillow
 ## Neue Animationen bauen
 
 - Offene Einträge stehen in `ideen/IDEEN.md` (Stand „offen“), von oben nach unten.
+- Neue Ideen mit Midjourney als Stimmungsvorbild und Fable zum Bauen: `ideen/MIDJOURNEY.md`.
 - Eine Animation je Auftrag, Vorgaben in `ideen/AUFTRAG.md`; mehrere Helfer dürfen parallel arbeiten
   (höchstens vier). Steht im Auftrag ein Modell, setzt der Helfer `MODELL = "…"` im Modul.
 - Je fertiger Animation:
