@@ -306,11 +306,20 @@ def haengende_trennen():
 
 
 async def matrix_suchen():
+    """Name der Matrix oder None. Endet beim ersten Treffer, sonst nach SCAN_DAUER – bis 10.12.2026
+    wurde immer die ganzen 8 s gesucht, auch wenn die Matrix sofort da war."""
     from bleak import BleakScanner
-    for g in await BleakScanner.discover(timeout=SCAN_DAUER):
-        if passt(g.name or ""):
-            return g.name
-    return None
+    name = None
+
+    def treffer(geraet, werbung):
+        nonlocal name
+        n = geraet.name or werbung.local_name or ""
+        if not passt(n):
+            return False
+        name = n
+        return True
+    await BleakScanner.find_device_by_filter(treffer, timeout=SCAN_DAUER)
+    return name
 
 
 def gifs_pruefen(pfade):

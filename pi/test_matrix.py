@@ -287,6 +287,41 @@ class Verbinden(unittest.TestCase):
         self.assertEqual(gesendet[-1], b"\x0a\x71\x23")
 
 
+class Suchen(unittest.TestCase):
+    """Die Suche endet beim ersten Treffer, nicht erst nach SCAN_DAUER."""
+
+    def suchen(self, namen):
+        import asyncio
+        import types
+        from unittest import mock
+        gesehen = []
+
+        class Scanner:
+            @staticmethod
+            async def find_device_by_filter(filter_, timeout):
+                self.assertEqual(timeout, mw.SCAN_DAUER)
+                for name, lokal in namen:
+                    gesehen.append(name or lokal)
+                    g = types.SimpleNamespace(name=name)
+                    if filter_(g, types.SimpleNamespace(local_name=lokal)):
+                        return g
+                return None
+        with mock.patch.dict(sys.modules, bleak=types.SimpleNamespace(BleakScanner=Scanner)), \
+                mock.patch.object(mw, "passt", lambda n: n.startswith("IOTBT")):
+            return asyncio.run(mw.matrix_suchen()), gesehen
+
+    def test_erster_treffer_beendet_die_suche(self):
+        name, gesehen = self.suchen([(None, None), ("Daly", None), ("IOTBT1A2", None), ("Shelly", None)])
+        self.assertEqual(name, "IOTBT1A2")
+        self.assertNotIn("Shelly", gesehen)
+
+    def test_name_nur_in_der_werbung(self):
+        self.assertEqual(self.suchen([(None, "IOTBT1A2")])[0], "IOTBT1A2")
+
+    def test_keine_matrix(self):
+        self.assertIsNone(self.suchen([(None, None), ("Daly", None)])[0])
+
+
 class Pipelining(unittest.TestCase):
     """Upload mit Fenster: Reihenfolge, höchstens fenster Bilder offen, Rückfall bei falscher Quittung."""
 
