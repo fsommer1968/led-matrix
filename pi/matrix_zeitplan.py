@@ -18,6 +18,7 @@ Aufruf:  matrix_zeitplan.py            einmal prüfen und schalten (für den Tim
          matrix_zeitplan.py plan [N]   Schaltzeiten der nächsten N Tage zeigen (Standard 7)
 """
 import datetime
+import json
 import logging
 import math
 import os
@@ -43,6 +44,9 @@ HELL_NACH_UNTERGANG = int(os.environ.get("MATRIX_HELL_NACH_UNTERGANG", "30"))
 # "2026-12-31T22:00/2027-01-01T01:00"; ab MATRIX_ENDE bleibt die Matrix für immer aus.
 EXTRA = os.environ.get("MATRIX_ZEITPLAN_EXTRA", "").split()
 ENDE = os.environ.get("MATRIX_ENDE", "").strip()
+# Wunsch-Animation (matrix_wunsch.py): {"name": …, "bis": Unixzeit}. Gezeigt wird sie nur, solange die
+# Matrix nach Zeitplan an ist; eingeschaltet wird dafür nichts.
+WUNSCH = os.environ.get("MATRIX_WUNSCH", "/var/lib/matrix-waechter/wunsch.json")
 
 
 def _zeitpunkt(text, zone=ZONE):
@@ -147,6 +151,20 @@ def soll_an(jetzt, extra=None, ende=None, **kw):
         if von <= jetzt < bis:
             return True
     return any(von <= jetzt < bis for von, bis in fenster(jetzt.date(), **kw))
+
+
+def wunsch_lesen(jetzt, pfad=None):
+    """Name der gewünschten Animation, wenn `jetzt` ein Wunsch gilt, sonst None."""
+    try:
+        with open(pfad or WUNSCH, encoding="utf-8") as f:
+            w = json.load(f)
+        name, bis = w["name"], float(w["bis"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    # nur Kurznamen (kein Pfad), und höchstens eine Stunde im Voraus (falsch gehende Uhr)
+    if not isinstance(name, str) or not re.fullmatch(r"[a-z0-9_]+", name):
+        return None
+    return name if 0 < bis - jetzt.timestamp() <= 3600 else None
 
 
 def hell_wechsel(datum, nach=HELL_NACH_UNTERGANG, breite=BREITE, laenge=LAENGE, zone=ZONE):

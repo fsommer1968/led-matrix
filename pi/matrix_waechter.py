@@ -182,6 +182,34 @@ def gif_jetzt(jetzt=None, gifs=None, start=None, wechsel=None, phasen=None):
     return gif_pfad(liste[n % len(liste)])
 
 
+WUNSCH_VOR_PHASE = 120          # s vor einem Phasenbeginn gehört die Matrix wieder dem Plan …
+WUNSCH_NACH_PHASE = 900         # … und so lange danach (der Neujahrsgruß geht vor)
+
+
+def wunsch_gif(jetzt=None, phasen=None):
+    """Pfad der per Anruf gewünschten Animation (matrix_wunsch.py), die jetzt laufen soll, oder None."""
+    import datetime
+    jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
+    name = matrix_zeitplan.wunsch_lesen(jetzt)
+    if not name or not matrix_zeitplan.soll_an(jetzt):
+        return None
+    for ab, liste in (PHASEN if phasen is None else phasen)[1:]:
+        if liste and -WUNSCH_VOR_PHASE <= (jetzt - _zeit(ab, jetzt.tzinfo)).total_seconds() < WUNSCH_NACH_PHASE:
+            return None
+    pfad = gif_pfad(name)
+    return pfad if os.path.exists(pfad) else None
+
+
+async def schlafen(sekunden, wunsch):
+    """Wie asyncio.sleep, endet aber sofort, wenn ein Wunsch kommt, wechselt oder ausläuft
+    (wunsch: Ergebnis von wunsch_gif() zu Beginn der Runde)."""
+    ende = time.monotonic() + sekunden
+    while (rest := ende - time.monotonic()) > 0:
+        if wunsch_gif() != wunsch:
+            return
+        await asyncio.sleep(min(1.0, rest))
+
+
 def wechsel_text(zeiten):
     """Für die Startzeile: wenige Zeiten einzeln, gleichmäßige als Abstand ("alle 15 min"),
     sonst zusammengefasst. Gewechselt (hochgeladen) wird nur, solange die Matrix an ist."""
@@ -426,7 +454,7 @@ async def main():
     log.info("Matrix-Wächter gestartet, Matrix heute an %s (nur dann Uploads), %s, Tempo %d, "
              "Helligkeit %s, Steckdose %s", an, gif_text, TEMPO, hell_text, STECKDOSE or "keine")
     haengende_trennen()
-    fehlversuche, letzter_neustart, gemeldet = 0, None, None
+    fehlversuche, letzter_neustart, gemeldet, letzter_wunsch = 0, None, None, None
     import datetime
     zone = matrix_zeitplan.ZONE
     while True:
@@ -437,6 +465,10 @@ async def main():
                 gemeldet = "ende"
             await asyncio.sleep(600)
             continue
+        wunsch = wunsch_gif(jetzt)
+        if wunsch != letzter_wunsch:
+            log.info("Wunsch: %s", os.path.basename(wunsch) if wunsch else "vorbei, weiter nach Plan")
+            letzter_wunsch = wunsch
         name = None
         if not stromlos_nach_zeitplan(jetzt):
             try:
@@ -448,7 +480,7 @@ async def main():
         if beginn and (beginn - jetzt).total_seconds() <= 20:   # Phasenbeginn sekundengenau
             await asyncio.sleep(max(0.0, (beginn - datetime.datetime.now(zone)).total_seconds()))
             log.info("Phasenbeginn %s", beginn.strftime("%d.%m.%Y %H:%M:%S"))
-        pfad = gif_jetzt()
+        pfad = wunsch_gif() or gif_jetzt()
         daten = gif_holen(pfad, cache)          # liest neu, wenn sich die Datei geändert hat
         if name and daten is None:              # fehlt/zu groß: nichts hochladen
             name = None
@@ -473,7 +505,7 @@ async def main():
                         log.error("%s ist komprimiert %d Bytes, zu groß (höchstens %d) – übersprungen",
                                   os.path.basename(pfad), sum(map(len, komprimiert)), MAX_BYTES)
                         gemeldet = "gross " + pfad
-                    await asyncio.sleep(naechste_pause(0))
+                    await schlafen(naechste_pause(0), wunsch)
                     continue
                 log.info("%s: lade %s hoch (%s)", name, os.path.basename(pfad), soll)
                 if await einmal_hochladen(name, komprimiert, hell):
@@ -496,11 +528,13 @@ async def main():
                 letzter_neustart, fehlversuche = time.monotonic(), 0
                 continue
         pause = naechste_pause(fehlversuche)
+        if wunsch and not name:                 # Matrix nicht gefunden: den Wunsch bald noch einmal versuchen
+            pause = min(pause, 5)
         jetzt = datetime.datetime.now(zone)
         beginn = naechster_phasenbeginn(jetzt)
         if beginn:                              # rechtzeitig vorher suchen
             pause = min(pause, max(1.0, (beginn - jetzt).total_seconds() - SCAN_DAUER - 6))
-        await asyncio.sleep(pause)
+        await schlafen(pause, wunsch)
 
 
 if __name__ == "__main__":
