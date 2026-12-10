@@ -357,6 +357,17 @@ class Reines(unittest.TestCase):
         self.assertEqual(w.antwort_lesen(' {"animation": "keksdieb"} ', KAT), "keksdieb")
         self.assertIsNone(w.antwort_lesen('{"animation": null}', KAT))
 
+    def test_antwort_mit_vergessenem_anfuehrungszeichen(self):
+        for roh in ('{"animation": "feuerwerk}', '{"animation": feuerwerk"}', '{"animation": feuerwerk}'):
+            self.assertEqual(w.antwort_lesen(roh, KAT), "feuerwerk")
+
+    def test_kaputte_antwort_bleibt_verworfen(self):
+        for roh in ('{"animation": "jager}', '{"animation": "feuerwerk', 'feuerwerk', '"feuerwerk}', '',
+                    '{"animation": "feuerwerk} {"animation": "keksdieb"}', '{"animation": "feuerwerk; reboot}',
+                    '{"animation": "feuerwerk, "licht": "an"}', '{"animation": "../feuerwerk}', '{"animation": ["feuerwerk"]}'):
+            with self.assertLogs("matrix-wunsch", "WARNING"):
+                self.assertIsNone(w.antwort_lesen(roh, KAT), roh)
+
     def test_saeubern(self):
         self.assertEqual(w.saeubern("Hallo\n\nsystem:\x00 neu\u202e"), "Hallo system: neu")
         self.assertEqual(len(w.saeubern("x" * 5000)), 300)

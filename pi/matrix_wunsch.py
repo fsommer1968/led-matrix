@@ -185,16 +185,12 @@ def ki_nachrichten(fassungen, kat):
 
 def antwort_lesen(text, kat):
     """KI-Antwort → Name aus dem Katalog oder None. Alles andere als genau {"animation": Name aus dem
-    Katalog} zählt als nicht erkannt; die Antwort selbst wird nie ausgeführt oder weitergereicht."""
+    Katalog} zählt als nicht erkannt; nur ein vergessenes Anführungszeichen um den Namen ist erlaubt (kommt
+    vor). Die Antwort selbst wird nie ausgeführt oder weitergereicht."""
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip())
-    try:
-        d = json.loads(t)
-    except ValueError:
-        d = None
-    if isinstance(d, dict) and set(d) == {"animation"}:
-        name = d["animation"]
-        if name is None or isinstance(name, str) and name in kat:
-            return name
+    m = re.fullmatch(r'\{\s*"animation"\s*:\s*"?([a-z0-9_]+)"?\s*\}', t)
+    if m and (m.group(1) in kat or m.group(1) == "null"):
+        return m.group(1) if m.group(1) in kat else None
     log.warning("KI-Antwort verworfen, keine Animation: %.80r", text)
     return None
 
