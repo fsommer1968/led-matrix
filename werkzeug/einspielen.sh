@@ -52,4 +52,4 @@ for n in sys.argv[1:]:
     s = re.sub(rf"^(\| \d+ \| {n} \|.*\| )gebaut( \|)$", r"\1eingespielt\2", s, flags=re.M)
 open(p, "w", encoding="utf-8").write(s)
 PY
-echo "fertig – der Wächter braucht nach dem Neustart einige Minuten, bis er alle GIFs geladen hat"
+echo "fertig"

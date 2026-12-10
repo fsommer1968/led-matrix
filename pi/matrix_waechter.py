@@ -20,6 +20,7 @@ Einstellungen in /etc/default/matrix-waechter (siehe matrix-waechter.default).
 """
 import asyncio
 import hashlib
+import io
 import logging
 import os
 import re
@@ -29,7 +30,9 @@ import time
 import urllib.request
 
 from matrix_spieler import Matrix
-from matrix_upload import MAX_BILDER, MAX_BYTES, gif_bilder, hochladen, vorrat_lesen
+import a2pl
+from matrix_upload import (MAX_BILDER, MAX_BYTES, gif_bilder, hochladen, vorrat_lesen, vorrat_pfad,
+                           vorrat_schreiben)
 import matrix_zeitplan
 
 MATRIX_NAME = os.environ.get("MATRIX_NAME", "")          # leer = erste IOTBT*
@@ -282,35 +285,82 @@ async def matrix_suchen():
     return None
 
 
+def gifs_pruefen(pfade):
+    """Beim Start: gibt es jedes GIF, und ist es schon im Vorrat? Meldet, was fehlt; zurück kommt
+    die Zahl der vorhandenen. Gelesen wird ein GIF erst, wenn es dran ist – bis 10.12.2026 wurden
+    hier alle zerlegt (2 s je GIF, zuletzt 8 min), obwohl der Upload nur den Vorrat braucht."""
+    da, ohne = 0, []
+    for pfad in pfade:
+        try:
+            with open(pfad, "rb") as f:
+                gif_bytes = f.read()
+        except OSError:
+            log.error("GIF nicht gefunden: %s", pfad)
+            continue
+        da += 1
+        if not os.path.exists(vorrat_pfad(gif_bytes)):
+            ohne.append(os.path.basename(pfad))
+    if ohne:
+        log.info("%d GIFs noch ohne Vorrat (werden komprimiert, wenn sie dran sind): %s",
+                 len(ohne), " ".join(ohne))
+    return da
+
+
+def gif_komprimiert(gif_bytes, name):
+    """Komprimierte Bilder: aus dem Vorrat, sonst jetzt komprimiert und dort abgelegt;
+    None bei zu vielen Bildern."""
+    komprimiert = vorrat_lesen(gif_bytes)
+    if komprimiert is None:
+        log.info("GIF %s ist nicht im Vorrat, wird komprimiert", name)
+        bilder, _dauern = gif_bilder(io.BytesIO(gif_bytes))
+        if len(bilder) <= MAX_BILDER:           # sonst nicht erst lange komprimieren
+            komprimiert = [a2pl.compress(b) for b in bilder]
+            try:
+                vorrat_schreiben(gif_bytes, komprimiert)
+            except OSError as e:
+                log.warning("Vorrat für %s nicht geschrieben: %s", name, e)
+    anzahl = len(bilder) if komprimiert is None else len(komprimiert)
+    if anzahl > MAX_BILDER:
+        log.error("GIF %s hat %d Bilder, die Matrix nimmt höchstens %d – übersprungen",
+                  name, anzahl, MAX_BILDER)
+        return None
+    return komprimiert
+
+
 def gif_holen(pfad, cache):
-    """(bytes, bilder) für `pfad`, neu gelesen, wenn sich die Datei geändert hat; None bei
-    fehlender oder zu großer Datei (einmal gemeldet). cache: Pfad → (mtime, daten)."""
+    """(GIF-Bytes, komprimierte Bilder) für `pfad`; None bei fehlender, kaputter oder zu großer
+    Datei (einmal gemeldet). cache: Pfad → (mtime, daten), hält nur das zuletzt geholte GIF;
+    neu gelesen wird es, wenn sich die Datei geändert hat."""
+    alt = cache.get(pfad)
     try:
         mtime = os.path.getmtime(pfad)
+        if alt and alt[0] == mtime:
+            return alt[1]
+        with open(pfad, "rb") as f:
+            gif_bytes = f.read()
     except OSError:
-        if cache.get(pfad, (None,))[0] != "fehlt":
+        if not alt or alt[0] != "fehlt":
             log.error("GIF nicht gefunden: %s", pfad)
+        cache.clear()
         cache[pfad] = ("fehlt", None)
         return None
-    if pfad in cache and cache[pfad][0] == mtime:
-        return cache[pfad][1]
-    bilder, _dauern = gif_bilder(pfad)
-    daten = None
-    if len(bilder) > MAX_BILDER:
-        log.error("GIF %s hat %d Bilder, die Matrix nimmt höchstens %d – übersprungen",
-                  pfad, len(bilder), MAX_BILDER)
-    else:
-        with open(pfad, "rb") as f:
-            daten = (f.read(), bilder)
-        if pfad in cache:
-            log.info("GIF %s hat sich geändert, neu gelesen", os.path.basename(pfad))
+    name = os.path.basename(pfad)
+    if alt and alt[0] != "fehlt":
+        log.info("GIF %s hat sich geändert, neu gelesen", name)
+    try:
+        komprimiert = gif_komprimiert(gif_bytes, name)
+    except Exception as e:                      # halb kopiert o. ä.: nicht den Dienst mitreißen
+        log.error("GIF %s nicht lesbar: %s", name, text(e))
+        komprimiert = None
+    daten = (gif_bytes, komprimiert) if komprimiert else None
+    cache.clear()
     cache[pfad] = (mtime, daten)
     return daten
 
 
-async def _verbinden_hochladen(m, bilder, hell, komprimiert):
+async def _verbinden_hochladen(m, komprimiert, hell):
     await m.verbinden()
-    await hochladen(m, bilder, TEMPO, hell, komprimiert)
+    await hochladen(m, komprimiert, TEMPO, hell, komprimiert)
     if anzeige_soll() == "aus":                 # Verbinden hat die Anzeige eingeschaltet
         await anzeige_setzen(m, "aus")
 
@@ -334,13 +384,13 @@ async def helligkeit_schicken(name, hell):
             pass
 
 
-async def einmal_hochladen(name, bilder, hell=HELL, komprimiert=None):
+async def einmal_hochladen(name, komprimiert, hell=HELL):
     """Verbinden, hochladen, trennen. True = geklappt."""
     m = Matrix(name)
     try:
         # Obergrenze für alles: bei schwachem Signal hing bleak hier schon > 3 min
         # (23.11.2026); 255 Bilder brauchen ~40 s, dazu bis 45 s Verbindungsaufbau.
-        await asyncio.wait_for(_verbinden_hochladen(m, bilder, hell, komprimiert), HOCHLADEN_MAX)
+        await asyncio.wait_for(_verbinden_hochladen(m, komprimiert, hell), HOCHLADEN_MAX)
         return True
     except Exception as e:
         log.warning("Hochladen auf %s fehlgeschlagen: %s", name, text(e))
@@ -356,9 +406,9 @@ async def main():
     matrix_zeitplan.log_einrichten()
     namen = [g for _a, liste in PHASEN for g in liste]
     alle = list(dict.fromkeys(gif_pfad(g) for g in namen)) or [GIF]
-    cache = {}                                  # Pfad → (mtime, (bytes, bilder))
-    geladen = {p: gif_holen(p, cache) for p in alle}
-    if not any(geladen.values()):
+    cache = {}                                  # nur das aktuelle GIF, siehe gif_holen
+    da = gifs_pruefen(alle)
+    if not da:
         log.error("Kein brauchbares GIF")
         sys.exit(2)                             # Dienst startet dann nicht endlos neu
     if matrix_zeitplan.HELL_TAG is None:
@@ -367,7 +417,7 @@ async def main():
         hell_text = (f"{matrix_zeitplan.HELL_TAG} ab Sonnenaufgang, {matrix_zeitplan.HELL_NACHT} ab "
                      f"{matrix_zeitplan.HELL_NACH_UNTERGANG} min nach Sonnenuntergang")
     if GIFS:
-        gif_text = (f"{sum(1 for v in geladen.values() if v)} von {len(alle)} GIFs in {len(PHASEN)} "
+        gif_text = (f"{da} von {len(alle)} GIFs in {len(PHASEN)} "
                     f"Phasen, Wechsel {wechsel_text(GIF_WECHSEL)}, jetzt {os.path.basename(gif_jetzt())}")
     else:
         gif_text = GIF
@@ -403,7 +453,7 @@ async def main():
         if name and daten is None:              # fehlt/zu groß: nichts hochladen
             name = None
         if name:
-            gif_bytes, bilder = daten
+            gif_bytes, komprimiert = daten
             hell = helligkeit()
             soll = soll_stand(gif_bytes, name, TEMPO, hell)
             if stand_lesen() == soll:
@@ -418,16 +468,15 @@ async def main():
                 else:
                     fehlversuche += 1
             else:
-                vorrat = vorrat_lesen(gif_bytes)
-                if vorrat and sum(map(len, vorrat)) > MAX_BYTES:          # zu groß: Matrix würde hängen
+                if sum(map(len, komprimiert)) > MAX_BYTES:          # zu groß: Matrix würde hängen
                     if gemeldet != "gross " + pfad:
                         log.error("%s ist komprimiert %d Bytes, zu groß (höchstens %d) – übersprungen",
-                                  os.path.basename(pfad), sum(map(len, vorrat)), MAX_BYTES)
+                                  os.path.basename(pfad), sum(map(len, komprimiert)), MAX_BYTES)
                         gemeldet = "gross " + pfad
                     await asyncio.sleep(naechste_pause(0))
                     continue
                 log.info("%s: lade %s hoch (%s)", name, os.path.basename(pfad), soll)
-                if await einmal_hochladen(name, bilder, hell, vorrat):
+                if await einmal_hochladen(name, komprimiert, hell):
                     stand_schreiben(soll)
                     fehlversuche, gemeldet = 0, soll
                     if anzeige_soll():

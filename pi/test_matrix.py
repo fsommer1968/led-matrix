@@ -431,20 +431,71 @@ class Vorrat(unittest.TestCase):
 
 
 class GifHolen(unittest.TestCase):
-    def test_neu_lesen_bei_aenderung_und_fehlend(self):
-        import shutil
+    def setUp(self):
         import tempfile
-        quelle = os.path.join(os.path.dirname(__file__), "..", "gifs", "test_app_64x16.gif")
-        with tempfile.TemporaryDirectory() as d:
-            pfad = os.path.join(d, "x.gif")
-            cache = {}
-            self.assertIsNone(mw.gif_holen(pfad, cache))                 # fehlt
-            shutil.copy(quelle, pfad)
-            erst = mw.gif_holen(pfad, cache)
-            self.assertEqual(len(erst[1]), 3)
-            self.assertIs(mw.gif_holen(pfad, cache), erst)               # unverändert: Zwischenspeicher
-            os.utime(pfad, (1, 1))
-            self.assertIsNot(mw.gif_holen(pfad, cache), erst)            # geändert: neu gelesen
+        from unittest import mock
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.d = d.name
+        self.quelle = os.path.join(os.path.dirname(__file__), "..", "gifs", "test_app_64x16.gif")
+        self.vorrat = os.path.join(self.d, "vorrat")
+        p = mock.patch.object(mu, "VORRAT", self.vorrat)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def kopie(self, name="x.gif"):
+        import shutil
+        pfad = os.path.join(self.d, name)
+        shutil.copy(self.quelle, pfad)
+        return pfad
+
+    def test_neu_lesen_bei_aenderung_und_fehlend(self):
+        pfad, cache = os.path.join(self.d, "x.gif"), {}
+        with self.assertLogs("matrix-waechter", "ERROR") as lg:
+            self.assertIsNone(mw.gif_holen(pfad, cache))             # fehlt
+            self.assertIsNone(mw.gif_holen(pfad, cache))
+        self.assertEqual(len(lg.output), 1)                          # nur einmal gemeldet
+        self.kopie()
+        erst = mw.gif_holen(pfad, cache)
+        self.assertEqual(len(erst[1]), 3)
+        self.assertIs(mw.gif_holen(pfad, cache), erst)               # unverändert: Zwischenspeicher
+        os.utime(pfad, (1, 1))
+        self.assertIsNot(mw.gif_holen(pfad, cache), erst)            # geändert: neu gelesen
+
+    def test_nur_das_aktuelle_im_speicher(self):
+        a, b, cache = self.kopie("a.gif"), self.kopie("b.gif"), {}
+        mw.gif_holen(a, cache)
+        mw.gif_holen(b, cache)
+        self.assertEqual(list(cache), [b])
+
+    def test_mit_vorrat_wird_nichts_zerlegt(self):
+        from unittest import mock
+        pfad = self.kopie()
+        ohne = mw.gif_holen(pfad, {})                                # legt den Vorrat an
+        self.assertEqual(len(os.listdir(self.vorrat)), 1)
+        with mock.patch.object(mw, "gif_bilder", side_effect=AssertionError("zerlegt")):
+            self.assertEqual(mw.gif_holen(pfad, {}), ohne)
+            self.assertEqual(mw.gifs_pruefen([pfad]), 1)
+
+    def test_kaputtes_gif_reisst_den_dienst_nicht_mit(self):
+        pfad = os.path.join(self.d, "kaputt.gif")
+        with open(pfad, "wb") as f:
+            f.write(b"GIF89a kaputt")
+        with self.assertLogs("matrix-waechter", "ERROR"):
+            self.assertIsNone(mw.gif_holen(pfad, {}))
+
+    def test_zu_viele_bilder(self):
+        from unittest import mock
+        with mock.patch.object(mw, "gif_bilder", return_value=([b""] * 256, [])), \
+                self.assertLogs("matrix-waechter", "ERROR"):
+            self.assertIsNone(mw.gif_holen(self.kopie(), {}))
+
+    def test_pruefen_beim_start(self):
+        a, b = self.kopie("a.gif"), os.path.join(self.d, "fehlt.gif")
+        with self.assertLogs("matrix-waechter", "INFO") as lg:
+            self.assertEqual(mw.gifs_pruefen([a, b]), 1)
+        self.assertTrue(any("nicht gefunden" in z for z in lg.output))
+        self.assertTrue(any("ohne Vorrat" in z and "a.gif" in z for z in lg.output))
 
 
 class Adventskalender(unittest.TestCase):

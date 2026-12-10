@@ -45,7 +45,7 @@ werkzeug/einspielen.sh NAME …     # nur diese
 Erzeugt den Plan mit den Koordinaten aus `lokal/matrix.env` (die Einschaltzeiten hängen am
 Sonnenuntergang), schreibt `/etc/default/matrix-waechter`, kopiert GIFs und Module, legt den Vorrat an
 und startet den Dienst `matrix-waechter` neu (den Pi nicht neu booten). Danach Stand „eingespielt“
-committen. Der Wächter braucht nach dem Neustart einige Minuten, bis alle GIFs geladen sind.
+committen.
 
 ## Regeln für dieses öffentliche Repository
 
