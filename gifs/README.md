@@ -142,9 +142,21 @@ In der Weihnachtsstube mit Fenster, Truhe und Tannenbaum hält Papa das Knäuel 
 Drei große goldgelbe Plätzchenböden liegen auf dem dunklen Blech: Ein Löffel verstreicht rote Marmelade, Deckel mit drei Löchern gleiten darauf, ein Sieb rüttelt Puderzucker darüber, bis die Deckel weiß sind. Dann geht das Licht aus, die roten Augen leuchten nacheinander im Dunkeln auf, blinzeln und zwinkern. Zum Schluss wird es wieder hell, die fertige Reihe rutscht nach rechts hinaus und neue Böden rücken nach.  
 *Three large golden cookie bases lie on the dark baking tray: a spoon spreads red jam, lids with three holes slide on top, and a sieve shakes powdered sugar over them until the lids are white. Then the light goes out, the red eyes light up in the dark one after another, blink and wink. Finally the light returns, the finished row slides out to the right and new bases move in.*
 
+**[`losbude`](losbude_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/losbude_64x16_vorschau.gif)  
+An der Losbude zieht ein Kind eine Niete nach der anderen. Dann kommt der Hauptgewinn: ein Teddy, größer als das Kind.  
+*At the raffle booth a child draws one blank after another. Then comes the first prize: a teddy bigger than the child.*
+
 **[`maus_lebkuchenhaus`](maus_lebkuchenhaus_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/maus_lebkuchenhaus_64x16_vorschau.gif)  
 Eine graue Maus huscht herein, schnuppert an einer Zuckerstange und nagt sich in drei Anläufen eine runde Tür in die Wand eines Lebkuchenhauses, Krümel spritzen und bleiben liegen. Sie schlüpft hinein, dann gehen Fenster, Tür und Giebelfenster warm an und die Maus schaut über das Fensterbrett. Zum Schluss wandert der Blick weiter zum nächsten Haus, das noch keine Tür hat.  
 *A grey mouse scurries in, sniffs at a candy cane and gnaws a round door into the wall of a gingerbread house in three goes, with crumbs flying and staying on the table. It slips inside, then window, door and gable window light up warmly and the mouse peeks over the window sill. Finally the view pans on to the next house, which has no door yet.*
+
+**[`mehlwolke`](mehlwolke_64x16.gif)** · 57.6 KB · [Vorschau / preview](../vorschau/mehlwolke_64x16_vorschau.gif)  
+Beim Backen muss ein Kind in die Mehlschüssel niesen. Eine riesige Wolke – und alle sind weiß bis auf die Augen.  
+*While baking, a child has to sneeze into the flour bowl. A huge cloud – and everyone is white except for their eyes.*
+
+**[`mistelzweig`](mistelzweig_64x16.gif)** · 68.8 KB · [Vorschau / preview](../vorschau/mistelzweig_64x16_vorschau.gif)  
+Zwei Pinguine bleiben zufällig unter dem Mistelzweig stehen. Ein Küsschen, ein Herz – und die Kinder kichern.  
+*Two penguins happen to stop under the mistletoe. A kiss, a heart – and the children giggle.*
 
 **[`modellbahn`](modellbahn_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/modellbahn_64x16_vorschau.gif)  
 Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt sich und die Lok verschwindet im kleinen Tunnel. Die Katze tippt den letzten Wagen an und schaut dem Zug nach.  
@@ -218,6 +230,10 @@ Ein Wichtel steht auf der langen Leiter und putzt die Sterne blank. Einer fällt
 Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und plant die Route für Heiligabend. Mit dem goldenen Zeigestab tippt er Stern um Stern an, und eine Punktlinie leuchtet auf.  
 *Santa sits with his glasses in front of a big star chart planning the route for Christmas Eve. He taps star after star with a golden pointer and a dotted line lights up.*
 
+**[`sterntaler`](sterntaler_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/sterntaler_64x16_vorschau.gif)  
+Das Mädchen steht im Hemd im dunklen Wald und friert. Da fallen die Sterne vom Himmel und werden zu lauter goldenen Talern.  
+*The girl stands in her shift in the dark forest, shivering. Then the stars fall from the sky and turn into gold coins all around her.*
+
 **[`stiefel_putzen`](stiefel_putzen_64x16.gif)** · 67.5 KB · [Vorschau / preview](../vorschau/stiefel_putzen_64x16_vorschau.gif)  
 Abends kniet ein Kind in der Stube vor zwei großen blauen Winterstiefeln und wischt erst den einen, dann von der anderen Seite den zweiten sauber, bis sie blitzen; dann geht es hinaus und das Licht geht aus. In der Nacht kommt der Nikolaus mit Mitra und Stab und wirft Zuckerstange, Stern, Mandarine und Apfel im Bogen in die Stiefel. Am Morgen steht die Sonne im Fenster, das Kind kommt im Schlafanzug und hüpft vor den vollen Stiefeln vor Freude.  
 *In the evening a child kneels in the parlour in front of two big blue winter boots and wipes first one, then from the other side the second one clean until they sparkle; then it leaves and the light goes out. At night St Nicholas arrives with mitre and crozier and tosses a candy cane, a star, a mandarin and an apple in an arc into the boots. In the morning the sun is in the window, the child comes in pyjamas and jumps for joy in front of the filled boots.*
@@ -257,6 +273,10 @@ Ein Kind schreibt bei Kerzenschein eine Weihnachtskarte (nur Kringel, kein Text)
 **[`weihnachtsmann_anziehen`](weihnachtsmann_anziehen_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif)  
 Am Morgen des großen Tages zieht sich der Weihnachtsmann an: Stiefel, Jacke, Mütze. Der Gürtel ist zu eng, er zieht den Bauch ein – und der Knopf springt ab.  
 *On the morning of the big day Santa gets dressed: boots, coat, hat. The belt is too tight, he pulls in his belly – and the button pops off.*
+
+**[`weihnachtsmann_waage`](weihnachtsmann_waage_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/weihnachtsmann_waage_64x16_vorschau.gif)  
+Der Weihnachtsmann steigt auf die Waage und erschrickt. Dabei steht hinter ihm ein Wichtel mit drauf – da darf es doch noch ein Keks sein.  
+*Santa steps on the scales and gets a fright. But an elf is standing on them right behind him – so there is room for a biscuit after all.*
 
 **[`wichtel_teig`](wichtel_teig_64x16.gif)** · 70.5 KB · [Vorschau / preview](../vorschau/wichtel_teig_64x16_vorschau.gif)  
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
@@ -427,6 +447,10 @@ Ein Kind trifft den Weihnachtsmann mit einem Schneeball. Der schüttelt sich, la
 **[`szene_ueberraschung`](szene_ueberraschung_64x16.gif)** · 56.1 KB · [Vorschau / preview](../vorschau/szene_ueberraschung_64x16_vorschau.gif)  
 Ein Geschenk hüpft auf der Stelle. Heraus springen zwei Huskywelpen, die sich im Schnee balgen.  
 *A present hops on the spot. Out jump two husky puppies, which tussle in the snow.*
+
+**[`warten_aufs_christkind`](warten_aufs_christkind_64x16.gif)** · 47.2 KB · [Vorschau / preview](../vorschau/warten_aufs_christkind_64x16_vorschau.gif)  
+Ein Kind wartet am Fenster aufs Christkind und schläft dabei ein. Genau da fliegt der Schlitten vorbei.  
+*A child waits at the window for Christmas to come and falls asleep. That is exactly when the sleigh flies past.*
 
 **[`weihnacht_bunt`](weihnacht_bunt_64x16.gif)** · 66.1 KB · [Vorschau / preview](../vorschau/weihnacht_bunt_64x16_vorschau.gif)  
 Drei Tannen wachsen, Kugeln blinken und eine Lichterkette leuchtet im Regenbogen. „FROHE WEIHNACHTEN“ läuft als bunte Welle durch, dann fallen Geschenke und stapeln sich.  
@@ -644,6 +668,10 @@ Nachts in der Stube glimmt im Kamin nur noch die Glut, die weiße Katze schläft
 Eine graue Katze schleicht zum Christbaum und schlägt nach einer roten Kugel. Dann springt sie in den Baum, der Baum schwankt, die Kugel kullert davon – und nur noch zwei gelbe Augen schauen heraus.  
 *A grey cat creeps up to the Christmas tree and swats at a red bauble. Then it leaps into the tree, the tree sways, the bauble rolls away – and only two yellow eyes peek out.*
 
+**[`katze_schnee`](katze_schnee_64x16.gif)** · 49.2 KB · [Vorschau / preview](../vorschau/katze_schnee_64x16_vorschau.gif)  
+Der Kater setzt die Pfote in den ersten Schnee. Viel zu kalt – mit hohen Sätzen springt er zurück ins Haus, und die Maus hat freie Bahn.  
+*The tomcat puts its paw into the first snow. Much too cold – it leaps back into the house, and the mouse has a clear run.*
+
 **[`kerze`](kerze_64x16.gif)** · 71.5 KB · [Vorschau / preview](../vorschau/kerze_64x16_vorschau.gif)  
 Eine dicke rote Kerze brennt ruhig auf einem Tannenkranz, ihr warmer Schein atmet mit der Flamme. Ab und zu zuckt die Flamme, ein Rauchfaden steigt auf, und ein Wachstropfen läuft herab.  
 *A thick red candle burns calmly on a fir wreath, its warm glow breathing with the flame. Now and then the flame flickers, a wisp of smoke rises and a drop of wax runs down.*
@@ -807,6 +835,10 @@ In der Abenddämmerung zieht Papa mit roter Bommelmütze seine zwei Kinder auf d
 **[`schlittenflug`](schlittenflug_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/schlittenflug_64x16_vorschau.gif)  
 Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wirft Geschenke in die Kamine, und die Fenster leuchten bunt auf.  
 *Santa flies over the village at night with his reindeer. He drops presents down the chimneys and the windows light up in colour.*
+
+**[`schlittenschanze`](schlittenschanze_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/schlittenschanze_64x16_vorschau.gif)  
+Die Kinder haben eine Schanze gebaut. Der Schlitten hebt ab und landet im Schneehaufen – und dann macht es der Hund nach.  
+*The children have built a jump. The sled takes off and lands in the pile of snow – and then the dog does the same.*
 
 **[`schlittschuh_lernen`](schlittschuh_lernen_64x16.gif)** · 55.3 KB · [Vorschau / preview](../vorschau/schlittschuh_lernen_64x16_vorschau.gif)  
 Ein Kind mit roter Bommelmütze und gelber Jacke schiebt einen großen blau-weißen Stützpinguin aufs Eis, wackelt dabei und hängt einmal mit weggerutschten Füßen strampelnd am Griff. In der Bildmitte richtet es sich auf, gibt dem Pinguin einen Schubs und steht mit ausgebreiteten Armen frei; dann gleitet es allein, fährt eine Standwaage und springt jubelnd in die Luft. Zum Schluss nimmt es den Pinguin am Griff und zieht ihn winkend hinaus.  

@@ -524,6 +524,14 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`skikurs`](vorschau/skikurs_64x16_vorschau.gif) | Winter | Der Skikurs | 61.1 |
 | [`neujahrsjogger`](vorschau/neujahrsjogger_64x16_vorschau.gif) | Silvester | Guter Vorsatz | 47.0 |
 | [`holzruecken`](vorschau/holzruecken_64x16_vorschau.gif) | Winter | Das Rückepferd | 73.8 |
+| [`sterntaler`](vorschau/sterntaler_64x16_vorschau.gif) | Advent | Sterntaler | 70.7 |
+| [`schlittenschanze`](vorschau/schlittenschanze_64x16_vorschau.gif) | Winter | Die Schanze | 73.9 |
+| [`warten_aufs_christkind`](vorschau/warten_aufs_christkind_64x16_vorschau.gif) | Weihnachten | Warten am Fenster | 47.2 |
+| [`katze_schnee`](vorschau/katze_schnee_64x16_vorschau.gif) | Winter | Viel zu kalt | 49.2 |
+| [`losbude`](vorschau/losbude_64x16_vorschau.gif) | Advent | Hauptgewinn! | 70.7 |
+| [`mistelzweig`](vorschau/mistelzweig_64x16_vorschau.gif) | Advent | Unter dem Mistelzweig | 68.8 |
+| [`weihnachtsmann_waage`](vorschau/weihnachtsmann_waage_64x16_vorschau.gif) | Advent | Auf der Waage | 72.7 |
+| [`mehlwolke`](vorschau/mehlwolke_64x16_vorschau.gif) | Advent | Hatschi! | 57.6 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

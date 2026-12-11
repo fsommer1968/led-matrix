@@ -523,6 +523,14 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`skikurs`](vorschau/skikurs_64x16_vorschau.gif) | Winter | the ski class | 61.1 |
 | [`neujahrsjogger`](vorschau/neujahrsjogger_64x16_vorschau.gif) | New Year's Eve | a good resolution | 47.0 |
 | [`holzruecken`](vorschau/holzruecken_64x16_vorschau.gif) | Winter | the logging horse | 73.8 |
+| [`sterntaler`](vorschau/sterntaler_64x16_vorschau.gif) | Advent | the star money | 70.7 |
+| [`schlittenschanze`](vorschau/schlittenschanze_64x16_vorschau.gif) | Winter | the sled jump | 73.9 |
+| [`warten_aufs_christkind`](vorschau/warten_aufs_christkind_64x16_vorschau.gif) | Christmas | waiting at the window | 47.2 |
+| [`katze_schnee`](vorschau/katze_schnee_64x16_vorschau.gif) | Winter | much too cold | 49.2 |
+| [`losbude`](vorschau/losbude_64x16_vorschau.gif) | Advent | first prize! | 70.7 |
+| [`mistelzweig`](vorschau/mistelzweig_64x16_vorschau.gif) | Advent | under the mistletoe | 68.8 |
+| [`weihnachtsmann_waage`](vorschau/weihnachtsmann_waage_64x16_vorschau.gif) | Advent | on the scales | 72.7 |
+| [`mehlwolke`](vorschau/mehlwolke_64x16_vorschau.gif) | Advent | achoo! | 57.6 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
