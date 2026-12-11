@@ -564,6 +564,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`baumabholung`](vorschau/baumabholung_64x16_vorschau.gif) | Silvester | Baumabholung | 55.4 |
 | [`schaukelpferd`](vorschau/schaukelpferd_64x16_vorschau.gif) | Advent | Das Schaukelpferd | 53.8 |
 | [`zinnsoldaten`](vorschau/zinnsoldaten_64x16_vorschau.gif) | Advent | Die Zinnsoldaten | 42.4 |
+| [`polarstation`](vorschau/polarstation_64x16_vorschau.gif) | Winter | Die Polarstation | 59.8 |
+| [`eismaschine`](vorschau/eismaschine_64x16_vorschau.gif) | Winter | Die Eismaschine | 65.7 |
+| [`frau_holle`](vorschau/frau_holle_64x16_vorschau.gif) | Winter | Frau Holle | 74.9 |
+| [`teddy_naehen`](vorschau/teddy_naehen_64x16_vorschau.gif) | Advent | Der Teddy wird genäht | 74.7 |
+| [`sessellift`](vorschau/sessellift_64x16_vorschau.gif) | Winter | Der Sessellift | 67.8 |
+| [`wetterhaeuschen`](vorschau/wetterhaeuschen_64x16_vorschau.gif) | Winter | Das Wetterhäuschen | 75.4 |
+| [`neujahrsmorgen`](vorschau/neujahrsmorgen_64x16_vorschau.gif) | Silvester | Neujahrsmorgen | 70.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

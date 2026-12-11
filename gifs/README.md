@@ -278,6 +278,10 @@ Auf einmal sind alle Lichter aus. Eine Kerze wird angezündet, alle rücken zusa
 Ein kleiner Drache landet zwischen zwei Kerzen und zündet sie nacheinander mit seinem Feuer an.  
 *A little dragon lands between two candles and lights them one after the other with its fire.*
 
+**[`teddy_naehen`](teddy_naehen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/teddy_naehen_64x16_vorschau.gif)  
+Dem Teddy fehlen ein Ohr und ein Auge. Oma näht alles wieder an, und er fällt ihr vor Freude um den Hals.  
+*The teddy is missing an ear and an eye. Grandma sews everything back on, and it hugs her with joy.*
+
 **[`teig_naschen`](teig_naschen_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/teig_naschen_64x16_vorschau.gif)  
 In der Küche knetet die Mama hinten an der Arbeitsplatte mit dem Rücken zum Tisch, vorn steht das Kind mit roten Zöpfen und grünem Pulli neben der großen Teigschüssel, schielt zu ihr hinüber, holt sich mit ausgestrecktem Arm Teig und schleckt ihn mit geschlossenen Augen ab. Dreht sich die Mama um, verschwinden die Hände hinter dem Rücken, das Kind schaut zur Decke und pfeift, bunte Noten steigen auf und am Mundwinkel klebt noch Teig. Beim zweiten Mal stemmt die Mama die Arme in die Hüften, das Kind erstarrt mit der Hand in der Schüssel, pfeift trotzdem und zieht den Arm ganz langsam zurück.  
 *In the kitchen Mum kneads at the counter in the back, facing away from the table, while the child with red pigtails and a green jumper stands next to the big bowl of dough, peeks over at her, reaches out for some dough and licks it off with closed eyes. When Mum turns round, the hands vanish behind the back, the child looks at the ceiling and whistles, coloured notes float up and a bit of dough still sticks to the corner of the mouth. The second time Mum puts her hands on her hips, the child freezes with a hand in the bowl, whistles anyway and pulls the arm back very slowly.*
@@ -612,6 +616,10 @@ Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken g
 Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See und springen dabei. Laternen spiegeln sich im Eis, über dem See hängt eine Lichterkette.  
 *Two skaters with fluttering scarves glide in circles on the frozen lake, each doing a jump. Lanterns reflect in the ice, and fairy lights hang above the lake.*
 
+**[`eismaschine`](eismaschine_64x16.gif)** · 65.7 KB · [Vorschau / preview](../vorschau/eismaschine_64x16_vorschau.gif)  
+Der Pinguin fährt mit der Eismaschine das Eis spiegelglatt. Kaum ist er fertig, stürmen die anderen darauf – und rutschen alle aus.  
+*The penguin drives the ice resurfacer until the ice is smooth as a mirror. As soon as it is done, the others storm onto it – and all of them slip.*
+
 **[`eisschnitzer`](eisschnitzer_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/eisschnitzer_64x16_vorschau.gif)  
 Aus dem Eisblock wird Stück für Stück ein Pinguin. Da kommt ein echter vorbei und hält die Figur für seinen Bruder.  
 *Piece by piece the block of ice turns into a penguin. A real one comes by and takes the sculpture for its brother.*
@@ -651,6 +659,10 @@ Zwei Fischotter rutschen nacheinander bäuchlings eine hellblaue Eisbahn im vers
 **[`flockenfaenger`](flockenfaenger_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/flockenfaenger_64x16_vorschau.gif)  
 Ein Kind mit Bommelmütze steht abends im Schneefall und streckt die Zunge heraus. Die erste Flocke landet auf der Nase, die zweite verfehlt es, die dritte trifft – und das Kind hüpft vor Freude.  
 *A child in a bobble hat stands in the falling snow one evening with its tongue out. The first flake lands on its nose, the second misses, the third hits – and the child jumps for joy.*
+
+**[`frau_holle`](frau_holle_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/frau_holle_64x16_vorschau.gif)  
+Frau Holle schüttelt oben ihr Kissen aus, und unten schneit es. Sie schüttelt so kräftig, dass vom Häuschen nur noch der Schornstein herausschaut.  
+*Up above, Mother Holle shakes out her pillow, and down below it snows. She shakes so hard that only the chimney of the little house is left to see.*
 
 **[`fuchs_mausen`](fuchs_mausen_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/fuchs_mausen_64x16_vorschau.gif)  
 Ein Fuchs schnürt über die verschneite Lichtung, bleibt stehen und lauscht, denn unter dem Schnee raschelt eine Maus. Er duckt sich, springt im hohen Bogen vor dem Mond vorbei und taucht kopfüber in den Schnee.  
@@ -860,6 +872,10 @@ Dunkle Sturmnacht mit jagenden Schneefahnen: Aus einer Schneewehe links schauen 
 Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen und einer Hütte. Sterne funkeln, eine Sternschnuppe fällt, und aus dem Kamin steigt Rauch.  
 *Green, turquoise and violet curtains of northern lights ripple over snowy mountains and a hut. Stars twinkle, a shooting star falls and smoke rises from the chimney.*
 
+**[`polarstation`](polarstation_64x16.gif)** · 59.8 KB · [Vorschau / preview](../vorschau/polarstation_64x16_vorschau.gif)  
+Der Forscher folgt der Bärenspur immer rund um die Station. Dass der Bär hinter ihm herläuft, merkt er erst ganz zum Schluss.  
+*The researcher follows the bear tracks round and round the station. Only at the very end does he notice that the bear is walking behind him.*
+
 **[`pyramide`](pyramide_64x16.gif)** · 71.5 KB · [Vorschau / preview](../vorschau/pyramide_64x16_vorschau.gif)  
 Eine Weihnachtspyramide aus dem Erzgebirge auf der Fensterbank: Vier Kerzen treiben das Flügelrad an. Unten ziehen Hirten und Schafe um die Krippe, oben drei Engel.  
 *A Christmas pyramid from the Ore Mountains on the windowsill: four candles drive the propeller. Below, shepherds and sheep circle the manger, and three angels turn above.*
@@ -1036,6 +1052,10 @@ Links steht der Hof unter einem großen, verschneiten Walmdach, aus dem Kamin zi
 Ein Schwibbogen aus dem Erzgebirge steht im dunklen Fenster. Die sieben Kerzen gehen nacheinander an, der Scherenschnitt mit Bergleuten leuchtet warm, dann gehen sie wieder aus.  
 *A candle arch from the Ore Mountains stands in the dark window. Its seven candles light up one by one, the silhouette of miners glows warmly, and then they go out again.*
 
+**[`sessellift`](sessellift_64x16.gif)** · 67.8 KB · [Vorschau / preview](../vorschau/sessellift_64x16_vorschau.gif)  
+Im Sessellift fahren ein Kind, ein Pinguin und ein Schneemann den Berg hinauf. Im letzten Sessel ist der Weihnachtsmann eingenickt.  
+*A child, a penguin and a snowman ride up the mountain on the chairlift. In the last chair Santa has nodded off.*
+
 **[`siebenschlaefer`](siebenschlaefer_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/siebenschlaefer_64x16_vorschau.gif)  
 Der Siebenschläfer schläft in seiner Baumhöhle. Der Wecker klingelt, er wirft ihn hinaus – und schnarcht weiter.  
 *The dormouse is asleep in its tree hollow. The alarm clock rings, it throws it out – and snores on.*
@@ -1188,6 +1208,10 @@ Ein kurzes Motiv mit dem Weihnachtsmann und seinem Rentier, nur 50 Bilder lang. 
 Zwei Buden mit Lichterketten, dazwischen ein Karussell mit Pferdchen und ein dampfender Glühweinkessel. Leute schlendern vorbei, und es schneit.  
 *Two stalls with fairy lights and between them a carousel with little horses and a steaming pot of mulled wine. People stroll past while it snows.*
 
+**[`wetterhaeuschen`](wetterhaeuschen_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/wetterhaeuschen_64x16_vorschau.gif)  
+Aus dem Wetterhäuschen kommt bei Schnee der Mann, bei Sonne die Frau. Heute treten beide zugleich heraus – da wird ein Regenbogen draus.  
+*When it snows, the man comes out of the weather house; when the sun shines, the woman. Today both step out at once – and it makes a rainbow.*
+
 **[`wildgaense`](wildgaense_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/wildgaense_64x16_vorschau.gif)  
 Wildgänse ziehen im Keil vor dem großen Mond über den Winterwald. Die letzte flattert aufgeregt hinterher und holt sie ein.  
 *Wild geese fly in a wedge past the big moon above the winter forest. The last one flaps frantically after them and catches up.*
@@ -1313,6 +1337,10 @@ Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem 
 **[`neujahrsjogger`](neujahrsjogger_64x16.gif)** · 47.0 KB · [Vorschau / preview](../vorschau/neujahrsjogger_64x16_vorschau.gif)  
 Guter Vorsatz am Neujahrsmorgen: Der Läufer rennt los, wird immer langsamer – und biegt dann in die Bäckerei ab.  
 *A good resolution on New Year's morning: the runner sets off, gets slower and slower – and then turns into the bakery.*
+
+**[`neujahrsmorgen`](neujahrsmorgen_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/neujahrsmorgen_64x16_vorschau.gif)  
+Am Neujahrsmorgen fegt der Wichtel das Konfetti zusammen, und der Schneemann schnarcht noch. Da findet er eine letzte Rakete.  
+*On New Year's morning the elf sweeps up the confetti while the snowman is still snoring. Then it finds one last rocket.*
 
 **[`neujahrsschwimmen`](neujahrsschwimmen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/neujahrsschwimmen_64x16_vorschau.gif)  
 Drei Badegäste mit Bommelmützen stehen nachts am verschneiten Seeufer, rennen nacheinander mit hochgerissenen Armen in den eisigen See, dass eine Fontäne aufspritzt, und stehen bis zum Bauch im Wasser. Nach kurzem Jubel verschränken sie die Arme, laufen in drei Stufen blau an und zittern, dann flüchten alle drei bibbernd zurück ans Ufer. Dort schlottern sie weiter, bis die Haut wieder warm wird und sie dastehen wie am Anfang.  

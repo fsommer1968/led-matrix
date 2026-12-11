@@ -563,6 +563,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`baumabholung`](vorschau/baumabholung_64x16_vorschau.gif) | New Year's Eve | tree collection | 55.4 |
 | [`schaukelpferd`](vorschau/schaukelpferd_64x16_vorschau.gif) | Advent | the rocking horse | 53.8 |
 | [`zinnsoldaten`](vorschau/zinnsoldaten_64x16_vorschau.gif) | Advent | the tin soldiers | 42.4 |
+| [`polarstation`](vorschau/polarstation_64x16_vorschau.gif) | Winter | the polar station | 59.8 |
+| [`eismaschine`](vorschau/eismaschine_64x16_vorschau.gif) | Winter | the ice resurfacer | 65.7 |
+| [`frau_holle`](vorschau/frau_holle_64x16_vorschau.gif) | Winter | Mother Holle | 74.9 |
+| [`teddy_naehen`](vorschau/teddy_naehen_64x16_vorschau.gif) | Advent | mending the teddy | 74.7 |
+| [`sessellift`](vorschau/sessellift_64x16_vorschau.gif) | Winter | the chairlift | 67.8 |
+| [`wetterhaeuschen`](vorschau/wetterhaeuschen_64x16_vorschau.gif) | Winter | the weather house | 75.4 |
+| [`neujahrsmorgen`](vorschau/neujahrsmorgen_64x16_vorschau.gif) | New Year's Eve | New Year's morning | 70.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
