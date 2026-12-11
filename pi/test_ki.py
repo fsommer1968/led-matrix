@@ -211,51 +211,100 @@ class Szene(unittest.TestCase):
         return mock.patch.object(bt, "blindtest", side_effect=[
             {"note": n, "fehlt": "", "motiv": "", "ablauf": "", "unklar": ""} for n in noten])
 
-    def lauf(self):
-        with self.assertLogs("matrix-szene"):
+    def kritiken(self, *punkte):
+        """Je Aufruf der Kritik (verstaendlich, sauber, reizvoll)."""
+        return mock.patch.object(ms, "kritik", side_effect=[
+            {"punkte": dict(zip(("verstaendlich", "sauber", "reizvoll"), p)), "mangel": "zu dunkel"} for p in punkte])
+
+    def lauf(self, buecher=1):
+        with self.assertLogs("matrix-szene"), mock.patch.object(ms, "DREHBUECHER", buecher):
             return ms.main([])
 
+    def heute(self):
+        return ms.heute_gueltige(dt.datetime.now(Z).date())
+
     def test_gute_szene_wird_abgelegt(self):
-        with self.ki(ms.BEISPIEL), self.urteile(3):
+        with self.ki(ms.BEISPIEL), self.urteile(2, 2), self.kritiken((6, 7, 6)):
             self.lauf()
         self.assertTrue(os.path.exists(os.path.join(self.d, "ki_szene_64x16.gif")))
-        heute = dt.datetime.now(Z).date()
-        self.assertEqual(ms.heute_gueltig(heute)["titel"], ms.BEISPIEL["titel"])
-        self.assertIsNone(ms.heute_gueltig(heute + dt.timedelta(days=1)))       # nur an diesem Tag
+        self.assertEqual(self.heute(), {"ki_szene": ms.BEISPIEL["titel"]})
+        self.assertEqual(ms.heute_gueltige(dt.datetime.now(Z).date() + dt.timedelta(days=1)), {})   # nur an diesem Tag
         self.assertEqual(ms.bisherige(), [ms.BEISPIEL["titel"]])
         self.assertEqual(sorted(os.path.splitext(x)[1] for x in os.listdir(ms.ARCHIV)), [".gif", ".json"])
 
     def test_nicht_erkannt_wird_nicht_gezeigt(self):
-        with self.ki(*[ms.BEISPIEL] * 6), self.urteile(1, 0, 1, 1, 0, 0):
+        # 2 und dann 1: muss zweimal bestehen
+        with self.ki(*[ms.BEISPIEL] * 3), self.urteile(1, 2, 1, 0):
             self.lauf()
         self.assertEqual(os.listdir(ms.ARCHIV), [])
         self.assertFalse(os.path.exists(ms.SZENE))
 
-    def test_die_beste_gewinnt(self):
-        zweite = buch(titel="Zweite")
-        with self.ki(ms.BEISPIEL, zweite), self.urteile(2, 3):
+    def test_nur_wirklich_gute(self):
+        for schwach in ((5, 9, 9), (9, 6, 9), (9, 9, 5)):
+            with self.ki(*[ms.BEISPIEL] * 3), self.urteile(*[3] * 6), self.kritiken(*[schwach] * 3):
+                self.lauf()
+            self.assertEqual(self.heute(), {}, schwach)
+            self.assertEqual(os.listdir(ms.ARCHIV), [])
+
+    def test_hoechstens_drei_die_beste_zuerst(self):
+        buecher = [buch(titel=f"Nr. {k}") for k in range(1, 6)]
+        with self.ki(*buecher), self.urteile(*[2] * 10), \
+                self.kritiken((6, 7, 7), (9, 9, 9), (6, 7, 6), (8, 8, 8), (7, 7, 7)):
+            self.lauf(5)
+        self.assertEqual(self.heute(), {"ki_szene": "Nr. 2", "ki_szene_2": "Nr. 4", "ki_szene_3": "Nr. 5"})
+
+    def test_schlechter_zweiter_lauf_raeumt_auf(self):
+        with self.ki(ms.BEISPIEL), self.urteile(2, 2), self.kritiken((9, 9, 9)):
             self.lauf()
-        self.assertEqual(ms.heute_gueltig(dt.datetime.now(Z).date())["titel"], "Zweite")
+        self.assertTrue(self.heute())
+        with self.ki(*[ms.BEISPIEL] * 3), self.urteile(0, 0, 0):
+            self.lauf()
+        self.assertEqual(self.heute(), {})
+
+    def test_kritik(self):
+        antworten = [{"mangel": m, "verstaendlich": v, "sauber": s, "reizvoll": 5} for m, v, s in
+                     (("a", 4, 7), ("b", 8, 8), ("c", 6, 9.5))]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(bt, "bogen", return_value=b"png"), self.ki(*antworten):
+            k = ms.kritik(os.path.join(d, "x.gif"), ms.BEISPIEL)
+        self.assertEqual(k, {"punkte": {"verstaendlich": 6, "sauber": 8, "reizvoll": 5}, "mangel": "a"})
+        for unsinn in ("gut!", {"verstaendlich": 8}, {"verstaendlich": 11, "sauber": 1, "reizvoll": 1},
+                       {"verstaendlich": True, "sauber": 1, "reizvoll": 1}):
+            with mock.patch.object(bt, "bogen", return_value=b"png"), self.ki(unsinn):
+                self.assertRaises(ki.KiFehler, ms.kritik, "x.gif", ms.BEISPIEL)
+
+    def test_altes_archiv_wird_geleert(self):
+        os.makedirs(ms.ARCHIV)
+        for n in ("2026-01-01.gif", "2026-01-01_2.json"):
+            open(os.path.join(ms.ARCHIV, n), "w").close()
+        with self.ki(ms.BEISPIEL), self.urteile(3, 3), self.kritiken((9, 9, 9)):
+            self.lauf()
+        self.assertFalse([x for x in os.listdir(ms.ARCHIV) if x.startswith("2026-01")])
+
+    def test_nach_drei_ausfaellen_oder_zeit_um_ist_schluss(self):
+        with self.ki(*[ki.KiFehler("weg")] * 10) as frage:
+            self.assertEqual(self.lauf(10), 0)
+        self.assertEqual(frage.call_count, 3)
+        with self.ki() as frage, mock.patch.object(ms, "ZEIT", -1):
+            self.lauf(10)
+        self.assertEqual(frage.call_count, 0)
 
     def test_fehler_gehen_zurueck_an_die_ki(self):
         with self.ki("Moment …", buch(hintergrund="mars"), ms.BEISPIEL) as frage:
             b, bilder, _verlauf = ms.drehbuch(ms.auftrag(TAG))
         self.assertEqual((b["titel"], len(bilder)), (ms.BEISPIEL["titel"], 255))
         self.assertIn("Unbekannter Hintergrund", frage.call_args_list[2].args[0][-1]["content"])
-        with self.ki(*["nein"] * 3):
+        with self.ki(*["nein"] * 5):
             self.assertIsNone(ms.drehbuch(ms.auftrag(TAG))[0])
 
-    def test_ki_faellt_aus(self):
-        with self.ki(*[ki.KiFehler("weg")] * 3):
-            self.assertEqual(self.lauf(), 0)
-        self.assertFalse(os.path.exists(ms.SZENE))
-
     def test_ueberarbeitung_sieht_ihr_eigenes_bild(self):
-        with self.ki(ms.BEISPIEL, buch(titel="Besser")) as frage, self.urteile(2, 3):
+        with self.ki(ms.BEISPIEL, buch(titel="Besser")) as frage, self.urteile(2, 2, 3, 3), \
+                self.kritiken((5, 5, 5), (8, 8, 8)):
             self.lauf()
         letzte = frage.call_args_list[1].args[0]
         self.assertEqual([m["role"] for m in letzte], ["system", "user", "assistant", "user"])
         self.assertIn("data:image/png;base64,", json.dumps(letzte[-1]))
+        self.assertIn("zu dunkel", json.dumps(letzte[-1]))
+        self.assertEqual(self.heute(), {"ki_szene": "Besser"})
         self.assertEqual(os.listdir(self.d).count("szene.json"), 1)
         self.assertFalse([x for x in os.listdir(ms.ARCHIV) if "entwurf" in x])
 
@@ -299,8 +348,11 @@ class Regie(unittest.TestCase):
 
     def test_szene_bekommt_ihre_plaetze(self):
         plan = {u: "a" for u in ("06:30", "07:15", "07:30", "17:15", "18:00", "19:15", "21:15")}
-        mr.szene_einsetzen(plan)
-        self.assertEqual([u for u, n in plan.items() if n == "ki_szene"], ["07:15", "18:00", "19:15", "21:15"])
+        uhren = ("07:15", "18:00", "19:15", "21:15")
+        for namen, erwartet in ((["s"], "ssss"), (["s", "t"], "ssts"), (["s", "t", "v"], "sstv"), ([], "aaaa")):
+            p = mr.szenen_einsetzen(dict(plan), namen)
+            self.assertEqual("".join(p[u] for u in uhren), erwartet)
+            self.assertEqual(sum(n == "a" for n in p.values()), 3 if namen else 7)
 
     def test_wetter(self):
         zeiten = [f"2026-12-11T{h:02d}:00" for h in range(24)]
@@ -322,19 +374,29 @@ class Regie(unittest.TestCase):
         plan = [("06:30", "advent2"), ("06:45", "b"), ("17:00", "adventskalender"), ("17:15", "c"), ("17:45", "d")]
         with mock.patch.object(mr, "plaetze", lambda t: plan), mock.patch.object(mr, "vorrat", lambda t: list(self.KAT)), \
                 mock.patch.object(w, "katalog", lambda **k: self.KAT), mock.patch.object(mr, "wetter", lambda t: "kalt"), \
-                mock.patch.object(ms, "heute_gueltig", lambda t: szene), mock.patch.object(mr, "AUSWAHL", 99), \
+                mock.patch.object(ms, "heute_gueltige", lambda t: szene or {}), mock.patch.object(mr, "AUSWAHL", 99), \
                 mock.patch.object(ki, "fragen", return_value=antwort) as frage:
             return mr.programm(TAG, {}), frage
 
     def test_feste_plaetze_bleiben_frei_und_nichts_wiederholt_sich(self):
         p, frage = self.programm('{"motto": "M", "grund": "G", "morgens": ["x"], "abends": ["y", "z"]}')
         self.assertEqual(p["plan"], {"06:45": "x", "17:15": "y", "17:45": "z"})
-        system, frage = (m["content"] for m in frage.call_args.args[0])
+        system, frage = (m["content"] for m in frage.call_args_list[0].args[0])
         self.assertNotIn("\nb: ", system)                           # lief gestern schon
         self.assertIn("\nx: ", system)
         self.assertIn("1 Animationen für morgens", frage)
-        p, _ = self.programm('{"morgens": ["x"], "abends": ["y", "z"]}', {"titel": "T", "inhalt": "I"})
+        p, _ = self.programm('{"morgens": ["x"], "abends": ["y", "z"]}', {"ki_szene": "T"})
         self.assertEqual(p["plan"]["17:45"], "ki_szene")
+
+    def test_ueberarbeitetes_programm(self):
+        frei, erste = [("06:45", "b"), ("17:15", "c")], '{"morgens": ["x"], "abends": ["y"]}'
+        for zweite, erwartet in (('{"morgens": ["p"], "abends": ["q"]}', ["p", "q"]), ("Alles gut!", ["x", "y"]),
+                                 (ki.KiFehler("weg"), ["x", "y"])):
+            with mock.patch.object(mr, "plaetze", lambda t: frei), mock.patch.object(mr, "vorrat", lambda t: list(self.KAT)), \
+                    mock.patch.object(w, "katalog", lambda **k: self.KAT), mock.patch.object(mr, "wetter", lambda t: "kalt"), \
+                    mock.patch.object(ms, "heute_gueltige", lambda t: {}), mock.patch.object(mr, "AUSWAHL", 99), \
+                    mock.patch.object(ki, "fragen", side_effect=[erste, zweite]):
+                self.assertEqual(list(mr.programm(TAG, {})["plan"].values()), erwartet)
 
     def test_heiligabend_und_ki_ausfall(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(mw, "REGIE", os.path.join(d, "regie.json")), \

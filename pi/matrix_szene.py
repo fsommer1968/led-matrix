@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Szene des Tages: Die KI schreibt ein Drehbuch, der Baukasten zeichnet es, der Blindtest prüft es.
+"""Szenen des Tages: Die KI schreibt Drehbücher, der Baukasten zeichnet sie, Blindtest und Kritik sieben aus.
 
-  KI → Drehbuch (JSON) → animationen/baukasten.py prüft und zeichnet → Blindtest → gifs/ki_szene_64x16.gif
+  KI → Drehbücher (JSON) → animationen/baukasten.py prüft und zeichnet → Blindtest → Kritik → gifs/ki_szene…_64x16.gif
 
 Ein Drehbuch mit Fehlern geht mit der Fehlerliste zurück an die KI. Eine Szene, deren Motiv im Blindtest nicht
-erkannt wird (Note unter 2), wird nicht gezeigt; dann bleibt es bei den fertigen Animationen. Gezeigt wird die
-Szene nur an dem Tag, für den sie entstanden ist (SZENE, Feld "tag"), von matrix_regie.py.
+zweimal erkannt wird (Note unter 2), wird nicht gezeigt. Den Rest bewertet die KI dreimal streng (MINDESTENS);
+auf die Matrix kommt nur, was das besteht, höchstens SZENEN – lieber gar keine als eine mittelmäßige. Gezeigt werden sie nur an dem Tag, für den sie entstanden sind (SZENE, Feld "tag"), von
+matrix_regie.py; besteht keine, bleibt es bei den fertigen Animationen.
 
 Aufruf:  matrix_szene.py                       Szene für heute (Dienst matrix-szene, nachts)
-         matrix_szene.py probe ORDNER [N]      N Szenen zum Ansehen in ORDNER, ändert sonst nichts
+         matrix_szene.py probe ORDNER [N]      aus N Drehbüchern die besten in ORDNER, ändert sonst nichts
 
 Einstellungen der KI wie bei matrix_wunsch.py (/etc/matrix-wunsch.env).
 """
@@ -18,7 +19,11 @@ import json
 import logging
 import os
 import random
+import shutil
+import statistics
 import sys
+import tempfile
+import time
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 for _ordner in (os.path.join(HIER, "animationen"), os.path.join(HIER, "..", "animationen")):
@@ -34,9 +39,15 @@ NAME = "ki_szene"
 GIF_ORDNER = os.environ.get("MATRIX_GIF_ORDNER", "/opt/matrix/gifs")
 SZENE = os.environ.get("MATRIX_SZENE", "/var/lib/matrix-waechter/szene.json")
 ARCHIV = os.environ.get("MATRIX_SZENEN", "/var/lib/matrix-waechter/szenen")
-DREHBUECHER = 3         # so viele Anläufe; der erste mit Note 3 gewinnt, sonst der beste ab Note 2
-UEBERARBEITEN = 1       # so oft darf die KI ein Drehbuch verbessern, nachdem sie das Ergebnis gesehen hat
-KORREKTUREN = 2         # so oft geht ein Drehbuch mit Fehlern zurück
+SZENEN = 3              # höchstens so viele Szenen je Nacht, die beste zuerst
+DREHBUECHER = 20        # so viele Geschichten schreibt die KI dafür
+UEBERARBEITEN = 2       # so oft darf die KI ein Drehbuch verbessern, nachdem sie das Ergebnis gesehen hat
+KORREKTUREN = 4         # so oft geht ein Drehbuch mit Fehlern zurück
+ZEIT = 75 * 60          # s, danach kein neues Drehbuch mehr (um 05:20 braucht die Tagesregie das Ergebnis)
+KRITIKEN = 3            # so oft wird eine Szene bewertet, es zählt je Punktzahl die mittlere
+# Punkte (0–10), die eine Szene braucht. Geeicht am 11.12.2026: gute handgebaute Animationen bekommen etwa 6/7/5,
+# von acht KI-Szenen bestand eine.
+MINDESTENS = {"verstaendlich": 6, "sauber": 7, "reizvoll": 6}
 ARCHIV_TAGE = 60
 
 log = logging.getLogger("matrix-szene")
@@ -80,6 +91,7 @@ def auftrag(tag, bisher=(), zufall=None):
         verboten |= {"weihnachtsmann", "weihnachtsschlitten"}
     helden = sorted(set(FIGUREN) - baukasten.DINGE - verboten)
     vorschlag = zufall.sample(helden, 3)
+    orte = zufall.sample(sorted(baukasten.HINTERGRUENDE), 3)    # sonst spielt alles im Schneefeld
     regeln = f"""Du schreibst Drehbücher für kleine Bildergeschichten auf einer LED-Anzeige mit 64×16 Pixeln, die abends im \
 Garten leuchtet. Spaziergänger sehen sie im Vorbeigehen: Eine Geschichte muss ohne Ton und Text sofort verständlich sein.
 
@@ -126,7 +138,7 @@ ist nie leer.
 3. Das Drehbuch als ```json-Block: titel (höchstens 60 Zeichen), inhalt (ein bis zwei Sätze: was man sieht), \
 hintergrund, wetter, figuren, effekte."""
     wunsch = f"Schreibe eine neue Geschichte für den {tag:%d.%m.}. {anlass(tag)}\nHauptfigur soll eine von diesen sein: " \
-             f"{', '.join(vorschlag)}."
+             f"{', '.join(vorschlag)}. Hintergrund soll einer von diesen sein: {', '.join(orte)}."
     if verboten:
         wunsch += f"\nNicht verwenden: {', '.join(sorted(verboten))}."
     if bisher:
@@ -164,58 +176,107 @@ def drehbuch(nachrichten):
     return None, fehler, verlauf
 
 
-def ueberarbeiten(verlauf, entwurf, urteil):
+def ueberarbeiten(verlauf, entwurf, urteil, mangel=""):
     """Verlauf für die nächste Fassung: die KI sieht, wie ihr Drehbuch aussieht und was jemand Fremdes erkannt hat."""
     return verlauf + [{"role": "user", "content": [
         {"type": "text", "text":
             "So sieht dein Drehbuch auf der Anzeige aus (zwölf Bilder der Reihe nach, zeilenweise). Jemand, der die "
             f"Geschichte nicht kennt, hat gesehen: „{urteil['motiv']} {urteil['ablauf']}“ Nicht erkannt: "
-            f"„{urteil['fehlt'] or 'die Handlung'}“\n\n"
+            f"„{urteil['fehlt'] or 'die Handlung'}“" + (f" Ein strenger Juror bemängelt: „{mangel}“" if mangel else "")
+            + "\n\n"
             "Überarbeite es, damit man die Geschichte auf Anhieb versteht: lieber einfacher, mit deutlicheren "
             "Figuren, größerem Abstand zwischen ihnen und einer sichtbaren Wirkung. Passe auch \"inhalt\" an das an, "
             "was man wirklich sieht. Antworte mit dem vollständigen Drehbuch als ```json-Block."},
         matrix_ki.bild(matrix_blindtest.bogen(entwurf))]}]
 
 
-def szene(tag, pfad, bisher=(), zufall=None):
-    """Beste Szene für `tag` als GIF nach `pfad`: {"titel", "inhalt", "note", …, "drehbuch"} oder None."""
+def beurteilen(entwurf, buch):
+    """Blindtest; was besteht, muss ein zweites Mal bestehen. Das schlechtere Urteil zählt."""
+    soll = f"{buch['titel']}. {buch['inhalt']}"
+    urteil = matrix_blindtest.blindtest(entwurf, soll)
+    if urteil["note"] >= matrix_blindtest.BESTANDEN:
+        urteil = min(urteil, matrix_blindtest.blindtest(entwurf, soll), key=lambda u: u["note"])
+    return urteil
+
+
+def kritik(entwurf, buch):
+    """Strenges Urteil: {"punkte": {"verstaendlich": 0–10, "sauber": …, "reizvoll": …}, "mangel"}; wirft KiFehler."""
+    frage = [{"role": "user", "content": [
+        {"type": "text", "text":
+            "Du bist ein strenger Juror für kleine Animationen auf einer LED-Anzeige (64×16 Pixel, grobe Pixelkunst) "
+            "im Garten. Du siehst 24 Bilder der Reihe nach, zeilenweise. Gezeigt wird nur, was wirklich gut ist – die "
+            f"meisten Entwürfe fallen durch.\n\nGemeint ist: {buch['titel']}. {buch['inhalt']}\n\n"
+            "Vergib je 0 bis 10 Punkte, 5 ist Mittelmaß, 8 ist wirklich gut:\n"
+            "- verstaendlich: Sieht man die gemeinte Geschichte in den Bildern, ohne Erklärung? Was nur im Text steht, "
+            "zählt nicht.\n"
+            "- sauber: Figuren frei und vollständig zu sehen, nichts überdeckt sich, schwebt oder klebt sinnlos, "
+            "nichts springt.\n"
+            "- reizvoll: Passiert etwas Lustiges, Rührendes oder Schönes, das einen Spaziergänger lächeln lässt? Ist das "
+            "Bild abwechslungsreich?\n"
+            'Nenne erst den größten Mangel. Antworte nur mit JSON: {"mangel": "ein Satz", "verstaendlich": 0, "sauber": '
+            '0, "reizvoll": 0}'},
+        matrix_ki.bild(matrix_blindtest.bogen(entwurf, 24, 6))]}]
+    urteile = []
+    for _ in range(KRITIKEN):
+        d = matrix_ki.json_lesen(matrix_ki.fragen(frage, 500)) or {}
+        if any(isinstance(d.get(n), bool) or not isinstance(d.get(n), (int, float)) or not 0 <= d[n] <= 10
+               for n in MINDESTENS):
+            raise matrix_ki.KiFehler("Kritik nicht lesbar")
+        urteile.append(d)
+    strengstes = min(urteile, key=lambda d: sum(d[n] for n in MINDESTENS))
+    return {"punkte": {n: statistics.median(d[n] for d in urteile) for n in MINDESTENS},
+            "mangel": str(strengstes.get("mangel") or "").strip()[:300]}
+
+
+def ausarbeiten(nr, nachrichten, ordner, tag):
+    """Die erste Fassung des Drehbuchs `nr`, die Blindtest und Kritik besteht: (Szene oder None, Titel oder None)."""
     from basis import speichern
-    beste = None
-    bisher = list(bisher)
-    for nr in range(1, DREHBUECHER + 1):
-        verlauf, entwurf = auftrag(tag, bisher, zufall), f"{pfad}.entwurf.gif"
-        for fassung in range(1, UEBERARBEITEN + 2):
-            wer = f"Drehbuch {nr}, Fassung {fassung}"
-            try:
-                buch, bilder, verlauf = drehbuch(verlauf)
-                if buch is None:
-                    log.info("%s verworfen: %s", wer, "; ".join(bilder)[:300])
-                    break
-                speichern([b.image() for b in bilder], entwurf)
-                urteil = matrix_blindtest.blindtest(entwurf, f"{buch['titel']}. {buch['inhalt']}")
-            except matrix_ki.KiFehler as e:
-                log.warning("%s: %s", wer, e)
-                break
-            log.info("%s „%s“: %s (Note %d)%s", wer, buch["titel"], matrix_blindtest.NOTEN[urteil["note"]],
-                     urteil["note"], f" – {urteil['fehlt']}" if urteil["fehlt"] else "")
-            if buch["titel"] not in bisher:
-                bisher.append(buch["titel"])
-            if urteil["note"] < 3 and fassung <= UEBERARBEITEN:
-                verlauf = ueberarbeiten(verlauf, entwurf, urteil)
-            if urteil["note"] >= matrix_blindtest.BESTANDEN and (beste is None or urteil["note"] > beste["note"]):
-                os.replace(entwurf, pfad)
-                beste = {"tag": tag.isoformat(), "titel": buch["titel"], "inhalt": buch["inhalt"], **urteil,
-                         "drehbuch": buch}
-            if urteil["note"] == 3:
-                break
-        if os.path.exists(entwurf):
-            os.remove(entwurf)
-        if beste and beste["note"] == 3:
+    verlauf, titel = nachrichten, None
+    for fassung in range(1, UEBERARBEITEN + 2):
+        wer, gif = f"Drehbuch {nr}, Fassung {fassung}", os.path.join(ordner, f"{nr}_{fassung}.gif")
+        buch, bilder, verlauf = drehbuch(verlauf)
+        if buch is None:
+            log.info("%s verworfen: %s", wer, "; ".join(bilder)[:300])
             break
-    return beste
+        titel = titel or buch["titel"]
+        speichern([b.image() for b in bilder], gif)
+        urteil = beurteilen(gif, buch)
+        log.info("%s „%s“: %s (Note %d)%s", wer, buch["titel"], matrix_blindtest.NOTEN[urteil["note"]], urteil["note"],
+                 f" – {urteil['fehlt']}" if urteil["fehlt"] else "")
+        mangel = ""
+        if urteil["note"] >= matrix_blindtest.BESTANDEN:
+            k = kritik(gif, buch)
+            punkte, mangel = k["punkte"], k["mangel"]
+            log.info("%s „%s“: %s – %s", wer, buch["titel"], ", ".join(f"{n} {p:g}" for n, p in punkte.items()), mangel)
+            if all(punkte[n] >= p for n, p in MINDESTENS.items()):
+                return {"tag": tag.isoformat(), "titel": buch["titel"], "inhalt": buch["inhalt"], **urteil,
+                        "kritik": k, "drehbuch": buch, "gif": gif}, titel
+        if fassung <= UEBERARBEITEN:
+            verlauf = ueberarbeiten(verlauf, gif, urteil, mangel)
+    return None, titel
 
 
-def bisherige(hoechstens=14):
+def szenen(tag, ordner, bisher=(), zufall=None, anzahl=None):
+    """Die besten Szenen für `tag` (GIFs in `ordner`): [{"titel", "inhalt", "note", …, "drehbuch", "gif"}]."""
+    bisher, gut, ausfaelle, start = list(bisher), [], 0, time.monotonic()
+    for nr in range(1, (anzahl or DREHBUECHER) + 1):
+        if ausfaelle >= 3 or time.monotonic() - start > ZEIT:
+            log.info("Schluss nach %d Drehbüchern", nr - 1)
+            break
+        try:
+            neu, titel = ausarbeiten(nr, auftrag(tag, bisher, zufall), ordner, tag)
+        except matrix_ki.KiFehler as e:
+            log.warning("Drehbuch %d: %s", nr, e)
+            ausfaelle += 1
+            continue
+        ausfaelle = 0
+        gut += [neu] if neu else []
+        if titel:
+            bisher.insert(0, titel)
+    return sorted(gut, key=lambda s: -sum(s["kritik"]["punkte"].values()))[:SZENEN]
+
+
+def bisherige(hoechstens=40):
     """Titel der letzten Szenen, die neueste zuerst."""
     titel = []
     for p in sorted(glob.glob(os.path.join(ARCHIV, "*.json")), reverse=True)[:hoechstens]:
@@ -227,16 +288,22 @@ def bisherige(hoechstens=14):
     return titel
 
 
-def heute_gueltig(tag, pfad=None):
-    """Angaben zur Szene für `tag` oder None."""
+def name(nr):
+    """Name der nr-ten Szene des Tages (ab 0): ki_szene, ki_szene_2, …"""
+    return NAME if nr == 0 else f"{NAME}_{nr + 1}"
+
+
+def heute_gueltige(tag, pfad=None):
+    """{Name: Titel} der Szenen für `tag`, die beste zuerst; leer, wenn es keine gibt."""
     try:
         with open(pfad or SZENE, encoding="utf-8") as f:
             s = json.load(f)
-        if s["tag"] == tag.isoformat() and os.path.exists(os.path.join(GIF_ORDNER, f"{NAME}_64x16.gif")):
-            return {"titel": str(s["titel"]), "inhalt": str(s["inhalt"])}
+        if s["tag"] != tag.isoformat():
+            return {}
+        return {name(n): str(x["titel"]) for n, x in enumerate(s["szenen"])
+                if os.path.exists(os.path.join(GIF_ORDNER, f"{name(n)}_64x16.gif"))}
     except (OSError, ValueError, KeyError, TypeError):
-        pass
-    return None
+        return {}
 
 
 def in_den_vorrat(pfad):
@@ -253,13 +320,11 @@ def main(a):
     jetzt = datetime.datetime.now(matrix_zeitplan.ZONE)
     if a[:1] == ["probe"] and len(a) >= 2:
         os.makedirs(a[1], exist_ok=True)
-        bisher = []
-        for n in range(1, int(a[2]) + 1 if len(a) > 2 else 2):
-            s = szene(jetzt.date(), os.path.join(a[1], f"szene{n}.gif"), bisher)
-            if s:
-                bisher.append(s["titel"])
+        with tempfile.TemporaryDirectory() as ordner:
+            for n, s in enumerate(szenen(jetzt.date(), ordner, anzahl=int(a[2]) if len(a) > 2 else 3), 1):
+                shutil.copyfile(s.pop("gif"), os.path.join(a[1], f"szene{n}.gif"))
                 matrix_wunsch._schreiben(os.path.join(a[1], f"szene{n}.json"), s)
-            print(n, json.dumps({k: v for k, v in (s or {}).items() if k != "drehbuch"}, ensure_ascii=False), flush=True)
+                print(n, json.dumps({k: v for k, v in s.items() if k != "drehbuch"}, ensure_ascii=False), flush=True)
         return 0
     if a:
         print(__doc__)
@@ -268,21 +333,29 @@ def main(a):
         log.info("Saison vorbei, keine Szene")
         return 0
     os.makedirs(ARCHIV, exist_ok=True)
-    fertig = os.path.join(ARCHIV, f"{jetzt:%Y-%m-%d}.gif")
-    s = szene(jetzt.date(), fertig, bisherige())
-    if not s:
+    with tempfile.TemporaryDirectory() as ordner:
+        gut = szenen(jetzt.date(), ordner, bisherige())
+        for n, s in enumerate(gut):
+            fertig = os.path.join(ARCHIV, f"{jetzt:%Y-%m-%d}_{n + 1}")
+            gif = s.pop("gif")
+            shutil.copyfile(gif, fertig + ".gif")
+            matrix_wunsch._schreiben(fertig + ".json", s)
+            ziel = os.path.join(GIF_ORDNER, f"{name(n)}_64x16.gif")
+            shutil.copyfile(gif, ziel + ".neu")
+            os.replace(ziel + ".neu", ziel)
+            in_den_vorrat(ziel)
+            log.info("Szene %d: „%s“ – %s", n + 1, s["titel"], s["inhalt"])
+    if not gut:
         log.warning("Heute keine Szene: kein Drehbuch hat bestanden")
+        if os.path.exists(SZENE):               # auch keine von einem früheren Lauf
+            os.remove(SZENE)
         return 0
-    matrix_wunsch._schreiben(fertig[:-4] + ".json", s)
-    ziel = os.path.join(GIF_ORDNER, f"{NAME}_64x16.gif")
-    with open(fertig, "rb") as von, open(ziel + ".neu", "wb") as nach:
-        nach.write(von.read())
-    os.replace(ziel + ".neu", ziel)
-    in_den_vorrat(ziel)
-    matrix_wunsch._schreiben(SZENE, {k: s[k] for k in ("tag", "titel", "inhalt", "note")})
-    log.info("Szene des Tages: „%s“ – %s", s["titel"], s["inhalt"])
-    for p in sorted(glob.glob(os.path.join(ARCHIV, "*.*")))[:-2 * ARCHIV_TAGE]:
-        os.remove(p)
+    matrix_wunsch._schreiben(SZENE, {"tag": jetzt.date().isoformat(),
+                                     "szenen": [{k: s[k] for k in ("titel", "inhalt", "note")} for s in gut]})
+    grenze = (jetzt.date() - datetime.timedelta(days=ARCHIV_TAGE)).isoformat()
+    for p in glob.glob(os.path.join(ARCHIV, "*.*")):
+        if os.path.basename(p)[:10] < grenze:
+            os.remove(p)
     return 0
 
 

@@ -412,10 +412,10 @@ def form_pruefen(d):
             aus.append(f'{wer}: "bahn" braucht 2 bis 16 Punkte.')
             continue
         for p in bahn:
-            if not (isinstance(p.get("t"), int) and _zahl(p["t"], 0, 254) and _zahl(p.get("x"), -40, 104)
+            if not (isinstance(p.get("t"), int) and _zahl(p["t"], 0, 254) and _zahl(p.get("x"), -70, 134)
                     and _zahl(p.get("y", 10), -10, 15) and _zahl(p.get("bogen", 0), 0, 8)):
                 aus.append(f"{wer}: ungültiger Punkt {json.dumps(p, ensure_ascii=False):.80} (t ganze Zahl 0–254, "
-                           f"x -40…104, y -10…15, bogen 0–8).")
+                           f"x -70…134, y -10…15, bogen 0–8).")
             elif p.get("haltung") is not None and not (isinstance(p["haltung"], str) and p["haltung"] in haltungen):
                 aus.append(f'{wer}: Haltung {p["haltung"]!r:.30} gibt es nicht; möglich: {_liste(haltungen)}.')
             elif p.get("bewegung") is not None and not (isinstance(p["bewegung"], str) and p["bewegung"] in BEWEGUNGEN):
