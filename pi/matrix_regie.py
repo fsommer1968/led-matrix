@@ -6,7 +6,8 @@
 Die KI wählt nur Namen vorhandener Animationen aus, die der Wechselplan in dieser Zeit ohnehin zeigen darf
 (Weihnachtsgrüße also erst an Weihnachten). Feste Plätze – Adventskranz, Adventskalender, Nikolaus – bleiben,
 Heiligabend und Silvester bleiben ganz beim Plan. Was in den letzten Tagen lief, kommt nicht gleich wieder.
-Die Szenen des Tages (matrix_szene.py) bekommen eigene Plätze. Antwortet die KI nicht, gilt der Wechselplan.
+Stehen in szene.json Animationen für heute ({"tag": "2026-12-24", "szenen": {Kurzname: Titel}}), bekommen sie
+feste Plätze (SZENE_UM). Antwortet die KI nicht, gilt der Wechselplan.
 
 Aufruf:  matrix_regie.py            Programm für heute (Dienst matrix-regie, morgens)
          matrix_regie.py probe      zusammenstellen und zeigen, nichts ändern
@@ -23,7 +24,6 @@ import sys
 import time
 
 import matrix_ki
-import matrix_szene
 import matrix_waechter as mw
 import matrix_wunsch
 import matrix_zeitplan as zp
@@ -32,6 +32,7 @@ FEST = re.compile(r"advent[1-4]|adventskalender|nikolaus|bescherung|countdown|ne
 OHNE_REGIE = {(12, 24), (12, 31), (1, 1)}       # (Monat, Tag): da gilt nur der Plan
 PAUSE_TAGE = 3                                  # so lange kommt dieselbe Animation nicht wieder
 AUSWAHL = 2                                     # so viele Animationen je Platz stehen der KI zur Wahl
+SZENE = os.environ.get("MATRIX_SZENE", "/var/lib/matrix-waechter/szene.json")
 SZENE_UM = ("07:15", "17:45", "19:15", "20:45")
 VERSUCHE, WARTEN = 3, 120                       # s zwischen zwei Versuchen, wenn die KI nicht antwortet
 WETTER_URL = "https://api.open-meteo.com/v1/forecast"
@@ -163,9 +164,22 @@ def auswahl(antwort, frei, kandidaten):
     return dict(sorted(plan.items()))
 
 
+def szenen_heute(tag, pfad=None):
+    """{Kurzname: Titel} der Animationen, die für `tag` einen festen Platz haben; leer, wenn es keine gibt."""
+    try:
+        with open(pfad or SZENE, encoding="utf-8") as f:
+            s = json.load(f)
+        if s["tag"] != tag.isoformat():
+            return {}
+        return {n: str(titel) for n, titel in s["szenen"].items()
+                if re.fullmatch(r"[a-z0-9_]+", n) and os.path.exists(mw.gif_pfad(n))}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {}
+
+
 def szenen_einsetzen(plan, namen, uhren=SZENE_UM):
-    """Die Szenen des Tages auf ihre Plätze setzen (je Uhrzeit der nächste freie Platz danach, im selben Tagesteil):
-    die beste morgens und als erste am Abend, dann die anderen."""
+    """Die Animationen aus szene.json auf ihre Plätze setzen (je Uhrzeit der nächste freie Platz danach,
+    im selben Tagesteil): die erste morgens und zu Beginn des Abends, dann die anderen."""
     for ziel, n in zip(uhren, (0, 0, 1, 2)) if namen else ():
         uhr = next((u for u in sorted(plan) if u >= ziel and (u < "12:00") == (ziel < "12:00")
                     and plan[u] not in namen), None)
@@ -214,7 +228,7 @@ def programm(tag, verlauf):
     if plan is None:
         raise matrix_ki.KiFehler("Programm der KI nicht brauchbar")
     d = matrix_ki.json_lesen(antwort)
-    szenen = matrix_szene.heute_gueltige(tag)
+    szenen = szenen_heute(tag)
     return {"tag": tag.isoformat(), "motto": matrix_wunsch.saeubern(str(d.get("motto") or ""), 80),
             "grund": matrix_wunsch.saeubern(str(d.get("grund") or ""), 250), "wetter": lage, "szenen": szenen,
             "plan": szenen_einsetzen(plan, list(szenen))}

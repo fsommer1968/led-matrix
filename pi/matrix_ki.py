@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gemeinsamer Zugang zur KI für Blindtest, Szenen und Tagesregie.
+"""Gemeinsamer Zugang zur KI für Blindtest und Tagesregie.
 
 Dieselben Einstellungen wie die Animation auf Anruf: WUNSCH_KI_… aus /etc/matrix-wunsch.env (OpenAI-artige
 Schnittstelle, Schlüssel nur auf dem Pi). Auf einem Rechner ohne Schlüssel geht die Frage über SSH an den Pi

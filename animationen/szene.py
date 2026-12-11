@@ -14,10 +14,7 @@ import math
 
 import baukasten as bk
 from basis import GELB, ORANGE, WEISS, Bild, mischen
-from figuren import FIGUREN
-from szene_figuren import FIGUREN as MEHR
 
-ALLE = {**FIGUREN, **MEHR}
 R, L = dict(blick="rechts"), dict(blick="links")
 
 
@@ -48,7 +45,7 @@ def szene(hintergrund, figuren, effekte=(), wetter="klar", extra=None, hinten=No
             if hinten:
                 hinten(bild, f, leer)
             for x in figuren:
-                bk.figur_zeichnen(bild, f, x, fuss, ALLE)
+                bk.figur_zeichnen(bild, f, x, fuss)
             for e in effekte:
                 bk.effekt_zeichnen(bild, f, e)
             if extra:

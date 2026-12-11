@@ -1,34 +1,14 @@
 # KI für die Matrix
 
-Drei Dinge, alle mit demselben KI-Zugang wie die [Animation auf Anruf](WUNSCH.md) (`WUNSCH_KI_…`, OpenAI-artige
+Zwei Dinge, beide mit demselben KI-Zugang wie die [Animation auf Anruf](WUNSCH.md) (`WUNSCH_KI_…`, OpenAI-artige
 Schnittstelle, Modell muss Bilder verstehen):
 
 | | Programm | wann |
 |---|---|---|
-| **Szenen des Tages** | `matrix_szene.py` | nachts um 03:30 |
 | **Tagesregie** | `matrix_regie.py` | morgens um 05:20 |
-| **Blindtest** | `matrix_blindtest.py`, `werkzeug/blindtest.py` | bei jeder Szene, sonst von Hand |
+| **Blindtest** | `matrix_blindtest.py`, `werkzeug/blindtest.py` | von Hand, für neue Animationen |
 
 Fällt die KI aus oder liefert sie Unbrauchbares, läuft die Matrix nach dem Wechselplan.
-
-## Szenen des Tages
-
-```
-KI → Drehbücher (JSON) → Baukasten prüft und zeichnet → Blindtest → Kritik → gifs/ki_szene…_64x16.gif
-```
-
-- Die KI zeichnet nicht, sie schreibt nur ein Drehbuch: Hintergrund, Wetter, Figuren, Wege, Effekte. Zur Wahl steht,
-  was `animationen/baukasten.py` und `animationen/figuren.py` hergeben (`baukasten.py --katalog`).
-- `baukasten.pruefen()` lehnt alles Unbekannte und Unmögliche ab (plötzlich auftauchende Figuren, zu schnell, Figuren
-  ineinander, zu groß …). Die Fehler gehen zurück an die KI.
-- Qualität geht vor Menge. Je Nacht schreibt die KI zwanzig Geschichten. Eine Szene muss den Blindtest zweimal mit
-  Note 2 bestehen und danach eine strenge Kritik (verständlich, sauber, reizvoll; Mindestpunkte `MINDESTENS` in
-  `matrix_szene.py`). Sonst sieht die KI ihr eigenes Bild samt Kritik und darf zweimal nachbessern. Gezeigt werden
-  höchstens die drei besten; besteht keine, gibt es an dem Tag keine.
-- Die Szenen laufen nur an dem Tag, für den sie entstanden sind (Plätze: `SZENE_UM` in `matrix_regie.py`). Die der
-  letzten 60 Tage liegen samt Drehbuch in `/var/lib/matrix-waechter/szenen`.
-
-Ausprobieren: `matrix_szene.py probe ORDNER 3` (drei Geschichten). Eine neue Figur kommt als Pixelbild in `figuren.py`.
 
 ## Tagesregie
 
@@ -40,6 +20,8 @@ Ausprobieren: `matrix_szene.py probe ORDNER 3` (drei Geschichten). Eine neue Fig
 - Adventskranz, Adventskalender, Nikolaus und Neujahr behalten ihre Plätze. Am 24.12., 31.12. und 1.1. gibt es
   keine Regie. Wünsche per Anruf gehen vor.
 - Das Programm steht in `/var/lib/matrix-waechter/regie.json` und gilt nur an diesem Tag.
+- Eigene Animationen für einen bestimmten Tag: `/var/lib/matrix-waechter/szene.json` mit
+  `{"tag": "2026-12-24", "szenen": {"kamin": "Titel"}}`. Sie bekommen an diesem Tag die Plätze `SZENE_UM`.
 
 `matrix_regie.py zeigen` zeigt das geltende Programm, `vorbei` löscht es (dann gilt sofort der Wechselplan).
 
@@ -60,4 +42,4 @@ Die KI ist strenger als ein Mensch, der die Bewegung sieht. Eine 0 oder 1 heißt
 `werkzeug/ki_einspielen.sh` (zurück: `werkzeug/ki_einspielen.sh zurueck`). Der KI-Zugang kommt von
 `werkzeug/wunsch_einspielen.sh zugang`.
 
-Mitlesen: `journalctl -u matrix-szene -u matrix-regie`. Tests: `.venv/bin/python -m unittest pi/test_ki.py`.
+Mitlesen: `journalctl -u matrix-regie`. Tests: `.venv/bin/python -m unittest pi/test_ki.py`.

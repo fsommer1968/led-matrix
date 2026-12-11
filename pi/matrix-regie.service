@@ -1,6 +1,6 @@
 [Unit]
 Description=Matrix: Tagesregie (KI stellt das Programm für heute zusammen)
-After=network-online.target matrix-szene.service
+After=network-online.target
 Wants=network-online.target
 
 [Service]

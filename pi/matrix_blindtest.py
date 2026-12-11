@@ -5,8 +5,8 @@
 2. In einer zweiten Frage (ohne Bilder) wird diese Beschreibung mit dem gemeinten Motiv verglichen:
    3 = Motiv und Handlung erkannt, 2 = Motiv erkannt, 1 = nur teilweise, 0 = nicht erkannt.
 
-Das gemeinte Motiv kennt die erste Frage nicht – auch keinen Dateinamen. Benutzt von werkzeug/blindtest.py
-(neue Animationen vor dem Eintragen) und matrix_szene.py (Szenen aus dem Baukasten).
+Das gemeinte Motiv kennt die erste Frage nicht – auch keinen Dateinamen. Benutzt von werkzeug/blindtest.py,
+vor dem Eintragen neuer Animationen.
 """
 import io
 
