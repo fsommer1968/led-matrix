@@ -217,7 +217,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 172 | riesenschneeball | WINTER_NEU | Kinder im Schnee | Kinder rollen eine Schneekugel den Hang hinab, sie wird riesig und nimmt alle drei mit | Fable xhigh | eingespielt |
 | 173 | herbergssuche | WEIHNACHT_NEU | Heilige Nacht | Maria auf dem Esel und Josef klopfen an Türen, Kopfschütteln, der letzte Wirt zeigt mit der Laterne zum Stall | Fable xhigh | eingespielt |
 | 174 | weihnachtsmann_urlaub | SILVESTER_NEU | Zwischen den Jahren | Nach dem Fest liegt der Weihnachtsmann im Liegestuhl am Strand, die Rentiere planschen im Meer | Fable xhigh | eingespielt |
-| 175 | glockenspiel | FEST_NEU | Weihnachtsmarkt | Die Rathausuhr schlägt, Türchen gehen auf, die Figuren des Glockenspiels drehen ihre Runde |  | offen |
+| 175 | glockenspiel | FEST_NEU | Weihnachtsmarkt | Die Rathausuhr schlägt, Türchen gehen auf, die Figuren des Glockenspiels drehen ihre Runde | Opus 5.5 | eingespielt |
 | 176 | wolf | WINTER_NEU | Hoher Norden | Wolf heult auf dem Hügel vor dem Vollmond, von ferne antwortet ein zweiter und kommt dazu | Opus 5.5 | eingespielt |
 | 177 | frau_holle | WINTER_NEU | Märchen | Frau Holle schüttelt am Wolkenfenster die Betten aus, Federn werden zu Flocken, unten wird das Dorf weiß |  | offen |
 | 178 | auto_freikratzen | WINTER_NEU | Im verschneiten Dorf | Die Scheibe wird freigekratzt, ein Guckloch entsteht, das Auto fährt los und die Schneehaube rutscht auf die Scheibe |  | offen |
@@ -228,7 +228,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 183 | schaukelpferd | FEST_NEU | Weihnachtsstube | Kind reitet auf dem Schaukelpferd, immer wilder, die Mähne fliegt, es reißt die Arme hoch |  | offen |
 | 184 | himmelsampel | FEST_NEU | Beim Weihnachtsmann | Schlittenstau am Nachthimmel vor einer roten Ampel, sie springt auf Grün, alle sausen los | Opus 5.5 | eingespielt |
 | 185 | polonaise | SILVESTER_NEU | Silvesternacht | Eine Polonaise zieht durchs Wohnzimmer, wird länger und länger, am Ende hängt der Hund daran | Opus 5.5 | eingespielt |
-| 186 | biber | WINTER_NEU | Tiere im Winterwald | Biber nagt am Stamm, Späne fliegen, der Baum fällt aufs Eis, er zieht ihn zum Bau |  | offen |
+| 186 | biber | WINTER_NEU | Tiere im Winterwald | Biber nagt am Stamm, Späne fliegen, der Baum fällt aufs Eis, er zieht ihn zum Bau | Opus 5.5 | eingespielt |
 | 187 | waffeleisen | FEST_NEU | Weihnachtsbäckerei | Teig ins Waffeleisen, Deckel zu, Dampf – eine Herzwaffel kommt heraus, Puderzucker schneit darauf |  | offen |
 | 188 | schnapsbrenner | HEIMAT | Schwarzwald | Kupferne Brennblase über dem Feuer, Tropfen fallen ins Glas, der Brenner probiert und bekommt eine rote Nase |  | offen |
 | 189 | schlittenschanze | WINTER_NEU | Kinder im Schnee | Kinder klopfen eine Schanze fest, der Schlitten hebt ab, fliegt weit und landet im Schneehaufen | Opus 5.5 | eingespielt |
@@ -241,10 +241,10 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 196 | himmelsbaeckerei | FEST_NEU | Am Himmel | Engel schieben Bleche in die Wolke, der Abendhimmel färbt sich rosa, Sternplätzchen kommen heraus |  | offen |
 | 197 | warten_aufs_christkind | WEIHNACHT_NEU | Heiligabend zu Hause | Kind im Schlafanzug schaut immer wieder aus dem Fenster, schläft am Fensterbrett ein – da zieht der Schlitten vorbei | Opus 5.5 | eingespielt |
 | 198 | baum_schief | FEST_NEU | Weihnachtsstube | Der Baum steht schief, Papa keilt, er kippt zur anderen Seite, am Ende hält ihn eine Schnur an der Wand | Opus 5.5 | eingespielt |
-| 199 | weihnachtsmann_friseur | FEST_NEU | Beim Weihnachtsmann | Weihnachtsmann beim Friseur: der Bart wird gestutzt und geföhnt und steht ab wie eine Wolke |  | offen |
+| 199 | weihnachtsmann_friseur | FEST_NEU | Beim Weihnachtsmann | Weihnachtsmann beim Friseur: der Bart wird gestutzt und geföhnt und steht ab wie eine Wolke | Opus 5.5 | eingespielt |
 | 200 | knallbonbon | SILVESTER_NEU | Silvesternacht | Zwei ziehen am Knallbonbon, Knall – eine Papierkrone und ein kleines Spielzeug fliegen heraus | Opus 5.5 | eingespielt |
 | 201 | waschbaer | WINTER_NEU | Tiere im Winterwald | Waschbär klettert nachts ans Vogelfutter, die Hoflampe geht an, er erstarrt mit vollen Backen | Opus 5.5 | eingespielt |
-| 202 | dominosteine | FEST_NEU | Weihnachtsbäckerei | Lebkuchen, Gelee und Marzipan werden gestapelt, Schokolade fließt darüber, ein Würfel wird angebissen |  | offen |
+| 202 | dominosteine | FEST_NEU | Weihnachtsbäckerei | Lebkuchen, Gelee und Marzipan werden gestapelt, Schokolade fließt darüber, ein Würfel wird angebissen | Opus 5.5 | eingespielt |
 | 203 | sessellift | HEIMAT | Schwarzwald | Sessel schweben über die verschneiten Tannen, ein Handschuh fällt herunter, unten trägt ihn der Fuchs davon |  | offen |
 | 204 | schneelaterne | WINTER_NEU | Kinder im Schnee | Schneebälle werden zum Kegel gestapelt, eine Kerze kommt hinein, es leuchtet warm aus allen Ritzen | Opus 5.5 | eingespielt |
 | 205 | skiurlaub_stau | SILVESTER_NEU | Zwischen den Jahren | Autos mit Dachboxen stehen im Stau, der Schnee türmt sich auf den Dächern, es geht ruckweise voran |  | offen |
@@ -266,7 +266,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 221 | eispalast | WINTER_NEU | Märchen | Ein Eispalast wächst Kristall für Kristall aus dem Schnee, Türme und Tor, das Nordlicht spiegelt sich darin |  | offen |
 | 222 | sternwarte | WINTER_NEU | Im verschneiten Dorf | Die Kuppel der Sternwarte öffnet sich, das Fernrohr schwenkt, im Rund erscheint groß der Saturn mit seinen Ringen | Opus 5.5 | eingespielt |
 | 223 | puppenhaus | WEIHNACHT_NEU | Heiligabend zu Hause | Papa schraubt nachts das Puppenhaus zusammen, es steht – eine Schraube bleibt übrig, er steckt sie ein |  | offen |
-| 224 | kakao | FEST_NEU | Weihnachtsstube | Kakao wird in die Tasse gegossen, Marshmallows plumpsen hinein, der Dampf formt ein Herz |  | offen |
+| 224 | kakao | FEST_NEU | Weihnachtsstube | Kakao wird in die Tasse gegossen, Marshmallows plumpsen hinein, der Dampf formt ein Herz | Opus 5.5 | eingespielt |
 | 225 | verflogen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann dreht ratlos die Karte, landet – und steht zwischen lauter Pinguinen, die auf den Sack zeigen | Opus 5.5 | eingespielt |
 | 226 | neujahrsmorgen | SILVESTER_NEU | Silvesternacht | Stille Straße am Neujahrsmorgen, ein Besen kehrt Konfetti und Raketenstöcke zusammen, ein letzter Böller knallt |  | offen |
 | 227 | fledermaus | WINTER_NEU | Tiere im Winterwald | Fledermäuse hängen im Winterschlaf in der Höhle, ein Tropfen fällt, eine gähnt und wickelt sich wieder ein |  | offen |
@@ -294,7 +294,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 249 | handschuh | WINTER_NEU | Kinder im Schnee | Ein verlorener Handschuh liegt im Schnee, eine Maus zieht ein, bald schaut aus dem Daumen eine zweite | Opus 5.5 | eingespielt |
 | 250 | kaminstruempfe | FEST_NEU | Weihnachtsstube | Strümpfe am Kaminsims füllen sich einer nach dem anderen, aus dem mit dem Loch fällt alles wieder heraus | Opus 5.5 | eingespielt |
 | 251 | teddy_naehen | FEST_NEU | Beim Weihnachtsmann | Ein Teddy bekommt das zweite Auge angenäht, blinzelt, wird gedrückt und kommt ins Regal |  | offen |
-| 252 | unter_dem_eis | WINTER_NEU | Tiere im Winterwald | Schnitt durch den Weiher: oben kratzen Schlittschuhe übers Eis, unten schauen die Karpfen verwundert hinauf |  | offen |
+| 252 | unter_dem_eis | WINTER_NEU | Tiere im Winterwald | Schnitt durch den Weiher: oben kratzen Schlittschuhe übers Eis, unten schauen die Karpfen verwundert hinauf | Opus 5.5 | eingespielt |
 | 253 | dorfbrunnen | HEIMAT | Schwarzwald | Der Dorfbrunnen friert zu, am Rohr wächst ein Eiszapfen bis ins Becken, ein Spatz pickt daran |  | offen |
 | 254 | laternenumzug | WINTER_NEU | Kinder im Schnee | Kinder ziehen mit bunten Laternen durch die Dämmerung, eine schaukelt wild, die Lichter spiegeln sich im Schnee | Opus 5.5 | eingespielt |
 | 255 | wichteltuer | FEST_NEU | Weihnachtsstube | Nachts geht die winzige Tür an der Fußleiste auf, ein Wichtel stellt ein Päckchen hin und huscht zurück | Opus 5.5 | eingespielt |
@@ -308,7 +308,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 263 | blockfloete | FEST_NEU | Weihnachtsstube | Kind spielt Blockflöte, schiefe Noten fliegen, der Hund legt die Pfoten über die Ohren, Oma klatscht | Opus 5.5 | eingespielt |
 | 264 | spuren | WINTER_NEU | Tiere im Winterwald | Spuren erscheinen nacheinander im Schnee – Hase, Vogel, Fuchs – am Ende sitzt der Fuchs ratlos vor dem Hasenbau | Opus 5.5 | eingespielt |
 | 265 | eismaschine | WINTER_NEU | Kinder im Schnee | Die Eismaschine zieht spiegelglatte Bahnen über die zerkratzte Eisbahn, die Kinder warten an der Bande |  | offen |
-| 266 | siebenschlaefer | WINTER_NEU | Tiere im Winterwald | Siebenschläfer schläft eingerollt im verschneiten Vogelkasten, dreht sich um und zieht den Schwanz über die Nase |  | offen |
+| 266 | siebenschlaefer | WINTER_NEU | Tiere im Winterwald | Siebenschläfer schläft eingerollt im verschneiten Vogelkasten, dreht sich um und zieht den Schwanz über die Nase | Opus 5.5 | eingespielt |
 | 267 | eichelhaeher | WINTER_NEU | Tiere im Winterwald | Eichelhäher versteckt Eicheln im Schnee, hinter seinem Rücken gräbt das Eichhörnchen sie wieder aus |  | offen |
 | 268 | bienenstock | WINTER_NEU | Tiere im Winterwald | Bienenkasten unter der Schneehaube im Schnitt: drinnen drängt sich die Traube zusammen und summt sich warm |  | offen |
 | 269 | rehe | WINTER_NEU | Tiere im Winterwald | Rehe scharren am Waldrand den Schnee weg, heben die Köpfe, beim Davonspringen leuchten die weißen Spiegel | Opus 5.5 | eingespielt |

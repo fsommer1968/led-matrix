@@ -551,6 +551,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`amaryllis`](vorschau/amaryllis_64x16_vorschau.gif) | Advent | Die Amaryllis | 57.9 |
 | [`narwal`](vorschau/narwal_64x16_vorschau.gif) | Winter | Das Duell der Narwale | 74.6 |
 | [`zuckerwatte`](vorschau/zuckerwatte_64x16_vorschau.gif) | Advent | Zuckerwatte | 66.7 |
+| [`dominosteine`](vorschau/dominosteine_64x16_vorschau.gif) | Advent | Die Dominosteine | 63.5 |
+| [`kakao`](vorschau/kakao_64x16_vorschau.gif) | Advent | Bad im Kakao | 60.8 |
+| [`weihnachtsmann_friseur`](vorschau/weihnachtsmann_friseur_64x16_vorschau.gif) | Advent | Beim Friseur | 68.8 |
+| [`unter_dem_eis`](vorschau/unter_dem_eis_64x16_vorschau.gif) | Winter | Unter dem Eis | 57.2 |
+| [`biber`](vorschau/biber_64x16_vorschau.gif) | Winter | Der Biber | 73.1 |
+| [`glockenspiel`](vorschau/glockenspiel_64x16_vorschau.gif) | Advent | Das Glockenspiel | 72.8 |
+| [`siebenschlaefer`](vorschau/siebenschlaefer_64x16_vorschau.gif) | Winter | Der Siebenschläfer | 61.5 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

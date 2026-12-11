@@ -550,6 +550,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`amaryllis`](vorschau/amaryllis_64x16_vorschau.gif) | Advent | the amaryllis | 57.9 |
 | [`narwal`](vorschau/narwal_64x16_vorschau.gif) | Winter | the duel of the narwhals | 74.6 |
 | [`zuckerwatte`](vorschau/zuckerwatte_64x16_vorschau.gif) | Advent | candyfloss | 66.7 |
+| [`dominosteine`](vorschau/dominosteine_64x16_vorschau.gif) | Advent | the dominoes | 63.5 |
+| [`kakao`](vorschau/kakao_64x16_vorschau.gif) | Advent | a bath in cocoa | 60.8 |
+| [`weihnachtsmann_friseur`](vorschau/weihnachtsmann_friseur_64x16_vorschau.gif) | Advent | at the barber's | 68.8 |
+| [`unter_dem_eis`](vorschau/unter_dem_eis_64x16_vorschau.gif) | Winter | under the ice | 57.2 |
+| [`biber`](vorschau/biber_64x16_vorschau.gif) | Winter | the beaver | 73.1 |
+| [`glockenspiel`](vorschau/glockenspiel_64x16_vorschau.gif) | Advent | the carillon | 72.8 |
+| [`siebenschlaefer`](vorschau/siebenschlaefer_64x16_vorschau.gif) | Winter | the dormouse | 61.5 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

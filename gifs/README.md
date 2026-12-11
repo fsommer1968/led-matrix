@@ -66,6 +66,10 @@ Nachts schwebt das Christkind mit goldenen Locken und kleinen Flügeln über das
 Ein goldgelber Christstollen gleitet dampfend aus dem Ofen. Er wird zweimal mit Butter bestrichen und dann dick mit Puderzucker bestäubt.  
 *A golden Christmas stollen slides steaming out of the oven. It is brushed twice with butter and then dusted thickly with icing sugar.*
 
+**[`dominosteine`](dominosteine_64x16.gif)** · 63.5 KB · [Vorschau / preview](../vorschau/dominosteine_64x16_vorschau.gif)  
+Der Wichtel stupst den ersten Dominostein an, und alle kippen der Reihe nach um. Der letzte trifft den Schalter – da geht der Christbaum an.  
+*The elf nudges the first domino sweet, and one after another they all fall over. The last one hits the switch – and the Christmas tree lights up.*
+
 **[`drehorgel`](drehorgel_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/drehorgel_64x16_vorschau.gif)  
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
 *At the snowy Christmas market an organ grinder in a top hat turns the crank of his red barrel organ, the punched tape runs and colourful notes rise. A child throws a coin into the hat and dances, and he lifts his hat in thanks.*
@@ -94,6 +98,10 @@ Vor dem offenen Kleiderschrank liegt ein Haufen bunter Pakete; Mama im grünen K
 Beim Weihnachtsmann sausen bunte Pakete über eine lange Rutsche ins Lager und landen auf dem Stapel. Nach dem fünften rutscht der Wichtel selbst hinterher.  
 *At Santa's workshop colourful parcels whizz down a long slide into the store room and land on the pile. After the fifth, the elf slides down after them.*
 
+**[`glockenspiel`](glockenspiel_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/glockenspiel_64x16_vorschau.gif)  
+Auf dem Glockenspiel drehen sich die Figuren im Kreis. Nur der kleine Wichtel läuft vergnügt in die falsche Richtung.  
+*On the carillon the figures walk in a circle. Only the little elf happily walks the wrong way.*
+
 **[`gluehwein`](gluehwein_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/gluehwein_64x16_vorschau.gif)  
 Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuferin schöpft Glühwein in Tassen, zwei Besucher nehmen sie und stoßen an.  
 *An evening at the Christmas market: the pot is steaming at the mulled-wine stall. The vendor ladles wine into mugs, and two visitors take them and clink.*
@@ -101,6 +109,10 @@ Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuf
 **[`himmelsampel`](himmelsampel_64x16.gif)** · 61.4 KB · [Vorschau / preview](../vorschau/himmelsampel_64x16_vorschau.gif)  
 Am Nachthimmel stauen sich die Schlitten vor einer roten Ampel. Sie springt auf Grün, alle sausen los – nur das Rotkehlchen kommt wieder zu spät.  
 *Sleighs queue at a red traffic light in the night sky. It turns green and they all dash off – only the robin is late again.*
+
+**[`kakao`](kakao_64x16.gif)** · 60.8 KB · [Vorschau / preview](../vorschau/kakao_64x16_vorschau.gif)  
+In die große Tasse plumpsen zwei Marshmallows. Der Lebkuchenmann nimmt Anlauf, springt hinterher und badet im warmen Kakao.  
+*Two marshmallows plop into the big cup. The gingerbread man takes a run-up, jumps in after them and bathes in the warm cocoa.*
 
 **[`kaminstruempfe`](kaminstruempfe_64x16.gif)** · 67.2 KB · [Vorschau / preview](../vorschau/kaminstruempfe_64x16_vorschau.gif)  
 Die Strümpfe am Kamin füllen sich einer nach dem anderen. Nur aus dem mit dem Loch fällt alles wieder heraus – zur Freude der Maus.  
@@ -285,6 +297,10 @@ Ein Kind schreibt bei Kerzenschein eine Weihnachtskarte (nur Kringel, kein Text)
 **[`weihnachtsmann_anziehen`](weihnachtsmann_anziehen_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/weihnachtsmann_anziehen_64x16_vorschau.gif)  
 Am Morgen des großen Tages zieht sich der Weihnachtsmann an: Stiefel, Jacke, Mütze. Der Gürtel ist zu eng, er zieht den Bauch ein – und der Knopf springt ab.  
 *On the morning of the big day Santa gets dressed: boots, coat, hat. The belt is too tight, he pulls in his belly – and the button pops off.*
+
+**[`weihnachtsmann_friseur`](weihnachtsmann_friseur_64x16.gif)** · 68.8 KB · [Vorschau / preview](../vorschau/weihnachtsmann_friseur_64x16_vorschau.gif)  
+Beim Friseur kommt der lange Bart des Weihnachtsmanns ab. Doch ein kräftiges Niesen, und er ist wieder da.  
+*At the barber's, Santa's long beard comes off. But one mighty sneeze, and it is back again.*
 
 **[`weihnachtsmann_waage`](weihnachtsmann_waage_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/weihnachtsmann_waage_64x16_vorschau.gif)  
 Der Weihnachtsmann steigt auf die Waage und erschrickt. Dabei steht hinter ihm ein Wichtel mit drauf – da darf es doch noch ein Keks sein.  
@@ -527,6 +543,10 @@ Nachts am verschneiten Hang setzt unten ein Rettungswagen mit rotem Kreuz rückw
 **[`bernhardiner`](bernhardiner_64x16.gif)** · 59.1 KB · [Vorschau / preview](../vorschau/bernhardiner_64x16_vorschau.gif)  
 Ein Wanderer ist im Schnee stecken geblieben. Der Bernhardiner mit dem Fässchen findet ihn und schleckt ihm das Gesicht ab.  
 *A hiker is stuck in the snow. The St Bernard with its little barrel finds him and licks his face.*
+
+**[`biber`](biber_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/biber_64x16_vorschau.gif)  
+Der Biber nagt eine Tanne um und schleppt sie nach Hause. Bald leuchtet auf seiner Burg der schönste Christbaum am See.  
+*The beaver gnaws down a fir tree and drags it home. Soon the most beautiful Christmas tree on the lake is glowing on its lodge.*
 
 **[`bobfahren`](bobfahren_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/bobfahren_64x16_vorschau.gif)  
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  
@@ -996,6 +1016,10 @@ Links steht der Hof unter einem großen, verschneiten Walmdach, aus dem Kamin zi
 Ein Schwibbogen aus dem Erzgebirge steht im dunklen Fenster. Die sieben Kerzen gehen nacheinander an, der Scherenschnitt mit Bergleuten leuchtet warm, dann gehen sie wieder aus.  
 *A candle arch from the Ore Mountains stands in the dark window. Its seven candles light up one by one, the silhouette of miners glows warmly, and then they go out again.*
 
+**[`siebenschlaefer`](siebenschlaefer_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/siebenschlaefer_64x16_vorschau.gif)  
+Der Siebenschläfer schläft in seiner Baumhöhle. Der Wecker klingelt, er wirft ihn hinaus – und schnarcht weiter.  
+*The dormouse is asleep in its tree hollow. The alarm clock rings, it throws it out – and snores on.*
+
 **[`skifahrer`](skifahrer_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/skifahrer_64x16_vorschau.gif)  
 Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hinten bringt der Sessellift sie wieder nach oben.  
 *Two skiers slalom down through red and blue gates at night. Behind them the chairlift carries them back up.*
@@ -1111,6 +1135,10 @@ Ein Schwarzwälder Uhrenträger mit Filzhut und Wanderstock stapft im Mondschein
 **[`uhrmacher`](uhrmacher_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/uhrmacher_64x16_vorschau.gif)  
 Ein Uhrmacher mit Lupe im Auge setzt ein Uhrwerk zusammen, Zahnrad um Zahnrad. Zum Schluss greifen alle ineinander, das Pendel schwingt los, und das Glöckchen schlägt.  
 *A clockmaker with a loupe in his eye assembles a clock movement gear by gear. Finally they all mesh, the pendulum starts to swing and the little bell strikes.*
+
+**[`unter_dem_eis`](unter_dem_eis_64x16.gif)** · 57.2 KB · [Vorschau / preview](../vorschau/unter_dem_eis_64x16_vorschau.gif)  
+Ein Kind läuft Schlittschuh, und unter dem Eis schwimmen die Fische neugierig mit. Als es hinfällt, schauen sich alle an.  
+*A child goes ice skating, and under the ice the fish swim along curiously. When it falls over, they all look at each other.*
 
 **[`wal`](wal_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/wal_64x16_vorschau.gif)  
 Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fontäne. Er zeigt seine Schwanzflosse und taucht wieder ab, während Möwen kreisen.  
