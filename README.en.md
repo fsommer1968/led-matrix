@@ -570,6 +570,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`sessellift`](vorschau/sessellift_64x16_vorschau.gif) | Winter | the chairlift | 67.8 |
 | [`wetterhaeuschen`](vorschau/wetterhaeuschen_64x16_vorschau.gif) | Winter | the weather house | 75.4 |
 | [`neujahrsmorgen`](vorschau/neujahrsmorgen_64x16_vorschau.gif) | New Year's Eve | New Year's morning | 70.1 |
+| [`umtausch`](vorschau/umtausch_64x16_vorschau.gif) | New Year's Eve | the swap | 49.2 |
+| [`fledermaus`](vorschau/fledermaus_64x16_vorschau.gif) | Winter | awake too early | 70.8 |
+| [`crepes`](vorschau/crepes_64x16_vorschau.gif) | Advent | the flying crêpe | 67.3 |
+| [`skiurlaub_stau`](vorschau/skiurlaub_stau_64x16_vorschau.gif) | New Year's Eve | the traffic jam | 75.4 |
+| [`strassenbahn`](vorschau/strassenbahn_64x16_vorschau.gif) | Winter | the tram | 59.2 |
+| [`schokobrunnen`](vorschau/schokobrunnen_64x16_vorschau.gif) | Advent | the chocolate fountain | 66.9 |
+| [`bienenstock`](vorschau/bienenstock_64x16_vorschau.gif) | Winter | inside the beehive | 75.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

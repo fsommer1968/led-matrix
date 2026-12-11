@@ -571,6 +571,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`sessellift`](vorschau/sessellift_64x16_vorschau.gif) | Winter | Der Sessellift | 67.8 |
 | [`wetterhaeuschen`](vorschau/wetterhaeuschen_64x16_vorschau.gif) | Winter | Das Wetterhäuschen | 75.4 |
 | [`neujahrsmorgen`](vorschau/neujahrsmorgen_64x16_vorschau.gif) | Silvester | Neujahrsmorgen | 70.1 |
+| [`umtausch`](vorschau/umtausch_64x16_vorschau.gif) | Silvester | Der Umtausch | 49.2 |
+| [`fledermaus`](vorschau/fledermaus_64x16_vorschau.gif) | Winter | Zu früh aufgewacht | 70.8 |
+| [`crepes`](vorschau/crepes_64x16_vorschau.gif) | Advent | Der fliegende Crêpe | 67.3 |
+| [`skiurlaub_stau`](vorschau/skiurlaub_stau_64x16_vorschau.gif) | Silvester | Stau | 75.4 |
+| [`strassenbahn`](vorschau/strassenbahn_64x16_vorschau.gif) | Winter | Die Straßenbahn | 59.2 |
+| [`schokobrunnen`](vorschau/schokobrunnen_64x16_vorschau.gif) | Advent | Der Schokoladenbrunnen | 66.9 |
+| [`bienenstock`](vorschau/bienenstock_64x16_vorschau.gif) | Winter | Im Bienenstock | 75.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

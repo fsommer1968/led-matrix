@@ -66,6 +66,10 @@ Nachts schwebt das Christkind mit goldenen Locken und kleinen Flügeln über das
 Ein goldgelber Christstollen gleitet dampfend aus dem Ofen. Er wird zweimal mit Butter bestrichen und dann dick mit Puderzucker bestäubt.  
 *A golden Christmas stollen slides steaming out of the oven. It is brushed twice with butter and then dusted thickly with icing sugar.*
 
+**[`crepes`](crepes_64x16.gif)** · 67.3 KB · [Vorschau / preview](../vorschau/crepes_64x16_vorschau.gif)  
+Der Koch wirft den Crêpe immer höher. Beim dritten Mal kommt er lange nicht herunter – und landet dann dem Hund auf dem Kopf.  
+*The cook tosses the crêpe higher and higher. The third time it takes ages to come down – and then lands on the dog's head.*
+
 **[`dominosteine`](dominosteine_64x16.gif)** · 63.5 KB · [Vorschau / preview](../vorschau/dominosteine_64x16_vorschau.gif)  
 Der Wichtel stupst den ersten Dominostein an, und alle kippen der Reihe nach um. Der letzte trifft den Schalter – da geht der Christbaum an.  
 *The elf nudges the first domino sweet, and one after another they all fall over. The last one hits the switch – and the Christmas tree lights up.*
@@ -233,6 +237,10 @@ Die ganze Matrix ist die Waschhalle, links und rechts parken eine blaue und eine
 **[`schmied`](schmied_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
 Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die auflodernden Flammen, bis er gelb glüht, und schlägt ihn dann am Amboss mit sechs Hammerschlägen unter sprühenden Funken zum Hufeisen. Er taucht das rot glühende Eisen in den Wassertrog, Dampf zischt auf, dann hält er das stahlblaue Hufeisen blinkend hoch und wirft es in die Kiste. Zum Schluss geht er zurück zur Esse und schiebt den nächsten Stab in die Glut.  
 *A blacksmith in a green tunic holds an iron bar into the flaring flames of the stone forge until it glows yellow, then hammers it on the anvil into a horseshoe with six blows while sparks fly. He plunges the red-hot shoe into the water trough, steam hisses up, then he holds up the steel-blue horseshoe as it glints and tosses it into the crate. Finally he walks back to the forge and pushes the next bar into the embers.*
+
+**[`schokobrunnen`](schokobrunnen_64x16.gif)** · 66.9 KB · [Vorschau / preview](../vorschau/schokobrunnen_64x16_vorschau.gif)  
+Am Schokoladenbrunnen werden Erdbeeren eingetaucht. Die Maus schaut von oben zu, rutscht ab und kommt als Schokoladenmaus wieder heraus.  
+*Strawberries are dipped into the chocolate fountain. The mouse watches from the top, slips and comes out as a chocolate mouse.*
 
 **[`spekulatius`](spekulatius_64x16.gif)** · 57.7 KB · [Vorschau / preview](../vorschau/spekulatius_64x16_vorschau.gif)  
 Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen Windmühle und Pferd. Im Ofen backen sie von blass zu goldgelb.  
@@ -564,6 +572,10 @@ Ein Wanderer ist im Schnee stecken geblieben. Der Bernhardiner mit dem Fässchen
 Der Biber nagt eine Tanne um und schleppt sie nach Hause. Bald leuchtet auf seiner Burg der schönste Christbaum am See.  
 *The beaver gnaws down a fir tree and drags it home. Soon the most beautiful Christmas tree on the lake is glowing on its lodge.*
 
+**[`bienenstock`](bienenstock_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/bienenstock_64x16_vorschau.gif)  
+Im Bienenstock kuscheln sich alle zu einem warmen Knäuel zusammen. Eine fliegt kurz hinaus und kommt mit einer Schneeflocke zurück.  
+*In the beehive they all snuggle up into a warm ball. One flies out for a moment and comes back with a snowflake.*
+
 **[`bobfahren`](bobfahren_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/bobfahren_64x16_vorschau.gif)  
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  
 *Two children push off their red two-man bob, jump in and race down the ice channel at night. The bob leans into the steep curve, the chequered flag waves at the finish and everyone cheers.*
@@ -655,6 +667,10 @@ Zwei Wanderer stemmen sich im dunklen Schneetreiben vornübergebeugt den Hang zu
 **[`fischotter`](fischotter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
 Zwei Fischotter rutschen nacheinander bäuchlings eine hellblaue Eisbahn im verschneiten Hang hinunter und platschen mit aufspritzender Gischt in den Teich. Ihre Köpfe mit hellen Schnauzen tauchen auf, schauen und blinzeln, dann steigen beide ans Ufer und hoppeln mit krummem Rücken die Bahn wieder hinauf aus dem Bild. Vorn stehen zwei kleine Tannen, über dem Wasser der Mond.  
 *Two otters slide belly-down one after the other along a pale blue ice chute on a snowy slope and plunge into the pond with a burst of spray. Their heads with pale muzzles pop up, look around and blink, then both climb ashore and bound back up the chute with arched backs and out of the picture. Two small firs stand in the foreground, the moon hangs above the water.*
+
+**[`fledermaus`](fledermaus_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/fledermaus_64x16_vorschau.gif)  
+Die Fledermaus ist mitten im Winter aufgewacht und friert im Flug zum Eiszapfen. Der Hase haucht sie wieder warm.  
+*The bat has woken up in the middle of winter and freezes into an icicle in flight. The hare breathes on it until it is warm again.*
 
 **[`flockenfaenger`](flockenfaenger_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/flockenfaenger_64x16_vorschau.gif)  
 Ein Kind mit Bommelmütze steht abends im Schneefall und streckt die Zunge heraus. Die erste Flocke landet auf der Nase, die zweite verfehlt es, die dritte trifft – und das Kind hüpft vor Freude.  
@@ -1100,6 +1116,10 @@ Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert �
 Die Kuppel der Sternwarte öffnet sich, das Fernrohr schwenkt zum Himmel. Im Rund erscheint der Saturn – und jemand fliegt davor vorbei.  
 *The dome of the observatory opens and the telescope turns to the sky. Saturn appears in the round view – and somebody flies past in front of it.*
 
+**[`strassenbahn`](strassenbahn_64x16.gif)** · 59.2 KB · [Vorschau / preview](../vorschau/strassenbahn_64x16_vorschau.gif)  
+Mitten auf der Strecke geht der Straßenbahn der Strom aus. Da spannt der Weihnachtsmann kurzerhand sein Rentier davor.  
+*In the middle of the line the tram runs out of power. So Santa simply harnesses his reindeer to it.*
+
 **[`szene_angelglueck`](szene_angelglueck_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/szene_angelglueck_64x16_vorschau.gif)  
 Ein Pinguin angelt am Eisloch. Erst hat er einen Stiefel am Haken, dann taucht ein kleiner Heuler auf und wirft ihm einen Fisch zu.  
 *A penguin fishes at a hole in the ice. First it hooks a boot, then a baby seal pops up and throws it a fish.*
@@ -1394,6 +1414,10 @@ Zwei große Läufer mit Bommelmützen laufen durch die Winternacht am verschneit
 Von außen sieht man drei warm erleuchtete Fenster, dahinter feiern Leute mit Partyhüten. Eine Discokugel glitzert, sie tanzen, heben die Gläser und stoßen an.  
 *From outside you see three warmly lit windows with people in party hats celebrating behind them. A disco ball glitters as they dance, raise their glasses and clink.*
 
+**[`skiurlaub_stau`](skiurlaub_stau_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/skiurlaub_stau_64x16_vorschau.gif)  
+Alle wollen in den Skiurlaub, und nichts geht mehr. Da zieht gemütlich die Schnecke an allen vorbei.  
+*Everybody wants to go skiing, and nothing moves any more. Then the snail strolls past them all.*
+
 **[`spaziergang`](spaziergang_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/spaziergang_64x16_vorschau.gif)  
 Eine Familie stapft am späten Nachmittag durch die verschneiten Hügel, die Wintersonne sinkt. Der Hund tollt voraus, wälzt sich im Schnee und jagt einem Schneeball nach.  
 *A family trudges through the snowy hills late in the afternoon as the winter sun sets. The dog bounds ahead, rolls in the snow and chases a snowball.*
@@ -1425,6 +1449,10 @@ Auf dem gedeckten Silvestertisch wird die Tischbombe gezündet. Puff – Konfett
 **[`troete`](troete_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/troete_64x16_vorschau.gif)  
 Zwei Nachbarn mit Partyhütchen stehen sich im Profil gegenüber: Der linke bläst die Backe auf, seine rosa-gelbe Papiertröte rollt sich quer durchs Bild aus und trifft den rechten auf die Nase, die rot aufleuchtet. Der linke lacht, der rechte hebt seine türkis-lila Tröte an den Mund und trötet zurück. Jetzt hat der linke die rote Nase und setzt wieder an.  
 *Two neighbours in party hats face each other in profile: the one on the left puffs his cheek, his pink and yellow paper blower unrolls right across the picture and hits the other on the nose, which lights up red. The left one laughs, the right one lifts his turquoise and purple blower to his mouth and toots back. Now the left one has the red nose and takes aim again.*
+
+**[`umtausch`](umtausch_64x16.gif)** · 49.2 KB · [Vorschau / preview](../vorschau/umtausch_64x16_vorschau.gif)  
+Opa hat ein Skateboard bekommen und das Kind eine Schlafmütze. Sie schauen sich an und tauschen – jetzt passt es.  
+*Grandpa got a skateboard and the child a nightcap. They look at each other and swap – now it fits.*
 
 **[`wachsgiessen`](wachsgiessen_64x16.gif)** · 53.9 KB · [Vorschau / preview](../vorschau/wachsgiessen_64x16_vorschau.gif)  
 Der Silvesterbrauch mit Wachs statt Blei: Ein Wachsstück schmilzt im Löffel über der Kerze. Es zischt ins Wasser, erstarrt zu einer Figur und wird herausgehoben und gedeutet.  
