@@ -784,6 +784,10 @@ Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite
 Zwei Pinguine mit Zipfelmützen stehen auf dem Eis, einer bekommt einen Schneeball an den Kopf. Ein dritter rutscht auf dem Bauch quer durchs Bild, und die beiden hüpfen über ihn.  
 *Two penguins in pointy hats stand on the ice, and one gets a snowball to the head. A third slides through on its belly while the other two hop over it.*
 
+**[`pirouette`](pirouette_64x16.gif)** · 71.0 KB · [Vorschau / preview](../vorschau/pirouette_64x16_vorschau.gif)  
+Die Eiskunstläuferin dreht sich immer schneller, bis das Eis sprüht. Danach ist ihr schwindlig, und sie sitzt auf dem Po.  
+*The figure skater spins faster and faster until the ice sprays. Afterwards she is so dizzy that she ends up sitting on the ice.*
+
 **[`pistenraupe`](pistenraupe_64x16.gif)** · 69.7 KB · [Vorschau / preview](../vorschau/pistenraupe_64x16_vorschau.gif)  
 Nachts schiebt sich eine rote Pistenraupe mit Rundumlicht und Scheinwerfern den Skihang hinauf. Hinter ihr bleibt die Piste frisch und glatt präpariert zurück.  
 *At night a red snow groomer with a flashing beacon and headlights crawls up the ski slope. Behind it the piste is left freshly smoothed.*
@@ -811,6 +815,10 @@ Zwei schwarze Raben hüpfen im Dämmerlicht von links und rechts zu einer Nuss i
 **[`raeuchermann`](raeuchermann_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/raeuchermann_64x16_vorschau.gif)  
 Ein Räuchermännchen aus dem Erzgebirge mit hohem Hut und Pfeife steht auf der Fensterbank. Immer wieder glimmt es im Bauch auf, und ein Rauchkringel steigt aus seinem Mund und zieht davon.  
 *An incense smoker figure from the Ore Mountains with a tall hat and a pipe stands on the windowsill. Every so often it glows in its belly and a smoke ring rises from its mouth and drifts away.*
+
+**[`rehe`](rehe_64x16.gif)** · 69.0 KB · [Vorschau / preview](../vorschau/rehe_64x16_vorschau.gif)  
+Die Rehe scharren im Schnee nach Gras. Da knackt es – alle springen davon. Es war aber nur der kleine Hase.  
+*The deer scrape in the snow for grass. Something cracks – and they all leap away. But it was only the little hare.*
 
 **[`rentier`](rentier_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/rentier_64x16_vorschau.gif)  
 Ein großes Rentier galoppiert herein und bleibt stehen, seine Nase beginnt rot zu leuchten und die Lichter im Geweih gehen an. Dann galoppiert es mit einer Glitzerspur davon.  
@@ -984,6 +992,10 @@ Der Skikurs fährt brav hinter der Lehrerin her wie kleine Enten. Das letzte Kin
 Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit über den Aufsprunghang. Er landet im Telemark, und die Zuschauer jubeln mit ihm.  
 *At night a ski jumper sets off from the Black Forest ski jump and flies far down the landing slope. He lands in telemark style and the spectators cheer with him.*
 
+**[`snowboard`](snowboard_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/snowboard_64x16_vorschau.gif)  
+Ein Snowboarder springt über die Kante, dreht sich in der Luft und landet in einer Schneewolke. Das Publikum ist begeistert.  
+*A snowboarder leaps over the edge, spins in the air and lands in a cloud of snow. The audience is thrilled.*
+
 **[`spatzenbad`](spatzenbad_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/spatzenbad_64x16_vorschau.gif)  
 Zwei dicke Spatzen mit grauer Kappe, weißer Wange und schwarzem Latz sitzen im Schnee vor einem dunklen Waldsaum. Der linke hüpft in den Pulverschnee, taucht ein und flattert, dass weiße Schneewolken nach beiden Seiten stieben, dann plustert er sich zur Kugel auf und schüttelt sich. Der rechte hüpft dazu, beide baden gemeinsam in einer großen Schneewolke, plustern sich auf und hüpfen an ihre Plätze zurück.  
 *Two plump sparrows with grey caps, white cheeks and black bibs sit in the snow in front of a dark forest edge. The left one hops into the powder snow, dives in and flutters so that white clouds of snow burst out to both sides, then fluffs up into a ball and shakes itself. The right one hops over, both bathe together in a big cloud of snow, fluff up and hop back to their places.*
@@ -1003,6 +1015,10 @@ Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenste
 **[`sternschnuppen`](sternschnuppen_64x16.gif)** · 69.4 KB · [Vorschau / preview](../vorschau/sternschnuppen_64x16_vorschau.gif)  
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
 *A clear winter night over the forest: stars twinkle and the crescent moon crosses the sky. Shooting stars streak past while a fox trots through the snow.*
+
+**[`sternwarte`](sternwarte_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/sternwarte_64x16_vorschau.gif)  
+Die Kuppel der Sternwarte öffnet sich, das Fernrohr schwenkt zum Himmel. Im Rund erscheint der Saturn – und jemand fliegt davor vorbei.  
+*The dome of the observatory opens and the telescope turns to the sky. Saturn appears in the round view – and somebody flies past in front of it.*
 
 **[`szene_angelglueck`](szene_angelglueck_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/szene_angelglueck_64x16_vorschau.gif)  
 Ein Pinguin angelt am Eisloch. Erst hat er einen Stiefel am Haken, dann taucht ein kleiner Heuler auf und wirft ihm einen Fisch zu.  

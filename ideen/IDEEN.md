@@ -259,12 +259,12 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 214 | marder | WINTER_NEU | Tiere im Winterwald | Marder huscht über den Dachboden, klaut eine Christbaumkugel aus der Schachtel und rollt sie davon |  | offen |
 | 215 | spritzgebaeck | FEST_NEU | Weihnachtsbäckerei | Aus dem Fleischwolf kommt der Teig als Sternstrang, wird zu Kringeln gelegt und goldgelb gebacken |  | offen |
 | 216 | berghuette | HEIMAT | Schwarzwald | Wanderer stapft den Hang zur eingeschneiten Hütte hinauf, die Tür geht auf, Licht fällt heraus, Rauch steigt |  | offen |
-| 217 | snowboard | WINTER_NEU | Kinder im Schnee | Snowboarder fährt auf die Kante zu, springt, dreht sich einmal und landet mit einer Schneefahne |  | offen |
+| 217 | snowboard | WINTER_NEU | Kinder im Schnee | Snowboarder fährt auf die Kante zu, springt, dreht sich einmal und landet mit einer Schneefahne | Opus 5.5 | eingespielt |
 | 218 | baumabholung | SILVESTER_NEU | Zwischen den Jahren | Der Sammelwagen fährt durch die Straße, abgeschmückte Bäume fliegen auf die Ladefläche, der Stapel wächst |  | offen |
 | 219 | crepes | FEST_NEU | Weihnachtsmarkt | Teig wird auf der heißen Platte verstrichen, gewendet, bestreut und zum Dreieck gefaltet |  | offen |
 | 220 | eisberg | WINTER_NEU | Hoher Norden | Ein Stück bricht vom Eisberg, die Welle hebt eine Scholle, der Pinguin darauf surft davon | Opus 5.5 | eingespielt |
 | 221 | eispalast | WINTER_NEU | Märchen | Ein Eispalast wächst Kristall für Kristall aus dem Schnee, Türme und Tor, das Nordlicht spiegelt sich darin |  | offen |
-| 222 | sternwarte | WINTER_NEU | Im verschneiten Dorf | Die Kuppel der Sternwarte öffnet sich, das Fernrohr schwenkt, im Rund erscheint groß der Saturn mit seinen Ringen |  | offen |
+| 222 | sternwarte | WINTER_NEU | Im verschneiten Dorf | Die Kuppel der Sternwarte öffnet sich, das Fernrohr schwenkt, im Rund erscheint groß der Saturn mit seinen Ringen | Opus 5.5 | eingespielt |
 | 223 | puppenhaus | WEIHNACHT_NEU | Heiligabend zu Hause | Papa schraubt nachts das Puppenhaus zusammen, es steht – eine Schraube bleibt übrig, er steckt sie ein |  | offen |
 | 224 | kakao | FEST_NEU | Weihnachtsstube | Kakao wird in die Tasse gegossen, Marshmallows plumpsen hinein, der Dampf formt ein Herz |  | offen |
 | 225 | verflogen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann dreht ratlos die Karte, landet – und steht zwischen lauter Pinguinen, die auf den Sack zeigen | Opus 5.5 | eingespielt |
@@ -272,7 +272,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 227 | fledermaus | WINTER_NEU | Tiere im Winterwald | Fledermäuse hängen im Winterschlaf in der Höhle, ein Tropfen fällt, eine gähnt und wickelt sich wieder ein |  | offen |
 | 228 | schokobrunnen | FEST_NEU | Weihnachtsbäckerei | Der Schokoladenbrunnen fließt in Stufen, eine Erdbeere wird hineingehalten, ein Tropfen fällt |  | offen |
 | 229 | holzruecken | HEIMAT | Schwarzwald | Ein Rückepferd zieht einen Stamm durch den verschneiten Wald, Atemwolken, der Stamm zieht eine Furche | Opus 5.5 | eingespielt |
-| 230 | pirouette | WINTER_NEU | Kinder im Schnee | Eiskunstläuferin holt Schwung, dreht die Pirouette immer schneller, Eisfunken sprühen, Verbeugung |  | offen |
+| 230 | pirouette | WINTER_NEU | Kinder im Schnee | Eiskunstläuferin holt Schwung, dreht die Pirouette immer schneller, Eisfunken sprühen, Verbeugung | Opus 5.5 | eingespielt |
 | 231 | leuchtturm | WINTER_NEU | Hoher Norden | Leuchtturm im Schneesturm, der Lichtkegel streicht übers Meer, ein Fischerboot findet in den Hafen | Opus 5.5 | eingespielt |
 | 232 | schaufenster | FEST_NEU | Im verschneiten Dorf | Kind drückt die Nase am Schaufenster des Spielzeugladens platt, drinnen fährt ein Aufziehauto im Kreis |  | offen |
 | 233 | duftorange | FEST_NEU | Weihnachtsstube | Eine Orange wird Nelke für Nelke gespickt, Duftwellen steigen auf, sie kommt an ein rotes Band |  | offen |
@@ -311,4 +311,4 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 266 | siebenschlaefer | WINTER_NEU | Tiere im Winterwald | Siebenschläfer schläft eingerollt im verschneiten Vogelkasten, dreht sich um und zieht den Schwanz über die Nase |  | offen |
 | 267 | eichelhaeher | WINTER_NEU | Tiere im Winterwald | Eichelhäher versteckt Eicheln im Schnee, hinter seinem Rücken gräbt das Eichhörnchen sie wieder aus |  | offen |
 | 268 | bienenstock | WINTER_NEU | Tiere im Winterwald | Bienenkasten unter der Schneehaube im Schnitt: drinnen drängt sich die Traube zusammen und summt sich warm |  | offen |
-| 269 | rehe | WINTER_NEU | Tiere im Winterwald | Rehe scharren am Waldrand den Schnee weg, heben die Köpfe, beim Davonspringen leuchten die weißen Spiegel |  | offen |
+| 269 | rehe | WINTER_NEU | Tiere im Winterwald | Rehe scharren am Waldrand den Schnee weg, heben die Köpfe, beim Davonspringen leuchten die weißen Spiegel | Opus 5.5 | eingespielt |

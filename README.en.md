@@ -542,6 +542,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`heissluftballon`](vorschau/heissluftballon_64x16_vorschau.gif) | Winter | the hot-air balloon | 57.0 |
 | [`leuchtturm`](vorschau/leuchtturm_64x16_vorschau.gif) | Winter | the lighthouse | 72.4 |
 | [`kaminstruempfe`](vorschau/kaminstruempfe_64x16_vorschau.gif) | Advent | stockings by the fire | 67.2 |
+| [`sternwarte`](vorschau/sternwarte_64x16_vorschau.gif) | Winter | the observatory | 75.7 |
+| [`pirouette`](vorschau/pirouette_64x16_vorschau.gif) | Winter | the pirouette | 71.0 |
+| [`snowboard`](vorschau/snowboard_64x16_vorschau.gif) | Winter | the big jump | 70.8 |
+| [`rehe`](vorschau/rehe_64x16_vorschau.gif) | Winter | deer at the edge of the forest | 69.0 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
