@@ -557,6 +557,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`biber`](vorschau/biber_64x16_vorschau.gif) | Winter | the beaver | 73.1 |
 | [`glockenspiel`](vorschau/glockenspiel_64x16_vorschau.gif) | Advent | the carillon | 72.8 |
 | [`siebenschlaefer`](vorschau/siebenschlaefer_64x16_vorschau.gif) | Winter | the dormouse | 61.5 |
+| [`auto_freikratzen`](vorschau/auto_freikratzen_64x16_vorschau.gif) | Winter | the wrong car | 67.7 |
+| [`eisschnitzer`](vorschau/eisschnitzer_64x16_vorschau.gif) | Winter | the ice sculptor | 61.5 |
+| [`fackelabfahrt`](vorschau/fackelabfahrt_64x16_vorschau.gif) | Winter | the torchlight descent | 63.0 |
+| [`baumabholung`](vorschau/baumabholung_64x16_vorschau.gif) | New Year's Eve | tree collection | 55.4 |
+| [`schaukelpferd`](vorschau/schaukelpferd_64x16_vorschau.gif) | Advent | the rocking horse | 53.8 |
+| [`zinnsoldaten`](vorschau/zinnsoldaten_64x16_vorschau.gif) | Advent | the tin soldiers | 42.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

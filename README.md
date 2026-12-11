@@ -558,6 +558,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`biber`](vorschau/biber_64x16_vorschau.gif) | Winter | Der Biber | 73.1 |
 | [`glockenspiel`](vorschau/glockenspiel_64x16_vorschau.gif) | Advent | Das Glockenspiel | 72.8 |
 | [`siebenschlaefer`](vorschau/siebenschlaefer_64x16_vorschau.gif) | Winter | Der Siebenschläfer | 61.5 |
+| [`auto_freikratzen`](vorschau/auto_freikratzen_64x16_vorschau.gif) | Winter | Das falsche Auto | 67.7 |
+| [`eisschnitzer`](vorschau/eisschnitzer_64x16_vorschau.gif) | Winter | Der Eisschnitzer | 61.5 |
+| [`fackelabfahrt`](vorschau/fackelabfahrt_64x16_vorschau.gif) | Winter | Die Fackelabfahrt | 63.0 |
+| [`baumabholung`](vorschau/baumabholung_64x16_vorschau.gif) | Silvester | Baumabholung | 55.4 |
+| [`schaukelpferd`](vorschau/schaukelpferd_64x16_vorschau.gif) | Advent | Das Schaukelpferd | 53.8 |
+| [`zinnsoldaten`](vorschau/zinnsoldaten_64x16_vorschau.gif) | Advent | Die Zinnsoldaten | 42.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

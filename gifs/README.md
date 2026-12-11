@@ -218,6 +218,10 @@ Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schauk
 Der Sack vom Weihnachtsmann hat ein Loch, und hinter ihm purzeln die Geschenke aufs Dach. Zum Glück kommt der Wichtel mit dem Kescher.  
 *Santa's sack has a hole, and the presents tumble onto the roof behind him. Luckily the elf has brought a net.*
 
+**[`schaukelpferd`](schaukelpferd_64x16.gif)** · 53.8 KB · [Vorschau / preview](../vorschau/schaukelpferd_64x16_vorschau.gif)  
+Um Mitternacht springt das Schaukelpferd von seinen Kufen und galoppiert mit dem Teddy durch die Nacht. Am Morgen steht es wieder da, als wäre nichts gewesen.  
+*At midnight the rocking horse jumps off its rockers and gallops through the night with the teddy. In the morning it stands there again as if nothing had happened.*
+
 **[`schlitten_beladen`](schlitten_beladen_64x16.gif)** · 70.6 KB · [Vorschau / preview](../vorschau/schlitten_beladen_64x16_vorschau.gif)  
 Zwei Wichtel werfen Geschenke auf den Schlitten des Weihnachtsmanns, der Stapel wird ein wackliger Turm. Beim letzten Päckchen schwankt er bedrohlich, bevor die Plane darüber fliegt.  
 *Two elves toss presents onto Santa's sleigh until the stack becomes a wobbly tower. With the last parcel it sways dangerously before the tarpaulin is thrown over it.*
@@ -329,6 +333,10 @@ Auf der kleinen Bühne mit rotem Vorhang und Christbaum nimmt der Zauberer im vi
 **[`zimtsterne`](zimtsterne_64x16.gif)** · 52.6 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
 Blick von oben auf den Backtisch: Der blanke Ausstecher senkt sich auf die dunkle Teigbahn, trägt einen großen sechszackigen Stern heraus und lässt ein Sternloch zurück. Von oben läuft weißer Guss über den Stern, dann schiebt ihn der Heber aufs Blech, Stern für Stern. Liegen drei, funkeln sie kurz, das Blech fährt in den glühenden Ofen und ein leeres kommt nach.  
 *View from above onto the baking table: the shiny cutter comes down on the dark strip of dough, lifts out a large six-pointed star and leaves a star-shaped hole. White icing runs over the star from above, then the spatula slides it onto the tray, star by star. Once three are in place they sparkle briefly, the tray moves into the glowing oven and an empty one follows.*
+
+**[`zinnsoldaten`](zinnsoldaten_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/zinnsoldaten_64x16_vorschau.gif)  
+Fünf Zinnsoldaten marschieren im Gleichschritt. Der letzte bleibt bei der kleinen Tänzerin stehen – und schenkt ihr eine Blume.  
+*Five tin soldiers march in step. The last one turns back to the little dancer – and gives her a flower.*
 
 **[`zuckerwatte`](zuckerwatte_64x16.gif)** · 66.7 KB · [Vorschau / preview](../vorschau/zuckerwatte_64x16_vorschau.gif)  
 Die Zuckerwatte wächst und wächst, bis das Kind dahinter verschwindet. Es beißt sich einfach ein Loch hinein.  
@@ -528,6 +536,10 @@ Briefe mit Flügeln fliegen durch die Polarnacht zum roten Briefkasten am Nordpo
 Im Morgenrot steht ein Auerhahn auf einem verschneiten Ast, links pickt eine braune Henne im Schnee. Er reckt den Hals, stellt den Schwanz Feder um Feder zum blaugrauen Rad auf und balzt mit klappendem Schnabel, Atemwölkchen und einem Flattersprung; die Henne dreht sich um, schaut zu und hüpft näher. Dann wendet sie sich ab, der Hahn schaut ihr nach und legt das Rad zusammen.  
 *At dawn a capercaillie stands on a snow-covered branch while a brown hen pecks in the snow to the left. He stretches his neck, raises his tail feather by feather into a blue-grey fan and displays with a clicking beak, puffs of breath and a flutter jump; the hen turns round, watches and hops closer. Then she turns away, and he looks after her and folds his fan.*
 
+**[`auto_freikratzen`](auto_freikratzen_64x16.gif)** · 67.7 KB · [Vorschau / preview](../vorschau/auto_freikratzen_64x16_vorschau.gif)  
+Opa schaufelt und kratzt das Auto frei. Da steigt die Nachbarin ein und fährt davon – seins steht noch daneben.  
+*Grandpa digs and scrapes the car free. Then the neighbour gets in and drives away – his own is still standing next to it.*
+
 **[`baeckerei`](baeckerei_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/baeckerei_64x16_vorschau.gif)  
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
 *Early morning in the snowy village, the lights come on in the bakery. The baker puts pretzels and a plaited loaf in the window, customers with milk cans fetch their bread, and once everything is sold the light goes out again.*
@@ -600,6 +612,10 @@ Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken g
 Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See und springen dabei. Laternen spiegeln sich im Eis, über dem See hängt eine Lichterkette.  
 *Two skaters with fluttering scarves glide in circles on the frozen lake, each doing a jump. Lanterns reflect in the ice, and fairy lights hang above the lake.*
 
+**[`eisschnitzer`](eisschnitzer_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/eisschnitzer_64x16_vorschau.gif)  
+Aus dem Eisblock wird Stück für Stück ein Pinguin. Da kommt ein echter vorbei und hält die Figur für seinen Bruder.  
+*Piece by piece the block of ice turns into a penguin. A real one comes by and takes the sculpture for its brother.*
+
 **[`eisstock`](eisstock_64x16.gif)** · 67.9 KB · [Vorschau / preview](../vorschau/eisstock_64x16_vorschau.gif)  
 Zwei Spieler schießen beim Eisstockschießen ihre Stöcke zur gelben Daube. Der erste Stock bleibt dicht davor liegen, der zweite stößt ihn weg – Jubel und Kopfschütteln.  
 *Two players take turns at Bavarian curling, sliding their stocks towards the yellow target. The first stops right next to it, the second knocks it away – cheers and head-shaking.*
@@ -619,6 +635,10 @@ Ein großer Elch stapft durch tiefen Schnee, die Läufe versinken bis über die 
 **[`eule`](eule_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/eule_64x16_vorschau.gif)  
 Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen heran. Sie landet auf dem verschneiten Ast, dreht den Kopf, zwinkert und fliegt wieder davon.  
 *A snowy owl glides in on slow wingbeats in front of the full moon. It lands on a snowy branch, turns its head, winks and flies off again.*
+
+**[`fackelabfahrt`](fackelabfahrt_64x16.gif)** · 63.0 KB · [Vorschau / preview](../vorschau/fackelabfahrt_64x16_vorschau.gif)  
+In langer Schlange fahren die Fackeln im Dunkeln den Hang hinab. Unten stellen sie sich zu einem leuchtenden Stern auf.  
+*In a long line the torches ski down the dark slope. At the bottom they form a shining star.*
 
 **[`feldbergturm`](feldbergturm_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/feldbergturm_64x16_vorschau.gif)  
 Zwei Wanderer stemmen sich im dunklen Schneetreiben vornübergebeugt den Hang zum Gipfelturm hinauf, der Wind treibt Schneefahnen heran, vom Turm sieht man nur Schattenriss und Lichter. Dann zieht die Wolkenkante ab: blauer Himmel, Sonne, der Turm steht hell da und in der Ferne erscheinen die Berge. Die beiden richten sich auf, reißen am Turm die Arme hoch und gehen hinein, während schon die nächste Schneewand heranzieht.  
@@ -1193,6 +1213,10 @@ Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die
 *A Christmas train with a steam engine and three brightly lit carriages travels through the snowy night. It whistles “TUUT” as firs and houses pass by.*
 
 ## Silvester / New Year's Eve
+
+**[`baumabholung`](baumabholung_64x16.gif)** · 55.4 KB · [Vorschau / preview](../vorschau/baumabholung_64x16_vorschau.gif)  
+Der Christbaum wartet am Straßenrand auf die Müllabfuhr. Als sie kommt, haben die Rehe nur noch das Gerippe übrig gelassen.  
+*The Christmas tree waits at the roadside for the bin lorry. By the time it comes, the deer have left nothing but the skeleton.*
 
 **[`berliner_senf`](berliner_senf_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/berliner_senf_64x16_vorschau.gif)  
 Links steht ein Teller mit drei Berlinern unter einer Schnur mit drei Lampions, rechts sitzt einer mit Partyhütchen: Den ersten Berliner beißt er an, rote Marmelade, er kaut mit lachenden Augen und vollen Backen. Aus dem zweiten quillt gelber Senf – das Kauen stockt, die Augen werden groß, das Gesicht läuft grün an und verzieht sich, die Zunge hängt heraus, Tränen fliegen, der Kopf schüttelt sich und der Berliner fällt aus der Hand. Der Teller fährt hinaus, ein frischer mit drei Berlinern kommt herein und das Lächeln kehrt zurück.  
