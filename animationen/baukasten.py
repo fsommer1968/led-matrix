@@ -113,6 +113,12 @@ def stube(bild, f):
         bild.setze(x, 13, GELB)
 
 
+def kammer(bild, f):
+    bild.rechteck(0, 0, B, 14, (80, 38, 10))     # glatte Wand: sparsam, gut für Schatten
+    bild.rechteck(0, 13, B, 1, (150, 80, 22))
+    bild.rechteck(0, 14, B, 2, (70, 32, 6))
+
+
 def markt(bild, f):
     for k, x in enumerate(range(3, B, 8)):      # Lichterkette
         bild.setze(x, 1, (ROT, GELB, HELLGRUEN)[k % 3] if (f // 17 + k) % 3 else (30, 20, 0))
@@ -182,6 +188,7 @@ HINTERGRUENDE = {
     "dorf": (dorf, NACHTBLAU, 13, "verschneites Dorf: Haus links (x 1–15), Kirchturm (x 29–34), Haus rechts (x 48–62)"),
     "berge": (berge, NACHTBLAU, 13, "zwei Berge mit Schneegipfeln hinter einer Schneefläche"),
     "stube": (stube, (26, 5, 8), 13, "Wohnstube: Fenster links (x 3–12), brennender Kamin rechts (x 49–62)"),
+    "kammer": (kammer, (80, 38, 10), 13, "Zimmer bei Kerzenlicht: glatte warme Wand, Holzboden"),
     "markt": (markt, NACHTBLAU, 13, "Weihnachtsmarkt: Bude links (x 1–16) und rechts (x 47–62), Lichterkette oben"),
     "eis": (eis, NACHTBLAU, 12, "zugefrorener See oder Nordpol, Eisberge an den Rändern"),
     "dach": (dach, NACHTBLAU, 11, "verschneites Hausdach, Schornstein rechts (x 47–55, Oberkante Zeile 4)"),

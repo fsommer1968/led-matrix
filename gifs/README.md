@@ -356,6 +356,14 @@ Eine Spielzeugeisenbahn fährt durchs Wohnzimmer und zieht ein Geschenk, einen T
 Ein Kater will die Maus fangen. Sie versteckt sich hinter dem Teddy; der hüpft plötzlich, und der Kater flieht mit einem Buckel.  
 *A tomcat wants to catch the mouse. It hides behind the teddy, which suddenly hops, and the cat arches its back and flees.*
 
+**[`szene_halbes_plaetzchen`](szene_halbes_plaetzchen_64x16.gif)** · 57.2 KB · [Vorschau / preview](../vorschau/szene_halbes_plaetzchen_64x16_vorschau.gif)  
+Eine Maus stibitzt der schlafenden Katze ein Plätzchen. Dann überlegt sie es sich und bringt ihr die Hälfte zurück.  
+*A mouse pinches a cookie from the sleeping cat. Then it thinks again and brings back half.*
+
+**[`szene_paket_verloren`](szene_paket_verloren_64x16.gif)** · 48.3 KB · [Vorschau / preview](../vorschau/szene_paket_verloren_64x16_vorschau.gif)  
+Der Weihnachtsschlitten verliert am Himmel ein Paket. Ein Engel fängt es auf und fliegt hinterher.  
+*Santa's sleigh loses a parcel in the sky. An angel catches it and flies after him.*
+
 **[`szene_rote_nase`](szene_rote_nase_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/szene_rote_nase_64x16_vorschau.gif)  
 Der Weihnachtsmann hat sich im Schneesturm verlaufen. Ein Rentier mit leuchtender Nase zeigt ihm den Weg.  
 *Santa is lost in a snowstorm. A reindeer with a glowing nose shows him the way.*
@@ -852,13 +860,33 @@ Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenste
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
 *A clear winter night over the forest: stars twinkle and the crescent moon crosses the sky. Shooting stars streak past while a fox trots through the snow.*
 
+**[`szene_angelglueck`](szene_angelglueck_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/szene_angelglueck_64x16_vorschau.gif)  
+Ein Pinguin angelt am Eisloch. Erst hat er einen Stiefel am Haken, dann taucht ein kleiner Heuler auf und wirft ihm einen Fisch zu.  
+*A penguin fishes at a hole in the ice. First it hooks a boot, then a baby seal pops up and throws it a fish.*
+
 **[`szene_eisbaerball`](szene_eisbaerball_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/szene_eisbaerball_64x16_vorschau.gif)  
 Zwei Pinguine werfen sich über einen schlafenden Eisbären hinweg einen Ball zu. Er trifft den Bären, der wacht auf – und spielt mit.  
 *Two penguins throw a ball over a sleeping polar bear. It hits the bear, which wakes up – and joins in.*
 
+**[`szene_falscher_pinguin`](szene_falscher_pinguin_64x16.gif)** · 65.7 KB · [Vorschau / preview](../vorschau/szene_falscher_pinguin_64x16_vorschau.gif)  
+Im Gänsemarsch der Pinguine läuft ein Hase mit. Als sie es merken, dürfen alle hüpfen wie er.  
+*A hare joins a line of marching penguins. When they notice, they all get to hop like it does.*
+
+**[`szene_punktlandung`](szene_punktlandung_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/szene_punktlandung_64x16_vorschau.gif)  
+Ein Schwan landet auf dem Eis, rutscht aus und setzt sich auf den Hintern. Drei kleine Heuler geben dafür die Höchstnote.  
+*A swan lands on the ice, slips and sits down on its bottom. Three baby seals award it top marks.*
+
 **[`szene_rutschpartie`](szene_rutschpartie_64x16.gif)** · 61.6 KB · [Vorschau / preview](../vorschau/szene_rutschpartie_64x16_vorschau.gif)  
 Ein Pinguin rutscht auf dem Bauch übers Eis. Der Eisbär staunt, legt sich hin und rutscht hinterher.  
 *A penguin slides across the ice on its belly. The polar bear is amazed, lies down and slides after it.*
+
+**[`szene_schaefchen`](szene_schaefchen_64x16.gif)** · 74.5 KB · [Vorschau / preview](../vorschau/szene_schaefchen_64x16_vorschau.gif)  
+Ein Wichtel zählt im Bett Schäfchen: eins, zwei, drei springen über den Zaun. Die Nummer vier ist ein Schwein – und der Zaun hinüber.  
+*An elf in bed counts sheep: one, two, three jump over the fence. Number four is a pig – and that is the end of the fence.*
+
+**[`szene_schatten`](szene_schatten_64x16.gif)** · 46.3 KB · [Vorschau / preview](../vorschau/szene_schatten_64x16_vorschau.gif)  
+Eine Katze schleicht sich an die Maus heran. Die geht zur Kerze, ihr Schatten an der Wand wird riesig, und die Katze läuft davon.  
+*A cat sneaks up on a mouse. The mouse walks to the candle, its shadow on the wall grows huge, and the cat runs away.*
 
 **[`szene_schlittentausch`](szene_schlittentausch_64x16.gif)** · 62.5 KB · [Vorschau / preview](../vorschau/szene_schlittentausch_64x16_vorschau.gif)  
 Ein Kind zieht seinen Hund auf dem Schlitten. Dann tauschen sie, und der Hund zieht das Kind.  
@@ -879,6 +907,14 @@ Ein Fuchs sitzt unter einem verschneiten Ast. Ein Rotkehlchen landet darauf, der
 **[`szene_versteckt`](szene_versteckt_64x16.gif)** · 52.4 KB · [Vorschau / preview](../vorschau/szene_versteckt_64x16_vorschau.gif)  
 Ein Hase versteckt sich hinter dem Schneemann. Der Fuchs lauscht, sucht und schleicht vorbei – dann kommt der Hase wieder hervor.  
 *A hare hides behind the snowman. The fox listens, searches and creeps past – then the hare comes out again.*
+
+**[`szene_verzaubert`](szene_verzaubert_64x16.gif)** · 64.2 KB · [Vorschau / preview](../vorschau/szene_verzaubert_64x16_vorschau.gif)  
+Ein Zauberer verwandelt ein Paket in einen Hasen, den Hasen in ein Schwein und das Schwein in einen Eisbären. Vor Schreck verzaubert er sich selbst.  
+*A wizard turns a parcel into a hare, the hare into a pig and the pig into a polar bear. Startled, he puts a spell on himself.*
+
+**[`szene_wer_jagt_wen`](szene_wer_jagt_wen_64x16.gif)** · 38.4 KB · [Vorschau / preview](../vorschau/szene_wer_jagt_wen_64x16_vorschau.gif)  
+Der Kater jagt die Maus, der Hund jagt den Kater, der Eisbär jagt den Hund. Und wer jagt den Eisbären? Die Maus.  
+*The cat chases the mouse, the dog chases the cat, the polar bear chases the dog. And who chases the polar bear? The mouse.*
 
 **[`tauwetter`](tauwetter_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
 Ein großer Schneemann mit Zylinder steht zwischen zwei Tannen, im einsetzenden Regen wird er traurig und sackt Stufe um Stufe zusammen, bis nur noch der Kopf in einer blauen Pfütze steht. Ein Kind im gelben Regenmantel rennt herbei und winkt, das zweite hält den großen roten Schirm schräg über ihn; im Trockenen lacht er wieder und bekommt Schnee angepackt, bis er wieder ganz ist. Dann hört der Regen auf, der Schirm geht zu, die Kinder hüpfen und laufen heim.  
@@ -1089,6 +1125,10 @@ Ein Glücksschwein findet ein Kleeblatt. Es hüpft vor Freude, und dann regnet e
 **[`szene_herzrakete`](szene_herzrakete_64x16.gif)** · 58.1 KB · [Vorschau / preview](../vorschau/szene_herzrakete_64x16_vorschau.gif)  
 Ein Kind zündet eine Rakete. Am Himmel wird daraus ein großes Herz.  
 *A child lights a rocket. In the sky it turns into a big heart.*
+
+**[`szene_raketenschwein`](szene_raketenschwein_64x16.gif)** · 47.7 KB · [Vorschau / preview](../vorschau/szene_raketenschwein_64x16_vorschau.gif)  
+Ein Schwein hat sich eine Silvesterrakete umgeschnallt. Es saust kreuz und quer, und am Himmel leuchtet ein Schweinekopf.  
+*A pig has strapped on a New Year's rocket. It whizzes to and fro, and a pig's face lights up the sky.*
 
 **[`thermalbad`](thermalbad_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/thermalbad_64x16_vorschau.gif)  
 Drei Badende mit bunten Wollmützen und Schneehauben dösen im dampfenden, türkisen Becken vor dem verschneiten Ufer. Eine helle Flocke schaukelt herab und landet dem Roten auf der Nase: Er schielt sie an, holt Luft und niest, die Flocke fliegt im Bogen auf die Nase des Blauen, und der Schnee rutscht von der roten Mütze und platscht ins Wasser. Beide lachen, der Grüne links blinzelt kurz, dann dösen alle weiter und auf der roten Mütze wächst der Schnee nach.  

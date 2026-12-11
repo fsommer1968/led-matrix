@@ -239,7 +239,10 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "szene_drache", "szene_eisenbahn", "szene_schneemuetze", "szene_sternenengel",
                "szene_schneemann", "szene_grosser_freund", "szene_rote_nase", "szene_schornstein",
                "szene_ueberraschung", "szene_schlittentausch", "szene_eisbaerball", "szene_schneemann_wirft",
-               "szene_glueckskleeblatt", "szene_herzrakete",
+               "szene_glueckskleeblatt", "szene_herzrakete", "szene_schaefchen", "szene_wer_jagt_wen",
+               "szene_verzaubert", "szene_schatten", "szene_paket_verloren", "szene_angelglueck",
+               "szene_punktlandung", "szene_falscher_pinguin", "szene_raketenschwein",
+               "szene_halbes_plaetzchen",
                # Silvester (ab 27.12.) und der Gruß um 23:59
                "feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel", "neujahr_2027"]
 LED = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -89,3 +89,12 @@ def sternchen(bild, x, y, gross=True, farbe=GELB):
 def zwischen(f, t0, t1, a, b):
     p = min(1, max(0, (f - t0) / (t1 - t0)))
     return a + (b - a) * p
+
+
+def schnarchen(bild, f, x, y, farbe=(120, 140, 220)):
+    """Ein kleines z steigt von (x, y) auf und beginnt immer wieder von vorn."""
+    u = f % 42
+    if u > 8:
+        x, y = x + u // 14, y - u // 14
+        for dx, dy in ((0, 0), (1, 0), (2, 0), (3, 0), (2, 1), (1, 2), (0, 3), (1, 3), (2, 3), (3, 3)):
+            bild.setze(x + dx, y + dy, farbe)

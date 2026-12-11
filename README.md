@@ -490,6 +490,16 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`szene_treffer`](vorschau/szene_treffer_64x16_vorschau.gif) | Weihnachten | Ein Schneeball trifft den Weihnachtsmann | 62.3 |
 | [`szene_ueberraschung`](vorschau/szene_ueberraschung_64x16_vorschau.gif) | Weihnachten | Das bellende Geschenk | 56.1 |
 | [`szene_versteckt`](vorschau/szene_versteckt_64x16_vorschau.gif) | Winter | Der Hase versteckt sich vor dem Fuchs | 52.4 |
+| [`szene_angelglueck`](vorschau/szene_angelglueck_64x16_vorschau.gif) | Winter | Ein Stiefel am Haken | 73.7 |
+| [`szene_falscher_pinguin`](vorschau/szene_falscher_pinguin_64x16_vorschau.gif) | Winter | Einer gehört nicht dazu | 65.7 |
+| [`szene_halbes_plaetzchen`](vorschau/szene_halbes_plaetzchen_64x16_vorschau.gif) | Weihnachten | Das geteilte Plätzchen | 57.2 |
+| [`szene_paket_verloren`](vorschau/szene_paket_verloren_64x16_vorschau.gif) | Weihnachten | Das verlorene Paket | 48.3 |
+| [`szene_punktlandung`](vorschau/szene_punktlandung_64x16_vorschau.gif) | Winter | Die Punktlandung | 73.7 |
+| [`szene_raketenschwein`](vorschau/szene_raketenschwein_64x16_vorschau.gif) | Silvester | Das Schwein mit der Rakete | 47.7 |
+| [`szene_schaefchen`](vorschau/szene_schaefchen_64x16_vorschau.gif) | Winter | Schäfchen zählen | 74.5 |
+| [`szene_schatten`](vorschau/szene_schatten_64x16_vorschau.gif) | Winter | Der große Schatten | 46.3 |
+| [`szene_verzaubert`](vorschau/szene_verzaubert_64x16_vorschau.gif) | Winter | Der Zauberer verwandelt zu viel | 64.2 |
+| [`szene_wer_jagt_wen`](vorschau/szene_wer_jagt_wen_64x16_vorschau.gif) | Winter | Wer jagt hier wen? | 38.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

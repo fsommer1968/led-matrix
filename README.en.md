@@ -489,6 +489,16 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`szene_treffer`](vorschau/szene_treffer_64x16_vorschau.gif) | Christmas | a snowball hits Santa | 62.3 |
 | [`szene_ueberraschung`](vorschau/szene_ueberraschung_64x16_vorschau.gif) | Christmas | the barking present | 56.1 |
 | [`szene_versteckt`](vorschau/szene_versteckt_64x16_vorschau.gif) | Winter | the hare hides from the fox | 52.4 |
+| [`szene_angelglueck`](vorschau/szene_angelglueck_64x16_vorschau.gif) | Winter | a boot on the hook | 73.7 |
+| [`szene_falscher_pinguin`](vorschau/szene_falscher_pinguin_64x16_vorschau.gif) | Winter | one of them doesn't belong | 65.7 |
+| [`szene_halbes_plaetzchen`](vorschau/szene_halbes_plaetzchen_64x16_vorschau.gif) | Christmas | the shared cookie | 57.2 |
+| [`szene_paket_verloren`](vorschau/szene_paket_verloren_64x16_vorschau.gif) | Christmas | the lost parcel | 48.3 |
+| [`szene_punktlandung`](vorschau/szene_punktlandung_64x16_vorschau.gif) | Winter | the perfect landing | 73.7 |
+| [`szene_raketenschwein`](vorschau/szene_raketenschwein_64x16_vorschau.gif) | New Year's Eve | the pig with the rocket | 47.7 |
+| [`szene_schaefchen`](vorschau/szene_schaefchen_64x16_vorschau.gif) | Winter | counting sheep | 74.5 |
+| [`szene_schatten`](vorschau/szene_schatten_64x16_vorschau.gif) | Winter | the big shadow | 46.3 |
+| [`szene_verzaubert`](vorschau/szene_verzaubert_64x16_vorschau.gif) | Winter | the wizard transforms too much | 64.2 |
+| [`szene_wer_jagt_wen`](vorschau/szene_wer_jagt_wen_64x16_vorschau.gif) | Winter | who is chasing whom? | 38.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
