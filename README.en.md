@@ -538,6 +538,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`knallbonbon`](vorschau/knallbonbon_64x16_vorschau.gif) | New Year's Eve | the cracker | 55.2 |
 | [`schneelaterne`](vorschau/schneelaterne_64x16_vorschau.gif) | Winter | the snow lantern | 68.4 |
 | [`schneefraese`](vorschau/schneefraese_64x16_vorschau.gif) | Winter | the snow blower | 74.2 |
+| [`bernhardiner`](vorschau/bernhardiner_64x16_vorschau.gif) | Winter | the St Bernard | 59.1 |
+| [`heissluftballon`](vorschau/heissluftballon_64x16_vorschau.gif) | Winter | the hot-air balloon | 57.0 |
+| [`leuchtturm`](vorschau/leuchtturm_64x16_vorschau.gif) | Winter | the lighthouse | 72.4 |
+| [`kaminstruempfe`](vorschau/kaminstruempfe_64x16_vorschau.gif) | Advent | stockings by the fire | 67.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

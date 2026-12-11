@@ -273,7 +273,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 228 | schokobrunnen | FEST_NEU | Weihnachtsbäckerei | Der Schokoladenbrunnen fließt in Stufen, eine Erdbeere wird hineingehalten, ein Tropfen fällt |  | offen |
 | 229 | holzruecken | HEIMAT | Schwarzwald | Ein Rückepferd zieht einen Stamm durch den verschneiten Wald, Atemwolken, der Stamm zieht eine Furche | Opus 5.5 | eingespielt |
 | 230 | pirouette | WINTER_NEU | Kinder im Schnee | Eiskunstläuferin holt Schwung, dreht die Pirouette immer schneller, Eisfunken sprühen, Verbeugung |  | offen |
-| 231 | leuchtturm | WINTER_NEU | Hoher Norden | Leuchtturm im Schneesturm, der Lichtkegel streicht übers Meer, ein Fischerboot findet in den Hafen |  | offen |
+| 231 | leuchtturm | WINTER_NEU | Hoher Norden | Leuchtturm im Schneesturm, der Lichtkegel streicht übers Meer, ein Fischerboot findet in den Hafen | Opus 5.5 | eingespielt |
 | 232 | schaufenster | FEST_NEU | Im verschneiten Dorf | Kind drückt die Nase am Schaufenster des Spielzeugladens platt, drinnen fährt ein Aufziehauto im Kreis |  | offen |
 | 233 | duftorange | FEST_NEU | Weihnachtsstube | Eine Orange wird Nelke für Nelke gespickt, Duftwellen steigen auf, sie kommt an ein rotes Band |  | offen |
 | 234 | sack_loch | FEST_NEU | Beim Weihnachtsmann | Der Sack hat ein Loch, Geschenke purzeln über den Dächern heraus, ein Wichtel fängt sie mit dem Kescher | Opus 5.5 | eingespielt |
@@ -292,7 +292,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 247 | maulwurf | WINTER_NEU | Tiere im Winterwald | Ein Erdhügel bricht durch die Schneedecke, der Maulwurf schaut heraus, bibbert und verschwindet wieder | Opus 5.5 | eingespielt |
 | 248 | nebelmeer | HEIMAT | Schwarzwald | Blick vom Gipfel: das Tal liegt unter dem Nebelmeer, Kuppen ragen heraus, die Sonne geht darüber auf |  | offen |
 | 249 | handschuh | WINTER_NEU | Kinder im Schnee | Ein verlorener Handschuh liegt im Schnee, eine Maus zieht ein, bald schaut aus dem Daumen eine zweite | Opus 5.5 | eingespielt |
-| 250 | kaminstruempfe | FEST_NEU | Weihnachtsstube | Strümpfe am Kaminsims füllen sich einer nach dem anderen, aus dem mit dem Loch fällt alles wieder heraus |  | offen |
+| 250 | kaminstruempfe | FEST_NEU | Weihnachtsstube | Strümpfe am Kaminsims füllen sich einer nach dem anderen, aus dem mit dem Loch fällt alles wieder heraus | Opus 5.5 | eingespielt |
 | 251 | teddy_naehen | FEST_NEU | Beim Weihnachtsmann | Ein Teddy bekommt das zweite Auge angenäht, blinzelt, wird gedrückt und kommt ins Regal |  | offen |
 | 252 | unter_dem_eis | WINTER_NEU | Tiere im Winterwald | Schnitt durch den Weiher: oben kratzen Schlittschuhe übers Eis, unten schauen die Karpfen verwundert hinauf |  | offen |
 | 253 | dorfbrunnen | HEIMAT | Schwarzwald | Der Dorfbrunnen friert zu, am Rohr wächst ein Eiszapfen bis ins Becken, ein Spatz pickt daran |  | offen |
@@ -300,10 +300,10 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 255 | wichteltuer | FEST_NEU | Weihnachtsstube | Nachts geht die winzige Tür an der Fußleiste auf, ein Wichtel stellt ein Päckchen hin und huscht zurück | Opus 5.5 | eingespielt |
 | 256 | katze_schnee | WINTER_NEU | Tiere im Winterwald | Katze setzt die Pfote in den ersten Schnee, schüttelt sie und springt in hohen Sätzen zur Tür zurück | Opus 5.5 | eingespielt |
 | 257 | fackelabfahrt | HEIMAT | Schwarzwald | Skifahrer mit Fackeln ziehen in Schlangenlinie den dunklen Hang hinab, unten warten die Lichter des Dorfs |  | offen |
-| 258 | bernhardiner | WINTER_NEU | Kinder im Schnee | Bernhardiner mit Fässchen stapft durch den Tiefschnee zum müden Wanderer und leckt ihm das Gesicht |  | offen |
+| 258 | bernhardiner | WINTER_NEU | Kinder im Schnee | Bernhardiner mit Fässchen stapft durch den Tiefschnee zum müden Wanderer und leckt ihm das Gesicht | Opus 5.5 | eingespielt |
 | 259 | geschenk_zu_gross | FEST_NEU | Weihnachtsstube | Das Paket passt nicht durch die Tür, wird gedreht, geschoben, gezogen – plopp, alle fallen um | Opus 5.5 | eingespielt |
 | 260 | hund_schneeball | WINTER_NEU | Tiere im Winterwald | Hund springt nach Schneebällen, sie zerplatzen im Maul, er sucht verdutzt den Ball | Opus 5.5 | eingespielt |
-| 261 | heissluftballon | HEIMAT | Schwarzwald | Ein Heißluftballon schwebt über das Wintertal, der Brenner faucht, sein Schatten wandert über die Tannen |  | offen |
+| 261 | heissluftballon | HEIMAT | Schwarzwald | Ein Heißluftballon schwebt über das Wintertal, der Brenner faucht, sein Schatten wandert über die Tannen | Opus 5.5 | eingespielt |
 | 262 | skikurs | WINTER_NEU | Kinder im Schnee | Der Skikurs fährt im Schneepflug hinter der Lehrerin her wie Entenküken, das letzte Kind rutscht auf dem Po nach | Opus 5.5 | eingespielt |
 | 263 | blockfloete | FEST_NEU | Weihnachtsstube | Kind spielt Blockflöte, schiefe Noten fliegen, der Hund legt die Pfoten über die Ohren, Oma klatscht | Opus 5.5 | eingespielt |
 | 264 | spuren | WINTER_NEU | Tiere im Winterwald | Spuren erscheinen nacheinander im Schnee – Hase, Vogel, Fuchs – am Ende sitzt der Fuchs ratlos vor dem Hasenbau | Opus 5.5 | eingespielt |

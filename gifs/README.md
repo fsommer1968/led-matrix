@@ -98,6 +98,10 @@ Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuf
 Am Nachthimmel stauen sich die Schlitten vor einer roten Ampel. Sie springt auf Grün, alle sausen los – nur das Rotkehlchen kommt wieder zu spät.  
 *Sleighs queue at a red traffic light in the night sky. It turns green and they all dash off – only the robin is late again.*
 
+**[`kaminstruempfe`](kaminstruempfe_64x16.gif)** · 67.2 KB · [Vorschau / preview](../vorschau/kaminstruempfe_64x16_vorschau.gif)  
+Die Strümpfe am Kamin füllen sich einer nach dem anderen. Nur aus dem mit dem Loch fällt alles wieder heraus – zur Freude der Maus.  
+*The stockings by the fireplace fill up one after another. But everything falls out of the one with the hole – to the delight of the mouse.*
+
 **[`kasperle`](kasperle_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/kasperle_64x16_vorschau.gif)  
 Auf der Puppenbühne am Weihnachtsmarkt taucht eine Handpuppe mit Zipfelmütze auf. Ein freundliches grünes Drächlein pustet sie an, sie jagen sich, und die Kinder davor jubeln.  
 *A glove puppet in a pointy hat pops up on the puppet stage at the Christmas market. A friendly little green dragon puffs at it, they chase each other and the children in front cheer.*
@@ -512,6 +516,10 @@ Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die 
 Nachts am verschneiten Hang setzt unten ein Rettungswagen mit rotem Kreuz rückwärts ins Bild, sein Blaulicht blitzt und färbt den Schnee blau. Zwei Bergwachtleute in roten Jacken bringen auf Skiern den orangen Akja mit dem Skifahrer unter der gelben Rettungsdecke den Hang herunter und verschwinden mit ihm durch die hell erleuchtete Hecktür. Die Tür schließt sich, der Wagen fährt mit Blaulicht davon, und der Hang liegt wieder still unter den Sternen.  
 *At night on a snowy slope a rescue vehicle with a red cross backs into view at the bottom, its blue light flashing and turning the snow blue. Two mountain rescuers in red jackets ski down the slope with the orange rescue sled carrying the skier under a yellow rescue blanket and disappear with it through the brightly lit rear door. The door closes, the vehicle drives off with its blue light flashing, and the slope lies quiet under the stars again.*
 
+**[`bernhardiner`](bernhardiner_64x16.gif)** · 59.1 KB · [Vorschau / preview](../vorschau/bernhardiner_64x16_vorschau.gif)  
+Ein Wanderer ist im Schnee stecken geblieben. Der Bernhardiner mit dem Fässchen findet ihn und schleckt ihm das Gesicht ab.  
+*A hiker is stuck in the snow. The St Bernard with its little barrel finds him and licks his face.*
+
 **[`bobfahren`](bobfahren_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/bobfahren_64x16_vorschau.gif)  
 Zwei Kinder schieben ihren roten Zweierbob an, springen hinein und sausen durch den nächtlichen Eiskanal. In der Steilkurve legt sich der Bob in die Eiswand, im Ziel winkt die karierte Flagge und alle jubeln.  
 *Two children push off their red two-man bob, jump in and race down the ice channel at night. The bob leans into the steep curve, the chequered flag waves at the finish and everyone cheers.*
@@ -628,6 +636,10 @@ Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag f
 Ein verlorener Handschuh liegt im Schnee. Eine Maus zieht ein, dann eine zweite – jetzt schauen beide heraus.  
 *A lost mitten lies in the snow. A mouse moves in, then a second one – now both are peeping out.*
 
+**[`heissluftballon`](heissluftballon_64x16.gif)** · 57.0 KB · [Vorschau / preview](../vorschau/heissluftballon_64x16_vorschau.gif)  
+Ein Heißluftballon schwebt über das Wintertal und sinkt auf eine Tanne zu. Im letzten Moment faucht der Brenner, und es geht wieder hinauf.  
+*A hot-air balloon drifts over the winter valley and sinks towards a fir tree. At the last moment the burner roars, and up it goes again.*
+
 **[`hermelin`](hermelin_64x16.gif)** · 55.7 KB · [Vorschau / preview](../vorschau/hermelin_64x16_vorschau.gif)  
 Ein Hermelin im weißen Winterfell ist im Schnee fast unsichtbar – man sieht nur Augen, Nase und die schwarze Schwanzspitze. Es taucht auf und ab, huscht umher und erschreckt dabei ein Rotkehlchen.  
 *A stoat in its white winter coat is almost invisible in the snow – only its eyes, nose and black tail tip show. It pops up and dives down, scurries about and startles a robin.*
@@ -719,6 +731,10 @@ Kinder ziehen mit bunten Laternen durch den Schnee. Ein Windstoß bläst die let
 **[`lebkuchen`](lebkuchen_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/lebkuchen_64x16_vorschau.gif)  
 Ein Lebkuchenhaus mit Zuckerguss, bunten Bonbons und Lichterkette am Dach. Ein Lebkuchenmann läuft herbei und winkt, Zuckerstangen stehen im Schnee.  
 *A gingerbread house with icing, colourful sweets and fairy lights on the roof. A gingerbread man runs up and waves, and candy canes stand in the snow.*
+
+**[`leuchtturm`](leuchtturm_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/leuchtturm_64x16_vorschau.gif)  
+Ein Fischerboot hat sich im Sturm verirrt. Da geht das Licht im Leuchtturm an, und es findet in den Hafen.  
+*A fishing boat is lost in the storm. Then the light in the lighthouse comes on, and it finds its way into the harbour.*
 
 **[`lichterhaus`](lichterhaus_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/lichterhaus_64x16_vorschau.gif)  
 Ein dunkles Haus wird Licht für Licht geschmückt: Dachkante, Fenster, Tür, Tanne und Leucht-Rentier. Dann blinkt und läuft alles in bunten Mustern.  

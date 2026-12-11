@@ -539,6 +539,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`knallbonbon`](vorschau/knallbonbon_64x16_vorschau.gif) | Silvester | Das Knallbonbon | 55.2 |
 | [`schneelaterne`](vorschau/schneelaterne_64x16_vorschau.gif) | Winter | Die Schneelaterne | 68.4 |
 | [`schneefraese`](vorschau/schneefraese_64x16_vorschau.gif) | Winter | Die Schneefräse | 74.2 |
+| [`bernhardiner`](vorschau/bernhardiner_64x16_vorschau.gif) | Winter | Der Bernhardiner | 59.1 |
+| [`heissluftballon`](vorschau/heissluftballon_64x16_vorschau.gif) | Winter | Der Heißluftballon | 57.0 |
+| [`leuchtturm`](vorschau/leuchtturm_64x16_vorschau.gif) | Winter | Der Leuchtturm | 72.4 |
+| [`kaminstruempfe`](vorschau/kaminstruempfe_64x16_vorschau.gif) | Advent | Strümpfe am Kamin | 67.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
