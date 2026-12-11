@@ -331,19 +331,19 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 281 | karaoke | SILVESTER_NEU | Silvesternacht | Opa singt Karaoke, beim hohen Ton zerspringen die Gläser | Opus 5.5 | eingespielt |
 | 282 | glueckskeks | SILVESTER_NEU | Silvesternacht | Ein riesiger Glückskeks wackelt und bricht auf, heraus springt das Glücksschwein | Opus 5.5 | eingespielt |
 | 283 | ballonregen | SILVESTER_NEU | Silvesternacht | Um Mitternacht regnet es Luftballons, der Igel lässt sie einen nach dem anderen platzen | Opus 5.5 | eingespielt |
-| 284 | zunge_laterne | WINTER_NEU | Im verschneiten Dorf | Ein Kind bleibt mit der Zunge am Laternenpfahl kleben, der Opa hilft mit warmem Wasser |  | offen |
-| 285 | mammut | WINTER_NEU | Hoher Norden | Ein Eisblock taut am Lagerfeuer, heraus kommt ein Mammut |  | offen |
-| 286 | endlos_schal | WINTER_NEU | Kinder im Schnee | Ein Schal, der nicht enden will: hinten hängen noch der Hund und der Schneemann daran |  | offen |
-| 287 | bus_verschneit | WINTER_NEU | Im verschneiten Dorf | Alle warten im Schnee auf den Bus, dabei steht er längst unter dem Schneehaufen daneben |  | offen |
-| 288 | thermometer | WINTER_NEU | Im verschneiten Dorf | Das Thermometer hat Schüttelfrost, bis es Schal und heißen Tee bekommt |  | offen |
-| 289 | schneekanone | WINTER_NEU | Kinder im Schnee | Die Schneekanone gerät außer Kontrolle und schneit den Skilehrer ein |  | offen |
-| 290 | biathlon | WINTER_NEU | Kinder im Schnee | Biathlon: vier Scheiben fallen, die fünfte trifft der Vogel |  | offen |
-| 291 | eisklettern | WINTER_NEU | Kinder im Schnee | Ein Kletterer hackt sich den gefrorenen Wasserfall hinauf, oben sitzt schon die Gämse |  | offen |
-| 292 | eissegeln | WINTER_NEU | Hoher Norden | Ein Eissegler saust über den See, der Pinguin hängt sich hinten an |  | offen |
-| 293 | skijoering | WINTER_NEU | Kinder im Schnee | Ein Pferd zieht den Skifahrer, auf dem Rückweg zieht der Skifahrer das Pferd |  | offen |
-| 294 | gondel | WINTER_NEU | Kinder im Schnee | Die Gondel schwebt über das Tal, in der Gegengondel sitzt eine Kuh mit Skiern |  | offen |
-| 295 | lawinenhund | WINTER_NEU | Kinder im Schnee | Der Lawinenhund gräbt Möhre, Stiefel und schließlich den Skifahrer aus |  | offen |
-| 296 | steinboecke | WINTER_NEU | Tiere im Winterwald | Zwei Steinböcke krachen mit den Hörnern zusammen, vom Felsen rutscht der Schnee auf beide |  | offen |
-| 297 | murmeltiere | WINTER_NEU | Tiere im Winterwald | Murmeltiere im Bau: eines schaut hinaus, sieht den Schnee und kriecht sofort zurück unter die Decke |  | offen |
-| 298 | schneeeule | WINTER_NEU | Tiere im Winterwald | Eine Maus setzt sich auf einen Schneehaufen, der Schneehaufen öffnet zwei gelbe Augen |  | offen |
-| 299 | alphorn | WINTER_NEU | Schwarzwald | Der Alphornbläser bläst so laut, dass der Schnee vom Dach rutscht |  | offen |
+| 284 | zunge_laterne | WINTER_NEU | Im verschneiten Dorf | Ein Kind bleibt mit der Zunge am Laternenpfahl kleben, der Opa hilft mit warmem Wasser | Opus 5.5 | eingespielt |
+| 285 | mammut | WINTER_NEU | Hoher Norden | Ein Eisblock taut am Lagerfeuer, heraus kommt ein Mammut | Opus 5.5 | eingespielt |
+| 286 | endlos_schal | WINTER_NEU | Kinder im Schnee | Ein Schal, der nicht enden will: hinten hängen noch der Hund und der Schneemann daran | Opus 5.5 | eingespielt |
+| 287 | bus_verschneit | WINTER_NEU | Im verschneiten Dorf | Alle warten im Schnee auf den Bus, dabei steht er längst unter dem Schneehaufen daneben | Opus 5.5 | eingespielt |
+| 288 | thermometer | WINTER_NEU | Im verschneiten Dorf | Das Thermometer hat Schüttelfrost, bis es Schal und heißen Tee bekommt | Opus 5.5 | eingespielt |
+| 289 | schneekanone | WINTER_NEU | Kinder im Schnee | Die Schneekanone gerät außer Kontrolle und schneit den Skilehrer ein | Opus 5.5 | eingespielt |
+| 290 | biathlon | WINTER_NEU | Kinder im Schnee | Biathlon: vier Scheiben fallen, die fünfte trifft der Vogel | Opus 5.5 | eingespielt |
+| 291 | eisklettern | WINTER_NEU | Kinder im Schnee | Ein Kletterer hackt sich den gefrorenen Wasserfall hinauf, oben sitzt schon die Gämse | Opus 5.5 | eingespielt |
+| 292 | eissegeln | WINTER_NEU | Hoher Norden | Ein Eissegler saust über den See, der Pinguin hängt sich hinten an | Opus 5.5 | eingespielt |
+| 293 | skijoering | WINTER_NEU | Kinder im Schnee | Ein Pferd zieht den Skifahrer, auf dem Rückweg zieht der Skifahrer das Pferd | Opus 5.5 | eingespielt |
+| 294 | gondel | WINTER_NEU | Kinder im Schnee | Die Gondel schwebt über das Tal, in der Gegengondel sitzt eine Kuh mit Skiern | Opus 5.5 | eingespielt |
+| 295 | lawinenhund | WINTER_NEU | Kinder im Schnee | Der Lawinenhund gräbt Möhre, Stiefel und schließlich den Skifahrer aus | Opus 5.5 | eingespielt |
+| 296 | steinboecke | WINTER_NEU | Tiere im Winterwald | Zwei Steinböcke krachen mit den Hörnern zusammen, vom Felsen rutscht der Schnee auf beide | Opus 5.5 | eingespielt |
+| 297 | murmeltiere | WINTER_NEU | Tiere im Winterwald | Murmeltiere im Bau: eines schaut hinaus, sieht den Schnee und kriecht sofort zurück unter die Decke | Opus 5.5 | eingespielt |
+| 298 | schneeeule | WINTER_NEU | Tiere im Winterwald | Eine Maus setzt sich auf einen Schneehaufen, der Schneehaufen öffnet zwei gelbe Augen | Opus 5.5 | eingespielt |
+| 299 | alphorn | WINTER_NEU | Schwarzwald | Der Alphornbläser bläst so laut, dass der Schnee vom Dach rutscht | Opus 5.5 | eingespielt |

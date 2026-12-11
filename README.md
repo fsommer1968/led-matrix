@@ -610,6 +610,22 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`karaoke`](vorschau/karaoke_64x16_vorschau.gif) | Silvester | Opa singt Karaoke | 66.8 |
 | [`glueckskeks`](vorschau/glueckskeks_64x16_vorschau.gif) | Silvester | Der Glückskeks | 74.1 |
 | [`ballonregen`](vorschau/ballonregen_64x16_vorschau.gif) | Silvester | Der Ballonregen | 71.1 |
+| [`zunge_laterne`](vorschau/zunge_laterne_64x16_vorschau.gif) | Winter | Zunge an der Laterne | 56.2 |
+| [`mammut`](vorschau/mammut_64x16_vorschau.gif) | Winter | Das Mammut | 74.5 |
+| [`endlos_schal`](vorschau/endlos_schal_64x16_vorschau.gif) | Winter | Der endlose Schal | 60.1 |
+| [`bus_verschneit`](vorschau/bus_verschneit_64x16_vorschau.gif) | Winter | Wo bleibt der Bus? | 65.8 |
+| [`thermometer`](vorschau/thermometer_64x16_vorschau.gif) | Winter | Das Thermometer friert | 70.0 |
+| [`schneekanone`](vorschau/schneekanone_64x16_vorschau.gif) | Winter | Die Schneekanone | 71.9 |
+| [`biathlon`](vorschau/biathlon_64x16_vorschau.gif) | Winter | Biathlon | 54.2 |
+| [`eisklettern`](vorschau/eisklettern_64x16_vorschau.gif) | Winter | Am gefrorenen Wasserfall | 75.1 |
+| [`eissegeln`](vorschau/eissegeln_64x16_vorschau.gif) | Winter | Der Eissegler | 62.5 |
+| [`skijoering`](vorschau/skijoering_64x16_vorschau.gif) | Winter | Skijöring | 51.2 |
+| [`gondel`](vorschau/gondel_64x16_vorschau.gif) | Winter | Die Gondel | 75.5 |
+| [`lawinenhund`](vorschau/lawinenhund_64x16_vorschau.gif) | Winter | Der Lawinenhund | 63.5 |
+| [`steinboecke`](vorschau/steinboecke_64x16_vorschau.gif) | Winter | Die Steinböcke | 53.4 |
+| [`murmeltiere`](vorschau/murmeltiere_64x16_vorschau.gif) | Winter | Die Murmeltiere | 65.4 |
+| [`schneeeule`](vorschau/schneeeule_64x16_vorschau.gif) | Winter | Die Schnee-Eule | 49.7 |
+| [`alphorn`](vorschau/alphorn_64x16_vorschau.gif) | Winter | Das Alphorn | 75.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

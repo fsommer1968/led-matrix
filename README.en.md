@@ -609,6 +609,22 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`karaoke`](vorschau/karaoke_64x16_vorschau.gif) | New Year's Eve | grandpa sings karaoke | 66.8 |
 | [`glueckskeks`](vorschau/glueckskeks_64x16_vorschau.gif) | New Year's Eve | the fortune cookie | 74.1 |
 | [`ballonregen`](vorschau/ballonregen_64x16_vorschau.gif) | New Year's Eve | balloon shower | 71.1 |
+| [`zunge_laterne`](vorschau/zunge_laterne_64x16_vorschau.gif) | Winter | tongue on the lamp post | 56.2 |
+| [`mammut`](vorschau/mammut_64x16_vorschau.gif) | Winter | the mammoth | 74.5 |
+| [`endlos_schal`](vorschau/endlos_schal_64x16_vorschau.gif) | Winter | the endless scarf | 60.1 |
+| [`bus_verschneit`](vorschau/bus_verschneit_64x16_vorschau.gif) | Winter | where is the bus? | 65.8 |
+| [`thermometer`](vorschau/thermometer_64x16_vorschau.gif) | Winter | the shivering thermometer | 70.0 |
+| [`schneekanone`](vorschau/schneekanone_64x16_vorschau.gif) | Winter | the snow cannon | 71.9 |
+| [`biathlon`](vorschau/biathlon_64x16_vorschau.gif) | Winter | biathlon | 54.2 |
+| [`eisklettern`](vorschau/eisklettern_64x16_vorschau.gif) | Winter | the frozen waterfall | 75.1 |
+| [`eissegeln`](vorschau/eissegeln_64x16_vorschau.gif) | Winter | the ice yacht | 62.5 |
+| [`skijoering`](vorschau/skijoering_64x16_vorschau.gif) | Winter | skijoring | 51.2 |
+| [`gondel`](vorschau/gondel_64x16_vorschau.gif) | Winter | the cable car | 75.5 |
+| [`lawinenhund`](vorschau/lawinenhund_64x16_vorschau.gif) | Winter | the avalanche dog | 63.5 |
+| [`steinboecke`](vorschau/steinboecke_64x16_vorschau.gif) | Winter | the ibexes | 53.4 |
+| [`murmeltiere`](vorschau/murmeltiere_64x16_vorschau.gif) | Winter | the marmots | 65.4 |
+| [`schneeeule`](vorschau/schneeeule_64x16_vorschau.gif) | Winter | the snowy owl | 49.7 |
+| [`alphorn`](vorschau/alphorn_64x16_vorschau.gif) | Winter | the alphorn | 75.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

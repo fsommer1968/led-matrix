@@ -572,6 +572,10 @@ Briefe mit Flügeln fliegen durch die Polarnacht zum roten Briefkasten am Nordpo
 
 ## Winter
 
+**[`alphorn`](alphorn_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/alphorn_64x16_vorschau.gif)  
+Der Alphornbläser holt tief Luft. Der Ton ist so gewaltig, dass der ganze Schnee vom Dach rutscht.  
+*The alphorn player takes a deep breath. The note is so mighty that all the snow slides off the roof.*
+
 **[`auerhahn`](auerhahn_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
 Im Morgenrot steht ein Auerhahn auf einem verschneiten Ast, links pickt eine braune Henne im Schnee. Er reckt den Hals, stellt den Schwanz Feder um Feder zum blaugrauen Rad auf und balzt mit klappendem Schnabel, Atemwölkchen und einem Flattersprung; die Henne dreht sich um, schaut zu und hüpft näher. Dann wendet sie sich ab, der Hahn schaut ihr nach und legt das Rad zusammen.  
 *At dawn a capercaillie stands on a snow-covered branch while a brown hen pecks in the snow to the left. He stretches his neck, raises his tail feather by feather into a blue-grey fan and displays with a clicking beak, puffs of breath and a flutter jump; the hen turns round, watches and hops closer. Then she turns away, and he looks after her and folds his fan.*
@@ -600,6 +604,10 @@ Nachts am verschneiten Hang setzt unten ein Rettungswagen mit rotem Kreuz rückw
 Ein Wanderer ist im Schnee stecken geblieben. Der Bernhardiner mit dem Fässchen findet ihn und schleckt ihm das Gesicht ab.  
 *A hiker is stuck in the snow. The St Bernard with its little barrel finds him and licks his face.*
 
+**[`biathlon`](biathlon_64x16.gif)** · 54.2 KB · [Vorschau / preview](../vorschau/biathlon_64x16_vorschau.gif)  
+Vier Schüsse, vier Treffer. Beim fünften kommt dem Skijäger ein Vogel zuvor.  
+*Four shots, four hits. At the fifth a bird beats the biathlete to it.*
+
 **[`biber`](biber_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/biber_64x16_vorschau.gif)  
 Der Biber nagt eine Tanne um und schleppt sie nach Hause. Bald leuchtet auf seiner Burg der schönste Christbaum am See.  
 *The beaver gnaws down a fir tree and drags it home. Soon the most beautiful Christmas tree on the lake is glowing on its lodge.*
@@ -619,6 +627,10 @@ Es schneit leise. Eine Frau in Schwarzwälder Tracht mit dem Bollenhut stapft an
 **[`bratapfel`](bratapfel_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/bratapfel_64x16_vorschau.gif)  
 Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert. Daneben wird Kakao eingeschenkt und bekommt Sahne, bunte Streusel und hüpfende Marshmallows.  
 *A red apple puffs up in the oven, its skin bursts and the filling bubbles. Next to it a mug of cocoa is poured and gets whipped cream, sprinkles and bouncing marshmallows.*
+
+**[`bus_verschneit`](bus_verschneit_64x16.gif)** · 65.8 KB · [Vorschau / preview](../vorschau/bus_verschneit_64x16_vorschau.gif)  
+Alle warten im Schnee auf den Bus. Dann kommt der Schneepflug, und der Schneehaufen nebenan ist der Bus.  
+*Everybody waits for the bus in the snow. Then the snow plough comes by, and the heap of snow next to them is the bus.*
 
 **[`dachlawine`](dachlawine_64x16.gif)** · 69.3 KB · [Vorschau / preview](../vorschau/dachlawine_64x16_vorschau.gif)  
 Ein Passant mit roter Mütze, gelbem Schal und blauer Jacke stapft nachts an Tanne und Laterne vorbei auf ein Holzhaus mit zwei hellen Fenstern zu, auf dessen schrägem Dach ein dickes Schneebrett liegt. Unter der Traufe schaut er hinauf, reißt die Arme hoch, das ganze Brett rutscht ab und begräbt ihn unter einem Haufen, aus dem nur die Mützenspitze schaut. Dann gehen im Haufen zwei Augen auf, der Schnee sackt ab, und ein Schneemann mit Mütze, Schal und Möhrennase hüpft am Haus entlang davon, während oben neuer Schnee an die Traufe nachkriecht.  
@@ -664,6 +676,10 @@ Ein roter Eisbrecher mit weißem Aufbau und gelben Fenstern steht groß im Bild,
 Drei Kinder spielen Eishockey auf dem zugefrorenen Dorfteich, zwei rote Jacken gegen eine grüne. Es gibt Pässe, Tore zwischen zwei Stiefeln, Jubel und einen Sturz auf den Hosenboden.  
 *Three children play ice hockey on the frozen village pond, two red jackets against a green one. There are passes, goals between two boots, cheering and a fall onto someone's backside.*
 
+**[`eisklettern`](eisklettern_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/eisklettern_64x16_vorschau.gif)  
+Hieb um Hieb geht es den gefrorenen Wasserfall hinauf. Und wer sitzt oben schon gemütlich? Die Gämse.  
+*Stroke by stroke up the frozen waterfall. And who is already relaxing at the top? The chamois.*
+
 **[`eislaufen`](eislaufen_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/eislaufen_64x16_vorschau.gif)  
 Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See und springen dabei. Laternen spiegeln sich im Eis, über dem See hängt eine Lichterkette.  
 *Two skaters with fluttering scarves glide in circles on the frozen lake, each doing a jump. Lanterns reflect in the ice, and fairy lights hang above the lake.*
@@ -680,6 +696,10 @@ Kristall für Kristall wächst ein Eispalast aus dem Schnee. Da muss der kleine 
 Aus dem Eisblock wird Stück für Stück ein Pinguin. Da kommt ein echter vorbei und hält die Figur für seinen Bruder.  
 *Piece by piece the block of ice turns into a penguin. A real one comes by and takes the sculpture for its brother.*
 
+**[`eissegeln`](eissegeln_64x16.gif)** · 62.5 KB · [Vorschau / preview](../vorschau/eissegeln_64x16_vorschau.gif)  
+Ein Eissegler saust über den gefrorenen See. Der Pinguin hängt sich hinten an und lässt sich ziehen.  
+*An ice yacht races across the frozen lake. The penguin hooks on behind and gets a tow.*
+
 **[`eisstock`](eisstock_64x16.gif)** · 67.9 KB · [Vorschau / preview](../vorschau/eisstock_64x16_vorschau.gif)  
 Zwei Spieler schießen beim Eisstockschießen ihre Stöcke zur gelben Daube. Der erste Stock bleibt dicht davor liegen, der zweite stößt ihn weg – Jubel und Kopfschütteln.  
 *Two players take turns at Bavarian curling, sliding their stocks towards the yellow target. The first stops right next to it, the second knocks it away – cheers and head-shaking.*
@@ -695,6 +715,10 @@ Morgensonne an der Dachrinne: Eiszapfen glitzern vor dem Morgenrot, Schmelzwasse
 **[`elch`](elch_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/elch_64x16_vorschau.gif)  
 Ein großer Elch stapft durch tiefen Schnee, die Läufe versinken bis über die Knie. Er schüttelt das Schaufelgeweih, und Schnee rieselt herab.  
 *A big elk trudges through deep snow, sinking in up to its knees. It shakes its broad antlers and snow trickles down.*
+
+**[`endlos_schal`](endlos_schal_64x16.gif)** · 60.1 KB · [Vorschau / preview](../vorschau/endlos_schal_64x16_vorschau.gif)  
+Da läuft ein Kind mit einem Schal, der nicht enden will. Und was hängt ganz hinten dran?  
+*Along comes a child with a scarf that never ends. And what is hanging on at the far end?*
 
 **[`eule`](eule_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/eule_64x16_vorschau.gif)  
 Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen heran. Sie landet auf dem verschneiten Ast, dreht den Kopf, zwinkert und fliegt wieder davon.  
@@ -751,6 +775,10 @@ Ein Passant mit roter Bommelmütze tritt auf die blaue Eisfläche, schlittert mi
 **[`glocken`](glocken_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
 Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen läuft „KLING GLÖCKCHEN“ in wechselnden Farben durch.  
 *Two golden bells with a bow swing on a fir branch, sending out a colourful note with each ring. In between, “KLING GLÖCKCHEN” (a German carol) scrolls past in changing colours.*
+
+**[`gondel`](gondel_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/gondel_64x16_vorschau.gif)  
+Lautlos schwebt die Gondel über das Tal. In der Gegengondel sitzt eine Kuh und will auch Ski fahren.  
+*The cable car glides silently across the valley. In the one coming the other way sits a cow that wants to go skiing too.*
 
 **[`handschuh`](handschuh_64x16.gif)** · 67.2 KB · [Vorschau / preview](../vorschau/handschuh_64x16_vorschau.gif)  
 Ein verlorener Handschuh liegt im Schnee. Eine Maus zieht ein, dann eine zweite – jetzt schauen beide heraus.  
@@ -852,6 +880,10 @@ Ein Langläufer gleitet an einem klaren Wintertag durch die Loipe, verschneite T
 Kinder ziehen mit bunten Laternen durch den Schnee. Ein Windstoß bläst die letzte aus – da gibt das Kind davor ihr Licht weiter.  
 *Children walk through the snow with colourful lanterns. A gust blows the last one out – so the child in front passes on its light.*
 
+**[`lawinenhund`](lawinenhund_64x16.gif)** · 63.5 KB · [Vorschau / preview](../vorschau/lawinenhund_64x16_vorschau.gif)  
+Der Lawinenhund gräbt und gräbt: eine Möhre, ein Stiefel, und endlich der Skifahrer.  
+*The avalanche dog digs and digs: a carrot, a boot and finally the skier.*
+
 **[`lebkuchen`](lebkuchen_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/lebkuchen_64x16_vorschau.gif)  
 Ein Lebkuchenhaus mit Zuckerguss, bunten Bonbons und Lichterkette am Dach. Ein Lebkuchenmann läuft herbei und winkt, Zuckerstangen stehen im Schnee.  
 *A gingerbread house with icing, colourful sweets and fairy lights on the roof. A gingerbread man runs up and waves, and candy canes stand in the snow.*
@@ -871,6 +903,10 @@ Ein weißer Schneehase hoppelt auf die verschneite Lichtung und mümmelt, hinter
 **[`lupe_schneeflocke`](lupe_schneeflocke_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/lupe_schneeflocke_64x16_vorschau.gif)  
 Eine Schneeflocke landet auf dem Fäustling eines Kindes. Unter der großen Lupe wird sie zu einem funkelnden sechsstrahligen Eiskristall, und das Kind staunt.  
 *A snowflake lands on a child's mitten. Under the big magnifying glass it becomes a sparkling six-pointed ice crystal and the child is amazed.*
+
+**[`mammut`](mammut_64x16.gif)** · 74.5 KB · [Vorschau / preview](../vorschau/mammut_64x16_vorschau.gif)  
+Ein Eisblock steht im Schnee, und jemand macht daneben ein Feuer an. Da taut ein Mammut auf.  
+*A block of ice stands in the snow, and someone lights a fire beside it. Out of it thaws a mammoth.*
 
 **[`marder`](marder_64x16.gif)** · 62.7 KB · [Vorschau / preview](../vorschau/marder_64x16_vorschau.gif)  
 Der Marder klaut nachts die Christbaumkugeln aus der Schachtel. Damit schmückt er sein eigenes Bäumchen auf dem Dachboden.  
@@ -895,6 +931,10 @@ Eine alte Schwarzwaldmühle mit verschneitem Walmdach steht am Bach vor dunklen 
 **[`muetze_weg`](muetze_weg_64x16.gif)** · 58.7 KB · [Vorschau / preview](../vorschau/muetze_weg_64x16_vorschau.gif)  
 Der Wind weht einem Kind die Bommelmütze vom Kopf. Es rennt hinterher, doch am Ende trägt sie der Schneemann.  
 *The wind blows a child's bobble hat away. The child runs after it, but in the end the snowman is wearing it.*
+
+**[`murmeltiere`](murmeltiere_64x16.gif)** · 65.4 KB · [Vorschau / preview](../vorschau/murmeltiere_64x16_vorschau.gif)  
+Im warmen Bau schlafen die Murmeltiere. Eines schaut nach, ob schon Frühling ist, und ist ganz schnell wieder unter der Decke.  
+*The marmots sleep in their warm burrow. One checks whether spring has come, and is back under the blanket in no time.*
 
 **[`nachtwaechter`](nachtwaechter_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/nachtwaechter_64x16_vorschau.gif)  
 Der Nachtwächter mit Laterne und Hellebarde geht nachts durch die verschneite Dorfgasse. Vor jedem Haus ruft er die Stunde aus, und hinter ihm gehen die Fenster aus.  
@@ -1048,6 +1088,10 @@ Zwei Kinder bauen eine Schneeburg mit Türmen und roter Fahne. Ein drittes greif
 Ein Kind lässt sich abends rücklings in den Schnee fallen und rudert mit Armen und Beinen. Es steigt vorsichtig heraus, und der Schneeengel leuchtet kurz golden auf.  
 *One evening a child falls backwards into the snow and sweeps its arms and legs. It steps out carefully, and the snow angel glows gold for a moment.*
 
+**[`schneeeule`](schneeeule_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/schneeeule_64x16_vorschau.gif)  
+Die Maus setzt sich auf einen gemütlichen Schneehaufen. Da öffnet der Haufen zwei gelbe Augen.  
+*The mouse settles down on a cosy heap of snow. Then the heap opens two yellow eyes.*
+
 **[`schneeflocken`](schneeflocken_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/schneeflocken_64x16_vorschau.gif)  
 Vier große Eiskristalle wachsen aus der Mitte heraus, drehen sich und schmelzen. Danach wachsen sie in neuer Form und Farbe nach, im Hintergrund rieselt feiner Schnee.  
 *Four large ice crystals grow out from the centre, rotate and melt. Then they grow back in new shapes and colours while fine snow falls in the background.*
@@ -1067,6 +1111,10 @@ Der Schnee schmilzt, und das Schneeglöckchen läutet den Frühling ein. Nur der
 **[`schneehase`](schneehase_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/schneehase_64x16_vorschau.gif)  
 Zwei Schneehasen hoppeln im Mondschein auf eine Waldlichtung. Sie machen Männchen, knabbern an einem Zweig, jagen sich im Kreis und kuscheln sich in eine Schneemulde.  
 *Two snow hares hop onto a forest clearing in the moonlight. They sit up on their hind legs, nibble a twig, chase each other in circles and snuggle into a hollow in the snow.*
+
+**[`schneekanone`](schneekanone_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/schneekanone_64x16_vorschau.gif)  
+Die Schneekanone lässt sich nicht mehr abstellen. Der Skilehrer verschwindet unter einem Berg und taucht als Schneemann wieder auf.  
+*The snow cannon cannot be switched off any more. The ski instructor disappears under a mountain and reappears as a snowman.*
 
 **[`schneekugel`](schneekugel_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/schneekugel_64x16_vorschau.gif)  
 Eine große Schneekugel mit einem Haus und einer Tanne wird geschüttelt. Der Schnee wirbelt durch das Glas und sinkt langsam wieder herab.  
@@ -1144,6 +1192,10 @@ Der Siebenschläfer schläft in seiner Baumhöhle. Der Wecker klingelt, er wirft
 Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hinten bringt der Sessellift sie wieder nach oben.  
 *Two skiers slalom down through red and blue gates at night. Behind them the chairlift carries them back up.*
 
+**[`skijoering`](skijoering_64x16.gif)** · 51.2 KB · [Vorschau / preview](../vorschau/skijoering_64x16_vorschau.gif)  
+Das Pferd zieht den Skifahrer durch den Schnee. Auf dem Rückweg hat es keine Lust mehr und lässt sich selber ziehen.  
+*The horse pulls the skier through the snow. On the way back it has had enough and gets pulled instead.*
+
 **[`skikurs`](skikurs_64x16.gif)** · 61.1 KB · [Vorschau / preview](../vorschau/skikurs_64x16_vorschau.gif)  
 Der Skikurs fährt brav hinter der Lehrerin her wie kleine Enten. Das letzte Kind fällt hin – und überholt dann alle auf dem Po.  
 *The ski class follows its teacher like little ducklings. The last child falls – and then overtakes everyone sliding on its bottom.*
@@ -1171,6 +1223,10 @@ Im Schnee erscheinen Spuren: erst vom Hasen, dann vom Vogel, dann vom Fuchs. Der
 **[`stadt_schnee`](stadt_schnee_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/stadt_schnee_64x16_vorschau.gif)  
 Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenster gehen Stockwerk für Stockwerk an, und zuletzt leuchtet der Tannenbaum auf dem Platz.  
 *Dusk falls and it snows as the town's roofs and streets turn white. The windows light up floor by floor, and finally the Christmas tree on the square comes on.*
+
+**[`steinboecke`](steinboecke_64x16.gif)** · 53.4 KB · [Vorschau / preview](../vorschau/steinboecke_64x16_vorschau.gif)  
+Zwei Steinböcke wollen wissen, wer der Stärkere ist. Es kracht, und vom Felsen rutscht der Schnee auf beide.  
+*Two ibexes want to know who is stronger. There is a crash, and the snow slides off the rock onto both of them.*
 
 **[`sternschnuppen`](sternschnuppen_64x16.gif)** · 69.4 KB · [Vorschau / preview](../vorschau/sternschnuppen_64x16_vorschau.gif)  
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
@@ -1243,6 +1299,10 @@ Der Kater jagt die Maus, der Hund jagt den Kater, der Eisbär jagt den Hund. Und
 **[`tauwetter`](tauwetter_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
 Ein großer Schneemann mit Zylinder steht zwischen zwei Tannen, im einsetzenden Regen wird er traurig und sackt Stufe um Stufe zusammen, bis nur noch der Kopf in einer blauen Pfütze steht. Ein Kind im gelben Regenmantel rennt herbei und winkt, das zweite hält den großen roten Schirm schräg über ihn; im Trockenen lacht er wieder und bekommt Schnee angepackt, bis er wieder ganz ist. Dann hört der Regen auf, der Schirm geht zu, die Kinder hüpfen und laufen heim.  
 *A tall snowman in a top hat stands between two fir trees; as the rain sets in he turns sad and sinks step by step until only his head is left in a blue puddle. A child in a yellow raincoat runs up and waves, a second one tilts a big red umbrella over him; in the dry he smiles again and gets snow packed on until he is whole. Then the rain stops, the umbrella closes, and the children hop and run home.*
+
+**[`thermometer`](thermometer_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/thermometer_64x16_vorschau.gif)  
+Das Thermometer hat Schüttelfrost, die Nase ist schon blau. Erst Mütze, Schal und heißer Tee bringen es wieder auf Temperatur.  
+*The thermometer has the shivers and has already turned blue. Only a hat, a scarf and hot tea bring it back up to temperature.*
 
 **[`trachtenkapelle`](trachtenkapelle_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/trachtenkapelle_64x16_vorschau.gif)  
 Neben einem verschneiten Schwarzwaldhaus spielen drei Musikanten in Tracht (dunkler Hut, rote Weste, weiße Ärmel) mit großer Trommel, Trompete und goldener Tuba, wippen im Takt und lassen bunte Noten in den Nachthimmel steigen. Dann holt der Tubist Luft und bläst mit rotem Kopf einen gewaltigen Ton: Schallbögen fegen den Schnee vom Dach, das kahl dasteht, die anderen fahren zusammen. Es beginnt zu schneien, die Kapelle spielt weiter und das Dach wird wieder weiß.  
@@ -1319,6 +1379,10 @@ Der Yeti stapft durch den Schnee. Als ein Kind kommt, versteckt er sich scheu hi
 **[`zug`](zug_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/zug_64x16_vorschau.gif)  
 Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die verschneite Nacht. Er pfeift „TUUT“, Tannen und Häuser ziehen vorbei.  
 *A Christmas train with a steam engine and three brightly lit carriages travels through the snowy night. It whistles “TUUT” as firs and houses pass by.*
+
+**[`zunge_laterne`](zunge_laterne_64x16.gif)** · 56.2 KB · [Vorschau / preview](../vorschau/zunge_laterne_64x16_vorschau.gif)  
+Ob die Laterne nach Eis schmeckt? Die Zunge klebt fest, Opa hilft mit warmem Wasser – und probiert es dann selbst.  
+*Does the lamp post taste of ice? The tongue sticks fast, grandpa helps with warm water – and then tries it himself.*
 
 ## Silvester / New Year's Eve
 
