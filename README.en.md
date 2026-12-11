@@ -507,6 +507,14 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`verflogen`](vorschau/verflogen_64x16_vorschau.gif) | Advent | santa got lost | 68.8 |
 | [`hund_schneeball`](vorschau/hund_schneeball_64x16_vorschau.gif) | Winter | where is the snowball? | 53.0 |
 | [`schaf_verirrt`](vorschau/schaf_verirrt_64x16_vorschau.gif) | Christmas | the lost sheep | 65.9 |
+| [`wildgaense`](vorschau/wildgaense_64x16_vorschau.gif) | Winter | wild geese | 75.5 |
+| [`geschenk_zu_gross`](vorschau/geschenk_zu_gross_64x16_vorschau.gif) | Advent | the present is too big | 60.5 |
+| [`familienfoto`](vorschau/familienfoto_64x16_vorschau.gif) | Christmas | the family photo | 75.1 |
+| [`maulwurf`](vorschau/maulwurf_64x16_vorschau.gif) | Winter | the mole is cold | 51.4 |
+| [`eisberg`](vorschau/eisberg_64x16_vorschau.gif) | Winter | the surfer | 71.5 |
+| [`laternenumzug`](vorschau/laternenumzug_64x16_vorschau.gif) | Winter | the lantern parade | 74.7 |
+| [`baum_schief`](vorschau/baum_schief_64x16_vorschau.gif) | Advent | the tree is crooked | 66.2 |
+| [`sack_loch`](vorschau/sack_loch_64x16_vorschau.gif) | Advent | a hole in the sack | 68.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

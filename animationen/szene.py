@@ -98,3 +98,14 @@ def schnarchen(bild, f, x, y, farbe=(120, 140, 220)):
         x, y = x + u // 14, y - u // 14
         for dx, dy in ((0, 0), (1, 0), (2, 0), (3, 0), (2, 1), (1, 2), (0, 3), (1, 3), (2, 3), (3, 3)):
             bild.setze(x + dx, y + dy, farbe)
+
+
+def gestalt(name, haltung="steht", k=0, liegend=False):
+    """(Zeilen, Farben) einer Figur für bild.figur – zum Verformen oder Umlegen (liegend: um 90° gekippt)."""
+    daten = bk.FIGUREN[name]
+    zeilen = daten["haltungen"][haltung][k]
+    if liegend:
+        breit = max(map(len, zeilen))
+        zeilen = ["".join(z.ljust(breit, ".")[x] for z in reversed(zeilen)) for x in range(breit)]
+        zeilen = [z for z in zeilen if z.strip(".")]
+    return zeilen, daten["farben"]

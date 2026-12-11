@@ -508,6 +508,14 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`verflogen`](vorschau/verflogen_64x16_vorschau.gif) | Advent | Verflogen | 68.8 |
 | [`hund_schneeball`](vorschau/hund_schneeball_64x16_vorschau.gif) | Winter | Wo ist der Schneeball? | 53.0 |
 | [`schaf_verirrt`](vorschau/schaf_verirrt_64x16_vorschau.gif) | Weihnachten | Das verirrte Schaf | 65.9 |
+| [`wildgaense`](vorschau/wildgaense_64x16_vorschau.gif) | Winter | Die Wildgänse | 75.5 |
+| [`geschenk_zu_gross`](vorschau/geschenk_zu_gross_64x16_vorschau.gif) | Advent | Das Geschenk ist zu groß | 60.5 |
+| [`familienfoto`](vorschau/familienfoto_64x16_vorschau.gif) | Weihnachten | Das Familienfoto | 75.1 |
+| [`maulwurf`](vorschau/maulwurf_64x16_vorschau.gif) | Winter | Dem Maulwurf ist kalt | 51.4 |
+| [`eisberg`](vorschau/eisberg_64x16_vorschau.gif) | Winter | Der Surfer | 71.5 |
+| [`laternenumzug`](vorschau/laternenumzug_64x16_vorschau.gif) | Winter | Der Laternenumzug | 74.7 |
+| [`baum_schief`](vorschau/baum_schief_64x16_vorschau.gif) | Advent | Der Baum steht schief | 66.2 |
+| [`sack_loch`](vorschau/sack_loch_64x16_vorschau.gif) | Advent | Loch im Sack | 68.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

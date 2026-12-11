@@ -34,6 +34,10 @@ Ein Adventskalender, der jeden Tag neu erzeugt wird. Das heutige Türchen zitter
 Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze, draußen schneit es. Die Knospen schwellen und gehen nacheinander in weiß-rosa Blüten auf, die Blütenblätter sinken auf die Fensterbank.  
 *A cherry branch stands in a vase on the windowsill next to a burning candle while it snows outside. The buds swell and open one by one into white and pink blossoms, and the petals drift down onto the sill.*
 
+**[`baum_schief`](baum_schief_64x16.gif)** · 66.2 KB · [Vorschau / preview](../vorschau/baum_schief_64x16_vorschau.gif)  
+Der Christbaum steht schief. Opa drückt, der Baum kippt zur anderen Seite, dann wieder zurück – am Ende hält ihn eine Schnur an der Wand.  
+*The Christmas tree is crooked. Grandpa pushes, it tips to the other side, then back again – in the end a string on the wall holds it.*
+
 **[`bratwurststand`](bratwurststand_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/bratwurststand_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt brutzeln drei braune Würste auf dem Grill über roter Glut, Rauch steigt auf, links wartet ein kleiner weißer Hund mit braunem Ohr und wedelt. Der Griller mit Kochmütze legt mit der Zange eine rohe Wurst nach und schiebt die Reihe weiter, da kippt die vorderste Wurst über die Kante und purzelt dem Hund vor die Pfoten. Der Hund schnappt sie, frisst sie auf und leckt sich die Schnauze, der Griller geht zurück zur Bude mit der rot-weißen Markise, und die neue Wurst wird braun.  
 *At the Christmas market three brown sausages sizzle on the grill over red embers, smoke rises, and on the left a small white dog with a brown ear waits and wags its tail. The vendor in a chef hat adds a raw sausage with his tongs and pushes the row along, so the front sausage tips over the edge and tumbles down right in front of the dog. The dog grabs it, eats it up and licks its muzzle, the vendor walks back to the stall with the red and white awning, and the new sausage turns brown.*
@@ -65,6 +69,10 @@ Links steht ein gemauerter Holzofen mit Schneehaube, im Gewölbe brennt seitlich
 **[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
 Im Marktstand rührt der Händler mit roter Mütze hinter der großen Kupferpfanne über der blauen Gasflamme die Mandeln im Kreis, kleine Duftwölkchen steigen auf und eine rosa Duftwolke zieht nach rechts, wo ein Kind schnuppert, hüpft und zur Theke rennt. Der Händler schöpft dreimal Mandeln in die rot-weiß gestreifte Spitztüte im Ständer, reicht sie dem Kind und winkt. Das Kind geht mit der vollen Tüte davon, der Händler steckt eine neue Tüte auf und rührt weiter.  
 *Inside the market stall the vendor in a red cap stands behind the big copper pan over the blue gas flame and stirs the almonds in circles, small puffs of scent rise and a pink scent cloud drifts to the right, where a child sniffs, hops and runs to the counter. The vendor scoops almonds three times into the red-and-white striped paper cone in its stand, hands it to the child and waves. The child walks off with the full cone, the vendor puts up a new cone and goes back to stirring.*
+
+**[`geschenk_zu_gross`](geschenk_zu_gross_64x16.gif)** · 60.5 KB · [Vorschau / preview](../vorschau/geschenk_zu_gross_64x16_vorschau.gif)  
+Das Geschenk passt nicht durch die Tür. Es wird gedreht, geschoben und gezogen – plopp, ist es drin, und alle liegen am Boden.  
+*The present does not fit through the door. It is turned, pushed and pulled – pop, it is in, and everyone is lying on the floor.*
 
 **[`geschenkband`](geschenkband_64x16.gif)** · 59.7 KB · [Vorschau / preview](../vorschau/geschenkband_64x16_vorschau.gif)  
 Ein Wichtel will ein blaues Paket mit rotem Band verschnüren. Die Schlinge rutscht ihm über den Kopf, er wickelt sich selbst ein und kullert als Päckchen mit Schleife davon.  
@@ -165,6 +173,10 @@ Der Weihnachtsmann hält mit Schlitten und zwei Rentieren nachts an einer versch
 **[`riesenrad`](riesenrad_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/riesenrad_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schaukelnden Gondeln. In der roten Gondel sitzt eine Familie und winkt von oben herunter.  
 *A small Ferris wheel with lights and swinging gondolas turns at the Christmas market. A family sits in the red gondola and waves down from the top.*
+
+**[`sack_loch`](sack_loch_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/sack_loch_64x16_vorschau.gif)  
+Der Sack vom Weihnachtsmann hat ein Loch, und hinter ihm purzeln die Geschenke aufs Dach. Zum Glück kommt der Wichtel mit dem Kescher.  
+*Santa's sack has a hole, and the presents tumble onto the roof behind him. Luckily the elf has brought a net.*
 
 **[`schlitten_beladen`](schlitten_beladen_64x16.gif)** · 70.6 KB · [Vorschau / preview](../vorschau/schlitten_beladen_64x16_vorschau.gif)  
 Zwei Wichtel werfen Geschenke auf den Schlitten des Weihnachtsmanns, der Stapel wird ein wackliger Turm. Beim letzten Päckchen schwankt er bedrohlich, bevor die Plane darüber fliegt.  
@@ -283,6 +295,10 @@ Heilige Nacht auf der Schafweide: Eine Wolke mit drei singenden Engeln sinkt her
 **[`familie_singt`](familie_singt_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/familie_singt_64x16_vorschau.gif)  
 Links der Christbaum mit Stern und flackernden Kerzen, daneben singen Mama im roten Kleid, das Kind und Papa mit Nikolausmütze, Opa mit weißem Bart schlägt die Gitarre an und bunte Noten steigen auf. Rechts sitzt der weiße Hund und wedelt, dann reckt er die Schnauze hoch und heult zweimal lang mit, das Kind reißt die Arme hoch und hüpft. Danach senkt der Hund den Kopf und alle singen weiter.  
 *On the left the Christmas tree with its star and flickering candles, next to it Mum in a red dress, the child and Dad in a Santa hat are singing, Grandpa with his white beard strums the guitar and colourful notes rise. On the right the white dog sits wagging its tail, then lifts its muzzle and howls along twice, and the child throws up its arms and hops. Afterwards the dog lowers its head and everyone goes on singing.*
+
+**[`familienfoto`](familienfoto_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/familienfoto_64x16_vorschau.gif)  
+Familienfoto mit Selbstauslöser: Im entscheidenden Moment springt der Hund vor die Kamera. Beim zweiten Versuch sind alle drauf.  
+*A family photo with the self-timer: at the decisive moment the dog jumps in front of the camera. The second attempt shows everyone.*
 
 **[`festessen`](festessen_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/festessen_64x16_vorschau.gif)  
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  
@@ -484,6 +500,10 @@ Unter dem Polarlicht döst ein Angler am Eisloch, eine Möwe lässt die Pose nic
 Eine Eisbärin und ihr Junges schlafen auf einer Scholle im dunklen Polarmeer. Das Junge tapst los, rutscht aus und plumpst ins Wasser, klettert wieder hinauf und schüttelt sich.  
 *A polar bear and her cub sleep on an ice floe in the dark polar sea. The cub wanders off, slips and splashes into the water, then climbs back up and shakes itself dry.*
 
+**[`eisberg`](eisberg_64x16.gif)** · 71.5 KB · [Vorschau / preview](../vorschau/eisberg_64x16_vorschau.gif)  
+Ein Stück bricht vom Eisberg ab und macht eine große Welle. Der Pinguin surft auf seiner Scholle davon, und die Robbe gibt die Höchstnote.  
+*A piece breaks off the iceberg and makes a big wave. The penguin surfs away on its floe, and the seal awards full marks.*
+
 **[`eisblumen`](eisblumen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/eisblumen_64x16_vorschau.gif)  
 Am Sprossenfenster der Weihnachtsstube wachsen Eisblumen, bis beide Flügel zugefroren sind. Ein Kind haucht ein Guckloch hinein und schaut hinaus ins verschneite Dorf.  
 *Frost flowers grow on the window of the Christmas parlour until both panes are frozen over. A child breathes a peephole into the frost and looks out at the snowy village.*
@@ -636,6 +656,10 @@ Im warmen Stall eines Schwarzwaldhofs kauen zwei Hinterwälder Kühe, eine muht.
 Ein Langläufer gleitet an einem klaren Wintertag durch die Loipe, verschneite Tannen ziehen vorbei. Ein schneller Läufer im gelben Rennanzug überholt ihn.  
 *A cross-country skier glides along the trail on a clear winter day as snowy firs pass by. A fast skier in a yellow racing suit overtakes him.*
 
+**[`laternenumzug`](laternenumzug_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/laternenumzug_64x16_vorschau.gif)  
+Kinder ziehen mit bunten Laternen durch den Schnee. Ein Windstoß bläst die letzte aus – da gibt das Kind davor ihr Licht weiter.  
+*Children walk through the snow with colourful lanterns. A gust blows the last one out – so the child in front passes on its light.*
+
 **[`lebkuchen`](lebkuchen_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/lebkuchen_64x16_vorschau.gif)  
 Ein Lebkuchenhaus mit Zuckerguss, bunten Bonbons und Lichterkette am Dach. Ein Lebkuchenmann läuft herbei und winkt, Zuckerstangen stehen im Schnee.  
 *A gingerbread house with icing, colourful sweets and fairy lights on the roof. A gingerbread man runs up and waves, and candy canes stand in the snow.*
@@ -655,6 +679,10 @@ Eine Schneeflocke landet auf dem Fäustling eines Kindes. Unter der großen Lupe
 **[`maronen`](maronen_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/maronen_64x16_vorschau.gif)  
 Abends auf dem verschneiten Platz röstet ein Verkäufer Maronen auf seinem Ofen, einzelne springen auf. Ein Kind bekommt eine Tüte und wärmt sich die Hände daran.  
 *One evening on the snowy square a vendor roasts chestnuts on his stove, and some pop open. A child gets a paper bag full and warms its hands on it.*
+
+**[`maulwurf`](maulwurf_64x16.gif)** · 51.4 KB · [Vorschau / preview](../vorschau/maulwurf_64x16_vorschau.gif)  
+Ein Maulwurf bricht durch die Schneedecke, bibbert vor Kälte und verschwindet wieder. Ein Stück weiter kommt er zurück – jetzt mit Mütze und Schal.  
+*A mole breaks through the snow, shivers and disappears again. A little further on it comes back – now with a hat and scarf.*
 
 **[`muehle`](muehle_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/muehle_64x16_vorschau.gif)  
 Eine alte Schwarzwaldmühle mit verschneitem Walmdach steht am Bach vor dunklen Tannen. Das große Wasserrad dreht sich, Wasser fällt von den Schaufeln, und an der Rinne hängen Eiszapfen.  
@@ -983,6 +1011,10 @@ Ein kurzes Motiv mit dem Weihnachtsmann und seinem Rentier, nur 50 Bilder lang. 
 **[`weihnachtsmarkt`](weihnachtsmarkt_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/weihnachtsmarkt_64x16_vorschau.gif)  
 Zwei Buden mit Lichterketten, dazwischen ein Karussell mit Pferdchen und ein dampfender Glühweinkessel. Leute schlendern vorbei, und es schneit.  
 *Two stalls with fairy lights and between them a carousel with little horses and a steaming pot of mulled wine. People stroll past while it snows.*
+
+**[`wildgaense`](wildgaense_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/wildgaense_64x16_vorschau.gif)  
+Wildgänse ziehen im Keil vor dem großen Mond über den Winterwald. Die letzte flattert aufgeregt hinterher und holt sie ein.  
+*Wild geese fly in a wedge past the big moon above the winter forest. The last one flaps frantically after them and catches up.*
 
 **[`wildschweine`](wildschweine_64x16.gif)** · 70.4 KB · [Vorschau / preview](../vorschau/wildschweine_64x16_vorschau.gif)  
 Eine Bache und drei gestreifte Frischlinge wühlen im verschneiten Eichenwald nach Eicheln. Ein Frischling purzelt kopfüber, dann kommt der Keiler und alle traben weiter.  
