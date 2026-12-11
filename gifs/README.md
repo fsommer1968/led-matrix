@@ -30,6 +30,10 @@ Der Adventskranz zum vierten Advent. Alle vier Kerzen brennen, der ganze Kranz l
 Ein Adventskalender, der jeden Tag neu erzeugt wird. Das heutige Türchen zittert, springt auf und zeigt das Motiv des Tages (Stern, Baum, Kerze, Glocke …), danach läuft durch, wie viele Tage es noch bis Weihnachten sind.  
 *An Advent calendar that is regenerated every day. Today's door trembles, swings open and shows the motif of the day (star, tree, candle, bell …), then a ticker shows how many days are left until Christmas.*
 
+**[`amaryllis`](amaryllis_64x16.gif)** · 57.9 KB · [Vorschau / preview](../vorschau/amaryllis_64x16_vorschau.gif)  
+Die Amaryllis schießt in die Höhe und öffnet ihre riesige rote Blüte. Der Kater muss daran schnuppern – und kräftig niesen.  
+*The amaryllis shoots up and opens its huge red flower. The tomcat has to sniff at it – and gives a mighty sneeze.*
+
 **[`barbarazweig`](barbarazweig_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/barbarazweig_64x16_vorschau.gif)  
 Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze, draußen schneit es. Die Knospen schwellen und gehen nacheinander in weiß-rosa Blüten auf, die Blütenblätter sinken auf die Fensterbank.  
 *A cherry branch stands in a vase on the windowsill next to a burning candle while it snows outside. The buds swell and open one by one into white and pink blossoms, and the petals drift down onto the sill.*
@@ -309,6 +313,10 @@ Auf der kleinen Bühne mit rotem Vorhang und Christbaum nimmt der Zauberer im vi
 **[`zimtsterne`](zimtsterne_64x16.gif)** · 52.6 KB · [Vorschau / preview](../vorschau/zimtsterne_64x16_vorschau.gif)  
 Blick von oben auf den Backtisch: Der blanke Ausstecher senkt sich auf die dunkle Teigbahn, trägt einen großen sechszackigen Stern heraus und lässt ein Sternloch zurück. Von oben läuft weißer Guss über den Stern, dann schiebt ihn der Heber aufs Blech, Stern für Stern. Liegen drei, funkeln sie kurz, das Blech fährt in den glühenden Ofen und ein leeres kommt nach.  
 *View from above onto the baking table: the shiny cutter comes down on the dark strip of dough, lifts out a large six-pointed star and leaves a star-shaped hole. White icing runs over the star from above, then the spatula slides it onto the tray, star by star. Once three are in place they sparkle briefly, the tray moves into the glowing oven and an empty one follows.*
+
+**[`zuckerwatte`](zuckerwatte_64x16.gif)** · 66.7 KB · [Vorschau / preview](../vorschau/zuckerwatte_64x16_vorschau.gif)  
+Die Zuckerwatte wächst und wächst, bis das Kind dahinter verschwindet. Es beißt sich einfach ein Loch hinein.  
+*The candyfloss grows and grows until the child disappears behind it. So it simply bites a hole into it.*
 
 ## Weihnachten / Christmas
 
@@ -756,6 +764,10 @@ Abends auf dem verschneiten Platz röstet ein Verkäufer Maronen auf seinem Ofen
 Ein Maulwurf bricht durch die Schneedecke, bibbert vor Kälte und verschwindet wieder. Ein Stück weiter kommt er zurück – jetzt mit Mütze und Schal.  
 *A mole breaks through the snow, shivers and disappears again. A little further on it comes back – now with a hat and scarf.*
 
+**[`meisenknoedel`](meisenknoedel_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/meisenknoedel_64x16_vorschau.gif)  
+Die Meisen turnen am Meisenknödel, und er wird immer kleiner. Der Spatz schaut neidisch zu – bis ihm der Rest vor die Füße fällt.  
+*The blue tits do gymnastics on the suet ball, and it gets smaller and smaller. The sparrow watches with envy – until the rest drops right at its feet.*
+
 **[`muehle`](muehle_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/muehle_64x16_vorschau.gif)  
 Eine alte Schwarzwaldmühle mit verschneitem Walmdach steht am Bach vor dunklen Tannen. Das große Wasserrad dreht sich, Wasser fällt von den Schaufeln, und an der Rinne hängen Eiszapfen.  
 *An old Black Forest mill with a snowy hipped roof stands by a stream in front of dark firs. The big water wheel turns, water spills from its paddles and icicles hang from the flume.*
@@ -767,6 +779,10 @@ Der Wind weht einem Kind die Bommelmütze vom Kopf. Es rennt hinterher, doch am 
 **[`nachtwaechter`](nachtwaechter_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/nachtwaechter_64x16_vorschau.gif)  
 Der Nachtwächter mit Laterne und Hellebarde geht nachts durch die verschneite Dorfgasse. Vor jedem Haus ruft er die Stunde aus, und hinter ihm gehen die Fenster aus.  
 *The night watchman with his lantern and halberd walks through the snowy village lane at night. He calls the hour in front of each house, and the windows go dark behind him.*
+
+**[`narwal`](narwal_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/narwal_64x16_vorschau.gif)  
+Zwei Narwale tauchen im Eisloch auf und fechten mit ihren langen Zähnen. Der kleine Heuler schaut gebannt zu.  
+*Two narwhals rise in the ice hole and fence with their long tusks. The little seal pup watches spellbound.*
 
 **[`nussknacker`](nussknacker_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/nussknacker_64x16_vorschau.gif)  
 Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreimal hüpft eine Nuss in seinen Mund, der Kiefer schnappt zu und die Schale springt weg.  

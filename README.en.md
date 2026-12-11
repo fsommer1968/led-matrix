@@ -546,6 +546,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`pirouette`](vorschau/pirouette_64x16_vorschau.gif) | Winter | the pirouette | 71.0 |
 | [`snowboard`](vorschau/snowboard_64x16_vorschau.gif) | Winter | the big jump | 70.8 |
 | [`rehe`](vorschau/rehe_64x16_vorschau.gif) | Winter | deer at the edge of the forest | 69.0 |
+| [`meisenknoedel`](vorschau/meisenknoedel_64x16_vorschau.gif) | Winter | the suet ball | 75.4 |
+| [`amaryllis`](vorschau/amaryllis_64x16_vorschau.gif) | Advent | the amaryllis | 57.9 |
+| [`narwal`](vorschau/narwal_64x16_vorschau.gif) | Winter | the duel of the narwhals | 74.6 |
+| [`zuckerwatte`](vorschau/zuckerwatte_64x16_vorschau.gif) | Advent | candyfloss | 66.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

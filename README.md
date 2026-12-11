@@ -547,6 +547,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`pirouette`](vorschau/pirouette_64x16_vorschau.gif) | Winter | Die Pirouette | 71.0 |
 | [`snowboard`](vorschau/snowboard_64x16_vorschau.gif) | Winter | Der große Sprung | 70.8 |
 | [`rehe`](vorschau/rehe_64x16_vorschau.gif) | Winter | Die Rehe am Waldrand | 69.0 |
+| [`meisenknoedel`](vorschau/meisenknoedel_64x16_vorschau.gif) | Winter | Der Meisenknödel | 75.4 |
+| [`amaryllis`](vorschau/amaryllis_64x16_vorschau.gif) | Advent | Die Amaryllis | 57.9 |
+| [`narwal`](vorschau/narwal_64x16_vorschau.gif) | Winter | Das Duell der Narwale | 74.6 |
+| [`zuckerwatte`](vorschau/zuckerwatte_64x16_vorschau.gif) | Advent | Zuckerwatte | 66.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
