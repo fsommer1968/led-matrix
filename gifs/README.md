@@ -114,6 +114,10 @@ Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuf
 Am Nachthimmel stauen sich die Schlitten vor einer roten Ampel. Sie springt auf Grün, alle sausen los – nur das Rotkehlchen kommt wieder zu spät.  
 *Sleighs queue at a red traffic light in the night sky. It turns green and they all dash off – only the robin is late again.*
 
+**[`himmelsbaeckerei`](himmelsbaeckerei_64x16.gif)** · 63.8 KB · [Vorschau / preview](../vorschau/himmelsbaeckerei_64x16_vorschau.gif)  
+Der Engel wirft frische Sterne aus dem Wolkenofen in den Himmel. Der Mond schnappt sie alle auf und wird kugelrund.  
+*The angel throws fresh stars from the cloud oven into the sky. The moon snaps them all up and grows perfectly round.*
+
 **[`kakao`](kakao_64x16.gif)** · 60.8 KB · [Vorschau / preview](../vorschau/kakao_64x16_vorschau.gif)  
 In die große Tasse plumpsen zwei Marshmallows. Der Lebkuchenmann nimmt Anlauf, springt hinterher und badet im warmen Kakao.  
 *Two marshmallows plop into the big cup. The gingerbread man takes a run-up, jumps in after them and bathes in the warm cocoa.*
@@ -257,6 +261,10 @@ Ein Fließband trägt drei bunte Klötze in eine lila Spielzeugmaschine, die rum
 **[`springerle`](springerle_64x16.gif)** · 45.8 KB · [Vorschau / preview](../vorschau/springerle_64x16_vorschau.gif)  
 Zwei Hände drücken ein dunkles Holzmodel mit Herz, Stern und Tanne auf den Teigstreifen, ein Messer schneidet ihn in drei große Springerle. Über Nacht zieht die Mondsichel darüber und die Plätzchen trocknen weiß; im glühenden Ofen geht eins nach dem anderen auf und hebt sich auf sein goldgelbes Füßchen. Zum Schluss dampfen sie, das Blech fährt hinaus und das Nudelholz rollt den nächsten Teig aus.  
 *Two hands press a dark wooden mould with a heart, a star and a fir tree onto the strip of dough, and a knife cuts it into three large Springerle biscuits. Overnight the crescent moon passes above and the biscuits dry white; in the glowing oven they rise one after another, each lifting onto its golden foot. At the end they steam, the tray slides out and the rolling pin rolls out the next dough.*
+
+**[`spritzgebaeck`](spritzgebaeck_64x16.gif)** · 62.8 KB · [Vorschau / preview](../vorschau/spritzgebaeck_64x16_vorschau.gif)  
+Der Wichtel kurbelt am Fleischwolf, und der Keksteig kommt und kommt. Am Ende reitet die Maus ganz oben auf der Teigschlange.  
+*The elf turns the handle of the mincer, and the biscuit dough comes and comes. In the end the mouse rides on top of the dough snake.*
 
 **[`sternenputzer`](sternenputzer_64x16.gif)** · 65.2 KB · [Vorschau / preview](../vorschau/sternenputzer_64x16_vorschau.gif)  
 Ein Wichtel steht auf der langen Leiter und putzt die Sterne blank. Einer fällt herunter, er holt ihn und hängt ihn wieder auf.  
@@ -448,6 +456,10 @@ Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. E
 Wohnzimmer am Heiligabend: Links am Christbaum kniet ein Kind, reißt Päckchen um Päckchen auf und wirft das zerknüllte Geschenkpapier in hohem Bogen zu Papa im Sessel, um den der bunte Berg Stück für Stück wächst, bis er die Arme hochreißt und ganz darin verschwindet. Oben schauen nur noch zwei winkende Hände heraus, dann wackelt der Berg und platzt, das Papier fliegt nach allen Seiten davon, Papa jubelt mit hochgereckten Armen und das Kind hüpft. Zum Schluss sitzt er wieder ruhig da und das nächste Päckchen liegt bereit.  
 *Living room on Christmas Eve: by the tree on the left a child kneels, tears open parcel after parcel and throws the crumpled wrapping paper in a high arc at Dad in his armchair, where the colourful pile grows piece by piece until he throws up his arms and disappears in it completely. Only two waving hands stick out at the top, then the pile wobbles and bursts, the paper flies off in all directions, Dad cheers with his arms stretched up and the child hops. In the end he sits calmly again and the next parcel is waiting.*
 
+**[`puppenhaus`](puppenhaus_64x16.gif)** · 44.6 KB · [Vorschau / preview](../vorschau/puppenhaus_64x16_vorschau.gif)  
+Nachts ist im Puppenhaus der Mäuse in jedem Zimmer Licht. Schleicht der Kater vorbei, wird es auf einen Schlag dunkel.  
+*At night there is a light in every room of the mice's doll's house. When the tomcat sneaks past, it goes dark all at once.*
+
 **[`roboter`](roboter_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/roboter_64x16_vorschau.gif)  
 Der neue Roboter rührt sich nicht. Opa holt die Batterien aus der Fernbedienung, und der Roboter tanzt durchs Zimmer.  
 *The new robot does not move. Grandpa takes the batteries out of the remote control, and the robot dances through the room.*
@@ -560,6 +572,10 @@ Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcke
 Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die Kugeln heran und Lametta glitzert. Zum Schluss schwebt der Stern auf die Spitze und Geschenke landen unter dem Baum.  
 *A bare fir tree gets decorated: first the fairy lights, then the baubles fly in and tinsel glitters. Finally the star floats onto the top and presents land under the tree.*
 
+**[`berghuette`](berghuette_64x16.gif)** · 62.6 KB · [Vorschau / preview](../vorschau/berghuette_64x16_vorschau.gif)  
+Der Wanderer klopft an die Hütte, da rutscht der ganze Schnee vom Dach. Opa macht auf – und sieht niemanden.  
+*The hiker knocks at the hut, and all the snow slides off the roof. Grandpa opens the door – and sees nobody.*
+
 **[`bergwacht`](bergwacht_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/bergwacht_64x16_vorschau.gif)  
 Nachts am verschneiten Hang setzt unten ein Rettungswagen mit rotem Kreuz rückwärts ins Bild, sein Blaulicht blitzt und färbt den Schnee blau. Zwei Bergwachtleute in roten Jacken bringen auf Skiern den orangen Akja mit dem Skifahrer unter der gelben Rettungsdecke den Hang herunter und verschwinden mit ihm durch die hell erleuchtete Hecktür. Die Tür schließt sich, der Wagen fährt mit Blaulicht davon, und der Hang liegt wieder still unter den Sternen.  
 *At night on a snowy slope a rescue vehicle with a red cross backs into view at the bottom, its blue light flashing and turning the snow blue. Two mountain rescuers in red jackets ski down the slope with the orange rescue sled carrying the skier under a yellow rescue blanket and disappear with it through the brightly lit rear door. The door closes, the vehicle drives off with its blue light flashing, and the slope lies quiet under the stars again.*
@@ -595,6 +611,10 @@ Ein Passant mit roter Mütze, gelbem Schal und blauer Jacke stapft nachts an Tan
 **[`dachs`](dachs_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/dachs_64x16_vorschau.gif)  
 Winternacht am verschneiten Hang: Im dunklen Bau glimmt ein Auge, dann schiebt der Dachs langsam den großen schwarz-weiß gestreiften Kopf heraus, döst und gähnt weit. Eine dicke Flocke trudelt herab und landet genau auf seiner Nase; er reißt das Auge auf, schnuppert und niest, dass der Schnee stiebt. Dann schüttelt er sich und taucht wieder in den Bau ab, wo das Auge noch einmal kurz aufglimmt.  
 *Winter night on a snowy slope: an eye glows in the dark burrow, then the badger slowly pushes out his big black-and-white striped head, dozes and yawns widely. A fat snowflake tumbles down and lands right on his nose; his eye pops open, he sniffs and sneezes so that the snow flies. Then he shakes himself and ducks back into the burrow, where the eye glows once more.*
+
+**[`dorfbrunnen`](dorfbrunnen_64x16.gif)** · 63.6 KB · [Vorschau / preview](../vorschau/dorfbrunnen_64x16_vorschau.gif)  
+Der Hund leckt am gefrorenen Brunnen, und die Zunge klebt fest. Erst Opas Kanne mit warmem Wasser macht ihn wieder frei.  
+*The dog licks the frozen fountain, and its tongue sticks fast. Only grandpa's kettle of warm water sets it free.*
 
 **[`eichhoernchen`](eichhoernchen_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/eichhoernchen_64x16_vorschau.gif)  
 Ein Eichhörnchen hüpft über den verschneiten Waldboden und sucht seine versteckten Nüsse. An der ersten Stelle findet es nichts und kratzt sich ratlos am Ohr, an der zweiten findet es die Nuss und knabbert sie auf.  
@@ -760,6 +780,10 @@ Unter einem bunten Laubhaufen schläft ein Igel, der Haufen hebt und senkt sich 
 Ein Kind baut aus Schneeblöcken Reihe für Reihe ein Iglu und kriecht hinein. Drinnen geht das Licht an, Rauch steigt aus dem Dach, und eine Sternschnuppe fällt.  
 *A child builds an igloo row by row from snow blocks and crawls inside. The light comes on inside, smoke rises from the roof and a shooting star falls.*
 
+**[`kachelofen`](kachelofen_64x16.gif)** · 66.4 KB · [Vorschau / preview](../vorschau/kachelofen_64x16_vorschau.gif)  
+Am Kachelofen ist es so warm, dass einer nach dem anderen einnickt: die Katze, Opa, der Hund – und zuletzt auch das Feuer.  
+*It is so warm by the tiled stove that one after another nods off: the cat, grandpa, the dog – and finally even the fire.*
+
 **[`kamin`](kamin_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/kamin_64x16_vorschau.gif)  
 Ein prasselndes Kaminfeuer, Strümpfe am Sims und flackernde Kerzen. Draußen schneit es, und unter dem Tannenbaum tauchen nach und nach Geschenke auf.  
 *A crackling fire, stockings on the mantelpiece and flickering candles. It snows outside, and presents gradually appear under the Christmas tree.*
@@ -851,6 +875,10 @@ Der Nachtwächter mit Laterne und Hellebarde geht nachts durch die verschneite D
 **[`narwal`](narwal_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/narwal_64x16_vorschau.gif)  
 Zwei Narwale tauchen im Eisloch auf und fechten mit ihren langen Zähnen. Der kleine Heuler schaut gebannt zu.  
 *Two narwhals rise in the ice hole and fence with their long tusks. The little seal pup watches spellbound.*
+
+**[`nebelmeer`](nebelmeer_64x16.gif)** · 64.0 KB · [Vorschau / preview](../vorschau/nebelmeer_64x16_vorschau.gif)  
+Nur die Gipfel schauen aus dem Nebelmeer. Da taucht ein Wal auf, springt über die Wolken und begeistert den Wanderer.  
+*Only the peaks rise above the sea of fog. Then a whale surfaces, leaps over the clouds and delights the hiker.*
 
 **[`nussknacker`](nussknacker_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/nussknacker_64x16_vorschau.gif)  
 Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreimal hüpft eine Nuss in seinen Mund, der Kiefer schnappt zu und die Schale springt weg.  
@@ -999,6 +1027,10 @@ Opa bläst mit der Schneefräse alles zum Nachbarn hinüber. Der schippt zurück
 **[`schneefrau`](schneefrau_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/schneefrau_64x16_vorschau.gif)  
 Ein Schneemann steht allein im Abendschnee und schaut ernst. Zwei Kinder bauen ihm eine Schneefrau mit Hütchen, beide bekommen Schals, und zwischen ihnen erscheint ein Herz.  
 *A snowman stands alone in the evening snow looking serious. Two children build him a snow woman with a little hat, both get scarves, and a heart appears between them.*
+
+**[`schneegloeckchen`](schneegloeckchen_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/schneegloeckchen_64x16_vorschau.gif)  
+Der Schnee schmilzt, und das Schneeglöckchen läutet den Frühling ein. Nur der Schneemann fragt sich, warum er immer kleiner wird.  
+*The snow melts, and the snowdrop rings in the spring. Only the snowman wonders why he keeps getting smaller.*
 
 **[`schneehase`](schneehase_64x16.gif)** · 72.0 KB · [Vorschau / preview](../vorschau/schneehase_64x16_vorschau.gif)  
 Zwei Schneehasen hoppeln im Mondschein auf eine Waldlichtung. Sie machen Männchen, knabbern an einem Zweig, jagen sich im Kreis und kuscheln sich in eine Schneemulde.  

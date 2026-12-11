@@ -578,6 +578,14 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`strassenbahn`](vorschau/strassenbahn_64x16_vorschau.gif) | Winter | Die Straßenbahn | 59.2 |
 | [`schokobrunnen`](vorschau/schokobrunnen_64x16_vorschau.gif) | Advent | Der Schokoladenbrunnen | 66.9 |
 | [`bienenstock`](vorschau/bienenstock_64x16_vorschau.gif) | Winter | Im Bienenstock | 75.3 |
+| [`dorfbrunnen`](vorschau/dorfbrunnen_64x16_vorschau.gif) | Winter | Der gefrorene Brunnen | 63.6 |
+| [`nebelmeer`](vorschau/nebelmeer_64x16_vorschau.gif) | Winter | Das Nebelmeer | 64.0 |
+| [`kachelofen`](vorschau/kachelofen_64x16_vorschau.gif) | Winter | Am Kachelofen | 66.4 |
+| [`schneegloeckchen`](vorschau/schneegloeckchen_64x16_vorschau.gif) | Winter | Das Schneeglöckchen | 61.5 |
+| [`himmelsbaeckerei`](vorschau/himmelsbaeckerei_64x16_vorschau.gif) | Advent | Die Himmelsbäckerei | 63.8 |
+| [`berghuette`](vorschau/berghuette_64x16_vorschau.gif) | Winter | Die Berghütte | 62.6 |
+| [`puppenhaus`](vorschau/puppenhaus_64x16_vorschau.gif) | Weihnachten | Das Puppenhaus | 44.6 |
+| [`spritzgebaeck`](vorschau/spritzgebaeck_64x16_vorschau.gif) | Advent | Spritzgebäck | 62.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

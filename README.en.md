@@ -577,6 +577,14 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`strassenbahn`](vorschau/strassenbahn_64x16_vorschau.gif) | Winter | the tram | 59.2 |
 | [`schokobrunnen`](vorschau/schokobrunnen_64x16_vorschau.gif) | Advent | the chocolate fountain | 66.9 |
 | [`bienenstock`](vorschau/bienenstock_64x16_vorschau.gif) | Winter | inside the beehive | 75.3 |
+| [`dorfbrunnen`](vorschau/dorfbrunnen_64x16_vorschau.gif) | Winter | the frozen fountain | 63.6 |
+| [`nebelmeer`](vorschau/nebelmeer_64x16_vorschau.gif) | Winter | the sea of fog | 64.0 |
+| [`kachelofen`](vorschau/kachelofen_64x16_vorschau.gif) | Winter | by the tiled stove | 66.4 |
+| [`schneegloeckchen`](vorschau/schneegloeckchen_64x16_vorschau.gif) | Winter | the snowdrop | 61.5 |
+| [`himmelsbaeckerei`](vorschau/himmelsbaeckerei_64x16_vorschau.gif) | Advent | the heavenly bakery | 63.8 |
+| [`berghuette`](vorschau/berghuette_64x16_vorschau.gif) | Winter | the mountain hut | 62.6 |
+| [`puppenhaus`](vorschau/puppenhaus_64x16_vorschau.gif) | Christmas | the doll's house | 44.6 |
+| [`spritzgebaeck`](vorschau/spritzgebaeck_64x16_vorschau.gif) | Advent | piped biscuits | 62.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
