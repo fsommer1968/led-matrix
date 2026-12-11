@@ -539,4 +539,242 @@ FIGUREN = {
             ],
         },
     },
+    "gaemse": {
+        "text": "Gämse", "blick": "r",
+        "farben": {"a": (0, 0, 0), "b": (58, 24, 4), "c": (232, 222, 190), "d": (20, 8, 2), "e": (33, 11, 0)},
+        "haltungen": {
+            "steht": [
+                ["........a.a..", ".........a.a.", ".........a.a.", "........bcdc.", "........bccdd", ".bbbbbbbbbc..", "cbbbbbbbbbb..", ".bbbbbbbbb...", ".b.e...e.b...", ".b.e...e.b...", ".b.e...e.b..."],
+            ],
+            "lauscht": [
+                ["........a.a..", ".........a.a.", ".........a.a.", ".......bbcdc.", "........bccdd", ".bbbbbbbbbc..", "cbbbbbbbbbb..", ".bbbbbbbbb...", ".b.e...e.b...", ".b.e...e.b...", ".b.e...e.b..."],
+            ],
+            "frisst": [
+                ["..........a.a..", ".bbbbbbbbbba.a.", "cbbbbbbbbbbcdc.", ".bbbbbbbbb.ccdd", ".b.e...e.b.....", ".b.e...e.b.....", ".b.e...e.b....."],
+            ],
+            "duckt": [
+                ["........a.a..", ".........a.a.", ".........a.a.", "........bcdc.", "........bccdd", ".bbbbbbbbbc..", "cbbbbbbbbbb..", ".bbbbbbbbb...", "bb.e...e.bb..", ".b.e...e.b..."],
+            ],
+            "springt": [
+                [".........a.a...", "..........a.a..", "..........a.a..", ".....bbbbbcdc..", ".bbbbbbbbbbccdd", "cbbbbbbbbbbc...", ".bbbbb..e.bb...", ".b.e.......bb..", "b.e............", "b.e............"],
+                [".........a.a....", "..........a.a...", "..........a.a...", ".........bcdc...", "..bbbbbbbbbccdd.", ".cbbbbbbbbbbc...", ".bbbbbbbbbbbb...", ".b.e......e.bb..", "b.e........e..bb"],
+                [".........a.a...", "..........a.a..", "..........a.a..", ".bbbb....bcdc..", "cbbbbbbbbbbccdd", ".bbbbbbbbbbbc..", "bb.e..bbbbbb...", "........e.b....", ".........e.b...", ".........e.b..."],
+            ],
+        },
+    },
+    "otter": {
+        "text": "Fischotter", "blick": "r",
+        "farben": {"a": (74, 40, 11), "b": (0, 0, 0), "c": (235, 205, 160), "d": (30, 12, 2)},
+        "haltungen": {
+            "steht": [
+                ["............aaa..", "...........aabaa.", "...aaaaaaaaaacccb", "ddaaaaaaaaaccc...", "d..ccccccccc.....", "...d.d....d.d...."],
+            ],
+            "geht": [
+                ["............aaa..", "...........aabaa.", "...aaaaaaaaaacccb", "ddaaaaaaaaaccc...", "d..ccccccccc.....", "...d.d....d.d...."],
+                ["......aaaaa......", "....aaaaaaaaaaa..", "...aaaaaaaaaabaa.", "..aaacccccaaacccb", ".daac.....cacc...", "dd.dd.....dd....."],
+            ],
+            "rutscht": [
+                ["............aaa..", "...........aabaa.", "....aaaaaaaaacccb", "ddaaaaaaaaaaacc..", "..daaaaaaaaccc...", "...d.cccccccd...."],
+                ["............aaa..", "...........aabaa.", "d...aaaaaaaaacccb", ".daaaaaaaaaaacc..", "..daaaaaaaaccc...", "...d.cccccccd...."],
+            ],
+            "vorn": [
+                [".a.....a.", "aaaaaaaaa", "aabaaabaa", "aaacbcaaa", ".accccca.", "..ccccc.."],
+                [".a.....a.", "aaaaaaaaa", "aaaaaaaaa", "aaacbcaaa", ".accccca.", "..ccccc.."],
+            ],
+        },
+    },
+    "eisvogel": {
+        "text": "Eisvogel", "blick": "r",
+        "farben": {"a": (0, 200, 255), "b": (0, 0, 0), "c": (240, 240, 255), "d": (255, 90, 0), "e": (140, 140, 160), "f": (0, 70, 235), "g": (255, 30, 0)},
+        "haltungen": {
+            "steht": [
+                ["..aaa....", ".aaaba...", ".acddeeee", ".faddc...", "ffaddd...", "fffdd....", "f..g....."],
+            ],
+            "nickt": [
+                ["..aaa....", ".aaaba...", ".acddeeee", "ffadddc..", "fffdd....", "f..g....."],
+                ["..aaa....", ".aaaba...", ".acdde...", ".faddcee.", "ffaddd..e", "fffdd....", "f..g....."],
+            ],
+            "fliegt": [
+                [".......aaa...", "faaaaaaaaba..", ".dfffdcddeeee", "..fff........", "...ff........"],
+                [".......aaa..", "faaaaaaaaba.", ".dfffdcdde..", "..fff.....e.", "...ff......e"],
+            ],
+        },
+    },
+    "schimmel": {
+        "text": "weißes Pferd mit rotem Sattel", "blick": "r",
+        "farben": {"a": (255, 255, 255), "b": (120, 125, 150), "c": (60, 60, 75), "d": (255, 0, 0), "e": (200, 110, 0), "f": (255, 210, 0)},
+        "haltungen": {
+            "steht": [
+                [".........a...", "........baaa.", ".......baacaa", ".......baa.aa", "baadddaaa....", "baaeeeaaa....", ".aaaaaaaa....", "..a....a.....", ".a.b..b.a....", "a...bb...a..."],
+            ],
+            "geht": [
+                [".........a...", "........baaa.", ".......baacaa", ".......baa.aa", "baadddaaa....", "baaeeeaaa....", ".aaaaaaaa....", "..a....a.....", ".a.b..b.a....", "a...bb...a..."],
+                [".........a...", "........baaa.", ".......baacaa", ".......baa.aa", "baadddaaa....", "baafffaaa....", ".aaaaaaaa....", "..a....a.....", "..a....ab....", "..b....a....."],
+                [".........a...", "........baaa.", ".......baacaa", ".......baa.aa", "baadddaaa....", "baaeeeaaa....", ".aaaaaaaa....", "..a....a.....", ".b.a..a.b....", "b...aa...b..."],
+                [".........a...", "........baaa.", ".......baacaa", ".......baa.aa", "baadddaaa....", "baafffaaa....", ".aaaaaaaa....", "..a....a.....", "..a....aa....", "..a....b....."],
+            ],
+        },
+    },
+    "pferd": {
+        "text": "braunes Pferd", "blick": "r",
+        "farben": {"a": (155, 46, 0), "b": (255, 255, 255), "c": (60, 14, 0), "d": (20, 8, 0), "e": (96, 26, 0)},
+        "haltungen": {
+            "steht": [
+                ["..........aaa", "b........cadb", "a........caab", ".aaaaaaaaabb.", ".aaaaaaaaab..", ".aaaaaaaaa...", ".a.e...e.a...", ".b.e...e.b..."],
+            ],
+            "geht": [
+                ["..........aaa", "b........cadb", "a........caab", ".aaaaaaaaabb.", ".aaaaaaaaab..", ".aaaaaaaaa...", ".a.e...e.a...", ".b.e...e.b..."],
+                ["..........aaa", "b........cadb", "a........caab", ".aaaaaaaaabb.", ".aaaaaaaaab..", ".aaaaaaaaa...", ".a.e...e.a...", "b...e.e...b.."],
+            ],
+            "zieht": [
+                ["b...............", "a...............", ".aaaaa..........", ".aaaaaaa........", ".aaaaaaaaa......", ".a.e.aaaaaaca...", ".a.e...aaa.cadb.", ".b.e...e.b..bbbd"],
+                ["b...............", "a...............", ".aaaaa..........", ".aaaaaaa........", ".aaaaaaaaa......", ".a.e.aaaaaaca...", ".a..e..aaa.cadb.", "b...e..e.b..bbbd"],
+            ],
+        },
+    },
+    "oma": {
+        "text": "Oma im Sessel", "blick": "r",
+        "farben": {"a": (0, 70, 100), "b": (205, 205, 225), "c": (214, 173, 143), "d": (120, 175, 255), "e": (170, 0, 255), "f": (0, 115, 155), "g": (255, 0, 160)},
+        "haltungen": {
+            "steht": [
+                ["aaaa..........", "aaaabbbb......", "aaabbbbbb.....", "aaabbbcdc.....", "aaaabbccc.....", "aaaaeecc......", "aaaaeeeee.....", "aaaaeeeeeeeccc", "ffffffffff....", "aaaaaaaaaaeee.", "aaaaaaaaaa.ee.", "aaaaaaaaaa.ee.", "aaaaaaaaaa.ggg"],
+            ],
+        },
+    },
+    "mama": {
+        "text": "Mutter, grünes Kleid", "blick": "r",
+        "farben": {"a": (140, 40, 0), "b": (214, 173, 143), "c": (50, 25, 10), "d": (0, 170, 50), "e": (90, 90, 100)},
+        "haltungen": {
+            "steht": [
+                [".aaa.", "aaaaa", "aabcb", "aabbb", ".ddd.", ".ddd.", ".ddd.", "ddddd", "ddddd"],
+            ],
+            "geht": [
+                [".aaa.", "aaaaa", "aabcb", "aabbb", ".ddd.", ".ddd.", ".ddd.", "ddddd", "ddddd", ".e.e.", ".e.e."],
+                [".aaa.", "aaaaa", "aabcb", "aabbb", ".ddd.", ".ddd.", ".ddd.", "ddddd", "ddddd", "..e..", "..e.."],
+            ],
+        },
+    },
+    "skifahrer": {
+        "text": "Skifahrer, gelb", "blick": "r",
+        "farben": {"a": (255, 210, 0), "b": (214, 173, 143), "c": (50, 25, 10), "d": (0, 220, 70), "e": (235, 235, 245), "f": (0, 60, 255), "g": (255, 150, 0)},
+        "haltungen": {
+            "steht": [
+                ["..aaa..", "..bbc..", "..ddd..", ".eddd..", "e.fff..", ".gggggg"],
+            ],
+            "tief": [
+                ["..aaa.", "..bbc.", ".ddde.", ".ffffe", "gggggg"],
+            ],
+        },
+    },
+    "skifahrerin": {
+        "text": "Skifahrerin, pink", "blick": "r",
+        "farben": {"a": (0, 255, 170), "b": (214, 173, 143), "c": (50, 25, 10), "d": (255, 0, 160), "e": (235, 235, 245), "f": (170, 0, 255), "g": (255, 150, 0)},
+        "haltungen": {
+            "steht": [
+                ["..aaa..", "..bbc..", "..ddd..", ".eddd..", "e.fff..", ".gggggg"],
+            ],
+            "tief": [
+                ["..aaa.", "..bbc.", ".ddde.", ".ffffe", "gggggg"],
+            ],
+        },
+    },
+    "wanderer": {
+        "text": "Wanderer mit Stock", "blick": "r",
+        "farben": {"a": (255, 255, 255), "b": (255, 210, 0), "c": (214, 173, 143), "d": (60, 30, 15), "e": (0, 60, 255), "f": (255, 0, 0), "g": (150, 155, 175), "h": (0, 130, 50)},
+        "haltungen": {
+            "steht": [
+                ["..a...", ".bbb..", ".ccd..", "efff..", "efffag", "efff.g", ".hhh.g", ".h.h.g", ".h.h.g"],
+            ],
+            "geht": [
+                ["..a...", ".bbb..", ".ccd..", "efff..", "efffag", "efff.g", ".hhh.g", ".h.h.g", ".h.h.g"],
+                ["..a...", ".bbb..", ".ccd..", "efff..", "efffag", "efff.g", ".hhh.g", "..hh.g", "..h..g"],
+            ],
+            "beugt": [
+                ["....a..", "...bbb.", "...ccd.", ".efff..", ".efffag", "efff..g", ".hhh..g", ".h..h.g", "h...h.g"],
+                ["....a..", "...bbb.", "...ccd.", ".efff..", ".efffag", "efff..g", ".hhh..g", "..hh..g", "..h...g"],
+            ],
+            "schaut": [
+                ["..a...", ".bbba.", ".ccdf.", "efff..", "efff.g", "efff.g", ".hhh.g", ".h.h.g", ".h.h.g"],
+            ],
+            "jubelt": [
+                ["a..a..a", ".fbbbf.", "..ccd..", ".efff..", ".efff..", ".efff..", "..hhh..", "..h.h..", "..h.h.."],
+                ["...a...", "a.bbb.a", ".fccdf.", ".efff..", ".efff..", ".efff..", "..hhh..", "..h.h..", "..h.h.."],
+            ],
+        },
+    },
+    "nachtwaechter": {
+        "text": "Nachtwächter mit Hellebarde", "blick": "r",
+        "farben": {"a": (200, 200, 215), "b": (150, 130, 90), "c": (0, 40, 170), "d": (214, 173, 143), "e": (50, 25, 10), "f": (0, 60, 255), "g": (150, 150, 175)},
+        "haltungen": {
+            "steht": [
+                [".a.......", "aaa......", "aa.......", ".b.ccc...", ".bccccc..", ".b.dde...", ".b.ddd...", ".dccccc..", ".bffffffd", ".bfffff..", ".bfffff..", ".b.g.g...", ".b.g.g..."],
+            ],
+            "geht": [
+                [".a.......", "aaa......", "aa.......", ".b.ccc...", ".bccccc..", ".b.dde...", ".b.ddd...", ".dccccc..", ".bffffffd", ".bfffff..", ".bfffff..", ".b.g.g...", ".b.g.g..."],
+                [".a.......", "aaa......", "aa.......", ".b.ccc...", ".bccccc..", ".b.dde...", ".b.ddd...", ".dccccc..", ".bffffffd", ".bfffff..", ".bfffff..", ".b.ggg...", ".b..g...."],
+            ],
+        },
+    },
+    "laeufer": {
+        "text": "Läufer", "blick": "r",
+        "farben": {"a": (255, 255, 255), "b": (255, 210, 0), "c": (255, 255, 210), "d": (214, 173, 143), "e": (50, 25, 10), "f": (255, 0, 0), "g": (60, 60, 105), "h": (220, 220, 235)},
+        "haltungen": {
+            "steht": [
+                ["..a..", ".bbb.", ".bbbc", ".dde.", "bfff.", ".fffb", ".fff.", ".ggg.", ".gggg", ".hh.."],
+            ],
+            "geht": [
+                ["..a..", ".bbb.", ".bbbc", ".dde.", "bfff.", ".fffb", ".fff.", ".ggg.", ".gggg", ".hh.."],
+                ["...a...", "..bbb..", "..bbbc.", "..dde..", "..fffb.", ".bfff..", "..fff..", "..ggg..", ".gg.gg.", "hh...hh"],
+            ],
+            "jubelt": [
+                ["...a...", "..bbb..", "b.bcb.b", ".fedef.", "..fff..", "..fff..", "..fff..", "..ggg..", "..g.g..", "..h.h.."],
+                ["b..a..b", "f.bbb.f", ".fbcbf.", "..ede..", "..fff..", "..fff..", "..fff..", "..ggg..", "..g.g..", ".hh.hh."],
+            ],
+        },
+    },
+    "laeuferin": {
+        "text": "Läuferin", "blick": "r",
+        "farben": {"a": (255, 255, 255), "b": (255, 0, 160), "c": (255, 255, 210), "d": (214, 173, 143), "e": (50, 25, 10), "f": (0, 200, 255), "g": (60, 60, 105), "h": (220, 220, 235)},
+        "haltungen": {
+            "steht": [
+                ["..a..", ".bbb.", ".bbbc", ".dde.", "bfff.", ".fffb", ".fff.", ".ggg.", ".gggg", ".hh.."],
+            ],
+            "geht": [
+                ["...a...", "..bbb..", "..bbbc.", "..dde..", "..fffb.", ".bfff..", "..fff..", "..ggg..", ".gg.gg.", "hh...hh"],
+                ["..a..", ".bbb.", ".bbbc", ".dde.", "bfff.", ".fffb", ".fff.", ".ggg.", ".gggg", ".hh.."],
+            ],
+            "jubelt": [
+                ["...a...", "..bbb..", "b.bcb.b", ".fedef.", "..fff..", "..fff..", "..fff..", "..ggg..", "..g.g..", "..h.h.."],
+                ["b..a..b", "f.bbb.f", ".fbcbf.", "..ede..", "..fff..", "..fff..", "..fff..", "..ggg..", "..g.g..", ".hh.hh."],
+            ],
+        },
+    },
+    "spatz": {
+        "text": "Spatz", "blick": "r",
+        "farben": {"a": (120, 125, 140), "b": (75, 30, 4), "c": (235, 235, 245), "d": (0, 0, 0), "e": (230, 150, 0), "f": (66, 38, 9), "g": (26, 10, 0), "h": (170, 162, 148), "i": (120, 60, 20)},
+        "haltungen": {
+            "steht": [
+                [".....aaaa.", "....bccdce", "....bcccd.", "f..fffccdd", "ff.fggfhdh", ".fffggfhhh", "..ffffhhhh", "....fhhhh.", "......i.i."],
+            ],
+            "kugel": [
+                [".....aaaa..", "...fbccdce.", "..ffbcccdh.", ".fffffcddhh", "fffggfhhhhh", ".ffggfhhhhh", "..fffhhhhh.", "...fhhhhh.."],
+            ],
+            "fliegt": [
+                [".....aaaa.", "....bccdce", "....bcccd.", "f..fffccdd", "ff.fggfhdh", ".fffggfhhh", "..ffffhhhh", "....fhhhh.", ".....i.i.."],
+                [".......aaaa.", "f.....bccdce", "ff.fffbcccd.", ".ffffffccdd.", "ggggggfhddh.", ".ggggffhhhh.", "...fffhhhhh."],
+            ],
+        },
+    },
+    "jaulhund": {
+        "text": "sitzender Hund, der heult", "blick": "r",
+        "farben": {"a": (235, 225, 200), "b": (120, 50, 0), "c": (80, 25, 0), "d": (20, 10, 0)},
+        "haltungen": {
+            "steht": [
+                ["..baa..", "..badac", "..aaaaa", "..aaa..", "..aaa..", "aaaaa..", "aaaaa..", "aaaaa.."],
+            ],
+            "heult": [
+                ["......c", ".....aa", "....aa.", "..bad..", "..baa..", "..aaa..", "..aaa..", "..aaa..", "aaaaa..", "aaaaa..", "aaaaa.."],
+            ],
+        },
+    },
 }

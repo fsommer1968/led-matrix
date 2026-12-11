@@ -235,7 +235,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 190 | schaf_verirrt | WEIHNACHT_NEU | Heilige Nacht | Ein kleines Schaf hat die Herde verloren, sieht den Stern und trottet ihm nach bis zur Krippe | Opus 5.5 | eingespielt |
 | 191 | umtausch | SILVESTER_NEU | Zwischen den Jahren | Schlange am Umtauschschalter: ein viel zu großer Pullover, eine Krawatte, Socken – alles wandert über die Theke |  | offen |
 | 192 | zuckerwatte | FEST_NEU | Weihnachtsmarkt | Zuckerwatte wächst am Stab zur rosa Wolke, das Kind verschwindet dahinter und beißt ein Loch hinein |  | offen |
-| 193 | yeti | WINTER_NEU | Hoher Norden | Der Yeti stapft durchs Schneetreiben, hinterlässt riesige Spuren, winkt scheu und verschwindet |  | offen |
+| 193 | yeti | WINTER_NEU | Hoher Norden | Der Yeti stapft durchs Schneetreiben, hinterlässt riesige Spuren, winkt scheu und verschwindet | Opus 5.5 | eingespielt |
 | 194 | sterntaler | FEST_NEU | Märchen | Das Mädchen steht im Hemd im dunklen Wald, Sterne fallen herab und werden zu goldenen Talern in der Schürze |  | offen |
 | 195 | schneefraese | WINTER_NEU | Im verschneiten Dorf | Die Schneefräse bläst einen hohen Bogen – genau auf die frisch geräumte Einfahrt des Nachbarn, der schippt zurück |  | offen |
 | 196 | himmelsbaeckerei | FEST_NEU | Am Himmel | Engel schieben Bleche in die Wolke, der Abendhimmel färbt sich rosa, Sternplätzchen kommen heraus |  | offen |
@@ -243,7 +243,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 198 | baum_schief | FEST_NEU | Weihnachtsstube | Der Baum steht schief, Papa keilt, er kippt zur anderen Seite, am Ende hält ihn eine Schnur an der Wand | Opus 5.5 | eingespielt |
 | 199 | weihnachtsmann_friseur | FEST_NEU | Beim Weihnachtsmann | Weihnachtsmann beim Friseur: der Bart wird gestutzt und geföhnt und steht ab wie eine Wolke |  | offen |
 | 200 | knallbonbon | SILVESTER_NEU | Silvesternacht | Zwei ziehen am Knallbonbon, Knall – eine Papierkrone und ein kleines Spielzeug fliegen heraus |  | offen |
-| 201 | waschbaer | WINTER_NEU | Tiere im Winterwald | Waschbär klettert nachts ans Vogelfutter, die Hoflampe geht an, er erstarrt mit vollen Backen |  | offen |
+| 201 | waschbaer | WINTER_NEU | Tiere im Winterwald | Waschbär klettert nachts ans Vogelfutter, die Hoflampe geht an, er erstarrt mit vollen Backen | Opus 5.5 | eingespielt |
 | 202 | dominosteine | FEST_NEU | Weihnachtsbäckerei | Lebkuchen, Gelee und Marzipan werden gestapelt, Schokolade fließt darüber, ein Würfel wird angebissen |  | offen |
 | 203 | sessellift | HEIMAT | Schwarzwald | Sessel schweben über die verschneiten Tannen, ein Handschuh fällt herunter, unten trägt ihn der Fuchs davon |  | offen |
 | 204 | schneelaterne | WINTER_NEU | Kinder im Schnee | Schneebälle werden zum Kegel gestapelt, eine Kerze kommt hinein, es leuchtet warm aus allen Ritzen |  | offen |
@@ -253,9 +253,9 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 208 | zinnsoldaten | FEST_NEU | Märchen | Zinnsoldaten marschieren unter dem Christbaum entlang, einer bleibt bei der Papiertänzerin stehen und salutiert |  | offen |
 | 209 | strassenbahn | WINTER_NEU | Im verschneiten Dorf | Die Straßenbahn fährt durchs Schneetreiben, Funken an der Oberleitung, Leute mit Paketen steigen ein |  | offen |
 | 210 | roboter | WEIHNACHT_NEU | Heiligabend zu Hause | Der neue Spielzeugroboter rührt sich nicht, Papa holt die Batterien aus der Fernbedienung, der Roboter tanzt |  | offen |
-| 211 | stromausfall | FEST_NEU | Weihnachtsstube | Alle Lichterketten gehen aus, eine Kerze wird angezündet, alle rücken zusammen – da geht das Licht wieder an |  | offen |
+| 211 | stromausfall | FEST_NEU | Weihnachtsstube | Alle Lichterketten gehen aus, eine Kerze wird angezündet, alle rücken zusammen – da geht das Licht wieder an | Opus 5.5 | eingespielt |
 | 212 | weihnachtsmann_waage | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann steigt auf die Waage, der Zeiger schlägt aus, er schiebt den Keksteller weg – und nimmt doch einen |  | offen |
-| 213 | neujahrsjogger | SILVESTER_NEU | Silvesternacht | Guter Vorsatz: am Neujahrsmorgen läuft der Jogger los, wird langsamer und biegt zum Bäcker ab |  | offen |
+| 213 | neujahrsjogger | SILVESTER_NEU | Silvesternacht | Guter Vorsatz: am Neujahrsmorgen läuft der Jogger los, wird langsamer und biegt zum Bäcker ab | Opus 5.5 | eingespielt |
 | 214 | marder | WINTER_NEU | Tiere im Winterwald | Marder huscht über den Dachboden, klaut eine Christbaumkugel aus der Schachtel und rollt sie davon |  | offen |
 | 215 | spritzgebaeck | FEST_NEU | Weihnachtsbäckerei | Aus dem Fleischwolf kommt der Teig als Sternstrang, wird zu Kringeln gelegt und goldgelb gebacken |  | offen |
 | 216 | berghuette | HEIMAT | Schwarzwald | Wanderer stapft den Hang zur eingeschneiten Hütte hinauf, die Tür geht auf, Licht fällt heraus, Rauch steigt |  | offen |
@@ -271,7 +271,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 226 | neujahrsmorgen | SILVESTER_NEU | Silvesternacht | Stille Straße am Neujahrsmorgen, ein Besen kehrt Konfetti und Raketenstöcke zusammen, ein letzter Böller knallt |  | offen |
 | 227 | fledermaus | WINTER_NEU | Tiere im Winterwald | Fledermäuse hängen im Winterschlaf in der Höhle, ein Tropfen fällt, eine gähnt und wickelt sich wieder ein |  | offen |
 | 228 | schokobrunnen | FEST_NEU | Weihnachtsbäckerei | Der Schokoladenbrunnen fließt in Stufen, eine Erdbeere wird hineingehalten, ein Tropfen fällt |  | offen |
-| 229 | holzruecken | HEIMAT | Schwarzwald | Ein Rückepferd zieht einen Stamm durch den verschneiten Wald, Atemwolken, der Stamm zieht eine Furche |  | offen |
+| 229 | holzruecken | HEIMAT | Schwarzwald | Ein Rückepferd zieht einen Stamm durch den verschneiten Wald, Atemwolken, der Stamm zieht eine Furche | Opus 5.5 | eingespielt |
 | 230 | pirouette | WINTER_NEU | Kinder im Schnee | Eiskunstläuferin holt Schwung, dreht die Pirouette immer schneller, Eisfunken sprühen, Verbeugung |  | offen |
 | 231 | leuchtturm | WINTER_NEU | Hoher Norden | Leuchtturm im Schneesturm, der Lichtkegel streicht übers Meer, ein Fischerboot findet in den Hafen |  | offen |
 | 232 | schaufenster | FEST_NEU | Im verschneiten Dorf | Kind drückt die Nase am Schaufenster des Spielzeugladens platt, drinnen fährt ein Aufziehauto im Kreis |  | offen |
@@ -304,9 +304,9 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 259 | geschenk_zu_gross | FEST_NEU | Weihnachtsstube | Das Paket passt nicht durch die Tür, wird gedreht, geschoben, gezogen – plopp, alle fallen um | Opus 5.5 | eingespielt |
 | 260 | hund_schneeball | WINTER_NEU | Tiere im Winterwald | Hund springt nach Schneebällen, sie zerplatzen im Maul, er sucht verdutzt den Ball | Opus 5.5 | eingespielt |
 | 261 | heissluftballon | HEIMAT | Schwarzwald | Ein Heißluftballon schwebt über das Wintertal, der Brenner faucht, sein Schatten wandert über die Tannen |  | offen |
-| 262 | skikurs | WINTER_NEU | Kinder im Schnee | Der Skikurs fährt im Schneepflug hinter der Lehrerin her wie Entenküken, das letzte Kind rutscht auf dem Po nach |  | offen |
-| 263 | blockfloete | FEST_NEU | Weihnachtsstube | Kind spielt Blockflöte, schiefe Noten fliegen, der Hund legt die Pfoten über die Ohren, Oma klatscht |  | offen |
-| 264 | spuren | WINTER_NEU | Tiere im Winterwald | Spuren erscheinen nacheinander im Schnee – Hase, Vogel, Fuchs – am Ende sitzt der Fuchs ratlos vor dem Hasenbau |  | offen |
+| 262 | skikurs | WINTER_NEU | Kinder im Schnee | Der Skikurs fährt im Schneepflug hinter der Lehrerin her wie Entenküken, das letzte Kind rutscht auf dem Po nach | Opus 5.5 | eingespielt |
+| 263 | blockfloete | FEST_NEU | Weihnachtsstube | Kind spielt Blockflöte, schiefe Noten fliegen, der Hund legt die Pfoten über die Ohren, Oma klatscht | Opus 5.5 | eingespielt |
+| 264 | spuren | WINTER_NEU | Tiere im Winterwald | Spuren erscheinen nacheinander im Schnee – Hase, Vogel, Fuchs – am Ende sitzt der Fuchs ratlos vor dem Hasenbau | Opus 5.5 | eingespielt |
 | 265 | eismaschine | WINTER_NEU | Kinder im Schnee | Die Eismaschine zieht spiegelglatte Bahnen über die zerkratzte Eisbahn, die Kinder warten an der Bande |  | offen |
 | 266 | siebenschlaefer | WINTER_NEU | Tiere im Winterwald | Siebenschläfer schläft eingerollt im verschneiten Vogelkasten, dreht sich um und zieht den Schwanz über die Nase |  | offen |
 | 267 | eichelhaeher | WINTER_NEU | Tiere im Winterwald | Eichelhäher versteckt Eicheln im Schnee, hinter seinem Rücken gräbt das Eichhörnchen sie wieder aus |  | offen |

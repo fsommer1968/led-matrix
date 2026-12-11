@@ -38,6 +38,10 @@ Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze
 Der Christbaum steht schief. Opa drückt, der Baum kippt zur anderen Seite, dann wieder zurück – am Ende hält ihn eine Schnur an der Wand.  
 *The Christmas tree is crooked. Grandpa pushes, it tips to the other side, then back again – in the end a string on the wall holds it.*
 
+**[`blockfloete`](blockfloete_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/blockfloete_64x16_vorschau.gif)  
+Ein Kind spielt Blockflöte, und die Töne sind ziemlich schief. Der Hund jault mit, aber die Oma ist begeistert.  
+*A child plays the recorder, and the notes are rather off-key. The dog howls along, but grandma is delighted.*
+
 **[`bratwurststand`](bratwurststand_64x16.gif)** · 75.0 KB · [Vorschau / preview](../vorschau/bratwurststand_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt brutzeln drei braune Würste auf dem Grill über roter Glut, Rauch steigt auf, links wartet ein kleiner weißer Hund mit braunem Ohr und wedelt. Der Griller mit Kochmütze legt mit der Zange eine rohe Wurst nach und schiebt die Reihe weiter, da kippt die vorderste Wurst über die Kante und purzelt dem Hund vor die Pfoten. Der Hund schnappt sie, frisst sie auf und leckt sich die Schnauze, der Griller geht zurück zur Bude mit der rot-weißen Markise, und die neue Wurst wird braun.  
 *At the Christmas market three brown sausages sizzle on the grill over red embers, smoke rises, and on the left a small white dog with a brown ear waits and wags its tail. The vendor in a chef hat adds a raw sausage with his tongs and pushes the row along, so the front sausage tips over the edge and tumbles down right in front of the dog. The dog grabs it, eats it up and licks its muzzle, the vendor walks back to the stall with the red and white awning, and the new sausage turns brown.*
@@ -221,6 +225,10 @@ Abends kniet ein Kind in der Stube vor zwei großen blauen Winterstiefeln und wi
 **[`strohsterne`](strohsterne_64x16.gif)** · 51.7 KB · [Vorschau / preview](../vorschau/strohsterne_64x16_vorschau.gif)  
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
 *Two hands cross golden straws and tie them with red thread into a straw star. The finished star sparkles and hangs itself in the window.*
+
+**[`stromausfall`](stromausfall_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/stromausfall_64x16_vorschau.gif)  
+Auf einmal sind alle Lichter aus. Eine Kerze wird angezündet, alle rücken zusammen – und als das Licht wieder angeht, wird es einfach wieder ausgemacht.  
+*Suddenly all the lights are out. A candle is lit and everyone moves closer – and when the light comes back on, it is simply switched off again.*
 
 **[`szene_drache`](szene_drache_64x16.gif)** · 55.6 KB · [Vorschau / preview](../vorschau/szene_drache_64x16_vorschau.gif)  
 Ein kleiner Drache landet zwischen zwei Kerzen und zündet sie nacheinander mit seinem Feuer an.  
@@ -592,6 +600,10 @@ Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Ate
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
 *On a snowy Black Forest slope a lumberjack in a checked jacket fells a fir. The trunk slides down to the river, where a raftsman ties it to his raft and poles away downstream.*
 
+**[`holzruecken`](holzruecken_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/holzruecken_64x16_vorschau.gif)  
+Ein Rückepferd zieht einen Baumstamm durch den verschneiten Wald. Der Stamm bleibt hängen, der Bauer hilft schieben, und weiter geht es.  
+*A horse pulls a tree trunk through the snowy woods. The trunk gets stuck, the farmer helps to push, and on they go.*
+
 **[`holzschnitzer`](holzschnitzer_64x16.gif)** · 74.6 KB · [Vorschau / preview](../vorschau/holzschnitzer_64x16_vorschau.gif)  
 Ein alter Schnitzer mit grünem Hut, weißem Bart und roter Jacke sitzt an der Werkbank und schnitzt aus einem dunklen Holzklotz Schnitt für Schnitt einen Vogel; helle Späne fliegen und sammeln sich zu einem Haufen. Es funkelt, der Holzvogel wird blau und lebendig, hüpft, zwitschert und fliegt in die Kuckucksuhr an der Wand. Aus dem Türchen ruft er dreimal, der Schnitzer zieht den Hut und holt den nächsten Klotz.  
 *An old woodcarver with a green hat, white beard and red jacket sits at his workbench and carves a bird out of a dark block of wood, cut by cut; pale shavings fly and gather into a pile. Sparkles appear, the wooden bird turns blue and comes alive, hops, chirps and flies into the cuckoo clock on the wall. It calls three times from the little door, the carver lifts his hat and fetches the next block.*
@@ -892,6 +904,10 @@ Ein Schwibbogen aus dem Erzgebirge steht im dunklen Fenster. Die sieben Kerzen g
 Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hinten bringt der Sessellift sie wieder nach oben.  
 *Two skiers slalom down through red and blue gates at night. Behind them the chairlift carries them back up.*
 
+**[`skikurs`](skikurs_64x16.gif)** · 61.1 KB · [Vorschau / preview](../vorschau/skikurs_64x16_vorschau.gif)  
+Der Skikurs fährt brav hinter der Lehrerin her wie kleine Enten. Das letzte Kind fällt hin – und überholt dann alle auf dem Po.  
+*The ski class follows its teacher like little ducklings. The last child falls – and then overtakes everyone sliding on its bottom.*
+
 **[`skispringen`](skispringen_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/skispringen_64x16_vorschau.gif)  
 Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit über den Aufsprunghang. Er landet im Telemark, und die Zuschauer jubeln mit ihm.  
 *At night a ski jumper sets off from the Black Forest ski jump and flies far down the landing slope. He lands in telemark style and the spectators cheer with him.*
@@ -903,6 +919,10 @@ Zwei dicke Spatzen mit grauer Kappe, weißer Wange und schwarzem Latz sitzen im 
 **[`specht`](specht_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/specht_64x16_vorschau.gif)  
 Ein Buntspecht krallt sich an einen dunklen Baumstamm und hämmert, dass die Rinde fliegt. Er findet eine Larve und fliegt im Wellenflug davon.  
 *A great spotted woodpecker clings to a dark tree trunk and hammers so hard the bark flies. It finds a grub and flies off in a bouncing flight.*
+
+**[`spuren`](spuren_64x16.gif)** · 52.9 KB · [Vorschau / preview](../vorschau/spuren_64x16_vorschau.gif)  
+Im Schnee erscheinen Spuren: erst vom Hasen, dann vom Vogel, dann vom Fuchs. Der sitzt ratlos vor dem Bau – der Hase ist hinten wieder hinaus.  
+*Tracks appear in the snow: first a hare, then a bird, then a fox. The fox sits puzzled at the burrow – the hare has left by the back door.*
 
 **[`stadt_schnee`](stadt_schnee_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/stadt_schnee_64x16_vorschau.gif)  
 Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenster gehen Stockwerk für Stockwerk an, und zuletzt leuchtet der Tannenbaum auf dem Platz.  
@@ -996,6 +1016,10 @@ Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fon
 Zwei graubraune Walrosse mit weißen Stoßzähnen dösen auf der vollen Eisscholle, ein drittes schwimmt heran und zieht sich Ruck um Ruck mit den Zähnen die schräge Eiskante hinauf. Oben drängelt es, das vordere richtet sich auf und schiebt zurück, der Kletterer rutscht rückwärts die Kante hinunter und platscht ins Meer. Blasen steigen auf, er taucht wieder auf, schüttelt sich und schnaubt, dann beginnt der nächste Versuch.  
 *Two grey-brown walruses with white tusks doze on the crowded ice floe while a third swims up and hauls itself up the sloping ice edge heave by heave with its tusks. At the top it jostles, the front one rears up and shoves back, and the climber slides backwards down the edge and splashes into the sea. Bubbles rise, it surfaces again, shakes itself and snorts, then the next attempt begins.*
 
+**[`waschbaer`](waschbaer_64x16.gif)** · 67.5 KB · [Vorschau / preview](../vorschau/waschbaer_64x16_vorschau.gif)  
+Ein Waschbär schleicht nachts ans Vogelfutter. Immer wenn die Hoflampe angeht, erstarrt er mit vollen Backen – am Ende nimmt er gleich alles mit.  
+*A raccoon sneaks up to the bird food at night. Every time the yard light comes on it freezes with full cheeks – in the end it simply takes everything.*
+
 **[`wasserfall`](wasserfall_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/wasserfall_64x16_vorschau.gif)  
 In einer verschneiten Felsschlucht stürzt ein Schwarzwald-Wasserfall über drei Stufen. Nachts wachsen Eiszapfen an der Felskante, dann färbt das Morgenrot den Himmel.  
 *A Black Forest waterfall tumbles over three rock steps in a snowy gorge. At night icicles grow on the rock edge, then the dawn colours the sky.*
@@ -1027,6 +1051,10 @@ Auf einer Lichtung zwischen verschneiten Tannen äst ein Reh, ein Fuchs schnürt
 **[`wolf`](wolf_64x16.gif)** · 63.1 KB · [Vorschau / preview](../vorschau/wolf_64x16_vorschau.gif)  
 Ein Wolf heult auf dem Hügel vor dem Vollmond. Von ferne antwortet ein zweiter, kommt dazu, und sie heulen gemeinsam.  
 *A wolf howls on the hill in front of the full moon. Another answers from afar, comes over, and they howl together.*
+
+**[`yeti`](yeti_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/yeti_64x16_vorschau.gif)  
+Der Yeti stapft durch den Schnee. Als ein Kind kommt, versteckt er sich scheu hinter einer viel zu kleinen Tanne – und winkt dann doch.  
+*The yeti trudges through the snow. When a child comes along it hides shyly behind a far too small fir tree – and then waves after all.*
 
 **[`zug`](zug_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/zug_64x16_vorschau.gif)  
 Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die verschneite Nacht. Er pfeift „TUUT“, Tannen und Häuser ziehen vorbei.  
@@ -1121,6 +1149,10 @@ Der Neujahrsgruß, der am 31.12. kurz vor Mitternacht startet. Nacheinander ersc
 **[`neujahrsbrezel`](neujahrsbrezel_64x16.gif)** · 56.3 KB · [Vorschau / preview](../vorschau/neujahrsbrezel_64x16_vorschau.gif)  
 Zwei Hände schlingen aus einem Teigstrang eine Neujahrsbrezel mit geflochtenem Bauch. Im Ofen geht sie auf und bräunt goldgelb.  
 *Two hands twist a strand of dough into a New Year's pretzel with a braided belly. In the oven it rises and turns golden brown.*
+
+**[`neujahrsjogger`](neujahrsjogger_64x16.gif)** · 47.0 KB · [Vorschau / preview](../vorschau/neujahrsjogger_64x16_vorschau.gif)  
+Guter Vorsatz am Neujahrsmorgen: Der Läufer rennt los, wird immer langsamer – und biegt dann in die Bäckerei ab.  
+*A good resolution on New Year's morning: the runner sets off, gets slower and slower – and then turns into the bakery.*
 
 **[`neujahrsschwimmen`](neujahrsschwimmen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/neujahrsschwimmen_64x16_vorschau.gif)  
 Drei Badegäste mit Bommelmützen stehen nachts am verschneiten Seeufer, rennen nacheinander mit hochgerissenen Armen in den eisigen See, dass eine Fontäne aufspritzt, und stehen bis zum Bauch im Wasser. Nach kurzem Jubel verschränken sie die Arme, laufen in drei Stufen blau an und zittern, dann flüchten alle drei bibbernd zurück ans Ufer. Dort schlottern sie weiter, bis die Haut wieder warm wird und sie dastehen wie am Anfang.  

@@ -516,6 +516,14 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`laternenumzug`](vorschau/laternenumzug_64x16_vorschau.gif) | Winter | Der Laternenumzug | 74.7 |
 | [`baum_schief`](vorschau/baum_schief_64x16_vorschau.gif) | Advent | Der Baum steht schief | 66.2 |
 | [`sack_loch`](vorschau/sack_loch_64x16_vorschau.gif) | Advent | Loch im Sack | 68.9 |
+| [`spuren`](vorschau/spuren_64x16_vorschau.gif) | Winter | Spuren im Schnee | 52.9 |
+| [`waschbaer`](vorschau/waschbaer_64x16_vorschau.gif) | Winter | Der Waschbär | 67.5 |
+| [`yeti`](vorschau/yeti_64x16_vorschau.gif) | Winter | Der schüchterne Yeti | 74.1 |
+| [`stromausfall`](vorschau/stromausfall_64x16_vorschau.gif) | Advent | Stromausfall | 74.7 |
+| [`blockfloete`](vorschau/blockfloete_64x16_vorschau.gif) | Advent | Blockflöte | 73.8 |
+| [`skikurs`](vorschau/skikurs_64x16_vorschau.gif) | Winter | Der Skikurs | 61.1 |
+| [`neujahrsjogger`](vorschau/neujahrsjogger_64x16_vorschau.gif) | Silvester | Guter Vorsatz | 47.0 |
+| [`holzruecken`](vorschau/holzruecken_64x16_vorschau.gif) | Winter | Das Rückepferd | 73.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -515,6 +515,14 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`laternenumzug`](vorschau/laternenumzug_64x16_vorschau.gif) | Winter | the lantern parade | 74.7 |
 | [`baum_schief`](vorschau/baum_schief_64x16_vorschau.gif) | Advent | the tree is crooked | 66.2 |
 | [`sack_loch`](vorschau/sack_loch_64x16_vorschau.gif) | Advent | a hole in the sack | 68.9 |
+| [`spuren`](vorschau/spuren_64x16_vorschau.gif) | Winter | tracks in the snow | 52.9 |
+| [`waschbaer`](vorschau/waschbaer_64x16_vorschau.gif) | Winter | the raccoon | 67.5 |
+| [`yeti`](vorschau/yeti_64x16_vorschau.gif) | Winter | the shy yeti | 74.1 |
+| [`stromausfall`](vorschau/stromausfall_64x16_vorschau.gif) | Advent | power cut | 74.7 |
+| [`blockfloete`](vorschau/blockfloete_64x16_vorschau.gif) | Advent | the recorder | 73.8 |
+| [`skikurs`](vorschau/skikurs_64x16_vorschau.gif) | Winter | the ski class | 61.1 |
+| [`neujahrsjogger`](vorschau/neujahrsjogger_64x16_vorschau.gif) | New Year's Eve | a good resolution | 47.0 |
+| [`holzruecken`](vorschau/holzruecken_64x16_vorschau.gif) | Winter | the logging horse | 73.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
