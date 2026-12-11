@@ -532,6 +532,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`mistelzweig`](vorschau/mistelzweig_64x16_vorschau.gif) | Advent | Unter dem Mistelzweig | 68.8 |
 | [`weihnachtsmann_waage`](vorschau/weihnachtsmann_waage_64x16_vorschau.gif) | Advent | Auf der Waage | 72.7 |
 | [`mehlwolke`](vorschau/mehlwolke_64x16_vorschau.gif) | Advent | Hatschi! | 57.6 |
+| [`wichteltuer`](vorschau/wichteltuer_64x16_vorschau.gif) | Advent | Die Wichteltür | 65.3 |
+| [`handschuh`](vorschau/handschuh_64x16_vorschau.gif) | Winter | Haus aus Wolle | 67.2 |
+| [`roboter`](vorschau/roboter_64x16_vorschau.gif) | Weihnachten | Batterien fehlen | 68.6 |
+| [`malerwichtel`](vorschau/malerwichtel_64x16_vorschau.gif) | Advent | Frisch gestrichen | 57.3 |
+| [`knallbonbon`](vorschau/knallbonbon_64x16_vorschau.gif) | Silvester | Das Knallbonbon | 55.2 |
+| [`schneelaterne`](vorschau/schneelaterne_64x16_vorschau.gif) | Winter | Die Schneelaterne | 68.4 |
+| [`schneefraese`](vorschau/schneefraese_64x16_vorschau.gif) | Winter | Die Schneefräse | 74.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -146,6 +146,10 @@ Drei große goldgelbe Plätzchenböden liegen auf dem dunklen Blech: Ein Löffel
 An der Losbude zieht ein Kind eine Niete nach der anderen. Dann kommt der Hauptgewinn: ein Teddy, größer als das Kind.  
 *At the raffle booth a child draws one blank after another. Then comes the first prize: a teddy bigger than the child.*
 
+**[`malerwichtel`](malerwichtel_64x16.gif)** · 57.3 KB · [Vorschau / preview](../vorschau/malerwichtel_64x16_vorschau.gif)  
+Die Wichtel streichen Schaukelpferde rot-weiß. Dann kippt der Farbeimer um, und am Ende ist der Maler selbst gestreift.  
+*The elves paint rocking horses red and white. Then the paint bucket tips over, and in the end the painter himself is striped.*
+
 **[`maus_lebkuchenhaus`](maus_lebkuchenhaus_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/maus_lebkuchenhaus_64x16_vorschau.gif)  
 Eine graue Maus huscht herein, schnuppert an einer Zuckerstange und nagt sich in drei Anläufen eine runde Tür in die Wand eines Lebkuchenhauses, Krümel spritzen und bleiben liegen. Sie schlüpft hinein, dann gehen Fenster, Tür und Giebelfenster warm an und die Maus schaut über das Fensterbrett. Zum Schluss wandert der Blick weiter zum nächsten Haus, das noch keine Tür hat.  
 *A grey mouse scurries in, sniffs at a candy cane and gnaws a round door into the wall of a gingerbread house in three goes, with crumbs flying and staying on the table. It slips inside, then window, door and gable window light up warmly and the mouse peeks over the window sill. Finally the view pans on to the next house, which has no door yet.*
@@ -286,6 +290,10 @@ Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht a
 In der Poststube endet oben links eine dicke Rohrpost-Röhre. Ein Wunschzettel saust herein und fällt aus der Mündung, der Wichtel mit roter Zipfelmütze fängt ihn auf, trägt ihn zum Wandregal und steckt ihn hüpfend in das Fach mit der passenden Farbe. Drei Zettel kommen je Runde, und ab und zu leuchtet ein Fach auf, wenn die Post abgeholt wird.  
 *In the post room a thick pneumatic tube ends at the top left. A wish list whizzes in and drops out of the mouth, the elf in the red pointed hat catches it, carries it to the wall shelf and, with a hop, puts it into the pigeonhole of the matching colour. Three letters arrive per round, and now and then a pigeonhole lights up when the post is collected.*
 
+**[`wichteltuer`](wichteltuer_64x16.gif)** · 65.3 KB · [Vorschau / preview](../vorschau/wichteltuer_64x16_vorschau.gif)  
+Nachts geht die winzige Wichteltür auf. Der Wichtel schleicht an der schlafenden Katze vorbei und stellt ihr ein Päckchen hin.  
+*At night the tiny elf door opens. The elf sneaks past the sleeping cat and leaves it a little parcel.*
+
 **[`windlichter`](windlichter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/windlichter_64x16_vorschau.gif)  
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
@@ -391,6 +399,10 @@ Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. E
 **[`papierberg`](papierberg_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/papierberg_64x16_vorschau.gif)  
 Wohnzimmer am Heiligabend: Links am Christbaum kniet ein Kind, reißt Päckchen um Päckchen auf und wirft das zerknüllte Geschenkpapier in hohem Bogen zu Papa im Sessel, um den der bunte Berg Stück für Stück wächst, bis er die Arme hochreißt und ganz darin verschwindet. Oben schauen nur noch zwei winkende Hände heraus, dann wackelt der Berg und platzt, das Papier fliegt nach allen Seiten davon, Papa jubelt mit hochgereckten Armen und das Kind hüpft. Zum Schluss sitzt er wieder ruhig da und das nächste Päckchen liegt bereit.  
 *Living room on Christmas Eve: by the tree on the left a child kneels, tears open parcel after parcel and throws the crumpled wrapping paper in a high arc at Dad in his armchair, where the colourful pile grows piece by piece until he throws up his arms and disappears in it completely. Only two waving hands stick out at the top, then the pile wobbles and bursts, the paper flies off in all directions, Dad cheers with his arms stretched up and the child hops. In the end he sits calmly again and the next parcel is waiting.*
+
+**[`roboter`](roboter_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/roboter_64x16_vorschau.gif)  
+Der neue Roboter rührt sich nicht. Opa holt die Batterien aus der Fernbedienung, und der Roboter tanzt durchs Zimmer.  
+*The new robot does not move. Grandpa takes the batteries out of the remote control, and the robot dances through the room.*
 
 **[`schaf_verirrt`](schaf_verirrt_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/schaf_verirrt_64x16_vorschau.gif)  
 Ein kleines Schaf hat die Herde verloren. Da strahlt der Stern auf, es trottet ihm nach und findet die anderen an der Krippe.  
@@ -611,6 +623,10 @@ Ein Passant mit roter Bommelmütze tritt auf die blaue Eisfläche, schlittert mi
 **[`glocken`](glocken_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
 Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen läuft „KLING GLÖCKCHEN“ in wechselnden Farben durch.  
 *Two golden bells with a bow swing on a fir branch, sending out a colourful note with each ring. In between, “KLING GLÖCKCHEN” (a German carol) scrolls past in changing colours.*
+
+**[`handschuh`](handschuh_64x16.gif)** · 67.2 KB · [Vorschau / preview](../vorschau/handschuh_64x16_vorschau.gif)  
+Ein verlorener Handschuh liegt im Schnee. Eine Maus zieht ein, dann eine zweite – jetzt schauen beide heraus.  
+*A lost mitten lies in the snow. A mouse moves in, then a second one – now both are peeping out.*
 
 **[`hermelin`](hermelin_64x16.gif)** · 55.7 KB · [Vorschau / preview](../vorschau/hermelin_64x16_vorschau.gif)  
 Ein Hermelin im weißen Winterfell ist im Schnee fast unsichtbar – man sieht nur Augen, Nase und die schwarze Schwanzspitze. Es taucht auf und ab, huscht umher und erschreckt dabei ein Rotkehlchen.  
@@ -864,6 +880,10 @@ Ein Kind lässt sich abends rücklings in den Schnee fallen und rudert mit Armen
 Vier große Eiskristalle wachsen aus der Mitte heraus, drehen sich und schmelzen. Danach wachsen sie in neuer Form und Farbe nach, im Hintergrund rieselt feiner Schnee.  
 *Four large ice crystals grow out from the centre, rotate and melt. Then they grow back in new shapes and colours while fine snow falls in the background.*
 
+**[`schneefraese`](schneefraese_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/schneefraese_64x16_vorschau.gif)  
+Opa bläst mit der Schneefräse alles zum Nachbarn hinüber. Der schippt zurück, und am Ende stecken beide bis zum Hals im Schnee.  
+*Grandpa blows all his snow over to the neighbour. The neighbour shovels it back, and in the end both are up to their necks in snow.*
+
 **[`schneefrau`](schneefrau_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/schneefrau_64x16_vorschau.gif)  
 Ein Schneemann steht allein im Abendschnee und schaut ernst. Zwei Kinder bauen ihm eine Schneefrau mit Hütchen, beide bekommen Schals, und zwischen ihnen erscheint ein Herz.  
 *A snowman stands alone in the evening snow looking serious. Two children build him a snow woman with a little hat, both get scarves, and a heart appears between them.*
@@ -875,6 +895,10 @@ Zwei Schneehasen hoppeln im Mondschein auf eine Waldlichtung. Sie machen Männch
 **[`schneekugel`](schneekugel_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/schneekugel_64x16_vorschau.gif)  
 Eine große Schneekugel mit einem Haus und einer Tanne wird geschüttelt. Der Schnee wirbelt durch das Glas und sinkt langsam wieder herab.  
 *A big snow globe with a house and a fir tree is shaken. The snow swirls through the glass and slowly settles again.*
+
+**[`schneelaterne`](schneelaterne_64x16.gif)** · 68.4 KB · [Vorschau / preview](../vorschau/schneelaterne_64x16_vorschau.gif)  
+Die Kinder stapeln Schneebälle zu einem Kegel und stellen ein Licht hinein. Da leuchtet es warm aus allen Ritzen.  
+*The children stack snowballs into a cone and put a light inside. A warm glow shines out of every gap.*
 
 **[`schneemann_bauen`](schneemann_bauen_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/schneemann_bauen_64x16_vorschau.gif)  
 Zwei Kinder rollen im Garten Schneekugeln, die beim Rollen wachsen, und bauen einen Schneemann mit Hut, Schal und Besen. Er zwinkert, die Kinder laufen weg, und in der Sonne schmilzt er langsam.  
@@ -1161,6 +1185,10 @@ Links läuft der Fernseher, rechts sitzt die Familie unter einer roten Decke auf
 **[`kirchturm`](kirchturm_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/kirchturm_64x16_vorschau.gif)  
 Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glocke schlägt zwölfmal, und hinter den Dächern steigen Raketen auf.  
 *In the snowy village the church clock's hand moves to midnight. The bell strikes twelve, and rockets rise behind the rooftops.*
+
+**[`knallbonbon`](knallbonbon_64x16.gif)** · 55.2 KB · [Vorschau / preview](../vorschau/knallbonbon_64x16_vorschau.gif)  
+Zwei Kinder ziehen mit aller Kraft am Knallbonbon. Es knallt, beide purzeln um – und der Hund hat die Krone auf.  
+*Two children pull the cracker with all their might. It goes bang, both tumble over – and the dog is wearing the crown.*
 
 **[`konfetti`](konfetti_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/konfetti_64x16_vorschau.gif)  
 Links hebt ein Mann mit Partyhut ein dickes gelbes Rohr und zählt mit drei Nickern an, die Frau hält sich die Ohren zu, das Kind hüpft. Nach dem Knall mit Blitz schießt ein Fächer bunter Schnipsel samt zwei Luftschlangen über alle hinweg, eine dritte baumelt aus der Mündung; das Konfetti trudelt herunter, bleibt auf Hüten, Schultern und Kleidern liegen und bedeckt den Boden, alle drei hüpfen mit erhobenen Armen, Frau und Kind halten ihre Luftschlange in der Hand. Zum Schluss schütteln sich alle, die Schnipsel fallen ab und verlöschen, das Rohr sinkt und das Kind hüpft schon wieder.  

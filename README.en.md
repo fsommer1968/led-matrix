@@ -531,6 +531,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`mistelzweig`](vorschau/mistelzweig_64x16_vorschau.gif) | Advent | under the mistletoe | 68.8 |
 | [`weihnachtsmann_waage`](vorschau/weihnachtsmann_waage_64x16_vorschau.gif) | Advent | on the scales | 72.7 |
 | [`mehlwolke`](vorschau/mehlwolke_64x16_vorschau.gif) | Advent | achoo! | 57.6 |
+| [`wichteltuer`](vorschau/wichteltuer_64x16_vorschau.gif) | Advent | the elf door | 65.3 |
+| [`handschuh`](vorschau/handschuh_64x16_vorschau.gif) | Winter | a house of wool | 67.2 |
+| [`roboter`](vorschau/roboter_64x16_vorschau.gif) | Christmas | batteries not included | 68.6 |
+| [`malerwichtel`](vorschau/malerwichtel_64x16_vorschau.gif) | Advent | freshly painted | 57.3 |
+| [`knallbonbon`](vorschau/knallbonbon_64x16_vorschau.gif) | New Year's Eve | the cracker | 55.2 |
+| [`schneelaterne`](vorschau/schneelaterne_64x16_vorschau.gif) | Winter | the snow lantern | 68.4 |
+| [`schneefraese`](vorschau/schneefraese_64x16_vorschau.gif) | Winter | the snow blower | 74.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
