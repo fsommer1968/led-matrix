@@ -5,7 +5,7 @@
 Eine Alternative zur **Surplife-App**: Ein Raspberry Pi lädt eigene Animationen per Bluetooth
 in eine Surplife-LED-Matrix (64×16 Pixel, Gerätename `IOTBT…`), wechselt sie nach Plan, schaltet
 die Anzeige nach Zeitplan ein und aus und passt die Helligkeit dem Tageslicht an. Dazu gehören
-rund 240 selbst gezeichnete Weihnachts-, Winter- und Silvester-Animationen.
+rund 260 selbst gezeichnete Weihnachts-, Winter- und Silvester-Animationen.
 
 **Verwandte Projekte**, ohne die das hier nicht entstanden wäre:
 
@@ -471,6 +471,25 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`koehler`](vorschau/koehler_64x16_vorschau.gif) | Winter | Der Köhler am Meiler | 74.4 |
 | [`herbergssuche`](vorschau/herbergssuche_64x16_vorschau.gif) | Weihnachten | Herbergssuche in Bethlehem | 74.8 |
 | [`weihnachtsmann_urlaub`](vorschau/weihnachtsmann_urlaub_64x16_vorschau.gif) | Silvester | Weihnachtsmann am Strand | 75.4 |
+| [`szene_baumspitze`](vorschau/szene_baumspitze_64x16_vorschau.gif) | Weihnachten | Der Stern kommt auf die Baumspitze | 61.2 |
+| [`szene_drache`](vorschau/szene_drache_64x16_vorschau.gif) | Advent | Der kleine Drache macht Licht | 55.6 |
+| [`szene_eisbaerball`](vorschau/szene_eisbaerball_64x16_vorschau.gif) | Winter | Vorsicht, schlafender Eisbär! | 75.2 |
+| [`szene_eisenbahn`](vorschau/szene_eisenbahn_64x16_vorschau.gif) | Weihnachten | Die Geschenke-Eisenbahn | 72.5 |
+| [`szene_glueckskleeblatt`](vorschau/szene_glueckskleeblatt_64x16_vorschau.gif) | Silvester | Es regnet Glücksklee | 61.5 |
+| [`szene_grosser_freund`](vorschau/szene_grosser_freund_64x16_vorschau.gif) | Weihnachten | Der Teddy beschützt die Maus | 70.8 |
+| [`szene_herzrakete`](vorschau/szene_herzrakete_64x16_vorschau.gif) | Silvester | Die Herzrakete | 58.1 |
+| [`szene_rote_nase`](vorschau/szene_rote_nase_64x16_vorschau.gif) | Weihnachten | Die rote Nase leuchtet heim | 74.0 |
+| [`szene_rutschpartie`](vorschau/szene_rutschpartie_64x16_vorschau.gif) | Winter | Pinguin und Eisbär rutschen übers Eis | 61.6 |
+| [`szene_schlittentausch`](vorschau/szene_schlittentausch_64x16_vorschau.gif) | Winter | Jetzt zieht der Hund | 62.5 |
+| [`szene_schneemann`](vorschau/szene_schneemann_64x16_vorschau.gif) | Winter | Aus drei Kugeln wird ein Schneemann | 47.4 |
+| [`szene_schneemann_wirft`](vorschau/szene_schneemann_wirft_64x16_vorschau.gif) | Winter | Der Schneemann wirft zurück | 68.7 |
+| [`szene_schneemuetze`](vorschau/szene_schneemuetze_64x16_vorschau.gif) | Winter | Der Fuchs bekommt eine Schneemütze | 71.9 |
+| [`szene_schornstein`](vorschau/szene_schornstein_64x16_vorschau.gif) | Weihnachten | Der Schornstein spuckt die Pakete aus | 49.6 |
+| [`szene_sternenengel`](vorschau/szene_sternenengel_64x16_vorschau.gif) | Weihnachten | Ein Engel zündet die Sterne an | 44.9 |
+| [`szene_teddy`](vorschau/szene_teddy_64x16_vorschau.gif) | Weihnachten | Was wackelt da im Geschenk? | 67.5 |
+| [`szene_treffer`](vorschau/szene_treffer_64x16_vorschau.gif) | Weihnachten | Ein Schneeball trifft den Weihnachtsmann | 62.3 |
+| [`szene_ueberraschung`](vorschau/szene_ueberraschung_64x16_vorschau.gif) | Weihnachten | Das bellende Geschenk | 56.1 |
+| [`szene_versteckt`](vorschau/szene_versteckt_64x16_vorschau.gif) | Winter | Der Hase versteckt sich vor dem Fuchs | 52.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
@@ -509,6 +528,9 @@ python3 animationen/groesse.py mein_motiv            # komprimierte Größe prü
 ```
 
 Neue Module in `ANIMATIONEN` in `erzeugen.py` und in eine Liste in `plan_erzeugen.py` eintragen.
+
+**Kleine Geschichten** lassen sich aus fertigen Figuren zusammensetzen: `szene.py` zeichnet sie nach Wegen und
+Haltungen. Beispiele sind die Module `szene_*.py`, die Figuren stehen in `figuren.py` und `szene_figuren.py`.
 
 **Worauf achten**
 

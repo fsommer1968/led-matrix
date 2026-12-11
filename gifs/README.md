@@ -202,6 +202,10 @@ Abends kniet ein Kind in der Stube vor zwei großen blauen Winterstiefeln und wi
 Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu einem Strohstern. Der fertige Stern blitzt auf und hängt sich ans Fenster.  
 *Two hands cross golden straws and tie them with red thread into a straw star. The finished star sparkles and hangs itself in the window.*
 
+**[`szene_drache`](szene_drache_64x16.gif)** · 55.6 KB · [Vorschau / preview](../vorschau/szene_drache_64x16_vorschau.gif)  
+Ein kleiner Drache landet zwischen zwei Kerzen und zündet sie nacheinander mit seinem Feuer an.  
+*A little dragon lands between two candles and lights them one after the other with its fire.*
+
 **[`teig_naschen`](teig_naschen_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/teig_naschen_64x16_vorschau.gif)  
 In der Küche knetet die Mama hinten an der Arbeitsplatte mit dem Rücken zum Tisch, vorn steht das Kind mit roten Zöpfen und grünem Pulli neben der großen Teigschüssel, schielt zu ihr hinüber, holt sich mit ausgestrecktem Arm Teig und schleckt ihn mit geschlossenen Augen ab. Dreht sich die Mama um, verschwinden die Hände hinter dem Rücken, das Kind schaut zur Decke und pfeift, bunte Noten steigen auf und am Mundwinkel klebt noch Teig. Beim zweiten Mal stemmt die Mama die Arme in die Hüften, das Kind erstarrt mit der Hand in der Schüssel, pfeift trotzdem und zieht den Arm ganz langsam zurück.  
 *In the kitchen Mum kneads at the counter in the back, facing away from the table, while the child with red pigtails and a green jumper stands next to the big bowl of dough, peeks over at her, reaches out for some dough and licks it off with closed eyes. When Mum turns round, the hands vanish behind the back, the child looks at the ceiling and whistles, coloured notes float up and a bit of dough still sticks to the corner of the mouth. The second time Mum puts her hands on her hips, the child freezes with a hand in the bowl, whistles anyway and pulls the arm back very slowly.*
@@ -339,6 +343,42 @@ Drei Schneekugeln rollen herein und stapeln sich zum Schneemann. Er bekommt Hut,
 **[`stille_nacht`](stille_nacht_64x16.gif)** · 71.8 KB · [Vorschau / preview](../vorschau/stille_nacht_64x16_vorschau.gif)  
 Ein ruhiges Bild: links die Krippe mit dem schlafenden Kind im Heiligenschein, daneben Kerzen. Rechts erscheinen langsam „STILLE“ und „NACHT“ in Gold.  
 *A calm scene: on the left the manger with the sleeping child in a halo, flanked by candles. On the right “STILLE” and “NACHT” (Silent Night) slowly appear in gold.*
+
+**[`szene_baumspitze`](szene_baumspitze_64x16.gif)** · 61.2 KB · [Vorschau / preview](../vorschau/szene_baumspitze_64x16_vorschau.gif)  
+Ein Wichtel ist zu klein für die Spitze des Christbaums. Ein Rotkehlchen trägt den Stern hinauf, und der Baum beginnt zu leuchten.  
+*An elf is too small to reach the top of the Christmas tree. A robin carries the star up, and the tree lights up.*
+
+**[`szene_eisenbahn`](szene_eisenbahn_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/szene_eisenbahn_64x16_vorschau.gif)  
+Eine Spielzeugeisenbahn fährt durchs Wohnzimmer und zieht ein Geschenk, einen Teddy und einen Pinguin.  
+*A toy train runs through the living room, pulling a present, a teddy and a penguin.*
+
+**[`szene_grosser_freund`](szene_grosser_freund_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/szene_grosser_freund_64x16_vorschau.gif)  
+Ein Kater will die Maus fangen. Sie versteckt sich hinter dem Teddy; der hüpft plötzlich, und der Kater flieht mit einem Buckel.  
+*A tomcat wants to catch the mouse. It hides behind the teddy, which suddenly hops, and the cat arches its back and flees.*
+
+**[`szene_rote_nase`](szene_rote_nase_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/szene_rote_nase_64x16_vorschau.gif)  
+Der Weihnachtsmann hat sich im Schneesturm verlaufen. Ein Rentier mit leuchtender Nase zeigt ihm den Weg.  
+*Santa is lost in a snowstorm. A reindeer with a glowing nose shows him the way.*
+
+**[`szene_schornstein`](szene_schornstein_64x16.gif)** · 49.6 KB · [Vorschau / preview](../vorschau/szene_schornstein_64x16_vorschau.gif)  
+Der Weihnachtsmann wirft Pakete in den Schornstein. Der rumpelt und spuckt sie alle wieder aus.  
+*Santa throws parcels down the chimney. It rumbles and spits them all out again.*
+
+**[`szene_sternenengel`](szene_sternenengel_64x16.gif)** · 44.9 KB · [Vorschau / preview](../vorschau/szene_sternenengel_64x16_vorschau.gif)  
+Ein Engel fliegt über den Nachthimmel und zündet einen Stern nach dem anderen an. Am Ende singt er unter ihnen.  
+*An angel flies across the night sky lighting one star after another, and finally sings beneath them.*
+
+**[`szene_teddy`](szene_teddy_64x16.gif)** · 67.5 KB · [Vorschau / preview](../vorschau/szene_teddy_64x16_vorschau.gif)  
+Ein Geschenk wackelt, und die Katze macht vor Schreck einen Satz rückwärts. Das Paket platzt auf, ein Teddy sitzt darin, und die Katze setzt sich zu ihm.  
+*A present wobbles and the startled cat leaps back. The parcel bursts open, a teddy sits inside, and the cat settles down beside it.*
+
+**[`szene_treffer`](szene_treffer_64x16.gif)** · 62.3 KB · [Vorschau / preview](../vorschau/szene_treffer_64x16_vorschau.gif)  
+Ein Kind trifft den Weihnachtsmann mit einem Schneeball. Der schüttelt sich, lacht und wirft ein Geschenk zurück.  
+*A child hits Santa with a snowball. He shakes himself, laughs and throws back a present.*
+
+**[`szene_ueberraschung`](szene_ueberraschung_64x16.gif)** · 56.1 KB · [Vorschau / preview](../vorschau/szene_ueberraschung_64x16_vorschau.gif)  
+Ein Geschenk hüpft auf der Stelle. Heraus springen zwei Huskywelpen, die sich im Schnee balgen.  
+*A present hops on the spot. Out jump two husky puppies, which tussle in the snow.*
 
 **[`weihnacht_bunt`](weihnacht_bunt_64x16.gif)** · 66.1 KB · [Vorschau / preview](../vorschau/weihnacht_bunt_64x16_vorschau.gif)  
 Drei Tannen wachsen, Kugeln blinken und eine Lichterkette leuchtet im Regenbogen. „FROHE WEIHNACHTEN“ läuft als bunte Welle durch, dann fallen Geschenke und stapeln sich.  
@@ -812,6 +852,34 @@ Es dämmert und schneit, Dächer und Straßen der Stadt werden weiß. Die Fenste
 Eine klare Winternacht über dem Wald: Sterne blinzeln, die Mondsichel wandert über den Himmel. Sternschnuppen ziehen vorbei, und ein Fuchs trottet durch den Schnee.  
 *A clear winter night over the forest: stars twinkle and the crescent moon crosses the sky. Shooting stars streak past while a fox trots through the snow.*
 
+**[`szene_eisbaerball`](szene_eisbaerball_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/szene_eisbaerball_64x16_vorschau.gif)  
+Zwei Pinguine werfen sich über einen schlafenden Eisbären hinweg einen Ball zu. Er trifft den Bären, der wacht auf – und spielt mit.  
+*Two penguins throw a ball over a sleeping polar bear. It hits the bear, which wakes up – and joins in.*
+
+**[`szene_rutschpartie`](szene_rutschpartie_64x16.gif)** · 61.6 KB · [Vorschau / preview](../vorschau/szene_rutschpartie_64x16_vorschau.gif)  
+Ein Pinguin rutscht auf dem Bauch übers Eis. Der Eisbär staunt, legt sich hin und rutscht hinterher.  
+*A penguin slides across the ice on its belly. The polar bear is amazed, lies down and slides after it.*
+
+**[`szene_schlittentausch`](szene_schlittentausch_64x16.gif)** · 62.5 KB · [Vorschau / preview](../vorschau/szene_schlittentausch_64x16_vorschau.gif)  
+Ein Kind zieht seinen Hund auf dem Schlitten. Dann tauschen sie, und der Hund zieht das Kind.  
+*A child pulls its dog on a sledge. Then they swap, and the dog pulls the child.*
+
+**[`szene_schneemann`](szene_schneemann_64x16.gif)** · 47.4 KB · [Vorschau / preview](../vorschau/szene_schneemann_64x16_vorschau.gif)  
+Ein Kind stapelt drei Schneekugeln. Es funkelt, und daraus wird ein Schneemann.  
+*A child stacks three snowballs. They sparkle and turn into a snowman.*
+
+**[`szene_schneemann_wirft`](szene_schneemann_wirft_64x16.gif)** · 68.7 KB · [Vorschau / preview](../vorschau/szene_schneemann_wirft_64x16_vorschau.gif)  
+Zwei Kinder treffen aus Versehen den Schneemann. Der wirft zurück, und alle freuen sich.  
+*Two children accidentally hit the snowman. It throws back, and everyone is happy.*
+
+**[`szene_schneemuetze`](szene_schneemuetze_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/szene_schneemuetze_64x16_vorschau.gif)  
+Ein Fuchs sitzt unter einem verschneiten Ast. Ein Rotkehlchen landet darauf, der Schnee fällt dem Fuchs auf den Kopf, und er trottet davon.  
+*A fox sits under a snowy branch. A robin lands on it, the snow drops onto the fox's head, and it trots off.*
+
+**[`szene_versteckt`](szene_versteckt_64x16.gif)** · 52.4 KB · [Vorschau / preview](../vorschau/szene_versteckt_64x16_vorschau.gif)  
+Ein Hase versteckt sich hinter dem Schneemann. Der Fuchs lauscht, sucht und schleicht vorbei – dann kommt der Hase wieder hervor.  
+*A hare hides behind the snowman. The fox listens, searches and creeps past – then the hare comes out again.*
+
 **[`tauwetter`](tauwetter_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
 Ein großer Schneemann mit Zylinder steht zwischen zwei Tannen, im einsetzenden Regen wird er traurig und sackt Stufe um Stufe zusammen, bis nur noch der Kopf in einer blauen Pfütze steht. Ein Kind im gelben Regenmantel rennt herbei und winkt, das zweite hält den großen roten Schirm schräg über ihn; im Trockenen lacht er wieder und bekommt Schnee angepackt, bis er wieder ganz ist. Dann hört der Regen auf, der Schirm geht zu, die Kinder hüpfen und laufen heim.  
 *A tall snowman in a top hat stands between two fir trees; as the rain sets in he turns sad and sinks step by step until only his head is left in a blue puddle. A child in a yellow raincoat runs up and waves, a second one tilts a big red umbrella over him; in the dry he smiles again and gets snow packed on until he is whole. Then the rain stops, the umbrella closes, and the children hop and run home.*
@@ -1013,6 +1081,14 @@ Eine Familie stapft am späten Nachmittag durch die verschneiten Hügel, die Win
 **[`sternsinger`](sternsinger_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/sternsinger_64x16_vorschau.gif)  
 Drei Kinder mit goldenen Zackenkronen und langen Gewändern in Grün, Rot und Blau stehen singend vor einer grünen Haustür, das mittlere trägt den funkelnden Stern an der Stange, das vordere die rote Spendendose. Die Tür geht auf, die Großmutter mit weißem Haar und Schürze wirft eine Münze, die sich im Bogen dreht und in der Dose landet, es funkelt, sie winkt und die Tür geht zu. Dann ziehen die drei die verschneite Dorfstraße entlang an der Laterne vorbei zur nächsten Tür.  
 *Three children with golden spiked crowns and long robes in green, red and blue stand singing in front of a green front door; the middle one carries the twinkling star on a pole, the one in front holds the red collection tin. The door opens, a grandmother with white hair and an apron tosses a coin that spins in an arc and lands in the tin, it sparkles, she waves and the door closes. Then the three walk on along the snowy village street, past the street lamp, to the next door.*
+
+**[`szene_glueckskleeblatt`](szene_glueckskleeblatt_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/szene_glueckskleeblatt_64x16_vorschau.gif)  
+Ein Glücksschwein findet ein Kleeblatt. Es hüpft vor Freude, und dann regnet es Kleeblätter.  
+*A lucky pig finds a clover. It hops for joy, and then clovers rain from the sky.*
+
+**[`szene_herzrakete`](szene_herzrakete_64x16.gif)** · 58.1 KB · [Vorschau / preview](../vorschau/szene_herzrakete_64x16_vorschau.gif)  
+Ein Kind zündet eine Rakete. Am Himmel wird daraus ein großes Herz.  
+*A child lights a rocket. In the sky it turns into a big heart.*
 
 **[`thermalbad`](thermalbad_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/thermalbad_64x16_vorschau.gif)  
 Drei Badende mit bunten Wollmützen und Schneehauben dösen im dampfenden, türkisen Becken vor dem verschneiten Ufer. Eine helle Flocke schaukelt herab und landet dem Roten auf der Nase: Er schielt sie an, holt Luft und niest, die Flocke fliegt im Bogen auf die Nase des Blauen, und der Schnee rutscht von der roten Mütze und platscht ins Wasser. Beide lachen, der Grüne links blinzelt kurz, dann dösen alle weiter und auf der roten Mütze wächst der Schnee nach.  

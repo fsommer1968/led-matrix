@@ -355,12 +355,12 @@ def zustand(fig, f, fuss):
     return x, y, a.get("haltung"), a.get("bewegung"), links, a["x"] != b["x"]
 
 
-def figur_zeichnen(bild, f, fig, fuss):
+def figur_zeichnen(bild, f, fig, fuss, figuren=FIGUREN):
     z = zustand(fig, f, fuss)
     if z is None:
         return
     x, y, haltung, bewegung, links, laeuft = z
-    daten = FIGUREN[fig["figur"]]
+    daten = figuren[fig["figur"]]
     if haltung is None:
         haltung = "geht" if laeuft and "geht" in daten["haltungen"] else "steht"
     bilder = daten["haltungen"][haltung]

@@ -470,6 +470,25 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`koehler`](vorschau/koehler_64x16_vorschau.gif) | Winter | the charcoal burner | 74.4 |
 | [`herbergssuche`](vorschau/herbergssuche_64x16_vorschau.gif) | Christmas | seeking shelter in bethlehem | 74.8 |
 | [`weihnachtsmann_urlaub`](vorschau/weihnachtsmann_urlaub_64x16_vorschau.gif) | New Year's Eve | santa at the beach | 75.4 |
+| [`szene_baumspitze`](vorschau/szene_baumspitze_64x16_vorschau.gif) | Christmas | the star goes on top of the tree | 61.2 |
+| [`szene_drache`](vorschau/szene_drache_64x16_vorschau.gif) | Advent | the little dragon lights the candles | 55.6 |
+| [`szene_eisbaerball`](vorschau/szene_eisbaerball_64x16_vorschau.gif) | Winter | careful, sleeping polar bear! | 75.2 |
+| [`szene_eisenbahn`](vorschau/szene_eisenbahn_64x16_vorschau.gif) | Christmas | the present train | 72.5 |
+| [`szene_glueckskleeblatt`](vorschau/szene_glueckskleeblatt_64x16_vorschau.gif) | New Year's Eve | it rains lucky clovers | 61.5 |
+| [`szene_grosser_freund`](vorschau/szene_grosser_freund_64x16_vorschau.gif) | Christmas | the teddy protects the mouse | 70.8 |
+| [`szene_herzrakete`](vorschau/szene_herzrakete_64x16_vorschau.gif) | New Year's Eve | the heart rocket | 58.1 |
+| [`szene_rote_nase`](vorschau/szene_rote_nase_64x16_vorschau.gif) | Christmas | the red nose lights the way home | 74.0 |
+| [`szene_rutschpartie`](vorschau/szene_rutschpartie_64x16_vorschau.gif) | Winter | penguin and polar bear slide across the ice | 61.6 |
+| [`szene_schlittentausch`](vorschau/szene_schlittentausch_64x16_vorschau.gif) | Winter | now the dog does the pulling | 62.5 |
+| [`szene_schneemann`](vorschau/szene_schneemann_64x16_vorschau.gif) | Winter | three snowballs become a snowman | 47.4 |
+| [`szene_schneemann_wirft`](vorschau/szene_schneemann_wirft_64x16_vorschau.gif) | Winter | the snowman throws back | 68.7 |
+| [`szene_schneemuetze`](vorschau/szene_schneemuetze_64x16_vorschau.gif) | Winter | the fox gets a snow cap | 71.9 |
+| [`szene_schornstein`](vorschau/szene_schornstein_64x16_vorschau.gif) | Christmas | the chimney spits out the parcels | 49.6 |
+| [`szene_sternenengel`](vorschau/szene_sternenengel_64x16_vorschau.gif) | Christmas | an angel lights the stars | 44.9 |
+| [`szene_teddy`](vorschau/szene_teddy_64x16_vorschau.gif) | Christmas | what is wobbling in the present? | 67.5 |
+| [`szene_treffer`](vorschau/szene_treffer_64x16_vorschau.gif) | Christmas | a snowball hits Santa | 62.3 |
+| [`szene_ueberraschung`](vorschau/szene_ueberraschung_64x16_vorschau.gif) | Christmas | the barking present | 56.1 |
+| [`szene_versteckt`](vorschau/szene_versteckt_64x16_vorschau.gif) | Winter | the hare hides from the fox | 52.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
@@ -508,6 +527,9 @@ python3 animationen/groesse.py my_motif            # check the compressed size
 ```
 
 Add new modules to `ANIMATIONEN` in `erzeugen.py` and to a list in `plan_erzeugen.py`.
+
+**Little stories** can be put together from ready-made figures: `szene.py` draws them from paths and poses. See the
+`szene_*.py` modules for examples; the figures are in `figuren.py` and `szene_figuren.py`.
 
 **Keep in mind**
 

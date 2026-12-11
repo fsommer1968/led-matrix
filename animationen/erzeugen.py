@@ -234,6 +234,12 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "herbergssuche",
                "weihnachtsmann_urlaub",
                # HEIMAT
+               # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
+               "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",
+               "szene_drache", "szene_eisenbahn", "szene_schneemuetze", "szene_sternenengel",
+               "szene_schneemann", "szene_grosser_freund", "szene_rote_nase", "szene_schornstein",
+               "szene_ueberraschung", "szene_schlittentausch", "szene_eisbaerball", "szene_schneemann_wirft",
+               "szene_glueckskleeblatt", "szene_herzrakete",
                # Silvester (ab 27.12.) und der Gruß um 23:59
                "feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel", "neujahr_2027"]
 LED = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
