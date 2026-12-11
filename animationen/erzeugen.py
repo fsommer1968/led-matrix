@@ -233,6 +233,14 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "koehler",
                "herbergssuche",
                "weihnachtsmann_urlaub",
+               "wolf",
+               "sternenputzer",
+               "himmelsampel",
+               "polonaise",
+               "muetze_weg",
+               "verflogen",
+               "hund_schneeball",
+               "schaf_verirrt",
                # HEIMAT
                # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
                "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",

@@ -499,6 +499,14 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`szene_schatten`](vorschau/szene_schatten_64x16_vorschau.gif) | Winter | the big shadow | 46.3 |
 | [`szene_verzaubert`](vorschau/szene_verzaubert_64x16_vorschau.gif) | Winter | the wizard transforms too much | 64.2 |
 | [`szene_wer_jagt_wen`](vorschau/szene_wer_jagt_wen_64x16_vorschau.gif) | Winter | who is chasing whom? | 38.4 |
+| [`wolf`](vorschau/wolf_64x16_vorschau.gif) | Winter | the wolf and the moon | 63.1 |
+| [`sternenputzer`](vorschau/sternenputzer_64x16_vorschau.gif) | Advent | the star polisher | 65.2 |
+| [`himmelsampel`](vorschau/himmelsampel_64x16_vorschau.gif) | Advent | red light in the sky | 61.4 |
+| [`polonaise`](vorschau/polonaise_64x16_vorschau.gif) | New Year's Eve | the conga line | 61.9 |
+| [`muetze_weg`](vorschau/muetze_weg_64x16_vorschau.gif) | Winter | the hat is gone | 58.7 |
+| [`verflogen`](vorschau/verflogen_64x16_vorschau.gif) | Advent | santa got lost | 68.8 |
+| [`hund_schneeball`](vorschau/hund_schneeball_64x16_vorschau.gif) | Winter | where is the snowball? | 53.0 |
+| [`schaf_verirrt`](vorschau/schaf_verirrt_64x16_vorschau.gif) | Christmas | the lost sheep | 65.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

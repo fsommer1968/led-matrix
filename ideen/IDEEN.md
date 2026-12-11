@@ -213,26 +213,26 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 271 | opa_marschmusik | WEIHNACHT_NEU | Heiligabend zu Hause | Opa legt eine Platte auf und marschiert dirigierend um den Christbaum, die Familie hält sich die Ohren zu, die Kugeln wackeln | Fable xhigh | eingespielt |
 | 272 | bausatz_puff | WEIHNACHT_NEU | Heiligabend zu Hause | Papa baut den neuen Bausatz vom Gabentisch zusammen, es blinkt, macht Puff, eine Rauchwolke steigt auf, alle haben rußige Gesichter | Fable xhigh | eingespielt |
 | 273 | gedicht_aufsagen | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind soll vor dem Christbaum ein Gedicht aufsagen, stockt, streckt die Zunge heraus und rennt zu den Geschenken, Opa lacht | Fable xhigh | eingespielt |
-| 171 | koehler | HEIMAT | Schwarzwald | Köhler am rauchenden Kohlenmeiler im Schnee, er sticht Luftlöcher, drinnen leuchtet die Glut auf | Fable xhigh | gebaut |
-| 172 | riesenschneeball | WINTER_NEU | Kinder im Schnee | Kinder rollen eine Schneekugel den Hang hinab, sie wird riesig und nimmt alle drei mit | Fable xhigh | gebaut |
-| 173 | herbergssuche | WEIHNACHT_NEU | Heilige Nacht | Maria auf dem Esel und Josef klopfen an Türen, Kopfschütteln, der letzte Wirt zeigt mit der Laterne zum Stall | Fable xhigh | gebaut |
-| 174 | weihnachtsmann_urlaub | SILVESTER_NEU | Zwischen den Jahren | Nach dem Fest liegt der Weihnachtsmann im Liegestuhl am Strand, die Rentiere planschen im Meer | Fable xhigh | gebaut |
+| 171 | koehler | HEIMAT | Schwarzwald | Köhler am rauchenden Kohlenmeiler im Schnee, er sticht Luftlöcher, drinnen leuchtet die Glut auf | Fable xhigh | eingespielt |
+| 172 | riesenschneeball | WINTER_NEU | Kinder im Schnee | Kinder rollen eine Schneekugel den Hang hinab, sie wird riesig und nimmt alle drei mit | Fable xhigh | eingespielt |
+| 173 | herbergssuche | WEIHNACHT_NEU | Heilige Nacht | Maria auf dem Esel und Josef klopfen an Türen, Kopfschütteln, der letzte Wirt zeigt mit der Laterne zum Stall | Fable xhigh | eingespielt |
+| 174 | weihnachtsmann_urlaub | SILVESTER_NEU | Zwischen den Jahren | Nach dem Fest liegt der Weihnachtsmann im Liegestuhl am Strand, die Rentiere planschen im Meer | Fable xhigh | eingespielt |
 | 175 | glockenspiel | FEST_NEU | Weihnachtsmarkt | Die Rathausuhr schlägt, Türchen gehen auf, die Figuren des Glockenspiels drehen ihre Runde |  | offen |
-| 176 | wolf | WINTER_NEU | Hoher Norden | Wolf heult auf dem Hügel vor dem Vollmond, von ferne antwortet ein zweiter und kommt dazu |  | offen |
+| 176 | wolf | WINTER_NEU | Hoher Norden | Wolf heult auf dem Hügel vor dem Vollmond, von ferne antwortet ein zweiter und kommt dazu | Opus 5.5 | eingespielt |
 | 177 | frau_holle | WINTER_NEU | Märchen | Frau Holle schüttelt am Wolkenfenster die Betten aus, Federn werden zu Flocken, unten wird das Dorf weiß |  | offen |
 | 178 | auto_freikratzen | WINTER_NEU | Im verschneiten Dorf | Die Scheibe wird freigekratzt, ein Guckloch entsteht, das Auto fährt los und die Schneehaube rutscht auf die Scheibe |  | offen |
-| 179 | sternenputzer | FEST_NEU | Am Himmel | Ein Wichtel auf der langen Leiter poliert die Sterne, einer fällt herunter und wird wieder aufgehängt |  | offen |
+| 179 | sternenputzer | FEST_NEU | Am Himmel | Ein Wichtel auf der langen Leiter poliert die Sterne, einer fällt herunter und wird wieder aufgehängt | Opus 5.5 | eingespielt |
 | 180 | dreikoenigskuchen | SILVESTER_NEU | Sternsinger | Der Dreikönigskuchen wird geteilt, ein Kind findet die Figur im Stück und bekommt die Papierkrone |  | offen |
 | 181 | schneegloeckchen | WINTER_NEU | Tauwetter | Der Schnee schmilzt zu einem Fleck, ein Schneeglöckchen schiebt sich hindurch und öffnet die Blüte |  | offen |
 | 182 | familienfoto | WEIHNACHT_NEU | Heiligabend zu Hause | Selbstauslöser: Papa rennt ins Bild, Blitz – der Hund springt davor, der zweite Versuch gelingt |  | offen |
 | 183 | schaukelpferd | FEST_NEU | Weihnachtsstube | Kind reitet auf dem Schaukelpferd, immer wilder, die Mähne fliegt, es reißt die Arme hoch |  | offen |
-| 184 | himmelsampel | FEST_NEU | Beim Weihnachtsmann | Schlittenstau am Nachthimmel vor einer roten Ampel, sie springt auf Grün, alle sausen los |  | offen |
-| 185 | polonaise | SILVESTER_NEU | Silvesternacht | Eine Polonaise zieht durchs Wohnzimmer, wird länger und länger, am Ende hängt der Hund daran |  | offen |
+| 184 | himmelsampel | FEST_NEU | Beim Weihnachtsmann | Schlittenstau am Nachthimmel vor einer roten Ampel, sie springt auf Grün, alle sausen los | Opus 5.5 | eingespielt |
+| 185 | polonaise | SILVESTER_NEU | Silvesternacht | Eine Polonaise zieht durchs Wohnzimmer, wird länger und länger, am Ende hängt der Hund daran | Opus 5.5 | eingespielt |
 | 186 | biber | WINTER_NEU | Tiere im Winterwald | Biber nagt am Stamm, Späne fliegen, der Baum fällt aufs Eis, er zieht ihn zum Bau |  | offen |
 | 187 | waffeleisen | FEST_NEU | Weihnachtsbäckerei | Teig ins Waffeleisen, Deckel zu, Dampf – eine Herzwaffel kommt heraus, Puderzucker schneit darauf |  | offen |
 | 188 | schnapsbrenner | HEIMAT | Schwarzwald | Kupferne Brennblase über dem Feuer, Tropfen fallen ins Glas, der Brenner probiert und bekommt eine rote Nase |  | offen |
 | 189 | schlittenschanze | WINTER_NEU | Kinder im Schnee | Kinder klopfen eine Schanze fest, der Schlitten hebt ab, fliegt weit und landet im Schneehaufen |  | offen |
-| 190 | schaf_verirrt | WEIHNACHT_NEU | Heilige Nacht | Ein kleines Schaf hat die Herde verloren, sieht den Stern und trottet ihm nach bis zur Krippe |  | offen |
+| 190 | schaf_verirrt | WEIHNACHT_NEU | Heilige Nacht | Ein kleines Schaf hat die Herde verloren, sieht den Stern und trottet ihm nach bis zur Krippe | Opus 5.5 | eingespielt |
 | 191 | umtausch | SILVESTER_NEU | Zwischen den Jahren | Schlange am Umtauschschalter: ein viel zu großer Pullover, eine Krawatte, Socken – alles wandert über die Theke |  | offen |
 | 192 | zuckerwatte | FEST_NEU | Weihnachtsmarkt | Zuckerwatte wächst am Stab zur rosa Wolke, das Kind verschwindet dahinter und beißt ein Loch hinein |  | offen |
 | 193 | yeti | WINTER_NEU | Hoher Norden | Der Yeti stapft durchs Schneetreiben, hinterlässt riesige Spuren, winkt scheu und verschwindet |  | offen |
@@ -267,7 +267,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 222 | sternwarte | WINTER_NEU | Im verschneiten Dorf | Die Kuppel der Sternwarte öffnet sich, das Fernrohr schwenkt, im Rund erscheint groß der Saturn mit seinen Ringen |  | offen |
 | 223 | puppenhaus | WEIHNACHT_NEU | Heiligabend zu Hause | Papa schraubt nachts das Puppenhaus zusammen, es steht – eine Schraube bleibt übrig, er steckt sie ein |  | offen |
 | 224 | kakao | FEST_NEU | Weihnachtsstube | Kakao wird in die Tasse gegossen, Marshmallows plumpsen hinein, der Dampf formt ein Herz |  | offen |
-| 225 | verflogen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann dreht ratlos die Karte, landet – und steht zwischen lauter Pinguinen, die auf den Sack zeigen |  | offen |
+| 225 | verflogen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann dreht ratlos die Karte, landet – und steht zwischen lauter Pinguinen, die auf den Sack zeigen | Opus 5.5 | eingespielt |
 | 226 | neujahrsmorgen | SILVESTER_NEU | Silvesternacht | Stille Straße am Neujahrsmorgen, ein Besen kehrt Konfetti und Raketenstöcke zusammen, ein letzter Böller knallt |  | offen |
 | 227 | fledermaus | WINTER_NEU | Tiere im Winterwald | Fledermäuse hängen im Winterschlaf in der Höhle, ein Tropfen fällt, eine gähnt und wickelt sich wieder ein |  | offen |
 | 228 | schokobrunnen | FEST_NEU | Weihnachtsbäckerei | Der Schokoladenbrunnen fließt in Stufen, eine Erdbeere wird hineingehalten, ein Tropfen fällt |  | offen |
@@ -286,7 +286,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 241 | malerwichtel | FEST_NEU | Beim Weihnachtsmann | Wichtel streichen Schaukelpferde rot-weiß, einer kleckert und ist am Ende selbst gestreift |  | offen |
 | 242 | wildgaense | WINTER_NEU | Tiere im Winterwald | Wildgänse ziehen im Keil vor dem großen Mond über den Winterwald, die letzte holt flatternd auf |  | offen |
 | 243 | kachelofen | HEIMAT | Schwarzwald | Kachelofen mit Ofenbank, Socken trocknen an der Stange, die Katze streckt sich, im Ofenloch glüht es |  | offen |
-| 244 | muetze_weg | WINTER_NEU | Kinder im Schnee | Der Wind reißt dem Kind die Bommelmütze weg, es rennt hinterher – am Ende trägt sie der Schneemann |  | offen |
+| 244 | muetze_weg | WINTER_NEU | Kinder im Schnee | Der Wind reißt dem Kind die Bommelmütze weg, es rennt hinterher – am Ende trägt sie der Schneemann | Opus 5.5 | eingespielt |
 | 245 | mistelzweig | FEST_NEU | Weihnachtsstube | Zwei bleiben unter dem Mistelzweig stehen, Küsschen, ein Herz steigt auf, die Kinder kichern |  | offen |
 | 246 | zuckerstangen | FEST_NEU | Beim Weihnachtsmann | Die Maschine dreht rote und weiße Stränge zusammen und biegt den Haken, ein Wichtel nascht vom Band |  | offen |
 | 247 | maulwurf | WINTER_NEU | Tiere im Winterwald | Ein Erdhügel bricht durch die Schneedecke, der Maulwurf schaut heraus, bibbert und verschwindet wieder |  | offen |
@@ -302,7 +302,7 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 257 | fackelabfahrt | HEIMAT | Schwarzwald | Skifahrer mit Fackeln ziehen in Schlangenlinie den dunklen Hang hinab, unten warten die Lichter des Dorfs |  | offen |
 | 258 | bernhardiner | WINTER_NEU | Kinder im Schnee | Bernhardiner mit Fässchen stapft durch den Tiefschnee zum müden Wanderer und leckt ihm das Gesicht |  | offen |
 | 259 | geschenk_zu_gross | FEST_NEU | Weihnachtsstube | Das Paket passt nicht durch die Tür, wird gedreht, geschoben, gezogen – plopp, alle fallen um |  | offen |
-| 260 | hund_schneeball | WINTER_NEU | Tiere im Winterwald | Hund springt nach Schneebällen, sie zerplatzen im Maul, er sucht verdutzt den Ball |  | offen |
+| 260 | hund_schneeball | WINTER_NEU | Tiere im Winterwald | Hund springt nach Schneebällen, sie zerplatzen im Maul, er sucht verdutzt den Ball | Opus 5.5 | eingespielt |
 | 261 | heissluftballon | HEIMAT | Schwarzwald | Ein Heißluftballon schwebt über das Wintertal, der Brenner faucht, sein Schatten wandert über die Tannen |  | offen |
 | 262 | skikurs | WINTER_NEU | Kinder im Schnee | Der Skikurs fährt im Schneepflug hinter der Lehrerin her wie Entenküken, das letzte Kind rutscht auf dem Po nach |  | offen |
 | 263 | blockfloete | FEST_NEU | Weihnachtsstube | Kind spielt Blockflöte, schiefe Noten fliegen, der Hund legt die Pfoten über die Ohren, Oma klatscht |  | offen |

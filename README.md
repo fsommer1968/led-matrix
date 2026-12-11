@@ -500,6 +500,14 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`szene_schatten`](vorschau/szene_schatten_64x16_vorschau.gif) | Winter | Der große Schatten | 46.3 |
 | [`szene_verzaubert`](vorschau/szene_verzaubert_64x16_vorschau.gif) | Winter | Der Zauberer verwandelt zu viel | 64.2 |
 | [`szene_wer_jagt_wen`](vorschau/szene_wer_jagt_wen_64x16_vorschau.gif) | Winter | Wer jagt hier wen? | 38.4 |
+| [`wolf`](vorschau/wolf_64x16_vorschau.gif) | Winter | Der Wolf und der Mond | 63.1 |
+| [`sternenputzer`](vorschau/sternenputzer_64x16_vorschau.gif) | Advent | Der Sternenputzer | 65.2 |
+| [`himmelsampel`](vorschau/himmelsampel_64x16_vorschau.gif) | Advent | Rote Ampel am Himmel | 61.4 |
+| [`polonaise`](vorschau/polonaise_64x16_vorschau.gif) | Silvester | Die Polonaise | 61.9 |
+| [`muetze_weg`](vorschau/muetze_weg_64x16_vorschau.gif) | Winter | Die Mütze ist weg | 58.7 |
+| [`verflogen`](vorschau/verflogen_64x16_vorschau.gif) | Advent | Verflogen | 68.8 |
+| [`hund_schneeball`](vorschau/hund_schneeball_64x16_vorschau.gif) | Winter | Wo ist der Schneeball? | 53.0 |
+| [`schaf_verirrt`](vorschau/schaf_verirrt_64x16_vorschau.gif) | Weihnachten | Das verirrte Schaf | 65.9 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
