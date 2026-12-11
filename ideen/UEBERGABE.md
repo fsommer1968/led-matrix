@@ -31,6 +31,8 @@ python3 -m venv .venv && .venv/bin/pip install pillow
   2. `.venv/bin/python werkzeug/pruefbogen.py NAME /tmp` und das Bild ansehen: Figuren lesbar, Braun nicht
      großflächig hell (leuchtet auf den LEDs orange), Motiv erkennbar. Taugt sie nichts: Modul, GIF und
      Vorschau löschen.
+     Dazu der Blindtest (`pi/KI.md`, nur im Netz des Pi): `.venv/bin/python werkzeug/blindtest.py NAME --motiv
+     "Was man sehen soll"`. Note 0 oder 1 → selbst noch einmal hinsehen und nachbessern.
   3. `python3 werkzeug/eintragen.py NAME` (Liste, Geschichte, ANIMATIONEN, Plan, Tests, Stand „gebaut“).
   4. Je eine Zeile in beide READMEs (Tabelle „Animationen“, Name als Link auf die Vorschau) und ein Eintrag
      in `gifs/README.md` (zwei bis drei Sätze deutsch, darunter englisch kursiv).

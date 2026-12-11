@@ -611,6 +611,7 @@ Measured on one matrix (firmware unknown):
 | `pi/matrix_waechter.py` | service: scan, upload on change, phases and rotation, brightness, Bluetooth switching without a plug, restart via plug |
 | `pi/matrix_zeitplan.py` | schedule and sun times; switches the plug (timer every minute); `plan N` shows the times |
 | `pi/plan_erzeugen.py` | generates the rotation plan |
+| `pi/matrix_szene.py`, `pi/matrix_regie.py`, `pi/matrix_blindtest.py` | AI (optional): scene of the day, daily programme based on the weather, blind test – see [`pi/KI.md`](pi/KI.md) (German) |
 | `pi/matrix_anzeige.py` | display on/off via Bluetooth |
 | `pi/matrix_demo.py` | demo: many animations in a row |
 | `pi/matrix_spieler.py` | connection, handshake, live drawing (for testing) |

@@ -21,6 +21,7 @@ Einstellungen in /etc/default/matrix-waechter (siehe matrix-waechter.default).
 import asyncio
 import hashlib
 import io
+import json
 import logging
 import os
 import re
@@ -188,6 +189,30 @@ def gif_jetzt(jetzt=None, gifs=None, start=None, wechsel=None, phasen=None):
     beginn, liste = phase_jetzt(jetzt, phasen)
     n = max(0, wechsel_nummer(jetzt, beginn, wechsel or GIF_WECHSEL)) if jetzt >= beginn else 0
     return gif_pfad(liste[n % len(liste)])
+
+
+# Programm des Tages (matrix_regie.py): {"tag": "2026-12-12", "plan": {"16:15": Kurzname, …}}. Gilt nur an
+# diesem Tag und nur für die Plätze, die darin stehen; sonst der Wechselplan.
+REGIE = os.environ.get("MATRIX_REGIE", "/var/lib/matrix-waechter/regie.json")
+
+
+def regie_gif(jetzt=None, wechsel=None, pfad=None):
+    """Pfad der Animation aus dem Programm des Tages für den laufenden Platz oder None."""
+    import datetime
+    jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
+    vorbei = [z for z in _uhrzeiten(wechsel or GIF_WECHSEL) if z <= jetzt.time()]
+    try:
+        with open(pfad or REGIE, encoding="utf-8") as f:
+            programm = json.load(f)
+        if not vorbei or programm["tag"] != jetzt.date().isoformat():
+            return None
+        name = programm["plan"].get(vorbei[-1].strftime("%H:%M"))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None
+    if not isinstance(name, str) or not re.fullmatch(r"[a-z0-9_]+", name) or phase_geht_vor(jetzt):
+        return None
+    ziel = gif_pfad(name)
+    return ziel if os.path.exists(ziel) else None
 
 
 WUNSCH_VOR_PHASE = 120          # s vor einem Phasenbeginn gehört die Matrix wieder dem Plan …
@@ -487,7 +512,7 @@ async def main():
                      f"{matrix_zeitplan.HELL_NACH_UNTERGANG} min nach Sonnenuntergang")
     if GIFS:
         gif_text = (f"{da} von {len(alle)} GIFs in {len(PHASEN)} "
-                    f"Phasen, Wechsel {wechsel_text(GIF_WECHSEL)}, jetzt {os.path.basename(gif_jetzt())}")
+                    f"Phasen, Wechsel {wechsel_text(GIF_WECHSEL)}, jetzt {os.path.basename(regie_gif() or gif_jetzt())}")
     else:
         gif_text = GIF
     if HINWEIS:
@@ -524,7 +549,7 @@ async def main():
         if beginn and (beginn - jetzt).total_seconds() <= 20:   # Phasenbeginn sekundengenau
             await asyncio.sleep(max(0.0, (beginn - datetime.datetime.now(zone)).total_seconds()))
             log.info("Phasenbeginn %s", beginn.strftime("%d.%m.%Y %H:%M:%S"))
-        pfad = sonder_gif() or gif_jetzt()
+        pfad = sonder_gif() or regie_gif() or gif_jetzt()
         daten = gif_holen(pfad, cache)          # liest neu, wenn sich die Datei geändert hat
         if name and daten is None:              # fehlt/zu groß: nichts hochladen
             name = None

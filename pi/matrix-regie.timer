@@ -1,0 +1,9 @@
+[Unit]
+Description=Matrix: Tagesregie (KI stellt das Programm für heute zusammen)
+
+[Timer]
+OnCalendar=*-*-* 05:20:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

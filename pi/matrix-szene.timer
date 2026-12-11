@@ -1,0 +1,9 @@
+[Unit]
+Description=Matrix: Szene des Tages (KI schreibt, Baukasten zeichnet, Blindtest prüft)
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

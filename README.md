@@ -614,6 +614,7 @@ Gemessen an einer Matrix (Firmware unbekannt):
 | `pi/matrix_waechter.py` | Dienst: suchen, bei Änderung hochladen, Phasen und Wechsel, Helligkeit, Bluetooth-Schaltung ohne Steckdose, Neustart über Steckdose |
 | `pi/matrix_zeitplan.py` | Zeitplan und Sonnenzeiten; schaltet die Steckdose (Timer jede Minute); `plan N` zeigt die Zeiten |
 | `pi/plan_erzeugen.py` | erzeugt den Wechselplan |
+| `pi/matrix_szene.py`, `pi/matrix_regie.py`, `pi/matrix_blindtest.py` | KI (freiwillig): Szene des Tages, Tagesprogramm nach Wetter, Blindtest – siehe [`pi/KI.md`](pi/KI.md) |
 | `pi/matrix_anzeige.py` | Anzeige per Bluetooth an/aus |
 | `pi/matrix_demo.py` | Demo: viele Animationen nacheinander |
 | `pi/matrix_spieler.py` | Verbindung, Handschlag, Live-Zeichnen (zum Testen) |
