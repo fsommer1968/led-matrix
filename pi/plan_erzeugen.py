@@ -15,7 +15,7 @@ Regeln:
     Adventskalender täglich 17:00; Nikolaus am 6.12. früh 07:00/08:00 und abends zur
     halben Stunde.
   - Weihnachten 25./26.12. (Grüße). 27.–30.12.: Silvester-Motive und Wintermotive im Wechsel (BLOCK), damit
-    sich weniger wiederholt. 31.12.: nur Silvester-Motive (23:00 Feuerwerk, 23:30 Countdown),
+    sich weniger wiederholt. 31.12.: nur Silvester-Motive, die vorher nicht liefen (23:00 Feuerwerk, 23:30 Countdown),
     Neujahrsgruß 31.12. 23:59:18.
   - Übrige reihum, nie zweimal hintereinander.
 
@@ -51,7 +51,7 @@ HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_bau
 ALLGEMEIN += HEIMAT
 WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
-SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz", "sternsinger", "hund_versteckt", "drei_koenige", "berliner_senf", "konfetti", "christbaum_nadelt", "fondue", "neujahrsschwimmen", "puzzle", "thermalbad", "kinoabend", "reste_essen", "silvesterlauf", "rakete_kippt", "mitternachtsglocke", "troete", "weihnachtsmann_urlaub", "polonaise", "neujahrsjogger", "knallbonbon", "baumabholung", "neujahrsmorgen", "umtausch", "skiurlaub_stau", "dreikoenigskuchen"]
+SILVESTER_NEU = ["gluecksschwein", "rakete", "kirchturm", "wunderkerzen", "wachsgiessen", "spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "schornsteinfeger", "tischfeuerwerk", "silvesterparty", "brettspiel", "feuerwerk_tal", "nachtrodeln", "raketenbatterie", "sauna", "geschenk_testen", "glueckspilz", "sternsinger", "hund_versteckt", "drei_koenige", "berliner_senf", "konfetti", "christbaum_nadelt", "fondue", "neujahrsschwimmen", "puzzle", "thermalbad", "kinoabend", "reste_essen", "silvesterlauf", "rakete_kippt", "mitternachtsglocke", "troete", "weihnachtsmann_urlaub", "polonaise", "neujahrsjogger", "knallbonbon", "baumabholung", "neujahrsmorgen", "umtausch", "skiurlaub_stau", "dreikoenigskuchen", "altes_neues_jahr", "zwoelf_trauben", "drohnenshow", "feuerwerk_all", "kater_kater", "fast_geschafft", "vorsaetze", "butler_tiger", "korken_mond", "fotobox", "walzer", "karaoke", "glueckskeks", "ballonregen"]
 SILVESTER += SILVESTER_NEU
 WINTER_NEU = ["kirschtorte", "hermelin", "muehle", "holzfaeller", "pistenraupe", "wasserfall", "eishockey", "eichhoernchen", "rentier_flugschule", "maronen", "rotkehlchen", "igel", "eisstock", "schneehase", "schneeschuh", "sternschnuppen", "eiszapfen", "schneeschippen", "pferdeschlitten", "rentierfutter", "schneeburg", "langlauf", "futterkrippe", "fuchs_mausen", "eisangeln", "robbe", "flockenfaenger", "bobfahren", "schlitten_test", "schneeengel", "wildschweine", "schneemaus", "wal", "auerhahn", "dachlawine", "glatteis", "eisblumen", "kaminholz", "rentier_training", "schlitten_ziehen", "schneetunnel", "po_rutscher", "gaemse", "schlittschuh_lernen", "hirsch", "eisvogel", "dachs", "raben", "eisbrecher", "polarfuchs", "rentierherde", "walross", "tauwetter", "schneemann_frost", "specht", "fischotter", "spatzenbad", "schwaene", "elch", "orca", "schneemobil", "huskywelpen", "schneeballkanone", "schneefrau", "lupe_schneeflocke", "luchs", "riesenschneeball", "wolf", "muetze_weg", "hund_schneeball", "wildgaense", "maulwurf", "eisberg", "laternenumzug", "spuren", "waschbaer", "yeti", "skikurs", "schlittenschanze", "katze_schnee", "handschuh", "schneelaterne", "schneefraese", "bernhardiner", "leuchtturm", "sternwarte", "pirouette", "snowboard", "rehe", "meisenknoedel", "narwal", "unter_dem_eis", "biber", "siebenschlaefer", "auto_freikratzen", "eisschnitzer", "polarstation", "eismaschine", "frau_holle", "fledermaus", "strassenbahn", "bienenstock", "schneegloeckchen", "eispalast", "marder", "eichelhaeher"]
 ALLGEMEIN += WINTER_NEU
@@ -68,7 +68,7 @@ WINTER = ["kamin", "polarlicht", "pinguine", "schneeballschlacht", "lichterhaus"
           "winterwald", "rodeln", "schneeflocken", "stadt_schnee", "skifahrer", "schneepflug", "schneekugel",
           "hundeschlitten", "eisbaer", "iglu", "eule", "schneemann_bauen"]
 WINTER = [n for n in WINTER + WINTER_NEU + HEIMAT if n not in VORBEI]
-BLOCK = (4, 6)                                                   # so viele Silvester-, so viele Wintermotive
+BLOCK = (2, 8)                                                   # so viele Silvester-, so viele Wintermotive
 
 # Geschichten: Statt reihum laufen die Animationen als kleine Geschichten
 # nacheinander. Jede Phase nimmt aus dieser Reihenfolge, was in ihrem Vorrat ist; noch nicht
@@ -93,11 +93,11 @@ GESCHICHTEN = [
     ("Heilige Nacht", ["hirten", "krippe", "krippenspiel", "christmette", "orgel", "stille_nacht", "engelchor", "hirtenfeuer", "ochs_und_esel", "herbergssuche", "schaf_verirrt"]),
     ("Heiligabend zu Hause", ["baum_schmuecken", "christkind", "bescherung", "auspacken", "festessen", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "glocke_bescherung", "familie_singt", "papierberg", "geschenke_vertauscht", "lametta", "bausatz_puff", "gedicht_aufsagen", "opa_marschmusik", "familienfoto", "warten_aufs_christkind", "roboter", "puppenhaus"]),
     ("Weihnachtsgrüße", ["weihnacht_bunt", "hohoho", "schneemann"]),
-    ("Zwischen den Jahren", ["spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "wachsgiessen", "brettspiel", "nachtrodeln", "sauna", "geschenk_testen", "christbaum_nadelt", "fondue", "puzzle", "thermalbad", "kinoabend", "reste_essen", "weihnachtsmann_urlaub", "baumabholung", "umtausch", "skiurlaub_stau"]),
+    ("Zwischen den Jahren", ["spaziergang", "raclette", "feuerzangenbowle", "neujahrsbrezel", "wachsgiessen", "brettspiel", "nachtrodeln", "sauna", "geschenk_testen", "christbaum_nadelt", "fondue", "puzzle", "thermalbad", "kinoabend", "reste_essen", "weihnachtsmann_urlaub", "baumabholung", "umtausch", "skiurlaub_stau", "neujahrsschwimmen", "neujahrsjogger", "neujahrsmorgen", "kater_kater", "vorsaetze"]),
+    ("Sternsinger", ["sternsinger", "drei_koenige", "dreikoenigskuchen"]),
     ("Silvesternacht", ["gluecksschwein", "schornsteinfeger", "gluecksbringer", "tischfeuerwerk",
                         "silvesterparty", "sekt", "kirchturm", "rakete", "wunderkerzen", "feuerwerk",
-                        "jahreswechsel", "countdown", "feuerwerk_tal", "raketenbatterie", "glueckspilz", "hund_versteckt", "berliner_senf", "konfetti", "neujahrsschwimmen", "silvesterlauf", "rakete_kippt", "mitternachtsglocke", "troete", "polonaise", "neujahrsjogger", "knallbonbon", "neujahrsmorgen"]),
-    ("Sternsinger", ["sternsinger", "drei_koenige", "dreikoenigskuchen"]),
+                        "jahreswechsel", "countdown", "feuerwerk_tal", "raketenbatterie", "glueckspilz", "hund_versteckt", "berliner_senf", "konfetti", "silvesterlauf", "rakete_kippt", "mitternachtsglocke", "troete", "polonaise", "knallbonbon", "altes_neues_jahr", "zwoelf_trauben", "drohnenshow", "feuerwerk_all", "fast_geschafft", "butler_tiger", "korken_mond", "fotobox", "walzer", "karaoke", "glueckskeks", "ballonregen"]),
     ("Tauwetter", ["tauwetter", "schneemann_frost", "schneegloeckchen"]),
     ("Am Himmel", ["sternenputzer", "himmelsbaeckerei"]),
     ("Märchen", ["sterntaler", "zinnsoldaten", "frau_holle", "eispalast"]),
@@ -129,21 +129,21 @@ def weihnachten_ordnen(pool):
     return vorn + [n for n in geordnet if n not in vorn]
 
 
-def nach_weihnachten_ordnen(winter):
-    """Vorrat 27.–30.12.: Silvester- und Wintermotive blockweise im Wechsel, jedes höchstens einmal."""
-    silvester, gemischt = ordnen(SILVESTER), []
+def silvester_teilen(plaetze):
+    """(Vorrat 27.–30.12., Vorrat 31.12.): Der Silvestertag bekommt so viele Motive, wie er freie Plätze hat –
+    die letzten der Reihenfolge, also die Silvesternacht –, alles andere läuft an den Tagen davor."""
+    alle = [n for n in ordnen(SILVESTER) if n not in ("feuerwerk", "countdown")]     # die haben feste Plätze
+    return alle[:-plaetze], alle[-plaetze:]
+
+
+def mischen(silvester, winter):
+    """Silvester- und Wintermotive blockweise im Wechsel (BLOCK), jedes höchstens einmal."""
+    gemischt = []
     s, w = BLOCK
     while silvester or winter:
         gemischt += silvester[:s] + winter[:w]
         silvester, winter = silvester[s:], winter[w:]
     return gemischt
-
-
-def silvester_ordnen(frueh):
-    """Vorrat 31.12.: morgens (so viele Plätze wie ``frueh``) „Zwischen den Jahren“, dann nur noch die Silvesternacht."""
-    zwischen = dict(GESCHICHTEN)["Zwischen den Jahren"]
-    geordnet = ordnen(SILVESTER)
-    return [n for n in geordnet if n in zwischen][:frueh] + [n for n in geordnet if n not in zwischen]
 
 
 def neues_jahr(heute=None):
@@ -253,24 +253,26 @@ def plan():
     advent = ordnen(ALLGEMEIN + ADVENT_EXTRA)
     k = zaehler[0] % len(advent)
     winter = [n for n in advent[k:] + advent[:k] if n in WINTER]
-    tag = _um(SILVESTER_TAG, 0, 0)
-    frueh = sum(sichtbar(tag + SCHRITT * i) for i in range(48))
-    phasen.append((SILVESTER_AB, phase_liste(SILVESTER_AB, tag, nach_weihnachten_ordnen(winter), -1, [0])
-                   + phase_liste(tag, ENDE, silvester_ordnen(frueh), -1, [0])))
+    nacht_ab = _um(SILVESTER_TAG, 5, 30)
+    viertel = [nacht_ab + SCHRITT * i for i in range(74)]        # bis Mitternacht, dann kommt der Neujahrsgruß
+    frei = sum(sichtbar(t) and fest(t, -1) is None for t in viertel)
+    davor, nacht = silvester_teilen(frei)
+    phasen.append((SILVESTER_AB, phase_liste(SILVESTER_AB, nacht_ab, mischen(davor, winter), -1, [0])))
+    phasen.append((nacht_ab, phase_liste(nacht_ab, ENDE, nacht, -1, [0])))
     return phasen
 
 
 def block(phasen):
     zeilen = ["# Wechsellisten, erzeugt mit pi/plan_erzeugen.py (nicht von Hand ändern): alle 15 Minuten",
               "# ein Platz je Viertelstunde ab Phasenbeginn; Namen ohne _64x16.gif. Phasen: 1 vor Advent,",
-              "# 2–5 Adventswochen, 6 Weihnachten, 7 Silvester, 8 Neujahrsgruß.",
+              "# 2–5 Adventswochen, 6 Weihnachten, 7 nach Weihnachten, 8 Silvester, 9 Neujahrsgruß.",
               f'MATRIX_GIF_WECHSEL="{WECHSEL}"']
     for i, (ab, liste) in enumerate(phasen, 1):
         name = "MATRIX_GIFS" if i == 1 else f"MATRIX_GIFS_{i}"
         zeilen.append(f'{name}="{" ".join(liste)}"')
         zeilen.append(f'MATRIX_GIFS_START="{ab:%Y-%m-%d %H:%M}"' if i == 1 else f'{name}_AB="{ab:%Y-%m-%d %H:%M}"')
-    zeilen.append(f'MATRIX_GIFS_8="neujahr_{NEU}"')
-    zeilen.append(f'MATRIX_GIFS_8_AB="{NEUJAHR_AB}"')
+    zeilen.append(f'MATRIX_GIFS_{len(phasen) + 1}="neujahr_{NEU}"')
+    zeilen.append(f'MATRIX_GIFS_{len(phasen) + 1}_AB="{NEUJAHR_AB}"')
     zeilen.append(f'MATRIX_ZEITPLAN_EXTRA="{EXTRA[0]}"')
     zeilen.append(f'MATRIX_ENDE="{ENDE_TEXT}"')
     return "\n".join(zeilen) + "\n"

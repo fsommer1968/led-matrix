@@ -312,3 +312,38 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 267 | eichelhaeher | WINTER_NEU | Tiere im Winterwald | Eichelhäher versteckt Eicheln im Schnee, hinter seinem Rücken gräbt das Eichhörnchen sie wieder aus | Opus 5.5 | eingespielt |
 | 268 | bienenstock | WINTER_NEU | Tiere im Winterwald | Bienenkasten unter der Schneehaube im Schnitt: drinnen drängt sich die Traube zusammen und summt sich warm | Opus 5.5 | eingespielt |
 | 269 | rehe | WINTER_NEU | Tiere im Winterwald | Rehe scharren am Waldrand den Schnee weg, heben die Köpfe, beim Davonspringen leuchten die weißen Spiegel | Opus 5.5 | eingespielt |
+
+## Fünfte Welle (11.12.2026): Silvester und Winter
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 270 | altes_neues_jahr | SILVESTER_NEU | Silvesternacht | Das alte Jahr, ein Mann mit weißem Bart, übergibt den Staffelstab an ein Baby, das neue Jahr | Opus 5.5 | offen |
+| 271 | zwoelf_trauben | SILVESTER_NEU | Silvesternacht | Zu jedem Glockenschlag eine Traube: die Backen werden immer dicker | Opus 5.5 | offen |
+| 272 | drohnenshow | SILVESTER_NEU | Silvesternacht | Leuchtende Drohnen steigen auf und formen Herz, Kleeblatt und die neue Jahreszahl | Opus 5.5 | offen |
+| 273 | feuerwerk_all | SILVESTER_NEU | Silvesternacht | Ein Astronaut sieht vom All aus, wie rund um die Erde die Feuerwerke aufblitzen | Opus 5.5 | offen |
+| 274 | kater_kater | SILVESTER_NEU | Zwischen den Jahren | Der Kater hat einen Kater: Eisbeutel auf dem Kopf, und die Maus kommt mit der Tröte | Opus 5.5 | offen |
+| 275 | fast_geschafft | SILVESTER_NEU | Silvesternacht | Das Kind kämpft gegen den Schlaf und nickt kurz vor Mitternacht ein, draußen beginnt das Feuerwerk | Opus 5.5 | offen |
+| 276 | vorsaetze | SILVESTER_NEU | Zwischen den Jahren | Die Liste der guten Vorsätze wird immer länger, dann frisst die Maus sie auf | Opus 5.5 | offen |
+| 277 | butler_tiger | SILVESTER_NEU | Silvesternacht | Der Butler stolpert jedes Mal über das Tigerfell, bis das Fell genug hat | Opus 5.5 | offen |
+| 278 | korken_mond | SILVESTER_NEU | Silvesternacht | Der Sektkorken fliegt bis zum Mond und trifft ihn am Auge, der Mond spuckt ihn zurück | Opus 5.5 | offen |
+| 279 | fotobox | SILVESTER_NEU | Silvesternacht | Vier Blitze in der Fotobox, vier alberne Gesichter | Opus 5.5 | offen |
+| 280 | walzer | SILVESTER_NEU | Silvesternacht | Ein Paar tanzt im Walzer unter dem Kronleuchter ins neue Jahr | Opus 5.5 | offen |
+| 281 | karaoke | SILVESTER_NEU | Silvesternacht | Opa singt Karaoke, beim hohen Ton zerspringen die Gläser | Opus 5.5 | offen |
+| 282 | glueckskeks | SILVESTER_NEU | Silvesternacht | Ein riesiger Glückskeks wackelt und bricht auf, heraus springt das Glücksschwein | Opus 5.5 | offen |
+| 283 | ballonregen | SILVESTER_NEU | Silvesternacht | Um Mitternacht regnet es Luftballons, der Igel lässt sie einen nach dem anderen platzen | Opus 5.5 | offen |
+| 284 | zunge_laterne | WINTER_NEU | Im verschneiten Dorf | Ein Kind bleibt mit der Zunge am Laternenpfahl kleben, der Opa hilft mit warmem Wasser | Opus 5.5 | offen |
+| 285 | mammut | WINTER_NEU | Hoher Norden | Ein Eisblock taut am Lagerfeuer, heraus kommt ein Mammut | Opus 5.5 | offen |
+| 286 | endlos_schal | WINTER_NEU | Kinder im Schnee | Ein Schal, der nicht enden will: hinten hängen noch der Hund und der Schneemann daran | Opus 5.5 | offen |
+| 287 | bus_verschneit | WINTER_NEU | Im verschneiten Dorf | Alle warten im Schnee auf den Bus, dabei steht er längst unter dem Schneehaufen daneben | Opus 5.5 | offen |
+| 288 | thermometer | WINTER_NEU | Im verschneiten Dorf | Das Thermometer hat Schüttelfrost, bis es Schal und heißen Tee bekommt | Opus 5.5 | offen |
+| 289 | schneekanone | WINTER_NEU | Kinder im Schnee | Die Schneekanone gerät außer Kontrolle und schneit den Skilehrer ein | Opus 5.5 | offen |
+| 290 | biathlon | WINTER_NEU | Kinder im Schnee | Biathlon: vier Scheiben fallen, die fünfte trifft der Vogel | Opus 5.5 | offen |
+| 291 | eisklettern | WINTER_NEU | Kinder im Schnee | Ein Kletterer hackt sich den gefrorenen Wasserfall hinauf, oben sitzt schon die Gämse | Opus 5.5 | offen |
+| 292 | eissegeln | WINTER_NEU | Hoher Norden | Ein Eissegler saust über den See, der Pinguin hängt sich hinten an | Opus 5.5 | offen |
+| 293 | skijoering | WINTER_NEU | Kinder im Schnee | Ein Pferd zieht den Skifahrer, auf dem Rückweg zieht der Skifahrer das Pferd | Opus 5.5 | offen |
+| 294 | gondel | WINTER_NEU | Kinder im Schnee | Die Gondel schwebt über das Tal, in der Gegengondel sitzt eine Kuh mit Skiern | Opus 5.5 | offen |
+| 295 | lawinenhund | WINTER_NEU | Kinder im Schnee | Der Lawinenhund gräbt Möhre, Stiefel und schließlich den Skifahrer aus | Opus 5.5 | offen |
+| 296 | steinboecke | WINTER_NEU | Tiere im Winterwald | Zwei Steinböcke krachen mit den Hörnern zusammen, vom Felsen rutscht der Schnee auf beide | Opus 5.5 | offen |
+| 297 | murmeltiere | WINTER_NEU | Tiere im Winterwald | Murmeltiere im Bau: eines schaut hinaus, sieht den Schnee und kriecht sofort zurück unter die Decke | Opus 5.5 | offen |
+| 298 | schneeeule | WINTER_NEU | Tiere im Winterwald | Eine Maus setzt sich auf einen Schneehaufen, der Schneehaufen öffnet zwei gelbe Augen | Opus 5.5 | offen |
+| 299 | alphorn | WINTER_NEU | Schwarzwald | Der Alphornbläser bläst so laut, dass der Schnee vom Dach rutscht | Opus 5.5 | offen |

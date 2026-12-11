@@ -194,8 +194,9 @@ The plug is **optional**. Without it (`MATRIX_STECKDOSE=` empty):
      hour on Sunday evening, Wednesday and Friday 6 pm), Advent calendar daily at 5 pm, St Nicholas
      on 6 December,
   6. from 25 December – animations with Christmas greetings,
-  7. from 27 December – New Year and winter animations in turn (on 31 December only New Year's Eve, fireworks at 11 pm, countdown at 11:30 pm),
-  8. on 31 December at 23:59:18 – New Year greeting, timed to the second so it runs at midnight;
+  7. from 27 December – New Year and winter animations in turn,
+  8. on 31 December – only New Year's Eve (fireworks at 11 pm, countdown at 11:30 pm),
+  9. on 31 December at 23:59:18 – New Year greeting, timed to the second so it runs at midnight;
 - animations only on slots where the matrix is on; never twice in a row;
 - Advent Sundays, New Year's Eve, end of season and extra window are computed from the year.
 
@@ -594,6 +595,20 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`dreikoenigskuchen`](vorschau/dreikoenigskuchen_64x16_vorschau.gif) | New Year's Eve | the king cake | 54.3 |
 | [`waffeleisen`](vorschau/waffeleisen_64x16_vorschau.gif) | Advent | the waffle iron | 49.4 |
 | [`schnapsbrenner`](vorschau/schnapsbrenner_64x16_vorschau.gif) | Winter | the distiller | 62.7 |
+| [`altes_neues_jahr`](vorschau/altes_neues_jahr_64x16_vorschau.gif) | New Year's Eve | old year, new year | 65.2 |
+| [`zwoelf_trauben`](vorschau/zwoelf_trauben_64x16_vorschau.gif) | New Year's Eve | twelve grapes | 74.7 |
+| [`drohnenshow`](vorschau/drohnenshow_64x16_vorschau.gif) | New Year's Eve | the drone show | 57.8 |
+| [`feuerwerk_all`](vorschau/feuerwerk_all_64x16_vorschau.gif) | New Year's Eve | fireworks from space | 73.8 |
+| [`kater_kater`](vorschau/kater_kater_64x16_vorschau.gif) | New Year's Eve | the tomcat's hangover | 65.1 |
+| [`fast_geschafft`](vorschau/fast_geschafft_64x16_vorschau.gif) | New Year's Eve | almost made it | 63.4 |
+| [`vorsaetze`](vorschau/vorsaetze_64x16_vorschau.gif) | New Year's Eve | good resolutions | 44.7 |
+| [`butler_tiger`](vorschau/butler_tiger_64x16_vorschau.gif) | New Year's Eve | the butler and the tiger skin | 44.5 |
+| [`korken_mond`](vorschau/korken_mond_64x16_vorschau.gif) | New Year's Eve | cork to the moon | 70.0 |
+| [`fotobox`](vorschau/fotobox_64x16_vorschau.gif) | New Year's Eve | the photo booth | 70.7 |
+| [`walzer`](vorschau/walzer_64x16_vorschau.gif) | New Year's Eve | midnight waltz | 55.8 |
+| [`karaoke`](vorschau/karaoke_64x16_vorschau.gif) | New Year's Eve | grandpa sings karaoke | 66.8 |
+| [`glueckskeks`](vorschau/glueckskeks_64x16_vorschau.gif) | New Year's Eve | the fortune cookie | 74.1 |
+| [`ballonregen`](vorschau/ballonregen_64x16_vorschau.gif) | New Year's Eve | balloon shower | 71.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

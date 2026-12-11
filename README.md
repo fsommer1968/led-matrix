@@ -194,8 +194,9 @@ Welche Animation wann läuft, erzeugt `pi/plan_erzeugen.py`:
      Sonntagabend zu jeder vollen Stunde, Mittwoch und Freitag 18 Uhr), Adventskalender täglich
      17 Uhr, Nikolaus am 6.12.,
   6. ab 25.12. – Animationen mit Weihnachtsgrüßen,
-  7. ab 27.12. – Silvester- und Winter-Animationen im Wechsel (am 31.12. nur Silvester, um 23 Uhr Feuerwerk, 23:30 Countdown),
-  8. am 31.12. um 23:59:18 – Neujahrsgruß, sekundengenau, damit er um Mitternacht läuft;
+  7. ab 27.12. – Silvester- und Winter-Animationen im Wechsel,
+  8. am 31.12. – nur Silvester (um 23 Uhr Feuerwerk, 23:30 Countdown),
+  9. am 31.12. um 23:59:18 – Neujahrsgruß, sekundengenau, damit er um Mitternacht läuft;
 - Animationen nur auf Plätze, in denen die Matrix an ist; nie zweimal hintereinander;
 - Adventssonntage, Silvester, Saisonende und Zusatzfenster werden aus dem Jahr berechnet.
 
@@ -595,6 +596,20 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`dreikoenigskuchen`](vorschau/dreikoenigskuchen_64x16_vorschau.gif) | Silvester | Der Dreikönigskuchen | 54.3 |
 | [`waffeleisen`](vorschau/waffeleisen_64x16_vorschau.gif) | Advent | Das Waffeleisen | 49.4 |
 | [`schnapsbrenner`](vorschau/schnapsbrenner_64x16_vorschau.gif) | Winter | Der Schnapsbrenner | 62.7 |
+| [`altes_neues_jahr`](vorschau/altes_neues_jahr_64x16_vorschau.gif) | Silvester | Altes Jahr, neues Jahr | 65.2 |
+| [`zwoelf_trauben`](vorschau/zwoelf_trauben_64x16_vorschau.gif) | Silvester | Zwölf Trauben | 74.7 |
+| [`drohnenshow`](vorschau/drohnenshow_64x16_vorschau.gif) | Silvester | Die Drohnenshow | 57.8 |
+| [`feuerwerk_all`](vorschau/feuerwerk_all_64x16_vorschau.gif) | Silvester | Feuerwerk aus dem All | 73.8 |
+| [`kater_kater`](vorschau/kater_kater_64x16_vorschau.gif) | Silvester | Der Kater hat Kater | 65.1 |
+| [`fast_geschafft`](vorschau/fast_geschafft_64x16_vorschau.gif) | Silvester | Fast geschafft | 63.4 |
+| [`vorsaetze`](vorschau/vorsaetze_64x16_vorschau.gif) | Silvester | Die guten Vorsätze | 44.7 |
+| [`butler_tiger`](vorschau/butler_tiger_64x16_vorschau.gif) | Silvester | Der Butler und das Tigerfell | 44.5 |
+| [`korken_mond`](vorschau/korken_mond_64x16_vorschau.gif) | Silvester | Korken zum Mond | 70.0 |
+| [`fotobox`](vorschau/fotobox_64x16_vorschau.gif) | Silvester | Die Fotobox | 70.7 |
+| [`walzer`](vorschau/walzer_64x16_vorschau.gif) | Silvester | Walzer um Mitternacht | 55.8 |
+| [`karaoke`](vorschau/karaoke_64x16_vorschau.gif) | Silvester | Opa singt Karaoke | 66.8 |
+| [`glueckskeks`](vorschau/glueckskeks_64x16_vorschau.gif) | Silvester | Der Glückskeks | 74.1 |
+| [`ballonregen`](vorschau/ballonregen_64x16_vorschau.gif) | Silvester | Der Ballonregen | 71.1 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -1322,6 +1322,14 @@ Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die
 
 ## Silvester / New Year's Eve
 
+**[`altes_neues_jahr`](altes_neues_jahr_64x16.gif)** · 65.2 KB · [Vorschau / preview](../vorschau/altes_neues_jahr_64x16_vorschau.gif)  
+Das alte Jahr kommt müde angeschlichen und übergibt den Staffelstab. Ein Baby nimmt ihn und saust mit dem neuen Jahr davon.  
+*The old year comes trudging along and hands over the baton. A baby takes it and dashes off with the new year.*
+
+**[`ballonregen`](ballonregen_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/ballonregen_64x16_vorschau.gif)  
+Um Mitternacht regnet es Luftballons. Dann kommt der Igel vorbei und lässt einen nach dem anderen platzen.  
+*At midnight it rains balloons. Then the hedgehog strolls by and pops them one after another.*
+
 **[`baumabholung`](baumabholung_64x16.gif)** · 55.4 KB · [Vorschau / preview](../vorschau/baumabholung_64x16_vorschau.gif)  
 Der Christbaum wartet am Straßenrand auf die Müllabfuhr. Als sie kommt, haben die Rehe nur noch das Gerippe übrig gelassen.  
 *The Christmas tree waits at the roadside for the bin lorry. By the time it comes, the deer have left nothing but the skeleton.*
@@ -1333,6 +1341,10 @@ Links steht ein Teller mit drei Berlinern unter einer Schnur mit drei Lampions, 
 **[`brettspiel`](brettspiel_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/brettspiel_64x16_vorschau.gif)  
 Spieleabend zwischen den Jahren: Vater, Mutter und Tochter würfeln am Tisch. Die Tochter wirft den Kegel des Vaters vom Brett und jubelt, der Vater läuft rot an und dampft – und rächt sich in der nächsten Runde.  
 *Board-game night between Christmas and New Year: dad, mum and daughter roll the dice at the table. The daughter knocks dad's piece off the board and cheers, dad turns red and fumes – and gets his revenge next round.*
+
+**[`butler_tiger`](butler_tiger_64x16.gif)** · 44.5 KB · [Vorschau / preview](../vorschau/butler_tiger_64x16_vorschau.gif)  
+Der Butler serviert und stolpert jedes Mal über das Tigerfell. Beim dritten Mal hat das Fell genug.  
+*The butler serves drinks and trips over the tiger skin every time. On the third round the skin has had enough.*
 
 **[`christbaum_nadelt`](christbaum_nadelt_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/christbaum_nadelt_64x16_vorschau.gif)  
 Der Christbaum links im Zimmer wirft in drei Schüben gelbgrüne Nadeln ab und bekommt kahle Zweigspitzen; die orange Katze kommt hinter dem Baum hervor, springt in den Nadelhaufen, wirft Nadeln durch die Luft und angelt nach der roten Kugel, bis der Baum wackelt und der größte Schub auf sie rieselt. Dann kommt von rechts jemand im hellblauen Pulli mit rotem Bodenstaubsauger: Die Katze macht einen Buckel und flieht hinter den Baum, der Sauger zieht quer durchs Zimmer und nimmt alle Nadeln mit.  
@@ -1350,9 +1362,21 @@ Die drei Könige in Rot, Grün und Blau mit goldenen Kronen reiten auf hellen Ka
 Im Dreikönigskuchen ist eine Figur versteckt, und wer sie findet, ist König. Stück für Stück verschwindet er – gefunden hat sie die Maus.  
 *A figure is hidden in the king cake, and whoever finds it is king. Piece by piece the cake disappears – and it was the mouse who found it.*
 
+**[`drohnenshow`](drohnenshow_64x16.gif)** · 57.8 KB · [Vorschau / preview](../vorschau/drohnenshow_64x16_vorschau.gif)  
+Viele kleine Lichter steigen in den Nachthimmel. Sie formen ein Herz, ein Kleeblatt und das neue Jahr.  
+*Lots of little lights rise into the night sky. They form a heart, a four-leaf clover and the new year.*
+
+**[`fast_geschafft`](fast_geschafft_64x16.gif)** · 63.4 KB · [Vorschau / preview](../vorschau/fast_geschafft_64x16_vorschau.gif)  
+Bis Mitternacht wach bleiben, das ist der Plan. Eine Minute vorher fallen die Augen zu, und draußen geht das Feuerwerk los.  
+*Staying awake until midnight, that is the plan. One minute before, the eyes close, and outside the fireworks begin.*
+
 **[`feuerwerk`](feuerwerk_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/feuerwerk_64x16_vorschau.gif)  
 Über der Stadt steigen Raketen auf und platzen als Kugeln, Ringe, Goldregen und Herzen. In der Mitte ordnen sich die Funken zur neuen Jahreszahl.  
 *Rockets rise over the town and burst into spheres, rings, golden rain and hearts. In the middle the sparks arrange themselves into the new year's number.*
+
+**[`feuerwerk_all`](feuerwerk_all_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/feuerwerk_all_64x16_vorschau.gif)  
+Ganz oben im All schwebt der Astronaut. Unter ihm dreht sich die Erde, und überall blitzt das Feuerwerk.  
+*High up in space floats the astronaut. Below, the Earth turns, and fireworks flash everywhere.*
 
 **[`feuerwerk_tal`](feuerwerk_tal_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/feuerwerk_tal_64x16_vorschau.gif)  
 Silvesternacht im Schwarzwaldtal: Um Mitternacht schwingt die Kirchenglocke, aus den Dörfern steigen Raketen auf. Ihre Blüten spiegeln sich im verschneiten Talgrund, zum Finale fällt Goldregen.  
@@ -1366,6 +1390,10 @@ Silvesternacht im Schwarzwaldtal: Um Mitternacht schwingt die Kirchenglocke, aus
 Ein großer roter Fonduetopf mit gelbem Käse steht auf dem Rechaud über der Flamme, links sitzt eine Frau mit rotem Haar, rechts ein Mann mit grauem Haar, beide mit langer Gabel. Sie zieht ihr Brot am Käsefaden hoch, es rutscht ab und plumpst mit Spritzern in den Topf, beide erschrecken und stochern danach abwechselnd vorgebeugt im Käse. Er fischt das Stück heraus, hält es hoch und isst es selbst, sie holt sich ein neues aus dem Brotkorb.  
 *A big red fondue pot with yellow cheese sits on its burner above the flame, a red-haired woman on the left and a grey-haired man on the right, each with a long fork. She lifts her bread on a string of cheese, it slips off and plops into the pot with a splash, both gasp and then take turns leaning in and poking around in the cheese. He fishes the piece out, holds it up and eats it himself, while she takes a new one from the bread basket.*
 
+**[`fotobox`](fotobox_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/fotobox_64x16_vorschau.gif)  
+Vier Blitze in der Fotobox. Heraus kommen vier Bilder, eines alberner als das andere.  
+*Four flashes in the photo booth. Out come four pictures, each sillier than the last.*
+
 **[`geschenk_testen`](geschenk_testen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/geschenk_testen_64x16_vorschau.gif)  
 Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-weiße Hund jagt hinterher. Das Auto überschlägt sich an der Schanze, der Hund verbellt es, und am Ende jagt das Auto den Hund heim.  
 *A child tries out a new remote-control car in the snow while the black-and-white dog gives chase. The car flips over at the jump, the dog barks at it, and in the end the car chases the dog home.*
@@ -1373,6 +1401,10 @@ Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-wei
 **[`gluecksbringer`](gluecksbringer_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/gluecksbringer_64x16_vorschau.gif)  
 Kleeblatt, Hufeisen, Glücksschwein und Schornsteinfeger fallen nacheinander ins Bild und hüpfen. Zum Schluss erscheint groß „VIEL GLÜCK“.  
 *A four-leaf clover, a horseshoe, a lucky pig and a chimney sweep drop in one after another and bounce. At the end “VIEL GLÜCK” (good luck) appears in large letters.*
+
+**[`glueckskeks`](glueckskeks_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/glueckskeks_64x16_vorschau.gif)  
+Der riesige Glückskeks wackelt und knackt. Heraus springt ein ausgewachsenes Glücksschwein.  
+*The giant fortune cookie wobbles and cracks. Out jumps a full-grown lucky pig.*
 
 **[`glueckspilz`](glueckspilz_64x16.gif)** · 59.2 KB · [Vorschau / preview](../vorschau/glueckspilz_64x16_vorschau.gif)  
 Aus dem Schnee wächst ein fröhlicher Fliegenpilz und schlägt die Augen auf. Ein Marienkäfer landet auf ihm, Kleeblätter sprießen, ferne Silvesterraketen platzen, und am Ende sinkt der Pilz wieder in den Schnee.  
@@ -1390,6 +1422,14 @@ Silvesternacht im Wohnzimmer: Kind und Hund sitzen vor dem großen blauen Sofa, 
 Die Jahreszahl steht in den Fenstern eines Zählwerks. Die letzte Walze rollt zum neuen Jahr, Funken sprühen und die neue Zahl leuchtet im Konfetti.  
 *The year number sits in the windows of a counter. The last wheel rolls over to the new year, sparks fly and the new number shines amid confetti.*
 
+**[`karaoke`](karaoke_64x16.gif)** · 66.8 KB · [Vorschau / preview](../vorschau/karaoke_64x16_vorschau.gif)  
+Opa singt Karaoke. Beim hohen Ton zerspringen die Gläser, und dann auch noch der Bildschirm.  
+*Grandpa sings karaoke. On the high note the glasses shatter, and then the screen does too.*
+
+**[`kater_kater`](kater_kater_64x16.gif)** · 65.1 KB · [Vorschau / preview](../vorschau/kater_kater_64x16_vorschau.gif)  
+Der Kater hat einen Kater und kühlt sich den Kopf mit einem Eisbeutel. Da kommt die Maus mit der Tröte.  
+*The tomcat has a hangover and cools its head with an ice pack. Then along comes the mouse with its party horn.*
+
 **[`kinoabend`](kinoabend_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/kinoabend_64x16_vorschau.gif)  
 Links läuft der Fernseher, rechts sitzt die Familie unter einer roten Decke auf dem Sofa, den gestreiften Popcorn-Eimer in der Mitte; das Licht des Films flackert blau, violett, rot und warm auf den Gesichtern, und der Sohn wirft sich Popcorn in den Mund. Als im dunklen Film ein rotes Monster aufblitzt, fahren alle hoch, der Eimer springt und das Popcorn fliegt im hohen Bogen durchs Zimmer und landet auf Köpfen, Armlehnen und Decke. Beim Sonnenaufgang im Film lachen alle und werfen die Körner Stück für Stück zurück in den Eimer.  
 *The TV plays on the left while the family sits under a red blanket on the sofa on the right, the striped popcorn bucket in the middle; the light of the film flickers blue, violet, red and warm on their faces, and the son tosses popcorn into his mouth. When a red monster flashes up in the dark film, everyone jumps, the bucket leaps and the popcorn flies in a high arc through the room, landing on heads, armrests and blanket. As the sun rises in the film they all laugh and throw the pieces back into the bucket one by one.*
@@ -1405,6 +1445,10 @@ Zwei Kinder ziehen mit aller Kraft am Knallbonbon. Es knallt, beide purzeln um �
 **[`konfetti`](konfetti_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/konfetti_64x16_vorschau.gif)  
 Links hebt ein Mann mit Partyhut ein dickes gelbes Rohr und zählt mit drei Nickern an, die Frau hält sich die Ohren zu, das Kind hüpft. Nach dem Knall mit Blitz schießt ein Fächer bunter Schnipsel samt zwei Luftschlangen über alle hinweg, eine dritte baumelt aus der Mündung; das Konfetti trudelt herunter, bleibt auf Hüten, Schultern und Kleidern liegen und bedeckt den Boden, alle drei hüpfen mit erhobenen Armen, Frau und Kind halten ihre Luftschlange in der Hand. Zum Schluss schütteln sich alle, die Schnipsel fallen ab und verlöschen, das Rohr sinkt und das Kind hüpft schon wieder.  
 *On the left a man in a party hat raises a fat yellow tube and counts down with three nods while the woman covers her ears and the child hops. After the bang and flash a fan of coloured confetti and two streamers shoot over everyone, a third dangles from the muzzle; the confetti flutters down, sticks to hats, shoulders and clothes and covers the floor, all three hop with raised arms, woman and child each holding a streamer. At the end everyone shakes it off, the pieces drop and fade, the tube sinks and the child is already hopping again.*
+
+**[`korken_mond`](korken_mond_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/korken_mond_64x16_vorschau.gif)  
+Plopp, der Sektkorken fliegt bis zum Mond und trifft ihn mitten aufs Auge. Der Mond spuckt ihn postwendend zurück.  
+*Pop, the cork flies all the way to the moon and hits it right in the eye. The moon promptly spits it back.*
 
 **[`mitternachtsglocke`](mitternachtsglocke_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/mitternachtsglocke_64x16_vorschau.gif)  
 Links ein Kirchturm über Eck mit großem Zifferblatt und Schallfenster: Der große Zeiger springt von zehn vor über fünf vor auf zwölf, der Ring blitzt auf, und die goldene Glocke schwingt weit aus. Auf dem verschneiten Platz gehen ein Mann und eine Frau aufeinander zu, umarmen und wiegen sich, dann stehen sie Hand in Hand und winken drei Raketen zu, die rot, türkis und golden platzen. Zum Schluss schwingt die Glocke aus, beide gehen an ihren Platz zurück und der Zeiger läuft im Zeitraffer wieder auf zehn vor zwölf.  
@@ -1522,9 +1566,17 @@ Zwei Nachbarn mit Partyhütchen stehen sich im Profil gegenüber: Der linke blä
 Opa hat ein Skateboard bekommen und das Kind eine Schlafmütze. Sie schauen sich an und tauschen – jetzt passt es.  
 *Grandpa got a skateboard and the child a nightcap. They look at each other and swap – now it fits.*
 
+**[`vorsaetze`](vorsaetze_64x16.gif)** · 44.7 KB · [Vorschau / preview](../vorschau/vorsaetze_64x16_vorschau.gif)  
+Die Liste der guten Vorsätze wird länger und länger. Doch dann kommt die Maus und hat Hunger.  
+*The list of good resolutions gets longer and longer. But then the mouse arrives, and it is hungry.*
+
 **[`wachsgiessen`](wachsgiessen_64x16.gif)** · 53.9 KB · [Vorschau / preview](../vorschau/wachsgiessen_64x16_vorschau.gif)  
 Der Silvesterbrauch mit Wachs statt Blei: Ein Wachsstück schmilzt im Löffel über der Kerze. Es zischt ins Wasser, erstarrt zu einer Figur und wird herausgehoben und gedeutet.  
 *The New Year's Eve custom with wax instead of lead: a piece of wax melts in a spoon over a candle. It hisses into the water, sets into a shape and is lifted out to be read.*
+
+**[`walzer`](walzer_64x16.gif)** · 55.8 KB · [Vorschau / preview](../vorschau/walzer_64x16_vorschau.gif)  
+Unter dem Kronleuchter dreht sich ein Paar im Walzertakt. Um Mitternacht gibt es einen Kuss.  
+*Under the chandelier a couple whirls to the waltz. At midnight there is a kiss.*
 
 **[`weihnachtsmann_urlaub`](weihnachtsmann_urlaub_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/weihnachtsmann_urlaub_64x16_vorschau.gif)  
 Der Weihnachtsmann liegt bei Sonnenuntergang mit Mütze, Sonnenbrille und roter Badehose auf einer grünen Liege am Strand und trinkt Saft, im Meer köpfen sich zwei Rentiere einen bunten Wasserball zu und spritzen bei jedem Sprung. Der Ball landet ihm im hohen Bogen auf dem Bauch, er fährt hoch und schimpft mit der Faust, die Rentiere tauchen ab, bis nur noch die Geweihe aus dem Wasser schauen. Dann legt er sich wieder hin, die Rentiere tauchen auf und stupsen den Ball zurück ins Spiel.  
@@ -1533,6 +1585,10 @@ Der Weihnachtsmann liegt bei Sonnenuntergang mit Mütze, Sonnenbrille und roter 
 **[`wunderkerzen`](wunderkerzen_64x16.gif)** · 57.4 KB · [Vorschau / preview](../vorschau/wunderkerzen_64x16_vorschau.gif)  
 In der Silvesternacht halten drei Hände Wunderkerzen. Sie zeichnen nacheinander Herz, Stern, Spirale und Kleeblatt als Leuchtspur in die Luft.  
 *Three hands hold sparklers on New Year's Eve. One after another they draw a heart, a star, a spiral and a clover as glowing trails in the air.*
+
+**[`zwoelf_trauben`](zwoelf_trauben_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/zwoelf_trauben_64x16_vorschau.gif)  
+Zu jedem Glockenschlag eine Traube, so will es der Brauch. Beim zwölften sind die Backen zum Platzen voll.  
+*One grape for every stroke of the clock, as tradition demands. By the twelfth, the cheeks are full to bursting.*
 
 ## Test
 

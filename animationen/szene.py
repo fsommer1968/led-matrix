@@ -109,3 +109,15 @@ def gestalt(name, haltung="steht", k=0, liegend=False):
         zeilen = ["".join(z.ljust(breit, ".")[x] for z in reversed(zeilen)) for x in range(breit)]
         zeilen = [z for z in zeilen if z.strip(".")]
     return zeilen, daten["farben"]
+
+
+def blume(bild, f, t, x, y, farbe, r=5):
+    """Eine Feuerwerksblume platzt bei Bild t um (x, y) auf und verglüht."""
+    u = f - t
+    if 0 <= u < 28:
+        rad, hell = min(r, 1 + u * 0.5), 1 if u < 14 else 0.55 if u < 21 else 0.25
+        for k in range(8):
+            w = k * math.pi / 4 + x
+            bild.setze(x + rad * math.cos(w), y + rad * math.sin(w), mischen((0, 0, 0), farbe, hell))
+            if u > 5:
+                bild.setze(x + rad * 0.5 * math.cos(w + 0.4), y + rad * 0.5 * math.sin(w + 0.4), mischen((0, 0, 0), WEISS, hell * 0.7))
