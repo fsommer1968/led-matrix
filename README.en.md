@@ -221,7 +221,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`polarlicht`](vorschau/polarlicht_64x16_vorschau.gif) | Winter | northern lights over mountains and a cabin | 72.6 |
 | [`lebkuchen`](vorschau/lebkuchen_64x16_vorschau.gif) | Winter | gingerbread house, icicle, gingerbread man, candy canes | 74.0 |
 | [`zug`](vorschau/zug_64x16_vorschau.gif) | Winter | Christmas train with steam engine, tree, presents and snowman | 73.7 |
-| [`glocken`](vorschau/glocken_64x16_vorschau.gif) | Winter | swinging bells, notes, scrolling song title | 70.8 |
+| [`glocken`](vorschau/glocken_64x16_vorschau.gif) | Winter | swinging bells, notes, “KLING” and “KLANG” in time | 74.2 |
 | [`pinguine`](vorschau/pinguine_64x16_vorschau.gif) | Winter | penguins with hats, belly slide, snowball | 73.5 |
 | [`rentier`](vorschau/rentier_64x16_vorschau.gif) | Winter | reindeer with glowing nose | 73.7 |
 | [`schneeflocken`](vorschau/schneeflocken_64x16_vorschau.gif) | Winter | growing, rotating ice crystals | 73.6 |
@@ -256,7 +256,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`wunderkerzen`](vorschau/wunderkerzen_64x16_vorschau.gif) | New Year's Eve | sparklers draw in the night | 57.4 |
 | [`weihnachtsmann_kamin`](vorschau/weihnachtsmann_kamin_64x16_vorschau.gif) | Winter | Santa stuck in the chimney | 70.2 |
 | [`kirschtorte`](vorschau/kirschtorte_64x16_vorschau.gif) | Winter | Black Forest cake | 54.4 |
-| [`hermelin`](vorschau/hermelin_64x16_vorschau.gif) | Winter | stoat in the snow | 55.7 |
+| [`hermelin`](vorschau/hermelin_64x16_vorschau.gif) | Winter | the stoat and the fox | 58.0 |
 | [`muehle`](vorschau/muehle_64x16_vorschau.gif) | Winter | Black Forest mill in winter | 73.9 |
 | [`holzfaeller`](vorschau/holzfaeller_64x16_vorschau.gif) | Winter | lumberjack and rafter in the Black Forest | 73.9 |
 | [`pistenraupe`](vorschau/pistenraupe_64x16_vorschau.gif) | Winter | snow groomer at night | 69.7 |
@@ -269,7 +269,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`wachsgiessen`](vorschau/wachsgiessen_64x16_vorschau.gif) | New Year's Eve | wax pouring on New Year's Eve | 53.9 |
 | [`spaziergang`](vorschau/spaziergang_64x16_vorschau.gif) | New Year's Eve | winter walk between the years | 72.8 |
 | [`raclette`](vorschau/raclette_64x16_vorschau.gif) | New Year's Eve | raclette evening | 73.3 |
-| [`weihnachtsmann_rentier`](vorschau/weihnachtsmann_rentier_64x16_vorschau.gif) | Winter | Santa and reindeer (50 frames) | 9.0 |
+| [`weihnachtsmann_rentier`](vorschau/weihnachtsmann_rentier_64x16_vorschau.gif) | Winter | Santa and reindeer: the stolen hat | 55.3 |
 | [`auspacken`](vorschau/auspacken_64x16_vorschau.gif) | Presents | unwrapping a present: teddy, toy train, star | 47.7 |
 | [`werkstatt`](vorschau/werkstatt_64x16_vorschau.gif) | Presents | elves at the conveyor belt | 71.5 |
 | [`geschenkeberg`](vorschau/geschenkeberg_64x16_vorschau.gif) | Presents | presents pile up under the tree | 70.1 |

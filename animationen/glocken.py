@@ -1,5 +1,5 @@
 """Glocken: zwei goldene Glocken mit Schleife am Tannenzweig schwingen (echt gedreht), bei jedem
-Anschlag fliegt eine bunte Note los, dazwischen läuft "KLING GLOECKCHEN" in Farben – 255 Bilder.
+Anschlag fliegt eine bunte Note los, dazwischen steht im Takt „KLING“ und „KLANG“ – 255 Bilder.
 """
 import math
 
@@ -21,7 +21,6 @@ NOTEN = [["..nn", "..n.", "..n.", "nnn.", "nnn."],
 HINTERGRUND = (10, 0, 20)
 STERNE = Sterne(anzahl=0)                           # drei Sterne zwischen den Glocken (jeder kostet Speicher)
 STERNE.sterne = [(31, 2, 13, 24), (40, 0, 16, 32), (23, 4, 32, 40)]     # x, y, Phase, Periode
-TEXT = "KLING GLOECKCHEN KLINGELINGELING"
 MITTE = (17, 47)                                    # Schrift und Sterne nur zwischen den Glocken
 SCHLAEGE = 9                                        # Schwünge je Durchlauf (läuft nahtlos um)
 AUSSCHLAG = 0.48
@@ -71,7 +70,6 @@ def schleife(bild, cx):
 
 
 def bilder():
-    breite = textbreite(TEXT)
     noten = []                                      # [x, y, Farbe, Richtung, Sorte, Alter]
     liste = []
     for f in range(255):
@@ -82,14 +80,10 @@ def bilder():
             for xx in range(*MITTE):
                 if stern.px[y][xx] is not None:
                     bild.setze(xx, y, stern.px[y][xx])
-        # Schrift in der Mitte (nur zwischen den Glocken sichtbar)
-        x = B - (f * 2) % (breite + B)
-        schrift = Bild(None)
-        schrift.text(x, 9, TEXT, lambda i: regenbogen(i * 20 + f * 8))
-        for y in range(16):
-            for xx in range(*MITTE):
-                if schrift.px[y][xx] is not None:
-                    bild.setze(xx, y, schrift.px[y][xx])
+        # Schrift in der Mitte: zur einen Seite KLING, zur anderen KLANG
+        takt = int(2 * SCHLAEGE * f / 255)
+        wort = ("KLING", "KLANG")[takt % 2]
+        bild.text(MITTE[0] + (30 - textbreite(wort)) // 2, 9, wort, regenbogen(takt * 50))
         phase = 2 * math.pi * SCHLAEGE * f / 255
         for i, cx in enumerate((8, 55)):
             p = phase       # beide im Gleichtakt: die zweite Glocke ist ein Abbild der ersten und

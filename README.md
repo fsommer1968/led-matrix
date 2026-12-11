@@ -222,7 +222,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`polarlicht`](vorschau/polarlicht_64x16_vorschau.gif) | Winter | Nordlicht über Bergen und Hütte | 72.6 |
 | [`lebkuchen`](vorschau/lebkuchen_64x16_vorschau.gif) | Winter | Lebkuchenhaus, Eiszapfen, Lebkuchenmann, Zuckerstangen | 74.0 |
 | [`zug`](vorschau/zug_64x16_vorschau.gif) | Winter | Weihnachtszug mit Dampflok, Baum, Geschenken und Schneemann, „TUUT“ | 73.7 |
-| [`glocken`](vorschau/glocken_64x16_vorschau.gif) | Winter | schwingende Glocken, Noten, „KLING GLOECKCHEN …“ | 70.8 |
+| [`glocken`](vorschau/glocken_64x16_vorschau.gif) | Winter | schwingende Glocken, Noten, „KLING“ und „KLANG“ im Takt | 74.2 |
 | [`pinguine`](vorschau/pinguine_64x16_vorschau.gif) | Winter | Pinguine mit Mützen, Bauchrutscher, Schneeball | 73.5 |
 | [`rentier`](vorschau/rentier_64x16_vorschau.gif) | Winter | Rentier mit leuchtender Nase | 73.7 |
 | [`schneeflocken`](vorschau/schneeflocken_64x16_vorschau.gif) | Winter | wachsende, drehende Eiskristalle | 73.6 |
@@ -257,7 +257,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`wunderkerzen`](vorschau/wunderkerzen_64x16_vorschau.gif) | Silvester | Wunderkerzen zeichnen in die Nacht | 57.4 |
 | [`weihnachtsmann_kamin`](vorschau/weihnachtsmann_kamin_64x16_vorschau.gif) | Winter | Weihnachtsmann steckt im Schornstein fest | 70.2 |
 | [`kirschtorte`](vorschau/kirschtorte_64x16_vorschau.gif) | Winter | Schwarzwälder Kirschtorte | 54.4 |
-| [`hermelin`](vorschau/hermelin_64x16_vorschau.gif) | Winter | Hermelin im Schnee | 55.7 |
+| [`hermelin`](vorschau/hermelin_64x16_vorschau.gif) | Winter | Das Hermelin und der Fuchs | 58.0 |
 | [`muehle`](vorschau/muehle_64x16_vorschau.gif) | Winter | Schwarzwaldmühle im Winter | 73.9 |
 | [`holzfaeller`](vorschau/holzfaeller_64x16_vorschau.gif) | Winter | Holzfäller und Flößer im Schwarzwald | 73.9 |
 | [`pistenraupe`](vorschau/pistenraupe_64x16_vorschau.gif) | Winter | Pistenraupe präpariert nachts den Hang | 69.7 |
@@ -270,7 +270,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`wachsgiessen`](vorschau/wachsgiessen_64x16_vorschau.gif) | Silvester | Wachsgießen an Silvester | 53.9 |
 | [`spaziergang`](vorschau/spaziergang_64x16_vorschau.gif) | Silvester | Winterspaziergang zwischen den Jahren | 72.8 |
 | [`raclette`](vorschau/raclette_64x16_vorschau.gif) | Silvester | Raclette-Abend | 73.3 |
-| [`weihnachtsmann_rentier`](vorschau/weihnachtsmann_rentier_64x16_vorschau.gif) | Winter | Weihnachtsmann und Rentier (50 Bilder) | 9.0 |
+| [`weihnachtsmann_rentier`](vorschau/weihnachtsmann_rentier_64x16_vorschau.gif) | Winter | Weihnachtsmann und Rentier: die geklaute Mütze | 55.3 |
 | [`auspacken`](vorschau/auspacken_64x16_vorschau.gif) | Geschenke | Geschenk auspacken: Teddy, Spielzeugzug, Stern | 47.7 |
 | [`werkstatt`](vorschau/werkstatt_64x16_vorschau.gif) | Geschenke | Wichtel am Fließband, Stempel | 71.5 |
 | [`geschenkeberg`](vorschau/geschenkeberg_64x16_vorschau.gif) | Geschenke | Pakete stapeln sich unter dem Baum | 70.1 |

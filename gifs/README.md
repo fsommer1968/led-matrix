@@ -772,9 +772,9 @@ In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen a
 Ein Passant mit roter Bommelmütze tritt auf die blaue Eisfläche, schlittert mit rudernden Armen und fliegenden Beinen darüber, strampelt auf der Stelle und landet auf dem Hosenboden, Sternchen kreisen um seinen Kopf. Erst dann eilt der Streumann in Orange mit dem Eimer herbei und wirft Hand um Hand Splitt aufs Eis, während der Passant mit der Faust schimpft. Der Passant humpelt nach rechts am Haus vorbei davon, der Streumann geht zurück, und ein Glanz wischt das Eis wieder blank.  
 *A passer-by in a red bobble hat steps onto the blue sheet of ice, skids across it with flailing arms and flying legs, runs on the spot and lands on his backside while little stars circle his head. Only then does the gritter in orange hurry in with his bucket and throw handful after handful of grit onto the ice while the passer-by shakes his fist. The passer-by limps off to the right past the house, the gritter walks back, and a gleam wipes the ice clean again.*
 
-**[`glocken`](glocken_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
-Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen läuft „KLING GLÖCKCHEN“ in wechselnden Farben durch.  
-*Two golden bells with a bow swing on a fir branch, sending out a colourful note with each ring. In between, “KLING GLÖCKCHEN” (a German carol) scrolls past in changing colours.*
+**[`glocken`](glocken_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/glocken_64x16_vorschau.gif)  
+Zwei goldene Glocken mit Schleife schwingen am Tannenzweig, bei jedem Anschlag fliegt eine bunte Note los. Dazwischen steht im Takt „KLING“ und „KLANG“ in wechselnden Farben.  
+*Two golden bells with a bow swing on a fir branch, sending out a colourful note with each ring. In between, “KLING” and “KLANG” appear in time, in changing colours.*
 
 **[`gondel`](gondel_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/gondel_64x16_vorschau.gif)  
 Lautlos schwebt die Gondel über das Tal. In der Gegengondel sitzt eine Kuh und will auch Ski fahren.  
@@ -788,9 +788,9 @@ Ein verlorener Handschuh liegt im Schnee. Eine Maus zieht ein, dann eine zweite 
 Ein Heißluftballon schwebt über das Wintertal und sinkt auf eine Tanne zu. Im letzten Moment faucht der Brenner, und es geht wieder hinauf.  
 *A hot-air balloon drifts over the winter valley and sinks towards a fir tree. At the last moment the burner roars, and up it goes again.*
 
-**[`hermelin`](hermelin_64x16.gif)** · 55.7 KB · [Vorschau / preview](../vorschau/hermelin_64x16_vorschau.gif)  
-Ein Hermelin im weißen Winterfell ist im Schnee fast unsichtbar – man sieht nur Augen, Nase und die schwarze Schwanzspitze. Es taucht auf und ab, huscht umher und erschreckt dabei ein Rotkehlchen.  
-*A stoat in its white winter coat is almost invisible in the snow – only its eyes, nose and black tail tip show. It pops up and dives down, scurries about and startles a robin.*
+**[`hermelin`](hermelin_64x16.gif)** · 58.0 KB · [Vorschau / preview](../vorschau/hermelin_64x16_vorschau.gif)  
+Das weiße Hermelin schaut aus einem Schneeloch, der Fuchs setzt zum Sprung an und landet kopfüber im Schnee. Da winkt es schon aus dem nächsten Loch.  
+*A white stoat peeps out of a hole in the snow; the fox leaps and lands headfirst in the snow. By then it is already waving from the next hole.*
 
 **[`hirsch`](hirsch_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/hirsch_64x16_vorschau.gif)  
 Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Atem dampft. Er schüttelt den Schnee vom Geweih und röhrt.  
@@ -1344,9 +1344,9 @@ In einer verschneiten Felsschlucht stürzt ein Schwarzwald-Wasserfall über drei
 Der Weihnachtsmann springt in den Schornstein und bleibt mit dem dicken Bauch stecken. Er zappelt, das Rentier stupst ihn an, und mit einem Ruck flutscht er hinein.  
 *Santa jumps into the chimney and gets stuck with his big belly. He wriggles, the reindeer nudges him, and with a jolt he slips down inside.*
 
-**[`weihnachtsmann_rentier`](weihnachtsmann_rentier_64x16.gif)** · 9.0 KB · [Vorschau / preview](../vorschau/weihnachtsmann_rentier_64x16_vorschau.gif)  
-Ein kurzes Motiv mit dem Weihnachtsmann und seinem Rentier, nur 50 Bilder lang. Es diente als erstes Test- und Standardbild beim Hochladen.  
-*A short motif with Santa and his reindeer, only 50 frames long. It served as the first test and default image for uploading.*
+**[`weihnachtsmann_rentier`](weihnachtsmann_rentier_64x16.gif)** · 55.3 KB · [Vorschau / preview](../vorschau/weihnachtsmann_rentier_64x16_vorschau.gif)  
+Der Weihnachtsmann stapft durch den Schnee und ruft Hohoho. Hinter ihm kommt das Rentier, klaut ihm die Mütze und trägt sie stolz auf dem Geweih davon.  
+*Santa trudges through the snow calling ho ho ho. Behind him the reindeer steals his hat and proudly wears it on its antlers.*
 
 **[`weihnachtsmarkt`](weihnachtsmarkt_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/weihnachtsmarkt_64x16_vorschau.gif)  
 Zwei Buden mit Lichterketten, dazwischen ein Karussell mit Pferdchen und ein dampfender Glühweinkessel. Leute schlendern vorbei, und es schneit.  
