@@ -188,13 +188,13 @@ The plug is **optional**. Without it (`MATRIX_STECKDOSE=` empty):
 
 `pi/plan_erzeugen.py` decides which animation runs when:
 
-- one slot per half hour, phases with their own start:
+- one slot per quarter of an hour, phases with their own start:
   1. one week before the first Advent Sunday – general winter animations,
   2. to 5. four Advent weeks – each with the matching Advent wreath (Sunday morning and every full
      hour on Sunday evening, Wednesday and Friday 6 pm), Advent calendar daily at 5 pm, St Nicholas
      on 6 December,
   6. from 25 December – animations with Christmas greetings,
-  7. from 27 December – New Year's Eve (on 31 December fireworks at 11 pm, countdown at 11:30 pm),
+  7. from 27 December – New Year and winter animations in turn (on 31 December only New Year's Eve, fireworks at 11 pm, countdown at 11:30 pm),
   8. on 31 December at 23:59:18 – New Year greeting, timed to the second so it runs at midnight;
 - animations only on slots where the matrix is on; never twice in a row;
 - Advent Sundays, New Year's Eve, end of season and extra window are computed from the year.

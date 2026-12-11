@@ -14,7 +14,8 @@ Regeln:
     06:30 und 07:30, Sonntagabend zu jeder vollen Stunde, Mittwoch und Freitag 18:00;
     Adventskalender täglich 17:00; Nikolaus am 6.12. früh 07:00/08:00 und abends zur
     halben Stunde.
-  - Weihnachten 25./26.12. (Grüße), Silvester ab 27.12. (31.12.: 23:00 Feuerwerk, 23:30 Countdown),
+  - Weihnachten 25./26.12. (Grüße). 27.–30.12.: Silvester-Motive und Wintermotive im Wechsel (BLOCK), damit
+    sich weniger wiederholt. 31.12.: nur Silvester-Motive (23:00 Feuerwerk, 23:30 Countdown),
     Neujahrsgruß 31.12. 23:59:18.
   - Übrige reihum, nie zweimal hintereinander.
 
@@ -59,7 +60,15 @@ ALLGEMEIN += FEST_NEU
 WEIHNACHTEN += FEST_NEU
 WEIHNACHT_NEU = ["bescherung", "festessen", "christmette", "orgel", "krippenspiel", "lichterbaum", "weihnachtsmann_schlaf", "baumkerzen", "engelchor", "glocke_bescherung", "familie_singt", "hirtenfeuer", "papierberg", "ochs_und_esel", "geschenke_vertauscht", "lametta", "bausatz_puff", "gedicht_aufsagen", "opa_marschmusik", "herbergssuche", "schaf_verirrt", "familienfoto", "warten_aufs_christkind", "roboter", "puppenhaus"]                                           # nur am 25./26.12.
 WEIHNACHTEN += WEIHNACHT_NEU
-
+# Nach Weihnachten (27.–30.12.): Winter und Heimat, ohne alles, worin der Weihnachtsmann, sein Schlitten
+# oder Adventsschmuck vorkommt
+VORBEI = ["rentier_flugschule", "rentierfutter", "rentier_training", "schlitten_test", "strassenbahn", "sternwarte",
+          "sessellift", "schwarzwaldbahn", "schwibbogen", "nussknacker", "pyramide", "raeuchermann", "katze_baum", "turmblasen"]
+WINTER = ["kamin", "polarlicht", "pinguine", "schneeballschlacht", "lichterhaus", "eislaufen", "futterhaus",
+          "winterwald", "rodeln", "schneeflocken", "stadt_schnee", "skifahrer", "schneepflug", "schneekugel",
+          "hundeschlitten", "eisbaer", "iglu", "eule", "schneemann_bauen"]
+WINTER = [n for n in WINTER + WINTER_NEU + HEIMAT if n not in VORBEI]
+BLOCK = (4, 6)                                                   # so viele Silvester-, so viele Wintermotive
 
 # Geschichten: Statt reihum laufen die Animationen als kleine Geschichten
 # nacheinander. Jede Phase nimmt aus dieser Reihenfolge, was in ihrem Vorrat ist; noch nicht
@@ -118,6 +127,23 @@ def weihnachten_ordnen(pool):
     vorn += [n for n in geordnet if n not in advent]            # ohne Geschichte, nur an Weihnachten
     vorn = list(dict.fromkeys(vorn))
     return vorn + [n for n in geordnet if n not in vorn]
+
+
+def nach_weihnachten_ordnen(winter):
+    """Vorrat 27.–30.12.: Silvester- und Wintermotive blockweise im Wechsel, jedes höchstens einmal."""
+    silvester, gemischt = ordnen(SILVESTER), []
+    s, w = BLOCK
+    while silvester or winter:
+        gemischt += silvester[:s] + winter[:w]
+        silvester, winter = silvester[s:], winter[w:]
+    return gemischt
+
+
+def silvester_ordnen(frueh):
+    """Vorrat 31.12.: morgens (so viele Plätze wie ``frueh``) „Zwischen den Jahren“, dann nur noch die Silvesternacht."""
+    zwischen = dict(GESCHICHTEN)["Zwischen den Jahren"]
+    geordnet = ordnen(SILVESTER)
+    return [n for n in geordnet if n in zwischen][:frueh] + [n for n in geordnet if n not in zwischen]
 
 
 def neues_jahr(heute=None):
@@ -223,7 +249,14 @@ def plan():
         bis = ADVENTE[w + 1] if w + 1 < len(ADVENTE) else WEIHNACHT_AB
         phasen.append((ab, phase_liste(ab, bis, ordnen(ALLGEMEIN + ADVENT_EXTRA), w, zaehler)))
     phasen.append((WEIHNACHT_AB, phase_liste(WEIHNACHT_AB, SILVESTER_AB, weihnachten_ordnen(WEIHNACHTEN), None, [0])))
-    phasen.append((SILVESTER_AB, phase_liste(SILVESTER_AB, ENDE, ordnen(SILVESTER), -1, [0])))
+    # ab dem 27.12.: die Wintermotive in der Reihenfolge, in der sie im Advent als Nächste dran gewesen wären
+    advent = ordnen(ALLGEMEIN + ADVENT_EXTRA)
+    k = zaehler[0] % len(advent)
+    winter = [n for n in advent[k:] + advent[:k] if n in WINTER]
+    tag = _um(SILVESTER_TAG, 0, 0)
+    frueh = sum(sichtbar(tag + SCHRITT * i) for i in range(48))
+    phasen.append((SILVESTER_AB, phase_liste(SILVESTER_AB, tag, nach_weihnachten_ordnen(winter), -1, [0])
+                   + phase_liste(tag, ENDE, silvester_ordnen(frueh), -1, [0])))
     return phasen
 
 

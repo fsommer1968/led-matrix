@@ -5,7 +5,7 @@ Eine große Liste, die von oben nach unten abgearbeitet wird; jede Zeile ist der
 Abgearbeitet von oben nach unten mit Fable-Helfern (xhigh), vier gleichzeitig; Vorgaben in
 `ideen/AUFTRAG.md`. Jede fertige wird geprüft und sofort eingespielt, eine schlechte gelöscht.
 Liste = Wechselliste in pi/plan_erzeugen.py: WINTER_NEU (allgemein), FEST_NEU (allgemein und
-25./26.12.), WEIHNACHT_NEU (nur 25./26.12.), SILVESTER_NEU (ab 27.12.), HEIMAT (allgemein und Weihnachten).
+25./26.12.), WEIHNACHT_NEU (nur 25./26.12.), SILVESTER_NEU (ab 27.12., dort mit Wintermotiven gemischt), HEIMAT (allgemein und Weihnachten).
 
 | Nr | Name | Liste | Motiv | Stand |
 |---|---|---|---|---|

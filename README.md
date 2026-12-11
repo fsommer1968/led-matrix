@@ -188,13 +188,13 @@ Die Steckdose ist **optional**. Ohne sie (`MATRIX_STECKDOSE=` leer):
 
 Welche Animation wann läuft, erzeugt `pi/plan_erzeugen.py`:
 
-- ein Platz je halbe Stunde, Phasen mit eigenem Beginn:
+- ein Platz je Viertelstunde, Phasen mit eigenem Beginn:
   1. eine Woche vor dem 1. Advent – allgemeine Winter-Animationen,
   2. bis 5. vier Adventswochen – jeweils mit dem passenden Adventskranz (Sonntag früh und
      Sonntagabend zu jeder vollen Stunde, Mittwoch und Freitag 18 Uhr), Adventskalender täglich
      17 Uhr, Nikolaus am 6.12.,
   6. ab 25.12. – Animationen mit Weihnachtsgrüßen,
-  7. ab 27.12. – Silvester (am 31.12. um 23 Uhr Feuerwerk, 23:30 Countdown),
+  7. ab 27.12. – Silvester- und Winter-Animationen im Wechsel (am 31.12. nur Silvester, um 23 Uhr Feuerwerk, 23:30 Countdown),
   8. am 31.12. um 23:59:18 – Neujahrsgruß, sekundengenau, damit er um Mitternacht läuft;
 - Animationen nur auf Plätze, in denen die Matrix an ist; nie zweimal hintereinander;
 - Adventssonntage, Silvester, Saisonende und Zusatzfenster werden aus dem Jahr berechnet.
