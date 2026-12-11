@@ -586,6 +586,15 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`berghuette`](vorschau/berghuette_64x16_vorschau.gif) | Winter | Die Berghütte | 62.6 |
 | [`puppenhaus`](vorschau/puppenhaus_64x16_vorschau.gif) | Weihnachten | Das Puppenhaus | 44.6 |
 | [`spritzgebaeck`](vorschau/spritzgebaeck_64x16_vorschau.gif) | Advent | Spritzgebäck | 62.8 |
+| [`eispalast`](vorschau/eispalast_64x16_vorschau.gif) | Winter | Der Eispalast | 50.2 |
+| [`marder`](vorschau/marder_64x16_vorschau.gif) | Winter | Der Marder | 62.7 |
+| [`eichelhaeher`](vorschau/eichelhaeher_64x16_vorschau.gif) | Winter | Der Eichelhäher | 60.0 |
+| [`schaufenster`](vorschau/schaufenster_64x16_vorschau.gif) | Advent | Am Schaufenster | 62.0 |
+| [`duftorange`](vorschau/duftorange_64x16_vorschau.gif) | Advent | Die Duftorange | 59.5 |
+| [`zuckerstangen`](vorschau/zuckerstangen_64x16_vorschau.gif) | Advent | Die Zuckerstangen | 48.9 |
+| [`dreikoenigskuchen`](vorschau/dreikoenigskuchen_64x16_vorschau.gif) | Silvester | Der Dreikönigskuchen | 54.3 |
+| [`waffeleisen`](vorschau/waffeleisen_64x16_vorschau.gif) | Advent | Das Waffeleisen | 49.4 |
+| [`schnapsbrenner`](vorschau/schnapsbrenner_64x16_vorschau.gif) | Winter | Der Schnapsbrenner | 62.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

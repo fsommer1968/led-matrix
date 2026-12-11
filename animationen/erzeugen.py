@@ -319,6 +319,15 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "berghuette",
                "puppenhaus",
                "spritzgebaeck",
+               "eispalast",
+               "marder",
+               "eichelhaeher",
+               "schaufenster",
+               "duftorange",
+               "zuckerstangen",
+               "dreikoenigskuchen",
+               "waffeleisen",
+               "schnapsbrenner",
                # HEIMAT
                # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
                "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",

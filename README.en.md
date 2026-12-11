@@ -585,6 +585,15 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`berghuette`](vorschau/berghuette_64x16_vorschau.gif) | Winter | the mountain hut | 62.6 |
 | [`puppenhaus`](vorschau/puppenhaus_64x16_vorschau.gif) | Christmas | the doll's house | 44.6 |
 | [`spritzgebaeck`](vorschau/spritzgebaeck_64x16_vorschau.gif) | Advent | piped biscuits | 62.8 |
+| [`eispalast`](vorschau/eispalast_64x16_vorschau.gif) | Winter | the ice palace | 50.2 |
+| [`marder`](vorschau/marder_64x16_vorschau.gif) | Winter | the marten | 62.7 |
+| [`eichelhaeher`](vorschau/eichelhaeher_64x16_vorschau.gif) | Winter | the jay | 60.0 |
+| [`schaufenster`](vorschau/schaufenster_64x16_vorschau.gif) | Advent | at the shop window | 62.0 |
+| [`duftorange`](vorschau/duftorange_64x16_vorschau.gif) | Advent | the pomander | 59.5 |
+| [`zuckerstangen`](vorschau/zuckerstangen_64x16_vorschau.gif) | Advent | candy canes | 48.9 |
+| [`dreikoenigskuchen`](vorschau/dreikoenigskuchen_64x16_vorschau.gif) | New Year's Eve | the king cake | 54.3 |
+| [`waffeleisen`](vorschau/waffeleisen_64x16_vorschau.gif) | Advent | the waffle iron | 49.4 |
+| [`schnapsbrenner`](vorschau/schnapsbrenner_64x16_vorschau.gif) | Winter | the distiller | 62.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

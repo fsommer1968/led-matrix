@@ -78,6 +78,10 @@ Der Wichtel stupst den ersten Dominostein an, und alle kippen der Reihe nach um.
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
 *At the snowy Christmas market an organ grinder in a top hat turns the crank of his red barrel organ, the punched tape runs and colourful notes rise. A child throws a coin into the hat and dances, and he lifts his hat in thanks.*
 
+**[`duftorange`](duftorange_64x16.gif)** · 59.5 KB · [Vorschau / preview](../vorschau/duftorange_64x16_vorschau.gif)  
+Die Orange wird Nelke für Nelke gespickt, bis sie lächelt. Dann zieht der Duft durchs Zimmer, und alle kommen schnuppern.  
+*The orange is studded clove by clove until it smiles. Then the scent drifts through the room, and everyone comes to sniff.*
+
 **[`flammkuchen`](flammkuchen_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/flammkuchen_64x16_vorschau.gif)  
 Links steht ein gemauerter Holzofen mit Schneehaube, im Gewölbe brennt seitlich das Feuer; der Bäcker mit weißer Mütze schießt den rohen Flammkuchen mit dem Schieber ein und stellt den Schieber neben sich. Im Ofen schlägt die Flamme über, der Teig wirft nacheinander Blasen und wird goldbraun. Dann zieht er ihn knusprig und dampfend heraus, reicht ihn nach rechts weiter und holt von dort den nächsten rohen.  
 *On the left stands a brick wood-fired oven with a cap of snow, the fire burning at the side of the vault; the baker in a white hat slides the raw tarte flambée in on his peel and stands the peel beside him. Inside, the flame licks across the vault, the dough throws up blisters one after another and turns golden brown. Then he pulls it out crisp and steaming, hands it off to the right and fetches the next raw one from there.*
@@ -226,6 +230,10 @@ Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schauk
 Der Sack vom Weihnachtsmann hat ein Loch, und hinter ihm purzeln die Geschenke aufs Dach. Zum Glück kommt der Wichtel mit dem Kescher.  
 *Santa's sack has a hole, and the presents tumble onto the roof behind him. Luckily the elf has brought a net.*
 
+**[`schaufenster`](schaufenster_64x16.gif)** · 62.0 KB · [Vorschau / preview](../vorschau/schaufenster_64x16_vorschau.gif)  
+Das Kind drückt sich am Spielzeugladen die Nase platt, drinnen fährt die kleine Eisenbahn. Da kommt die Verkäuferin mit einem Päckchen heraus.  
+*The child presses its nose flat against the toy shop window while the little train runs inside. Then the shopkeeper comes out with a parcel.*
+
 **[`schaukelpferd`](schaukelpferd_64x16.gif)** · 53.8 KB · [Vorschau / preview](../vorschau/schaukelpferd_64x16_vorschau.gif)  
 Um Mitternacht springt das Schaukelpferd von seinen Kufen und galoppiert mit dem Teddy durch die Nacht. Am Morgen steht es wieder da, als wäre nichts gewesen.  
 *At midnight the rocking horse jumps off its rockers and gallops through the night with the teddy. In the morning it stands there again as if nothing had happened.*
@@ -314,6 +322,10 @@ Der Weihnachtsmann hat sich verflogen und landet mit der Karte in der Hand bei d
 Die Oma liest zwei Kindern im Schlafanzug aus einem großen Buch vor. Beim Umblättern erscheinen über dem Buch ein Stern, ein Schlitten und der Mond, und die Kinder gähnen und dösen ein.  
 *Grandma reads to two children in pyjamas from a big book. As she turns the pages a star, a sleigh and the moon appear above the book, and the children yawn and nod off.*
 
+**[`waffeleisen`](waffeleisen_64x16.gif)** · 49.4 KB · [Vorschau / preview](../vorschau/waffeleisen_64x16_vorschau.gif)  
+Der Deckel klappt zu, es dampft, und heraus springt eine Herzwaffel. Zum Schluss rieselt der Puderzucker – auch auf den Kater.  
+*The lid snaps shut, it steams, and out jumps a heart-shaped waffle. Finally the icing sugar trickles down – onto the tomcat as well.*
+
 **[`weihnachtskarte`](weihnachtskarte_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/weihnachtskarte_64x16_vorschau.gif)  
 Ein Kind schreibt bei Kerzenschein eine Weihnachtskarte (nur Kringel, kein Text) und malt einen Stern dazu. Dann kommt die Karte in den roten Umschlag, bekommt eine Briefmarke und wird verschickt.  
 *A child writes a Christmas card by candlelight (just squiggles, no text) and draws a star on it. Then the card goes into a red envelope, gets a stamp and is sent off.*
@@ -357,6 +369,10 @@ Blick von oben auf den Backtisch: Der blanke Ausstecher senkt sich auf die dunkl
 **[`zinnsoldaten`](zinnsoldaten_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/zinnsoldaten_64x16_vorschau.gif)  
 Fünf Zinnsoldaten marschieren im Gleichschritt. Der letzte bleibt bei der kleinen Tänzerin stehen – und schenkt ihr eine Blume.  
 *Five tin soldiers march in step. The last one turns back to the little dancer – and gives her a flower.*
+
+**[`zuckerstangen`](zuckerstangen_64x16.gif)** · 48.9 KB · [Vorschau / preview](../vorschau/zuckerstangen_64x16_vorschau.gif)  
+Die Maschine dreht rote und weiße Stränge zu Zuckerstangen. Zwei davon stellt der Wichtel zu einem Herz zusammen.  
+*The machine twists red and white strands into candy canes. The elf puts two of them together to make a heart.*
 
 **[`zuckerwatte`](zuckerwatte_64x16.gif)** · 66.7 KB · [Vorschau / preview](../vorschau/zuckerwatte_64x16_vorschau.gif)  
 Die Zuckerwatte wächst und wächst, bis das Kind dahinter verschwindet. Es beißt sich einfach ein Loch hinein.  
@@ -616,6 +632,10 @@ Winternacht am verschneiten Hang: Im dunklen Bau glimmt ein Auge, dann schiebt d
 Der Hund leckt am gefrorenen Brunnen, und die Zunge klebt fest. Erst Opas Kanne mit warmem Wasser macht ihn wieder frei.  
 *The dog licks the frozen fountain, and its tongue sticks fast. Only grandpa's kettle of warm water sets it free.*
 
+**[`eichelhaeher`](eichelhaeher_64x16.gif)** · 60.0 KB · [Vorschau / preview](../vorschau/eichelhaeher_64x16_vorschau.gif)  
+Der Eichelhäher versteckt seine Eicheln im Schnee. Hinter seinem Rücken gräbt das Eichhörnchen jede wieder aus.  
+*The jay hides its acorns in the snow. Behind its back the squirrel digs every one of them up again.*
+
 **[`eichhoernchen`](eichhoernchen_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/eichhoernchen_64x16_vorschau.gif)  
 Ein Eichhörnchen hüpft über den verschneiten Waldboden und sucht seine versteckten Nüsse. An der ersten Stelle findet es nichts und kratzt sich ratlos am Ohr, an der zweiten findet es die Nuss und knabbert sie auf.  
 *A squirrel hops across the snowy forest floor looking for its hidden nuts. At the first spot it finds nothing and scratches its ear, at the second it finds the nut and nibbles it up.*
@@ -651,6 +671,10 @@ Zwei Eisläufer mit wehenden Schals ziehen ihre Runden auf dem zugefrorenen See 
 **[`eismaschine`](eismaschine_64x16.gif)** · 65.7 KB · [Vorschau / preview](../vorschau/eismaschine_64x16_vorschau.gif)  
 Der Pinguin fährt mit der Eismaschine das Eis spiegelglatt. Kaum ist er fertig, stürmen die anderen darauf – und rutschen alle aus.  
 *The penguin drives the ice resurfacer until the ice is smooth as a mirror. As soon as it is done, the others storm onto it – and all of them slip.*
+
+**[`eispalast`](eispalast_64x16.gif)** · 50.2 KB · [Vorschau / preview](../vorschau/eispalast_64x16_vorschau.gif)  
+Kristall für Kristall wächst ein Eispalast aus dem Schnee. Da muss der kleine Drache niesen – und alles schmilzt dahin.  
+*Crystal by crystal an ice palace grows out of the snow. Then the little dragon has to sneeze – and everything melts away.*
 
 **[`eisschnitzer`](eisschnitzer_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/eisschnitzer_64x16_vorschau.gif)  
 Aus dem Eisblock wird Stück für Stück ein Pinguin. Da kommt ein echter vorbei und hält die Figur für seinen Bruder.  
@@ -848,6 +872,10 @@ Ein weißer Schneehase hoppelt auf die verschneite Lichtung und mümmelt, hinter
 Eine Schneeflocke landet auf dem Fäustling eines Kindes. Unter der großen Lupe wird sie zu einem funkelnden sechsstrahligen Eiskristall, und das Kind staunt.  
 *A snowflake lands on a child's mitten. Under the big magnifying glass it becomes a sparkling six-pointed ice crystal and the child is amazed.*
 
+**[`marder`](marder_64x16.gif)** · 62.7 KB · [Vorschau / preview](../vorschau/marder_64x16_vorschau.gif)  
+Der Marder klaut nachts die Christbaumkugeln aus der Schachtel. Damit schmückt er sein eigenes Bäumchen auf dem Dachboden.  
+*At night the marten steals the baubles out of the box. It uses them to decorate its own little tree in the attic.*
+
 **[`maronen`](maronen_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/maronen_64x16_vorschau.gif)  
 Abends auf dem verschneiten Platz röstet ein Verkäufer Maronen auf seinem Ofen, einzelne springen auf. Ein Kind bekommt eine Tüte und wärmt sich die Hände daran.  
 *One evening on the snowy square a vendor roasts chestnuts on his stove, and some pop open. A child gets a paper bag full and warms its hands on it.*
@@ -999,6 +1027,10 @@ Die Kinder haben eine Schanze gebaut. Der Schlitten hebt ab und landet im Schnee
 **[`schlittschuh_lernen`](schlittschuh_lernen_64x16.gif)** · 55.3 KB · [Vorschau / preview](../vorschau/schlittschuh_lernen_64x16_vorschau.gif)  
 Ein Kind mit roter Bommelmütze und gelber Jacke schiebt einen großen blau-weißen Stützpinguin aufs Eis, wackelt dabei und hängt einmal mit weggerutschten Füßen strampelnd am Griff. In der Bildmitte richtet es sich auf, gibt dem Pinguin einen Schubs und steht mit ausgebreiteten Armen frei; dann gleitet es allein, fährt eine Standwaage und springt jubelnd in die Luft. Zum Schluss nimmt es den Pinguin am Griff und zieht ihn winkend hinaus.  
 *A child with a red bobble hat and a yellow jacket pushes a large blue-and-white support penguin onto the ice, wobbling, and once its feet slip away and it hangs kicking from the handle. In the middle of the picture it straightens up, gives the penguin a push and stands free with arms spread; then it glides on its own, holds an arabesque and jumps for joy. Finally it takes the penguin by the handle and pulls it away, waving.*
+
+**[`schnapsbrenner`](schnapsbrenner_64x16.gif)** · 62.7 KB · [Vorschau / preview](../vorschau/schnapsbrenner_64x16_vorschau.gif)  
+Aus der kupfernen Brennblase tropft das Kirschwasser ins Glas. Opa probiert, bekommt eine rote Nase – und spuckt Feuer.  
+*Cherry brandy drips from the copper still into the glass. Grandpa tries it, gets a red nose – and breathes fire.*
 
 **[`schneeballkanone`](schneeballkanone_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/schneeballkanone_64x16_vorschau.gif)  
 Zwei Kinder mit Bommelmützen richten nachts im Schnee ihre messinggelbe Kanone mit rotem Rad auf: eines stemmt das Rohr hoch, das andere hämmert es fest. Dann wird ein Schneeball geformt und geladen, die Lunte sprüht, beide ducken sich, es blitzt, und der Ball fliegt im hohen Bogen hinüber und schlägt dem Schneemann den roten Hut vom Kopf, der trudelnd im Schnee landet. Die Kinder jubeln, das Rohr sackt wieder nach vorn, und ein Kind holt den Hut und setzt ihn dem Schneemann wieder auf.  
@@ -1313,6 +1345,10 @@ Große Ziffern zählen von 10 bis 0 herunter, die Farbe wandert von Blau nach Ro
 **[`drei_koenige`](drei_koenige_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/drei_koenige_64x16_vorschau.gif)  
 Die drei Könige in Rot, Grün und Blau mit goldenen Kronen reiten auf hellen Kamelen im Gänsemarsch über die Dünen, rechts oben zieht der Stern mit seinem Schweif voran. An der hohen Düne halten sie an, der Stern strahlt auf, der Dünenkamm wird hell und die Könige zeigen nacheinander hinauf; dann reiten sie weiter.  
 *The three kings in red, green and blue with golden crowns ride pale camels in single file across the dunes, with the star and its tail leading the way at the upper right. At the tall dune they halt, the star flares up, the crest of the dune lights up and the kings point up at it one after another; then they ride on.*
+
+**[`dreikoenigskuchen`](dreikoenigskuchen_64x16.gif)** · 54.3 KB · [Vorschau / preview](../vorschau/dreikoenigskuchen_64x16_vorschau.gif)  
+Im Dreikönigskuchen ist eine Figur versteckt, und wer sie findet, ist König. Stück für Stück verschwindet er – gefunden hat sie die Maus.  
+*A figure is hidden in the king cake, and whoever finds it is king. Piece by piece the cake disappears – and it was the mouse who found it.*
 
 **[`feuerwerk`](feuerwerk_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/feuerwerk_64x16_vorschau.gif)  
 Über der Stadt steigen Raketen auf und platzen als Kugeln, Ringe, Goldregen und Herzen. In der Mitte ordnen sich die Funken zur neuen Jahreszahl.  
