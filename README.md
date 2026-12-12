@@ -715,6 +715,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`stern_verloren`](vorschau/advent/stern_verloren_64x16_vorschau.gif) | Advent | Der verlorene Stern | 53.1 |
 | [`mondschaukel`](vorschau/advent/mondschaukel_64x16_vorschau.gif) | Advent | Die Mondschaukel | 43.8 |
 | [`geschenk_schuetteln`](vorschau/advent/geschenk_schuetteln_64x16_vorschau.gif) | Advent | Nur mal schütteln | 64.0 |
+| [`paketturm`](vorschau/advent/paketturm_64x16_vorschau.gif) | Advent | Der Paketturm | 36.3 |
+| [`stiefel_bett`](vorschau/advent/stiefel_bett_64x16_vorschau.gif) | Advent | Das Stiefelbett | 34.5 |
+| [`lebkuchen_tanz`](vorschau/advent/lebkuchen_tanz_64x16_vorschau.gif) | Advent | Frisch aus dem Ofen | 35.4 |
+| [`mini_schneemann`](vorschau/advent/mini_schneemann_64x16_vorschau.gif) | Advent | Ein Freund für den Schneemann | 50.5 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

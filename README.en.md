@@ -714,6 +714,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`stern_verloren`](vorschau/advent/stern_verloren_64x16_vorschau.gif) | Advent | The lost star | 53.1 |
 | [`mondschaukel`](vorschau/advent/mondschaukel_64x16_vorschau.gif) | Advent | The moon swing | 43.8 |
 | [`geschenk_schuetteln`](vorschau/advent/geschenk_schuetteln_64x16_vorschau.gif) | Advent | Just a little shake | 64.0 |
+| [`paketturm`](vorschau/advent/paketturm_64x16_vorschau.gif) | Advent | The parcel tower | 36.3 |
+| [`stiefel_bett`](vorschau/advent/stiefel_bett_64x16_vorschau.gif) | Advent | The boot bed | 34.5 |
+| [`lebkuchen_tanz`](vorschau/advent/lebkuchen_tanz_64x16_vorschau.gif) | Advent | Fresh from the oven | 35.4 |
+| [`mini_schneemann`](vorschau/advent/mini_schneemann_64x16_vorschau.gif) | Advent | A friend for the snowman | 50.5 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

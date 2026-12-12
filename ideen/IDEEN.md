@@ -501,12 +501,12 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 429 | engel_flugstunde | FEST_NEU | Am Himmel | Der kleine Engel übt fliegen, plumpst zweimal in die Wolke, beim dritten Mal klappt es | Opus 5.5 | verworfen |
 | 430 | stecker_katze | FEST_NEU | Weihnachtsstube | Das Kind steckt die Lichterkette ein, die Katze zieht den Stecker wieder heraus |  | offen |
 | 431 | kugel_katze | FEST_NEU | Weihnachtsstube | Die Katze tatzt nach der Christbaumkugel, bis sie herunterfällt |  | offen |
-| 432 | paketturm | FEST_NEU | Beim Weihnachtsmann | Die Wichtel stapeln Pakete immer höher, der Turm wackelt und kippt |  | offen |
-| 433 | mini_schneemann | FEST_NEU | Im verschneiten Dorf | Wichtel bauen dem Schneemann einen winzigen Schneemann als Freund |  | offen |
-| 434 | stiefel_bett | FEST_NEU | Weihnachtsstube | Ein Wichtel macht es sich im Nikolausstiefel gemütlich und schläft ein |  | offen |
+| 432 | paketturm | FEST_NEU | Beim Weihnachtsmann | Die Wichtel stapeln Pakete immer höher, der Turm wackelt und kippt | Opus 5.5 | eingespielt |
+| 433 | mini_schneemann | FEST_NEU | Im verschneiten Dorf | Wichtel bauen dem Schneemann einen winzigen Schneemann als Freund | Opus 5.5 | eingespielt |
+| 434 | stiefel_bett | FEST_NEU | Weihnachtsstube | Ein Wichtel macht es sich im Nikolausstiefel gemütlich und schläft ein | Opus 5.5 | eingespielt |
 | 435 | rentier_abschlepp | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann probiert ein Schneemobil, bleibt stecken, die Rentiere ziehen ihn heraus |  | offen |
 | 436 | lange_liste | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann rollt die Wunschliste aus, sie rollt über die ganze Bühne |  | offen |
-| 437 | lebkuchen_tanz | FEST_NEU | Weihnachtsbäckerei | Aus dem Ofen hüpfen drei Lebkuchenmänner und tanzen |  | offen |
+| 437 | lebkuchen_tanz | FEST_NEU | Weihnachtsbäckerei | Aus dem Ofen hüpfen drei Lebkuchenmänner und tanzen | Opus 5.5 | eingespielt |
 | 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen |  | offen |
 | 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein |  | offen |
 | 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen |  | offen |

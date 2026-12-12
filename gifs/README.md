@@ -228,6 +228,10 @@ Auf dem Dach haben die Wichtel eine Landebahn mit Lichtern gebaut. Mit leuchtend
 Der Christbaum kommt auf dem Lastenrad nach Hause und ragt weit nach vorn hinaus. Beim Halt an der Laterne steckt die Spitze genau vor der Nase eines Kindes, und Schnee rieselt aus den Zweigen.  
 *The Christmas tree rides home on a cargo bike, sticking far out in front, right up to a child's nose.*
 
+**[`lebkuchen_tanz`](advent/lebkuchen_tanz_64x16.gif)** · 35.4 KB · [Vorschau / preview](../vorschau/advent/lebkuchen_tanz_64x16_vorschau.gif)  
+Die Ofentür springt auf, und drei Lebkuchenmänner hüpfen heraus. Unten angekommen tanzen sie, winken und verbeugen sich.  
+*The oven door opens and three gingerbread men hop out and dance.*
+
 **[`lebkuchenhaus_bauen`](advent/lebkuchenhaus_bauen_64x16.gif)** · 69.1 KB · [Vorschau / preview](../vorschau/advent/lebkuchenhaus_bauen_64x16_vorschau.gif)  
 Auf dem Küchentisch schieben zwei Kinderhände die Hälften einer großen Lebkuchen-Giebelwand zusammen, die Spritztüte klebt die Fuge mit weißem Zuckerguss, dann werden zwei Dachplatten aufgelegt. Die rechte Platte rutscht hinunter und lehnt schief am Haus, eine Hand schiebt sie zurück, ein dicker Gussklecks am First läuft über beide Dachseiten und hält sie fest. Zum Schluss fallen bunte Süßigkeiten aufs Dach, in den Fenstern geht Licht an und das fertige Haus wird zur Seite weggezogen.  
 *On the kitchen table two children's hands push the halves of a large gingerbread gable wall together, a piping bag glues the seam with white icing, then two roof slabs are laid on. The right slab slides down and leans crooked against the house, a hand pushes it back up, and a thick blob of icing on the ridge runs down both sides of the roof and holds it in place. Finally colourful sweets drop onto the roof, the windows light up and the finished house is pulled away to the side.*
@@ -276,6 +280,10 @@ Eine graue Maus huscht herein, schnuppert an einer Zuckerstange und nagt sich in
 Beim Backen muss ein Kind in die Mehlschüssel niesen. Eine riesige Wolke – und alle sind weiß bis auf die Augen.  
 *While baking, a child has to sneeze into the flour bowl. A huge cloud – and everyone is white except for their eyes.*
 
+**[`mini_schneemann`](advent/mini_schneemann_64x16.gif)** · 50.5 KB · [Vorschau / preview](../vorschau/advent/mini_schneemann_64x16_vorschau.gif)  
+Zwei Wichtel rollen Schnee zusammen und bauen dem großen Schneemann einen winzigen Freund. Der große freut sich so, dass sein Zylinder hüpft.  
+*Two elves build the big snowman a tiny snowman friend, and he jumps for joy.*
+
 **[`mistelzweig`](advent/mistelzweig_64x16.gif)** · 68.8 KB · [Vorschau / preview](../vorschau/advent/mistelzweig_64x16_vorschau.gif)  
 Zwei Pinguine bleiben zufällig unter dem Mistelzweig stehen. Ein Küsschen, ein Herz – und die Kinder kichern.  
 *Two penguins happen to stop under the mistletoe. A kiss, a heart – and the children giggle.*
@@ -307,6 +315,10 @@ Statt der Rentiere bringt eine Lieferdrohne die Geschenke, die Rentiere schauen 
 **[`paketnachbar`](advent/paketnachbar_64x16.gif)** · 61.7 KB · [Vorschau / preview](../vorschau/advent/paketnachbar_64x16_vorschau.gif)  
 Der Paketbote wirft dem Nachbarn ein Paket nach dem anderen zu, bis der hinter dem Stapel verschwindet. Dann kippt der Berg um.  
 *The delivery man throws the neighbour one parcel after another until he disappears behind the pile. Then the pile topples over.*
+
+**[`paketturm`](advent/paketturm_64x16.gif)** · 36.3 KB · [Vorschau / preview](../vorschau/advent/paketturm_64x16_vorschau.gif)  
+Zwei Wichtel stapeln Pakete zu einem Turm, eins nach dem anderen, immer höher. Beim fünften wackelt der Turm – und alles purzelt durcheinander.  
+*Two elves stack presents higher and higher until the tower wobbles and everything tumbles down.*
 
 **[`papierflocke`](advent/papierflocke_64x16.gif)** · 42.8 KB · [Vorschau / preview](../vorschau/advent/papierflocke_64x16_vorschau.gif)  
 Ein Blatt Papier wird gefaltet, noch einmal gefaltet und mit der Schere eingeschnitten. Dann wird es aufgeklappt – und eine große Schneeflocke hängt im Fenster.  
@@ -435,6 +447,10 @@ Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und plant die
 **[`sterntaler`](advent/sterntaler_64x16.gif)** · 70.7 KB · [Vorschau / preview](../vorschau/advent/sterntaler_64x16_vorschau.gif)  
 Das Mädchen steht im Hemd im dunklen Wald und friert. Da fallen die Sterne vom Himmel und werden zu lauter goldenen Talern.  
 *The girl stands in her shift in the dark forest, shivering. Then the stars fall from the sky and turn into gold coins all around her.*
+
+**[`stiefel_bett`](advent/stiefel_bett_64x16.gif)** · 34.5 KB · [Vorschau / preview](../vorschau/advent/stiefel_bett_64x16_vorschau.gif)  
+Ein müder Wichtel klettert in den Nikolausstiefel, kuschelt sich ein und schläft. Die Katze kommt, schnuppert und rollt sich daneben zusammen.  
+*A sleepy elf climbs into the Christmas boot and falls asleep; the cat curls up beside it.*
 
 **[`stiefel_putzen`](advent/stiefel_putzen_64x16.gif)** · 67.5 KB · [Vorschau / preview](../vorschau/advent/stiefel_putzen_64x16_vorschau.gif)  
 Abends kniet ein Kind in der Stube vor zwei großen blauen Winterstiefeln und wischt erst den einen, dann von der anderen Seite den zweiten sauber, bis sie blitzen; dann geht es hinaus und das Licht geht aus. In der Nacht kommt der Nikolaus mit Mitra und Stab und wirft Zuckerstange, Stern, Mandarine und Apfel im Bogen in die Stiefel. Am Morgen steht die Sonne im Fenster, das Kind kommt im Schlafanzug und hüpft vor den vollen Stiefeln vor Freude.  
