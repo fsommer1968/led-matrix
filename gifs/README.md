@@ -100,6 +100,10 @@ Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder a
 Die Orange wird Nelke für Nelke gespickt, bis sie lächelt. Dann zieht der Duft durchs Zimmer, und alle kommen schnuppern.  
 *The orange is studded clove by clove until it smiles. Then the scent drifts through the room, and everyone comes to sniff.*
 
+**[`engel_schneeball`](advent/engel_schneeball_64x16.gif)** · 62.5 KB · [Vorschau / preview](../vorschau/advent/engel_schneeball_64x16_vorschau.gif)  
+Zwei Engel formen auf ihrer Wolke Schneebälle und treffen damit zwei Kinder im Schnee. Die werfen zurück – und am Ende lachen alle.  
+*Two angels throw snowballs from their cloud at two children, who throw back until everyone laughs.*
+
 **[`fenstersingen`](advent/fenstersingen_64x16.gif)** · 43.6 KB · [Vorschau / preview](../vorschau/advent/fenstersingen_64x16_vorschau.gif)  
 Ein Kind singt am dunklen Mehrfamilienhaus ein Weihnachtslied. Ein Fenster nach dem anderen geht an, die Nachbarn singen mit, bis das ganze Haus leuchtet.  
 *A child sings a carol outside a dark apartment block, and one window after another lights up as the neighbours join in.*
@@ -123,6 +127,10 @@ Im Marktstand rührt der Händler mit roter Mütze hinter der großen Kupferpfan
 **[`geschenk_rollt`](advent/geschenk_rollt_64x16.gif)** · 51.7 KB · [Vorschau / preview](../vorschau/advent/geschenk_rollt_64x16_vorschau.gif)  
 Ein kugelrundes Geschenk fällt vom Schlitten und rollt den Hang hinunter, immer schneller. Der Wichtel rennt hinterher, bis eine Tanne es auffängt.  
 *A round present rolls down the hill faster and faster, the elf runs after it, and a fir tree catches it.*
+
+**[`geschenk_schuetteln`](advent/geschenk_schuetteln_64x16.gif)** · 64.0 KB · [Vorschau / preview](../vorschau/advent/geschenk_schuetteln_64x16_vorschau.gif)  
+Das Kind schleicht zu den Geschenken, hebt eins nach dem anderen hoch, schüttelt und lauscht. Beim dritten steht plötzlich Mama in der Tür – schnell zurückgestellt und unschuldig gepfiffen.  
+*A child secretly shakes and listens to every present until Mum appears in the doorway.*
 
 **[`geschenk_zu_gross`](advent/geschenk_zu_gross_64x16.gif)** · 60.5 KB · [Vorschau / preview](../vorschau/advent/geschenk_zu_gross_64x16_vorschau.gif)  
 Das Geschenk passt nicht durch die Tür. Es wird gedreht, geschoben und gezogen – plopp, ist es drin, und alle liegen am Boden.  
@@ -276,6 +284,10 @@ Zwei Pinguine bleiben zufällig unter dem Mistelzweig stehen. Ein Küsschen, ein
 Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt sich und die Lok verschwindet im kleinen Tunnel. Die Katze tippt den letzten Wagen an und schaut dem Zug nach.  
 *A toy train runs in an oval around the Christmas tree; the barrier lowers and the engine disappears into a little tunnel. The cat taps the last wagon and watches the train go.*
 
+**[`mondschaukel`](advent/mondschaukel_64x16.gif)** · 43.8 KB · [Vorschau / preview](../vorschau/advent/mondschaukel_64x16_vorschau.gif)  
+Ein kleiner Engel sitzt in der Mondsichel wie in einer Schaukel und singt. Ein zweiter Engel kommt und schubst ihn an, bis er hoch über die Sterne schwingt.  
+*A little angel sits in the crescent moon like a swing and sings; a second angel pushes it higher.*
+
 **[`nachtschicht`](advent/nachtschicht_64x16.gif)** · 55.2 KB · [Vorschau / preview](../vorschau/advent/nachtschicht_64x16_vorschau.gif)  
 In der Werkstatt des Weihnachtsmanns ist es spät: Die Wichtel schlafen über dem halbfertigen Spielzeug ein. Dann klingelt der Wecker – alle springen auf und hämmern weiter.  
 *Santa's elves have fallen asleep over half-finished toys, until the alarm clock rings and they jump up and hammer away.*
@@ -368,6 +380,10 @@ Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die 
 Zwei Kinder wickeln dem Schneemann eine lange Lichterkette um den Bauch. Dann wird eingesteckt – und der Schneemann leuchtet bunt in der Nacht.  
 *Two kids wrap fairy lights around the snowman, plug them in, and he glows in every colour.*
 
+**[`schneemannchor`](advent/schneemannchor_64x16.gif)** · 66.6 KB · [Vorschau / preview](../vorschau/advent/schneemannchor_64x16_vorschau.gif)  
+Drei Schneemänner singen im Dorf ein Adventslied – der dritte kommt mit jedem Ton zu spät. Die anderen drehen sich um, dann klappt es gemeinsam.  
+*Three snowmen sing a carol, the third always a beat late, until they finally sing together.*
+
 **[`schokobrunnen`](advent/schokobrunnen_64x16.gif)** · 66.9 KB · [Vorschau / preview](../vorschau/advent/schokobrunnen_64x16_vorschau.gif)  
 Am Schokoladenbrunnen werden Erdbeeren eingetaucht. Die Maus schaut von oben zu, rutscht ab und kommt als Schokoladenmaus wieder heraus.  
 *Strawberries are dipped into the chocolate fountain. The mouse watches from the top, slips and comes out as a chocolate mouse.*
@@ -388,6 +404,10 @@ Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen 
 Eine rote Spieluhr mit Drehteller wird aufgezogen. Vier kleine Figuren kreisen um das Tännchen, bunte Noten steigen auf, und die Musik wird langsamer, bis sie stehen bleibt.  
 *A red music box with a turntable is wound up. Four small figures circle the little fir tree, colourful notes rise, and the music slows down until it stops.*
 
+**[`spielzeug_nacht`](advent/spielzeug_nacht_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/advent/spielzeug_nacht_64x16_vorschau.gif)  
+Nachts erwachen die Spielsachen unter dem Christbaum und tanzen. Kommt das Kind herein und macht Licht, erstarren sie – kaum ist es wieder dunkel, geht der Tanz weiter.  
+*At night the toys under the tree come alive and dance; when the child switches on the light, they freeze.*
+
 **[`spielzeugband`](advent/spielzeugband_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/advent/spielzeugband_64x16_vorschau.gif)  
 Ein Fließband trägt drei bunte Klötze in eine lila Spielzeugmaschine, die rumpelt, Funken sprüht und im Guckfenster die Klotzfarben wirbelt, bis es grün leuchtet. Rechts kommt reihum ein rotes Auto, ein Teddy oder eine Lok heraus, und der Wichtel mit roter Zipfelmütze und weißem Bart prüft: Das Auto rollt hin und zurück, der Teddy winkt mit Herzchen, die Lok dampft. Dann jubelt der Wichtel mit hochgerissenen Armen, und das Band fährt einen Platz weiter.  
 *A conveyor belt carries three coloured blocks into a purple toy machine that rumbles, throws sparks and swirls the block colours in its porthole until it glows green. On the right a red car, a teddy or a locomotive comes out in turn, and the elf with a red pointed cap and white beard tests it: the car rolls back and forth, the teddy waves with little hearts, the locomotive puffs steam. Then the elf cheers with both arms up and the belt moves on one place.*
@@ -399,6 +419,10 @@ Zwei Hände drücken ein dunkles Holzmodel mit Herz, Stern und Tanne auf den Tei
 **[`spritzgebaeck`](advent/spritzgebaeck_64x16.gif)** · 62.8 KB · [Vorschau / preview](../vorschau/advent/spritzgebaeck_64x16_vorschau.gif)  
 Der Wichtel kurbelt am Fleischwolf, und der Keksteig kommt und kommt. Am Ende reitet die Maus ganz oben auf der Teigschlange.  
 *The elf turns the handle of the mincer, and the biscuit dough comes and comes. In the end the mouse rides on top of the dough snake.*
+
+**[`stern_verloren`](advent/stern_verloren_64x16.gif)** · 53.1 KB · [Vorschau / preview](../vorschau/advent/stern_verloren_64x16_vorschau.gif)  
+Ein Stern löst sich vom Himmel und fällt herab, zwei Kinder fangen ihn auf. Ein Engel holt ihn ab und hängt ihn wieder an seinen Platz.  
+*A star falls from the sky, two children catch it, and an angel hangs it back in its place.*
 
 **[`sternenputzer`](advent/sternenputzer_64x16.gif)** · 65.2 KB · [Vorschau / preview](../vorschau/advent/sternenputzer_64x16_vorschau.gif)  
 Ein Wichtel steht auf der langen Leiter und putzt die Sterne blank. Einer fällt herunter, er holt ihn und hängt ihn wieder auf.  
@@ -503,6 +527,10 @@ Drei Wichtel sitzen um ein Teelicht wie um ein Lagerfeuer und wärmen sich die H
 **[`wichtel_teig`](advent/wichtel_teig_64x16.gif)** · 70.5 KB · [Vorschau / preview](../vorschau/advent/wichtel_teig_64x16_vorschau.gif)  
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
 *In the Christmas kitchen an elf climbs onto the mixing bowl, slips and tumbles head first into the dough. Shortly after, a gingerbread man in an elf hat appears.*
+
+**[`wichtel_verstecken`](advent/wichtel_verstecken_64x16.gif)** · 52.7 KB · [Vorschau / preview](../vorschau/advent/wichtel_verstecken_64x16_vorschau.gif)  
+Drei Wichtel verstecken sich hinter großen Geschenken, der Weihnachtsmann sucht. Zwei sind gut versteckt – beim dritten schaut die Zipfelmütze heraus.  
+*Three elves hide behind presents; Santa finds the one whose pointed hat sticks out.*
 
 **[`wichtelpost`](advent/wichtelpost_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/advent/wichtelpost_64x16_vorschau.gif)  
 In der Poststube endet oben links eine dicke Rohrpost-Röhre. Ein Wunschzettel saust herein und fällt aus der Mündung, der Wichtel mit roter Zipfelmütze fängt ihn auf, trägt ihn zum Wandregal und steckt ihn hüpfend in das Fach mit der passenden Farbe. Drei Zettel kommen je Runde, und ab und zu leuchtet ein Fach auf, wenn die Post abgeholt wird.  

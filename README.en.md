@@ -707,6 +707,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`fisch_im_eis`](vorschau/winter/fisch_im_eis_64x16_vorschau.gif) | Winter | The fish in the ice | 38.4 |
 | [`geschirrberg`](vorschau/silvester/geschirrberg_64x16_vorschau.gif) | New Year's Eve | The mountain of dishes | 49.1 |
 | [`konfetti_ueberall`](vorschau/silvester/konfetti_ueberall_64x16_vorschau.gif) | New Year's Eve | Confetti everywhere | 70.4 |
+| [`spielzeug_nacht`](vorschau/advent/spielzeug_nacht_64x16_vorschau.gif) | Advent | When everyone is asleep | 75.3 |
+| [`engel_schneeball`](vorschau/advent/engel_schneeball_64x16_vorschau.gif) | Advent | Snowballs from above | 62.5 |
+| [`wichtel_verstecken`](vorschau/advent/wichtel_verstecken_64x16_vorschau.gif) | Advent | Hide and seek in the workshop | 52.7 |
+| [`schneemannchor`](vorschau/advent/schneemannchor_64x16_vorschau.gif) | Advent | The snowman choir | 66.6 |
+| [`stern_verloren`](vorschau/advent/stern_verloren_64x16_vorschau.gif) | Advent | The lost star | 53.1 |
+| [`mondschaukel`](vorschau/advent/mondschaukel_64x16_vorschau.gif) | Advent | The moon swing | 43.8 |
+| [`geschenk_schuetteln`](vorschau/advent/geschenk_schuetteln_64x16_vorschau.gif) | Advent | Just a little shake | 64.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

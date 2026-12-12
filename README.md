@@ -708,6 +708,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`fisch_im_eis`](vorschau/winter/fisch_im_eis_64x16_vorschau.gif) | Winter | Der Fisch im Eis | 38.4 |
 | [`geschirrberg`](vorschau/silvester/geschirrberg_64x16_vorschau.gif) | Silvester | Der Geschirrberg | 49.1 |
 | [`konfetti_ueberall`](vorschau/silvester/konfetti_ueberall_64x16_vorschau.gif) | Silvester | Konfetti überall | 70.4 |
+| [`spielzeug_nacht`](vorschau/advent/spielzeug_nacht_64x16_vorschau.gif) | Advent | Wenn alle schlafen | 75.3 |
+| [`engel_schneeball`](vorschau/advent/engel_schneeball_64x16_vorschau.gif) | Advent | Schneebälle von oben | 62.5 |
+| [`wichtel_verstecken`](vorschau/advent/wichtel_verstecken_64x16_vorschau.gif) | Advent | Verstecken in der Werkstatt | 52.7 |
+| [`schneemannchor`](vorschau/advent/schneemannchor_64x16_vorschau.gif) | Advent | Der Schneemannchor | 66.6 |
+| [`stern_verloren`](vorschau/advent/stern_verloren_64x16_vorschau.gif) | Advent | Der verlorene Stern | 53.1 |
+| [`mondschaukel`](vorschau/advent/mondschaukel_64x16_vorschau.gif) | Advent | Die Mondschaukel | 43.8 |
+| [`geschenk_schuetteln`](vorschau/advent/geschenk_schuetteln_64x16_vorschau.gif) | Advent | Nur mal schütteln | 64.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

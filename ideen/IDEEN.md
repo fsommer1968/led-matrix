@@ -482,6 +482,64 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 418 | sektpyramide | SILVESTER_NEU | Silvesternacht | Die Sektgläser-Pyramide wird gefüllt und sprudelt über | Opus 5.5 | eingespielt |
 | 419 | wecker_mitternacht | SILVESTER_NEU | Silvesternacht | Der Wecker klingelt um Mitternacht, alle schlafen – nur der Hund feiert | Opus 5.5 | eingespielt |
 
+## Neunte Welle (13.12.2026): weitere 50 für den Advent und den Winter
+
+Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan, die übrigen werden gelöscht
+(Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 420 | spielzeug_nacht | FEST_NEU | Weihnachtsstube | Nachts erwachen die Spielsachen unter dem Baum und tanzen, geht das Licht an, erstarren sie | Opus 5.5 | eingespielt |
+| 421 | wm_rodelt | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann leiht sich einen Kinderschlitten und saust jubelnd den Hang hinab | Opus 5.5 | verworfen |
+| 422 | engel_schneeball | FEST_NEU | Am Himmel | Engel formen Schneebälle aus den Wolken und werfen sie auf die Erde | Opus 5.5 | eingespielt |
+| 423 | wichtel_verstecken | FEST_NEU | Beim Weihnachtsmann | Die Wichtel verstecken sich hinter den Geschenken, eine Zipfelmütze schaut immer heraus | Opus 5.5 | eingespielt |
+| 424 | schneemannchor | FEST_NEU | Im verschneiten Dorf | Drei Schneemänner singen ein Adventslied, der kleinste immer zu spät | Opus 5.5 | eingespielt |
+| 425 | baum_tanzt | FEST_NEU | Weihnachtsstube | Bei Musik aus dem Radio hüpft der Christbaum im Takt mit |  | offen |
+| 426 | stern_verloren | FEST_NEU | Am Himmel | Ein Stern fällt vom Himmel, Kinder fangen ihn auf, ein Engel holt ihn zurück | Opus 5.5 | eingespielt |
+| 427 | mondschaukel | FEST_NEU | Am Himmel | Ein Engel schaukelt auf der Mondsichel | Opus 5.5 | eingespielt |
+| 428 | geschenk_schuetteln | FEST_NEU | Weihnachtsstube | Das Kind schüttelt heimlich jedes Geschenk und lauscht, bis Mama in der Tür steht | Opus 5.5 | eingespielt |
+| 429 | engel_flugstunde | FEST_NEU | Am Himmel | Der kleine Engel übt fliegen, plumpst zweimal in die Wolke, beim dritten Mal klappt es | Opus 5.5 | verworfen |
+| 430 | stecker_katze | FEST_NEU | Weihnachtsstube | Das Kind steckt die Lichterkette ein, die Katze zieht den Stecker wieder heraus |  | offen |
+| 431 | kugel_katze | FEST_NEU | Weihnachtsstube | Die Katze tatzt nach der Christbaumkugel, bis sie herunterfällt |  | offen |
+| 432 | paketturm | FEST_NEU | Beim Weihnachtsmann | Die Wichtel stapeln Pakete immer höher, der Turm wackelt und kippt |  | offen |
+| 433 | mini_schneemann | FEST_NEU | Im verschneiten Dorf | Wichtel bauen dem Schneemann einen winzigen Schneemann als Freund |  | offen |
+| 434 | stiefel_bett | FEST_NEU | Weihnachtsstube | Ein Wichtel macht es sich im Nikolausstiefel gemütlich und schläft ein |  | offen |
+| 435 | rentier_abschlepp | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann probiert ein Schneemobil, bleibt stecken, die Rentiere ziehen ihn heraus |  | offen |
+| 436 | lange_liste | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann rollt die Wunschliste aus, sie rollt über die ganze Bühne |  | offen |
+| 437 | lebkuchen_tanz | FEST_NEU | Weihnachtsbäckerei | Aus dem Ofen hüpfen drei Lebkuchenmänner und tanzen |  | offen |
+| 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen |  | offen |
+| 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein |  | offen |
+| 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen |  | offen |
+| 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht |  | offen |
+| 442 | eisbaer_muetze | FEST_NEU | Hoher Norden | Ein Eisbär findet eine Weihnachtsmannmütze und setzt sie stolz auf |  | offen |
+| 443 | schal_geschenk | FEST_NEU | Im verschneiten Dorf | Ein Kind schenkt dem Schneemann seinen Schal, der Schneemann strahlt |  | offen |
+| 444 | wichtelrennen | FEST_NEU | Beim Weihnachtsmann | Zwei Wichtel fahren auf Schlitten um die Wette |  | offen |
+| 445 | sterne_aufhaengen | FEST_NEU | Am Himmel | Wichtel hängen von einer Wolke aus die Sterne an den Nachthimmel |  | offen |
+| 446 | wm_eislauf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann auf Schlittschuhen: eine Pirouette, dann plumpst er |  | offen |
+| 447 | drache_kerzen | FEST_NEU | Weihnachtsstube | Ein kleiner Drache zündet die Adventskerzen an, einmal etwas zu kräftig |  | offen |
+| 448 | maeusebaum | FEST_NEU | Weihnachtsstube | Mäuse schmücken einen Tannenzweig als eigenen Christbaum |  | offen |
+| 449 | nuss_schmuck | FEST_NEU | Im Winterwald | Ein Eichhörnchen stibitzt die Walnüsse vom geschmückten Baum |  | offen |
+| 450 | rentier_buersten | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bürstet sein Rentier, es genießt jeden Strich |  | offen |
+| 451 | gloeckner | FEST_NEU | Im verschneiten Dorf | Ein Wichtel schwingt in der großen Glocke als Klöppel mit |  | offen |
+| 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort |  | offen |
+| 453 | hund_bestochen | FEST_NEU | Beim Weihnachtsmann | Der Hund bellt den Weihnachtsmann an, bekommt einen Knochen und wedelt |  | offen |
+| 454 | robbe_ball | WINTER_NEU | Hoher Norden | Eine Robbe balanciert einen Schneeball auf der Nase |  | offen |
+| 455 | schwan_landung | WINTER_NEU | Tiere im Winterwald | Ein Schwan landet auf dem zugefrorenen See und schlittert weit |  | offen |
+| 456 | spatzen_plustern | WINTER_NEU | Tiere im Winterwald | Bei Frost plustern sich die Spatzen zu runden Kugeln auf |  | offen |
+| 457 | baerchen_nachmachen | WINTER_NEU | Hoher Norden | Das Eisbärenkind macht der Mutter alles nach |  | offen |
+| 458 | heuler_mama | WINTER_NEU | Hoher Norden | Der Heuler wartet am Eisloch, bis die Mutter mit einem Fisch auftaucht |  | offen |
+| 459 | gipfelglueck | WINTER_NEU | Kinder im Schnee | Der Wanderer erreicht den verschneiten Gipfel und jubelt über dem Nebelmeer |  | offen |
+| 460 | hase_haken | WINTER_NEU | Tiere im Winterwald | Der Hase schlägt Haken, der Fuchs purzelt in den Schnee |  | offen |
+| 461 | pinguin_kette | WINTER_NEU | Hoher Norden | Pinguine rutschen nacheinander ins Wasser, der letzte traut sich nicht |  | offen |
+| 462 | scholle_kippt | WINTER_NEU | Hoher Norden | Ein Eisbär steigt auf eine kleine Scholle, sie kippt |  | offen |
+| 463 | hund_buddelt | WINTER_NEU | Kinder im Schnee | Der Hund buddelt im Schnee und findet seinen Ball vom Sommer |  | offen |
+| 464 | mond_heulen | WINTER_NEU | Tiere im Winterwald | Ein Hund heult den Vollmond an, aus der Ferne antworten die Wölfe |  | offen |
+| 465 | pferd_waelzt | WINTER_NEU | Tiere im Winterwald | Das Pferd wälzt sich glücklich im frischen Schnee |  | offen |
+| 466 | pflughaufen | WINTER_NEU | Kinder im Schnee | Der Schneepflug schiebt einen Riesenhaufen, die Kinder rodeln sofort hinunter |  | offen |
+| 467 | auto_schieben | WINTER_NEU | Kinder im Schnee | Das Auto steckt im Schnee fest, alle schieben, es fährt los – ohne sie |  | offen |
+| 468 | drache_taut | WINTER_NEU | Kinder im Schnee | Statt Streusalz: ein kleiner Drache taut den Gehweg frei |  | offen |
+| 469 | schlittenzug | WINTER_NEU | Kinder im Schnee | Kinder hängen ihre Schlitten aneinander, das Pferd zieht den langen Zug |  | offen |
+
 ## Für die nächste Saison (12.12.2026): gebaut, noch nicht im Wechselplan
 
 Diese sieben sind fertig (Modul, GIF, Vorschau), laufen in dieser Saison aber nicht. Zum Aufnehmen den Stand auf
