@@ -41,7 +41,8 @@ Benutzer des Wunsch-Dienstes (seit 12.12.2026 mit diesem Recht); ein eigener Zug
 (`ANSAGE_BENUTZER`, `ANSAGE_PASSWORT`, liest nur `matrix-ansage.service`) geht vor.
 
 Die gespeicherte Ansage ist im internen Speicher sichtbar (FTP/SMB): `FRITZ/voicebox/uvp.<AB-Nummer>.000` im
-eigenen Format der Box (8 kHz, etwa 8 KB je Sekunde). Hochgeladen wird trotzdem über die Weboberfläche,
+Format G.722 (HD-Telefonie, 16 kHz, 64 kbit/s = 8 KB je Sekunde, ohne Kopf; dekodieren z. B. mit
+`ffmpeg -f g722 -i uvp.1.000 x.wav`). Hochgeladen wird trotzdem über die Weboberfläche,
 weil die Box dort die WAV selbst umwandelt; an Größe und Zeitstempel der Datei sieht man, ob es geklappt hat.
 
 ## Einrichten
