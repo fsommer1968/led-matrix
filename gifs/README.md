@@ -764,6 +764,10 @@ Der Alphornbläser holt tief Luft. Der Ton ist so gewaltig, dass der ganze Schne
 Beim Eisangeln biegt sich die Rute: Etwas Großes hat angebissen! Der Opa zieht und zieht – heraus kommt ein alter Stiefel, und darin zappelt ein Fisch.  
 *Something big bites while ice fishing; grandpa pulls and pulls and lands an old boot with a fish wriggling inside.*
 
+**[`atemwolken`](atemwolken_64x16.gif)** · 36.5 KB · [Vorschau / preview](../vorschau/atemwolken_64x16_vorschau.gif)  
+Ein eiskalter Wintermorgen: Zwei Kinder pusten um die Wette Atemwolken in die Luft. Die Wolken werden immer größer – und die letzte wird ein Herz.  
+*On an icy morning two children compete at blowing clouds of breath, and the last one turns into a heart.*
+
 **[`auerhahn`](auerhahn_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
 Im Morgenrot steht ein Auerhahn auf einem verschneiten Ast, links pickt eine braune Henne im Schnee. Er reckt den Hals, stellt den Schwanz Feder um Feder zum blaugrauen Rad auf und balzt mit klappendem Schnabel, Atemwölkchen und einem Flattersprung; die Henne dreht sich um, schaut zu und hüpft näher. Dann wendet sie sich ab, der Hahn schaut ihr nach und legt das Rad zusammen.  
 *At dawn a capercaillie stands on a snow-covered branch while a brown hen pecks in the snow to the left. He stretches his neck, raises his tail feather by feather into a blue-grey fan and displays with a clicking beak, puffs of breath and a flutter jump; the hen turns round, watches and hops closer. Then she turns away, and he looks after her and folds his fan.*
@@ -943,6 +947,10 @@ In langer Schlange fahren die Fackeln im Dunkeln den Hang hinab. Unten stellen s
 **[`feldbergturm`](feldbergturm_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/feldbergturm_64x16_vorschau.gif)  
 Zwei Wanderer stemmen sich im dunklen Schneetreiben vornübergebeugt den Hang zum Gipfelturm hinauf, der Wind treibt Schneefahnen heran, vom Turm sieht man nur Schattenriss und Lichter. Dann zieht die Wolkenkante ab: blauer Himmel, Sonne, der Turm steht hell da und in der Ferne erscheinen die Berge. Die beiden richten sich auf, reißen am Turm die Arme hoch und gehen hinein, während schon die nächste Schneewand heranzieht.  
 *Two hikers lean into the dark driving snow on their way up the slope to the summit tower; the wind drives streaks of snow, and only the tower's outline and lights can be seen. Then the edge of the cloud moves off: blue sky, sun, the tower stands bright and distant mountains appear. The two straighten up, throw up their arms at the tower and go inside while the next wall of snow is already approaching.*
+
+**[`fisch_im_eis`](fisch_im_eis_64x16.gif)** · 38.4 KB · [Vorschau / preview](../vorschau/fisch_im_eis_64x16_vorschau.gif)  
+Ein Fisch steckt in einem Eisblock fest und schaut verdutzt. Die Sonne kommt, das Eis schmilzt tropfend weg – und der Fisch schwimmt fröhlich davon in den Bach.  
+*A fish is stuck in a block of ice; the sun comes out, the ice melts away, and the fish swims happily off.*
 
 **[`fischotter`](fischotter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/fischotter_64x16_vorschau.gif)  
 Zwei Fischotter rutschen nacheinander bäuchlings eine hellblaue Eisbahn im verschneiten Hang hinunter und platschen mit aufspritzender Gischt in den Teich. Ihre Köpfe mit hellen Schnauzen tauchen auf, schauen und blinzeln, dann steigen beide ans Ufer und hoppeln mit krummem Rücken die Bahn wieder hinauf aus dem Bild. Vorn stehen zwei kleine Tannen, über dem Wasser der Mond.  
@@ -1187,6 +1195,10 @@ Polarmeer in der blau-rosa Dämmerung mit drei Eisschollen: Zwei hohe Rückenflo
 **[`pferdeschlitten`](pferdeschlitten_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/pferdeschlitten_64x16_vorschau.gif)  
 Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite Dorf, sein Atem dampft. Am Weg stehen Kinder und winken, die Häuser ziehen vorbei.  
 *A white horse with little bells trots through the snowy village pulling a red sleigh, its breath steaming. Children by the road wave as the houses pass by.*
+
+**[`pinguin_haltestelle`](pinguin_haltestelle_64x16.gif)** · 43.4 KB · [Vorschau / preview](../vorschau/pinguin_haltestelle_64x16_vorschau.gif)  
+Drei Pinguine warten ordentlich an der Haltestelle. Der Bus kommt: eine Eisscholle treibt heran, die Pinguine hüpfen auf und schippern winkend davon.  
+*Three penguins wait neatly at the stop until their bus arrives, an ice floe, and they hop on and drift away.*
 
 **[`pinguine`](pinguine_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/pinguine_64x16_vorschau.gif)  
 Zwei Pinguine mit Zipfelmützen stehen auf dem Eis, einer bekommt einen Schneeball an den Kopf. Ein dritter rutscht auf dem Bauch quer durchs Bild, und die beiden hüpfen über ihn.  
@@ -1726,6 +1738,10 @@ Vier Blitze in der Fotobox. Heraus kommen vier Bilder, eines alberner als das an
 Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-weiße Hund jagt hinterher. Das Auto überschlägt sich an der Schanze, der Hund verbellt es, und am Ende jagt das Auto den Hund heim.  
 *A child tries out a new remote-control car in the snow while the black-and-white dog gives chase. The car flips over at the jump, the dog barks at it, and in the end the car chases the dog home.*
 
+**[`geschirrberg`](geschirrberg_64x16.gif)** · 49.1 KB · [Vorschau / preview](../vorschau/geschirrberg_64x16_vorschau.gif)  
+Nach der Silvesterfeier türmt sich das Geschirr bis unter die Decke. Teller um Teller wandert in die Spülmaschine, die ächzt und wackelt – bis die Küche wieder blitzt.  
+*After the New Year's party the dishes pile up high; plate after plate goes into the groaning dishwasher until the kitchen sparkles.*
+
 **[`gluecksbringer`](gluecksbringer_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/gluecksbringer_64x16_vorschau.gif)  
 Kleeblatt, Hufeisen, Glücksschwein und Schornsteinfeger fallen nacheinander ins Bild und hüpfen. Zum Schluss erscheint groß „VIEL GLÜCK“.  
 *A four-leaf clover, a horseshoe, a lucky pig and a chimney sweep drop in one after another and bounce. At the end “VIEL GLÜCK” (good luck) appears in large letters.*
@@ -1785,6 +1801,10 @@ Zwei Kinder ziehen mit aller Kraft am Knallbonbon. Es knallt, beide purzeln um �
 **[`konfetti`](konfetti_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/konfetti_64x16_vorschau.gif)  
 Links hebt ein Mann mit Partyhut ein dickes gelbes Rohr und zählt mit drei Nickern an, die Frau hält sich die Ohren zu, das Kind hüpft. Nach dem Knall mit Blitz schießt ein Fächer bunter Schnipsel samt zwei Luftschlangen über alle hinweg, eine dritte baumelt aus der Mündung; das Konfetti trudelt herunter, bleibt auf Hüten, Schultern und Kleidern liegen und bedeckt den Boden, alle drei hüpfen mit erhobenen Armen, Frau und Kind halten ihre Luftschlange in der Hand. Zum Schluss schütteln sich alle, die Schnipsel fallen ab und verlöschen, das Rohr sinkt und das Kind hüpft schon wieder.  
 *On the left a man in a party hat raises a fat yellow tube and counts down with three nods while the woman covers her ears and the child hops. After the bang and flash a fan of coloured confetti and two streamers shoot over everyone, a third dangles from the muzzle; the confetti flutters down, sticks to hats, shoulders and clothes and covers the floor, all three hop with raised arms, woman and child each holding a streamer. At the end everyone shakes it off, the pieces drop and fade, the tube sinks and the child is already hopping again.*
+
+**[`konfetti_ueberall`](konfetti_ueberall_64x16.gif)** · 70.4 KB · [Vorschau / preview](../vorschau/konfetti_ueberall_64x16_vorschau.gif)  
+Neujahrsmorgen: Überall liegt noch Konfetti. Papa findet es im Schuh, die Katze schüttelt sich eine bunte Wolke aus dem Fell – und der Staubsauger hat viel zu tun.  
+*On New Year's morning there is confetti everywhere: in dad's shoe, in the cat's fur, and the vacuum cleaner is busy.*
 
 **[`korken_mond`](korken_mond_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/korken_mond_64x16_vorschau.gif)  
 Plopp, der Sektkorken fliegt bis zum Mond und trifft ihn mitten aufs Auge. Der Mond spuckt ihn postwendend zurück.  

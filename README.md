@@ -703,6 +703,11 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`ziffern_tausch`](vorschau/ziffern_tausch_64x16_vorschau.gif) | Silvester | Die neue Ziffer | 57.6 |
 | [`sektpyramide`](vorschau/sektpyramide_64x16_vorschau.gif) | Silvester | Die Sektpyramide | 68.1 |
 | [`wecker_mitternacht`](vorschau/wecker_mitternacht_64x16_vorschau.gif) | Silvester | Der Hund feiert | 69.3 |
+| [`atemwolken`](vorschau/atemwolken_64x16_vorschau.gif) | Winter | Atemwolken | 36.5 |
+| [`pinguin_haltestelle`](vorschau/pinguin_haltestelle_64x16_vorschau.gif) | Winter | Die Haltestelle | 43.4 |
+| [`fisch_im_eis`](vorschau/fisch_im_eis_64x16_vorschau.gif) | Winter | Der Fisch im Eis | 38.4 |
+| [`geschirrberg`](vorschau/geschirrberg_64x16_vorschau.gif) | Silvester | Der Geschirrberg | 49.1 |
+| [`konfetti_ueberall`](vorschau/konfetti_ueberall_64x16_vorschau.gif) | Silvester | Konfetti überall | 70.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

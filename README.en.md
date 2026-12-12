@@ -702,6 +702,11 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`ziffern_tausch`](vorschau/ziffern_tausch_64x16_vorschau.gif) | New Year's Eve | The new digit | 57.6 |
 | [`sektpyramide`](vorschau/sektpyramide_64x16_vorschau.gif) | New Year's Eve | The champagne tower | 68.1 |
 | [`wecker_mitternacht`](vorschau/wecker_mitternacht_64x16_vorschau.gif) | New Year's Eve | The dog celebrates | 69.3 |
+| [`atemwolken`](vorschau/atemwolken_64x16_vorschau.gif) | Winter | Frosty breath | 36.5 |
+| [`pinguin_haltestelle`](vorschau/pinguin_haltestelle_64x16_vorschau.gif) | Winter | The bus stop | 43.4 |
+| [`fisch_im_eis`](vorschau/fisch_im_eis_64x16_vorschau.gif) | Winter | The fish in the ice | 38.4 |
+| [`geschirrberg`](vorschau/geschirrberg_64x16_vorschau.gif) | New Year's Eve | The mountain of dishes | 49.1 |
+| [`konfetti_ueberall`](vorschau/konfetti_ueberall_64x16_vorschau.gif) | New Year's Eve | Confetti everywhere | 70.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

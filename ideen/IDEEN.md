@@ -448,7 +448,7 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 384 | heimlich_fuettern | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund bettelt am Festtisch, Opa lässt heimlich etwas fallen | Opus 5.5 | eingespielt |
 | 385 | papierflocke | FEST_NEU | Weihnachtsstube | Papier falten, schneiden, aufklappen – eine Schneeflocke | Opus 5.5 | eingespielt |
 | 386 | wichtel_teelicht | FEST_NEU | Weihnachtsstube | Drei Wichtel wärmen sich die Hände am Teelicht wie am Lagerfeuer | Opus 5.5 | eingespielt |
-| 387 | brille_beschlagen | FEST_NEU | Weihnachtsmarkt | Beim ersten Schluck Glühwein beschlägt die Brille, er tastet sich durch den Markt |  | offen |
+| 387 | brille_beschlagen | FEST_NEU | Weihnachtsmarkt | Beim ersten Schluck Glühwein beschlägt die Brille, er tastet sich durch den Markt | Opus 5.5 | verworfen |
 | 388 | nachtschicht | FEST_NEU | Beim Weihnachtsmann | Die Wichtel schlafen über dem Spielzeug ein, bis der Wecker klingelt | Opus 5.5 | eingespielt |
 | 389 | papierrolle | FEST_NEU | Weihnachtsstube | Die Geschenkpapierrolle rollt davon, die Katze jagt hinterher | Opus 5.5 | eingespielt |
 | 390 | fenstersingen | FEST_NEU | Im verschneiten Dorf | Nachbarn singen von Fenster zu Fenster, eins nach dem anderen geht an | Opus 5.5 | eingespielt |
@@ -458,14 +458,14 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 394 | hirsch_lichter | WINTER_NEU | Tiere im Winterwald | Ein Hirsch verfängt sich in einer Lichterkette und leuchtet nun festlich | Opus 5.5 | eingespielt |
 | 395 | schneemann_kuehlschrank | WINTER_NEU | Tauwetter | Es taut, also zieht der Schneemann in den Kühlschrank | Opus 5.5 | eingespielt |
 | 396 | angel_stiefel | WINTER_NEU | Tiere im Winterwald | Beim Eisangeln beißt etwas Großes an – es ist ein Stiefel, darin ein Fisch | Opus 5.5 | eingespielt |
-| 397 | schneemann_sonne | WINTER_NEU | Tauwetter | Die Sonne kommt, der Schneemann setzt die Sonnenbrille auf und cremt sich ein |  | offen |
-| 398 | atemwolken | WINTER_NEU | Kinder im Schnee | Kinder machen in der Kälte Atemwolken, eine wird ein Herz |  | offen |
-| 399 | pinguin_haltestelle | WINTER_NEU | Hoher Norden | Pinguine warten an der Haltestelle, der Bus ist eine Eisscholle |  | offen |
-| 400 | walross_zaehne | WINTER_NEU | Hoher Norden | Ein Walross putzt sich gründlich die Stoßzähne |  | offen |
+| 397 | schneemann_sonne | WINTER_NEU | Tauwetter | Die Sonne kommt, der Schneemann setzt die Sonnenbrille auf und cremt sich ein | Opus 5.5 | verworfen |
+| 398 | atemwolken | WINTER_NEU | Kinder im Schnee | Kinder machen in der Kälte Atemwolken, eine wird ein Herz | Opus 5.5 | eingespielt |
+| 399 | pinguin_haltestelle | WINTER_NEU | Hoher Norden | Pinguine warten an der Haltestelle, der Bus ist eine Eisscholle | Opus 5.5 | eingespielt |
+| 400 | walross_zaehne | WINTER_NEU | Hoher Norden | Ein Walross putzt sich gründlich die Stoßzähne | Opus 5.5 | verworfen |
 | 401 | hund_auf_eis | WINTER_NEU | Kinder im Schnee | Der Hund läuft aufs Eis, seine Beine rutschen in alle Richtungen | Opus 5.5 | verworfen |
 | 402 | schnee_kragen | WINTER_NEU | Kinder im Schnee | Der Schnee vom Ast fällt genau in den Kragen | Opus 5.5 | verworfen |
-| 403 | zylinder_nest | WINTER_NEU | Tiere im Winterwald | Vögel bauen ihr Nest im Zylinder des Schneemanns |  | offen |
-| 404 | fisch_im_eis | WINTER_NEU | Tiere im Winterwald | Ein Fisch ist im Eis eingefroren, taut auf und schwimmt davon |  | offen |
+| 403 | zylinder_nest | WINTER_NEU | Tiere im Winterwald | Vögel bauen ihr Nest im Zylinder des Schneemanns | Opus 5.5 | verworfen |
+| 404 | fisch_im_eis | WINTER_NEU | Tiere im Winterwald | Ein Fisch ist im Eis eingefroren, taut auf und schwimmt davon | Opus 5.5 | eingespielt |
 | 405 | tarnung | WINTER_NEU | Tiere im Winterwald | Der Schneehase ist im Schnee unsichtbar, der Fuchs sucht vergeblich | Opus 5.5 | eingespielt |
 | 406 | pfuetze_gefroren | WINTER_NEU | Kinder im Schnee | Das Kind springt in die Pfütze – sie ist gefroren, es schlittert | Opus 5.5 | verworfen |
 | 407 | ast_katapult | WINTER_NEU | Tiere im Winterwald | Der Ast biegt sich unter dem Schnee, schnellt hoch und schleudert einen Vogel | Opus 5.5 | verworfen |
@@ -477,8 +477,8 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 413 | ziffern_tausch | SILVESTER_NEU | Silvesternacht | Ein Arbeiter tauscht um Mitternacht die großen Ziffern der Jahreszahl | Opus 5.5 | eingespielt |
 | 414 | kindermitternacht | SILVESTER_NEU | Silvesternacht | Die Kinder feiern schon um sieben ihre eigene Mitternacht und gehen ins Bett | Opus 5.5 | verworfen |
 | 415 | opa_uhr | SILVESTER_NEU | Silvesternacht | Opa stellt die Uhr vor, damit Mitternacht früher kommt | Opus 5.5 | verworfen |
-| 416 | geschirrberg | SILVESTER_NEU | Zwischen den Jahren | Nach der Feier türmt sich das Geschirr, die Spülmaschine ächzt |  | offen |
-| 417 | konfetti_ueberall | SILVESTER_NEU | Zwischen den Jahren | Am Neujahrsmorgen ist überall Konfetti: im Haar, im Schuh, im Kater |  | offen |
+| 416 | geschirrberg | SILVESTER_NEU | Zwischen den Jahren | Nach der Feier türmt sich das Geschirr, die Spülmaschine ächzt | Opus 5.5 | eingespielt |
+| 417 | konfetti_ueberall | SILVESTER_NEU | Zwischen den Jahren | Am Neujahrsmorgen ist überall Konfetti: im Haar, im Schuh, im Kater | Opus 5.5 | eingespielt |
 | 418 | sektpyramide | SILVESTER_NEU | Silvesternacht | Die Sektgläser-Pyramide wird gefüllt und sprudelt über | Opus 5.5 | eingespielt |
 | 419 | wecker_mitternacht | SILVESTER_NEU | Silvesternacht | Der Wecker klingelt um Mitternacht, alle schlafen – nur der Hund feiert | Opus 5.5 | eingespielt |
 
