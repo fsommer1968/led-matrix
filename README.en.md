@@ -693,6 +693,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`baeuchlings`](vorschau/baeuchlings_64x16_vorschau.gif) | Winter | Belly sliding | 63.8 |
 | [`hirsch_lichter`](vorschau/hirsch_lichter_64x16_vorschau.gif) | Winter | The festive deer | 72.8 |
 | [`schneemann_kuehlschrank`](vorschau/schneemann_kuehlschrank_64x16_vorschau.gif) | Winter | The fridge | 45.6 |
+| [`angel_stiefel`](vorschau/angel_stiefel_64x16_vorschau.gif) | Winter | The big catch | 41.5 |
+| [`tarnung`](vorschau/tarnung_64x16_vorschau.gif) | Winter | Perfect camouflage | 35.6 |
+| [`rauf_und_runter`](vorschau/rauf_und_runter_64x16_vorschau.gif) | Winter | Up and down | 39.2 |
+| [`eingeschneit_schlafen`](vorschau/eingeschneit_schlafen_64x16_vorschau.gif) | Winter | Snowed in | 41.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

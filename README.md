@@ -694,6 +694,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`baeuchlings`](vorschau/baeuchlings_64x16_vorschau.gif) | Winter | Bäuchlings | 63.8 |
 | [`hirsch_lichter`](vorschau/hirsch_lichter_64x16_vorschau.gif) | Winter | Das festliche Reh | 72.8 |
 | [`schneemann_kuehlschrank`](vorschau/schneemann_kuehlschrank_64x16_vorschau.gif) | Winter | Der Kühlschrank | 45.6 |
+| [`angel_stiefel`](vorschau/angel_stiefel_64x16_vorschau.gif) | Winter | Der große Fang | 41.5 |
+| [`tarnung`](vorschau/tarnung_64x16_vorschau.gif) | Winter | Perfekt getarnt | 35.6 |
+| [`rauf_und_runter`](vorschau/rauf_und_runter_64x16_vorschau.gif) | Winter | Rauf und runter | 39.2 |
+| [`eingeschneit_schlafen`](vorschau/eingeschneit_schlafen_64x16_vorschau.gif) | Winter | Eingeschneit | 41.4 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

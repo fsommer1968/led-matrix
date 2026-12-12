@@ -457,20 +457,20 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 393 | futterdieb | WINTER_NEU | Tiere im Winterwald | Ein Eichhörnchen plündert das Vogelhaus, die Meisen schimpfen | Opus 5.5 | verworfen |
 | 394 | hirsch_lichter | WINTER_NEU | Tiere im Winterwald | Ein Hirsch verfängt sich in einer Lichterkette und leuchtet nun festlich | Opus 5.5 | eingespielt |
 | 395 | schneemann_kuehlschrank | WINTER_NEU | Tauwetter | Es taut, also zieht der Schneemann in den Kühlschrank | Opus 5.5 | eingespielt |
-| 396 | angel_stiefel | WINTER_NEU | Tiere im Winterwald | Beim Eisangeln beißt etwas Großes an – es ist ein Stiefel, darin ein Fisch |  | offen |
+| 396 | angel_stiefel | WINTER_NEU | Tiere im Winterwald | Beim Eisangeln beißt etwas Großes an – es ist ein Stiefel, darin ein Fisch | Opus 5.5 | eingespielt |
 | 397 | schneemann_sonne | WINTER_NEU | Tauwetter | Die Sonne kommt, der Schneemann setzt die Sonnenbrille auf und cremt sich ein |  | offen |
 | 398 | atemwolken | WINTER_NEU | Kinder im Schnee | Kinder machen in der Kälte Atemwolken, eine wird ein Herz |  | offen |
 | 399 | pinguin_haltestelle | WINTER_NEU | Hoher Norden | Pinguine warten an der Haltestelle, der Bus ist eine Eisscholle |  | offen |
 | 400 | walross_zaehne | WINTER_NEU | Hoher Norden | Ein Walross putzt sich gründlich die Stoßzähne |  | offen |
-| 401 | hund_auf_eis | WINTER_NEU | Kinder im Schnee | Der Hund läuft aufs Eis, seine Beine rutschen in alle Richtungen |  | offen |
-| 402 | schnee_kragen | WINTER_NEU | Kinder im Schnee | Der Schnee vom Ast fällt genau in den Kragen |  | offen |
+| 401 | hund_auf_eis | WINTER_NEU | Kinder im Schnee | Der Hund läuft aufs Eis, seine Beine rutschen in alle Richtungen | Opus 5.5 | verworfen |
+| 402 | schnee_kragen | WINTER_NEU | Kinder im Schnee | Der Schnee vom Ast fällt genau in den Kragen | Opus 5.5 | verworfen |
 | 403 | zylinder_nest | WINTER_NEU | Tiere im Winterwald | Vögel bauen ihr Nest im Zylinder des Schneemanns |  | offen |
 | 404 | fisch_im_eis | WINTER_NEU | Tiere im Winterwald | Ein Fisch ist im Eis eingefroren, taut auf und schwimmt davon |  | offen |
-| 405 | tarnung | WINTER_NEU | Tiere im Winterwald | Der Schneehase ist im Schnee unsichtbar, der Fuchs sucht vergeblich |  | offen |
-| 406 | pfuetze_gefroren | WINTER_NEU | Kinder im Schnee | Das Kind springt in die Pfütze – sie ist gefroren, es schlittert |  | offen |
-| 407 | ast_katapult | WINTER_NEU | Tiere im Winterwald | Der Ast biegt sich unter dem Schnee, schnellt hoch und schleudert einen Vogel |  | offen |
-| 408 | rauf_und_runter | WINTER_NEU | Kinder im Schnee | Den Rodelberg hinauf dauert ewig, hinunter zwei Sekunden |  | offen |
-| 409 | eingeschneit_schlafen | WINTER_NEU | Hoher Norden | Huskys schlafen eingeschneit, nur die Nasen schauen heraus |  | offen |
+| 405 | tarnung | WINTER_NEU | Tiere im Winterwald | Der Schneehase ist im Schnee unsichtbar, der Fuchs sucht vergeblich | Opus 5.5 | eingespielt |
+| 406 | pfuetze_gefroren | WINTER_NEU | Kinder im Schnee | Das Kind springt in die Pfütze – sie ist gefroren, es schlittert | Opus 5.5 | verworfen |
+| 407 | ast_katapult | WINTER_NEU | Tiere im Winterwald | Der Ast biegt sich unter dem Schnee, schnellt hoch und schleudert einen Vogel | Opus 5.5 | verworfen |
+| 408 | rauf_und_runter | WINTER_NEU | Kinder im Schnee | Den Rodelberg hinauf dauert ewig, hinunter zwei Sekunden | Opus 5.5 | eingespielt |
+| 409 | eingeschneit_schlafen | WINTER_NEU | Hoher Norden | Huskys schlafen eingeschneit, nur die Nasen schauen heraus | Opus 5.5 | eingespielt |
 | 410 | katze_feuerwerk | SILVESTER_NEU | Silvesternacht | Die Katze am Fenster folgt jeder Rakete mit dem Kopf |  | offen |
 | 411 | korken_lampe | SILVESTER_NEU | Silvesternacht | Der Sektkorken knallt an die Lampe, die schaukelt lange |  | offen |
 | 412 | wunschballons | SILVESTER_NEU | Silvesternacht | Kinder lassen Luftballons mit Wünschen in den Nachthimmel steigen |  | offen |

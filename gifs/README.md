@@ -760,6 +760,10 @@ Briefe mit Flügeln fliegen durch die Polarnacht zum roten Briefkasten am Nordpo
 Der Alphornbläser holt tief Luft. Der Ton ist so gewaltig, dass der ganze Schnee vom Dach rutscht.  
 *The alphorn player takes a deep breath. The note is so mighty that all the snow slides off the roof.*
 
+**[`angel_stiefel`](angel_stiefel_64x16.gif)** · 41.5 KB · [Vorschau / preview](../vorschau/angel_stiefel_64x16_vorschau.gif)  
+Beim Eisangeln biegt sich die Rute: Etwas Großes hat angebissen! Der Opa zieht und zieht – heraus kommt ein alter Stiefel, und darin zappelt ein Fisch.  
+*Something big bites while ice fishing; grandpa pulls and pulls and lands an old boot with a fish wriggling inside.*
+
 **[`auerhahn`](auerhahn_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/auerhahn_64x16_vorschau.gif)  
 Im Morgenrot steht ein Auerhahn auf einem verschneiten Ast, links pickt eine braune Henne im Schnee. Er reckt den Hals, stellt den Schwanz Feder um Feder zum blaugrauen Rad auf und balzt mit klappendem Schnabel, Atemwölkchen und einem Flattersprung; die Henne dreht sich um, schaut zu und hüpft näher. Dann wendet sie sich ab, der Hahn schaut ihr nach und legt das Rad zusammen.  
 *At dawn a capercaillie stands on a snow-covered branch while a brown hen pecks in the snow to the left. He stretches his neck, raises his tail feather by feather into a blue-grey fan and displays with a clicking beak, puffs of breath and a flutter jump; the hen turns round, watches and hops closer. Then she turns away, and he looks after her and folds his fan.*
@@ -843,6 +847,10 @@ Der Eichelhäher versteckt seine Eicheln im Schnee. Hinter seinem Rücken gräbt
 **[`eichhoernchen`](eichhoernchen_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/eichhoernchen_64x16_vorschau.gif)  
 Ein Eichhörnchen hüpft über den verschneiten Waldboden und sucht seine versteckten Nüsse. An der ersten Stelle findet es nichts und kratzt sich ratlos am Ohr, an der zweiten findet es die Nuss und knabbert sie auf.  
 *A squirrel hops across the snowy forest floor looking for its hidden nuts. At the first spot it finds nothing and scratches its ear, at the second it finds the nut and nibbles it up.*
+
+**[`eingeschneit_schlafen`](eingeschneit_schlafen_64x16.gif)** · 41.4 KB · [Vorschau / preview](../vorschau/eingeschneit_schlafen_64x16_vorschau.gif)  
+Drei Huskys schlafen im Schneesturm, bis von ihnen nur noch drei Nasen aus der Schneedecke schauen. Am Morgen springen sie aus dem Schnee und schütteln sich.  
+*Three huskies sleep through a snowstorm until only their noses poke out, then leap up in the morning and shake off the snow.*
 
 **[`eis_peitsche`](eis_peitsche_64x16.gif)** · 67.7 KB · [Vorschau / preview](../vorschau/eis_peitsche_64x16_vorschau.gif)  
 Vier Kinder fassen sich auf dem Eis an den Händen und spielen Peitsche. Die Erste bremst, die Kette schwingt herum, und der Letzte saust in den Schneehaufen.  
@@ -1224,6 +1232,10 @@ Zwei schwarze Raben hüpfen im Dämmerlicht von links und rechts zu einer Nuss i
 Ein Räuchermännchen aus dem Erzgebirge mit hohem Hut und Pfeife steht auf der Fensterbank. Immer wieder glimmt es im Bauch auf, und ein Rauchkringel steigt aus seinem Mund und zieht davon.  
 *An incense smoker figure from the Ore Mountains with a tall hat and a pipe stands on the windowsill. Every so often it glows in its belly and a smoke ring rises from its mouth and drifts away.*
 
+**[`rauf_und_runter`](rauf_und_runter_64x16.gif)** · 39.2 KB · [Vorschau / preview](../vorschau/rauf_und_runter_64x16_vorschau.gif)  
+Ein Kind stapft mit dem Schlitten den Rodelberg hinauf, Schritt für Schritt, ganz langsam. Hinunter dauert es nur einen Augenblick – und gleich geht es wieder nach oben.  
+*A child trudges up the sledging hill ever so slowly, whizzes down in a moment, and starts climbing again.*
+
 **[`rehe`](rehe_64x16.gif)** · 69.0 KB · [Vorschau / preview](../vorschau/rehe_64x16_vorschau.gif)  
 Die Rehe scharren im Schnee nach Gras. Da knackt es – alle springen davon. Es war aber nur der kleine Hase.  
 *The deer scrape in the snow for grass. Something cracks – and they all leap away. But it was only the little hare.*
@@ -1531,6 +1543,10 @@ Ein Zauberer verwandelt ein Paket in einen Hasen, den Hasen in ein Schwein und d
 **[`szene_wer_jagt_wen`](szene_wer_jagt_wen_64x16.gif)** · 38.4 KB · [Vorschau / preview](../vorschau/szene_wer_jagt_wen_64x16_vorschau.gif)  
 Der Kater jagt die Maus, der Hund jagt den Kater, der Eisbär jagt den Hund. Und wer jagt den Eisbären? Die Maus.  
 *The cat chases the mouse, the dog chases the cat, the polar bear chases the dog. And who chases the polar bear? The mouse.*
+
+**[`tarnung`](tarnung_64x16.gif)** · 35.6 KB · [Vorschau / preview](../vorschau/tarnung_64x16_vorschau.gif)  
+Der Schneehase sitzt weiß im weißen Schnee, nur seine Augen blinzeln. Der Fuchs schnüffelt überall herum, findet nichts und trottet enttäuscht davon.  
+*A white snow hare hides in the white snow with only its eyes blinking, and the fox searches in vain and trots off.*
 
 **[`tauwetter`](tauwetter_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/tauwetter_64x16_vorschau.gif)  
 Ein großer Schneemann mit Zylinder steht zwischen zwei Tannen, im einsetzenden Regen wird er traurig und sackt Stufe um Stufe zusammen, bis nur noch der Kopf in einer blauen Pfütze steht. Ein Kind im gelben Regenmantel rennt herbei und winkt, das zweite hält den großen roten Schirm schräg über ihn; im Trockenen lacht er wieder und bekommt Schnee angepackt, bis er wieder ganz ist. Dann hört der Regen auf, der Schirm geht zu, die Kinder hüpfen und laufen heim.  
