@@ -102,6 +102,10 @@ Der Koch hebt den Deckel vom Bräter, und die Gans ahnt, was das bedeutet. Sie f
 Im Marktstand rührt der Händler mit roter Mütze hinter der großen Kupferpfanne über der blauen Gasflamme die Mandeln im Kreis, kleine Duftwölkchen steigen auf und eine rosa Duftwolke zieht nach rechts, wo ein Kind schnuppert, hüpft und zur Theke rennt. Der Händler schöpft dreimal Mandeln in die rot-weiß gestreifte Spitztüte im Ständer, reicht sie dem Kind und winkt. Das Kind geht mit der vollen Tüte davon, der Händler steckt eine neue Tüte auf und rührt weiter.  
 *Inside the market stall the vendor in a red cap stands behind the big copper pan over the blue gas flame and stirs the almonds in circles, small puffs of scent rise and a pink scent cloud drifts to the right, where a child sniffs, hops and runs to the counter. The vendor scoops almonds three times into the red-and-white striped paper cone in its stand, hands it to the child and waves. The child walks off with the full cone, the vendor puts up a new cone and goes back to stirring.*
 
+**[`geschenk_rollt`](geschenk_rollt_64x16.gif)** · 51.7 KB · [Vorschau / preview](../vorschau/geschenk_rollt_64x16_vorschau.gif)  
+Ein kugelrundes Geschenk fällt vom Schlitten und rollt den Hang hinunter, immer schneller. Der Wichtel rennt hinterher, bis eine Tanne es auffängt.  
+*A round present rolls down the hill faster and faster, the elf runs after it, and a fir tree catches it.*
+
 **[`geschenk_zu_gross`](geschenk_zu_gross_64x16.gif)** · 60.5 KB · [Vorschau / preview](../vorschau/geschenk_zu_gross_64x16_vorschau.gif)  
 Das Geschenk passt nicht durch die Tür. Es wird gedreht, geschoben und gezogen – plopp, ist es drin, und alle liegen am Boden.  
 *The present does not fit through the door. It is turned, pushed and pulled – pop, it is in, and everyone is lying on the floor.*
@@ -170,6 +174,10 @@ Nachts in der Weihnachtsbäckerei schleicht sich der Hund aus dem Körbchen und 
 Zwei Kinder entdecken die blaue Keksdose und öffnen sie voller Vorfreude. Drin ist nur Nähzeug – bis Mama mit echten Plätzchen kommt.  
 *Two kids open the blue cookie tin full of hope, but it only holds sewing things, until Mum brings real cookies.*
 
+**[`kerze_trick`](kerze_trick_64x16.gif)** · 36.1 KB · [Vorschau / preview](../vorschau/kerze_trick_64x16_vorschau.gif)  
+Das Kind pustet die vier Adventskerzen aus. Drei bleiben aus, aber die vierte flammt jedes Mal wieder auf – eine Scherzkerze.  
+*A child blows out the four Advent candles; three stay out, but the fourth flares up again every time.*
+
 **[`kerzenziehen`](kerzenziehen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/kerzenziehen_64x16_vorschau.gif)  
 In einer Bude mit Lichterkette stehen drei große Wachsbäder, rot, gelb und blau. Ein Kind mit grüner Bommelmütze taucht einen dünnen Docht erst ins rote, dann weniger tief ins gelbe und ins blaue Bad; die Kerze wird Schicht für Schicht dicker und bekommt drei bunte Bänder. Zum Schluss brennt sie, das Kind hüpft vor Freude und läuft mit ihr davon.  
 *In a stall with a string of lights stand three large wax baths, red, yellow and blue. A child in a green bobble hat dips a thin wick first into the red bath, then less deeply into the yellow and the blue; layer by layer the candle grows thicker and gets three coloured bands. Finally it is lit, the child hops for joy and runs off with it.*
@@ -201,6 +209,10 @@ Am Stand unter der Lichterkette zieht die Bäckerin mit der Spritztüte den Zuck
 **[`lebkuchenmann`](lebkuchenmann_64x16.gif)** · 57.1 KB · [Vorschau / preview](../vorschau/lebkuchenmann_64x16_vorschau.gif)  
 Der Ofen klingelt, das Blech mit den Lebkuchenmännern kommt heraus, und einer springt auf und läuft davon. Das Kind jagt ihn durch die Küche, doch am Ende liegt er wieder brav auf dem Blech.  
 *The oven rings, the tray of gingerbread men comes out, and one jumps up and runs off. The child chases him through the kitchen, but in the end he is lying on the tray again.*
+
+**[`leiter_stern`](leiter_stern_64x16.gif)** · 56.5 KB · [Vorschau / preview](../vorschau/leiter_stern_64x16_vorschau.gif)  
+Papa steigt auf die wacklige Leiter, um den leuchtenden Stern ins Fenster zu hängen; das Kind hält unten fest. Oben angekommen hängt er ihn auf – und der Stern strahlt.  
+*Dad climbs the wobbly ladder while the child holds it, and hangs up a shining star in the window.*
 
 **[`lichterduell`](lichterduell_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
 Zwei gleiche verschneite Giebelhäuser, davor die Nachbarn in Rot und in Blau, dazwischen der Mast mit dem Sicherungskasten: Abwechselnd stecken sie Lichter ein und jubeln – Dachkette, Stern auf dem First, Lichternetz über die Wand, Lichter an der Leitung, links in warmen, rechts in kalten Farben –, bis beide Häuser immer schneller um die Wette blinken. Dann funkt es am Kasten und alles ist dunkel: Man sieht nur Mond, Sterne und zwei Augenpaare, bis der linke Nachbar mit der Taschenlampe zum Kasten geht und die Sicherung wieder einlegt.  
@@ -317,6 +329,10 @@ Die ganze Matrix ist die Waschhalle, links und rechts parken eine blaue und eine
 **[`schmied`](schmied_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/schmied_64x16_vorschau.gif)  
 Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die auflodernden Flammen, bis er gelb glüht, und schlägt ihn dann am Amboss mit sechs Hammerschlägen unter sprühenden Funken zum Hufeisen. Er taucht das rot glühende Eisen in den Wassertrog, Dampf zischt auf, dann hält er das stahlblaue Hufeisen blinkend hoch und wirft es in die Kiste. Zum Schluss geht er zurück zur Esse und schiebt den nächsten Stab in die Glut.  
 *A blacksmith in a green tunic holds an iron bar into the flaring flames of the stone forge until it glows yellow, then hammers it on the anvil into a horseshoe with six blows while sparks fly. He plunges the red-hot shoe into the water trough, steam hisses up, then he holds up the steel-blue horseshoe as it glints and tosses it into the crate. Finally he walks back to the forge and pushes the next bar into the embers.*
+
+**[`schneemann_lichter`](schneemann_lichter_64x16.gif)** · 69.2 KB · [Vorschau / preview](../vorschau/schneemann_lichter_64x16_vorschau.gif)  
+Zwei Kinder wickeln dem Schneemann eine lange Lichterkette um den Bauch. Dann wird eingesteckt – und der Schneemann leuchtet bunt in der Nacht.  
+*Two kids wrap fairy lights around the snowman, plug them in, and he glows in every colour.*
 
 **[`schokobrunnen`](schokobrunnen_64x16.gif)** · 66.9 KB · [Vorschau / preview](../vorschau/schokobrunnen_64x16_vorschau.gif)  
 Am Schokoladenbrunnen werden Erdbeeren eingetaucht. Die Maus schaut von oben zu, rutscht ab und kommt als Schokoladenmaus wieder heraus.  
@@ -462,6 +478,10 @@ Nachts geht die winzige Wichteltür auf. Der Wichtel schleicht an der schlafende
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
 
+**[`wm_training`](wm_training_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/wm_training_64x16_vorschau.gif)  
+Der Weihnachtsmann trainiert für den engen Schornstein: Hanteln stemmen, schwitzen, Bauch einziehen. Dann springt er hinein – und passt genau.  
+*Santa lifts weights and pulls in his tummy for the narrow chimney, then jumps in and fits exactly.*
+
 **[`wunschflieger`](wunschflieger_64x16.gif)** · 45.2 KB · [Vorschau / preview](../vorschau/wunschflieger_64x16_vorschau.gif)  
 Ein Kind faltet seinen Wunschzettel zu einem Papierflieger und schickt ihn los. Er segelt über Dächer, Berge und das Meer bis zum Nordpol, wo der Weihnachtsmann ihn auffängt.  
 *A wish list folded into a paper plane glides over roofs, mountains and the sea to the North Pole, where Santa catches it.*
@@ -587,6 +607,10 @@ Opa mit weißem Bart und lila Strickjacke zeigt Mama und Kind eine Schallplatte,
 **[`orgel`](orgel_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/orgel_64x16_vorschau.gif)  
 Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. Es wird gespielt: Die Pfeifen leuchten im Takt eines Chorals und mehrerer Läufe auf.  
 *A church organ with silver pipes, a fir garland and two red candles. Music plays: the pipes light up in time with a chorale and several runs.*
+
+**[`paket_welpe`](paket_welpe_64x16.gif)** · 69.3 KB · [Vorschau / preview](../vorschau/paket_welpe_64x16_vorschau.gif)  
+Unter dem Christbaum wackelt ein Paket, es hüpft sogar ein Stück. Das Kind hebt den Deckel – und heraus springt ein Welpe.  
+*A parcel under the Christmas tree wobbles and hops, and when the lid comes off a puppy jumps out.*
 
 **[`papierberg`](papierberg_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/papierberg_64x16_vorschau.gif)  
 Wohnzimmer am Heiligabend: Links am Christbaum kniet ein Kind, reißt Päckchen um Päckchen auf und wirft das zerknüllte Geschenkpapier in hohem Bogen zu Papa im Sessel, um den der bunte Berg Stück für Stück wächst, bis er die Arme hochreißt und ganz darin verschwindet. Oben schauen nur noch zwei winkende Hände heraus, dann wackelt der Berg und platzt, das Papier fliegt nach allen Seiten davon, Papa jubelt mit hochgereckten Armen und das Kind hüpft. Zum Schluss sitzt er wieder ruhig da und das nächste Päckchen liegt bereit.  

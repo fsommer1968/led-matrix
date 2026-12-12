@@ -676,6 +676,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`sekt_schnee`](vorschau/sekt_schnee_64x16_vorschau.gif) | New Year's Eve | The forgotten bubbly | 23.3 |
 | [`netz_ueberlastet`](vorschau/netz_ueberlastet_64x16_vorschau.gif) | New Year's Eve | Network overloaded | 44.0 |
 | [`abreisskalender`](vorschau/abreisskalender_64x16_vorschau.gif) | New Year's Eve | The last page | 39.8 |
+| [`kerze_trick`](vorschau/kerze_trick_64x16_vorschau.gif) | Advent | The trick candle | 36.1 |
+| [`paket_welpe`](vorschau/paket_welpe_64x16_vorschau.gif) | Christmas | The wobbling parcel | 69.3 |
+| [`schneemann_lichter`](vorschau/schneemann_lichter_64x16_vorschau.gif) | Advent | The glowing snowman | 69.2 |
+| [`wm_training`](vorschau/wm_training_64x16_vorschau.gif) | Advent | Chimney training | 42.4 |
+| [`leiter_stern`](vorschau/leiter_stern_64x16_vorschau.gif) | Advent | The star in the window | 56.5 |
+| [`geschenk_rollt`](vorschau/geschenk_rollt_64x16_vorschau.gif) | Advent | The rolling present | 51.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

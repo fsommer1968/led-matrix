@@ -677,6 +677,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`sekt_schnee`](vorschau/sekt_schnee_64x16_vorschau.gif) | Silvester | Der vergessene Sekt | 23.3 |
 | [`netz_ueberlastet`](vorschau/netz_ueberlastet_64x16_vorschau.gif) | Silvester | Netz überlastet | 44.0 |
 | [`abreisskalender`](vorschau/abreisskalender_64x16_vorschau.gif) | Silvester | Das letzte Blatt | 39.8 |
+| [`kerze_trick`](vorschau/kerze_trick_64x16_vorschau.gif) | Advent | Die Scherzkerze | 36.1 |
+| [`paket_welpe`](vorschau/paket_welpe_64x16_vorschau.gif) | Weihnachten | Das wackelnde Paket | 69.3 |
+| [`schneemann_lichter`](vorschau/schneemann_lichter_64x16_vorschau.gif) | Advent | Der leuchtende Schneemann | 69.2 |
+| [`wm_training`](vorschau/wm_training_64x16_vorschau.gif) | Advent | Training für den Schornstein | 42.4 |
+| [`leiter_stern`](vorschau/leiter_stern_64x16_vorschau.gif) | Advent | Der Stern im Fenster | 56.5 |
+| [`geschenk_rollt`](vorschau/geschenk_rollt_64x16_vorschau.gif) | Advent | Das rollende Geschenk | 51.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

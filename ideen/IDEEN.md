@@ -424,6 +424,64 @@ wurden wieder gelöscht (Stand „verworfen“).
 | 368 | netz_ueberlastet | SILVESTER_NEU | Silvesternacht | Um Mitternacht schicken alle Neujahrsgrüße, die Nachrichten stauen sich in der Leitung | Opus 5.5 | eingespielt |
 | 369 | abreisskalender | SILVESTER_NEU | Silvesternacht | Das letzte Blatt des Abreißkalenders fliegt weg, darunter der 1. Januar | Opus 5.5 | eingespielt |
 
+## Achte Welle (12.12.2026): noch einmal 50
+
+Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan, die übrigen werden gelöscht
+(Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 370 | kerze_trick | FEST_NEU | Weihnachtsstube | Das Kind pustet die Adventskerzen aus, drei bleiben aus, die vierte geht immer wieder an | Opus 5.5 | eingespielt |
+| 371 | paket_welpe | WEIHNACHT_NEU | Heiligabend zu Hause | Ein Paket unter dem Baum wackelt und hüpft – heraus springt ein Welpe | Opus 5.5 | eingespielt |
+| 372 | schneemann_lichter | FEST_NEU | Im verschneiten Dorf | Kinder wickeln dem Schneemann eine Lichterkette um, er leuchtet bunt | Opus 5.5 | eingespielt |
+| 373 | wm_training | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann trainiert für den engen Schornstein: Hanteln, Bauch einziehen | Opus 5.5 | eingespielt |
+| 374 | plaetzchen_verbrannt | FEST_NEU | Weihnachtsbäckerei | Die Eieruhr klingelt zu spät, das erste Blech ist schwarz, das zweite goldbraun | Opus 5.5 | verworfen |
+| 375 | leiter_stern | FEST_NEU | Weihnachtsstube | Papa hängt auf der wackligen Leiter den Stern ins Fenster | Opus 5.5 | eingespielt |
+| 376 | engel_singstunde | FEST_NEU | Am Himmel | Ein kleiner Engel singt so schief, dass die Sterne wackeln; mit Übung klingt es schön | Opus 5.5 | verworfen |
+| 377 | geschenk_rollt | FEST_NEU | Beim Weihnachtsmann | Ein rundes Geschenk rollt den Hang hinunter, der Wichtel rennt hinterher | Opus 5.5 | eingespielt |
+| 378 | keks_tunken | FEST_NEU | Weihnachtsstube | Der Keks bricht beim Tunken im Kakao ab, eine Rettungsaktion mit dem Löffel folgt |  | offen |
+| 379 | glitzer | FEST_NEU | Weihnachtsstube | Das Kind bastelt mit Glitzer – danach glitzern Katze, Hund und Opa |  | offen |
+| 380 | hoher_ton | WEIHNACHT_NEU | Heilige Nacht | Die Sopranistin singt so hoch, dass ein Glas zerspringt |  | offen |
+| 381 | in_der_schneekugel | FEST_NEU | Im verschneiten Dorf | Von innen gesehen: in der Schneekugel ist es ruhig, bis jemand sie schüttelt |  | offen |
+| 382 | taschentuecher | FEST_NEU | Weihnachtsstube | Beim Weihnachtsfilm weinen alle, der Hund bringt die Taschentücher |  | offen |
+| 383 | karton_spiel | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind packt ein tolles Spielzeug aus und spielt lieber mit dem Karton |  | offen |
+| 384 | heimlich_fuettern | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund bettelt am Festtisch, Opa lässt heimlich etwas fallen |  | offen |
+| 385 | papierflocke | FEST_NEU | Weihnachtsstube | Papier falten, schneiden, aufklappen – eine Schneeflocke |  | offen |
+| 386 | wichtel_teelicht | FEST_NEU | Weihnachtsstube | Drei Wichtel wärmen sich die Hände am Teelicht wie am Lagerfeuer |  | offen |
+| 387 | brille_beschlagen | FEST_NEU | Weihnachtsmarkt | Beim ersten Schluck Glühwein beschlägt die Brille, er tastet sich durch den Markt |  | offen |
+| 388 | nachtschicht | FEST_NEU | Beim Weihnachtsmann | Die Wichtel schlafen über dem Spielzeug ein, bis der Wecker klingelt |  | offen |
+| 389 | papierrolle | FEST_NEU | Weihnachtsstube | Die Geschenkpapierrolle rollt davon, die Katze jagt hinterher |  | offen |
+| 390 | fenstersingen | FEST_NEU | Im verschneiten Dorf | Nachbarn singen von Fenster zu Fenster, eins nach dem anderen geht an |  | offen |
+| 391 | dose_versteckt | FEST_NEU | Weihnachtsbäckerei | Mama versteckt die Plätzchendose immer höher, die Kinder bauen einen Turm |  | offen |
+| 392 | baeuchlings | WINTER_NEU | Hoher Norden | Ein Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach |  | offen |
+| 393 | futterdieb | WINTER_NEU | Tiere im Winterwald | Ein Eichhörnchen plündert das Vogelhaus, die Meisen schimpfen |  | offen |
+| 394 | hirsch_lichter | WINTER_NEU | Tiere im Winterwald | Ein Hirsch verfängt sich in einer Lichterkette und leuchtet nun festlich |  | offen |
+| 395 | schneemann_kuehlschrank | WINTER_NEU | Tauwetter | Es taut, also zieht der Schneemann in den Kühlschrank |  | offen |
+| 396 | angel_stiefel | WINTER_NEU | Tiere im Winterwald | Beim Eisangeln beißt etwas Großes an – es ist ein Stiefel, darin ein Fisch |  | offen |
+| 397 | schneemann_sonne | WINTER_NEU | Tauwetter | Die Sonne kommt, der Schneemann setzt die Sonnenbrille auf und cremt sich ein |  | offen |
+| 398 | atemwolken | WINTER_NEU | Kinder im Schnee | Kinder machen in der Kälte Atemwolken, eine wird ein Herz |  | offen |
+| 399 | pinguin_haltestelle | WINTER_NEU | Hoher Norden | Pinguine warten an der Haltestelle, der Bus ist eine Eisscholle |  | offen |
+| 400 | walross_zaehne | WINTER_NEU | Hoher Norden | Ein Walross putzt sich gründlich die Stoßzähne |  | offen |
+| 401 | hund_auf_eis | WINTER_NEU | Kinder im Schnee | Der Hund läuft aufs Eis, seine Beine rutschen in alle Richtungen |  | offen |
+| 402 | schnee_kragen | WINTER_NEU | Kinder im Schnee | Der Schnee vom Ast fällt genau in den Kragen |  | offen |
+| 403 | zylinder_nest | WINTER_NEU | Tiere im Winterwald | Vögel bauen ihr Nest im Zylinder des Schneemanns |  | offen |
+| 404 | fisch_im_eis | WINTER_NEU | Tiere im Winterwald | Ein Fisch ist im Eis eingefroren, taut auf und schwimmt davon |  | offen |
+| 405 | tarnung | WINTER_NEU | Tiere im Winterwald | Der Schneehase ist im Schnee unsichtbar, der Fuchs sucht vergeblich |  | offen |
+| 406 | pfuetze_gefroren | WINTER_NEU | Kinder im Schnee | Das Kind springt in die Pfütze – sie ist gefroren, es schlittert |  | offen |
+| 407 | ast_katapult | WINTER_NEU | Tiere im Winterwald | Der Ast biegt sich unter dem Schnee, schnellt hoch und schleudert einen Vogel |  | offen |
+| 408 | rauf_und_runter | WINTER_NEU | Kinder im Schnee | Den Rodelberg hinauf dauert ewig, hinunter zwei Sekunden |  | offen |
+| 409 | eingeschneit_schlafen | WINTER_NEU | Hoher Norden | Huskys schlafen eingeschneit, nur die Nasen schauen heraus |  | offen |
+| 410 | katze_feuerwerk | SILVESTER_NEU | Silvesternacht | Die Katze am Fenster folgt jeder Rakete mit dem Kopf |  | offen |
+| 411 | korken_lampe | SILVESTER_NEU | Silvesternacht | Der Sektkorken knallt an die Lampe, die schaukelt lange |  | offen |
+| 412 | wunschballons | SILVESTER_NEU | Silvesternacht | Kinder lassen Luftballons mit Wünschen in den Nachthimmel steigen |  | offen |
+| 413 | ziffern_tausch | SILVESTER_NEU | Silvesternacht | Ein Arbeiter tauscht um Mitternacht die großen Ziffern der Jahreszahl |  | offen |
+| 414 | kindermitternacht | SILVESTER_NEU | Silvesternacht | Die Kinder feiern schon um sieben ihre eigene Mitternacht und gehen ins Bett |  | offen |
+| 415 | opa_uhr | SILVESTER_NEU | Silvesternacht | Opa stellt die Uhr vor, damit Mitternacht früher kommt |  | offen |
+| 416 | geschirrberg | SILVESTER_NEU | Zwischen den Jahren | Nach der Feier türmt sich das Geschirr, die Spülmaschine ächzt |  | offen |
+| 417 | konfetti_ueberall | SILVESTER_NEU | Zwischen den Jahren | Am Neujahrsmorgen ist überall Konfetti: im Haar, im Schuh, im Kater |  | offen |
+| 418 | sektpyramide | SILVESTER_NEU | Silvesternacht | Die Sektgläser-Pyramide wird gefüllt und sprudelt über |  | offen |
+| 419 | wecker_mitternacht | SILVESTER_NEU | Silvesternacht | Der Wecker klingelt um Mitternacht, alle schlafen – nur der Hund feiert |  | offen |
+
 ## Für die nächste Saison (12.12.2026): gebaut, noch nicht im Wechselplan
 
 Diese sieben sind fertig (Modul, GIF, Vorschau), laufen in dieser Saison aber nicht. Zum Aufnehmen den Stand auf
