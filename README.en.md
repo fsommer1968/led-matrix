@@ -638,6 +638,44 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`paketnachbar`](vorschau/paketnachbar_64x16_vorschau.gif) | Advent | The parcel neighbour | 61.7 |
 | [`raumstation`](vorschau/raumstation_64x16_vorschau.gif) | Advent | Christmas on the space station | 70.3 |
 | [`flockenfabrik`](vorschau/flockenfabrik_64x16_vorschau.gif) | Advent | The snowflake factory | 60.7 |
+| [`keksdose_naehzeug`](vorschau/keksdose_naehzeug_64x16_vorschau.gif) | Advent | The cookie tin | 61.7 |
+| [`lichterkette_birne`](vorschau/lichterkette_birne_64x16_vorschau.gif) | Advent | The one broken bulb | 41.6 |
+| [`lastenrad_baum`](vorschau/lastenrad_baum_64x16_vorschau.gif) | Advent | The tree on the cargo bike | 63.8 |
+| [`krippe_dino`](vorschau/krippe_dino_64x16_vorschau.gif) | Christmas | The dino in the nativity scene | 73.6 |
+| [`rauchmelder`](vorschau/rauchmelder_64x16_vorschau.gif) | Advent | The smoke alarm | 49.3 |
+| [`stiefel_riesig`](vorschau/stiefel_riesig_64x16_vorschau.gif) | Advent | The giant boot | 65.3 |
+| [`paketdrohne`](vorschau/paketdrohne_64x16_vorschau.gif) | Advent | The delivery drone | 60.3 |
+| [`videoanruf`](vorschau/videoanruf_64x16_vorschau.gif) | Christmas | Video call with Grandma | 61.7 |
+| [`wunschflieger`](vorschau/wunschflieger_64x16_vorschau.gif) | Advent | The wish plane | 45.2 |
+| [`pauker`](vorschau/pauker_64x16_vorschau.gif) | Christmas | The timpanist | 73.4 |
+| [`tassenpfand`](vorschau/tassenpfand_64x16_vorschau.gif) | Advent | The tower of mugs | 65.4 |
+| [`strafzettel`](vorschau/strafzettel_64x16_vorschau.gif) | Advent | The parking ticket | 59.5 |
+| [`rentier_niest`](vorschau/rentier_niest_64x16_vorschau.gif) | Advent | Bless you! | 68.6 |
+| [`baum_treppenhaus`](vorschau/baum_treppenhaus_64x16_vorschau.gif) | Advent | The tree on a rope | 72.9 |
+| [`tv_kamin`](vorschau/tv_kamin_64x16_vorschau.gif) | Advent | The TV fireplace | 39.2 |
+| [`ausziehtisch`](vorschau/ausziehtisch_64x16_vorschau.gif) | Christmas | The extending table | 29.4 |
+| [`milch_kekse`](vorschau/milch_kekse_64x16_vorschau.gif) | Christmas | Milk and cookies | 61.2 |
+| [`landebahn`](vorschau/landebahn_64x16_vorschau.gif) | Advent | The runway | 70.9 |
+| [`selfie`](vorschau/selfie_64x16_vorschau.gif) | Advent | The selfie | 59.0 |
+| [`hausakku_licht`](vorschau/hausakku_licht_64x16_vorschau.gif) | Advent | The home battery at night | 54.3 |
+| [`waermepumpe`](vorschau/waermepumpe_64x16_vorschau.gif) | Winter | The heat pump defrosts | 58.1 |
+| [`wallbox_schnee`](vorschau/wallbox_schnee_64x16_vorschau.gif) | Winter | Charging in the snow | 70.5 |
+| [`karottendieb`](vorschau/karottendieb_64x16_vorschau.gif) | Winter | The carrot thief | 57.2 |
+| [`eis_peitsche`](vorschau/eis_peitsche_64x16_vorschau.gif) | Winter | Crack the whip | 67.7 |
+| [`laufhilfe_pinguin`](vorschau/laufhilfe_pinguin_64x16_vorschau.gif) | Winter | The penguin skating aid | 66.3 |
+| [`streusalz`](vorschau/streusalz_64x16_vorschau.gif) | Winter | The road salt | 44.1 |
+| [`eiszapfen_xylophon`](vorschau/eiszapfen_xylophon_64x16_vorschau.gif) | Winter | The icicle xylophone | 44.7 |
+| [`rodeln_badewanne`](vorschau/rodeln_badewanne_64x16_vorschau.gif) | Winter | Sledging in a bathtub | 49.2 |
+| [`curling`](vorschau/curling_64x16_vorschau.gif) | Winter | Curling | 73.2 |
+| [`heizung_entlueften`](vorschau/heizung_entlueften_64x16_vorschau.gif) | Winter | Bleeding the radiator | 30.7 |
+| [`ente_eis`](vorschau/ente_eis_64x16_vorschau.gif) | Winter | Landing on ice | 32.5 |
+| [`hund_ohrenschuetzer`](vorschau/hund_ohrenschuetzer_64x16_vorschau.gif) | New Year's Eve | Earmuffs for the dog | 60.2 |
+| [`gym_januar`](vorschau/gym_januar_64x16_vorschau.gif) | New Year's Eve | New Year's resolutions | 72.5 |
+| [`luftschlangen`](vorschau/luftschlangen_64x16_vorschau.gif) | New Year's Eve | Party streamers | 70.8 |
+| [`welcher_tag`](vorschau/welcher_tag_64x16_vorschau.gif) | New Year's Eve | What day is it? | 45.8 |
+| [`sekt_schnee`](vorschau/sekt_schnee_64x16_vorschau.gif) | New Year's Eve | The forgotten bubbly | 23.3 |
+| [`netz_ueberlastet`](vorschau/netz_ueberlastet_64x16_vorschau.gif) | New Year's Eve | Network overloaded | 44.0 |
+| [`abreisskalender`](vorschau/abreisskalender_64x16_vorschau.gif) | New Year's Eve | The last page | 39.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

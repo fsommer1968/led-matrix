@@ -110,19 +110,54 @@ def stand_schreiben(text, pfad=STAND):
     os.replace(tmp, pfad)
 
 
-# Was gerade wirklich auf der Matrix ist (Kurzname), für die Ansage am Anrufbeantworter (matrix_ansage.py)
+# Für die Ansage am Anrufbeantworter (matrix_ansage.py): was gerade wirklich auf der Matrix ist (Kurzname),
+# was gerade hochgeladen wird (damit die Ansage schon parallel entsteht) und was als Nächstes im Plan steht.
 LAEUFT = os.environ.get("MATRIX_LAEUFT", "/var/lib/matrix-waechter/laeuft")
+KOMMT = os.environ.get("MATRIX_KOMMT", "/var/lib/matrix-waechter/kommt")
+VORSCHAU = os.environ.get("MATRIX_VORSCHAU", "/var/lib/matrix-waechter/vorschau.json")
 
 
 def laeuft_schreiben(pfad, ziel=None):
     """Kurznamen des GIFs `pfad` ablegen, wenn er sich geändert hat. Nur eine Auskunft für die Ansage:
     ein Fehler hier darf den Wächter nie aufhalten."""
-    name = re.sub(r"(_64x16)?\.gif$", "", os.path.basename(pfad))
+    name = kurzname(pfad)
     try:
         if stand_lesen(ziel or LAEUFT) != name:
             stand_schreiben(name, ziel or LAEUFT)
     except OSError as e:
         log.warning("%s nicht geschrieben: %s", ziel or LAEUFT, e)
+
+
+def kurzname(pfad):
+    return re.sub(r"(_64x16)?\.gif$", "", os.path.basename(pfad))
+
+
+def vorschau(jetzt=None, anzahl=2, wechsel=None):
+    """Die nächsten `anzahl` Plätze des Plans, an denen die Matrix an ist: [(Zeitpunkt, Kurzname), …]."""
+    import datetime
+    jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
+    aus = []
+    for tag in range(2):
+        d = jetzt.date() + datetime.timedelta(days=tag)
+        zeiten = {datetime.datetime.combine(d, z, tzinfo=jetzt.tzinfo) for z in _uhrzeiten(wechsel or GIF_WECHSEL)}
+        zeiten |= {von for von, _bis in matrix_zeitplan.fenster(d)}     # Einschalten zwischen zwei Wechseln
+        for t in sorted(zeiten):
+            if t > jetzt and matrix_zeitplan.soll_an(t):
+                aus.append((t, kurzname(regie_gif(t, wechsel) or gif_jetzt(t, wechsel=wechsel))))
+                if len(aus) >= anzahl:
+                    return aus
+    return aus
+
+
+def vorschau_schreiben(jetzt=None, ziel=None):
+    """vorschau() als JSON ablegen, wenn sie sich geändert hat; Fehler halten den Wächter nie auf."""
+    ziel = ziel or VORSCHAU
+    try:
+        inhalt = json.dumps([{"ab": t.isoformat(timespec="seconds"), "name": n} for t, n in vorschau(jetzt)])
+        if stand_lesen(ziel) != inhalt:
+            stand_schreiben(inhalt, ziel)
+    except Exception as e:                      # nur eine Auskunft: nie den Wächter anhalten
+        log.warning("%s nicht geschrieben: %s", ziel, text(e))
 
 
 def naechste_pause(fehlversuche, grund=SCAN_ABSTAND, hoechstens=PAUSE_MAX):
@@ -565,6 +600,7 @@ async def main():
             await asyncio.sleep(max(0.0, (beginn - datetime.datetime.now(zone)).total_seconds()))
             log.info("Phasenbeginn %s", beginn.strftime("%d.%m.%Y %H:%M:%S"))
         pfad = sonder_gif() or regie_gif() or gif_jetzt()
+        vorschau_schreiben()
         daten = gif_holen(pfad, cache)          # liest neu, wenn sich die Datei geändert hat
         if name and daten is None:              # fehlt/zu groß: nichts hochladen
             name = None
@@ -594,6 +630,7 @@ async def main():
                     await schlafen(naechste_pause(0), sonder)
                     continue
                 log.info("%s: lade %s hoch (%s)", name, os.path.basename(pfad), soll)
+                laeuft_schreiben(pfad, KOMMT)   # die Ansage entsteht schon, während hochgeladen wird
                 if await einmal_hochladen(name, komprimiert, hell):
                     stand_schreiben(soll)
                     laeuft_schreiben(pfad)

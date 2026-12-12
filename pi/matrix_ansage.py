@@ -9,6 +9,11 @@ Die Ansage hat drei Teile mit kurzer Pause dazwischen:
 Ist die Matrix nach Zeitplan aus, sagt die Ansage das und nennt die nächste Einschaltzeit.
 Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
 
+Die Sprachausgabe dauert etwa so lange wie die Ansage selbst (12–33 s), das Hochladen auf die Box unter 1 s.
+Deshalb entsteht die Ansage vorher: für die nächsten Plätze des Wechselplans (vorschau.json vom Wächter) und,
+sobald der Wächter mit dem Hochladen auf die Matrix beginnt, für das, was gerade kommt (kommt). Fertige
+Ansagen liegen in ANSAGE_SPEICHER; wechselt die Matrix, geht die Ansage in unter einer Sekunde auf die Box.
+
 Hochgeladen wird wie in der Weboberfläche (POST /cgi-bin/firmwarecfg). Dafür braucht der Benutzer das
 Recht „FRITZ!Box Einstellungen“. Ohne das Recht antwortet die Box nur mit einem leeren „200“ und verwirft
 die Datei. Benutzer: ANSAGE_BENUTZER/ANSAGE_PASSWORT (/etc/matrix-ansage.env), sonst der Benutzer des
@@ -52,9 +57,13 @@ PAUSE = float(E("ANSAGE_PAUSE", "0.5"))
 PAUSE_EINLEITUNG = float(E("ANSAGE_PAUSE_EINLEITUNG", "0.4"))     # nach „Die Anzeige zeigt jetzt:“ (12.12.2026)
 PAUSE_SATZ = float(E("ANSAGE_PAUSE_SATZ", "0.35"))
 PAUSE_KOMMA = float(E("ANSAGE_PAUSE_KOMMA", "0.2"))
-TAKT = int(E("ANSAGE_TAKT", "10"))
-ABSTAND = int(E("ANSAGE_ABSTAND", "30"))                          # s: höchstens so oft hochladen
+TAKT = float(E("ANSAGE_TAKT", "2"))                               # s: liest dabei nur lokale Dateien
+ABSTAND = int(E("ANSAGE_ABSTAND", "10"))                          # s: höchstens so oft hochladen
 LAEUFT = E("MATRIX_LAEUFT", "/var/lib/matrix-waechter/laeuft")
+KOMMT = E("MATRIX_KOMMT", "/var/lib/matrix-waechter/kommt")
+VORSCHAU = E("MATRIX_VORSCHAU", "/var/lib/matrix-waechter/vorschau.json")
+SPEICHER = E("ANSAGE_SPEICHER", "/var/lib/matrix-waechter/ansagen")
+SPEICHER_MAX = int(E("ANSAGE_SPEICHER_MAX", "40"))                # fertige Ansagen (je 0,5–2 MB)
 GEMERKT = E("ANSAGE_GEMERKT", "/var/lib/matrix-waechter/ansage.json")
 GIF_ORDNER = E("MATRIX_GIF_ORDNER", "/opt/matrix/gifs")
 BESCHREIBUNG = E("WUNSCH_BESCHREIBUNG", os.path.join(GIF_ORDNER, "README.md"))
@@ -289,14 +298,62 @@ class Box:
             raise (ZugangFehler if "Recht" in fehler else AnsageFehler)(f"Ansage nicht gespeichert: {fehler}")
 
 
-# ── Dienst ─────────────────────────────────────────────────────────
-def laeuft_lesen():
+# ── Speicher fertiger Ansagen ──────────────────────────────────────
+def speicher_pfad(teile):
+    """Datei für genau diesen Text mit genau dieser Stimme, diesem Tempo und diesen Pausen."""
+    kennung = json.dumps([teile, TTS_MODELL, TTS_STIMME, TEMPO, PAUSE_EINLEITUNG, PAUSE, PAUSE_SATZ, PAUSE_KOMMA],
+                         ensure_ascii=False)
+    return os.path.join(SPEICHER, hashlib.sha256(kennung.encode()).hexdigest()[:24] + ".wav")
+
+
+def ansage_holen(teile, erzeugen=None):
+    """(WAV, schon fertig?) – aus dem Speicher oder neu erzeugt und abgelegt."""
+    pfad = speicher_pfad(teile)
     try:
-        with open(LAEUFT, encoding="utf-8") as f:
+        with open(pfad, "rb") as f:
+            wav = f.read()
+        os.utime(pfad)                          # zuletzt gebraucht: bleibt beim Aufräumen
+        return wav, True
+    except OSError:
+        pass
+    wav = (erzeugen or ansage_wav)(teile)
+    os.makedirs(SPEICHER, exist_ok=True)
+    with open(pfad + ".neu", "wb") as f:
+        f.write(wav)
+    os.replace(pfad + ".neu", pfad)
+    aufraeumen()
+    return wav, False
+
+
+def aufraeumen(behalten=None):
+    """Nur die zuletzt gebrauchten SPEICHER_MAX Ansagen behalten."""
+    dateien = sorted((os.path.join(SPEICHER, n) for n in os.listdir(SPEICHER) if n.endswith(".wav")),
+                     key=os.path.getmtime, reverse=True)
+    for p in dateien[SPEICHER_MAX if behalten is None else behalten:]:
+        os.remove(p)
+
+
+# ── Dienst ─────────────────────────────────────────────────────────
+def name_lesen(pfad):
+    try:
+        with open(pfad, encoding="utf-8") as f:
             name = f.read().strip()
     except OSError:
         return None
     return name if re.fullmatch(r"[a-z0-9_]+", name) else None
+
+
+def laeuft_lesen():
+    return name_lesen(LAEUFT)
+
+
+def vorschau_lesen():
+    """Kurznamen der nächsten Plätze im Plan (vom Wächter)."""
+    try:
+        with open(VORSCHAU, encoding="utf-8") as f:
+            return [e["name"] for e in json.load(f) if re.fullmatch(r"[a-z0-9_]+", str(e.get("name", "")))]
+    except (OSError, ValueError, TypeError, AttributeError):
+        return []
 
 
 def gemerkt_lesen():
@@ -329,21 +386,44 @@ class Dienst:
         return texte(name, beschreibungen(), jetzt)
 
     def runde(self, jetzt=None):
+        """Ansage hochladen, wenn sich etwas geändert hat; sonst eine kommende vorbereiten.
+        → "hochgeladen", "vorbereitet" oder None."""
+        jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
         teile = self.soll(jetzt)
-        if teile is None or teile == gemerkt_lesen() or time.monotonic() - self.letzter < ABSTAND:
-            return False
+        if teile is None or teile == gemerkt_lesen():
+            return "vorbereitet" if self.vorbereiten(jetzt) else None
+        if time.monotonic() - self.letzter < ABSTAND:
+            return None
         self.letzter = time.monotonic()
         t0 = time.monotonic()
-        wav = ansage_wav(teile)
+        wav, fertig = ansage_holen(teile)
+        t1 = time.monotonic()
         self.box.hochladen(wav)
         gemerkt_schreiben(teile)
-        log.info("Ansage hochgeladen (%.0f s Ansage, %.0f s Arbeit): %s", wav_sekunden(wav),
-                 time.monotonic() - t0, " / ".join(teile)[:160])
-        return True
+        log.info("Ansage hochgeladen nach %.1f s (%s, Box %.1f s, Ansage %.0f s): %s", time.monotonic() - t0,
+                 "war vorbereitet" if fertig else f"Sprachausgabe {t1 - t0:.0f} s", time.monotonic() - t1,
+                 wav_sekunden(wav), " / ".join(teile)[:160])
+        return "hochgeladen"
+
+    def vorbereiten(self, jetzt):
+        """Eine Ansage für das, was gleich kommt (Upload läuft) oder als Nächstes im Plan steht, erzeugen und
+        ablegen; höchstens eine je Runde, damit ein Wechsel nie lange warten muss. True = etwas erzeugt."""
+        beschr = beschreibungen()
+        for name in [name_lesen(KOMMT)] + vorschau_lesen():
+            if name in NICHT_ANSAGEN or not beschr.get(name):
+                continue
+            teile = texte(name, beschr, jetzt, an=True)
+            if os.path.exists(speicher_pfad(teile)):
+                continue
+            t0 = time.monotonic()
+            ansage_holen(teile)
+            log.info("Ansage für %s vorbereitet (%.0f s)", name, time.monotonic() - t0)
+            return True
+        return False
 
     def lauf(self):
-        log.info("Ansage-Dienst gestartet: Anrufbeantworter „%s“, Stimme %s, alle %d s", self.box.ab_name,
-                 TTS_MODELL.rsplit("/", 1)[-1], TAKT)
+        log.info("Ansage-Dienst gestartet: Anrufbeantworter „%s“, Stimme %s, alle %g s, Vorrat in %s",
+                 self.box.ab_name, TTS_MODELL.rsplit("/", 1)[-1], TAKT, SPEICHER)
         gemeldet = None
         while True:
             pause = TAKT
@@ -397,7 +477,7 @@ def main(a):
         if not teile:
             print("gerade läuft die Rufnummer oder ein Fragezeichen – später noch einmal")
             return 1
-        Box().hochladen(ansage_wav(teile))
+        Box().hochladen(ansage_holen(teile)[0])
         gemerkt_schreiben(teile)
         print("hochgeladen:", " / ".join(teile))
     else:

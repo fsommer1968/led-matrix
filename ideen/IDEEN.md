@@ -366,6 +366,64 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 311 | raumstation | FEST_NEU | Am Himmel | Auf der Raumstation winkt ein Astronaut mit Weihnachtsmütze und schickt ein Geschenk zur Erde | Opus 5.5 | eingespielt |
 | 312 | flockenfabrik | FEST_NEU | Am Himmel | In der Wolke stanzen Wichtel Schneeflocken, eine wird ein Herz | Opus 5.5 | eingespielt |
 
+## Siebte Welle (12.12.2026): Advent, Weihnachten, Winter und Silvester
+
+Alle 50 gebaut und streng geprüft; nur die besten kamen in den Wechselplan, die übrigen zwölf
+wurden wieder gelöscht (Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 320 | keksdose_naehzeug | FEST_NEU | Weihnachtsstube | Die Kinder öffnen erwartungsvoll die blaue Keksdose – drin ist nur Nähzeug | Opus 5.5 | eingespielt |
+| 321 | lichterkette_birne | FEST_NEU | Weihnachtsstube | Eine Birne ist kaputt, die ganze Kette dunkel; Birne für Birne wird getauscht, bei der letzten geht alles an | Opus 5.5 | eingespielt |
+| 322 | lastenrad_baum | FEST_NEU | Im verschneiten Dorf | Der Christbaum fährt auf dem Lastenrad heim und ragt quer über die Straße | Opus 5.5 | eingespielt |
+| 323 | krippe_dino | WEIHNACHT_NEU | Heiligabend zu Hause | Ein Kind stellt einen Dinosaurier zu Ochs und Esel in die Krippe, der Esel rückt beiseite | Opus 5.5 | eingespielt |
+| 324 | rauchmelder | FEST_NEU | Weihnachtsstube | Die vierte Kerze brennt, der Rauchmelder piept, Opa wedelt mit dem Handtuch | Opus 5.5 | eingespielt |
+| 325 | stiefel_riesig | FEST_NEU | Im verschneiten Dorf | Zum Nikolaus steht ein riesiger Gummistiefel vor der Tür, der Nikolaus kratzt sich am Kopf | Opus 5.5 | eingespielt |
+| 326 | paketdrohne | FEST_NEU | Beim Weihnachtsmann | Eine Lieferdrohne bringt die Geschenke, die Rentiere schauen beleidigt | Opus 5.5 | eingespielt |
+| 327 | videoanruf | WEIHNACHT_NEU | Heiligabend zu Hause | Die Familie hält das Tablet für Oma hoch, die sieht nur Decke und Nasenlöcher | Opus 5.5 | eingespielt |
+| 328 | wunschflieger | FEST_NEU | Am Himmel | Der Wunschzettel fliegt als Papierflieger über Berge und Meer zum Nordpol | Opus 5.5 | eingespielt |
+| 329 | pauker | WEIHNACHT_NEU | Heilige Nacht | Beim Weihnachtsoratorium nickt der Pauker ein und haut einen Takt zu spät mit voller Wucht drauf | Opus 5.5 | eingespielt |
+| 330 | tassenpfand | FEST_NEU | Weihnachtsmarkt | Am Glühweinstand sammelt jemand Pfandtassen, der Turm wird höher und wankt | Opus 5.5 | eingespielt |
+| 331 | strafzettel | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann parkt den Schlitten in zweiter Reihe und bekommt einen Strafzettel | Opus 5.5 | eingespielt |
+| 332 | rentier_niest | FEST_NEU | Beim Weihnachtsmann | Ein Rentier niest im Flug, der Schlitten macht einen Satz, Geschenke purzeln | Opus 5.5 | eingespielt |
+| 333 | baum_treppenhaus | FEST_NEU | Im verschneiten Dorf | Der Christbaum wird am Seil in den vierten Stock gezogen und bleibt am Balkon hängen | Opus 5.5 | eingespielt |
+| 334 | tv_kamin | FEST_NEU | Weihnachtsstube | Der Fernseher zeigt ein Kaminfeuer, die Katze legt sich zufrieden davor | Opus 5.5 | eingespielt |
+| 335 | wuerstchen | WEIHNACHT_NEU | Heiligabend zu Hause | Kartoffelsalat mit Würstchen: die Würstchen hüpfen aus dem Topf und fliehen | Opus 5.5 | verworfen |
+| 336 | ausziehtisch | WEIHNACHT_NEU | Heiligabend zu Hause | Immer mehr Verwandte kommen, der Tisch wird ausgezogen, bis er aus dem Bild ragt | Opus 5.5 | eingespielt |
+| 337 | landebahn | FEST_NEU | Beim Weihnachtsmann | Wichtel weisen den Schlitten mit Leuchtkellen auf einer Dach-Landebahn ein | Opus 5.5 | eingespielt |
+| 338 | selfie | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann macht ein Selfie mit den Rentieren, der Blitz blendet alle | Opus 5.5 | eingespielt |
+| 339 | hausakku_licht | FEST_NEU | Im verschneiten Dorf | Die Lichterketten laufen am Hausakku, der Balken sinkt; am Morgen füllt ihn die Sonne wieder | Opus 5.5 | eingespielt |
+| 340 | bueroweihnacht | FEST_NEU | Weihnachtsstube | Büro-Weihnachtsfeier: der Chef tanzt mit Rentiergeweih, der Kopierer druckt Sterne | Opus 5.5 | verworfen |
+| 341 | tuerchen_leer | FEST_NEU | Weihnachtsstube | Das Kind öffnet Türchen 13 – leer, Papa kaut verdächtig | Opus 5.5 | verworfen |
+| 342 | milch_kekse | WEIHNACHT_NEU | Heiligabend zu Hause | Milch und Kekse für den Weihnachtsmann: der Hund ist schneller, der Weihnachtsmann findet Krümel | Opus 5.5 | eingespielt |
+| 343 | waermepumpe | WINTER_NEU | Im verschneiten Dorf | Die Wärmepumpe vereist, taut mit einer Dampfwolke ab, die Nachbarskatze wärmt sich daran | Opus 5.5 | eingespielt |
+| 344 | wallbox_schnee | WINTER_NEU | Im verschneiten Dorf | Das E-Auto lädt im Schneetreiben an der Wallbox, daneben wächst der Schneemann mit | Opus 5.5 | eingespielt |
+| 345 | wintergrillen | WINTER_NEU | Im verschneiten Dorf | Papa grillt mit Stirnlampe im Schnee, die Familie schaut warm vom Fenster aus zu | Opus 5.5 | verworfen |
+| 346 | karottendieb | WINTER_NEU | Tiere im Winterwald | Ein Hase klaut dem Schneemann die Nase | Opus 5.5 | eingespielt |
+| 347 | eis_peitsche | WINTER_NEU | Kinder im Schnee | Eine Kette Schlittschuhläufer spielt Peitsche, der Letzte fliegt in den Schneehaufen | Opus 5.5 | eingespielt |
+| 348 | laufhilfe_pinguin | WINTER_NEU | Kinder im Schnee | Ein Kind lernt mit der Pinguin-Laufhilfe Schlittschuhlaufen und überholt am Ende alle | Opus 5.5 | eingespielt |
+| 349 | streusalz | WINTER_NEU | Im verschneiten Dorf | Der Hausmeister streut sorgfältig Salz und rutscht trotzdem aus | Opus 5.5 | eingespielt |
+| 350 | eiszapfen_xylophon | WINTER_NEU | Kinder im Schnee | Ein Kind spielt auf den Eiszapfen an der Dachrinne eine Melodie | Opus 5.5 | eingespielt |
+| 351 | rodeln_badewanne | WINTER_NEU | Kinder im Schnee | Rodeln in der alten Badewanne, mit Gummiente am Bug | Opus 5.5 | eingespielt |
+| 352 | curling | WINTER_NEU | Kinder im Schnee | Curling: der Stein gleitet, zwei wischen wie verrückt, er bleibt genau in der Mitte | Opus 5.5 | eingespielt |
+| 353 | winterreifen | WINTER_NEU | Im verschneiten Dorf | Der erste Schnee fällt, vor der Werkstatt staut sich die Autoschlange | Opus 5.5 | verworfen |
+| 354 | heizung_entlueften | WINTER_NEU | Weihnachtsstube | Opa entlüftet den Heizkörper: es zischt, dann kommt eine Fontäne | Opus 5.5 | eingespielt |
+| 355 | fenster_malen | WINTER_NEU | Kinder im Schnee | Ein Kind malt ein Gesicht ans beschlagene Fenster, draußen schaut der Schneemann zurück | Opus 5.5 | verworfen |
+| 356 | dackelschlitten | WINTER_NEU | Kinder im Schnee | Ein Dackel zieht tapfer den Schlitten, schneller als ein Husky | Opus 5.5 | verworfen |
+| 357 | schnee_hin_her | WINTER_NEU | Im verschneiten Dorf | Zwei Nachbarn schieben sich gegenseitig den Schnee auf den Gehweg | Opus 5.5 | verworfen |
+| 358 | waesche_gefroren | WINTER_NEU | Im verschneiten Dorf | Die Wäsche auf der Leine ist steif gefroren, das Hemd steht von allein | Opus 5.5 | verworfen |
+| 359 | flocke_reise | WINTER_NEU | Im verschneiten Dorf | Eine Schneeflocke fällt aus der Wolke an Dächern und Bäumen vorbei bis auf eine Nase | Opus 5.5 | verworfen |
+| 360 | ente_eis | WINTER_NEU | Tiere im Winterwald | Eine Ente landet auf dem zugefrorenen Teich und schlittert quer hinüber | Opus 5.5 | eingespielt |
+| 361 | eisdisco | WINTER_NEU | Kinder im Schnee | Eisdisco: bunte Lichter, alle laufen im Takt, einer rückwärts | Opus 5.5 | verworfen |
+| 362 | hund_ohrenschuetzer | SILVESTER_NEU | Silvesternacht | Der Hund versteckt sich vor den Böllern unter dem Sofa und bekommt Ohrenschützer | Opus 5.5 | eingespielt |
+| 363 | gym_januar | SILVESTER_NEU | Zwischen den Jahren | Am 2. Januar ist das Fitnessstudio rappelvoll, am 20. Januar trainiert nur noch einer | Opus 5.5 | eingespielt |
+| 364 | luftschlangen | SILVESTER_NEU | Silvesternacht | Luftschlangen fliegen durch den Raum, der Kater verheddert sich darin | Opus 5.5 | eingespielt |
+| 365 | handy_feuerwerk | SILVESTER_NEU | Silvesternacht | Alle filmen das Feuerwerk mit dem Handy, nur der Hund schaut es wirklich an | Opus 5.5 | verworfen |
+| 366 | welcher_tag | SILVESTER_NEU | Zwischen den Jahren | Zwischen den Jahren auf dem Sofa: die Wochentage wirbeln, keiner weiß, welcher Tag ist | Opus 5.5 | eingespielt |
+| 367 | sekt_schnee | SILVESTER_NEU | Silvesternacht | Die Sektflasche wird im Schnee kaltgestellt, vergessen und erst bei Tauwetter gefunden | Opus 5.5 | eingespielt |
+| 368 | netz_ueberlastet | SILVESTER_NEU | Silvesternacht | Um Mitternacht schicken alle Neujahrsgrüße, die Nachrichten stauen sich in der Leitung | Opus 5.5 | eingespielt |
+| 369 | abreisskalender | SILVESTER_NEU | Silvesternacht | Das letzte Blatt des Abreißkalenders fliegt weg, darunter der 1. Januar | Opus 5.5 | eingespielt |
+
 ## Für die nächste Saison (12.12.2026): gebaut, noch nicht im Wechselplan
 
 Diese sieben sind fertig (Modul, GIF, Vorschau), laufen in dieser Saison aber nicht. Zum Aufnehmen den Stand auf

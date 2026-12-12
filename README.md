@@ -639,6 +639,44 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`paketnachbar`](vorschau/paketnachbar_64x16_vorschau.gif) | Advent | Der Paketnachbar | 61.7 |
 | [`raumstation`](vorschau/raumstation_64x16_vorschau.gif) | Advent | Weihnachten auf der Raumstation | 70.3 |
 | [`flockenfabrik`](vorschau/flockenfabrik_64x16_vorschau.gif) | Advent | Die Schneeflockenfabrik | 60.7 |
+| [`keksdose_naehzeug`](vorschau/keksdose_naehzeug_64x16_vorschau.gif) | Advent | Die Keksdose | 61.7 |
+| [`lichterkette_birne`](vorschau/lichterkette_birne_64x16_vorschau.gif) | Advent | Die eine kaputte Birne | 41.6 |
+| [`lastenrad_baum`](vorschau/lastenrad_baum_64x16_vorschau.gif) | Advent | Der Baum auf dem Lastenrad | 63.8 |
+| [`krippe_dino`](vorschau/krippe_dino_64x16_vorschau.gif) | Weihnachten | Der Dino in der Krippe | 73.6 |
+| [`rauchmelder`](vorschau/rauchmelder_64x16_vorschau.gif) | Advent | Der Rauchmelder | 49.3 |
+| [`stiefel_riesig`](vorschau/stiefel_riesig_64x16_vorschau.gif) | Advent | Der Riesenstiefel | 65.3 |
+| [`paketdrohne`](vorschau/paketdrohne_64x16_vorschau.gif) | Advent | Die Paketdrohne | 60.3 |
+| [`videoanruf`](vorschau/videoanruf_64x16_vorschau.gif) | Weihnachten | Videoanruf mit Oma | 61.7 |
+| [`wunschflieger`](vorschau/wunschflieger_64x16_vorschau.gif) | Advent | Der Wunschflieger | 45.2 |
+| [`pauker`](vorschau/pauker_64x16_vorschau.gif) | Weihnachten | Der Pauker | 73.4 |
+| [`tassenpfand`](vorschau/tassenpfand_64x16_vorschau.gif) | Advent | Der Tassenturm | 65.4 |
+| [`strafzettel`](vorschau/strafzettel_64x16_vorschau.gif) | Advent | Der Strafzettel | 59.5 |
+| [`rentier_niest`](vorschau/rentier_niest_64x16_vorschau.gif) | Advent | Hatschi! | 68.6 |
+| [`baum_treppenhaus`](vorschau/baum_treppenhaus_64x16_vorschau.gif) | Advent | Der Baum am Seil | 72.9 |
+| [`tv_kamin`](vorschau/tv_kamin_64x16_vorschau.gif) | Advent | Das Fernsehfeuer | 39.2 |
+| [`ausziehtisch`](vorschau/ausziehtisch_64x16_vorschau.gif) | Weihnachten | Der Ausziehtisch | 29.4 |
+| [`milch_kekse`](vorschau/milch_kekse_64x16_vorschau.gif) | Weihnachten | Milch und Kekse | 61.2 |
+| [`landebahn`](vorschau/landebahn_64x16_vorschau.gif) | Advent | Die Landebahn | 70.9 |
+| [`selfie`](vorschau/selfie_64x16_vorschau.gif) | Advent | Das Selfie | 59.0 |
+| [`hausakku_licht`](vorschau/hausakku_licht_64x16_vorschau.gif) | Advent | Der Hausakku in der Nacht | 54.3 |
+| [`waermepumpe`](vorschau/waermepumpe_64x16_vorschau.gif) | Winter | Die Wärmepumpe taut ab | 58.1 |
+| [`wallbox_schnee`](vorschau/wallbox_schnee_64x16_vorschau.gif) | Winter | Laden im Schnee | 70.5 |
+| [`karottendieb`](vorschau/karottendieb_64x16_vorschau.gif) | Winter | Der Karottendieb | 57.2 |
+| [`eis_peitsche`](vorschau/eis_peitsche_64x16_vorschau.gif) | Winter | Die Peitsche | 67.7 |
+| [`laufhilfe_pinguin`](vorschau/laufhilfe_pinguin_64x16_vorschau.gif) | Winter | Der Laufpinguin | 66.3 |
+| [`streusalz`](vorschau/streusalz_64x16_vorschau.gif) | Winter | Das Streusalz | 44.1 |
+| [`eiszapfen_xylophon`](vorschau/eiszapfen_xylophon_64x16_vorschau.gif) | Winter | Das Eiszapfen-Xylophon | 44.7 |
+| [`rodeln_badewanne`](vorschau/rodeln_badewanne_64x16_vorschau.gif) | Winter | Rodeln in der Badewanne | 49.2 |
+| [`curling`](vorschau/curling_64x16_vorschau.gif) | Winter | Curling | 73.2 |
+| [`heizung_entlueften`](vorschau/heizung_entlueften_64x16_vorschau.gif) | Winter | Heizung entlüften | 30.7 |
+| [`ente_eis`](vorschau/ente_eis_64x16_vorschau.gif) | Winter | Landung auf dem Eis | 32.5 |
+| [`hund_ohrenschuetzer`](vorschau/hund_ohrenschuetzer_64x16_vorschau.gif) | Silvester | Ohrenschützer für den Hund | 60.2 |
+| [`gym_januar`](vorschau/gym_januar_64x16_vorschau.gif) | Silvester | Gute Vorsätze im Januar | 72.5 |
+| [`luftschlangen`](vorschau/luftschlangen_64x16_vorschau.gif) | Silvester | Luftschlangen | 70.8 |
+| [`welcher_tag`](vorschau/welcher_tag_64x16_vorschau.gif) | Silvester | Welcher Tag ist heute? | 45.8 |
+| [`sekt_schnee`](vorschau/sekt_schnee_64x16_vorschau.gif) | Silvester | Der vergessene Sekt | 23.3 |
+| [`netz_ueberlastet`](vorschau/netz_ueberlastet_64x16_vorschau.gif) | Silvester | Netz überlastet | 44.0 |
+| [`abreisskalender`](vorschau/abreisskalender_64x16_vorschau.gif) | Silvester | Das letzte Blatt | 39.8 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

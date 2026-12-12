@@ -99,6 +99,9 @@ class MitServer(unittest.TestCase):
         patches = [mock.patch.object(a, "TTS_URL", self.basis + "/v1"),
                    mock.patch.object(a, "LAEUFT", os.path.join(self.tmp, "laeuft")),
                    mock.patch.object(a, "GEMERKT", os.path.join(self.tmp, "ansage.json")),
+                   mock.patch.object(a, "KOMMT", os.path.join(self.tmp, "kommt")),
+                   mock.patch.object(a, "VORSCHAU", os.path.join(self.tmp, "vorschau.json")),
+                   mock.patch.object(a, "SPEICHER", os.path.join(self.tmp, "ansagen")),
                    mock.patch.object(a, "beschreibungen", lambda pfad=None: BESCHR)]
         for p in patches:
             p.start()
@@ -109,9 +112,13 @@ class MitServer(unittest.TestCase):
         self.server.shutdown()
         self.server.server_close()
 
-    def laeuft(self, name):
-        with open(a.LAEUFT, "w") as f:
+    def laeuft(self, name, pfad=None):
+        with open(pfad or a.LAEUFT, "w") as f:
             f.write(name + "\n")
+
+    def vorschau(self, *namen):
+        with open(a.VORSCHAU, "w") as f:
+            json.dump([{"ab": "2026-12-10T19:15:00+01:00", "name": n} for n in namen], f)
 
 
 class Ablauf(MitServer):
@@ -186,6 +193,57 @@ class Ablauf(MitServer):
             with self.assertRaises(Schluss):
                 d.lauf()
         schlaf.assert_called_once_with(a.PAUSE_ZUGANG)
+
+
+class Vorbereitet(MitServer):
+    def test_naechster_platz_wird_vorher_gesprochen(self):
+        z = self.server.zustand
+        self.laeuft("eichhoernchen")
+        d = a.Dienst(self.box)
+        self.assertEqual(d.runde(ABENDS), "hochgeladen")
+        self.vorschau("feuerwerk", "eichhoernchen")
+        gesprochen = len(z["gesprochen"])
+        self.assertEqual(d.runde(ABENDS), "vorbereitet")            # feuerwerk; eichhoernchen liegt schon
+        self.assertGreater(len(z["gesprochen"]), gesprochen)
+        self.assertIsNone(d.runde(ABENDS))                          # nichts mehr zu tun
+        self.assertEqual(len(z["uploads"]), 1)                      # vorbereiten lädt nichts hoch
+        gesprochen = len(z["gesprochen"])
+        self.laeuft("feuerwerk")
+        d.letzter -= a.ABSTAND
+        self.assertEqual(d.runde(ABENDS), "hochgeladen")
+        self.assertEqual(len(z["gesprochen"]), gesprochen)          # sofort aus dem Speicher
+        self.assertEqual(len(z["uploads"]), 2)
+        self.assertIn(b"RIFF", z["uploads"][1])
+
+    def test_was_gerade_hochgeladen_wird_kommt_zuerst(self):
+        z = self.server.zustand
+        self.vorschau("eichhoernchen")
+        self.laeuft("feuerwerk", a.KOMMT)
+        self.assertTrue(a.Dienst(self.box).vorbereiten(ABENDS))
+        self.assertEqual(z["gesprochen"][1]["input"], BESCHR["feuerwerk"])
+        self.assertTrue(os.path.exists(a.speicher_pfad(a.texte("feuerwerk", BESCHR, ABENDS, an=True))))
+        self.assertEqual(z["uploads"], [])
+
+    def test_rufnummer_wird_nicht_vorbereitet(self):
+        self.vorschau("wunschnummer", "fragezeichen", "gibtsnicht")
+        self.laeuft("wunschnummer", a.KOMMT)
+        self.assertFalse(a.Dienst(self.box).vorbereiten(ABENDS))
+        self.assertEqual(self.server.zustand["gesprochen"], [])
+
+    def test_speicher_wird_aufgeraeumt(self):
+        with mock.patch.object(a, "SPEICHER_MAX", 2):
+            for i, n in enumerate(("eins", "zwei", "drei")):
+                a.ansage_holen([n], lambda t: wav(0.1))
+                os.utime(a.speicher_pfad([n]), (1000 + i, 1000 + i))
+            a.ansage_holen(["eins"], lambda t: wav(0.1))           # wieder gebraucht → bleibt
+            a.aufraeumen()
+        self.assertEqual(sorted(os.listdir(a.SPEICHER)), sorted(os.path.basename(a.speicher_pfad([n]))
+                                                                for n in ("eins", "drei")))
+
+    def test_andere_stimme_andere_datei(self):
+        p = a.speicher_pfad(["x"])
+        with mock.patch.object(a, "TEMPO", 1.0):
+            self.assertNotEqual(a.speicher_pfad(["x"]), p)
 
 
 class Reines(unittest.TestCase):
@@ -268,6 +326,28 @@ class Reines(unittest.TestCase):
 
 
 class Waechter(unittest.TestCase):
+    def test_vorschau(self):
+        import matrix_waechter as mw
+        with mock.patch.object(mw, "PHASEN", [("2026-01-01 00:00", ["a", "b", "c", "d"])]), \
+                mock.patch.object(mw, "REGIE", "/gibt/es/nicht"), mock.patch.object(zp, "EXTRA", []), \
+                mock.patch.object(zp, "ENDE", ""):
+            w = "00:00 06:30 06:45 07:00 16:00 16:15".split()
+            v = mw.vorschau(dt.datetime(2026, 12, 13, 12, 0, tzinfo=Z), wechsel=w)
+            # abends geht die Matrix zwischen zwei Wechseln an: dann läuft der 16:00-Platz
+            self.assertEqual([(t.strftime("%d. %H:%M"), n) for t, n in v][1], ("13. 16:15", mw.kurzname(
+                mw.gif_jetzt(dt.datetime(2026, 12, 13, 16, 15, tzinfo=Z), wechsel=w))))
+            self.assertEqual(v[0][0].hour, 16)
+            self.assertLess(v[0][0].minute, 15)
+            v = mw.vorschau(dt.datetime(2026, 12, 13, 22, 0, tzinfo=Z), wechsel=w)
+            self.assertEqual([t.strftime("%d. %H:%M") for t, _n in v], ["14. 06:30", "14. 06:45"])
+        ziel = os.path.join(tempfile.mkdtemp(), "vorschau.json")
+        with mock.patch.object(mw, "vorschau", lambda j=None: [(dt.datetime(2026, 12, 13, 6, 30, tzinfo=Z), "a")]):
+            mw.vorschau_schreiben(ziel=ziel)
+        with open(ziel) as f:
+            self.assertEqual(json.load(f), [{"ab": "2026-12-13T06:30:00+01:00", "name": "a"}])
+        with mock.patch.object(mw, "vorschau", side_effect=ValueError("kaputt")):
+            mw.vorschau_schreiben(ziel=ziel)                   # hält den Wächter nicht an
+
     def test_laeuft_schreiben(self):
         import matrix_waechter as mw
         ziel = os.path.join(tempfile.mkdtemp(), "laeuft")
