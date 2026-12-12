@@ -710,6 +710,20 @@ Alle Termine und Jahreszahlen entstehen aus dem Jahr (ab Juli gilt die kommende 
    (`/opt/matrix/.venv/bin/python /opt/matrix/matrix_upload.py --vorrat /opt/matrix/gifs/*_64x16.gif`),
    Plan-Zeilen in `/etc/default/matrix-waechter` ersetzen, Dienste einschalten.
 
+
+**Schon fertig für die nächste Saison** (Modul, GIF und Vorschau liegen bereit, in dieser Saison nicht im
+Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintragen.py NAME`):
+
+| Animation | Gruppe | Inhalt |
+|---|---|---|
+| [`raureif`](vorschau/raureif_64x16_vorschau.gif) | Winter | Raureif wächst über Nacht, ein Rotkehlchen schüttelt ihn ab |
+| [`baer_winterschlaf`](vorschau/baer_winterschlaf_64x16_vorschau.gif) | Winter | Der Bär wirft den Wecker aus der Höhle und schläft weiter |
+| [`schneemann_urlaub`](vorschau/schneemann_urlaub_64x16_vorschau.gif) | Winter | Der Schneemann fährt im Kühlwagen an den Strand |
+| [`schindelmacher`](vorschau/schindelmacher_64x16_vorschau.gif) | Winter | Schindeln spalten und das Dach decken, bevor der Schnee kommt |
+| [`glueckskarpfen`](vorschau/glueckskarpfen_64x16_vorschau.gif) | Silvester | Eine Karpfenschuppe im Portemonnaie, und es klimpert |
+| [`smarthome_licht`](vorschau/smarthome_licht_64x16_vorschau.gif) | Silvester | Die Lichterkette per App blinkt um Mitternacht falsch |
+| [`mitternachtskuss`](vorschau/mitternachtskuss_64x16_vorschau.gif) | Silvester | Zwei Schneemänner küssen sich, die Möhrennasen fliegen |
+
 ## Protokoll der Matrix
 
 Ermittelt aus einem Bluetooth-Mitschnitt der iPhone-App (PacketLogger) und dem

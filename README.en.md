@@ -708,6 +708,20 @@ All dates and year numbers are derived from the year (from July on, the coming s
    (`/opt/matrix/.venv/bin/python /opt/matrix/matrix_upload.py --vorrat /opt/matrix/gifs/*_64x16.gif`),
    replace the plan lines in `/etc/default/matrix-waechter`, enable the services.
 
+
+**Already finished for next season** (module, GIF and preview are ready but not in this season's rotation; add them
+as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
+
+| Animation | Group | Content |
+|---|---|---|
+| [`raureif`](vorschau/raureif_64x16_vorschau.gif) | Winter | hoarfrost grows overnight, a robin shakes it off |
+| [`baer_winterschlaf`](vorschau/baer_winterschlaf_64x16_vorschau.gif) | Winter | the bear throws the alarm clock out of its den and sleeps on |
+| [`schneemann_urlaub`](vorschau/schneemann_urlaub_64x16_vorschau.gif) | Winter | the snowman rides a refrigerated van to the beach |
+| [`schindelmacher`](vorschau/schindelmacher_64x16_vorschau.gif) | Winter | splitting shingles and roofing the house before the snow comes |
+| [`glueckskarpfen`](vorschau/glueckskarpfen_64x16_vorschau.gif) | New Year's Eve | a carp scale in the wallet, and coins jingle |
+| [`smarthome_licht`](vorschau/smarthome_licht_64x16_vorschau.gif) | New Year's Eve | the app-controlled fairy lights blink wrongly at midnight |
+| [`mitternachtskuss`](vorschau/mitternachtskuss_64x16_vorschau.gif) | New Year's Eve | two snowmen kiss, their carrot noses fly off |
+
 ## Matrix protocol
 
 Derived from a Bluetooth capture of the iPhone app (PacketLogger) and the surplife-curtain

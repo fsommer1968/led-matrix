@@ -365,3 +365,18 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 310 | paketnachbar | FEST_NEU | Im verschneiten Dorf | Der Nachbar nimmt Paket um Paket an, bis er hinter dem Stapel verschwindet | Opus 5.5 | gebaut |
 | 311 | raumstation | FEST_NEU | Am Himmel | Auf der Raumstation winkt ein Astronaut mit Weihnachtsmütze und schickt ein Geschenk zur Erde | Opus 5.5 | gebaut |
 | 312 | flockenfabrik | FEST_NEU | Am Himmel | In der Wolke stanzen Wichtel Schneeflocken, eine wird ein Herz | Opus 5.5 | gebaut |
+
+## Für die nächste Saison (12.12.2026): gebaut, noch nicht im Wechselplan
+
+Diese sieben sind fertig (Modul, GIF, Vorschau), laufen in dieser Saison aber nicht. Zum Aufnehmen den Stand auf
+„offen“ setzen und `werkzeug/eintragen.py NAME` aufrufen, dann `werkzeug/einspielen.sh NAME`.
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 313 | raureif | WINTER_NEU | Tiere im Winterwald | Über Nacht wächst Raureif an jedem Zweig, am Morgen glitzert er, ein Rotkehlchen schüttelt ihn ab | Opus 5.5 | nächste Saison |
+| 314 | baer_winterschlaf | WINTER_NEU | Tiere im Winterwald | Der Wecker klingelt in der Bärenhöhle, der Bär wirft ihn hinaus und schläft weiter | Opus 5.5 | nächste Saison |
+| 315 | schneemann_urlaub | WINTER_NEU | Kinder im Schnee | Der Schneemann fährt im Kühlwagen in den Süden und schmilzt am Strand vor Glück | Opus 5.5 | nächste Saison |
+| 316 | schindelmacher | WINTER_NEU | Schwarzwald | Ein Schwarzwälder spaltet Schindeln und deckt damit das Dach, bevor der Schnee kommt | Opus 5.5 | nächste Saison |
+| 317 | glueckskarpfen | SILVESTER_NEU | Silvesternacht | Der Karpfen verliert eine Schuppe, im Portemonnaie klimpert es | Opus 5.5 | nächste Saison |
+| 318 | smarthome_licht | SILVESTER_NEU | Silvesternacht | Um Mitternacht blinkt die Lichterkette per App in allen falschen Farben, bis das Update durch ist | Opus 5.5 | nächste Saison |
+| 319 | mitternachtskuss | SILVESTER_NEU | Silvesternacht | Zwei Schneemänner küssen sich um Mitternacht, die Möhrennasen fliegen, ein Hase holt sie | Opus 5.5 | nächste Saison |
