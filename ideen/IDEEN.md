@@ -347,3 +347,21 @@ vorhandenen Animationen abgeglichen (kein Name doppelt). Neue Geschichten legt `
 | 297 | murmeltiere | WINTER_NEU | Tiere im Winterwald | Murmeltiere im Bau: eines schaut hinaus, sieht den Schnee und kriecht sofort zurück unter die Decke | Opus 5.5 | eingespielt |
 | 298 | schneeeule | WINTER_NEU | Tiere im Winterwald | Eine Maus setzt sich auf einen Schneehaufen, der Schneehaufen öffnet zwei gelbe Augen | Opus 5.5 | eingespielt |
 | 299 | alphorn | WINTER_NEU | Schwarzwald | Der Alphornbläser bläst so laut, dass der Schnee vom Dach rutscht | Opus 5.5 | eingespielt |
+
+## Sechste Welle (12.12.2026): Advent und Weihnachten
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 300 | stromzaehler | FEST_NEU | Im verschneiten Dorf | Der Nachbar schaltet die Lichterkette ein, der Stromzähler dreht durch, bis es puff macht | Opus 5.5 | gebaut |
+| 301 | pv_schnee | WINTER_NEU | Im verschneiten Dorf | Schnee rutscht vom Solardach (auf das Kind darunter), und der Akku lädt sich auf | Opus 5.5 | gebaut |
+| 302 | geschenkpapier_zu_kurz | FEST_NEU | Weihnachtsstube | Das Geschenkpapier reicht nicht, auch quer nicht: ein grüner Flicken muss her | Opus 5.5 | gebaut |
+| 303 | gans_flieht | FEST_NEU | Weihnachtsstube | Die Gans sieht den Bräter und flieht, der Koch hinterher; am Ende bringt sie eine Pizza | Opus 5.5 | gebaut |
+| 304 | lebkuchenmann | FEST_NEU | Weihnachtsbäckerei | Ein Lebkuchenmann springt vom Blech und flieht durch die Küche, am Ende liegt er wieder da | Opus 5.5 | gebaut |
+| 305 | saugroboter | FEST_NEU | Weihnachtsstube | Der Saugroboter verheddert sich im Lametta und zieht den Christbaum zur Ladestation | Opus 5.5 | gebaut |
+| 306 | hund_pulli | FEST_NEU | Weihnachtsstube | Der Hund schämt sich im Weihnachtspulli, die Katze lacht, bis sie selbst einen bekommt | Opus 5.5 | gebaut |
+| 307 | weihnachtsmann_navi | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann folgt dem Navi und landet im Ententeich | Opus 5.5 | gebaut |
+| 308 | tanne_waechst | FEST_NEU | Im verschneiten Dorf | Aus dem Samen wird im Zeitraffer eine Tanne; statt der Säge gibt es Lichter | Opus 5.5 | gebaut |
+| 309 | socken_wichtel | FEST_NEU | Weihnachtsstube | Ein Wichtel nimmt von jedem Sockenpaar eine Socke mit und trägt sie als Mütze | Opus 5.5 | gebaut |
+| 310 | paketnachbar | FEST_NEU | Im verschneiten Dorf | Der Nachbar nimmt Paket um Paket an, bis er hinter dem Stapel verschwindet | Opus 5.5 | gebaut |
+| 311 | raumstation | FEST_NEU | Am Himmel | Auf der Raumstation winkt ein Astronaut mit Weihnachtsmütze und schickt ein Geschenk zur Erde | Opus 5.5 | gebaut |
+| 312 | flockenfabrik | FEST_NEU | Am Himmel | In der Wolke stanzen Wichtel Schneeflocken, eine wird ein Herz | Opus 5.5 | gebaut |

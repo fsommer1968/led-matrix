@@ -625,6 +625,19 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`murmeltiere`](vorschau/murmeltiere_64x16_vorschau.gif) | Winter | the marmots | 65.4 |
 | [`schneeeule`](vorschau/schneeeule_64x16_vorschau.gif) | Winter | the snowy owl | 49.7 |
 | [`alphorn`](vorschau/alphorn_64x16_vorschau.gif) | Winter | the alphorn | 75.3 |
+| [`stromzaehler`](vorschau/stromzaehler_64x16_vorschau.gif) | Advent | The meter goes crazy | 72.7 |
+| [`pv_schnee`](vorschau/pv_schnee_64x16_vorschau.gif) | Winter | Snow on the solar roof | 74.0 |
+| [`geschenkpapier_zu_kurz`](vorschau/geschenkpapier_zu_kurz_64x16_vorschau.gif) | Advent | The wrapping paper is too short | 37.2 |
+| [`gans_flieht`](vorschau/gans_flieht_64x16_vorschau.gif) | Advent | The Christmas goose escapes | 49.3 |
+| [`lebkuchenmann`](vorschau/lebkuchenmann_64x16_vorschau.gif) | Advent | The gingerbread man runs away | 57.1 |
+| [`saugroboter`](vorschau/saugroboter_64x16_vorschau.gif) | Advent | The robot vacuum and the Christmas tree | 49.4 |
+| [`hund_pulli`](vorschau/hund_pulli_64x16_vorschau.gif) | Advent | The dog in the Christmas jumper | 66.8 |
+| [`weihnachtsmann_navi`](vorschau/weihnachtsmann_navi_64x16_vorschau.gif) | Advent | Santa follows the satnav | 46.5 |
+| [`tanne_waechst`](vorschau/tanne_waechst_64x16_vorschau.gif) | Advent | The fir tree grows | 29.7 |
+| [`socken_wichtel`](vorschau/socken_wichtel_64x16_vorschau.gif) | Advent | The sock elf | 58.0 |
+| [`paketnachbar`](vorschau/paketnachbar_64x16_vorschau.gif) | Advent | The parcel neighbour | 61.7 |
+| [`raumstation`](vorschau/raumstation_64x16_vorschau.gif) | Advent | Christmas on the space station | 70.3 |
+| [`flockenfabrik`](vorschau/flockenfabrik_64x16_vorschau.gif) | Advent | The snowflake factory | 60.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

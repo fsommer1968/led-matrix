@@ -626,6 +626,19 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`murmeltiere`](vorschau/murmeltiere_64x16_vorschau.gif) | Winter | Die Murmeltiere | 65.4 |
 | [`schneeeule`](vorschau/schneeeule_64x16_vorschau.gif) | Winter | Die Schnee-Eule | 49.7 |
 | [`alphorn`](vorschau/alphorn_64x16_vorschau.gif) | Winter | Das Alphorn | 75.3 |
+| [`stromzaehler`](vorschau/stromzaehler_64x16_vorschau.gif) | Advent | Der Stromzähler dreht durch | 72.7 |
+| [`pv_schnee`](vorschau/pv_schnee_64x16_vorschau.gif) | Winter | Schnee auf dem Solardach | 74.0 |
+| [`geschenkpapier_zu_kurz`](vorschau/geschenkpapier_zu_kurz_64x16_vorschau.gif) | Advent | Das Geschenkpapier ist zu kurz | 37.2 |
+| [`gans_flieht`](vorschau/gans_flieht_64x16_vorschau.gif) | Advent | Die Weihnachtsgans flieht | 49.3 |
+| [`lebkuchenmann`](vorschau/lebkuchenmann_64x16_vorschau.gif) | Advent | Der Lebkuchenmann haut ab | 57.1 |
+| [`saugroboter`](vorschau/saugroboter_64x16_vorschau.gif) | Advent | Der Saugroboter und der Christbaum | 49.4 |
+| [`hund_pulli`](vorschau/hund_pulli_64x16_vorschau.gif) | Advent | Der Hund im Weihnachtspulli | 66.8 |
+| [`weihnachtsmann_navi`](vorschau/weihnachtsmann_navi_64x16_vorschau.gif) | Advent | Der Weihnachtsmann fliegt nach Navi | 46.5 |
+| [`tanne_waechst`](vorschau/tanne_waechst_64x16_vorschau.gif) | Advent | Die Tanne wächst | 29.7 |
+| [`socken_wichtel`](vorschau/socken_wichtel_64x16_vorschau.gif) | Advent | Der Sockenwichtel | 58.0 |
+| [`paketnachbar`](vorschau/paketnachbar_64x16_vorschau.gif) | Advent | Der Paketnachbar | 61.7 |
+| [`raumstation`](vorschau/raumstation_64x16_vorschau.gif) | Advent | Weihnachten auf der Raumstation | 70.3 |
+| [`flockenfabrik`](vorschau/flockenfabrik_64x16_vorschau.gif) | Advent | Die Schneeflockenfabrik | 60.7 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -86,6 +86,14 @@ Die Orange wird Nelke für Nelke gespickt, bis sie lächelt. Dann zieht der Duft
 Links steht ein gemauerter Holzofen mit Schneehaube, im Gewölbe brennt seitlich das Feuer; der Bäcker mit weißer Mütze schießt den rohen Flammkuchen mit dem Schieber ein und stellt den Schieber neben sich. Im Ofen schlägt die Flamme über, der Teig wirft nacheinander Blasen und wird goldbraun. Dann zieht er ihn knusprig und dampfend heraus, reicht ihn nach rechts weiter und holt von dort den nächsten rohen.  
 *On the left stands a brick wood-fired oven with a cap of snow, the fire burning at the side of the vault; the baker in a white hat slides the raw tarte flambée in on his peel and stands the peel beside him. Inside, the flame licks across the vault, the dough throws up blisters one after another and turns golden brown. Then he pulls it out crisp and steaming, hands it off to the right and fetches the next raw one from there.*
 
+**[`flockenfabrik`](flockenfabrik_64x16.gif)** · 60.7 KB · [Vorschau / preview](../vorschau/flockenfabrik_64x16_vorschau.gif)  
+Oben in der Wolke stanzen zwei Wichtel Schneeflocken aus. Eine gerät ihnen zum Herz, und das fängt das Kind unten auf.  
+*Up in the cloud two elves stamp out snowflakes. One accidentally becomes a heart, and the child below catches it.*
+
+**[`gans_flieht`](gans_flieht_64x16.gif)** · 49.3 KB · [Vorschau / preview](../vorschau/gans_flieht_64x16_vorschau.gif)  
+Der Koch hebt den Deckel vom Bräter, und die Gans ahnt, was das bedeutet. Sie flieht, er hinterher, und am Ende bringt sie ihm eine Pizza für den Bräter.  
+*The cook lifts the lid of the roasting pan, and the goose knows what that means. She runs, he follows, and in the end she brings him a pizza for the pan.*
+
 **[`gebrannte_mandeln`](gebrannte_mandeln_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/gebrannte_mandeln_64x16_vorschau.gif)  
 Im Marktstand rührt der Händler mit roter Mütze hinter der großen Kupferpfanne über der blauen Gasflamme die Mandeln im Kreis, kleine Duftwölkchen steigen auf und eine rosa Duftwolke zieht nach rechts, wo ein Kind schnuppert, hüpft und zur Theke rennt. Der Händler schöpft dreimal Mandeln in die rot-weiß gestreifte Spitztüte im Ständer, reicht sie dem Kind und winkt. Das Kind geht mit der vollen Tüte davon, der Händler steckt eine neue Tüte auf und rührt weiter.  
 *Inside the market stall the vendor in a red cap stands behind the big copper pan over the blue gas flame and stirs the almonds in circles, small puffs of scent rise and a pink scent cloud drifts to the right, where a child sniffs, hops and runs to the counter. The vendor scoops almonds three times into the red-and-white striped paper cone in its stand, hands it to the child and waves. The child walks off with the full cone, the vendor puts up a new cone and goes back to stirring.*
@@ -106,6 +114,10 @@ Vor dem offenen Kleiderschrank liegt ein Haufen bunter Pakete; Mama im grünen K
 Beim Weihnachtsmann sausen bunte Pakete über eine lange Rutsche ins Lager und landen auf dem Stapel. Nach dem fünften rutscht der Wichtel selbst hinterher.  
 *At Santa's workshop colourful parcels whizz down a long slide into the store room and land on the pile. After the fifth, the elf slides down after them.*
 
+**[`geschenkpapier_zu_kurz`](geschenkpapier_zu_kurz_64x16.gif)** · 37.2 KB · [Vorschau / preview](../vorschau/geschenkpapier_zu_kurz_64x16_vorschau.gif)  
+Das Geschenk ist eingepackt, nur oben fehlt ein Stück Papier. Auch quer gelegt reicht es nicht, also wird ein grüner Flicken draufgeklebt.  
+*The present is wrapped, only a strip of paper is missing on top. Turned sideways it still does not fit, so a green patch gets stuck on.*
+
 **[`glockenspiel`](glockenspiel_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/glockenspiel_64x16_vorschau.gif)  
 Auf dem Glockenspiel drehen sich die Figuren im Kreis. Nur der kleine Wichtel läuft vergnügt in die falsche Richtung.  
 *On the carillon the figures walk in a circle. Only the little elf happily walks the wrong way.*
@@ -121,6 +133,10 @@ Am Nachthimmel stauen sich die Schlitten vor einer roten Ampel. Sie springt auf 
 **[`himmelsbaeckerei`](himmelsbaeckerei_64x16.gif)** · 63.8 KB · [Vorschau / preview](../vorschau/himmelsbaeckerei_64x16_vorschau.gif)  
 Der Engel wirft frische Sterne aus dem Wolkenofen in den Himmel. Der Mond schnappt sie alle auf und wird kugelrund.  
 *The angel throws fresh stars from the cloud oven into the sky. The moon snaps them all up and grows perfectly round.*
+
+**[`hund_pulli`](hund_pulli_64x16.gif)** · 66.8 KB · [Vorschau / preview](../vorschau/hund_pulli_64x16_vorschau.gif)  
+Der Hund bekommt einen Weihnachtspulli und legt sich beschämt hin, die Katze lacht ihn aus. Dann bekommt auch die Katze einen Pulli, und der Hund ist wieder froh.  
+*The dog gets a Christmas jumper and lies down in shame while the cat laughs at him. Then the cat gets a jumper too, and the dog is happy again.*
 
 **[`kakao`](kakao_64x16.gif)** · 60.8 KB · [Vorschau / preview](../vorschau/kakao_64x16_vorschau.gif)  
 In die große Tasse plumpsen zwei Marshmallows. Der Lebkuchenmann nimmt Anlauf, springt hinterher und badet im warmen Kakao.  
@@ -161,6 +177,10 @@ Auf dem Küchentisch schieben zwei Kinderhände die Hälften einer großen Lebku
 **[`lebkuchenherz`](lebkuchenherz_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/lebkuchenherz_64x16_vorschau.gif)  
 Am Stand unter der Lichterkette zieht die Bäckerin mit der Spritztüte den Zuckerguss auf ein großes Lebkuchenherz: erst den weißen Rand rundherum, dann einen rosa Kringel und einen gelben Zuckerpunkt, zuletzt bindet sie ein rotes Band an. Sie trägt das Herz zur wartenden Kundin und hängt es ihr um; die hüpft vor Freude, rosa Herzchen steigen auf, und sie geht mit dem Herzen davon. Die Bäckerin winkt, bückt sich und holt das nächste nackte Herz unter der Theke hervor.  
 *At the stall under a string of lights the baker pipes icing onto a large gingerbread heart: first the white border all the way round, then a pink squiggle and a yellow sugar dot, and finally she ties on a red ribbon. She carries the heart over to the waiting customer and hangs it around her neck; the customer hops for joy, little pink hearts rise, and she walks off with the heart. The baker waves, bends down and brings up the next plain heart from under the counter.*
+
+**[`lebkuchenmann`](lebkuchenmann_64x16.gif)** · 57.1 KB · [Vorschau / preview](../vorschau/lebkuchenmann_64x16_vorschau.gif)  
+Der Ofen klingelt, das Blech mit den Lebkuchenmännern kommt heraus, und einer springt auf und läuft davon. Das Kind jagt ihn durch die Küche, doch am Ende liegt er wieder brav auf dem Blech.  
+*The oven rings, the tray of gingerbread men comes out, and one jumps up and runs off. The child chases him through the kitchen, but in the end he is lying on the tray again.*
 
 **[`lichterduell`](lichterduell_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/lichterduell_64x16_vorschau.gif)  
 Zwei gleiche verschneite Giebelhäuser, davor die Nachbarn in Rot und in Blau, dazwischen der Mast mit dem Sicherungskasten: Abwechselnd stecken sie Lichter ein und jubeln – Dachkette, Stern auf dem First, Lichternetz über die Wand, Lichter an der Leitung, links in warmen, rechts in kalten Farben –, bis beide Häuser immer schneller um die Wette blinken. Dann funkt es am Kasten und alles ist dunkel: Man sieht nur Mond, Sterne und zwei Augenpaare, bis der linke Nachbar mit der Taschenlampe zum Kasten geht und die Sicherung wieder einlegt.  
@@ -206,6 +226,10 @@ Der Nikolaus mit Mitra und goldenem Stab stapft mit seinem Sack durch den Schnee
 Die Oma sitzt im Sessel und strickt, der rot-grün geringelte Schal wächst von den Nadeln über den Boden durch die Stube, an der Wand brennt eine Kerze. Die weiße Katze jagt das rote Wollknäuel hin und zurück und tappt es mit der Pfote an. Am Ende packt sie das Schal-Ende und läuft damit hinaus, die Oma reißt die Arme hoch und fängt einen neuen Schal an.  
 *Grandma sits in her armchair knitting while the red and green striped scarf grows from her needles across the floor of the room, a candle burning on the wall. The white cat chases the red ball of wool there and back and paws at it. In the end it grabs the end of the scarf and runs off with it, grandma throws up her arms and starts a new scarf.*
 
+**[`paketnachbar`](paketnachbar_64x16.gif)** · 61.7 KB · [Vorschau / preview](../vorschau/paketnachbar_64x16_vorschau.gif)  
+Der Paketbote wirft dem Nachbarn ein Paket nach dem anderen zu, bis der hinter dem Stapel verschwindet. Dann kippt der Berg um.  
+*The delivery man throws the neighbour one parcel after another until he disappears behind the pile. Then the pile topples over.*
+
 **[`plattenspieler`](plattenspieler_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/plattenspieler_64x16_vorschau.gif)  
 Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen auf. Die Katze wippt erst im Takt und tanzt dann mit.  
 *On the sideboard the tone arm lowers onto a record and colourful notes rise. The cat first sways in time and then dances along.*
@@ -213,6 +237,10 @@ Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen
 **[`postbote`](postbote_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/postbote_64x16_vorschau.gif)  
 Der Postbote zieht seinen Paketwagen mit schwankendem Paketturm heran. Er stopft Brief um Brief in den Briefkasten, bis die Umschläge herausquellen, und bringt die Pakete zur Haustür.  
 *The postman pulls up his parcel cart with a wobbling tower of packages. He stuffs letter after letter into the mailbox until it overflows, then takes the parcels to the front door.*
+
+**[`raumstation`](raumstation_64x16.gif)** · 70.3 KB · [Vorschau / preview](../vorschau/raumstation_64x16_vorschau.gif)  
+Die Raumstation zieht über die Erde, im Fenster winkt ein Astronaut mit Weihnachtsmütze. Er schickt ein kleines Geschenk nach unten.  
+*The space station passes over the Earth, and in the window an astronaut in a Santa hat waves. He sends a little present down.*
 
 **[`rentier_schmiede`](rentier_schmiede_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/rentier_schmiede_64x16_vorschau.gif)  
 In der dunklen Schmiede des Weihnachtsmanns mit glühender Esse und Amboss schlägt ein Wichtel mit roter Zipfelmütze ein glühendes Hufeisen zurecht, ein Rentier mit roter Nase und rotem Halsband trabt herein und bekommt vorn und hinten silbern glänzende Hufeisen angenagelt. Dann probiert es sie aus: erst vorsichtig, dann steppt es mit allen vier Hufen, richtet sich auf die Hinterbeine auf, springt mit Drehung und verbeugt sich, und bei jedem Schritt blitzt der Boden unter dem Huf gelb auf. Der Wichtel klatscht und hüpft im Takt, das Rentier trabt klickend zur Tür in die Schneenacht hinaus und das nächste Eisen liegt schon auf dem Amboss.  
@@ -229,6 +257,10 @@ Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schauk
 **[`sack_loch`](sack_loch_64x16.gif)** · 68.9 KB · [Vorschau / preview](../vorschau/sack_loch_64x16_vorschau.gif)  
 Der Sack vom Weihnachtsmann hat ein Loch, und hinter ihm purzeln die Geschenke aufs Dach. Zum Glück kommt der Wichtel mit dem Kescher.  
 *Santa's sack has a hole, and the presents tumble onto the roof behind him. Luckily the elf has brought a net.*
+
+**[`saugroboter`](saugroboter_64x16.gif)** · 49.4 KB · [Vorschau / preview](../vorschau/saugroboter_64x16_vorschau.gif)  
+Der Saugroboter fährt unter den Christbaum und verheddert sich im Lametta. Unbeirrt zieht er den ganzen Baum quer durchs Zimmer bis an seine Ladestation.  
+*The robot vacuum drives under the Christmas tree and gets tangled in the tinsel. Undeterred, it drags the whole tree across the room to its charging dock.*
 
 **[`schaufenster`](schaufenster_64x16.gif)** · 62.0 KB · [Vorschau / preview](../vorschau/schaufenster_64x16_vorschau.gif)  
 Das Kind drückt sich am Spielzeugladen die Nase platt, drinnen fährt die kleine Eisenbahn. Da kommt die Verkäuferin mit einem Päckchen heraus.  
@@ -253,6 +285,10 @@ Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die 
 **[`schokobrunnen`](schokobrunnen_64x16.gif)** · 66.9 KB · [Vorschau / preview](../vorschau/schokobrunnen_64x16_vorschau.gif)  
 Am Schokoladenbrunnen werden Erdbeeren eingetaucht. Die Maus schaut von oben zu, rutscht ab und kommt als Schokoladenmaus wieder heraus.  
 *Strawberries are dipped into the chocolate fountain. The mouse watches from the top, slips and comes out as a chocolate mouse.*
+
+**[`socken_wichtel`](socken_wichtel_64x16.gif)** · 58.0 KB · [Vorschau / preview](../vorschau/socken_wichtel_64x16_vorschau.gif)  
+Ein Wichtel schleicht an die Wäscheleine und nimmt von jedem Paar genau eine Socke mit. Später trägt er sie als Mütze.  
+*An elf sneaks up to the washing line and takes exactly one sock from every pair. Later he wears one as a hat.*
 
 **[`spekulatius`](spekulatius_64x16.gif)** · 57.7 KB · [Vorschau / preview](../vorschau/spekulatius_64x16_vorschau.gif)  
 Teig wird ins dunkle Holzmodel gedrückt und aufs Blech geklopft, heraus kommen Windmühle und Pferd. Im Ofen backen sie von blass zu goldgelb.  
@@ -298,9 +334,17 @@ Zwei Hände legen goldenes Stroh über Kreuz und binden es mit rotem Faden zu ei
 Auf einmal sind alle Lichter aus. Eine Kerze wird angezündet, alle rücken zusammen – und als das Licht wieder angeht, wird es einfach wieder ausgemacht.  
 *Suddenly all the lights are out. A candle is lit and everyone moves closer – and when the light comes back on, it is simply switched off again.*
 
+**[`stromzaehler`](stromzaehler_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/stromzaehler_64x16_vorschau.gif)  
+Der Nachbar steckt seine Lichterkette ein, das ganze Haus leuchtet. Der Stromzähler dreht sich schneller und schneller, bis es puff macht und alles dunkel ist.  
+*The neighbour plugs in his fairy lights and the whole house glows. The electricity meter spins faster and faster until there is a pop and everything goes dark.*
+
 **[`szene_drache`](szene_drache_64x16.gif)** · 55.6 KB · [Vorschau / preview](../vorschau/szene_drache_64x16_vorschau.gif)  
 Ein kleiner Drache landet zwischen zwei Kerzen und zündet sie nacheinander mit seinem Feuer an.  
 *A little dragon lands between two candles and lights them one after the other with its fire.*
+
+**[`tanne_waechst`](tanne_waechst_64x16.gif)** · 29.7 KB · [Vorschau / preview](../vorschau/tanne_waechst_64x16_vorschau.gif)  
+Aus einem Samenkorn wächst im Zeitraffer eine Tanne heran, Sommer und Winter ziehen vorbei. Dann kommt einer mit der Säge, überlegt es sich anders und schmückt sie lieber draußen.  
+*In time-lapse a seed grows into a fir tree while summer and winter pass by. Then someone comes with a saw, changes his mind and decorates it outdoors instead.*
 
 **[`teddy_naehen`](teddy_naehen_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/teddy_naehen_64x16_vorschau.gif)  
 Dem Teddy fehlen ein Ohr und ein Auge. Oma näht alles wieder an, und er fällt ihr vor Freude um den Hals.  
@@ -337,6 +381,10 @@ Am Morgen des großen Tages zieht sich der Weihnachtsmann an: Stiefel, Jacke, M�
 **[`weihnachtsmann_friseur`](weihnachtsmann_friseur_64x16.gif)** · 68.8 KB · [Vorschau / preview](../vorschau/weihnachtsmann_friseur_64x16_vorschau.gif)  
 Beim Friseur kommt der lange Bart des Weihnachtsmanns ab. Doch ein kräftiges Niesen, und er ist wieder da.  
 *At the barber's, Santa's long beard comes off. But one mighty sneeze, and it is back again.*
+
+**[`weihnachtsmann_navi`](weihnachtsmann_navi_64x16.gif)** · 46.5 KB · [Vorschau / preview](../vorschau/weihnachtsmann_navi_64x16_vorschau.gif)  
+Der Weihnachtsmann fliegt nach Navi. Das sagt „jetzt abbiegen“, und der Schlitten landet mitten im Ententeich.  
+*Santa flies by satnav. It says turn now, and the sleigh lands in the middle of the duck pond.*
 
 **[`weihnachtsmann_waage`](weihnachtsmann_waage_64x16.gif)** · 72.7 KB · [Vorschau / preview](../vorschau/weihnachtsmann_waage_64x16_vorschau.gif)  
 Der Weihnachtsmann steigt auf die Waage und erschrickt. Dabei steht hinter ihm ein Wichtel mit drauf – da darf es doch noch ein Keks sein.  
@@ -987,6 +1035,10 @@ Grün, türkis und violett wogende Nordlichtvorhänge über verschneiten Bergen 
 **[`polarstation`](polarstation_64x16.gif)** · 59.8 KB · [Vorschau / preview](../vorschau/polarstation_64x16_vorschau.gif)  
 Der Forscher folgt der Bärenspur immer rund um die Station. Dass der Bär hinter ihm herläuft, merkt er erst ganz zum Schluss.  
 *The researcher follows the bear tracks round and round the station. Only at the very end does he notice that the bear is walking behind him.*
+
+**[`pv_schnee`](pv_schnee_64x16.gif)** · 74.0 KB · [Vorschau / preview](../vorschau/pv_schnee_64x16_vorschau.gif)  
+Die Sonne geht auf, doch das Solardach liegt unter Schnee, und der Akku ist fast leer. Dann rutscht der Schnee vom Dach, natürlich genau auf das Kind darunter, und der Akku lädt sich auf.  
+*The sun rises, but the solar roof is under snow and the battery is almost empty. Then the snow slides off the roof, right onto the child below, and the battery charges up.*
 
 **[`pyramide`](pyramide_64x16.gif)** · 71.5 KB · [Vorschau / preview](../vorschau/pyramide_64x16_vorschau.gif)  
 Eine Weihnachtspyramide aus dem Erzgebirge auf der Fensterbank: Vier Kerzen treiben das Flügelrad an. Unten ziehen Hirten und Schafe um die Krippe, oben drei Engel.  
