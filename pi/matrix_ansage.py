@@ -45,11 +45,11 @@ AB_NAME = E("ANSAGE_AB", mw.AB_NAME)
 TTS_URL = E("ANSAGE_URL", mw.WHISPER_URL).rstrip("/")             # derselbe Container wie die Spracherkennung
 TTS_MODELL = E("ANSAGE_MODELL", "speaches-ai/piper-de_DE-thorsten-high")
 TTS_STIMME = E("ANSAGE_STIMME", "thorsten")
-TEMPO = float(E("ANSAGE_TEMPO", "0.88"))                         # Piper spricht mit 1.0 zu schnell (Frank 12.12.2026)
+TEMPO = float(E("ANSAGE_TEMPO", "0.88"))                         # Piper spricht mit 1.0 zu schnell (12.12.2026)
 # Piper macht zwischen Sätzen kaum eine Pause (~0,1 s) und an Kommas keine: deshalb wird jedes Stück einzeln
 # gesprochen und Stille eingefügt – zwischen den Teilen der Ansage, nach einem Satz, nach Komma oder Gedankenstrich.
 PAUSE = float(E("ANSAGE_PAUSE", "0.5"))
-PAUSE_EINLEITUNG = float(E("ANSAGE_PAUSE_EINLEITUNG", "0.4"))     # nach „Die Anzeige zeigt jetzt:“ (Frank 12.12.2026)
+PAUSE_EINLEITUNG = float(E("ANSAGE_PAUSE_EINLEITUNG", "0.4"))     # nach „Die Anzeige zeigt jetzt:“ (12.12.2026)
 PAUSE_SATZ = float(E("ANSAGE_PAUSE_SATZ", "0.35"))
 PAUSE_KOMMA = float(E("ANSAGE_PAUSE_KOMMA", "0.2"))
 TAKT = int(E("ANSAGE_TAKT", "10"))
