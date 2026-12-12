@@ -6,18 +6,25 @@ Wer die Wunschnummer anruft, hört zuerst, was die Matrix gerade zeigt, und dann
 > wie „Adventskranz“ oder „spielende Kinder im Schnee“.
 
 ```
-Matrix-Wächter → /var/lib/matrix-waechter/laeuft → matrix_ansage.py (alle 10 s) → Sprachausgabe → FRITZ!Box
+Matrix-Wächter → vorschau.json, kommt, laeuft → matrix_ansage.py (alle 2 s) → Sprachausgabe → ansagen/ → FRITZ!Box
 ```
 
-- Der Wächter schreibt den Kurznamen der Animation, die wirklich auf der Matrix ist (nach dem Upload).
-- Ändert er sich, spricht die Sprachausgabe die Ansage Stück für Stück und setzt Pausen dazwischen: 0,4 s
-  nach „Die Anzeige zeigt jetzt:“, 0,5 s vor dem Schluss, 0,35 s nach einem Satz, 0,2 s nach Komma oder Gedankenstrich (Piper selbst macht dort
+- Der Wächter schreibt nach `/var/lib/matrix-waechter/`: `laeuft` (Kurzname der Animation, die wirklich auf
+  der Matrix ist, nach dem Upload), `kommt` (was er gerade hochzuladen beginnt) und `vorschau.json` (die
+  nächsten zwei Plätze des Plans, an denen die Matrix an ist, auch das Einschalten am Abend).
+- Die Sprachausgabe braucht etwa so lange wie die Ansage selbst (12–33 s), das Hochladen auf die Box unter 1 s
+  (gemessen 12.12.2026). Deshalb entsteht die Ansage vorher: für die Plätze aus `vorschau.json` und, parallel
+  zum Upload auf die Matrix, für `kommt` (Wünsche per Anruf). Fertige Ansagen liegen in `ansagen/` (die 40
+  zuletzt gebrauchten; Name = Prüfsumme aus Text, Stimme, Tempo und Pausen). Ändert sich `laeuft`, geht die
+  Ansage beim Planwechsel in unter einer Sekunde auf die Box (gemessen 0,9 s), bei Wünschen 5–25 s nach der Matrix.
+- Die Ansage wird Stück für Stück gesprochen, mit Pausen dazwischen: 0,4 s nach „Die Anzeige zeigt jetzt:“,
+  0,5 s vor dem Schluss, 0,35 s nach einem Satz, 0,2 s nach Komma oder Gedankenstrich (Piper selbst macht dort
   kaum Pausen). Tempo 0,88 (Piper spricht mit 1,0 zu schnell). Alles einstellbar: `ANSAGE_TEMPO`,
   `ANSAGE_PAUSE_EINLEITUNG`, `ANSAGE_PAUSE`, `ANSAGE_PAUSE_SATZ`, `ANSAGE_PAUSE_KOMMA`, Stimme `ANSAGE_MODELL`/`ANSAGE_STIMME`.
 - Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
 - Ist die Matrix nach Zeitplan aus: „Die Anzeige ist gerade aus. Sie geht heute um 16 Uhr 4 wieder an.“
   Nach dem Saisonende: „Die Anzeige ist für diese Saison ausgeschaltet.“
-- Höchstens alle 30 s ein Upload; eine Ansage über 55 s wird einmal schneller gesprochen (die Box nimmt 60 s).
+- Höchstens alle 10 s ein Upload; eine Ansage über 55 s wird einmal schneller gesprochen (die Box nimmt 60 s).
   Die längste Beschreibung (`rentier_schmiede`) ergibt 42 s.
 
 ## Sprachausgabe
