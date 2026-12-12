@@ -499,8 +499,8 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 427 | mondschaukel | FEST_NEU | Am Himmel | Ein Engel schaukelt auf der Mondsichel | Opus 5.5 | eingespielt |
 | 428 | geschenk_schuetteln | FEST_NEU | Weihnachtsstube | Das Kind schüttelt heimlich jedes Geschenk und lauscht, bis Mama in der Tür steht | Opus 5.5 | eingespielt |
 | 429 | engel_flugstunde | FEST_NEU | Am Himmel | Der kleine Engel übt fliegen, plumpst zweimal in die Wolke, beim dritten Mal klappt es | Opus 5.5 | verworfen |
-| 430 | stecker_katze | FEST_NEU | Weihnachtsstube | Das Kind steckt die Lichterkette ein, die Katze zieht den Stecker wieder heraus |  | offen |
-| 431 | kugel_katze | FEST_NEU | Weihnachtsstube | Die Katze tatzt nach der Christbaumkugel, bis sie herunterfällt |  | offen |
+| 430 | stecker_katze | FEST_NEU | Weihnachtsstube | Das Kind steckt die Lichterkette ein, die Katze zieht den Stecker wieder heraus | Opus 5.5 | eingespielt |
+| 431 | kugel_katze | FEST_NEU | Weihnachtsstube | Die Katze tatzt nach der Christbaumkugel, bis sie herunterfällt | Opus 5.5 | eingespielt |
 | 432 | paketturm | FEST_NEU | Beim Weihnachtsmann | Die Wichtel stapeln Pakete immer höher, der Turm wackelt und kippt | Opus 5.5 | eingespielt |
 | 433 | mini_schneemann | FEST_NEU | Im verschneiten Dorf | Wichtel bauen dem Schneemann einen winzigen Schneemann als Freund | Opus 5.5 | eingespielt |
 | 434 | stiefel_bett | FEST_NEU | Weihnachtsstube | Ein Wichtel macht es sich im Nikolausstiefel gemütlich und schläft ein | Opus 5.5 | eingespielt |
@@ -510,7 +510,7 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen |  | offen |
 | 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein |  | offen |
 | 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen |  | offen |
-| 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht |  | offen |
+| 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht | Opus 5.5 | eingespielt |
 | 442 | eisbaer_muetze | FEST_NEU | Hoher Norden | Ein Eisbär findet eine Weihnachtsmannmütze und setzt sie stolz auf |  | offen |
 | 443 | schal_geschenk | FEST_NEU | Im verschneiten Dorf | Ein Kind schenkt dem Schneemann seinen Schal, der Schneemann strahlt |  | offen |
 | 444 | wichtelrennen | FEST_NEU | Beim Weihnachtsmann | Zwei Wichtel fahren auf Schlitten um die Wette |  | offen |

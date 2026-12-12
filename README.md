@@ -719,6 +719,9 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`stiefel_bett`](vorschau/advent/stiefel_bett_64x16_vorschau.gif) | Advent | Das Stiefelbett | 34.5 |
 | [`lebkuchen_tanz`](vorschau/advent/lebkuchen_tanz_64x16_vorschau.gif) | Advent | Frisch aus dem Ofen | 35.4 |
 | [`mini_schneemann`](vorschau/advent/mini_schneemann_64x16_vorschau.gif) | Advent | Ein Freund für den Schneemann | 50.5 |
+| [`kugel_katze`](vorschau/advent/kugel_katze_64x16_vorschau.gif) | Advent | Die Kugel muss weg | 41.9 |
+| [`springteufel`](vorschau/advent/springteufel_64x16_vorschau.gif) | Advent | Der Springteufel | 42.7 |
+| [`stecker_katze`](vorschau/advent/stecker_katze_64x16_vorschau.gif) | Advent | Wer zieht den Stecker? | 61.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -718,6 +718,9 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`stiefel_bett`](vorschau/advent/stiefel_bett_64x16_vorschau.gif) | Advent | The boot bed | 34.5 |
 | [`lebkuchen_tanz`](vorschau/advent/lebkuchen_tanz_64x16_vorschau.gif) | Advent | Fresh from the oven | 35.4 |
 | [`mini_schneemann`](vorschau/advent/mini_schneemann_64x16_vorschau.gif) | Advent | A friend for the snowman | 50.5 |
+| [`kugel_katze`](vorschau/advent/kugel_katze_64x16_vorschau.gif) | Advent | That bauble has to go | 41.9 |
+| [`springteufel`](vorschau/advent/springteufel_64x16_vorschau.gif) | Advent | Jack-in-the-box | 42.7 |
+| [`stecker_katze`](vorschau/advent/stecker_katze_64x16_vorschau.gif) | Advent | Who pulled the plug? | 61.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

@@ -220,6 +220,10 @@ Ein Kinderkarussell mit rot-weiß gestreiftem, verschneitem Dach und blinkender 
 Zwei Hände binden Tannengrün Zweig um Zweig um einen Strohreif, bis daraus ein dicker Kranz wird. Dann kommen vier rote Kerzen und Schleifen hinein, und die erste Kerze wird angezündet.  
 *Two hands bind fir sprigs one by one around a straw ring until it becomes a thick wreath. Then four red candles and bows go in, and the first candle is lit.*
 
+**[`kugel_katze`](advent/kugel_katze_64x16.gif)** · 41.9 KB · [Vorschau / preview](../vorschau/advent/kugel_katze_64x16_vorschau.gif)  
+Der kleine Kater sitzt vor dem Christbaum und tatzt nach der roten Kugel, die immer stärker schaukelt. Beim dritten Mal fällt sie herunter und kullert davon – der Kater hinterher, bis er sie gefangen hat.  
+*The kitten bats at a red bauble on the tree until it falls and rolls away, then catches it.*
+
 **[`landebahn`](advent/landebahn_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/advent/landebahn_64x16_vorschau.gif)  
 Auf dem Dach haben die Wichtel eine Landebahn mit Lichtern gebaut. Mit leuchtenden Kellen winken sie den Schlitten ein – er landet genau auf dem Punkt.  
 *Elves with glowing paddles guide Santa's sleigh onto a lit-up runway on the roof.*
@@ -428,9 +432,17 @@ Ein Fließband trägt drei bunte Klötze in eine lila Spielzeugmaschine, die rum
 Zwei Hände drücken ein dunkles Holzmodel mit Herz, Stern und Tanne auf den Teigstreifen, ein Messer schneidet ihn in drei große Springerle. Über Nacht zieht die Mondsichel darüber und die Plätzchen trocknen weiß; im glühenden Ofen geht eins nach dem anderen auf und hebt sich auf sein goldgelbes Füßchen. Zum Schluss dampfen sie, das Blech fährt hinaus und das Nudelholz rollt den nächsten Teig aus.  
 *Two hands press a dark wooden mould with a heart, a star and a fir tree onto the strip of dough, and a knife cuts it into three large Springerle biscuits. Overnight the crescent moon passes above and the biscuits dry white; in the glowing oven they rise one after another, each lifting onto its golden foot. At the end they steam, the tray slides out and the rolling pin rolls out the next dough.*
 
+**[`springteufel`](advent/springteufel_64x16.gif)** · 42.7 KB · [Vorschau / preview](../vorschau/advent/springteufel_64x16_vorschau.gif)  
+Das Kind öffnet eine bunte Schachtel – boing, ein Springteufel schnellt heraus. Die Katze macht einen Satz und flüchtet, das Kind lacht.  
+*A child opens a box, a jack-in-the-box springs out, and the cat bolts.*
+
 **[`spritzgebaeck`](advent/spritzgebaeck_64x16.gif)** · 62.8 KB · [Vorschau / preview](../vorschau/advent/spritzgebaeck_64x16_vorschau.gif)  
 Der Wichtel kurbelt am Fleischwolf, und der Keksteig kommt und kommt. Am Ende reitet die Maus ganz oben auf der Teigschlange.  
 *The elf turns the handle of the mincer, and the biscuit dough comes and comes. In the end the mouse rides on top of the dough snake.*
+
+**[`stecker_katze`](advent/stecker_katze_64x16.gif)** · 61.6 KB · [Vorschau / preview](../vorschau/advent/stecker_katze_64x16_vorschau.gif)  
+Das Kind steckt die Lichterkette ein, der Christbaum leuchtet. Kaum ist es weg, zieht die Katze den Stecker – zweimal, bis das Kind sich mit ihr unter den Baum setzt.  
+*The child plugs in the fairy lights, the cat keeps pulling the plug, and in the end they sit together under the tree.*
 
 **[`stern_verloren`](advent/stern_verloren_64x16.gif)** · 53.1 KB · [Vorschau / preview](../vorschau/advent/stern_verloren_64x16_vorschau.gif)  
 Ein Stern löst sich vom Himmel und fällt herab, zwei Kinder fangen ihn auf. Ein Engel holt ihn ab und hängt ihn wieder an seinen Platz.  
