@@ -722,6 +722,11 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`kugel_katze`](vorschau/advent/kugel_katze_64x16_vorschau.gif) | Advent | Die Kugel muss weg | 41.9 |
 | [`springteufel`](vorschau/advent/springteufel_64x16_vorschau.gif) | Advent | Der Springteufel | 42.7 |
 | [`stecker_katze`](vorschau/advent/stecker_katze_64x16_vorschau.gif) | Advent | Wer zieht den Stecker? | 61.6 |
+| [`drache_kerzen`](vorschau/advent/drache_kerzen_64x16_vorschau.gif) | Advent | Feuer frei im Advent | 36.7 |
+| [`hund_bestochen`](vorschau/advent/hund_bestochen_64x16_vorschau.gif) | Advent | Der bestochene Wachhund | 57.6 |
+| [`briefregen`](vorschau/advent/briefregen_64x16_vorschau.gif) | Advent | Wunschzettel-Regen | 46.8 |
+| [`lange_liste`](vorschau/advent/lange_liste_64x16_vorschau.gif) | Advent | Die lange Liste | 58.2 |
+| [`rentier_abschlepp`](vorschau/advent/rentier_abschlepp_64x16_vorschau.gif) | Advent | Abschleppdienst Rentier | 59.7 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

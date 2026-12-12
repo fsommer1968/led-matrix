@@ -64,6 +64,10 @@ Ein Kind spielt Blockflöte, und die Töne sind ziemlich schief. Der Hund jault 
 Auf dem Weihnachtsmarkt brutzeln drei braune Würste auf dem Grill über roter Glut, Rauch steigt auf, links wartet ein kleiner weißer Hund mit braunem Ohr und wedelt. Der Griller mit Kochmütze legt mit der Zange eine rohe Wurst nach und schiebt die Reihe weiter, da kippt die vorderste Wurst über die Kante und purzelt dem Hund vor die Pfoten. Der Hund schnappt sie, frisst sie auf und leckt sich die Schnauze, der Griller geht zurück zur Bude mit der rot-weißen Markise, und die neue Wurst wird braun.  
 *At the Christmas market three brown sausages sizzle on the grill over red embers, smoke rises, and on the left a small white dog with a brown ear waits and wags its tail. The vendor in a chef hat adds a raw sausage with his tongs and pushes the row along, so the front sausage tips over the edge and tumbles down right in front of the dog. The dog grabs it, eats it up and licks its muzzle, the vendor walks back to the stall with the red and white awning, and the new sausage turns brown.*
 
+**[`briefregen`](advent/briefregen_64x16.gif)** · 46.8 KB · [Vorschau / preview](../vorschau/advent/briefregen_64x16_vorschau.gif)  
+Der Postsack des Weihnachtsmanns platzt, und Hunderte Wunschzettel wirbeln durch die Luft. Zwei Wichtel flitzen hin und her und sammeln jeden einzelnen wieder ein.  
+*Santa's mail sack bursts, wish lists whirl through the air, and two elves collect every one.*
+
 **[`christbaumkauf`](advent/christbaumkauf_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/advent/christbaumkauf_64x16_vorschau.gif)  
 Abends auf dem Christbaummarkt: Eine Familie kommt im kleinen roten Auto und sucht sich unter den verschneiten Tannen einen Baum aus. Der Vater schüttelt ihn, dass der Schnee rieselt, und der Baum wird eingenetzt und aufs Auto geladen.  
 *An evening at the Christmas tree market: a family arrives in a little red car and picks a tree among the snowy firs. Dad shakes it so the snow falls off, then the tree is netted and loaded onto the car.*
@@ -91,6 +95,10 @@ Der Wichtel stupst den ersten Dominostein an, und alle kippen der Reihe nach um.
 **[`dose_versteckt`](advent/dose_versteckt_64x16.gif)** · 48.0 KB · [Vorschau / preview](../vorschau/advent/dose_versteckt_64x16_vorschau.gif)  
 Mama stellt die Plätzchendose aufs oberste Regal. Die Kinder stapeln Kisten zu einem wackligen Turm, und das kleinste klettert hinauf – Mama steht schon da.  
 *Mum puts the biscuit tin on the top shelf, the kids stack boxes into a wobbly tower, and Mum is already waiting at the top.*
+
+**[`drache_kerzen`](advent/drache_kerzen_64x16.gif)** · 36.7 KB · [Vorschau / preview](../vorschau/advent/drache_kerzen_64x16_vorschau.gif)  
+Ein kleiner Drache zündet mit seinem Feueratem die Adventskerzen an, eine nach der anderen. Bei der vierten pustet er zu kräftig – es qualmt, aber alle vier brennen.  
+*A little dragon lights the Advent candles with its fiery breath, the last one a bit too hard.*
 
 **[`drehorgel`](advent/drehorgel_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/advent/drehorgel_64x16_vorschau.gif)  
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
@@ -176,6 +184,10 @@ Am Nachthimmel stauen sich die Schlitten vor einer roten Ampel. Sie springt auf 
 Der Engel wirft frische Sterne aus dem Wolkenofen in den Himmel. Der Mond schnappt sie alle auf und wird kugelrund.  
 *The angel throws fresh stars from the cloud oven into the sky. The moon snaps them all up and grows perfectly round.*
 
+**[`hund_bestochen`](advent/hund_bestochen_64x16.gif)** · 57.6 KB · [Vorschau / preview](../vorschau/advent/hund_bestochen_64x16_vorschau.gif)  
+Der Hofhund bellt den Weihnachtsmann an und lässt ihn nicht vorbei. Ein Knochen aus dem Sack, und schon wedelt er und begleitet ihn ein Stück.  
+*A dog barks at Santa and won't let him pass, until a bone changes its mind.*
+
 **[`hund_pulli`](advent/hund_pulli_64x16.gif)** · 66.8 KB · [Vorschau / preview](../vorschau/advent/hund_pulli_64x16_vorschau.gif)  
 Der Hund bekommt einen Weihnachtspulli und legt sich beschämt hin, die Katze lacht ihn aus. Dann bekommt auch die Katze einen Pulli, und der Hund ist wieder froh.  
 *The dog gets a Christmas jumper and lies down in shame while the cat laughs at him. Then the cat gets a jumper too, and the dog is happy again.*
@@ -227,6 +239,10 @@ Der kleine Kater sitzt vor dem Christbaum und tatzt nach der roten Kugel, die im
 **[`landebahn`](advent/landebahn_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/advent/landebahn_64x16_vorschau.gif)  
 Auf dem Dach haben die Wichtel eine Landebahn mit Lichtern gebaut. Mit leuchtenden Kellen winken sie den Schlitten ein – er landet genau auf dem Punkt.  
 *Elves with glowing paddles guide Santa's sleigh onto a lit-up runway on the roof.*
+
+**[`lange_liste`](advent/lange_liste_64x16.gif)** · 58.2 KB · [Vorschau / preview](../vorschau/advent/lange_liste_64x16_vorschau.gif)  
+Der Weihnachtsmann rollt seine Wunschliste aus – sie rollt und rollt über die ganze Bühne, ein Wichtel muss drüberspringen. Dann liest er sie Zeile für Zeile ab.  
+*Santa unrolls his wish list and it rolls across the whole stage.*
 
 **[`lastenrad_baum`](advent/lastenrad_baum_64x16.gif)** · 63.8 KB · [Vorschau / preview](../vorschau/advent/lastenrad_baum_64x16_vorschau.gif)  
 Der Christbaum kommt auf dem Lastenrad nach Hause und ragt weit nach vorn hinaus. Beim Halt an der Laterne steckt die Spitze genau vor der Nase eines Kindes, und Schnee rieselt aus den Zweigen.  
@@ -347,6 +363,10 @@ Die vierte Kerze am Adventskranz wird angezündet, der Rauch steigt zur Decke �
 **[`raumstation`](advent/raumstation_64x16.gif)** · 70.3 KB · [Vorschau / preview](../vorschau/advent/raumstation_64x16_vorschau.gif)  
 Die Raumstation zieht über die Erde, im Fenster winkt ein Astronaut mit Weihnachtsmütze. Er schickt ein kleines Geschenk nach unten.  
 *The space station passes over the Earth, and in the window an astronaut in a Santa hat waves. He sends a little present down.*
+
+**[`rentier_abschlepp`](advent/rentier_abschlepp_64x16.gif)** · 59.7 KB · [Vorschau / preview](../vorschau/advent/rentier_abschlepp_64x16_vorschau.gif)  
+Ein Schneemobil fährt sich in einer Schneewehe fest, der Motor qualmt, nichts geht mehr. Ein Rentier spannt sich vor und zieht es heraus – dann braust es davon.  
+*A snowmobile gets stuck in a snowdrift and a reindeer pulls it free.*
 
 **[`rentier_niest`](advent/rentier_niest_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/advent/rentier_niest_64x16_vorschau.gif)  
 Hoch über den Wolken muss das Rentier niesen. Der Schlitten macht einen Satz, drei Päckchen purzeln heraus – und das Rentier bekommt einen warmen Schal.  

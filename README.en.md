@@ -721,6 +721,11 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`kugel_katze`](vorschau/advent/kugel_katze_64x16_vorschau.gif) | Advent | That bauble has to go | 41.9 |
 | [`springteufel`](vorschau/advent/springteufel_64x16_vorschau.gif) | Advent | Jack-in-the-box | 42.7 |
 | [`stecker_katze`](vorschau/advent/stecker_katze_64x16_vorschau.gif) | Advent | Who pulled the plug? | 61.6 |
+| [`drache_kerzen`](vorschau/advent/drache_kerzen_64x16_vorschau.gif) | Advent | Fire away in Advent | 36.7 |
+| [`hund_bestochen`](vorschau/advent/hund_bestochen_64x16_vorschau.gif) | Advent | The bribed watchdog | 57.6 |
+| [`briefregen`](vorschau/advent/briefregen_64x16_vorschau.gif) | Advent | Raining wish lists | 46.8 |
+| [`lange_liste`](vorschau/advent/lange_liste_64x16_vorschau.gif) | Advent | The long list | 58.2 |
+| [`rentier_abschlepp`](vorschau/advent/rentier_abschlepp_64x16_vorschau.gif) | Advent | Reindeer tow service | 59.7 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

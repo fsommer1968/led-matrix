@@ -504,11 +504,11 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 432 | paketturm | FEST_NEU | Beim Weihnachtsmann | Die Wichtel stapeln Pakete immer höher, der Turm wackelt und kippt | Opus 5.5 | eingespielt |
 | 433 | mini_schneemann | FEST_NEU | Im verschneiten Dorf | Wichtel bauen dem Schneemann einen winzigen Schneemann als Freund | Opus 5.5 | eingespielt |
 | 434 | stiefel_bett | FEST_NEU | Weihnachtsstube | Ein Wichtel macht es sich im Nikolausstiefel gemütlich und schläft ein | Opus 5.5 | eingespielt |
-| 435 | rentier_abschlepp | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann probiert ein Schneemobil, bleibt stecken, die Rentiere ziehen ihn heraus |  | offen |
-| 436 | lange_liste | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann rollt die Wunschliste aus, sie rollt über die ganze Bühne |  | offen |
+| 435 | rentier_abschlepp | FEST_NEU | Beim Weihnachtsmann | Ein Schneemobil fährt sich in der Schneewehe fest, ein Rentier zieht es heraus | Opus 5.5 | eingespielt |
+| 436 | lange_liste | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann rollt die Wunschliste aus, sie rollt über die ganze Bühne | Opus 5.5 | eingespielt |
 | 437 | lebkuchen_tanz | FEST_NEU | Weihnachtsbäckerei | Aus dem Ofen hüpfen drei Lebkuchenmänner und tanzen | Opus 5.5 | eingespielt |
 | 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen |  | offen |
-| 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein |  | offen |
+| 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein | Opus 5.5 | eingespielt |
 | 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen |  | offen |
 | 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht | Opus 5.5 | eingespielt |
 | 442 | eisbaer_muetze | FEST_NEU | Hoher Norden | Ein Eisbär findet eine Weihnachtsmannmütze und setzt sie stolz auf |  | offen |
@@ -516,13 +516,13 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 444 | wichtelrennen | FEST_NEU | Beim Weihnachtsmann | Zwei Wichtel fahren auf Schlitten um die Wette |  | offen |
 | 445 | sterne_aufhaengen | FEST_NEU | Am Himmel | Wichtel hängen von einer Wolke aus die Sterne an den Nachthimmel |  | offen |
 | 446 | wm_eislauf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann auf Schlittschuhen: eine Pirouette, dann plumpst er |  | offen |
-| 447 | drache_kerzen | FEST_NEU | Weihnachtsstube | Ein kleiner Drache zündet die Adventskerzen an, einmal etwas zu kräftig |  | offen |
+| 447 | drache_kerzen | FEST_NEU | Weihnachtsstube | Ein kleiner Drache zündet die Adventskerzen an, einmal etwas zu kräftig | Opus 5.5 | eingespielt |
 | 448 | maeusebaum | FEST_NEU | Weihnachtsstube | Mäuse schmücken einen Tannenzweig als eigenen Christbaum |  | offen |
 | 449 | nuss_schmuck | FEST_NEU | Im Winterwald | Ein Eichhörnchen stibitzt die Walnüsse vom geschmückten Baum |  | offen |
-| 450 | rentier_buersten | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bürstet sein Rentier, es genießt jeden Strich |  | offen |
+| 450 | rentier_buersten | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bürstet sein Rentier, es genießt jeden Strich | Opus 5.5 | verworfen |
 | 451 | gloeckner | FEST_NEU | Im verschneiten Dorf | Ein Wichtel schwingt in der großen Glocke als Klöppel mit |  | offen |
 | 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort |  | offen |
-| 453 | hund_bestochen | FEST_NEU | Beim Weihnachtsmann | Der Hund bellt den Weihnachtsmann an, bekommt einen Knochen und wedelt |  | offen |
+| 453 | hund_bestochen | FEST_NEU | Beim Weihnachtsmann | Der Hund bellt den Weihnachtsmann an, bekommt einen Knochen und wedelt | Opus 5.5 | eingespielt |
 | 454 | robbe_ball | WINTER_NEU | Hoher Norden | Eine Robbe balanciert einen Schneeball auf der Nase |  | offen |
 | 455 | schwan_landung | WINTER_NEU | Tiere im Winterwald | Ein Schwan landet auf dem zugefrorenen See und schlittert weit |  | offen |
 | 456 | spatzen_plustern | WINTER_NEU | Tiere im Winterwald | Bei Frost plustern sich die Spatzen zu runden Kugeln auf |  | offen |
