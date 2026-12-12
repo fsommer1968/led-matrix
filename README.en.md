@@ -726,6 +726,9 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`briefregen`](vorschau/advent/briefregen_64x16_vorschau.gif) | Advent | Raining wish lists | 46.8 |
 | [`lange_liste`](vorschau/advent/lange_liste_64x16_vorschau.gif) | Advent | The long list | 58.2 |
 | [`rentier_abschlepp`](vorschau/advent/rentier_abschlepp_64x16_vorschau.gif) | Advent | Reindeer tow service | 59.7 |
+| [`sterne_aufhaengen`](vorschau/advent/sterne_aufhaengen_64x16_vorschau.gif) | Advent | Who hangs up the stars? | 35.5 |
+| [`gloeckner`](vorschau/advent/gloeckner_64x16_vorschau.gif) | Advent | The elf clapper | 46.1 |
+| [`schneemann_besuch`](vorschau/advent/schneemann_besuch_64x16_vorschau.gif) | Advent | Visiting the fireplace | 45.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

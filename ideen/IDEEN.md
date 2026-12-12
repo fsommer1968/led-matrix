@@ -512,16 +512,16 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen |  | offen |
 | 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht | Opus 5.5 | eingespielt |
 | 442 | eisbaer_muetze | FEST_NEU | Hoher Norden | Ein Eisbär findet eine Weihnachtsmannmütze und setzt sie stolz auf |  | offen |
-| 443 | schal_geschenk | FEST_NEU | Im verschneiten Dorf | Ein Kind schenkt dem Schneemann seinen Schal, der Schneemann strahlt |  | offen |
+| 443 | schal_geschenk | FEST_NEU | Im verschneiten Dorf | Ein Kind schenkt dem Schneemann seinen Schal, der Schneemann strahlt | Opus 5.5 | verworfen |
 | 444 | wichtelrennen | FEST_NEU | Beim Weihnachtsmann | Zwei Wichtel fahren auf Schlitten um die Wette |  | offen |
-| 445 | sterne_aufhaengen | FEST_NEU | Am Himmel | Wichtel hängen von einer Wolke aus die Sterne an den Nachthimmel |  | offen |
+| 445 | sterne_aufhaengen | FEST_NEU | Am Himmel | Wichtel hängen von einer Wolke aus die Sterne an den Nachthimmel | Opus 5.5 | eingespielt |
 | 446 | wm_eislauf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann auf Schlittschuhen: eine Pirouette, dann plumpst er |  | offen |
 | 447 | drache_kerzen | FEST_NEU | Weihnachtsstube | Ein kleiner Drache zündet die Adventskerzen an, einmal etwas zu kräftig | Opus 5.5 | eingespielt |
 | 448 | maeusebaum | FEST_NEU | Weihnachtsstube | Mäuse schmücken einen Tannenzweig als eigenen Christbaum |  | offen |
 | 449 | nuss_schmuck | FEST_NEU | Im Winterwald | Ein Eichhörnchen stibitzt die Walnüsse vom geschmückten Baum |  | offen |
 | 450 | rentier_buersten | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bürstet sein Rentier, es genießt jeden Strich | Opus 5.5 | verworfen |
-| 451 | gloeckner | FEST_NEU | Im verschneiten Dorf | Ein Wichtel schwingt in der großen Glocke als Klöppel mit |  | offen |
-| 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort |  | offen |
+| 451 | gloeckner | FEST_NEU | Im verschneiten Dorf | Ein Wichtel schwingt in der großen Glocke als Klöppel mit | Opus 5.5 | eingespielt |
+| 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort | Opus 5.5 | eingespielt |
 | 453 | hund_bestochen | FEST_NEU | Beim Weihnachtsmann | Der Hund bellt den Weihnachtsmann an, bekommt einen Knochen und wedelt | Opus 5.5 | eingespielt |
 | 454 | robbe_ball | WINTER_NEU | Hoher Norden | Eine Robbe balanciert einen Schneeball auf der Nase |  | offen |
 | 455 | schwan_landung | WINTER_NEU | Tiere im Winterwald | Ein Schwan landet auf dem zugefrorenen See und schlittert weit |  | offen |

@@ -168,6 +168,10 @@ Das Kind bastelt mit Glitzer, und es staubt ordentlich. Danach glitzern die Katz
 Auf dem Glockenspiel drehen sich die Figuren im Kreis. Nur der kleine Wichtel läuft vergnügt in die falsche Richtung.  
 *On the carillon the figures walk in a circle. Only the little elf happily walks the wrong way.*
 
+**[`gloeckner`](advent/gloeckner_64x16.gif)** · 46.1 KB · [Vorschau / preview](../vorschau/advent/gloeckner_64x16_vorschau.gif)  
+Im Glockenturm hängt ein Wichtel als Klöppel an der großen Glocke. Sie schwingt hin und her, es läutet – und hinterher ist ihm ein bisschen schwindelig.  
+*An elf hangs from the big church bell as its clapper and swings along until it is dizzy.*
+
 **[`gluehwein`](advent/gluehwein_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/advent/gluehwein_64x16_vorschau.gif)  
 Abends auf dem Weihnachtsmarkt dampft der Kessel im Glühweinstand. Die Verkäuferin schöpft Glühwein in Tassen, zwei Besucher nehmen sie und stoßen an.  
 *An evening at the Christmas market: the pot is steaming at the mulled-wine stall. The vendor ladles wine into mugs, and two visitors take them and clink.*
@@ -412,6 +416,10 @@ Die ganze Matrix ist die Waschhalle, links und rechts parken eine blaue und eine
 Ein Schmied im grünen Wams hält an der gemauerten Esse einen Eisenstab in die auflodernden Flammen, bis er gelb glüht, und schlägt ihn dann am Amboss mit sechs Hammerschlägen unter sprühenden Funken zum Hufeisen. Er taucht das rot glühende Eisen in den Wassertrog, Dampf zischt auf, dann hält er das stahlblaue Hufeisen blinkend hoch und wirft es in die Kiste. Zum Schluss geht er zurück zur Esse und schiebt den nächsten Stab in die Glut.  
 *A blacksmith in a green tunic holds an iron bar into the flaring flames of the stone forge until it glows yellow, then hammers it on the anvil into a horseshoe with six blows while sparks fly. He plunges the red-hot shoe into the water trough, steam hisses up, then he holds up the steel-blue horseshoe as it glints and tosses it into the crate. Finally he walks back to the forge and pushes the next bar into the embers.*
 
+**[`schneemann_besuch`](advent/schneemann_besuch_64x16.gif)** · 45.0 KB · [Vorschau / preview](../vorschau/advent/schneemann_besuch_64x16_vorschau.gif)  
+Der Schneemann kommt in die warme Stube und stellt sich an den Kamin. Sofort tropft er, erschrickt und eilt zurück in die Kälte – zurück bleibt eine Pfütze, über die die Katze zum warmen Platz springt.  
+*The snowman warms himself at the fire, starts dripping and hurries back out; the cat jumps over the puddle to the warm spot.*
+
 **[`schneemann_lichter`](advent/schneemann_lichter_64x16.gif)** · 69.2 KB · [Vorschau / preview](../vorschau/advent/schneemann_lichter_64x16_vorschau.gif)  
 Zwei Kinder wickeln dem Schneemann eine lange Lichterkette um den Bauch. Dann wird eingesteckt – und der Schneemann leuchtet bunt in der Nacht.  
 *Two kids wrap fairy lights around the snowman, plug them in, and he glows in every colour.*
@@ -467,6 +475,10 @@ Das Kind steckt die Lichterkette ein, der Christbaum leuchtet. Kaum ist es weg, 
 **[`stern_verloren`](advent/stern_verloren_64x16.gif)** · 53.1 KB · [Vorschau / preview](../vorschau/advent/stern_verloren_64x16_vorschau.gif)  
 Ein Stern löst sich vom Himmel und fällt herab, zwei Kinder fangen ihn auf. Ein Engel holt ihn ab und hängt ihn wieder an seinen Platz.  
 *A star falls from the sky, two children catch it, and an angel hangs it back in its place.*
+
+**[`sterne_aufhaengen`](advent/sterne_aufhaengen_64x16.gif)** · 35.5 KB · [Vorschau / preview](../vorschau/advent/sterne_aufhaengen_64x16_vorschau.gif)  
+Zwei Wichtel tragen eine Leiter über den dunklen Himmel, einer klettert hinauf und hängt Stern für Stern auf. Am Ende funkelt der ganze Nachthimmel.  
+*Two elves carry a ladder across the night sky and hang up star after star.*
 
 **[`sternenputzer`](advent/sternenputzer_64x16.gif)** · 65.2 KB · [Vorschau / preview](../vorschau/advent/sternenputzer_64x16_vorschau.gif)  
 Ein Wichtel steht auf der langen Leiter und putzt die Sterne blank. Einer fällt herunter, er holt ihn und hängt ihn wieder auf.  

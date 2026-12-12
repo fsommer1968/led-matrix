@@ -727,6 +727,9 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`briefregen`](vorschau/advent/briefregen_64x16_vorschau.gif) | Advent | Wunschzettel-Regen | 46.8 |
 | [`lange_liste`](vorschau/advent/lange_liste_64x16_vorschau.gif) | Advent | Die lange Liste | 58.2 |
 | [`rentier_abschlepp`](vorschau/advent/rentier_abschlepp_64x16_vorschau.gif) | Advent | Abschleppdienst Rentier | 59.7 |
+| [`sterne_aufhaengen`](vorschau/advent/sterne_aufhaengen_64x16_vorschau.gif) | Advent | Wer hängt die Sterne auf? | 35.5 |
+| [`gloeckner`](vorschau/advent/gloeckner_64x16_vorschau.gif) | Advent | Der Wichtel-Klöppel | 46.1 |
+| [`schneemann_besuch`](vorschau/advent/schneemann_besuch_64x16_vorschau.gif) | Advent | Zu Besuch am Kamin | 45.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
