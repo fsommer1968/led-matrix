@@ -730,6 +730,9 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`sterne_aufhaengen`](vorschau/advent/sterne_aufhaengen_64x16_vorschau.gif) | Advent | Wer hängt die Sterne auf? | 35.5 |
 | [`gloeckner`](vorschau/advent/gloeckner_64x16_vorschau.gif) | Advent | Der Wichtel-Klöppel | 46.1 |
 | [`schneemann_besuch`](vorschau/advent/schneemann_besuch_64x16_vorschau.gif) | Advent | Zu Besuch am Kamin | 45.0 |
+| [`robbe_ball`](vorschau/winter/robbe_ball_64x16_vorschau.gif) | Winter | Die Ballkünstlerin | 53.6 |
+| [`spatzen_plustern`](vorschau/winter/spatzen_plustern_64x16_vorschau.gif) | Winter | Aufgeplustert | 56.9 |
+| [`pinguin_kette`](vorschau/winter/pinguin_kette_64x16_vorschau.gif) | Winter | Wer traut sich? | 52.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

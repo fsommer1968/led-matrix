@@ -1298,6 +1298,10 @@ Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite
 Drei Pinguine warten ordentlich an der Haltestelle. Der Bus kommt: eine Eisscholle treibt heran, die Pinguine hüpfen auf und schippern winkend davon.  
 *Three penguins wait neatly at the stop until their bus arrives, an ice floe, and they hop on and drift away.*
 
+**[`pinguin_kette`](winter/pinguin_kette_64x16.gif)** · 52.2 KB · [Vorschau / preview](../vorschau/winter/pinguin_kette_64x16_vorschau.gif)  
+Vier Pinguine rutschen nacheinander ins eisige Wasser, platsch, platsch, platsch. Der letzte traut sich nicht – bis die anderen ihn aus dem Wasser anfeuern.  
+*Penguins slide into the icy water one after another; the last one hesitates until the others cheer him on.*
+
 **[`pinguine`](winter/pinguine_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/winter/pinguine_64x16_vorschau.gif)  
 Zwei Pinguine mit Zipfelmützen stehen auf dem Eis, einer bekommt einen Schneeball an den Kopf. Ein dritter rutscht auf dem Bauch quer durchs Bild, und die beiden hüpfen über ihn.  
 *Two penguins in pointy hats stand on the ice, and one gets a snowball to the head. A third slides through on its belly while the other two hop over it.*
@@ -1377,6 +1381,10 @@ Oben am Hang schiebt ein Kind eine kleine Schneekugel an; sie kippt über die Ka
 **[`robbe`](winter/robbe_64x16.gif)** · 61.1 KB · [Vorschau / preview](../vorschau/winter/robbe_64x16_vorschau.gif)  
 Ein Robbenbaby und seine Mutter schlafen auf dem Packeis, die Mutter geht fischen. Das Kleine rollt sich, taucht ins Eisloch und jagt einen Fisch, dann kommt die Mutter zurück und beide legen sich wieder schlafen.  
 *A seal pup and its mother sleep on the pack ice until the mother goes fishing. The pup rolls around, dives into the ice hole and chases a fish, then the mother returns and both settle down to sleep again.*
+
+**[`robbe_ball`](winter/robbe_ball_64x16.gif)** · 53.6 KB · [Vorschau / preview](../vorschau/winter/robbe_ball_64x16_vorschau.gif)  
+Ein Pinguin wirft der Robbe einen Schneeball zu, und sie fängt ihn mit der Nase. Sie lässt ihn hüpfen, immer höher – und fängt ihn jedes Mal wieder.  
+*A penguin throws a snowball to a seal, which catches it on its nose and bounces it higher and higher.*
 
 **[`rodeln`](winter/rodeln_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/winter/rodeln_64x16_vorschau.gif)  
 Drei Kinder sausen nacheinander auf dem Schlitten den verschneiten Hang hinunter, die Schals flattern. Unten jubeln sie und stapfen mit dem Schlitten wieder hinauf.  
@@ -1561,6 +1569,10 @@ Ein Skispringer fährt nachts von der Schwarzwaldschanze an und fliegt weit übe
 **[`snowboard`](winter/snowboard_64x16.gif)** · 70.8 KB · [Vorschau / preview](../vorschau/winter/snowboard_64x16_vorschau.gif)  
 Ein Snowboarder springt über die Kante, dreht sich in der Luft und landet in einer Schneewolke. Das Publikum ist begeistert.  
 *A snowboarder leaps over the edge, spins in the air and lands in a cloud of snow. The audience is thrilled.*
+
+**[`spatzen_plustern`](winter/spatzen_plustern_64x16.gif)** · 56.9 KB · [Vorschau / preview](../vorschau/winter/spatzen_plustern_64x16_vorschau.gif)  
+Drei Spatzen sitzen auf einem Ast, das Thermometer fällt immer tiefer. Einer nach dem anderen plustert sich zur runden Federkugel auf – der letzte zittert lange, dann auch er.  
+*Three sparrows sit on a branch while the thermometer drops and puff themselves up into round balls of feathers.*
 
 **[`spatzenbad`](winter/spatzenbad_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/winter/spatzenbad_64x16_vorschau.gif)  
 Zwei dicke Spatzen mit grauer Kappe, weißer Wange und schwarzem Latz sitzen im Schnee vor einem dunklen Waldsaum. Der linke hüpft in den Pulverschnee, taucht ein und flattert, dass weiße Schneewolken nach beiden Seiten stieben, dann plustert er sich zur Kugel auf und schüttelt sich. Der rechte hüpft dazu, beide baden gemeinsam in einer großen Schneewolke, plustern sich auf und hüpfen an ihre Plätze zurück.  

@@ -523,14 +523,14 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 451 | gloeckner | FEST_NEU | Im verschneiten Dorf | Ein Wichtel schwingt in der großen Glocke als Klöppel mit | Opus 5.5 | eingespielt |
 | 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort | Opus 5.5 | eingespielt |
 | 453 | hund_bestochen | FEST_NEU | Beim Weihnachtsmann | Der Hund bellt den Weihnachtsmann an, bekommt einen Knochen und wedelt | Opus 5.5 | eingespielt |
-| 454 | robbe_ball | WINTER_NEU | Hoher Norden | Eine Robbe balanciert einen Schneeball auf der Nase |  | offen |
+| 454 | robbe_ball | WINTER_NEU | Hoher Norden | Eine Robbe balanciert einen Schneeball auf der Nase | Opus 5.5 | eingespielt |
 | 455 | schwan_landung | WINTER_NEU | Tiere im Winterwald | Ein Schwan landet auf dem zugefrorenen See und schlittert weit |  | offen |
-| 456 | spatzen_plustern | WINTER_NEU | Tiere im Winterwald | Bei Frost plustern sich die Spatzen zu runden Kugeln auf |  | offen |
+| 456 | spatzen_plustern | WINTER_NEU | Tiere im Winterwald | Bei Frost plustern sich die Spatzen zu runden Kugeln auf | Opus 5.5 | eingespielt |
 | 457 | baerchen_nachmachen | WINTER_NEU | Hoher Norden | Das Eisbärenkind macht der Mutter alles nach |  | offen |
 | 458 | heuler_mama | WINTER_NEU | Hoher Norden | Der Heuler wartet am Eisloch, bis die Mutter mit einem Fisch auftaucht |  | offen |
 | 459 | gipfelglueck | WINTER_NEU | Kinder im Schnee | Der Wanderer erreicht den verschneiten Gipfel und jubelt über dem Nebelmeer |  | offen |
 | 460 | hase_haken | WINTER_NEU | Tiere im Winterwald | Der Hase schlägt Haken, der Fuchs purzelt in den Schnee |  | offen |
-| 461 | pinguin_kette | WINTER_NEU | Hoher Norden | Pinguine rutschen nacheinander ins Wasser, der letzte traut sich nicht |  | offen |
+| 461 | pinguin_kette | WINTER_NEU | Hoher Norden | Pinguine rutschen nacheinander ins Wasser, der letzte traut sich nicht | Opus 5.5 | eingespielt |
 | 462 | scholle_kippt | WINTER_NEU | Hoher Norden | Ein Eisbär steigt auf eine kleine Scholle, sie kippt |  | offen |
 | 463 | hund_buddelt | WINTER_NEU | Kinder im Schnee | Der Hund buddelt im Schnee und findet seinen Ball vom Sommer |  | offen |
 | 464 | mond_heulen | WINTER_NEU | Tiere im Winterwald | Ein Hund heult den Vollmond an, aus der Ferne antworten die Wölfe |  | offen |

@@ -729,6 +729,9 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`sterne_aufhaengen`](vorschau/advent/sterne_aufhaengen_64x16_vorschau.gif) | Advent | Who hangs up the stars? | 35.5 |
 | [`gloeckner`](vorschau/advent/gloeckner_64x16_vorschau.gif) | Advent | The elf clapper | 46.1 |
 | [`schneemann_besuch`](vorschau/advent/schneemann_besuch_64x16_vorschau.gif) | Advent | Visiting the fireplace | 45.0 |
+| [`robbe_ball`](vorschau/winter/robbe_ball_64x16_vorschau.gif) | Winter | The ball artist | 53.6 |
+| [`spatzen_plustern`](vorschau/winter/spatzen_plustern_64x16_vorschau.gif) | Winter | All puffed up | 56.9 |
+| [`pinguin_kette`](vorschau/winter/pinguin_kette_64x16_vorschau.gif) | Winter | Who dares? | 52.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
