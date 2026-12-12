@@ -687,6 +687,13 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`heimlich_fuettern`](vorschau/heimlich_fuettern_64x16_vorschau.gif) | Weihnachten | Heimlich gefüttert | 59.9 |
 | [`papierflocke`](vorschau/papierflocke_64x16_vorschau.gif) | Advent | Die Papierschneeflocke | 42.8 |
 | [`wichtel_teelicht`](vorschau/wichtel_teelicht_64x16_vorschau.gif) | Advent | Das Wichtel-Lagerfeuer | 42.2 |
+| [`nachtschicht`](vorschau/nachtschicht_64x16_vorschau.gif) | Advent | Die Nachtschicht | 55.2 |
+| [`papierrolle`](vorschau/papierrolle_64x16_vorschau.gif) | Advent | Die Papierrolle | 52.1 |
+| [`fenstersingen`](vorschau/fenstersingen_64x16_vorschau.gif) | Advent | Das singende Haus | 43.6 |
+| [`dose_versteckt`](vorschau/dose_versteckt_64x16_vorschau.gif) | Advent | Die versteckte Dose | 48.0 |
+| [`baeuchlings`](vorschau/baeuchlings_64x16_vorschau.gif) | Winter | Bäuchlings | 63.8 |
+| [`hirsch_lichter`](vorschau/hirsch_lichter_64x16_vorschau.gif) | Winter | Das festliche Reh | 72.8 |
+| [`schneemann_kuehlschrank`](vorschau/schneemann_kuehlschrank_64x16_vorschau.gif) | Winter | Der Kühlschrank | 45.6 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

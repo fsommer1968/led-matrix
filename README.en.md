@@ -686,6 +686,13 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`heimlich_fuettern`](vorschau/heimlich_fuettern_64x16_vorschau.gif) | Christmas | A secret treat | 59.9 |
 | [`papierflocke`](vorschau/papierflocke_64x16_vorschau.gif) | Advent | The paper snowflake | 42.8 |
 | [`wichtel_teelicht`](vorschau/wichtel_teelicht_64x16_vorschau.gif) | Advent | The elves' campfire | 42.2 |
+| [`nachtschicht`](vorschau/nachtschicht_64x16_vorschau.gif) | Advent | The night shift | 55.2 |
+| [`papierrolle`](vorschau/papierrolle_64x16_vorschau.gif) | Advent | The runaway roll | 52.1 |
+| [`fenstersingen`](vorschau/fenstersingen_64x16_vorschau.gif) | Advent | The singing house | 43.6 |
+| [`dose_versteckt`](vorschau/dose_versteckt_64x16_vorschau.gif) | Advent | The hidden tin | 48.0 |
+| [`baeuchlings`](vorschau/baeuchlings_64x16_vorschau.gif) | Winter | Belly sliding | 63.8 |
+| [`hirsch_lichter`](vorschau/hirsch_lichter_64x16_vorschau.gif) | Winter | The festive deer | 72.8 |
+| [`schneemann_kuehlschrank`](vorschau/schneemann_kuehlschrank_64x16_vorschau.gif) | Winter | The fridge | 45.6 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

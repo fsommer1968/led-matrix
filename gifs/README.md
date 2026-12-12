@@ -78,6 +78,10 @@ Der Koch wirft den Crêpe immer höher. Beim dritten Mal kommt er lange nicht he
 Der Wichtel stupst den ersten Dominostein an, und alle kippen der Reihe nach um. Der letzte trifft den Schalter – da geht der Christbaum an.  
 *The elf nudges the first domino sweet, and one after another they all fall over. The last one hits the switch – and the Christmas tree lights up.*
 
+**[`dose_versteckt`](dose_versteckt_64x16.gif)** · 48.0 KB · [Vorschau / preview](../vorschau/dose_versteckt_64x16_vorschau.gif)  
+Mama stellt die Plätzchendose aufs oberste Regal. Die Kinder stapeln Kisten zu einem wackligen Turm, und das kleinste klettert hinauf – Mama steht schon da.  
+*Mum puts the biscuit tin on the top shelf, the kids stack boxes into a wobbly tower, and Mum is already waiting at the top.*
+
 **[`drehorgel`](drehorgel_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/drehorgel_64x16_vorschau.gif)  
 Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder an seiner roten Orgel, das Lochband läuft und bunte Noten steigen auf. Ein Kind wirft eine Münze in den Hut und tanzt, der Spieler lüftet dankend den Hut.  
 *At the snowy Christmas market an organ grinder in a top hat turns the crank of his red barrel organ, the punched tape runs and colourful notes rise. A child throws a coin into the hat and dances, and he lifts his hat in thanks.*
@@ -85,6 +89,10 @@ Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder a
 **[`duftorange`](duftorange_64x16.gif)** · 59.5 KB · [Vorschau / preview](../vorschau/duftorange_64x16_vorschau.gif)  
 Die Orange wird Nelke für Nelke gespickt, bis sie lächelt. Dann zieht der Duft durchs Zimmer, und alle kommen schnuppern.  
 *The orange is studded clove by clove until it smiles. Then the scent drifts through the room, and everyone comes to sniff.*
+
+**[`fenstersingen`](fenstersingen_64x16.gif)** · 43.6 KB · [Vorschau / preview](../vorschau/fenstersingen_64x16_vorschau.gif)  
+Ein Kind singt am dunklen Mehrfamilienhaus ein Weihnachtslied. Ein Fenster nach dem anderen geht an, die Nachbarn singen mit, bis das ganze Haus leuchtet.  
+*A child sings a carol outside a dark apartment block, and one window after another lights up as the neighbours join in.*
 
 **[`flammkuchen`](flammkuchen_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/flammkuchen_64x16_vorschau.gif)  
 Links steht ein gemauerter Holzofen mit Schneehaube, im Gewölbe brennt seitlich das Feuer; der Bäcker mit weißer Mütze schießt den rohen Flammkuchen mit dem Schieber ein und stellt den Schieber neben sich. Im Ofen schlägt die Flamme über, der Teig wirft nacheinander Blasen und wird goldbraun. Dann zieht er ihn knusprig und dampfend heraus, reicht ihn nach rechts weiter und holt von dort den nächsten rohen.  
@@ -258,6 +266,10 @@ Zwei Pinguine bleiben zufällig unter dem Mistelzweig stehen. Ein Küsschen, ein
 Eine Spielzeug-Eisenbahn fährt im Oval um den Christbaum, die Schranke senkt sich und die Lok verschwindet im kleinen Tunnel. Die Katze tippt den letzten Wagen an und schaut dem Zug nach.  
 *A toy train runs in an oval around the Christmas tree; the barrier lowers and the engine disappears into a little tunnel. The cat taps the last wagon and watches the train go.*
 
+**[`nachtschicht`](nachtschicht_64x16.gif)** · 55.2 KB · [Vorschau / preview](../vorschau/nachtschicht_64x16_vorschau.gif)  
+In der Werkstatt des Weihnachtsmanns ist es spät: Die Wichtel schlafen über dem halbfertigen Spielzeug ein. Dann klingelt der Wecker – alle springen auf und hämmern weiter.  
+*Santa's elves have fallen asleep over half-finished toys, until the alarm clock rings and they jump up and hammer away.*
+
 **[`nikolaus`](nikolaus_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/nikolaus_64x16_vorschau.gif)  
 Der Nikolaus mit Mitra und goldenem Stab stapft mit seinem Sack durch den Schnee. Er wirft Äpfel, Nüsse und Mandarinen in drei Stiefel und winkt zum Abschied.  
 *St Nicholas with his mitre and golden crozier trudges through the snow with his sack. He tosses apples, nuts and tangerines into three boots and waves goodbye.*
@@ -277,6 +289,10 @@ Der Paketbote wirft dem Nachbarn ein Paket nach dem anderen zu, bis der hinter d
 **[`papierflocke`](papierflocke_64x16.gif)** · 42.8 KB · [Vorschau / preview](../vorschau/papierflocke_64x16_vorschau.gif)  
 Ein Blatt Papier wird gefaltet, noch einmal gefaltet und mit der Schere eingeschnitten. Dann wird es aufgeklappt – und eine große Schneeflocke hängt im Fenster.  
 *A sheet of paper is folded, folded again and snipped, then unfolded into a big snowflake for the window.*
+
+**[`papierrolle`](papierrolle_64x16.gif)** · 52.1 KB · [Vorschau / preview](../vorschau/papierrolle_64x16_vorschau.gif)  
+Beim Einpacken rollt die Geschenkpapierrolle vom Tisch und quer durchs Zimmer, das Papier wickelt sich ab. Die Katze jagt hinterher und landet mitten im Papier.  
+*The roll of wrapping paper rolls off the table and unwinds across the room, with the cat in hot pursuit.*
 
 **[`plattenspieler`](plattenspieler_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/plattenspieler_64x16_vorschau.gif)  
 Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen auf. Die Katze wippt erst im Takt und tanzt dann mit.  
@@ -756,6 +772,10 @@ Opa schaufelt und kratzt das Auto frei. Da steigt die Nachbarin ein und fährt d
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
 *Early morning in the snowy village, the lights come on in the bakery. The baker puts pretzels and a plaited loaf in the window, customers with milk cans fetch their bread, and once everything is sold the light goes out again.*
 
+**[`baeuchlings`](baeuchlings_64x16.gif)** · 63.8 KB · [Vorschau / preview](../vorschau/baeuchlings_64x16_vorschau.gif)  
+Ein Eisbär legt sich oben am Hang auf den Bauch und rutscht hinunter. Die Pinguine schauen zu – und rutschen einer nach dem anderen hinterher.  
+*A polar bear slides down the slope on its belly, and the penguins watch and then slide after it one by one.*
+
 **[`baum_schmuecken`](baum_schmuecken_64x16.gif)** · 73.3 KB · [Vorschau / preview](../vorschau/baum_schmuecken_64x16_vorschau.gif)  
 Ein kahler Tannenbaum wird geschmückt: erst die Lichterkette, dann fliegen die Kugeln heran und Lametta glitzert. Zum Schluss schwebt der Stern auf die Spitze und Geschenke landen unter dem Baum.  
 *A bare fir tree gets decorated: first the fairy lights, then the baubles fly in and tinsel glitters. Finally the star floats onto the top and presents land under the tree.*
@@ -983,6 +1003,10 @@ Das weiße Hermelin schaut aus einem Schneeloch, der Fuchs setzt zum Sprung an u
 **[`hirsch`](hirsch_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/hirsch_64x16_vorschau.gif)  
 Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Atem dampft. Er schüttelt den Schnee vom Geweih und röhrt.  
 *A big red deer stag steps onto the snowy clearing in the moonlight, its breath steaming. It shakes the snow from its antlers and bellows.*
+
+**[`hirsch_lichter`](hirsch_lichter_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/hirsch_lichter_64x16_vorschau.gif)  
+Im nächtlichen Wald hängt eine Lichterkette zwischen zwei Tannen. Ein Reh läuft hindurch, verheddert sich – und trägt die bunten Lichter nun stolz im Geweih davon.  
+*A deer walks through fairy lights strung between two fir trees and proudly carries them off on its head.*
 
 **[`holzfaeller`](holzfaeller_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/holzfaeller_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
@@ -1335,6 +1359,10 @@ Zwei Kinder rollen im Garten Schneekugeln, die beim Rollen wachsen, und bauen ei
 **[`schneemann_frost`](schneemann_frost_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/schneemann_frost_64x16_vorschau.gif)  
 Am Abend hängt ein großer Schneemann schief und zusammengesackt neben einem Teich aus Schmelzwasser, von der Möhrennase tropft es. In der Nacht zieht der Mond vorbei, der Teich friert glitzernd von den Ufern zur Mitte zu, und der Schneemann richtet sich in drei Rucken wieder auf. Am Morgen schlittern drei Kinder über das Eis – eines dreht eine Pirouette, eines landet auf dem Hosenboden, der Schneemann winkt –, dann sausen alle davon, und in der Abendsonne taut es wieder.  
 *In the evening a big snowman slumps crookedly beside a pond of meltwater, with water dripping from his carrot nose. During the night the moon passes by, the pond freezes over, glittering, from the banks to the middle, and the snowman straightens up again in three jerks. In the morning three children slide across the ice – one spins a pirouette, one lands on their bottom, the snowman waves – then they all whizz off, and in the evening sun it thaws again.*
+
+**[`schneemann_kuehlschrank`](schneemann_kuehlschrank_64x16.gif)** · 45.6 KB · [Vorschau / preview](../vorschau/schneemann_kuehlschrank_64x16_vorschau.gif)  
+Die Sonne kommt heraus, und dem Schneemann läuft schon das Wasser herunter. Das Kind hat eine Idee: Es öffnet den großen Kühlschrank auf der Terrasse, und der Schneemann rutscht hinein.  
+*The sun comes out and the snowman starts to melt, so a child opens the big fridge and the snowman slides inside.*
 
 **[`schneemaus`](schneemaus_64x16.gif)** · 65.7 KB · [Vorschau / preview](../vorschau/schneemaus_64x16_vorschau.gif)  
 Unter der Schneedecke gräbt eine Maus einen Gang, das Hügelchen wandert mit. Sie schaut heraus, knabbert ein Samenkorn und taucht ab, als eine Eule vorbeifliegt.  

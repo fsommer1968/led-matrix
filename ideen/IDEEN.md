@@ -449,14 +449,14 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 385 | papierflocke | FEST_NEU | Weihnachtsstube | Papier falten, schneiden, aufklappen – eine Schneeflocke | Opus 5.5 | eingespielt |
 | 386 | wichtel_teelicht | FEST_NEU | Weihnachtsstube | Drei Wichtel wärmen sich die Hände am Teelicht wie am Lagerfeuer | Opus 5.5 | eingespielt |
 | 387 | brille_beschlagen | FEST_NEU | Weihnachtsmarkt | Beim ersten Schluck Glühwein beschlägt die Brille, er tastet sich durch den Markt |  | offen |
-| 388 | nachtschicht | FEST_NEU | Beim Weihnachtsmann | Die Wichtel schlafen über dem Spielzeug ein, bis der Wecker klingelt |  | offen |
-| 389 | papierrolle | FEST_NEU | Weihnachtsstube | Die Geschenkpapierrolle rollt davon, die Katze jagt hinterher |  | offen |
-| 390 | fenstersingen | FEST_NEU | Im verschneiten Dorf | Nachbarn singen von Fenster zu Fenster, eins nach dem anderen geht an |  | offen |
-| 391 | dose_versteckt | FEST_NEU | Weihnachtsbäckerei | Mama versteckt die Plätzchendose immer höher, die Kinder bauen einen Turm |  | offen |
-| 392 | baeuchlings | WINTER_NEU | Hoher Norden | Ein Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach |  | offen |
-| 393 | futterdieb | WINTER_NEU | Tiere im Winterwald | Ein Eichhörnchen plündert das Vogelhaus, die Meisen schimpfen |  | offen |
-| 394 | hirsch_lichter | WINTER_NEU | Tiere im Winterwald | Ein Hirsch verfängt sich in einer Lichterkette und leuchtet nun festlich |  | offen |
-| 395 | schneemann_kuehlschrank | WINTER_NEU | Tauwetter | Es taut, also zieht der Schneemann in den Kühlschrank |  | offen |
+| 388 | nachtschicht | FEST_NEU | Beim Weihnachtsmann | Die Wichtel schlafen über dem Spielzeug ein, bis der Wecker klingelt | Opus 5.5 | eingespielt |
+| 389 | papierrolle | FEST_NEU | Weihnachtsstube | Die Geschenkpapierrolle rollt davon, die Katze jagt hinterher | Opus 5.5 | eingespielt |
+| 390 | fenstersingen | FEST_NEU | Im verschneiten Dorf | Nachbarn singen von Fenster zu Fenster, eins nach dem anderen geht an | Opus 5.5 | eingespielt |
+| 391 | dose_versteckt | FEST_NEU | Weihnachtsbäckerei | Mama versteckt die Plätzchendose immer höher, die Kinder bauen einen Turm | Opus 5.5 | eingespielt |
+| 392 | baeuchlings | WINTER_NEU | Hoher Norden | Ein Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach | Opus 5.5 | eingespielt |
+| 393 | futterdieb | WINTER_NEU | Tiere im Winterwald | Ein Eichhörnchen plündert das Vogelhaus, die Meisen schimpfen | Opus 5.5 | verworfen |
+| 394 | hirsch_lichter | WINTER_NEU | Tiere im Winterwald | Ein Hirsch verfängt sich in einer Lichterkette und leuchtet nun festlich | Opus 5.5 | eingespielt |
+| 395 | schneemann_kuehlschrank | WINTER_NEU | Tauwetter | Es taut, also zieht der Schneemann in den Kühlschrank | Opus 5.5 | eingespielt |
 | 396 | angel_stiefel | WINTER_NEU | Tiere im Winterwald | Beim Eisangeln beißt etwas Großes an – es ist ein Stiefel, darin ein Fisch |  | offen |
 | 397 | schneemann_sonne | WINTER_NEU | Tauwetter | Die Sonne kommt, der Schneemann setzt die Sonnenbrille auf und cremt sich ein |  | offen |
 | 398 | atemwolken | WINTER_NEU | Kinder im Schnee | Kinder machen in der Kälte Atemwolken, eine wird ein Herz |  | offen |
