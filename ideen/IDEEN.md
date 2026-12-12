@@ -439,7 +439,7 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 375 | leiter_stern | FEST_NEU | Weihnachtsstube | Papa hängt auf der wackligen Leiter den Stern ins Fenster | Opus 5.5 | eingespielt |
 | 376 | engel_singstunde | FEST_NEU | Am Himmel | Ein kleiner Engel singt so schief, dass die Sterne wackeln; mit Übung klingt es schön | Opus 5.5 | verworfen |
 | 377 | geschenk_rollt | FEST_NEU | Beim Weihnachtsmann | Ein rundes Geschenk rollt den Hang hinunter, der Wichtel rennt hinterher | Opus 5.5 | eingespielt |
-| 378 | keks_tunken | FEST_NEU | Weihnachtsstube | Der Keks bricht beim Tunken im Kakao ab, eine Rettungsaktion mit dem Löffel folgt |  | offen |
+| 378 | keks_tunken | FEST_NEU | Weihnachtsstube | Der Keks bricht beim Tunken im Kakao ab, eine Rettungsaktion mit dem Löffel folgt | Opus 5.5 | verworfen |
 | 379 | glitzer | FEST_NEU | Weihnachtsstube | Das Kind bastelt mit Glitzer – danach glitzern Katze, Hund und Opa | Opus 5.5 | eingespielt |
 | 380 | hoher_ton | WEIHNACHT_NEU | Heilige Nacht | Die Sopranistin singt so hoch, dass ein Glas zerspringt | Opus 5.5 | verworfen |
 | 381 | in_der_schneekugel | FEST_NEU | Im verschneiten Dorf | Von innen gesehen: in der Schneekugel ist es ruhig, bis jemand sie schüttelt | Opus 5.5 | verworfen |
