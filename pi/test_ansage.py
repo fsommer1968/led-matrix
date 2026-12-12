@@ -139,7 +139,7 @@ class Ablauf(MitServer):
         a.Dienst(self.box).runde(ABENDS)
         hochgeladen = self.server.zustand["uploads"][0]
         wav_teil = hochgeladen[hochgeladen.index(b"RIFF"):hochgeladen.rindex(b"\r\n--")]
-        self.assertAlmostEqual(a.wav_sekunden(wav_teil), 4 + 2 * a.PAUSE + a.PAUSE_KOMMA, places=2)
+        self.assertAlmostEqual(a.wav_sekunden(wav_teil), 4 + a.PAUSE_EINLEITUNG + a.PAUSE + a.PAUSE_KOMMA, places=2)
 
     def test_rufnummer_und_fragezeichen_aendern_nichts(self):
         self.laeuft("eichhoernchen")
@@ -189,6 +189,13 @@ class Ablauf(MitServer):
 
 
 class Reines(unittest.TestCase):
+    def test_ohne_eigenen_zugang_der_benutzer_des_wunsch_dienstes(self):
+        with mock.patch.dict(os.environ, {"FRITZ_BENUTZER": "matrix", "FRITZ_PASSWORT": "w"}, clear=False):
+            os.environ.pop("ANSAGE_BENUTZER", None)
+            self.assertEqual((a.Box().benutzer, a.Box().passwort), ("matrix", "w"))
+            with mock.patch.dict(os.environ, {"ANSAGE_BENUTZER": "ansage", "ANSAGE_PASSWORT": "x"}):
+                self.assertEqual((a.Box().benutzer, a.Box().passwort), ("ansage", "x"))
+
     def test_login_wie_in_der_avm_beschreibung(self):
         self.assertEqual(a.login_antwort("2$10000$5A1711$2000$5A1722", "1example!"),
                          "5A1722$1798a1672bca7c6463d6b245f82b53703b0f50813401b03e4045a5861e689adb")
@@ -228,11 +235,12 @@ class Reines(unittest.TestCase):
 
     def test_stuecke(self):
         self.assertEqual(a.stuecke(["Die Anzeige zeigt jetzt:", "Erst Mütze, dann Schal. Er winkt – fertig!", "Ende"]),
-                         [("Die Anzeige zeigt jetzt:", a.PAUSE), ("Erst Mütze,", a.PAUSE_KOMMA),
+                         [("Die Anzeige zeigt jetzt:", a.PAUSE_EINLEITUNG), ("Erst Mütze,", a.PAUSE_KOMMA),
                           ("dann Schal.", a.PAUSE_SATZ), ("Er winkt", a.PAUSE_KOMMA), ("fertig!", a.PAUSE),
                           ("Ende", a.PAUSE)])
         self.assertEqual(a.stuecke(["1.000 Lichter, 3,5 Meter"]), [("1.000 Lichter,", a.PAUSE_KOMMA),
-                                                                   ("3,5 Meter", a.PAUSE)])
+                                                                   ("3,5 Meter", a.PAUSE_EINLEITUNG)])
+        self.assertEqual(a.PAUSE_EINLEITUNG, 0.4)
 
     def test_wav_zusammen(self):
         w = a.wav_zusammen([wav(1), wav(2)], pause=0.5)

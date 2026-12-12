@@ -10,10 +10,10 @@ Matrix-Wächter → /var/lib/matrix-waechter/laeuft → matrix_ansage.py (alle 1
 ```
 
 - Der Wächter schreibt den Kurznamen der Animation, die wirklich auf der Matrix ist (nach dem Upload).
-- Ändert er sich, spricht die Sprachausgabe die Ansage Stück für Stück und setzt Pausen dazwischen: 0,5 s
-  zwischen den Teilen, 0,35 s nach einem Satz, 0,2 s nach Komma oder Gedankenstrich (Piper selbst macht dort
+- Ändert er sich, spricht die Sprachausgabe die Ansage Stück für Stück und setzt Pausen dazwischen: 0,4 s
+  nach „Die Anzeige zeigt jetzt:“, 0,5 s vor dem Schluss, 0,35 s nach einem Satz, 0,2 s nach Komma oder Gedankenstrich (Piper selbst macht dort
   kaum Pausen). Tempo 0,88 (Piper spricht mit 1,0 zu schnell). Alles einstellbar: `ANSAGE_TEMPO`,
-  `ANSAGE_PAUSE`, `ANSAGE_PAUSE_SATZ`, `ANSAGE_PAUSE_KOMMA`, Stimme `ANSAGE_MODELL`/`ANSAGE_STIMME`.
+  `ANSAGE_PAUSE_EINLEITUNG`, `ANSAGE_PAUSE`, `ANSAGE_PAUSE_SATZ`, `ANSAGE_PAUSE_KOMMA`, Stimme `ANSAGE_MODELL`/`ANSAGE_STIMME`.
 - Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
 - Ist die Matrix nach Zeitplan aus: „Die Anzeige ist gerade aus. Sie geht heute um 16 Uhr 4 wieder an.“
   Nach dem Saisonende: „Die Anzeige ist für diese Saison ausgeschaltet.“
@@ -36,19 +36,19 @@ der Weboberfläche: Anmelden über `login_sid.lua` (PBKDF2), dann `POST /cgi-bin
 `TAMAnnounceFile` (WAV). Gemessen an FRITZ!OS 8.51 (FRITZ!Box 5690).
 
 Dafür braucht der Benutzer das Recht **„FRITZ!Box Einstellungen“**. Ohne das Recht antwortet die Box nur mit
-einem leeren „200“ und verwirft die Datei (genauso wie bei einer ungültigen Sitzung). Deshalb:
+einem leeren „200“ und verwirft die Datei (genauso wie bei einer ungültigen Sitzung). Der Dienst nimmt den
+Benutzer des Wunsch-Dienstes (seit 12.12.2026 mit diesem Recht); ein eigener Zugang in `/etc/matrix-ansage.env`
+(`ANSAGE_BENUTZER`, `ANSAGE_PASSWORT`, liest nur `matrix-ansage.service`) geht vor.
 
-- eigener Benutzer nur für die Ansage, nicht der Benutzer des Wunsch-Dienstes (der verarbeitet Anrufe von
-  Fremden und braucht nur „Sprachnachrichten …“);
-- Zugang in `/etc/matrix-ansage.env`, die nur `matrix-ansage.service` liest.
-
-Ein Ablegen der Datei über FTP/SMB geht nicht: Die Ansagen liegen im internen Speicher der Box (`/data/tam`),
-nicht im NAS-Bereich.
+Die gespeicherte Ansage ist im internen Speicher sichtbar (FTP/SMB): `FRITZ/voicebox/uvp.<AB-Nummer>.000` im
+eigenen Format der Box (8 kHz, etwa 8 KB je Sekunde). Hochgeladen wird trotzdem über die Weboberfläche,
+weil die Box dort die WAV selbst umwandelt; an Größe und Zeitstempel der Datei sieht man, ob es geklappt hat.
 
 ## Einrichten
 
-1. FRITZ!Box: Benutzer anlegen (z. B. „ansage“) mit dem Recht „FRITZ!Box Einstellungen“.
-2. `werkzeug/ansage_einspielen.sh zugang`, dann `werkzeug/ansage_einspielen.sh`.
+1. FRITZ!Box: dem Benutzer des Wunsch-Dienstes das Recht „FRITZ!Box Einstellungen“ geben (oder eigenen
+   Benutzer anlegen und `werkzeug/ansage_einspielen.sh zugang`).
+2. `werkzeug/ansage_einspielen.sh`.
 
 Mitlesen: `journalctl -u matrix-ansage -f`. Von Hand: `matrix_ansage.py text [NAME]`,
 `matrix_ansage.py datei NAME x.wav`, `matrix_ansage.py jetzt [NAME]`. Aus: `werkzeug/ansage_einspielen.sh zurueck`.

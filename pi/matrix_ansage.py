@@ -10,9 +10,9 @@ Ist die Matrix nach Zeitplan aus, sagt die Ansage das und nennt die nächste Ein
 Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
 
 Hochgeladen wird wie in der Weboberfläche (POST /cgi-bin/firmwarecfg). Dafür braucht der Benutzer das
-Recht „FRITZ!Box Einstellungen“ – deshalb ein eigener Benutzer (ANSAGE_BENUTZER), nicht der Benutzer
-des Wunsch-Dienstes, und die Zugänge stehen in einer eigenen Datei /etc/matrix-ansage.env.
-Ohne das Recht antwortet die Box nur mit einem leeren „200“ und verwirft die Datei.
+Recht „FRITZ!Box Einstellungen“. Ohne das Recht antwortet die Box nur mit einem leeren „200“ und verwirft
+die Datei. Benutzer: ANSAGE_BENUTZER/ANSAGE_PASSWORT (/etc/matrix-ansage.env), sonst der Benutzer des
+Wunsch-Dienstes (FRITZ_BENUTZER/FRITZ_PASSWORT).
 
 Aufruf:  matrix_ansage.py                Dienst (alle ANSAGE_TAKT s nachsehen)
          matrix_ansage.py pruefen        Anmeldung, Recht, Anrufbeantworter, Sprachausgabe prüfen
@@ -49,6 +49,7 @@ TEMPO = float(E("ANSAGE_TEMPO", "0.88"))                         # Piper spricht
 # Piper macht zwischen Sätzen kaum eine Pause (~0,1 s) und an Kommas keine: deshalb wird jedes Stück einzeln
 # gesprochen und Stille eingefügt – zwischen den Teilen der Ansage, nach einem Satz, nach Komma oder Gedankenstrich.
 PAUSE = float(E("ANSAGE_PAUSE", "0.5"))
+PAUSE_EINLEITUNG = float(E("ANSAGE_PAUSE_EINLEITUNG", "0.4"))     # nach „Die Anzeige zeigt jetzt:“ (Frank 12.12.2026)
 PAUSE_SATZ = float(E("ANSAGE_PAUSE_SATZ", "0.35"))
 PAUSE_KOMMA = float(E("ANSAGE_PAUSE_KOMMA", "0.2"))
 TAKT = int(E("ANSAGE_TAKT", "10"))
@@ -120,14 +121,14 @@ _TRENNER = re.compile(r"(?P<komma>(?<=[,;])\s+|\s+[–—-]\s+)|(?P<satz>(?<=[.!
 def stuecke(teile):
     """Teile der Ansage → [(Text, Pause danach in s), …]: getrennt an Satzende, Komma und Gedankenstrich."""
     aus = []
-    for teil in teile:
+    for i, teil in enumerate(teile):
         pos = 0
         for m in _TRENNER.finditer(teil):
             if teil[pos:m.start()].strip():
                 aus.append((teil[pos:m.start()].strip(), PAUSE_KOMMA if m.group("komma") else PAUSE_SATZ))
             pos = m.end()
         if teil[pos:].strip():
-            aus.append((teil[pos:].strip(), PAUSE))
+            aus.append((teil[pos:].strip(), PAUSE_EINLEITUNG if i == 0 else PAUSE))
     return aus
 
 
@@ -230,8 +231,9 @@ class Box:
     def __init__(self, basis=None, benutzer=None, passwort=None, ab_name=None, tr064=None):
         self.basis = (basis or BOX).rstrip("/")
         self.tr064 = tr064 or mw.FRITZ_URL
-        self.benutzer = E("ANSAGE_BENUTZER", "") if benutzer is None else benutzer
-        self.passwort = E("ANSAGE_PASSWORT", "") if passwort is None else passwort
+        eigener = bool(E("ANSAGE_BENUTZER"))   # sonst der Benutzer des Wunsch-Dienstes
+        self.benutzer = (E("ANSAGE_BENUTZER") if eigener else E("FRITZ_BENUTZER", "")) if benutzer is None else benutzer
+        self.passwort = (E("ANSAGE_PASSWORT", "") if eigener else E("FRITZ_PASSWORT", "")) if passwort is None else passwort
         self.ab_name = ab_name or AB_NAME
         self.index = None
 

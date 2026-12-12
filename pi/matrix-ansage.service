@@ -7,8 +7,8 @@ Wants=network-online.target
 Environment=PYTHONUNBUFFERED=1
 EnvironmentFile=-/etc/default/matrix-waechter
 EnvironmentFile=/etc/matrix-wunsch.env
-# Zugang mit dem Recht „FRITZ!Box Einstellungen“ – nur dieser Dienst liest ihn, nicht der Wunsch-Dienst
-EnvironmentFile=/etc/matrix-ansage.env
+# eigener Zugang (Recht „FRITZ!Box Einstellungen“), wenn der Benutzer des Wunsch-Dienstes das Recht nicht hat
+EnvironmentFile=-/etc/matrix-ansage.env
 WorkingDirectory=/opt/matrix
 ExecStart=/usr/bin/python3 /opt/matrix/matrix_ansage.py
 Restart=always
