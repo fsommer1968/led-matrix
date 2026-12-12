@@ -682,6 +682,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`wm_training`](vorschau/wm_training_64x16_vorschau.gif) | Advent | Chimney training | 42.4 |
 | [`leiter_stern`](vorschau/leiter_stern_64x16_vorschau.gif) | Advent | The star in the window | 56.5 |
 | [`geschenk_rollt`](vorschau/geschenk_rollt_64x16_vorschau.gif) | Advent | The rolling present | 51.7 |
+| [`glitzer`](vorschau/glitzer_64x16_vorschau.gif) | Advent | Glitter everywhere | 65.2 |
+| [`heimlich_fuettern`](vorschau/heimlich_fuettern_64x16_vorschau.gif) | Christmas | A secret treat | 59.9 |
+| [`papierflocke`](vorschau/papierflocke_64x16_vorschau.gif) | Advent | The paper snowflake | 42.8 |
+| [`wichtel_teelicht`](vorschau/wichtel_teelicht_64x16_vorschau.gif) | Advent | The elves' campfire | 42.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

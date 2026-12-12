@@ -126,6 +126,10 @@ Beim Weihnachtsmann sausen bunte Pakete über eine lange Rutsche ins Lager und l
 Das Geschenk ist eingepackt, nur oben fehlt ein Stück Papier. Auch quer gelegt reicht es nicht, also wird ein grüner Flicken draufgeklebt.  
 *The present is wrapped, only a strip of paper is missing on top. Turned sideways it still does not fit, so a green patch gets stuck on.*
 
+**[`glitzer`](glitzer_64x16.gif)** · 65.2 KB · [Vorschau / preview](../vorschau/glitzer_64x16_vorschau.gif)  
+Das Kind bastelt mit Glitzer, und es staubt ordentlich. Danach glitzern die Katze, der Hund und am Ende sogar Opa.  
+*A child does crafts with glitter, and soon the cat, the dog and even grandpa are sparkling.*
+
 **[`glockenspiel`](glockenspiel_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/glockenspiel_64x16_vorschau.gif)  
 Auf dem Glockenspiel drehen sich die Figuren im Kreis. Nur der kleine Wichtel läuft vergnügt in die falsche Richtung.  
 *On the carillon the figures walk in a circle. Only the little elf happily walks the wrong way.*
@@ -269,6 +273,10 @@ Statt der Rentiere bringt eine Lieferdrohne die Geschenke, die Rentiere schauen 
 **[`paketnachbar`](paketnachbar_64x16.gif)** · 61.7 KB · [Vorschau / preview](../vorschau/paketnachbar_64x16_vorschau.gif)  
 Der Paketbote wirft dem Nachbarn ein Paket nach dem anderen zu, bis der hinter dem Stapel verschwindet. Dann kippt der Berg um.  
 *The delivery man throws the neighbour one parcel after another until he disappears behind the pile. Then the pile topples over.*
+
+**[`papierflocke`](papierflocke_64x16.gif)** · 42.8 KB · [Vorschau / preview](../vorschau/papierflocke_64x16_vorschau.gif)  
+Ein Blatt Papier wird gefaltet, noch einmal gefaltet und mit der Schere eingeschnitten. Dann wird es aufgeklappt – und eine große Schneeflocke hängt im Fenster.  
+*A sheet of paper is folded, folded again and snipped, then unfolded into a big snowflake for the window.*
 
 **[`plattenspieler`](plattenspieler_64x16.gif)** · 72.3 KB · [Vorschau / preview](../vorschau/plattenspieler_64x16_vorschau.gif)  
 Auf der Kommode senkt sich der Tonarm auf eine Schallplatte, bunte Noten steigen auf. Die Katze wippt erst im Takt und tanzt dann mit.  
@@ -462,6 +470,10 @@ Der Weihnachtsmann fliegt nach Navi. Das sagt „jetzt abbiegen“, und der Schl
 Der Weihnachtsmann steigt auf die Waage und erschrickt. Dabei steht hinter ihm ein Wichtel mit drauf – da darf es doch noch ein Keks sein.  
 *Santa steps on the scales and gets a fright. But an elf is standing on them right behind him – so there is room for a biscuit after all.*
 
+**[`wichtel_teelicht`](wichtel_teelicht_64x16.gif)** · 42.2 KB · [Vorschau / preview](../vorschau/wichtel_teelicht_64x16_vorschau.gif)  
+Drei Wichtel sitzen um ein Teelicht wie um ein Lagerfeuer und wärmen sich die Hände. Einer röstet sogar ein winziges Marshmallow am Spieß.  
+*Three elves warm their hands around a tea light as if it were a campfire, and one toasts a tiny marshmallow.*
+
 **[`wichtel_teig`](wichtel_teig_64x16.gif)** · 70.5 KB · [Vorschau / preview](../vorschau/wichtel_teig_64x16_vorschau.gif)  
 Ein Wichtel klettert in der Weihnachtsbäckerei auf die Teigschüssel, rutscht aus und plumpst kopfüber hinein. Kurz darauf taucht ein Lebkuchenmann mit Wichtelmütze auf.  
 *In the Christmas kitchen an elf climbs onto the mixing bowl, slips and tumbles head first into the dough. Shortly after, a gingerbread man in an elf hat appears.*
@@ -555,6 +567,10 @@ Heiligabend neben dem Christbaum: Der Hund stupst den Deckel von seinem Paket un
 **[`glocke_bescherung`](glocke_bescherung_64x16.gif)** · 75.1 KB · [Vorschau / preview](../vorschau/glocke_bescherung_64x16_vorschau.gif)  
 Drei Kinder schleichen im dunklen Flur vor die geschlossene Wohnzimmertür, unter der Licht hervorschimmert, und zappeln vor Ungeduld. Das goldene Glöckchen am Türrahmen läutet, die Flügeltür schwingt auf und gibt den Blick auf den Christbaum mit Kerzen und Geschenken frei. Die Kinder reißen staunend die Arme hoch, stürmen hinein und hüpfen um den Baum, dann schließt sich die Tür hinter ihnen.  
 *Three children tiptoe through the dark hallway to the closed living-room door, with light glowing underneath, and fidget impatiently. The golden bell at the door frame rings, the double door swings open and reveals the Christmas tree with candles and presents. The children throw up their arms in amazement, storm inside and hop around the tree, then the door closes behind them.*
+
+**[`heimlich_fuettern`](heimlich_fuettern_64x16.gif)** · 59.9 KB · [Vorschau / preview](../vorschau/heimlich_fuettern_64x16_vorschau.gif)  
+Am Festtisch sitzt der Hund und bettelt mit großen Augen. Opa schaut nach links und rechts – und lässt heimlich ein Stück Braten fallen.  
+*The dog begs at the festive table; grandpa looks left and right and secretly drops a piece of roast.*
 
 **[`herbergssuche`](herbergssuche_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/herbergssuche_64x16_vorschau.gif)  
 Josef mit dem Wanderstab und Maria auf dem Esel ziehen durch die Winternacht; Josef klopft an zwei Türen, und beide Wirte schütteln den Kopf. Der zweite Wirt streckt dann den Arm mit der Laterne aus und zeigt zum Stall mit Strohgiebel, Krippe und Stern, zu dem die drei weiterziehen.  

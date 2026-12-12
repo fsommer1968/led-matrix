@@ -683,6 +683,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`wm_training`](vorschau/wm_training_64x16_vorschau.gif) | Advent | Training für den Schornstein | 42.4 |
 | [`leiter_stern`](vorschau/leiter_stern_64x16_vorschau.gif) | Advent | Der Stern im Fenster | 56.5 |
 | [`geschenk_rollt`](vorschau/geschenk_rollt_64x16_vorschau.gif) | Advent | Das rollende Geschenk | 51.7 |
+| [`glitzer`](vorschau/glitzer_64x16_vorschau.gif) | Advent | Glitzer überall | 65.2 |
+| [`heimlich_fuettern`](vorschau/heimlich_fuettern_64x16_vorschau.gif) | Weihnachten | Heimlich gefüttert | 59.9 |
+| [`papierflocke`](vorschau/papierflocke_64x16_vorschau.gif) | Advent | Die Papierschneeflocke | 42.8 |
+| [`wichtel_teelicht`](vorschau/wichtel_teelicht_64x16_vorschau.gif) | Advent | Das Wichtel-Lagerfeuer | 42.2 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

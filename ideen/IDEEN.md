@@ -440,14 +440,14 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 376 | engel_singstunde | FEST_NEU | Am Himmel | Ein kleiner Engel singt so schief, dass die Sterne wackeln; mit Übung klingt es schön | Opus 5.5 | verworfen |
 | 377 | geschenk_rollt | FEST_NEU | Beim Weihnachtsmann | Ein rundes Geschenk rollt den Hang hinunter, der Wichtel rennt hinterher | Opus 5.5 | eingespielt |
 | 378 | keks_tunken | FEST_NEU | Weihnachtsstube | Der Keks bricht beim Tunken im Kakao ab, eine Rettungsaktion mit dem Löffel folgt |  | offen |
-| 379 | glitzer | FEST_NEU | Weihnachtsstube | Das Kind bastelt mit Glitzer – danach glitzern Katze, Hund und Opa |  | offen |
-| 380 | hoher_ton | WEIHNACHT_NEU | Heilige Nacht | Die Sopranistin singt so hoch, dass ein Glas zerspringt |  | offen |
-| 381 | in_der_schneekugel | FEST_NEU | Im verschneiten Dorf | Von innen gesehen: in der Schneekugel ist es ruhig, bis jemand sie schüttelt |  | offen |
-| 382 | taschentuecher | FEST_NEU | Weihnachtsstube | Beim Weihnachtsfilm weinen alle, der Hund bringt die Taschentücher |  | offen |
-| 383 | karton_spiel | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind packt ein tolles Spielzeug aus und spielt lieber mit dem Karton |  | offen |
-| 384 | heimlich_fuettern | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund bettelt am Festtisch, Opa lässt heimlich etwas fallen |  | offen |
-| 385 | papierflocke | FEST_NEU | Weihnachtsstube | Papier falten, schneiden, aufklappen – eine Schneeflocke |  | offen |
-| 386 | wichtel_teelicht | FEST_NEU | Weihnachtsstube | Drei Wichtel wärmen sich die Hände am Teelicht wie am Lagerfeuer |  | offen |
+| 379 | glitzer | FEST_NEU | Weihnachtsstube | Das Kind bastelt mit Glitzer – danach glitzern Katze, Hund und Opa | Opus 5.5 | eingespielt |
+| 380 | hoher_ton | WEIHNACHT_NEU | Heilige Nacht | Die Sopranistin singt so hoch, dass ein Glas zerspringt | Opus 5.5 | verworfen |
+| 381 | in_der_schneekugel | FEST_NEU | Im verschneiten Dorf | Von innen gesehen: in der Schneekugel ist es ruhig, bis jemand sie schüttelt | Opus 5.5 | verworfen |
+| 382 | taschentuecher | FEST_NEU | Weihnachtsstube | Beim Weihnachtsfilm weinen alle, der Hund bringt die Taschentücher | Opus 5.5 | verworfen |
+| 383 | karton_spiel | WEIHNACHT_NEU | Heiligabend zu Hause | Das Kind packt ein tolles Spielzeug aus und spielt lieber mit dem Karton | Opus 5.5 | verworfen |
+| 384 | heimlich_fuettern | WEIHNACHT_NEU | Heiligabend zu Hause | Der Hund bettelt am Festtisch, Opa lässt heimlich etwas fallen | Opus 5.5 | eingespielt |
+| 385 | papierflocke | FEST_NEU | Weihnachtsstube | Papier falten, schneiden, aufklappen – eine Schneeflocke | Opus 5.5 | eingespielt |
+| 386 | wichtel_teelicht | FEST_NEU | Weihnachtsstube | Drei Wichtel wärmen sich die Hände am Teelicht wie am Lagerfeuer | Opus 5.5 | eingespielt |
 | 387 | brille_beschlagen | FEST_NEU | Weihnachtsmarkt | Beim ersten Schluck Glühwein beschlägt die Brille, er tastet sich durch den Markt |  | offen |
 | 388 | nachtschicht | FEST_NEU | Beim Weihnachtsmann | Die Wichtel schlafen über dem Spielzeug ein, bis der Wecker klingelt |  | offen |
 | 389 | papierrolle | FEST_NEU | Weihnachtsstube | Die Geschenkpapierrolle rollt davon, die Katze jagt hinterher |  | offen |
