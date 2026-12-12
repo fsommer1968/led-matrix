@@ -697,6 +697,11 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`tarnung`](vorschau/tarnung_64x16_vorschau.gif) | Winter | Perfect camouflage | 35.6 |
 | [`rauf_und_runter`](vorschau/rauf_und_runter_64x16_vorschau.gif) | Winter | Up and down | 39.2 |
 | [`eingeschneit_schlafen`](vorschau/eingeschneit_schlafen_64x16_vorschau.gif) | Winter | Snowed in | 41.4 |
+| [`katze_feuerwerk`](vorschau/katze_feuerwerk_64x16_vorschau.gif) | New Year's Eve | The firework cat | 45.1 |
+| [`wunschballons`](vorschau/wunschballons_64x16_vorschau.gif) | New Year's Eve | Wish balloons | 62.5 |
+| [`ziffern_tausch`](vorschau/ziffern_tausch_64x16_vorschau.gif) | New Year's Eve | The new digit | 57.6 |
+| [`sektpyramide`](vorschau/sektpyramide_64x16_vorschau.gif) | New Year's Eve | The champagne tower | 68.1 |
+| [`wecker_mitternacht`](vorschau/wecker_mitternacht_64x16_vorschau.gif) | New Year's Eve | The dog celebrates | 69.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

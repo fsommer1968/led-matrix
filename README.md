@@ -698,6 +698,11 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`tarnung`](vorschau/tarnung_64x16_vorschau.gif) | Winter | Perfekt getarnt | 35.6 |
 | [`rauf_und_runter`](vorschau/rauf_und_runter_64x16_vorschau.gif) | Winter | Rauf und runter | 39.2 |
 | [`eingeschneit_schlafen`](vorschau/eingeschneit_schlafen_64x16_vorschau.gif) | Winter | Eingeschneit | 41.4 |
+| [`katze_feuerwerk`](vorschau/katze_feuerwerk_64x16_vorschau.gif) | Silvester | Die Feuerwerkskatze | 45.1 |
+| [`wunschballons`](vorschau/wunschballons_64x16_vorschau.gif) | Silvester | Wunschballons | 62.5 |
+| [`ziffern_tausch`](vorschau/ziffern_tausch_64x16_vorschau.gif) | Silvester | Die neue Ziffer | 57.6 |
+| [`sektpyramide`](vorschau/sektpyramide_64x16_vorschau.gif) | Silvester | Die Sektpyramide | 68.1 |
+| [`wecker_mitternacht`](vorschau/wecker_mitternacht_64x16_vorschau.gif) | Silvester | Der Hund feiert | 69.3 |
 | [`test_app`](gifs/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

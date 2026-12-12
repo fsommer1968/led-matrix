@@ -1766,6 +1766,10 @@ Opa singt Karaoke. Beim hohen Ton zerspringen die Gläser, und dann auch noch de
 Der Kater hat einen Kater und kühlt sich den Kopf mit einem Eisbeutel. Da kommt die Maus mit der Tröte.  
 *The tomcat has a hangover and cools its head with an ice pack. Then along comes the mouse with its party horn.*
 
+**[`katze_feuerwerk`](katze_feuerwerk_64x16.gif)** · 45.1 KB · [Vorschau / preview](../vorschau/katze_feuerwerk_64x16_vorschau.gif)  
+Silvester: Die Katze sitzt am Fenster und verfolgt jede Rakete mit dem Kopf – hoch, runter, links, rechts. Bei der allergrößten macht sie einen Satz rückwärts.  
+*On New Year's Eve the cat at the window follows every rocket with its head, and leaps backwards at the biggest one.*
+
 **[`kinoabend`](kinoabend_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/kinoabend_64x16_vorschau.gif)  
 Links läuft der Fernseher, rechts sitzt die Familie unter einer roten Decke auf dem Sofa, den gestreiften Popcorn-Eimer in der Mitte; das Licht des Films flackert blau, violett, rot und warm auf den Gesichtern, und der Sohn wirft sich Popcorn in den Mund. Als im dunklen Film ein rotes Monster aufblitzt, fahren alle hoch, der Eimer springt und das Popcorn fliegt im hohen Bogen durchs Zimmer und landet auf Köpfen, Armlehnen und Decke. Beim Sonnenaufgang im Film lachen alle und werfen die Körner Stück für Stück zurück in den Eimer.  
 *The TV plays on the left while the family sits under a red blanket on the sofa on the right, the striped popcorn bucket in the middle; the light of the film flickers blue, violet, red and warm on their faces, and the son tosses popcorn into his mouth. When a red monster flashes up in the dark film, everyone jumps, the bucket leaps and the popcorn flies in a high arc through the room, landing on heads, armrests and blanket. As the sun rises in the film they all laugh and throw the pieces back into the bucket one by one.*
@@ -1866,6 +1870,10 @@ Eine Sektflasche wird geschüttelt, der Korken knallt und Schaum spritzt. Zwei G
 An Silvester wird die Sektflasche im Schnee kaltgestellt – und dann vergessen. Der Winter zieht vorbei, Schnee fällt und taut, und im Frühling findet sie jemand zwischen den Blumen.  
 *A bottle of bubbly is put in the snow to chill on New Year's Eve, forgotten, and found again among spring flowers.*
 
+**[`sektpyramide`](sektpyramide_64x16.gif)** · 68.1 KB · [Vorschau / preview](../vorschau/sektpyramide_64x16_vorschau.gif)  
+Auf der Silvesterparty steht eine Pyramide aus Sektgläsern. Oben wird eingeschenkt, der Sekt läuft von Glas zu Glas nach unten – bis alle voll sind und sprudeln.  
+*Champagne is poured into the top glass of a tower and runs down from glass to glass until they are all full and fizzing.*
+
 **[`silvesterlauf`](silvesterlauf_64x16.gif)** · 74.5 KB · [Vorschau / preview](../vorschau/silvesterlauf_64x16_vorschau.gif)  
 Zwei große Läufer mit Bommelmützen laufen durch die Winternacht am verschneiten Wald entlang, die Lichtkegel ihrer Stirnlampen fallen schräg vor ihnen auf den Schnee und lassen die Tannen aufleuchten. Dann kommt das Ziel mit rot-weißen Pfosten, Karo-Banner und Karo-Linie ins Bild, die beiden laufen mit hochgerissenen Armen hindurch, drehen sich nach vorn und hüpfen jubelnd, während links drei Silvesterraketen platzen. Danach traben sie wieder an und der Lauf beginnt von vorn.  
 *Two large runners in bobble hats run through the winter night along the snowy forest, the beams of their headlamps slanting onto the snow ahead and lighting up the firs. Then the finish with red-and-white posts, chequered banner and chequered line scrolls into view, both run through with arms thrown up, turn to face the viewer and jump for joy while three New Year rockets burst on the left. After that they jog off again and the run starts over.*
@@ -1926,6 +1934,10 @@ Der Silvesterbrauch mit Wachs statt Blei: Ein Wachsstück schmilzt im Löffel ü
 Unter dem Kronleuchter dreht sich ein Paar im Walzertakt. Um Mitternacht gibt es einen Kuss.  
 *Under the chandelier a couple whirls to the waltz. At midnight there is a kiss.*
 
+**[`wecker_mitternacht`](wecker_mitternacht_64x16.gif)** · 69.3 KB · [Vorschau / preview](../vorschau/wecker_mitternacht_64x16_vorschau.gif)  
+Alle sind auf dem Sofa eingeschlafen. Um Mitternacht klingelt der Wecker, doch niemand wacht auf – nur der Hund springt hoch, wirft sich einen Partyhut über und feiert ganz allein.  
+*Everyone has fallen asleep on the sofa; at midnight the alarm rings, and only the dog jumps up, puts on a party hat and celebrates alone.*
+
 **[`weihnachtsmann_urlaub`](weihnachtsmann_urlaub_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/weihnachtsmann_urlaub_64x16_vorschau.gif)  
 Der Weihnachtsmann liegt bei Sonnenuntergang mit Mütze, Sonnenbrille und roter Badehose auf einer grünen Liege am Strand und trinkt Saft, im Meer köpfen sich zwei Rentiere einen bunten Wasserball zu und spritzen bei jedem Sprung. Der Ball landet ihm im hohen Bogen auf dem Bauch, er fährt hoch und schimpft mit der Faust, die Rentiere tauchen ab, bis nur noch die Geweihe aus dem Wasser schauen. Dann legt er sich wieder hin, die Rentiere tauchen auf und stupsen den Ball zurück ins Spiel.  
 *At sunset Santa lies on a green lounger on the beach in his hat, sunglasses and red swim trunks, sipping juice, while two reindeer in the sea head a colourful beach ball back and forth and splash with every jump. The ball lands on his belly in a high arc, he jolts up and shakes his fist, and the reindeer duck until only their antlers stick out of the water. Then he lies back again, the reindeer resurface and nudge the ball back into play.*
@@ -1937,6 +1949,14 @@ Zwischen den Jahren auf dem Sofa: Die Wochentage wirbeln durcheinander, Montag, 
 **[`wunderkerzen`](wunderkerzen_64x16.gif)** · 57.4 KB · [Vorschau / preview](../vorschau/wunderkerzen_64x16_vorschau.gif)  
 In der Silvesternacht halten drei Hände Wunderkerzen. Sie zeichnen nacheinander Herz, Stern, Spirale und Kleeblatt als Leuchtspur in die Luft.  
 *Three hands hold sparklers on New Year's Eve. One after another they draw a heart, a star, a spiral and a clover as glowing trails in the air.*
+
+**[`wunschballons`](wunschballons_64x16.gif)** · 62.5 KB · [Vorschau / preview](../vorschau/wunschballons_64x16_vorschau.gif)  
+An Silvester binden die Kinder Wunschzettel an bunte Luftballons und lassen sie los. Die Ballons steigen in den Nachthimmel, bis sie zwischen den Sternen funkeln.  
+*Children tie wishes to colourful balloons and let them go, and they rise into the night sky until they twinkle among the stars.*
+
+**[`ziffern_tausch`](ziffern_tausch_64x16.gif)** · 57.6 KB · [Vorschau / preview](../vorschau/ziffern_tausch_64x16_vorschau.gif)  
+Um Mitternacht steigt ein Arbeiter auf die Leiter an der großen Jahreszahl über der Stadt, nimmt die alte letzte Ziffer ab und hängt die neue auf. Dann geht das Feuerwerk los.  
+*At midnight a worker climbs the ladder by the big year sign, swaps the last digit for the new one, and the fireworks begin.*
 
 **[`zwoelf_trauben`](zwoelf_trauben_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/zwoelf_trauben_64x16_vorschau.gif)  
 Zu jedem Glockenschlag eine Traube, so will es der Brauch. Beim zwölften sind die Backen zum Platzen voll.  

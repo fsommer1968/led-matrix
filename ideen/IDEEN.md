@@ -471,16 +471,16 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 407 | ast_katapult | WINTER_NEU | Tiere im Winterwald | Der Ast biegt sich unter dem Schnee, schnellt hoch und schleudert einen Vogel | Opus 5.5 | verworfen |
 | 408 | rauf_und_runter | WINTER_NEU | Kinder im Schnee | Den Rodelberg hinauf dauert ewig, hinunter zwei Sekunden | Opus 5.5 | eingespielt |
 | 409 | eingeschneit_schlafen | WINTER_NEU | Hoher Norden | Huskys schlafen eingeschneit, nur die Nasen schauen heraus | Opus 5.5 | eingespielt |
-| 410 | katze_feuerwerk | SILVESTER_NEU | Silvesternacht | Die Katze am Fenster folgt jeder Rakete mit dem Kopf |  | offen |
-| 411 | korken_lampe | SILVESTER_NEU | Silvesternacht | Der Sektkorken knallt an die Lampe, die schaukelt lange |  | offen |
-| 412 | wunschballons | SILVESTER_NEU | Silvesternacht | Kinder lassen Luftballons mit Wünschen in den Nachthimmel steigen |  | offen |
-| 413 | ziffern_tausch | SILVESTER_NEU | Silvesternacht | Ein Arbeiter tauscht um Mitternacht die großen Ziffern der Jahreszahl |  | offen |
-| 414 | kindermitternacht | SILVESTER_NEU | Silvesternacht | Die Kinder feiern schon um sieben ihre eigene Mitternacht und gehen ins Bett |  | offen |
-| 415 | opa_uhr | SILVESTER_NEU | Silvesternacht | Opa stellt die Uhr vor, damit Mitternacht früher kommt |  | offen |
+| 410 | katze_feuerwerk | SILVESTER_NEU | Silvesternacht | Die Katze am Fenster folgt jeder Rakete mit dem Kopf | Opus 5.5 | eingespielt |
+| 411 | korken_lampe | SILVESTER_NEU | Silvesternacht | Der Sektkorken knallt an die Lampe, die schaukelt lange | Opus 5.5 | verworfen |
+| 412 | wunschballons | SILVESTER_NEU | Silvesternacht | Kinder lassen Luftballons mit Wünschen in den Nachthimmel steigen | Opus 5.5 | eingespielt |
+| 413 | ziffern_tausch | SILVESTER_NEU | Silvesternacht | Ein Arbeiter tauscht um Mitternacht die großen Ziffern der Jahreszahl | Opus 5.5 | eingespielt |
+| 414 | kindermitternacht | SILVESTER_NEU | Silvesternacht | Die Kinder feiern schon um sieben ihre eigene Mitternacht und gehen ins Bett | Opus 5.5 | verworfen |
+| 415 | opa_uhr | SILVESTER_NEU | Silvesternacht | Opa stellt die Uhr vor, damit Mitternacht früher kommt | Opus 5.5 | verworfen |
 | 416 | geschirrberg | SILVESTER_NEU | Zwischen den Jahren | Nach der Feier türmt sich das Geschirr, die Spülmaschine ächzt |  | offen |
 | 417 | konfetti_ueberall | SILVESTER_NEU | Zwischen den Jahren | Am Neujahrsmorgen ist überall Konfetti: im Haar, im Schuh, im Kater |  | offen |
-| 418 | sektpyramide | SILVESTER_NEU | Silvesternacht | Die Sektgläser-Pyramide wird gefüllt und sprudelt über |  | offen |
-| 419 | wecker_mitternacht | SILVESTER_NEU | Silvesternacht | Der Wecker klingelt um Mitternacht, alle schlafen – nur der Hund feiert |  | offen |
+| 418 | sektpyramide | SILVESTER_NEU | Silvesternacht | Die Sektgläser-Pyramide wird gefüllt und sprudelt über | Opus 5.5 | eingespielt |
+| 419 | wecker_mitternacht | SILVESTER_NEU | Silvesternacht | Der Wecker klingelt um Mitternacht, alle schlafen – nur der Hund feiert | Opus 5.5 | eingespielt |
 
 ## Für die nächste Saison (12.12.2026): gebaut, noch nicht im Wechselplan
 
