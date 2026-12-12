@@ -44,7 +44,7 @@ zurueck)
     ssh $PI 'test -f /etc/matrix-wunsch.env' || { echo "Erst: werkzeug/wunsch_einspielen.sh zugang"; exit 1; }
     ssh $PI 'mkdir -p /opt/matrix/vor_wunsch; cd /opt/matrix; for p in matrix_waechter.py matrix_zeitplan.py; do [ -f vor_wunsch/$p ] || cp -p $p vor_wunsch/; done'
     for p in $PROGRAMME; do scp -q pi/$p $PI:/opt/matrix/; done
-    scp -q gifs/README.md gifs/fragezeichen_64x16.gif $PI:/opt/matrix/gifs/
+    scp -q gifs/README.md gifs/sonstiges/fragezeichen_64x16.gif $PI:/opt/matrix/gifs/
     scp -q pi/matrix-wunsch.service $PI:/etc/systemd/system/
     ssh $PI "systemctl daemon-reload && systemctl restart matrix-waechter && $AUFRUF pruefen && systemctl enable matrix-wunsch && systemctl restart matrix-wunsch && systemctl --no-pager -n 5 status matrix-wunsch"
     ;;

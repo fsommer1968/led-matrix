@@ -3,7 +3,7 @@
 Keine Animation für den Wechselplan: pi/matrix_wunsch.py zeigt sie eine Minute lang, wenn es einen
 Wunsch vom Anrufbeantworter nicht erkennt. Nur 48 Bilder, damit sie schnell hochgeladen ist.
 
-Erzeugen:  .venv/bin/python animationen/fragezeichen.py     → gifs/fragezeichen_64x16.gif
+Erzeugen:  .venv/bin/python animationen/fragezeichen.py     → gifs/sonstiges/fragezeichen_64x16.gif
 """
 import math
 import os
@@ -28,6 +28,7 @@ def bilder():
 
 
 if __name__ == "__main__":
-    ziel = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "gifs", NAME + "_64x16.gif")
+    import ablage
+    ziel = ablage.gif(NAME)
     erst, *rest = [b.image() for b in bilder()]
     erst.save(ziel, save_all=True, append_images=rest, duration=60, loop=0)

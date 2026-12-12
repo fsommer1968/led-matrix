@@ -40,7 +40,7 @@ PY
 cp "$vorlage" pi/matrix-waechter.default; rm -f "$vorlage"
 
 echo "Einspielen: ${namen[*]:-(nur Plan und Einstellungen)}"
-for n in $namen; do scp -q gifs/${n}_64x16.gif $PI:/opt/matrix/gifs/; scp -q animationen/$n.py $PI:/opt/matrix/animationen/; done
+for n in $namen; do scp -q "$(python3 animationen/ablage.py gif $n)" $PI:/opt/matrix/gifs/; scp -q animationen/$n.py $PI:/opt/matrix/animationen/; done   # im Repo gifs/THEMA/, auf dem Pi flach
 scp -q animationen/erzeugen.py animationen/basis.py $PI:/opt/matrix/animationen/
 scp -q "$conf" $PI:/etc/default/matrix-waechter; rm -f "$conf"
 vorrat=""; for n in $namen; do vorrat+=" gifs/${n}_64x16.gif"; done

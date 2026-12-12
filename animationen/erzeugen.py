@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Erzeugt die Matrix-Animationen als GIF (64×16) nach gifs/ und die 8-fache Vorschau nach vorschau/.
+"""Erzeugt die Matrix-Animationen als GIF (64×16) nach gifs/THEMA/ und die 8-fache Vorschau nach vorschau/THEMA/
+(Themenordner: animationen/ablage.py; mit --ziel alles flach in den angegebenen Ordner, so auf dem Pi).
 
 Aufruf (vom Repo-Ordner):
   .venv/bin/python animationen/erzeugen.py            alle
@@ -477,13 +478,19 @@ def erzeugen(modulname, mit_bogen=False, ordner=GIFS, vorschau=True):
 def _eine(m, name, titel, kw, mit_bogen, ordner, vorschau):
     bilder = [b.image() for b in m.bilder(**kw)]
     assert len(bilder) <= MAX_BILDER, f"{name}: {len(bilder)} Bilder"
-    ziel = os.path.join(ordner, f"{name}_64x16.gif")
+    if ordner == GIFS:                          # im Repo: Themenordner (ablage.py gibt es auf dem Pi nicht)
+        import ablage
+        ziel, vziel = ablage.gif(name), ablage.vorschau(name)
+        os.makedirs(os.path.dirname(ziel), exist_ok=True)
+        os.makedirs(os.path.dirname(vziel), exist_ok=True)
+    else:
+        ziel = os.path.join(ordner, f"{name}_64x16.gif")
+        vziel = os.path.join(ordner, f"{name}_64x16_vorschau.gif")
     tmp = ziel + ".neu.gif"                     # erst fertig schreiben, dann tauschen
     n = speichern(bilder, tmp)
     os.replace(tmp, ziel)
     if vorschau:
-        speichern(bilder, os.path.join(VORSCHAU if ordner == GIFS else ordner, f"{name}_64x16_vorschau.gif"),
-                  faktor=8)
+        speichern(bilder, vziel, faktor=8)
     if mit_bogen:
         bogen(bilder, os.path.join(LED if ordner == GIFS else ordner, f"{name}_bogen.png"))
     print(f"{name}_64x16.gif: {len(bilder)} Bilder, {n} Farben – {titel}")

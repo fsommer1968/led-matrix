@@ -41,6 +41,8 @@ def lesen():
 
 def main(a):
     gifs = os.path.join(LED, "gifs")
+    sys.path.insert(0, os.path.join(LED, "animationen"))
+    import ablage
     soll = matrix_wunsch.katalog(gifs, os.path.join(gifs, "README.md"), 600)
     ergebnisse = lesen()
     if "--liste" in a:
@@ -58,7 +60,7 @@ def main(a):
         return 2
     schlecht = 0
     for name in namen:
-        pfad = os.path.join(gifs, f"{name}_64x16.gif")
+        pfad = ablage.gif(name)
         gemeint = motiv or soll.get(name)
         if not os.path.exists(pfad) or not gemeint:
             print(f"-  {name}: GIF oder Beschreibung fehlt (gifs/README.md oder --motiv)")

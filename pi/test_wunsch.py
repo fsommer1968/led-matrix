@@ -383,7 +383,7 @@ class Reines(unittest.TestCase):
         self.assertIn("Eichhörnchen", k["eichhoernchen"])
         self.assertNotIn("test_app", k)
         self.assertNotIn("fragezeichen", k)
-        self.assertTrue(os.path.exists(os.path.join(gifs, "fragezeichen_64x16.gif")))
+        self.assertTrue(os.path.exists(os.path.join(gifs, "sonstiges", "fragezeichen_64x16.gif")))
         self.assertLess(sum(len(t) == 0 for t in k.values()), 10)
 
 

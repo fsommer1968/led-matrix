@@ -3,7 +3,7 @@
 
   python3 werkzeug/pruefbogen.py NAME [ZIELORDNER]     → ZIELORDNER/NAME_pruef.png (Standard: /tmp)
 
-Zum Ansehen vor dem Eintragen (Read-Tool). Liest gifs/NAME_64x16.gif.
+Zum Ansehen vor dem Eintragen (Read-Tool). Liest gifs/THEMA/NAME_64x16.gif.
 """
 import os
 import sys
@@ -13,7 +13,9 @@ from PIL import Image, ImageSequence
 LED = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 name = sys.argv[1]
 ziel = sys.argv[2] if len(sys.argv) > 2 else "/tmp"
-g = Image.open(os.path.join(LED, "gifs", f"{name}_64x16.gif"))
+sys.path.insert(0, os.path.join(LED, "animationen"))
+import ablage  # noqa: E402
+g = Image.open(ablage.gif(name))
 fr = [f.convert("RGB") for f in ImageSequence.Iterator(g)]
 wahl = [fr[i * len(fr) // 12] for i in range(12)]
 s = 5

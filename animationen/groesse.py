@@ -27,8 +27,8 @@ def groesse(pfad):
 
 if __name__ == "__main__":
     namen = sys.argv[1:]
-    pfade = ([os.path.join(LED, "gifs", f"{n}_64x16.gif") for n in namen] if namen
-             else sorted(p for p in glob.glob(os.path.join(LED, "gifs", "*_64x16.gif"))))
+    import ablage                                  # gifs/THEMA/NAME_64x16.gif
+    pfade = [ablage.gif(n) for n in namen] if namen else ablage.alle_gifs()
     for p in pfade:
         n, b = groesse(p)
         zeichen = "ok" if b <= ZIEL else ("knapp" if b <= GRENZE else "ZU GROSS")

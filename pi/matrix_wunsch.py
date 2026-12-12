@@ -25,6 +25,7 @@ Einstellungen: /etc/matrix-wunsch.env (siehe matrix-wunsch.env.beispiel). Nur Py
 """
 import concurrent.futures
 import datetime
+import glob
 import hashlib
 import http.client
 import json
@@ -148,7 +149,9 @@ def katalog(gif_ordner=None, beschreibung=None, laenge=220):
     kat = {}
     for z, danach in zip(zeilen, zeilen[1:]):
         m = re.match(r"\*\*\[`([a-z0-9_]+)`\]", z)
-        if m and m.group(1) not in GESPERRT and os.path.exists(os.path.join(ordner, m.group(1) + "_64x16.gif")):
+        datei = m.group(1) + "_64x16.gif" if m else ""
+        if m and m.group(1) not in GESPERRT and (os.path.exists(os.path.join(ordner, datei))
+                                                  or glob.glob(os.path.join(ordner, "*", datei))):  # Repo: gifs/THEMA/
             kat[m.group(1)] = danach.strip()[:laenge]
     return kat
 
