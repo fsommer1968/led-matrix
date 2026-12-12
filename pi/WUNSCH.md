@@ -6,6 +6,8 @@ Wer auf den Anrufbeantworter „Matrix“ der FRITZ!Box spricht, wünscht sich e
 Anruf → Anrufbeantworter → matrix_wunsch.py (alle 15 s) → Whisper → KI → wunsch.json → Matrix-Wächter
 ```
 
+- Vorher sagt der Anrufbeantworter, was die Matrix gerade zeigt (`pi/ANSAGE.md`).
+- Spracherkennung und Sprachausgabe: Container speaches (`WHISPER_MODELL` = voller Modellname).
 - Die Animation läuft 15 Minuten oder bis zum nächsten Wunsch, danach gilt wieder der Wechselplan.
 - Wünsche gelten immer, wenn die Matrix nach Zeitplan an ist. Ist sie aus, bleibt sie aus und der Wunsch verfällt.
 - Phasenbeginne des Plans (Neujahrsgruß) gehen vor: ab 2 min davor bis 15 min danach gilt der Plan.

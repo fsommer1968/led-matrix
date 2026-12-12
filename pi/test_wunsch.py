@@ -556,7 +556,8 @@ class WaechterSchleife(unittest.TestCase):
         werte = [(zp, "WUNSCH", wunsch), (zp, "ENDE", ""), (zp, "EXTRA", []),
                  (zp, "log_einrichten", lambda: None), (zp, "soll_an", lambda t, **k: not steckdose_aus),
                  (mw, "GIF_ORDNER", d.name), (mw, "PHASEN", [("2026-01-01 00:00", ["plan"])]), (mw, "GIFS", ["plan"]),
-                 (mw, "STAND", os.path.join(d.name, "stand")), (mw, "STECKDOSE", "http://x"),
+                 (mw, "STAND", os.path.join(d.name, "stand")), (mw, "LAEUFT", os.path.join(d.name, "laeuft")),
+                 (mw, "STECKDOSE", "http://x"),
                  (mw, "ANZEIGE", os.path.join(d.name, "anzeige")), (mw, "haengende_trennen", lambda: None),
                  (mw, "matrix_suchen", suchen), (mw, "einmal_hochladen", hochladen),
                  (mw, "gif_komprimiert", lambda b, n: [b]), (mw, "steckdose", lambda b: schalten.append(b) or True)]
@@ -580,6 +581,8 @@ class WaechterSchleife(unittest.TestCase):
                 self.assertEqual(schalten, [])                         # ein Wunsch schaltet nie die Steckdose
                 if soll:
                     self.assertLess(dict(hoch[:3])["wunsch_b"] - t_b, 2)    # sofort, nicht erst nach 30 s
+                    with open(os.path.join(d.name, "laeuft")) as f:         # für die Ansage
+                        self.assertEqual(f.read(), "plan\n")
 
 
 if __name__ == "__main__":

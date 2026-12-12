@@ -110,6 +110,21 @@ def stand_schreiben(text, pfad=STAND):
     os.replace(tmp, pfad)
 
 
+# Was gerade wirklich auf der Matrix ist (Kurzname), für die Ansage am Anrufbeantworter (matrix_ansage.py)
+LAEUFT = os.environ.get("MATRIX_LAEUFT", "/var/lib/matrix-waechter/laeuft")
+
+
+def laeuft_schreiben(pfad, ziel=None):
+    """Kurznamen des GIFs `pfad` ablegen, wenn er sich geändert hat. Nur eine Auskunft für die Ansage:
+    ein Fehler hier darf den Wächter nie aufhalten."""
+    name = re.sub(r"(_64x16)?\.gif$", "", os.path.basename(pfad))
+    try:
+        if stand_lesen(ziel or LAEUFT) != name:
+            stand_schreiben(name, ziel or LAEUFT)
+    except OSError as e:
+        log.warning("%s nicht geschrieben: %s", ziel or LAEUFT, e)
+
+
 def naechste_pause(fehlversuche, grund=SCAN_ABSTAND, hoechstens=PAUSE_MAX):
     """Wartezeit nach Fehlschlägen: 30 s, 60 s, 120 s … bis `hoechstens`."""
     return min(grund * 2 ** max(fehlversuche - 1, 0), hoechstens) if fehlversuche else grund
@@ -558,12 +573,14 @@ async def main():
             hell = helligkeit()
             soll = soll_stand(gif_bytes, name, TEMPO, hell)
             if stand_lesen() == soll:
+                laeuft_schreiben(pfad)
                 if gemeldet != soll:
                     log.info("%s hat das GIF schon (%s), nichts zu tun", name, soll)
                     gemeldet = soll
             elif HELL_OHNE_UPLOAD and nur_helligkeit_anders(stand_lesen(), soll):
                 if await helligkeit_schicken(name, hell):
                     stand_schreiben(soll)
+                    laeuft_schreiben(pfad)
                     log.info("%s: Helligkeit %d gesetzt, ohne Upload", name, hell)
                     fehlversuche, gemeldet = 0, soll
                 else:
@@ -579,6 +596,7 @@ async def main():
                 log.info("%s: lade %s hoch (%s)", name, os.path.basename(pfad), soll)
                 if await einmal_hochladen(name, komprimiert, hell):
                     stand_schreiben(soll)
+                    laeuft_schreiben(pfad)
                     fehlversuche, gemeldet = 0, soll
                     if anzeige_soll():
                         stand_schreiben(anzeige_soll(), ANZEIGE)

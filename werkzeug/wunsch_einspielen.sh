@@ -19,9 +19,9 @@ zugang)
     frage() { local v; read -rs "v?$1 (wird nicht angezeigt): "; echo >&2; print -rn -- "$v"; }
     read -r "FRITZ_BENUTZER?FRITZ!Box-Benutzer: "
     FRITZ_PASSWORT=$(frage "FRITZ!Box-Passwort")
-    # Whisper-Schlüssel selbst holen (Docker-Rechner aus WHISPER_URL), sonst fragen
+    # Schlüssel der Spracherkennung selbst holen (Docker-Rechner aus WHISPER_URL, Container speaches), sonst fragen
     rechner=$(sed -nE 's|^WHISPER_URL=https?://([^:/]+).*|\1|p' lokal/wunsch.env)
-    WHISPER_SCHLUESSEL=$(ssh -n -o ConnectTimeout=5 root@$rechner 'docker exec whisper whisper_manage --getkey' 2>/dev/null) || WHISPER_SCHLUESSEL=""
+    WHISPER_SCHLUESSEL=$(ssh -n -o ConnectTimeout=5 root@$rechner 'sed -n "s/^API_KEY=//p" /root/speaches/speaches.env' 2>/dev/null) || WHISPER_SCHLUESSEL=""
     [ -n "$WHISPER_SCHLUESSEL" ] && echo "Whisper-Schlüssel geholt." || WHISPER_SCHLUESSEL=$(frage "Whisper-Schlüssel")
     WUNSCH_KI_SCHLUESSEL=$(frage "Bob- bzw. KI-Schlüssel")
     export FRITZ_BENUTZER FRITZ_PASSWORT WHISPER_SCHLUESSEL WUNSCH_KI_SCHLUESSEL

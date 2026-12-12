@@ -47,6 +47,7 @@ E = os.environ.get
 FRITZ_URL = E("FRITZ_URL", "http://fritz.box:49000").rstrip("/")
 AB_NAME = E("WUNSCH_AB", "Matrix")
 WHISPER_URL = E("WHISPER_URL", "http://127.0.0.1:9000/v1").rstrip("/")
+WHISPER_MODELL = E("WHISPER_MODELL", "whisper-1")       # speaches: voller Name, z. B. deepdml/faster-whisper-large-v3-turbo-ct2
 KI_URL = E("WUNSCH_KI_URL", "").rstrip("/")             # OpenAI-artige Schnittstelle, ohne /chat/completions
 KI_MODELL = E("WUNSCH_KI_MODELL", "")
 KI_ANMELDUNG = E("WUNSCH_KI_ANMELDUNG", "Bearer")       # Wort vor dem Schlüssel im Authorization-Kopf
@@ -363,7 +364,7 @@ def _json_dienst(wer, url, daten, kopf, zeit):
 
 def abschreiben_einmal(wav, hinweis=""):
     grenze = uuid.uuid4().hex
-    felder = {"model": "whisper-1", "language": "de"}
+    felder = {"model": WHISPER_MODELL, "language": "de"}
     if hinweis:
         felder["prompt"] = hinweis
     teile = [f'--{grenze}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()

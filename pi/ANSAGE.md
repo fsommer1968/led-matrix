@@ -1,0 +1,55 @@
+# Ansage am Anrufbeantworter
+
+Wer die Wunschnummer anruft, hört zuerst, was die Matrix gerade zeigt, und dann, wie man sich etwas wünscht:
+
+> Die Anzeige zeigt jetzt: *Beschreibung aus `gifs/README.md`* – Formulier deinen Wunsch an eine Animation,
+> wie „Adventskranz“ oder „spielende Kinder im Schnee“.
+
+```
+Matrix-Wächter → /var/lib/matrix-waechter/laeuft → matrix_ansage.py (alle 10 s) → Sprachausgabe → FRITZ!Box
+```
+
+- Der Wächter schreibt den Kurznamen der Animation, die wirklich auf der Matrix ist (nach dem Upload).
+- Ändert er sich, spricht die Sprachausgabe die Ansage Stück für Stück und setzt Pausen dazwischen: 0,5 s
+  zwischen den Teilen, 0,35 s nach einem Satz, 0,2 s nach Komma oder Gedankenstrich (Piper selbst macht dort
+  kaum Pausen). Tempo 0,88 (Piper spricht mit 1,0 zu schnell). Alles einstellbar: `ANSAGE_TEMPO`,
+  `ANSAGE_PAUSE`, `ANSAGE_PAUSE_SATZ`, `ANSAGE_PAUSE_KOMMA`, Stimme `ANSAGE_MODELL`/`ANSAGE_STIMME`.
+- Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
+- Ist die Matrix nach Zeitplan aus: „Die Anzeige ist gerade aus. Sie geht heute um 16 Uhr 4 wieder an.“
+  Nach dem Saisonende: „Die Anzeige ist für diese Saison ausgeschaltet.“
+- Höchstens alle 30 s ein Upload; eine Ansage über 55 s wird einmal schneller gesprochen (die Box nimmt 60 s).
+  Die längste Beschreibung (`rentier_schmiede`) ergibt 42 s.
+
+## Sprachausgabe
+
+Derselbe Container wie die Spracherkennung: [speaches](https://github.com/speaches-ai/speaches)
+(`ghcr.io/speaches-ai/speaches:0.8.3-cpu`, faster-whisper und Piper, OpenAI-artige Schnittstelle).
+Er ersetzt seit 12.12.2026 `hwdsl2/whisper-server`; Schlüssel, Adresse und Port 9000 sind gleich geblieben,
+neu ist nur `WHISPER_MODELL=deepdml/faster-whisper-large-v3-turbo-ct2` (dasselbe Modell wie vorher).
+Stimme: `speaches-ai/piper-de_DE-thorsten-high`. Modelle laden: `POST /v1/models/<name>`.
+
+## FRITZ!Box
+
+Eine Schnittstelle für Ansagen gibt es nicht (TR-064 kennt nur Nachrichten). Die Ansage geht deshalb wie in
+der Weboberfläche: Anmelden über `login_sid.lua` (PBKDF2), dann `POST /cgi-bin/firmwarecfg` mit dem Kopf
+`AUTHORIZATION: AVM-SID …` und den Feldern `TAMIndex`, `TAMAnnounceType=0` (Ansage beim Aufnehmen) und
+`TAMAnnounceFile` (WAV). Gemessen an FRITZ!OS 8.51 (FRITZ!Box 5690).
+
+Dafür braucht der Benutzer das Recht **„FRITZ!Box Einstellungen“**. Ohne das Recht antwortet die Box nur mit
+einem leeren „200“ und verwirft die Datei (genauso wie bei einer ungültigen Sitzung). Deshalb:
+
+- eigener Benutzer nur für die Ansage, nicht der Benutzer des Wunsch-Dienstes (der verarbeitet Anrufe von
+  Fremden und braucht nur „Sprachnachrichten …“);
+- Zugang in `/etc/matrix-ansage.env`, die nur `matrix-ansage.service` liest.
+
+Ein Ablegen der Datei über FTP/SMB geht nicht: Die Ansagen liegen im internen Speicher der Box (`/data/tam`),
+nicht im NAS-Bereich.
+
+## Einrichten
+
+1. FRITZ!Box: Benutzer anlegen (z. B. „ansage“) mit dem Recht „FRITZ!Box Einstellungen“.
+2. `werkzeug/ansage_einspielen.sh zugang`, dann `werkzeug/ansage_einspielen.sh`.
+
+Mitlesen: `journalctl -u matrix-ansage -f`. Von Hand: `matrix_ansage.py text [NAME]`,
+`matrix_ansage.py datei NAME x.wav`, `matrix_ansage.py jetzt [NAME]`. Aus: `werkzeug/ansage_einspielen.sh zurueck`.
+Tests: `python3 -m unittest pi/test_ansage.py`.
