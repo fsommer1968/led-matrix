@@ -841,6 +841,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Christmas | a hare, a fox and a sheep settle peacefully by the manger |
 | [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Christmas | the snowman's present: a splendid new carrot nose |
 | [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Christmas | Santa takes a steaming foot bath and dozes off |
+| [`neue_ski`](vorschau/weihnachten/neue_ski_64x16_vorschau.gif) | Christmas | new skis: a little forward, back again, until the dog pulls |
+| [`schlitten_einweihen`](vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif) | Christmas | Dad tries the new sled first and ends up in a snowdrift |
+| [`verdauungsspaziergang`](vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif) | Christmas | the dog pulls the family through the woods, Grandpa lags behind |
+| [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Christmas | the cat wraps itself in ribbon and becomes a present |
+| [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Christmas | dog and cat float after the smell of the roast |
+| [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Christmas | Grandma's knitted jumpers for everyone, the dog included |
 
 ## Matrix protocol
 

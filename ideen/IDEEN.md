@@ -565,18 +565,18 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 |---|---|---|---|---|---|---|
 | 470 | wm_heimkehr | WEIHNACHT_NEU | Beim Weihnachtsmann | Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, die Wichtel jubeln, der Weihnachtsmann schläft im Stehen ein | Opus 5.5 | nächste Saison |
 | 471 | weihnachtsschnee | WEIHNACHT_NEU | Im verschneiten Dorf | Am ersten Feiertag fällt endlich Schnee, die Kinder rennen hinaus und fangen Flocken | Opus 5.5 | nächste Saison |
-| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | offen |
-| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | offen |
-| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | offen |
-| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | offen |
+| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | nächste Saison |
+| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | nächste Saison |
+| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | nächste Saison |
+| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | nächste Saison |
 | 476 | engel_feierabend | WEIHNACHT_NEU | Am Himmel | Nach der Heiligen Nacht legen sich die Engel auf eine Wolke und schlafen, einer schnarcht Sternchen | Opus 5.5 | nächste Saison |
 | 477 | krippenbesuch | WEIHNACHT_NEU | Heilige Nacht | Hase, Fuchs und Schaf kommen in der Nacht in den Stall und legen sich friedlich zur Krippe | Opus 5.5 | nächste Saison |
 | 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | nächste Saison |
 | 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | nächste Saison |
-| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | offen |
+| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | nächste Saison |
 | 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | offen |
 | 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | offen |
-| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | offen |
+| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | nächste Saison |
 | 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | offen |
 | 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | offen |
 | 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | offen |

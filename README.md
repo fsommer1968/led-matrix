@@ -843,6 +843,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Weihnachten | Hase, Fuchs und Schaf legen sich friedlich zur Krippe |
 | [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Weihnachten | Das Geschenk für den Schneemann: eine prächtige neue Möhre |
 | [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann nimmt ein dampfendes Fußbad und nickt ein |
+| [`neue_ski`](vorschau/weihnachten/neue_ski_64x16_vorschau.gif) | Weihnachten | Die neuen Ski: zwei Meter vor, zwei zurück, dann zieht der Hund |
+| [`schlitten_einweihen`](vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif) | Weihnachten | Papa weiht den Schlitten ein und landet im Schneehaufen |
+| [`verdauungsspaziergang`](vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif) | Weihnachten | Der Hund zieht die Familie durch den Wald, Opa trottet hinterher |
+| [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Weihnachten | Die Katze wickelt sich ins Geschenkband und wird selbst zum Paket |
+| [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Weihnachten | Hund und Katze schweben dem Bratenduft nach in die Küche |
+| [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Weihnachten | Omas Strickpullis für alle – auch für den Hund |
 
 ## Protokoll der Matrix
 
