@@ -657,12 +657,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 539 | komet_stall | WEIHNACHT_NEU | Am Himmel | Ein Komet zieht über den Nachthimmel und bleibt über dem Stall stehen, die Hirten folgen ihm | Opus 5.5 | nächste Saison |
 | 540 | pyramide_hebt_ab | FEST_NEU | Weihnachtsstube | Die Weihnachtspyramide dreht sich immer schneller und hebt ab wie ein Hubschrauber | Opus 5.5 | nächste Saison |
 | 541 | pfotenkeks | FEST_NEU | Weihnachtsbäckerei | Das Kind sticht Plätzchen aus, die Katze tritt in den Teig, der schönste Keks hat einen Pfotenabdruck | Opus 5.5 | nächste Saison |
-| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | offen |
-| 543 | sack_zu_schwer | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bekommt den Sack nicht hoch, alle Wichtel helfen, der Sack hebt sie alle mit | Opus 5.5 | offen |
-| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | offen |
-| 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | offen |
-| 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | offen |
-| 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | offen |
+| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | nächste Saison |
+| 543 | sack_zu_schwer | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bekommt den Sack nicht hoch, alle Wichtel helfen, der Sack hebt sie alle mit | Opus 5.5 | nächste Saison |
+| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | nächste Saison |
+| 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | nächste Saison |
+| 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | nächste Saison |
+| 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | nächste Saison |
 | 548 | fuchs_eingerollt | WINTER_NEU | Tiere im Winterwald | Der Fuchs rollt sich ein, deckt sich mit dem Schwanz zu, und der Schnee deckt ihn ganz zu | Opus 5.5 | offen |
 | 549 | schattenspiel | WINTER_NEU | Weihnachtsstube | Im Kerzenschein macht das Kind Schattenfiguren an der Wand: Hase, Vogel, Hund | Opus 5.5 | offen |
 | 550 | bergecho | WINTER_NEU | In den Bergen | Das Kind ruft vom Gipfel, das Echo kommt dreimal zurück, das dritte Mal antwortet ein Steinbock | Opus 5.5 | offen |

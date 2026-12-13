@@ -921,6 +921,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Weihnachten | Ein Komet bleibt über dem Stall stehen, die Hirten folgen |
 | [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | Die Weihnachtspyramide dreht so schnell, dass sie abhebt |
 | [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | Die Katze läuft über den Teig, der schönste Keks hat eine Pfote |
+| [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Weihnachten | Die Baumspitze fehlt, ein echter Engel setzt sich oben drauf |
+| [`sack_zu_schwer`](vorschau/advent/sack_zu_schwer_64x16_vorschau.gif) | Advent | Der Sack ist zu schwer und hebt alle Helfer mit in die Luft |
+| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund niest am Baum, die Kugeln wackeln |
+| [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | Vier Kerzen brennen um die Wette, die kleinste hält am längsten |
+| [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | Die Vogelscheuche bekommt eine Mütze, drei Krähen setzen sich drauf |
+| [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | Der Rauch aus dem Schornstein wird zu Hase, Fisch und Vogel |
 
 ## Protokoll der Matrix
 

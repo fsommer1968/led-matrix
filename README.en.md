@@ -918,6 +918,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Christmas | a comet stops above the stable and the shepherds follow |
 | [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | the Christmas pyramid spins so fast it takes off |
 | [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | the cat walks over the dough and the best biscuit has a paw print |
+| [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Christmas | the tree topper is missing, so a real little angel sits on top |
+| [`sack_zu_schwer`](vorschau/advent/sack_zu_schwer_64x16_vorschau.gif) | Advent | the sack is too heavy, then lifts all the helpers into the air |
+| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | the dog sneezes at the tree and the baubles wobble |
+| [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | four candles race to burn down and the smallest lasts longest |
+| [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | the scarecrow gets a hat and three crows settle on it |
+| [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | chimney smoke turns into a hare, a fish and a bird |
 
 ## Matrix protocol
 
