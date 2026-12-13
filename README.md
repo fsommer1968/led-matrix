@@ -945,6 +945,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | Silvester | Die vier Jahreszeiten ziehen noch einmal am Fenster vorbei |
 | [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | Silvester | Die Maus zählt den Countdown für ihre winzige Rakete |
 | [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | Silvester | Eisbärin und Junges sehen ein Feuerwerk über dem Packeis |
+| [`geschenk_lasso`](vorschau/advent/geschenk_lasso_64x16_vorschau.gif) | Advent | Ein Geschenk läuft davon, der Wichtel fängt es mit dem Lasso |
+| [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Weihnachten | Stau der Schlitten über den Dächern, ein Engel regelt den Verkehr |
+| [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Weihnachten | Ein Wichtel rutscht das Treppengeländer hinunter in die Geschenke |
+| [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Weihnachten | Eine Eule setzt sich als Schmuck in den Christbaum |
+| [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | Zwei Engel steigen an der Wolkenhaltestelle in den Wolkenbus |
+| [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Weihnachten | Geschenke schweben am Fallschirm in die Schornsteine |
 
 ## Protokoll der Matrix
 

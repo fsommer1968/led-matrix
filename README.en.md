@@ -942,6 +942,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | New Year's Eve | the four seasons pass by the window one last time |
 | [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | New Year's Eve | a mouse counts down for her tiny rocket |
 | [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a polar bear and her cub watch fireworks over the pack ice |
+| [`geschenk_lasso`](vorschau/advent/geschenk_lasso_64x16_vorschau.gif) | Advent | a present runs away and the elf lassoes it with ribbon |
+| [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Christmas | sleighs jam above the rooftops while an angel directs traffic |
+| [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Christmas | an elf slides down the banister into the pile of presents |
+| [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Christmas | an owl settles in the Christmas tree like an ornament |
+| [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | two angels board the cloud bus at the cloud stop |
+| [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Christmas | presents float down by parachute into the chimneys |
 
 ## Matrix protocol
 
