@@ -8,6 +8,9 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
 1. `pip install pillow` (sonst nichts nachinstallieren). `git pull` auf `main`.
 2. **Wochengrenze prüfen:** Im Verlauf unten die abgelegten Motive der laufenden Woche zählen (Woche = Freitag 06:00
    bis Freitag 06:00 deutscher Zeit). Sind es schon **36 oder mehr**: nichts bauen, nichts committen, Ende.
+   **Laufsperre** (erst danach): Ist die letzte Zeile im Verlauf `- läuft seit TT.MM.JJJJ HH:MM` und weniger als
+   90 Minuten alt (deutsche Zeit), arbeitet ein anderer Lauf noch: sofort Ende ohne Commit. Sonst (eine ältere
+   Sperrzeile zuerst löschen) diese Zeile mit der jetzigen Zeit anhängen, committen und pushen. Scheitert der Push: Ende.
 3. In `ideen/IDEEN.md` die Zeilen suchen, die auf `| Opus 5.5 | offen |` enden.
 4. **Keine offen? Neue Welle anlegen:** 30 neue Ideen als neuer Abschnitt „## N. Welle (TT.MM.JJJJ): für die nächste
    Saison“ am Ende von IDEEN.md, im Aufbau wie die zwölfte Welle (fortlaufende Nr., Tabellenzeilen auf
@@ -21,8 +24,9 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
    GIF und Vorschau löschen und die IDEEN-Zeile auf `| Opus 5.5 | verworfen |` setzen.
 7. Die guten mit `python3 werkzeug/naechste_saison.py TEXTE.json` ablegen (setzt den Stand, ergänzt beide READMEs,
    prüft auf private Daten, committet und pusht nach `main`).
-8. Unten im Verlauf eine Zeile anhängen: `- TT.MM.JJJJ HH:MM: abgelegt N (Namen), verworfen M (Namen)`.
-   Committen und pushen. Scheitert ein Push nach `main`: nichts erzwingen, den Fehler im Abschlussbericht nennen.
+8. Unten im Verlauf die Zeile „läuft seit …“ ersetzen durch: `- TT.MM.JJJJ HH:MM: abgelegt N (Namen), verworfen M (Namen)`.
+   Committen, `git pull --rebase`, pushen. Auch bei vorzeitigem Ende nach gesetzter Sperre (Fehler) die
+   Sperrzeile entfernen. Scheitert ein Push nach `main`: nichts erzwingen, den Fehler im Abschlussbericht nennen.
 
 ## So entsteht ein Motiv
 

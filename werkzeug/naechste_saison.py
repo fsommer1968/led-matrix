@@ -81,6 +81,7 @@ subprocess.run(["git", "commit", "-q", "-m", "Motive für die nächste Saison: "
                 "Aus ideen/IDEEN.md: Modul, GIF und Vorschau fertig, Stand „nächste Saison“, in den READMEs unter\n"
                 "„Nächste Saison vorbereiten“. Nicht im Wechselplan dieser Saison, nicht auf der Matrix.",
                 "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
+subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], check=True)
 p = subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], capture_output=True, text=True)
 print("gepusht" if not p.returncode else "PUSH FEHLGESCHLAGEN " + p.stderr[-300:])
 print(subprocess.run(["git", "log", "-1", "--format=%h %s"], capture_output=True, text=True).stdout)
