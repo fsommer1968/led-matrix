@@ -969,6 +969,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | Silvester | das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür |
 | [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | Silvester | jede Linse im Löffel wird zum Taler, neben dem Teller wächst ein goldener Stapel |
 | [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | Silvester | um Mitternacht werfen die Kinder Schneebälle hoch, die wie Feuerwerk platzen |
+| [`knicklichter`](vorschau/silvester/knicklichter_64x16_vorschau.gif) | Silvester | drei Kinder knicken Leuchtstäbe, die bunt aufleuchten, und tanzen hüpfend mit schwingenden Lichtern |
+| [`wolke_im_weg`](vorschau/silvester/wolke_im_weg_64x16_vorschau.gif) | Silvester | eine Wolke verschluckt das Feuerwerk, der Wind pustet sie weg, gerade rechtzeitig zum größten Feuerwerk |
+| [`kuchen_wunderkerze`](vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif) | Silvester | auf der Silvestertorte sprühen Wunderkerzen, der Kater schaut gebannt zu und tappt nach einem Funken |
+| [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | Silvester | die Kuckucksuhr schlägt Mitternacht, beim letzten Ruf trägt der Kuckuck ein Partyhütchen und wirft Konfetti |
+| [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | Silvester | ein Rabe schnappt dem Kind den Glückspfennig weg, krächzt vor Freude und lässt ihn zurück in seine Hände fallen |
+| [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | Silvester | Nachbarn stehen am Feuerkorb, der Hund wärmt sich davor, bis ihn ein Funke an der Nase kitzelt |
 
 ## Protokoll der Matrix
 

@@ -966,6 +966,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | New Year's Eve | the horse loses a horseshoe, the child hangs it over the stable door for luck |
 | [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | New Year's Eve | every lentil on the spoon turns into a coin, a golden stack grows by the plate |
 | [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | New Year's Eve | at midnight the children throw snowballs up that burst like fireworks |
+| [`knicklichter`](vorschau/silvester/knicklichter_64x16_vorschau.gif) | New Year's Eve | three children snap glow sticks that light up in colour and dance about swinging their lights |
+| [`wolke_im_weg`](vorschau/silvester/wolke_im_weg_64x16_vorschau.gif) | New Year's Eve | a cloud swallows the fireworks until the wind blows it away just in time for the biggest display |
+| [`kuchen_wunderkerze`](vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif) | New Year's Eve | sparklers fizz on the New Year's cake while the cat watches spellbound and paws at a spark |
+| [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | New Year's Eve | the cuckoo clock strikes midnight and on the last call the cuckoo wears a party hat and throws confetti |
+| [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | New Year's Eve | a raven snatches the child's lucky penny, caws with joy and drops it right back into the child's hands |
+| [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | New Year's Eve | neighbours stand round the fire basket and the dog warms itself until a spark tickles its nose |
 
 ## Matrix protocol
 
