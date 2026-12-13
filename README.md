@@ -915,6 +915,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | Ein gebastelter Zapfenwichtel wird lebendig und hüpft davon |
 | [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | Ein Keks fehlt, der Wichtel hat Krümel am Mund |
 | [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | Eine einzelne Schneeflocke landet auf der Nase des Kindes |
+| [`adventskranz_wind`](vorschau/advent/adventskranz_wind_64x16_vorschau.gif) | Advent | Der Wind bläst die Adventskerzen aus, dann pustet die Katze |
+| [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Weihnachten | Im Geschenk steckt ein Geschenk, ganz innen ein Bonbon |
+| [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht die Brille auf seinem Kopf |
+| [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Weihnachten | Ein Komet bleibt über dem Stall stehen, die Hirten folgen |
+| [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | Die Weihnachtspyramide dreht so schnell, dass sie abhebt |
+| [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | Die Katze läuft über den Teig, der schönste Keks hat eine Pfote |
 
 ## Protokoll der Matrix
 

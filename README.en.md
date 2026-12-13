@@ -912,6 +912,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | a pine-cone elf the children made comes alive and hops away |
 | [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | one biscuit is missing and the elf has crumbs round its mouth |
 | [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | a single snowflake drifts down onto a child's nose |
+| [`adventskranz_wind`](vorschau/advent/adventskranz_wind_64x16_vorschau.gif) | Advent | the wind blows out the Advent candles, then the cat does too |
+| [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Christmas | a present inside a present, and in the end a single sweet |
+| [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Christmas | Santa searches for the glasses sitting on his head |
+| [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Christmas | a comet stops above the stable and the shepherds follow |
+| [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | the Christmas pyramid spins so fast it takes off |
+| [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | the cat walks over the dough and the best biscuit has a paw print |
 
 ## Matrix protocol
 

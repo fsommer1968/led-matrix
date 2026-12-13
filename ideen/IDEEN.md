@@ -643,3 +643,41 @@ Sechs Motive aus dem Elztal für diese Saison (Liste HEIMAT).
 | 533 | edelsteinschleifer | HEIMAT | Elztal | Der Edelsteinschleifer hält einen Kristall an die Schleifscheibe, Funken sprühen, zum Schluss funkelt der fertige Stein | Opus 5.5 | eingespielt |
 | 534 | elztalbahn | HEIMAT | Elztal | Der rote Zug fährt durch das verschneite Tal an der Elz entlang, ein Kind winkt | Opus 5.5 | eingespielt |
 | 535 | elz_enten | HEIMAT | Elztal | Enten paddeln auf der Elz zwischen treibenden Eisschollen, eine fährt auf einer Scholle mit | Opus 5.5 | eingespielt |
+
+## Elfte Welle (13.12.2026): für die nächste Saison
+
+Wie die zehnte Welle: gebaut, streng geprüft, die guten bekommen den Stand „nächste Saison“,
+die übrigen werden gelöscht (Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 536 | adventskranz_wind | FEST_NEU | Weihnachtsstube | Ein Windstoß bläst die Adventskerzen aus, das Kind zündet sie wieder an, die Katze pustet sie erneut aus | Opus 5.5 | nächste Saison |
+| 537 | geschenk_im_geschenk | WEIHNACHT_NEU | Weihnachtstage | Im großen Geschenk steckt ein kleineres, darin ein noch kleineres, zum Schluss ein einzelnes Bonbon | Opus 5.5 | nächste Saison |
+| 538 | brille_auf_dem_kopf | WEIHNACHT_NEU | Beim Weihnachtsmann | Der Weihnachtsmann sucht überall seine Brille, ein Wichtel zeigt: sie sitzt auf seinem Kopf | Opus 5.5 | nächste Saison |
+| 539 | komet_stall | WEIHNACHT_NEU | Am Himmel | Ein Komet zieht über den Nachthimmel und bleibt über dem Stall stehen, die Hirten folgen ihm | Opus 5.5 | nächste Saison |
+| 540 | pyramide_hebt_ab | FEST_NEU | Weihnachtsstube | Die Weihnachtspyramide dreht sich immer schneller und hebt ab wie ein Hubschrauber | Opus 5.5 | nächste Saison |
+| 541 | pfotenkeks | FEST_NEU | Weihnachtsbäckerei | Das Kind sticht Plätzchen aus, die Katze tritt in den Teig, der schönste Keks hat einen Pfotenabdruck | Opus 5.5 | nächste Saison |
+| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | offen |
+| 543 | sack_zu_schwer | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bekommt den Sack nicht hoch, alle Wichtel helfen, der Sack hebt sie alle mit | Opus 5.5 | offen |
+| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | offen |
+| 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | offen |
+| 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | offen |
+| 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | offen |
+| 548 | fuchs_eingerollt | WINTER_NEU | Tiere im Winterwald | Der Fuchs rollt sich ein, deckt sich mit dem Schwanz zu, und der Schnee deckt ihn ganz zu | Opus 5.5 | offen |
+| 549 | schattenspiel | WINTER_NEU | Weihnachtsstube | Im Kerzenschein macht das Kind Schattenfiguren an der Wand: Hase, Vogel, Hund | Opus 5.5 | offen |
+| 550 | bergecho | WINTER_NEU | In den Bergen | Das Kind ruft vom Gipfel, das Echo kommt dreimal zurück, das dritte Mal antwortet ein Steinbock | Opus 5.5 | offen |
+| 551 | marshmallows | WINTER_NEU | Kinder im Schnee | Am Lagerfeuer rösten die Kinder Marshmallows, einer fängt Feuer und wird ausgepustet | Opus 5.5 | offen |
+| 552 | dick_eingepackt | WINTER_NEU | Kinder im Schnee | Das Kind ist so dick eingepackt, dass es nicht mehr laufen kann und den Hang hinunterrollt | Opus 5.5 | offen |
+| 553 | fahrrad_schnee | WINTER_NEU | Im verschneiten Dorf | Ein Radfahrer fährt Schlangenlinien durch den Neuschnee und landet weich im Schneehaufen | Opus 5.5 | offen |
+| 554 | katze_fenster | WINTER_NEU | Weihnachtsstube | Die Katze sitzt am Fenster und tatzt nach den Schneeflocken auf der anderen Seite der Scheibe | Opus 5.5 | offen |
+| 555 | hamster_backen | WINTER_NEU | Tiere im Winterwald | Die Maus stopft sich für den Winter die Backen so voll, dass sie nicht mehr ins Loch passt | Opus 5.5 | offen |
+| 556 | feuerwerk_see | SILVESTER_NEU | Silvesternacht | Das Feuerwerk spiegelt sich im stillen See, die Ente schaut erst nach oben, dann nach unten | Opus 5.5 | offen |
+| 557 | zeiger_schieben | SILVESTER_NEU | Silvesternacht | Das Kind schiebt heimlich den Uhrzeiger vor, damit früher Mitternacht ist, Opa schiebt ihn zurück | Opus 5.5 | offen |
+| 558 | himmelsschrift | SILVESTER_NEU | Silvesternacht | Die Raketen schreiben die neue Jahreszahl in Funken an den Himmel | Opus 5.5 | offen |
+| 559 | marienkaefer | SILVESTER_NEU | Silvesternacht | Ein Glücks-Marienkäfer fliegt durch das Zimmer und landet auf der Nase des Hundes | Opus 5.5 | offen |
+| 560 | partyhuetchen | SILVESTER_NEU | Silvesternacht | Alle setzen Partyhütchen auf, der Hund bekommt auch eines und frisst es auf | Opus 5.5 | offen |
+| 561 | neujahrspost | SILVESTER_NEU | Silvesternacht | Eine Taube bringt am Neujahrsmorgen eine Glückwunschkarte und klopft ans Fenster | Opus 5.5 | offen |
+| 562 | wunderkerzen_herz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein leuchtendes Herz in die Nacht | Opus 5.5 | offen |
+| 563 | jahreszeiten_rueckblick | SILVESTER_NEU | Silvesternacht | Zum Jahresende ziehen die Jahreszeiten noch einmal am Fenster vorbei: Blüten, Sonne, Laub, Schnee | Opus 5.5 | offen |
+| 564 | maus_rakete | SILVESTER_NEU | Silvesternacht | Die Maus zählt den Countdown für ihre eigene winzige Rakete, die puffend ein Fünkchen versprüht | Opus 5.5 | offen |
+| 565 | eisbaer_feuerwerk | SILVESTER_NEU | Im hohen Norden | Über dem Packeis leuchtet ein Feuerwerk, Eisbär und Junges schauen staunend nach oben | Opus 5.5 | offen |
