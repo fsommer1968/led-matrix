@@ -72,7 +72,7 @@ WEIHNACHTEN = ["weihnacht_bunt", "krippe", "hohoho", "stille_nacht", "schneemann
                "hirten", "baum_schmuecken", "geschenkeberg", "rentier"]
 SILVESTER = ["feuerwerk", "countdown", "sekt", "gluecksbringer", "jahreswechsel"]
 # Erzgebirge, Schwarzwald und Katze: im allgemeinen Wechsel und an Weihnachten
-HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_baum", "pyramide", "raeuchermann", "glasblaeser", "schneesturm", "nachtwaechter", "turmblasen", "skispringen", "schwarzwaldbahn", "uhrentraeger", "baeckerei", "schlepplift", "kuhstall", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern", "koehler", "holzruecken", "heissluftballon", "fackelabfahrt", "sessellift", "wetterhaeuschen", "dorfbrunnen", "nebelmeer", "kachelofen", "berghuette", "schnapsbrenner", "muensterturm", "baechle", "rebschnitt", "fasnet_abstauben", "ravennaschlucht", "vesperbrett", "hirschsprung", "badnerlied", "christbaum_schlagen", "schildermaler"]
+HEIMAT = ["kuckucksuhr", "schwibbogen", "nussknacker", "schwarzwald", "katze_baum", "pyramide", "raeuchermann", "glasblaeser", "schneesturm", "nachtwaechter", "turmblasen", "skispringen", "schwarzwaldbahn", "uhrentraeger", "baeckerei", "schlepplift", "kuhstall", "bollenhut", "holzschnitzer", "schwarzwaldhof", "feldbergturm", "trachtenkapelle", "uhrmacher", "hornschlitten", "bergwacht", "schinken_raeuchern", "koehler", "holzruecken", "heissluftballon", "fackelabfahrt", "sessellift", "wetterhaeuschen", "dorfbrunnen", "nebelmeer", "kachelofen", "berghuette", "schnapsbrenner", "muensterturm", "baechle", "rebschnitt", "fasnet_abstauben", "ravennaschlucht", "vesperbrett", "hirschsprung", "badnerlied", "christbaum_schlagen", "schildermaler", "kastelburg", "kandelhexe", "orgelbauer", "edelsteinschleifer", "elztalbahn", "elz_enten"]
 ALLGEMEIN += HEIMAT
 WEIHNACHTEN += HEIMAT
 # Weitere: Silvester ab 27.12., Winter allgemein, Weihnachten auch am 25./26.
@@ -128,6 +128,7 @@ GESCHICHTEN = [
     ("Märchen", ["sterntaler", "zinnsoldaten", "frau_holle", "eispalast"]),
     ("Im Winterwald", ["tierbaum", "nuss_schmuck"]),
     ("Breisgau", ["muensterturm", "baechle", "rebschnitt", "badnerlied"]),
+    ("Elztal", ["kastelburg", "kandelhexe", "orgelbauer", "edelsteinschleifer", "elztalbahn", "elz_enten"]),
 ]
 
 

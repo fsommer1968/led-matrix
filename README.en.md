@@ -773,6 +773,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`badnerlied`](vorschau/heimat/badnerlied_64x16_vorschau.gif) | Winter | The Baden anthem | 61.9 |
 | [`christbaum_schlagen`](vorschau/heimat/christbaum_schlagen_64x16_vorschau.gif) | Winter | Cutting our own Christmas tree | 71.7 |
 | [`schildermaler`](vorschau/heimat/schildermaler_64x16_vorschau.gif) | Winter | The clock-shield painter | 45.1 |
+| [`kastelburg`](vorschau/heimat/kastelburg_64x16_vorschau.gif) | Winter | Torch walk to the castle ruin | 61.7 |
+| [`kandelhexe`](vorschau/heimat/kandelhexe_64x16_vorschau.gif) | Winter | The witch over the Kandel | 60.2 |
+| [`orgelbauer`](vorschau/heimat/orgelbauer_64x16_vorschau.gif) | Winter | The organ builder | 53.9 |
+| [`edelsteinschleifer`](vorschau/heimat/edelsteinschleifer_64x16_vorschau.gif) | Winter | The gem cutter | 42.0 |
+| [`elztalbahn`](vorschau/heimat/elztalbahn_64x16_vorschau.gif) | Winter | The train in the valley | 54.5 |
+| [`elz_enten`](vorschau/heimat/elz_enten_64x16_vorschau.gif) | Winter | Ducks on the river | 40.9 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

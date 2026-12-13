@@ -775,6 +775,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`badnerlied`](vorschau/heimat/badnerlied_64x16_vorschau.gif) | Winter | Das Badnerlied | 61.9 |
 | [`christbaum_schlagen`](vorschau/heimat/christbaum_schlagen_64x16_vorschau.gif) | Winter | Den Christbaum selbst schlagen | 71.7 |
 | [`schildermaler`](vorschau/heimat/schildermaler_64x16_vorschau.gif) | Winter | Der Schildermaler | 45.1 |
+| [`kastelburg`](vorschau/heimat/kastelburg_64x16_vorschau.gif) | Winter | Fackelzug zur Burgruine | 61.7 |
+| [`kandelhexe`](vorschau/heimat/kandelhexe_64x16_vorschau.gif) | Winter | Die Hexe über dem Kandel | 60.2 |
+| [`orgelbauer`](vorschau/heimat/orgelbauer_64x16_vorschau.gif) | Winter | Der Orgelbauer | 53.9 |
+| [`edelsteinschleifer`](vorschau/heimat/edelsteinschleifer_64x16_vorschau.gif) | Winter | Der Edelsteinschleifer | 42.0 |
+| [`elztalbahn`](vorschau/heimat/elztalbahn_64x16_vorschau.gif) | Winter | Der Zug im Tal | 54.5 |
+| [`elz_enten`](vorschau/heimat/elz_enten_64x16_vorschau.gif) | Winter | Enten auf dem Fluss | 40.9 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

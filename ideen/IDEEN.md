@@ -630,3 +630,16 @@ Zehn weitere Heimatmotive für diese Saison (Liste HEIMAT, laufen in allen Absch
 | 527 | hirschsprung | HEIMAT | Schwarzwald | Im Höllental setzt der Hirsch mit einem gewaltigen Sprung über die enge Schlucht, tief unten fährt der Zug | Opus 5.5 | offen |
 | 528 | badnerlied | HEIMAT | Breisgau | Die Kapelle stimmt das Badnerlied an, der ganze Saal steht auf und singt mit, sogar der Hund | Opus 5.5 | offen |
 | 529 | christbaum_schlagen | HEIMAT | Schwarzwald | Die Familie schlägt den Christbaum selbst im verschneiten Wald und zieht ihn auf dem Schlitten heim | Opus 5.5 | offen |
+
+## Heimat-Ergänzung (13.12.2026): Elztal
+
+Sechs Motive aus dem Elztal für diese Saison (Liste HEIMAT).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 530 | kastelburg | HEIMAT | Elztal | Ein Fackelzug steigt durch den Schnee hinauf zur Burgruine über der Stadt, oben sammeln sich die Lichter | Opus 5.5 | offen |
+| 531 | kandelhexe | HEIMAT | Elztal | In der Winternacht fliegt eine Hexe auf dem Besen über den verschneiten Kandel und lässt Schnee rieseln | Opus 5.5 | offen |
+| 532 | orgelbauer | HEIMAT | Elztal | Der Orgelbauer stimmt Pfeife für Pfeife, jeder Ton höher – beim höchsten heult der Hund mit | Opus 5.5 | offen |
+| 533 | edelsteinschleifer | HEIMAT | Elztal | Der Edelsteinschleifer hält einen Kristall an die Schleifscheibe, Funken sprühen, zum Schluss funkelt der fertige Stein | Opus 5.5 | offen |
+| 534 | elztalbahn | HEIMAT | Elztal | Der rote Zug fährt durch das verschneite Tal an der Elz entlang, ein Kind winkt | Opus 5.5 | offen |
+| 535 | elz_enten | HEIMAT | Elztal | Enten paddeln auf der Elz zwischen treibenden Eisschollen, eine fährt auf einer Scholle mit | Opus 5.5 | offen |

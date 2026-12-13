@@ -994,6 +994,10 @@ Der Hund leckt am gefrorenen Brunnen, und die Zunge klebt fest. Erst Opas Kanne 
 Der Gehweg ist spiegelglatt, Opa traut sich nicht los. Ein kleiner Drache pustet sachte Feuer und taut Stück für Stück den Weg frei – Opa spaziert dankbar hinterher.  
 *The pavement is icy, so a little dragon gently melts it free and Grandpa follows gratefully.*
 
+**[`edelsteinschleifer`](heimat/edelsteinschleifer_64x16.gif)** · 42.0 KB · [Vorschau / preview](../vorschau/heimat/edelsteinschleifer_64x16_vorschau.gif)  
+Der Edelsteinschleifer hält einen rohen Kristall an die surrende Schleifscheibe, und Funken sprühen. Zum Schluss hebt er den fertigen Stein ins Licht, und er funkelt in allen Farben.  
+*The gem cutter holds a rough crystal to the whirring wheel, sparks fly, and the finished stone sparkles in every colour.*
+
 **[`eichelhaeher`](winter/eichelhaeher_64x16.gif)** · 60.0 KB · [Vorschau / preview](../vorschau/winter/eichelhaeher_64x16_vorschau.gif)  
 Der Eichelhäher versteckt seine Eicheln im Schnee. Hinter seinem Rücken gräbt das Eichhörnchen jede wieder aus.  
 *The jay hides its acorns in the snow. Behind its back the squirrel digs every one of them up again.*
@@ -1077,6 +1081,14 @@ An der Dachrinne hängen Eiszapfen, lang und kurz. Ein Kind spielt mit einem St�
 **[`elch`](winter/elch_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/winter/elch_64x16_vorschau.gif)  
 Ein großer Elch stapft durch tiefen Schnee, die Läufe versinken bis über die Knie. Er schüttelt das Schaufelgeweih, und Schnee rieselt herab.  
 *A big elk trudges through deep snow, sinking in up to its knees. It shakes its broad antlers and snow trickles down.*
+
+**[`elz_enten`](heimat/elz_enten_64x16.gif)** · 40.9 KB · [Vorschau / preview](../vorschau/heimat/elz_enten_64x16_vorschau.gif)  
+Auf dem winterlichen Fluss paddeln Enten zwischen treibenden Eisschollen gegen die Strömung. Eine wird müde, klettert auf eine Scholle und lässt sich gemütlich mitnehmen.  
+*Ducks paddle between drifting ice floes; a tired one climbs onto a floe and rides along.*
+
+**[`elztalbahn`](heimat/elztalbahn_64x16.gif)** · 54.5 KB · [Vorschau / preview](../vorschau/heimat/elztalbahn_64x16_vorschau.gif)  
+Der rote Zug fährt durch das verschneite Tal, unten glitzert der Fluss zwischen den Ufern. Am Bahnübergang steht ein Kind und winkt, und der Zug grüßt mit seinem Licht zurück.  
+*The red train runs through the snowy valley along the river while a child waves.*
 
 **[`endlos_schal`](winter/endlos_schal_64x16.gif)** · 60.1 KB · [Vorschau / preview](../vorschau/winter/endlos_schal_64x16_vorschau.gif)  
 Da läuft ein Kind mit einem Schal, der nicht enden will. Und was hängt ganz hinten dran?  
@@ -1246,9 +1258,17 @@ Ein prasselndes Kaminfeuer, Strümpfe am Sims und flackernde Kerzen. Draußen sc
 Nachts in der Stube glimmt im Kamin nur noch die Glut, die weiße Katze schläft auf dem roten Teppich; die Tür geht auf, Opa trägt zwei Scheite aus der Schneenacht herein, bückt sich und legt sie nach. Das Feuer lodert hoch auf, die Stube wird warm und hell, Opa wärmt sich die Hände, und die Katze steht auf und streckt sich lang. Dann geht Opa neues Holz holen, das Feuer brennt herunter und die Katze rollt sich wieder ein.  
 *At night only embers glow in the fireplace of the parlour and the white cat sleeps on the red rug; the door opens, Grandpa carries two logs in from the snowy night, bends down and puts them on the fire. The fire blazes up, the room turns warm and bright, Grandpa warms his hands, and the cat gets up and has a long stretch. Then Grandpa goes to fetch more wood, the fire burns down and the cat curls up again.*
 
+**[`kandelhexe`](heimat/kandelhexe_64x16.gif)** · 60.2 KB · [Vorschau / preview](../vorschau/heimat/kandelhexe_64x16_vorschau.gif)  
+In einer klaren Winternacht fliegt eine Hexe auf ihrem Besen über den verschneiten Kandel. Wo sie vorbeizieht, rieselt glitzernder Schnee auf den Gipfel.  
+*On a clear winter night a witch flies on her broom over the snowy Kandel mountain, leaving a trail of glittering snow.*
+
 **[`karottendieb`](winter/karottendieb_64x16.gif)** · 57.2 KB · [Vorschau / preview](../vorschau/winter/karottendieb_64x16_vorschau.gif)  
 Ein Hase hoppelt heran, springt hoch und klaut dem Schneemann die Karottennase. Ein Kind bringt eine neue – und der Hase schaut schon wieder interessiert.  
 *A hare jumps up and steals the snowman's carrot nose; a child brings a new one, and the hare looks interested again.*
+
+**[`kastelburg`](heimat/kastelburg_64x16.gif)** · 61.7 KB · [Vorschau / preview](../vorschau/heimat/kastelburg_64x16_vorschau.gif)  
+In der Winternacht steigt ein Fackelzug durch den Schnee hinauf zur Burgruine über der Stadt. Oben sammeln sich die Lichter rund um den alten Turm.  
+*On a winter night a torch procession climbs through the snow to the castle ruin above the town, where the lights gather round the old tower.*
 
 **[`katze_baum`](heimat/katze_baum_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/heimat/katze_baum_64x16_vorschau.gif)  
 Eine graue Katze schleicht zum Christbaum und schlägt nach einer roten Kugel. Dann springt sie in den Baum, der Baum schwankt, die Kugel kullert davon – und nur noch zwei gelbe Augen schauen heraus.  
@@ -1373,6 +1393,10 @@ Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreima
 **[`orca`](winter/orca_64x16.gif)** · 59.5 KB · [Vorschau / preview](../vorschau/winter/orca_64x16_vorschau.gif)  
 Polarmeer in der blau-rosa Dämmerung mit drei Eisschollen: Zwei hohe Rückenflossen ziehen in den Lücken, dann springt ein großer Orca mit weißem Bauch und Augenfleck im Bogen über die mittlere Scholle, der Pinguin links reißt die Flügel hoch und schaut ihm verdutzt nach. Der zweite Orca springt zurück und platscht direkt neben dem Pinguin ins Wasser, die Scholle schaukelt, der Pinguin schüttelt sich und hebt ratlos die Flügel.  
 *Polar sea in blue and pink twilight with three ice floes: two tall dorsal fins cruise in the gaps, then a large orca with white belly and eye patch leaps in an arc over the middle floe while the penguin on the left throws up its flippers and stares after it, baffled. The second orca leaps back and splashes down right beside the penguin, the floe rocks, the penguin shakes itself and raises its flippers in a shrug.*
+
+**[`orgelbauer`](heimat/orgelbauer_64x16.gif)** · 53.9 KB · [Vorschau / preview](../vorschau/heimat/orgelbauer_64x16_vorschau.gif)  
+Der Orgelbauer stimmt in seiner Werkstatt Pfeife für Pfeife, jeder Ton klingt ein wenig höher. Beim allerhöchsten Ton heult der Hund begeistert mit.  
+*The organ builder tunes one pipe after another, each a little higher; at the highest note the dog howls along.*
 
 **[`pferd_waelzt`](winter/pferd_waelzt_64x16.gif)** · 32.2 KB · [Vorschau / preview](../vorschau/winter/pferd_waelzt_64x16_vorschau.gif)  
 Das Pferd kommt auf die frisch verschneite Weide, legt sich hin und wälzt sich mit allen vieren in der Luft. Dann steht es auf, schüttelt sich und wiehert vor Glück.  
