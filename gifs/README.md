@@ -874,9 +874,17 @@ Im Morgenrot steht ein Auerhahn auf einem verschneiten Ast, links pickt eine bra
 Opa schaufelt und kratzt das Auto frei. Da steigt die Nachbarin ein und fährt davon – seins steht noch daneben.  
 *Grandpa digs and scrapes the car free. Then the neighbour gets in and drives away – his own is still standing next to it.*
 
+**[`auto_schieben`](winter/auto_schieben_64x16.gif)** · 71.0 KB · [Vorschau / preview](../vorschau/winter/auto_schieben_64x16_vorschau.gif)  
+Das Auto steckt im Schnee fest, die Räder drehen durch. Opa, Mama und das Kind schieben mit aller Kraft – es ruckt, fährt los und ist weg. Ohne sie. Dann hupt es und kommt zurück.  
+*Grandpa, Mum and the child push the stuck car until it drives off without them, then honks and comes back.*
+
 **[`baeckerei`](heimat/baeckerei_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/heimat/baeckerei_64x16_vorschau.gif)  
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
 *Early morning in the snowy village, the lights come on in the bakery. The baker puts pretzels and a plaited loaf in the window, customers with milk cans fetch their bread, and once everything is sold the light goes out again.*
+
+**[`baerchen_nachmachen`](winter/baerchen_nachmachen_64x16.gif)** · 34.8 KB · [Vorschau / preview](../vorschau/winter/baerchen_nachmachen_64x16_vorschau.gif)  
+Die Eisbärmutter stapft übers Eis, das Kleine tapst hinterher und macht alles nach: stehen bleiben, schnuppern, springen, hinlegen. Zum Schluss kuscheln beide.  
+*A polar bear cub copies everything its mother does: stopping, sniffing, jumping, lying down.*
 
 **[`baeuchlings`](winter/baeuchlings_64x16.gif)** · 63.8 KB · [Vorschau / preview](../vorschau/winter/baeuchlings_64x16_vorschau.gif)  
 Ein Eisbär legt sich oben am Hang auf den Bauch und rutscht hinunter. Die Pinguine schauen zu – und rutschen einer nach dem anderen hinterher.  
@@ -941,6 +949,10 @@ Winternacht am verschneiten Hang: Im dunklen Bau glimmt ein Auge, dann schiebt d
 **[`dorfbrunnen`](heimat/dorfbrunnen_64x16.gif)** · 63.6 KB · [Vorschau / preview](../vorschau/heimat/dorfbrunnen_64x16_vorschau.gif)  
 Der Hund leckt am gefrorenen Brunnen, und die Zunge klebt fest. Erst Opas Kanne mit warmem Wasser macht ihn wieder frei.  
 *The dog licks the frozen fountain, and its tongue sticks fast. Only grandpa's kettle of warm water sets it free.*
+
+**[`drache_taut`](winter/drache_taut_64x16.gif)** · 52.8 KB · [Vorschau / preview](../vorschau/winter/drache_taut_64x16_vorschau.gif)  
+Der Gehweg ist spiegelglatt, Opa traut sich nicht los. Ein kleiner Drache pustet sachte Feuer und taut Stück für Stück den Weg frei – Opa spaziert dankbar hinterher.  
+*The pavement is icy, so a little dragon gently melts it free and Grandpa follows gratefully.*
 
 **[`eichelhaeher`](winter/eichelhaeher_64x16.gif)** · 60.0 KB · [Vorschau / preview](../vorschau/winter/eichelhaeher_64x16_vorschau.gif)  
 Der Eichelhäher versteckt seine Eicheln im Schnee. Hinter seinem Rücken gräbt das Eichhörnchen jede wieder aus.  
@@ -1117,6 +1129,10 @@ Die Heizung bleibt kalt, also entlüftet Opa den Heizkörper. Erst zischt es, da
 **[`hermelin`](winter/hermelin_64x16.gif)** · 58.0 KB · [Vorschau / preview](../vorschau/winter/hermelin_64x16_vorschau.gif)  
 Das weiße Hermelin schaut aus einem Schneeloch, der Fuchs setzt zum Sprung an und landet kopfüber im Schnee. Da winkt es schon aus dem nächsten Loch.  
 *A white stoat peeps out of a hole in the snow; the fox leaps and lands headfirst in the snow. By then it is already waving from the next hole.*
+
+**[`heuler_mama`](winter/heuler_mama_64x16.gif)** · 36.1 KB · [Vorschau / preview](../vorschau/winter/heuler_mama_64x16_vorschau.gif)  
+Ein kleiner Heuler wartet am Eisloch, schaut hinein, dreht sich gelangweilt auf den Rücken. Endlich taucht die Mutter mit einem Fisch auf – Festessen!  
+*A seal pup waits by the ice hole, bored, until its mother surfaces with a fish.*
 
 **[`hirsch`](winter/hirsch_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/winter/hirsch_64x16_vorschau.gif)  
 Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Atem dampft. Er schüttelt den Schnee vom Geweih und röhrt.  
@@ -1310,6 +1326,10 @@ Das Pferd kommt auf die frisch verschneite Weide, legt sich hin und wälzt sich 
 Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite Dorf, sein Atem dampft. Am Weg stehen Kinder und winken, die Häuser ziehen vorbei.  
 *A white horse with little bells trots through the snowy village pulling a red sleigh, its breath steaming. Children by the road wave as the houses pass by.*
 
+**[`pflughaufen`](winter/pflughaufen_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/winter/pflughaufen_64x16_vorschau.gif)  
+Der Schneepflug schiebt den Schnee der ganzen Straße zu einem Riesenhaufen. Kaum ist er weg, sind die Kinder mit dem Schlitten oben und sausen hinunter.  
+*The snowplough pushes the snow into a huge pile, and the children sled straight down it.*
+
 **[`pinguin_haltestelle`](winter/pinguin_haltestelle_64x16.gif)** · 43.4 KB · [Vorschau / preview](../vorschau/winter/pinguin_haltestelle_64x16_vorschau.gif)  
 Drei Pinguine warten ordentlich an der Haltestelle. Der Bus kommt: eine Eisscholle treibt heran, die Pinguine hüpfen auf und schippern winkend davon.  
 *Three penguins wait neatly at the stop until their bus arrives, an ice floe, and they hop on and drift away.*
@@ -1437,6 +1457,10 @@ Der Weihnachtsmann fliegt mit seinen Rentieren über das nächtliche Dorf. Er wi
 **[`schlittenschanze`](winter/schlittenschanze_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/winter/schlittenschanze_64x16_vorschau.gif)  
 Die Kinder haben eine Schanze gebaut. Der Schlitten hebt ab und landet im Schneehaufen – und dann macht es der Hund nach.  
 *The children have built a jump. The sled takes off and lands in the pile of snow – and then the dog does the same.*
+
+**[`schlittenzug`](winter/schlittenzug_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/winter/schlittenzug_64x16_vorschau.gif)  
+Drei Kinder hängen ihre Schlitten aneinander, das Pferd zieht den langen Zug übers Feld. Auf dem Rückweg jubeln alle und winken.  
+*Three children hitch their sledges together and a horse pulls the long train across the field.*
 
 **[`schlittschuh_lernen`](winter/schlittschuh_lernen_64x16.gif)** · 55.3 KB · [Vorschau / preview](../vorschau/winter/schlittschuh_lernen_64x16_vorschau.gif)  
 Ein Kind mit roter Bommelmütze und gelber Jacke schiebt einen großen blau-weißen Stützpinguin aufs Eis, wackelt dabei und hängt einmal mit weggerutschten Füßen strampelnd am Griff. In der Bildmitte richtet es sich auf, gibt dem Pinguin einen Schubs und steht mit ausgebreiteten Armen frei; dann gleitet es allein, fährt eine Standwaage und springt jubelnd in die Luft. Zum Schluss nimmt es den Pinguin am Griff und zieht ihn winkend hinaus.  

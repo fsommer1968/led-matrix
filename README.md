@@ -739,6 +739,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`hund_buddelt`](vorschau/winter/hund_buddelt_64x16_vorschau.gif) | Winter | Der Sommerball | 43.0 |
 | [`mond_heulen`](vorschau/winter/mond_heulen_64x16_vorschau.gif) | Winter | Antwort vom Hügel | 55.2 |
 | [`pferd_waelzt`](vorschau/winter/pferd_waelzt_64x16_vorschau.gif) | Winter | Schneebad | 32.2 |
+| [`baerchen_nachmachen`](vorschau/winter/baerchen_nachmachen_64x16_vorschau.gif) | Winter | Genau wie Mama | 34.8 |
+| [`heuler_mama`](vorschau/winter/heuler_mama_64x16_vorschau.gif) | Winter | Warten am Eisloch | 36.1 |
+| [`pflughaufen`](vorschau/winter/pflughaufen_64x16_vorschau.gif) | Winter | Der Riesenhaufen | 74.2 |
+| [`auto_schieben`](vorschau/winter/auto_schieben_64x16_vorschau.gif) | Winter | Alle schieben | 71.0 |
+| [`drache_taut`](vorschau/winter/drache_taut_64x16_vorschau.gif) | Winter | Streudienst Drache | 52.8 |
+| [`schlittenzug`](vorschau/winter/schlittenzug_64x16_vorschau.gif) | Winter | Der Schlittenzug | 68.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
