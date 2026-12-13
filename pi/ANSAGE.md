@@ -22,6 +22,9 @@ Matrix-Wächter → vorschau.json, kommt, laeuft → matrix_ansage.py (alle 2 s)
   kaum Pausen). Tempo 0,88 (Piper spricht mit 1,0 zu schnell). Alles einstellbar: `ANSAGE_TEMPO`,
   `ANSAGE_PAUSE_EINLEITUNG`, `ANSAGE_PAUSE`, `ANSAGE_PAUSE_SATZ`, `ANSAGE_PAUSE_KOMMA`, Stimme `ANSAGE_MODELL`/`ANSAGE_STIMME`.
 - Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
+- Geht die Matrix nach Zeitplan an, bleibt „gerade aus“ stehen, bis der Wächter die erste Animation geladen hat
+  (`laeuft` neu geschrieben): bis dahin steht dort noch, was am Vorabend lief. Hat die Matrix das GIF schon und
+  der Wächter schreibt nichts neu, gilt `laeuft` nach 120 s (`ANSAGE_EINSCHALT_WARTEN`).
 - Ist die Matrix nach Zeitplan aus: „Die Anzeige ist gerade aus. Sie geht heute um 16 Uhr 4 wieder an.“
   Nach dem Saisonende: „Die Anzeige ist für diese Saison ausgeschaltet.“
 - Höchstens alle 10 s ein Upload; eine Ansage über 55 s wird einmal schneller gesprochen (die Box nimmt 60 s).

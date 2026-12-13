@@ -7,7 +7,9 @@
 Die Ansage hat drei Teile mit kurzer Pause dazwischen:
   „Die Anzeige zeigt jetzt:“ – Beschreibung der Animation – „Formulier deinen Wunsch …“
 Ist die Matrix nach Zeitplan aus, sagt die Ansage das und nennt die nächste Einschaltzeit.
-Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht.
+Die Seite mit der Rufnummer und die Fragezeichen ändern die Ansage nicht. Geht die Matrix an, bleibt die
+Ansage „gerade aus“, bis der Wächter die erste Animation geladen hat (höchstens ANSAGE_EINSCHALT_WARTEN s):
+bis dahin steht in laeuft noch, was am Vorabend lief.
 
 Die Sprachausgabe dauert etwa so lange wie die Ansage selbst (12–33 s), das Hochladen auf die Box unter 1 s.
 Deshalb entsteht die Ansage vorher: für die nächsten Plätze des Wechselplans (vorschau.json vom Wächter) und,
@@ -59,6 +61,7 @@ PAUSE_SATZ = float(E("ANSAGE_PAUSE_SATZ", "0.35"))
 PAUSE_KOMMA = float(E("ANSAGE_PAUSE_KOMMA", "0.2"))
 TAKT = float(E("ANSAGE_TAKT", "2"))                               # s: liest dabei nur lokale Dateien
 ABSTAND = int(E("ANSAGE_ABSTAND", "10"))                          # s: höchstens so oft hochladen
+EINSCHALT_WARTEN = int(E("ANSAGE_EINSCHALT_WARTEN", "120"))       # s: nach dem Einschalten auf den Wächter warten
 LAEUFT = E("MATRIX_LAEUFT", "/var/lib/matrix-waechter/laeuft")
 KOMMT = E("MATRIX_KOMMT", "/var/lib/matrix-waechter/kommt")
 VORSCHAU = E("MATRIX_VORSCHAU", "/var/lib/matrix-waechter/vorschau.json")
@@ -373,17 +376,38 @@ class Dienst:
         self.box = box or Box()
         self.name = None                        # zuletzt angesagte Animation
         self.letzter = 0.0
+        self.war_an = None                      # Matrix beim letzten Blick nach Zeitplan an? None = noch nie
+        self.eingeschaltet = None               # wann sie angegangen ist, solange laeuft noch vom Vortag ist
 
     def soll(self, jetzt=None):
         """Die Teile der Ansage, die jetzt gelten sollte; None = die bisherige bleibt."""
         jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
+        an = matrix_zeitplan.soll_an(jetzt)
+        if not an:                              # aus: was vorher lief, zählt nicht mehr
+            self.name, self.war_an, self.eingeschaltet = None, False, None
+            return texte(None, beschreibungen(), jetzt, an=False)
+        if self.war_an is False:
+            self.eingeschaltet = jetzt
+        self.war_an = True
+        if self.eingeschaltet is not None:
+            # Gerade eingeschaltet: laeuft nennt noch, was am Vorabend zuletzt auf der Matrix war. Warten,
+            # bis der Wächter die erste Animation geladen hat (laeuft neu geschrieben). Hat die Matrix das
+            # GIF schon, schreibt er nichts – dann gilt laeuft nach EINSCHALT_WARTEN s doch.
+            try:
+                neu = os.path.getmtime(LAEUFT) >= self.eingeschaltet.timestamp()
+            except OSError:
+                neu = False
+            if neu or (jetzt - self.eingeschaltet).total_seconds() >= EINSCHALT_WARTEN:
+                self.eingeschaltet = None
+            else:
+                return None
         name = laeuft_lesen()
         if name in NICHT_ANSAGEN:               # Rufnummer, Fragezeichen: Ansage bleibt
-            if self.name is None and matrix_zeitplan.soll_an(jetzt):
+            if self.name is None:
                 return None
             name = self.name
         self.name = name
-        return texte(name, beschreibungen(), jetzt)
+        return texte(name, beschreibungen(), jetzt, an=True)
 
     def runde(self, jetzt=None):
         """Ansage hochladen, wenn sich etwas geändert hat; sonst eine kommende vorbereiten.

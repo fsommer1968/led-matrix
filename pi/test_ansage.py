@@ -160,6 +160,41 @@ class Ablauf(MitServer):
         # direkt nach dem Start ist noch nichts bekannt: dann auch nichts ansagen
         self.assertFalse(a.Dienst(self.box).runde(ABENDS))
 
+    def test_nach_dem_einschalten_erst_die_neue_animation(self):
+        morgens = dt.datetime(2026, 12, 13, 6, 30, 1, tzinfo=Z)
+        nachts = morgens - dt.timedelta(minutes=30)
+        self.laeuft("eichhoernchen")            # vom Vorabend
+        os.utime(a.LAEUFT, (nachts.timestamp(),) * 2)
+        d = a.Dienst(self.box)
+        self.assertTrue(d.runde(nachts))        # „gerade aus“
+        self.assertIn("aus", a.gemerkt_lesen()[0])
+        d.letzter -= a.ABSTAND
+        # angegangen, der Wächter lädt noch: keine Ansage mit der Animation vom Vorabend, kein Rückfalltext
+        for s in (0, 10, 60):
+            self.assertNotEqual(d.runde(morgens + dt.timedelta(seconds=s)), "hochgeladen")
+        self.assertEqual(len(self.server.zustand["uploads"]), 1)
+        self.laeuft("feuerwerk")                # erste Animation des Morgens ist oben
+        os.utime(a.LAEUFT, ((morgens + dt.timedelta(seconds=18)).timestamp(),) * 2)
+        self.assertEqual(d.runde(morgens + dt.timedelta(seconds=20)), "hochgeladen")
+        self.assertEqual(a.gemerkt_lesen()[1], BESCHR["feuerwerk"])
+
+    def test_nach_dem_einschalten_dasselbe_gif_wird_spaeter_doch_angesagt(self):
+        morgens = dt.datetime(2026, 12, 13, 6, 30, 1, tzinfo=Z)
+        nachts = morgens - dt.timedelta(minutes=30)
+        self.laeuft("eichhoernchen")            # Matrix hat das GIF noch, der Wächter schreibt nichts neu
+        os.utime(a.LAEUFT, (nachts.timestamp(),) * 2)
+        d = a.Dienst(self.box)
+        d.runde(nachts)
+        d.letzter -= a.ABSTAND
+        self.assertNotEqual(d.runde(morgens), "hochgeladen")
+        self.assertEqual(d.runde(morgens + dt.timedelta(seconds=a.EINSCHALT_WARTEN)), "hochgeladen")
+        self.assertEqual(a.gemerkt_lesen()[1], BESCHR["eichhoernchen"])
+
+    def test_dienst_startet_waehrend_die_matrix_laeuft(self):
+        self.laeuft("eichhoernchen")
+        os.utime(a.LAEUFT, (ABENDS.timestamp() - 3600,) * 2)
+        self.assertEqual(a.Dienst(self.box).runde(ABENDS), "hochgeladen")   # kein Warten
+
     def test_nicht_zu_oft(self):
         d = a.Dienst(self.box)
         self.laeuft("eichhoernchen")
