@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Erzeugt die Wechsellisten (MATRIX_GIFS…) für den Matrix-Wächter: Wechsel alle 15 Minuten
-(vorher 30).
+"""Erzeugt die Wechsellisten (MATRIX_GIFS…) für den Matrix-Wächter: Wechsel alle MATRIX_WECHSEL_MINUTEN
+Minuten (Standard 15; erlaubt 5, 6, 10, 15, 30 – Teiler von 30, damit volle und halbe Stunden Plätze bleiben).
+Der Wert steht in der Vorlage pi/matrix-waechter.default, die Umgebung (lokal/matrix.env) geht vor.
 Alle Daten (Adventssonntage, Nikolaus, Weihnachten, Silvester, Ende) entstehen aus dem Jahr:
 ab Juli gilt die kommende Saison (MATRIX_JAHR=2027 erzwingt Neujahr 2027). Danach die
 Silvester-Animationen neu erzeugen (Jahreszahl), sie heißen dann neujahr_<Jahr>.
@@ -18,6 +19,8 @@ Regeln:
     sich weniger wiederholt. 31.12.: nur Silvester-Motive, die vorher nicht liefen (23:00 Feuerwerk, 23:30 Countdown),
     Neujahrsgruß 31.12. 23:59:18.
   - Übrige reihum, nie zweimal hintereinander.
+  - Feste Plätze hängen an Uhrzeiten (volle und halbe Stunde) und sind je einen Platz lang; der
+    Countdown füllt an Silvester alle Plätze ab 23:30.
 
 Aufruf:  python3 pi/plan_erzeugen.py            schreibt den Block in die Vorlage
          python3 pi/plan_erzeugen.py --zeigen   Plan Tag für Tag ausgeben
@@ -31,8 +34,30 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import matrix_zeitplan as zp  # noqa: E402
 
 Z = zp.ZONE
-SCHRITT = datetime.timedelta(minutes=15)                         # 25.11.2026 (vorher 30)
-WECHSEL = " ".join(f"{h:02d}:{m:02d}" for h in range(24) for m in range(0, 60, 15))
+VORLAGE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "matrix-waechter.default")
+ERLAUBT = (5, 6, 10, 15, 30)                                     # Teiler von 30: :00 und :30 sind immer Plätze
+
+
+def wechsel_minuten(vorlage=VORLAGE):
+    """Minuten zwischen zwei Wechseln: MATRIX_WECHSEL_MINUTEN aus der Umgebung, sonst aus der Vorlage, sonst 15."""
+    text = os.environ.get("MATRIX_WECHSEL_MINUTEN", "").strip().strip('"')
+    if not text:
+        try:
+            with open(vorlage, encoding="utf-8") as f:
+                m = re.search(r"^MATRIX_WECHSEL_MINUTEN=(.*)$", f.read(), flags=re.M)
+            text = m.group(1).strip().strip('"') if m else ""
+        except OSError:
+            text = ""
+    if not text:
+        return 15
+    if not text.isdigit() or int(text) not in ERLAUBT:
+        raise ValueError(f"MATRIX_WECHSEL_MINUTEN={text}: erlaubt sind {', '.join(map(str, ERLAUBT))}")
+    return int(text)
+
+
+MINUTEN = wechsel_minuten()                                      # bis 25.11.2026 fest 30, dann fest 15
+SCHRITT = datetime.timedelta(minutes=MINUTEN)
+WECHSEL = " ".join(f"{h:02d}:{m:02d}" for h in range(24) for m in range(0, 60, MINUTEN))
 
 ALLGEMEIN = ["kamin", "schlittenflug", "polarlicht", "lebkuchen", "zug", "glocken", "pinguine",
              "weihnachtsmarkt", "rentier", "schneeballschlacht", "auspacken", "lichterhaus",
@@ -187,7 +212,7 @@ EXTRA = [f"{JAHR}-12-31T21:30/{NEU}-01-01T01:00"]
 def sichtbar(t):
     """Ist die Matrix im Platz (SCHRITT) ab t irgendwann an?"""
     return any(zp.soll_an(t + datetime.timedelta(minutes=m), extra=EXTRA, ende=ENDE_TEXT)
-               for m in range(0, SCHRITT.seconds // 60, 5))
+               for m in range(0, MINUTEN, 5))
 
 
 def fest(t, woche):
@@ -195,7 +220,7 @@ def fest(t, woche):
     if t.date() == SILVESTER_TAG:                               # zu Mitternacht hin
         if (t.hour, t.minute) == (23, 0):
             return "feuerwerk"
-        if (t.hour, t.minute) in ((23, 30), (23, 45)):          # die letzte halbe Stunde
+        if t.hour == 23 and t.minute >= 30:                     # die letzte halbe Stunde
             return "countdown"
     hm, tag = (t.hour, t.minute), (t.date() - ADVENTE[woche].date()).days if woche is not None else None
     if woche is None or woche < 0:
@@ -256,8 +281,9 @@ def plan():
     k = zaehler[0] % len(advent)
     winter = [n for n in advent[k:] + advent[:k] if n in WINTER]
     nacht_ab = _um(SILVESTER_TAG, 5, 30)
-    viertel = [nacht_ab + SCHRITT * i for i in range(74)]        # bis Mitternacht, dann kommt der Neujahrsgruß
-    frei = sum(sichtbar(t) and fest(t, -1) is None for t in viertel)
+    mitternacht = _um(SILVESTER_TAG + datetime.timedelta(days=1), 0, 0)   # dann kommt der Neujahrsgruß
+    nacht_plaetze = [nacht_ab + SCHRITT * i for i in range((mitternacht - nacht_ab) // SCHRITT)]
+    frei = sum(sichtbar(t) and fest(t, -1) is None for t in nacht_plaetze)
     davor, nacht = silvester_teilen(frei)
     phasen.append((SILVESTER_AB, phase_liste(SILVESTER_AB, nacht_ab, mischen(davor, winter), -1, [0])))
     phasen.append((nacht_ab, phase_liste(nacht_ab, ENDE, nacht, -1, [0])))
@@ -265,8 +291,9 @@ def plan():
 
 
 def block(phasen):
-    zeilen = ["# Wechsellisten, erzeugt mit pi/plan_erzeugen.py (nicht von Hand ändern): alle 15 Minuten",
-              "# ein Platz je Viertelstunde ab Phasenbeginn; Namen ohne _64x16.gif. Phasen: 1 vor Advent,",
+    zeilen = ["# Wechsellisten, erzeugt mit pi/plan_erzeugen.py (nicht von Hand ändern): alle "
+              f"{MINUTEN} Minuten (MATRIX_WECHSEL_MINUTEN)",
+              f"# ein Platz je {MINUTEN} Minuten ab Phasenbeginn; Namen ohne _64x16.gif. Phasen: 1 vor Advent,",
               "# 2–5 Adventswochen, 6 Weihnachten, 7 nach Weihnachten, 8 Silvester, 9 Neujahrsgruß.",
               f'MATRIX_GIF_WECHSEL="{WECHSEL}"']
     for i, (ab, liste) in enumerate(phasen, 1):
@@ -296,7 +323,7 @@ if __name__ == "__main__":
     if "--zeigen" in sys.argv:
         zeigen(phasen)
         sys.exit(0)
-    vorlage = os.path.join(os.path.dirname(os.path.abspath(__file__)), "matrix-waechter.default")
+    vorlage = VORLAGE
     with open(vorlage) as f:
         s = f.read()
     s = re.sub(r'^MATRIX_GIF_WECHSEL=.*\n', '', s, flags=re.M)
@@ -306,4 +333,4 @@ if __name__ == "__main__":
     s = s.rstrip("\n") + "\n" + block(phasen)
     with open(vorlage, "w") as f:
         f.write(s)
-    print(f"{sum(len(l) for _, l in phasen)} Plätze in {len(phasen) + 1} Phasen geschrieben")
+    print(f"{sum(len(l) for _, l in phasen)} Plätze in {len(phasen) + 1} Phasen geschrieben (Wechsel alle {MINUTEN} min)")

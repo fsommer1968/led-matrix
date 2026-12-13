@@ -110,15 +110,35 @@ def wetter(tag):
 
 
 # ── KI ─────────────────────────────────────────────────────────────
-def auftrag(tag, lage, kandidaten, morgens, abends):
+def takt(wechsel=None):
+    """Minuten zwischen zwei Wechseln des Plans (Standard 15, wenn die Zeiten ungleichmäßig sind)."""
+    return mw.takt_minuten(wechsel or mw.GIF_WECHSEL) or 15
+
+
+def takt_wort(minuten):
+    return {15: "jede Viertelstunde", 30: "jede halbe Stunde", 60: "jede Stunde"}.get(minuten, f"alle {minuten} Minuten")
+
+
+def je_welt(minuten):
+    """Höchstzahl je Welt im Programm: 4 bei einem Wechsel je Viertelstunde, mit der Zahl der Plätze wachsend."""
+    return max(2, round(4 * 15 / minuten))
+
+
+def zahl(n):
+    """Zahl als Wort wie im bisherigen Wortlaut (die Antworten der KI hängen daran)."""
+    return dict(enumerate("null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn".split())).get(n, str(n))
+
+
+def auftrag(tag, lage, kandidaten, morgens, abends, minuten=None):
     liste = "\n".join(f"{n}: {t}" for n, t in kandidaten.items())
+    minuten = minuten or takt()
     return [
         {"role": "system", "content":
             "Du bist Regisseur einer kleinen LED-Anzeige im Garten, an der Spaziergänger und Kinder vorbeikommen. Sie "
-            "zeigt jede Viertelstunde eine andere Animation. Stelle das Programm für heute zusammen.\n\n"
+            f"zeigt {takt_wort(minuten)} eine andere Animation. Stelle das Programm für heute zusammen.\n\n"
             "- Abwechslung ist das Wichtigste. Teile die Animationen in Welten ein: Tiere; Weihnachtsmann, Rentiere und "
             "Wichtel; Kinder und Wintersport im Schnee; Markt und Essen; Backen; Stube und Familie; Schwarzwald; Nordpol "
-            "und Eis; Himmel, Krippe und Engel; Lustiges. Aus keiner Welt mehr als vier im ganzen Programm, und "
+            f"und Eis; Himmel, Krippe und Engel; Lustiges. Aus keiner Welt mehr als {zahl(je_welt(minuten))} im ganzen Programm, und "
             "mindestens sieben Welten kommen vor.\n"
             "- Wetter und Tag sollen spürbar sein: etwa ein Viertel passt direkt dazu (Schneefall → Schneepflug, Rodeln; "
             "Regen oder Tauwetter → Stube, Kamin; sternenklar → Sternschnuppen, Polarlicht; Sonntag → Familie). Schnee "
@@ -188,12 +208,12 @@ def szenen_einsetzen(plan, namen, uhren=SZENE_UM):
     return plan
 
 
-def ueberarbeitet(nachrichten, antwort):
+def ueberarbeitet(nachrichten, antwort, minuten=None):
     """Die KI prüft ihr eigenes Programm auf Abwechslung und tauscht aus; klappt das nicht: None."""
     try:
         return matrix_ki.fragen(nachrichten + [{"role": "assistant", "content": antwort}, {"role": "user", "content":
             "Prüfe dein Programm: Ordne zuerst jede Animation ihrer Welt zu (Markt und Essen und Backen zählen hier "
-            "zusammen als eine) und zähle. Kommt eine Welt öfter als fünfmal vor, ersetze die überzähligen durch "
+            f"zusammen als eine) und zähle. Kommt eine Welt öfter als {zahl(je_welt(minuten or takt()) + 1)}mal vor, ersetze die überzähligen durch "
             "Animationen aus Welten, die fehlen oder selten sind. Sieh auch nach, ob jeder Name in der Liste steht und "
             "keiner doppelt ist.\nSchreibe die Zählung in Stichworten und danach das ganze verbesserte Programm als "
             "```json-Block."}], 4000)

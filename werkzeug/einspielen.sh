@@ -9,6 +9,9 @@
 # pi/matrix-waechter.default, das Ergebnis wird /etc/default/matrix-waechter auf dem Pi.
 # Danach: Vorrat anlegen, Dienst matrix-waechter neu starten (den Pi nie neu booten),
 # in IDEEN.md „gebaut“ → „eingespielt“. Committet nicht.
+# Takt: MATRIX_WECHSEL_MINUTEN (Vorlage, lokal/matrix.env geht vor). Hat sich der Takt gegenüber dem Pi
+# geändert, stellt die Tagesregie das Programm für heute im Hintergrund neu zusammen; bis dahin gilt dort
+# der neue Wechselplan (ein Programm aus dem alten Takt übergeht der Wächter).
 set -e
 cd "$(dirname "$0")/.."
 [ -f lokal/matrix.env ] || { echo "lokal/matrix.env fehlt (Vorlage: werkzeug/matrix.env.beispiel)"; exit 1; }
@@ -42,6 +45,8 @@ cp "$vorlage" pi/matrix-waechter.default; rm -f "$vorlage"
 echo "Einspielen: ${namen[*]:-(nur Plan und Einstellungen)}"
 for n in $namen; do scp -q "$(python3 animationen/ablage.py gif $n)" $PI:/opt/matrix/gifs/; scp -q animationen/$n.py $PI:/opt/matrix/animationen/; done   # im Repo gifs/THEMA/, auf dem Pi flach
 scp -q animationen/erzeugen.py animationen/basis.py $PI:/opt/matrix/animationen/
+alt=$(ssh $PI "grep '^MATRIX_GIF_WECHSEL=' /etc/default/matrix-waechter" || true)
+neu=$(grep '^MATRIX_GIF_WECHSEL=' "$conf")
 scp -q "$conf" $PI:/etc/default/matrix-waechter; rm -f "$conf"
 vorrat=""; for n in $namen; do vorrat+=" gifs/${n}_64x16.gif"; done
 ssh $PI "cd /opt/matrix && { [ -z '$vorrat' ] || surplife-matrix-ble/.venv/bin/python matrix_upload.py --vorrat$vorrat; } && systemctl restart matrix-waechter"
@@ -52,4 +57,8 @@ for n in sys.argv[1:]:
     s = re.sub(rf"^(\| \d+ \| {n} \|.*\| )gebaut( \|)$", r"\1eingespielt\2", s, flags=re.M)
 open(p, "w", encoding="utf-8").write(s)
 PY
+if [ "$alt" != "$neu" ]; then
+    echo "Takt geändert: Tagesregie für heute neu (im Hintergrund, Journal: journalctl -u matrix-regie)"
+    ssh $PI "systemctl is-enabled --quiet matrix-regie.timer && systemctl start --no-block matrix-regie.service || true"
+fi
 echo "fertig"

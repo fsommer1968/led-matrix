@@ -47,7 +47,7 @@ rund 260 selbst gezeichnete Weihnachts-, Winter- und Silvester-Animationen.
 - **Wächter-Dienst** (`matrix-waechter`) – sucht die Matrix alle 30 s, lädt nur hoch, wenn sich
   etwas geändert hat (Animation, Tempo, Helligkeit), wiederholt bei Fehlern mit wachsender Pause.
 - **Wechsel nach Plan** – Animationen in Phasen (vor dem Advent, Adventswochen, Weihnachten,
-  Silvester), Wechsel alle 15 Minuten; ein Planer verteilt sie nur auf Zeiten, in denen die Matrix
+  Silvester), Wechsel alle 15 Minuten (`MATRIX_WECHSEL_MINUTEN`); ein Planer verteilt sie nur auf Zeiten, in denen die Matrix
   an ist. Die Animationen laufen als kleine Geschichten nacheinander (z. B. „Weihnachtsmarkt“,
   „Tiere im Winterwald“, „Silvesternacht“; `GESCHICHTEN` in `pi/plan_erzeugen.py`). Ein Phasenbeginn kann sekundengenau sein (Neujahrsgruß kurz vor 0 Uhr).
 - **Zeitplan** – morgens und ab einer halben Stunde vor Sonnenuntergang (für den eigenen Ort
@@ -152,6 +152,7 @@ Nach Änderungen gilt:
 | Pipelining | `MATRIX_FENSTER` | `3` – so viele Bilder gehen raus, bevor die Quittung des ersten da ist (1–4; 1 = einzeln). Sofort zurück ohne Neustart: `echo 1 > /var/lib/matrix-waechter/fenster` |
 | Suche | `MATRIX_SCAN_ABSTAND`, `MATRIX_PAUSE_MAX` | `30` s zwischen Suchen, bei Fehlern bis `600` s |
 | Seite zwischendurch | `MATRIX_HINWEIS`, `MATRIX_HINWEIS_ALLE`, `MATRIX_HINWEIS_DAUER` | leer = aus; sonst Name eines GIFs, das alle `30` min `120` s lang läuft (z. B. Lauftext mit der Rufnummer für [Wünsche](pi/WUNSCH.md)) |
+| Takt des Wechsels | `MATRIX_WECHSEL_MINUTEN` | `15` – alle so viele Minuten eine andere Animation (5, 6, 10, 15 oder 30); nach einer Änderung den Plan neu erzeugen, siehe [Wechselplan](#wechselplan) |
 | Wechselplan | `MATRIX_GIF_WECHSEL`, `MATRIX_GIFS…` | vom Planer erzeugt, siehe [Wechselplan](#wechselplan) |
 
 **Zeitplan prüfen** (zeigt Sonnenzeiten, Ein-Zeiten und Helligkeit der nächsten Tage):
@@ -188,7 +189,7 @@ Die Steckdose ist **optional**. Ohne sie (`MATRIX_STECKDOSE=` leer):
 
 Welche Animation wann läuft, erzeugt `pi/plan_erzeugen.py`:
 
-- ein Platz je Viertelstunde, Phasen mit eigenem Beginn:
+- ein Platz je `MATRIX_WECHSEL_MINUTEN` Minuten (Standard 15), Phasen mit eigenem Beginn:
   1. eine Woche vor dem 1. Advent – allgemeine Winter-Animationen,
   2. bis 5. vier Adventswochen – jeweils mit dem passenden Adventskranz (Sonntag früh und
      Sonntagabend zu jeder vollen Stunde, Mittwoch und Freitag 18 Uhr), Adventskalender täglich
@@ -205,10 +206,21 @@ python3 pi/plan_erzeugen.py            # schreibt den Plan in pi/matrix-waechter
 python3 pi/plan_erzeugen.py --zeigen   # zeigt, was wann läuft
 ```
 
-Danach in `/etc/default/matrix-waechter` die Zeilen `MATRIX_GIF_WECHSEL`, `MATRIX_GIFS…`,
-`MATRIX_ZEITPLAN_EXTRA` und `MATRIX_ENDE` durch die neuen ersetzen und den Wächter neu starten.
-Listen, feste Plätze und Takt stehen am Anfang von `plan_erzeugen.py` (`ALLGEMEIN`,
-`ADVENT_EXTRA`, `WEIHNACHTEN`, `SILVESTER`, `fest()`, `SCHRITT`).
+Danach in `/etc/default/matrix-waechter` die Zeilen `MATRIX_WECHSEL_MINUTEN`, `MATRIX_GIF_WECHSEL`, `MATRIX_GIFS…`,
+`MATRIX_ZEITPLAN_EXTRA` und `MATRIX_ENDE` durch die neuen ersetzen und den Wächter neu starten
+(`werkzeug/einspielen.sh` erledigt das und lässt bei geändertem Takt auch die Tagesregie das Programm
+für heute neu zusammenstellen).
+Listen und feste Plätze stehen am Anfang von `plan_erzeugen.py` (`ALLGEMEIN`,
+`ADVENT_EXTRA`, `WEIHNACHTEN`, `SILVESTER`, `fest()`).
+
+**Takt ändern:** `MATRIX_WECHSEL_MINUTEN` in `pi/matrix-waechter.default` (oder in der eigenen
+Einstellungsdatei, die geht vor) setzen und den Plan neu erzeugen. Erlaubt sind Teiler von 30
+(5, 6, 10, 15, 30), damit volle und halbe Stunden immer Plätze sind: Kranz, Kalender, Nikolaus,
+Bescherung und Feuerwerk liegen auf festen Uhrzeiten und dauern je einen Platz, der Countdown
+füllt alle Plätze ab 23:30, die Seite zwischendurch endet zur vollen und halben Stunde. Mit dem
+Takt ändern sich die Zahl der Plätze, die Verteilung auf Silvester und die Vorgaben der
+Tagesregie (wie oft je Welt). Ein Programm der Tagesregie aus dem alten Takt übergeht der
+Wächter, und passt `MATRIX_WECHSEL_MINUTEN` nicht zum Plan, meldet er das beim Start.
 
 ## Animationen
 

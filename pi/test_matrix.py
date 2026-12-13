@@ -206,6 +206,65 @@ class Jahr(unittest.TestCase):
         self.assertEqual(sorted(geordnet), sorted(set(pe.WEIHNACHTEN)))        # nichts verloren, nichts doppelt
 
 
+class Takt(unittest.TestCase):
+    """MATRIX_WECHSEL_MINUTEN: der Planer rechnet alles aus dem Takt (13.12.2026)."""
+
+    def planer(self, minuten):
+        import importlib
+        from unittest import mock
+        import plan_erzeugen as pe
+        with mock.patch.dict(os.environ, {"MATRIX_WECHSEL_MINUTEN": str(minuten)}):
+            pe = importlib.reload(pe)
+        self.addCleanup(importlib.reload, pe)
+        return pe
+
+    def test_wert_aus_umgebung_vorlage_oder_standard(self):
+        import tempfile
+        from unittest import mock
+        import plan_erzeugen as pe
+        with tempfile.NamedTemporaryFile("w", suffix=".default") as f, mock.patch.dict(os.environ, clear=False) as env:
+            env.pop("MATRIX_WECHSEL_MINUTEN", None)
+            f.write('MATRIX_HELL=50\nMATRIX_WECHSEL_MINUTEN="10"\n')
+            f.flush()
+            self.assertEqual(pe.wechsel_minuten(f.name), 10)
+            self.assertEqual(pe.wechsel_minuten("/gibt/es/nicht"), 15)
+            env["MATRIX_WECHSEL_MINUTEN"] = "30"
+            self.assertEqual(pe.wechsel_minuten(f.name), 30)                # die Umgebung geht vor
+            for falsch in ("20", "7", "abc", "0", "60"):
+                env["MATRIX_WECHSEL_MINUTEN"] = falsch
+                with self.assertRaises(ValueError):
+                    pe.wechsel_minuten(f.name)
+
+    def test_vorlage_steht_auf_15(self):
+        import plan_erzeugen as pe
+        self.assertEqual((pe.MINUTEN, len(pe.WECHSEL.split())), (15, 96))
+
+    def test_andere_takte(self):
+        import datetime as dt
+        for minuten in (10, 30):
+            pe = self.planer(minuten)
+            self.assertEqual(len(pe.WECHSEL.split()), 24 * 60 // minuten)
+            self.assertEqual(mw.takt_minuten(pe.WECHSEL.split()), minuten)
+            phasen = pe.plan()
+            for (ab, liste), (bis, _l) in zip(phasen, phasen[1:]):
+                self.assertEqual(len(liste), (bis - ab) // pe.SCHRITT, (minuten, ab))
+            fest = {}
+            for ab, liste in phasen:
+                for k, n in enumerate(liste):
+                    t = ab + k * pe.SCHRITT
+                    if pe.sichtbar(t):
+                        fest[t] = n
+                        if t.date() == pe.HEILIGABEND and t.hour >= 17 and t.minute == 30:
+                            self.assertEqual(n, "bescherung", t)
+                        if t.date() == pe.SILVESTER_TAG and t.hour == 23 and t.minute >= 30:
+                            self.assertEqual(n, "countdown", t)
+            um = lambda d, h, m: fest[dt.datetime(d.year, d.month, d.day, h, m, tzinfo=pe.Z)]  # noqa: E731
+            self.assertEqual(um(pe.SILVESTER_TAG, 23, 0), "feuerwerk")
+            self.assertEqual(um(pe.ADVENTE[1].date() + dt.timedelta(days=1), 17, 0), "adventskalender")
+            self.assertEqual(um(pe.NIKOLAUS, 7, 0), "nikolaus")
+            self.assertIn(f"alle {minuten} Minuten", pe.block(phasen))
+
+
 class AnzeigeOhneSteckdose(unittest.TestCase):
     def test_nur_ohne_steckdose(self):
         import datetime as dt
