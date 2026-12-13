@@ -901,6 +901,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | Eishockey auf dem Teich, der Hund holt den Puck |
 | [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | Der Hase gräbt eine Schneehöhle, der Fuchs zieht vorbei |
 | [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | Ein Tiger sieht zum ersten Mal Schnee und wälzt sich darin |
+| [`hundegespann`](vorschau/winter/hundegespann_64x16_vorschau.gif) | Winter | Das Hundegespann startet, der Fahrer fällt hinten herunter |
+| [`schneemann_schatten`](vorschau/winter/schneemann_schatten_64x16_vorschau.gif) | Winter | Der Schneemann hüpft vor der Sonne in den Schatten |
+| [`rehkitz_spiel`](vorschau/winter/rehkitz_spiel_64x16_vorschau.gif) | Winter | Zwei junge Rehe tollen im Schnee, bis die Mutter ruft |
+| [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | Der Wind weht dem Schneemann den Hut auf den Hund |
+| [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | Das Schwein suhlt sich im Schnee wie im Schlamm |
+| [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | Frisch gewachst saust der Schlitten ohne den Weihnachtsmann davon |
 
 ## Protokoll der Matrix
 

@@ -595,16 +595,16 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 499 | eishockey_teich | WINTER_NEU | Kinder im Schnee | Kinder spielen Eishockey auf dem Teich, der Puck fliegt in den Schnee, der Hund bringt ihn zurück | Opus 5.5 | nächste Saison |
 | 500 | baum_schuetteln | WINTER_NEU | Kinder im Schnee | Das Kind schüttelt den verschneiten Baum, der ganze Schnee fällt auf Papa | Opus 5.5 | nächste Saison |
 | 501 | vogeltraenke | WINTER_NEU | Tiere im Winterwald | Ein Spatz will baden, doch die Vogeltränke ist gefroren, er schlittert über das Eis | Opus 5.5 | nächste Saison |
-| 502 | hundegespann | WINTER_NEU | Im hohen Norden | Das Hundegespann wartet ungeduldig, beim Startsignal springen alle los, der Fahrer fällt hinten herunter | Opus 5.5 | offen |
+| 502 | hundegespann | WINTER_NEU | Im hohen Norden | Das Hundegespann wartet ungeduldig, beim Startsignal springen alle los, der Fahrer fällt hinten herunter | Opus 5.5 | nächste Saison |
 | 503 | hase_schneehoehle | WINTER_NEU | Tiere im Winterwald | Der Hase gräbt sich eine Schneehöhle, der Fuchs schnuppert vorbei, der Hase lugt heraus | Opus 5.5 | nächste Saison |
 | 504 | tiger_schnee | WINTER_NEU | Tiere im Winterwald | Ein Tiger sieht zum ersten Mal Schnee, schnuppert, springt hinein und wälzt sich | Opus 5.5 | nächste Saison |
-| 505 | schneemann_schatten | WINTER_NEU | Im verschneiten Dorf | Die Sonne kommt heraus, der Schneemann hüpft Stück für Stück in den Schatten des Baumes | Opus 5.5 | offen |
-| 506 | rehkitz_spiel | WINTER_NEU | Tiere im Winterwald | Zwei junge Rehe springen im Schnee übermütig umeinander, bis die Mutter ruft | Opus 5.5 | offen |
-| 507 | schneemann_hut | WINTER_NEU | Kinder im Schnee | Der Wind weht dem Schneemann den Hut fort, ein Kind rennt hinterher, der Hut landet auf dem Hund | Opus 5.5 | offen |
+| 505 | schneemann_schatten | WINTER_NEU | Im verschneiten Dorf | Die Sonne kommt heraus, der Schneemann hüpft Stück für Stück in den Schatten des Baumes | Opus 5.5 | nächste Saison |
+| 506 | rehkitz_spiel | WINTER_NEU | Tiere im Winterwald | Zwei junge Rehe springen im Schnee übermütig umeinander, bis die Mutter ruft | Opus 5.5 | nächste Saison |
+| 507 | schneemann_hut | WINTER_NEU | Kinder im Schnee | Der Wind weht dem Schneemann den Hut fort, ein Kind rennt hinterher, der Hut landet auf dem Hund | Opus 5.5 | nächste Saison |
 | 508 | welpe_versinkt | WINTER_NEU | Kinder im Schnee | Der Welpe springt in den Schneehaufen und verschwindet, nur der Schwanz wedelt heraus | Opus 5.5 | nächste Saison |
-| 509 | schwein_schnee | WINTER_NEU | Auf dem Bauernhof | Das Hausschwein entdeckt den Schnee und suhlt sich darin wie im Schlamm | Opus 5.5 | offen |
+| 509 | schwein_schnee | WINTER_NEU | Auf dem Bauernhof | Das Hausschwein entdeckt den Schnee und suhlt sich darin wie im Schlamm | Opus 5.5 | nächste Saison |
 | 510 | pferdedecke | WINTER_NEU | Auf dem Bauernhof | Das Pferd bekommt seine Winterdecke, schüttelt sich, und der Schnee fliegt auf den Stallburschen | Opus 5.5 | nächste Saison |
-| 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | offen |
+| 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | nächste Saison |
 | 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | offen |
 | 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | offen |
 | 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | offen |

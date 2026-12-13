@@ -898,6 +898,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | ice hockey on the pond, the dog fetches the puck |
 | [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | a hare digs a snow den while the fox passes by |
 | [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | a tiger sees snow for the first time and rolls in it |
+| [`hundegespann`](vorschau/winter/hundegespann_64x16_vorschau.gif) | Winter | the sled dogs dash off and the musher falls off the back |
+| [`schneemann_schatten`](vorschau/winter/schneemann_schatten_64x16_vorschau.gif) | Winter | the snowman hops out of the sun into the shade of a tree |
+| [`rehkitz_spiel`](vorschau/winter/rehkitz_spiel_64x16_vorschau.gif) | Winter | two young deer romp in the snow until their mother calls |
+| [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | the wind blows the snowman's hat onto the dog |
+| [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | the pig wallows in the snow as if it were mud |
+| [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | freshly waxed, the sleigh whizzes off without Santa |
 
 ## Matrix protocol
 
