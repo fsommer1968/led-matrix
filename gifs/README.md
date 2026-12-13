@@ -1102,6 +1102,10 @@ Lautlos schwebt die Gondel über das Tal. In der Gegengondel sitzt eine Kuh und 
 Ein verlorener Handschuh liegt im Schnee. Eine Maus zieht ein, dann eine zweite – jetzt schauen beide heraus.  
 *A lost mitten lies in the snow. A mouse moves in, then a second one – now both are peeping out.*
 
+**[`hase_haken`](winter/hase_haken_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/winter/hase_haken_64x16_vorschau.gif)  
+Der Fuchs jagt den Schneehasen übers Feld. Der Hase schlägt einen Haken, der Fuchs schießt vorbei und landet kopfüber im Schnee – der Hase macht Männchen.  
+*The fox chases the snow hare; the hare dodges, the fox shoots past and lands head first in the snow.*
+
 **[`heissluftballon`](heimat/heissluftballon_64x16.gif)** · 57.0 KB · [Vorschau / preview](../vorschau/heimat/heissluftballon_64x16_vorschau.gif)  
 Ein Heißluftballon schwebt über das Wintertal und sinkt auf eine Tanne zu. Im letzten Moment faucht der Brenner, und es geht wieder hinauf.  
 *A hot-air balloon drifts over the winter valley and sinks towards a fir tree. At the last moment the burner roars, and up it goes again.*
@@ -1137,6 +1141,10 @@ Ein alter Schnitzer mit grünem Hut, weißem Bart und roter Jacke sitzt an der W
 **[`hornschlitten`](heimat/hornschlitten_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/heimat/hornschlitten_64x16_vorschau.gif)  
 Vier Männer mit verschiedenfarbigen Bommelmützen sitzen hintereinander auf einem langen Holzschlitten mit hochgebogenen Hörnern und sausen den verschneiten Hang hinab, Tannen und rote Fähnchen ziehen vorbei. An einem Schneehaufen bockt der Schlitten, und die vier fliegen einer nach dem anderen kopfüber in den Schnee, nur die strampelnden Beine schauen heraus. Dann tauchen sie mit Schnee auf der Mütze auf, jubeln, stapfen zum Schlitten zurück und fahren weiter.  
 *Four men in differently coloured bobble hats sit in a row on a long wooden sled with upturned horns and race down the snowy slope, fir trees and red flags sliding past. At a snow pile the sled bucks and the four are thrown off one after another, head first into the snow with only their kicking legs sticking out. Then they pop up with snow on their hats, cheer, trudge back to the sled and ride on.*
+
+**[`hund_buddelt`](winter/hund_buddelt_64x16.gif)** · 43.0 KB · [Vorschau / preview](../vorschau/winter/hund_buddelt_64x16_vorschau.gif)  
+Der Hund schnüffelt im Schnee, buddelt wie wild, der Schnee fliegt nach hinten. Er findet seinen roten Ball vom Sommer, das Kind wirft ihn, und los geht die Jagd.  
+*A dog digs wildly in the snow and finds its red ball from summer; the child throws it and off it goes.*
 
 **[`hund_schneeball`](winter/hund_schneeball_64x16.gif)** · 53.0 KB · [Vorschau / preview](../vorschau/winter/hund_schneeball_64x16_vorschau.gif)  
 Ein Hund springt nach den Schneebällen, aber sie zerplatzen ihm im Maul. Verdutzt sucht er den Ball.  
@@ -1258,6 +1266,10 @@ Ein Maulwurf bricht durch die Schneedecke, bibbert vor Kälte und verschwindet w
 Die Meisen turnen am Meisenknödel, und er wird immer kleiner. Der Spatz schaut neidisch zu – bis ihm der Rest vor die Füße fällt.  
 *The blue tits do gymnastics on the suet ball, and it gets smaller and smaller. The sparrow watches with envy – until the rest drops right at its feet.*
 
+**[`mond_heulen`](winter/mond_heulen_64x16.gif)** · 55.2 KB · [Vorschau / preview](../vorschau/winter/mond_heulen_64x16_vorschau.gif)  
+Ein Hund sitzt im Schnee und heult den Vollmond an. Weit hinten auf dem Hügel antworten die Wölfe – und der Hund wedelt zufrieden.  
+*A dog howls at the full moon, and far away on the hill the wolves answer.*
+
 **[`muehle`](winter/muehle_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/winter/muehle_64x16_vorschau.gif)  
 Eine alte Schwarzwaldmühle mit verschneitem Walmdach steht am Bach vor dunklen Tannen. Das große Wasserrad dreht sich, Wasser fällt von den Schaufeln, und an der Rinne hängen Eiszapfen.  
 *An old Black Forest mill with a snowy hipped roof stands by a stream in front of dark firs. The big water wheel turns, water spills from its paddles and icicles hang from the flume.*
@@ -1289,6 +1301,10 @@ Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreima
 **[`orca`](winter/orca_64x16.gif)** · 59.5 KB · [Vorschau / preview](../vorschau/winter/orca_64x16_vorschau.gif)  
 Polarmeer in der blau-rosa Dämmerung mit drei Eisschollen: Zwei hohe Rückenflossen ziehen in den Lücken, dann springt ein großer Orca mit weißem Bauch und Augenfleck im Bogen über die mittlere Scholle, der Pinguin links reißt die Flügel hoch und schaut ihm verdutzt nach. Der zweite Orca springt zurück und platscht direkt neben dem Pinguin ins Wasser, die Scholle schaukelt, der Pinguin schüttelt sich und hebt ratlos die Flügel.  
 *Polar sea in blue and pink twilight with three ice floes: two tall dorsal fins cruise in the gaps, then a large orca with white belly and eye patch leaps in an arc over the middle floe while the penguin on the left throws up its flippers and stares after it, baffled. The second orca leaps back and splashes down right beside the penguin, the floe rocks, the penguin shakes itself and raises its flippers in a shrug.*
+
+**[`pferd_waelzt`](winter/pferd_waelzt_64x16.gif)** · 32.2 KB · [Vorschau / preview](../vorschau/winter/pferd_waelzt_64x16_vorschau.gif)  
+Das Pferd kommt auf die frisch verschneite Weide, legt sich hin und wälzt sich mit allen vieren in der Luft. Dann steht es auf, schüttelt sich und wiehert vor Glück.  
+*A horse rolls on its back in the fresh snow, gets up, shakes itself and neighs with joy.*
 
 **[`pferdeschlitten`](winter/pferdeschlitten_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/winter/pferdeschlitten_64x16_vorschau.gif)  
 Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite Dorf, sein Atem dampft. Am Weg stehen Kinder und winken, die Häuser ziehen vorbei.  
@@ -1522,9 +1538,17 @@ Ein Schwarzwaldhaus mit warmen Fenstern steht im Schneesturm, die Tannen biegen 
 Zwei Kinder mit Bommelmütze und Schaufel knien links und rechts vor einer hohen Schneewand und graben sich Stich für Stich hinein, die Schneebrocken fliegen hinter ihnen aus dem Loch. In der Mitte bricht die letzte Schicht, die beiden jubeln mit erhobenen Armen und klatschen ab. Danach krabbeln sie hinaus, winken und gehen heim; in der Nacht mit Mond, Sternen und Flocken weht der Tunnel wieder zu.  
 *Two children in bobble hats kneel with their shovels on the left and right of a tall snow wall and dig their way in stroke by stroke, lumps of snow flying out of the hole behind them. In the middle the last layer breaks, the two cheer with raised arms and high-five. Then they crawl back out, wave and walk home; at night, with moon, stars and snowflakes, the tunnel drifts shut again.*
 
+**[`scholle_kippt`](winter/scholle_kippt_64x16.gif)** · 47.7 KB · [Vorschau / preview](../vorschau/winter/scholle_kippt_64x16_vorschau.gif)  
+Der Eisbär tapst neugierig auf eine kleine Eisscholle – die kippt, und platsch liegt er im Wasser. Prustend klettert er zurück und schüttelt sich, das Eisbärkind lacht.  
+*A polar bear steps onto a small ice floe, it tips over, and he climbs out dripping while his cub laughs.*
+
 **[`schwaene`](winter/schwaene_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/winter/schwaene_64x16_vorschau.gif)  
 Zwei weiße Schwäne schwimmen nachts im offenen Wasser vor dem Waldsaum und neigen die Hälse zum Herz. Einer nimmt flügelschlagend Anlauf, fliegt über die Eiskante, schlittert auf orangen Füßen übers Eis und plumpst auf den Hintern, Füße in der Luft, gelbe Sterne kreisen um seinen Kopf, während der andere mit den Flügeln schlägt. Dann steht er auf, watschelt zurück, rutscht ins Wasser und schwimmt wieder zum Partner.  
 *Two white swans swim at night in the open water in front of the tree line and bend their necks into a heart. One takes a flapping run-up, flies over the edge of the ice, skids across it on orange feet and plops onto its bottom, feet in the air, yellow stars circling its head, while the other one flaps its wings. Then it gets up, waddles back, slips into the water and swims back to its partner.*
+
+**[`schwan_landung`](winter/schwan_landung_64x16.gif)** · 42.9 KB · [Vorschau / preview](../vorschau/winter/schwan_landung_64x16_vorschau.gif)  
+Ein Schwan setzt zur Landung auf dem See an – doch der ist zugefroren. Er schlittert quer übers Eis; der zweite landet hinterher und rutscht ihm direkt in die Flügel.  
+*A swan comes in to land on the lake, but it is frozen; it skids across the ice, and the second one slides right into it.*
 
 **[`schwarzwald`](heimat/schwarzwald_64x16.gif)** · 73.5 KB · [Vorschau / preview](../vorschau/heimat/schwarzwald_64x16_vorschau.gif)  
 Ein Schwarzwaldhof mit tiefem Walmdach vor dunklem Tannenwald, ein Mädchen mit Bollenhut kommt mit der Laterne heim. Darüber erscheint Buchstabe für Buchstabe „SCHWARZWALD“ in Bollenhut-Rot.  

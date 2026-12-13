@@ -733,6 +733,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`robbe_ball`](vorschau/winter/robbe_ball_64x16_vorschau.gif) | Winter | Die Ballkünstlerin | 53.6 |
 | [`spatzen_plustern`](vorschau/winter/spatzen_plustern_64x16_vorschau.gif) | Winter | Aufgeplustert | 56.9 |
 | [`pinguin_kette`](vorschau/winter/pinguin_kette_64x16_vorschau.gif) | Winter | Wer traut sich? | 52.2 |
+| [`schwan_landung`](vorschau/winter/schwan_landung_64x16_vorschau.gif) | Winter | Landung auf dem Eis | 42.9 |
+| [`hase_haken`](vorschau/winter/hase_haken_64x16_vorschau.gif) | Winter | Der Haken | 42.4 |
+| [`scholle_kippt`](vorschau/winter/scholle_kippt_64x16_vorschau.gif) | Winter | Die kippelige Scholle | 47.7 |
+| [`hund_buddelt`](vorschau/winter/hund_buddelt_64x16_vorschau.gif) | Winter | Der Sommerball | 43.0 |
+| [`mond_heulen`](vorschau/winter/mond_heulen_64x16_vorschau.gif) | Winter | Antwort vom Hügel | 55.2 |
+| [`pferd_waelzt`](vorschau/winter/pferd_waelzt_64x16_vorschau.gif) | Winter | Schneebad | 32.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

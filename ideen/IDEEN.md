@@ -524,17 +524,17 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort | Opus 5.5 | eingespielt |
 | 453 | hund_bestochen | FEST_NEU | Beim Weihnachtsmann | Der Hund bellt den Weihnachtsmann an, bekommt einen Knochen und wedelt | Opus 5.5 | eingespielt |
 | 454 | robbe_ball | WINTER_NEU | Hoher Norden | Eine Robbe balanciert einen Schneeball auf der Nase | Opus 5.5 | eingespielt |
-| 455 | schwan_landung | WINTER_NEU | Tiere im Winterwald | Ein Schwan landet auf dem zugefrorenen See und schlittert weit |  | offen |
+| 455 | schwan_landung | WINTER_NEU | Tiere im Winterwald | Ein Schwan landet auf dem zugefrorenen See und schlittert weit | Opus 5.5 | eingespielt |
 | 456 | spatzen_plustern | WINTER_NEU | Tiere im Winterwald | Bei Frost plustern sich die Spatzen zu runden Kugeln auf | Opus 5.5 | eingespielt |
 | 457 | baerchen_nachmachen | WINTER_NEU | Hoher Norden | Das Eisbärenkind macht der Mutter alles nach |  | offen |
 | 458 | heuler_mama | WINTER_NEU | Hoher Norden | Der Heuler wartet am Eisloch, bis die Mutter mit einem Fisch auftaucht |  | offen |
 | 459 | gipfelglueck | WINTER_NEU | Kinder im Schnee | Der Wanderer erreicht den verschneiten Gipfel und jubelt über dem Nebelmeer |  | offen |
-| 460 | hase_haken | WINTER_NEU | Tiere im Winterwald | Der Hase schlägt Haken, der Fuchs purzelt in den Schnee |  | offen |
+| 460 | hase_haken | WINTER_NEU | Tiere im Winterwald | Der Hase schlägt Haken, der Fuchs purzelt in den Schnee | Opus 5.5 | eingespielt |
 | 461 | pinguin_kette | WINTER_NEU | Hoher Norden | Pinguine rutschen nacheinander ins Wasser, der letzte traut sich nicht | Opus 5.5 | eingespielt |
-| 462 | scholle_kippt | WINTER_NEU | Hoher Norden | Ein Eisbär steigt auf eine kleine Scholle, sie kippt |  | offen |
-| 463 | hund_buddelt | WINTER_NEU | Kinder im Schnee | Der Hund buddelt im Schnee und findet seinen Ball vom Sommer |  | offen |
-| 464 | mond_heulen | WINTER_NEU | Tiere im Winterwald | Ein Hund heult den Vollmond an, aus der Ferne antworten die Wölfe |  | offen |
-| 465 | pferd_waelzt | WINTER_NEU | Tiere im Winterwald | Das Pferd wälzt sich glücklich im frischen Schnee |  | offen |
+| 462 | scholle_kippt | WINTER_NEU | Hoher Norden | Ein Eisbär steigt auf eine kleine Scholle, sie kippt | Opus 5.5 | eingespielt |
+| 463 | hund_buddelt | WINTER_NEU | Kinder im Schnee | Der Hund buddelt im Schnee und findet seinen Ball vom Sommer | Opus 5.5 | eingespielt |
+| 464 | mond_heulen | WINTER_NEU | Tiere im Winterwald | Ein Hund heult den Vollmond an, aus der Ferne antworten die Wölfe | Opus 5.5 | eingespielt |
+| 465 | pferd_waelzt | WINTER_NEU | Tiere im Winterwald | Das Pferd wälzt sich glücklich im frischen Schnee | Opus 5.5 | eingespielt |
 | 466 | pflughaufen | WINTER_NEU | Kinder im Schnee | Der Schneepflug schiebt einen Riesenhaufen, die Kinder rodeln sofort hinunter |  | offen |
 | 467 | auto_schieben | WINTER_NEU | Kinder im Schnee | Das Auto steckt im Schnee fest, alle schieben, es fährt los – ohne sie |  | offen |
 | 468 | drache_taut | WINTER_NEU | Kinder im Schnee | Statt Streusalz: ein kleiner Drache taut den Gehweg frei |  | offen |
