@@ -64,3 +64,4 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
 - 13.12.2026 19:15: abgelegt 6 (bagger_schnee, baumhaus, fontaene, hufeisen, linsensuppe, schneeball_mitternacht), verworfen 0
 - 13.12.2026 20:10: abgelegt 6 (knicklichter, wolke_im_weg, kuchen_wunderkerze, kuckuck_mitternacht, glueckspfennig, feuerkorb), verworfen 0
 - 13.12.2026 21:18: abgelegt 6 (sternputzer, rentier_niesen, deckenbaum, adventskerze_maus, wunschzettel_wind, schneemann_geschenk), verworfen 0; dreizehnte Welle (596–625) angelegt
+- läuft seit 13.12.2026 22:10
