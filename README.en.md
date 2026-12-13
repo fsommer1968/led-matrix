@@ -958,6 +958,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | a giant and a tiny snowman in a building race |
 | [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | the wren sings so loud the snow falls off the fence |
 | [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | the night train runs through the snow while a child waves |
+| [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | a tea break where a squirrel warms its paws on the mug |
+| [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | the cat balances along a branch and snow falls on the dog |
 
 ## Matrix protocol
 

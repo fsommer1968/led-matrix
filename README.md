@@ -961,6 +961,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | Ein riesiger und ein winziger Schneemann im Wettbau |
 | [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | Der Zaunkönig singt so laut, dass der Schnee vom Zaun rieselt |
 | [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | Der Nachtzug fährt durch den Schnee, ein Kind winkt |
+| [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | Rast mit Tee, ein Eichhörnchen wärmt sich am Becher |
+| [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | Die Katze balanciert über den Ast, der Schnee fällt auf den Hund |
 
 ## Protokoll der Matrix
 
