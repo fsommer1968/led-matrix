@@ -509,13 +509,13 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 437 | lebkuchen_tanz | FEST_NEU | Weihnachtsbäckerei | Aus dem Ofen hüpfen drei Lebkuchenmänner und tanzen | Opus 5.5 | eingespielt |
 | 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen |  | offen |
 | 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein | Opus 5.5 | eingespielt |
-| 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen |  | offen |
+| 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen | Opus 5.5 | eingespielt |
 | 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht | Opus 5.5 | eingespielt |
-| 442 | eisbaer_muetze | FEST_NEU | Hoher Norden | Ein Eisbär findet eine Weihnachtsmannmütze und setzt sie stolz auf |  | offen |
+| 442 | eisbaer_muetze | FEST_NEU | Hoher Norden | Ein Eisbär findet eine Weihnachtsmannmütze und setzt sie stolz auf | Opus 5.5 | eingespielt |
 | 443 | schal_geschenk | FEST_NEU | Im verschneiten Dorf | Ein Kind schenkt dem Schneemann seinen Schal, der Schneemann strahlt | Opus 5.5 | verworfen |
-| 444 | wichtelrennen | FEST_NEU | Beim Weihnachtsmann | Zwei Wichtel fahren auf Schlitten um die Wette |  | offen |
+| 444 | wichtelrennen | FEST_NEU | Beim Weihnachtsmann | Zwei Wichtel fahren auf Schlitten um die Wette | Opus 5.5 | verworfen |
 | 445 | sterne_aufhaengen | FEST_NEU | Am Himmel | Wichtel hängen von einer Wolke aus die Sterne an den Nachthimmel | Opus 5.5 | eingespielt |
-| 446 | wm_eislauf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann auf Schlittschuhen: eine Pirouette, dann plumpst er |  | offen |
+| 446 | wm_eislauf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann auf Schlittschuhen: eine Pirouette, dann plumpst er | Opus 5.5 | eingespielt |
 | 447 | drache_kerzen | FEST_NEU | Weihnachtsstube | Ein kleiner Drache zündet die Adventskerzen an, einmal etwas zu kräftig | Opus 5.5 | eingespielt |
 | 448 | maeusebaum | FEST_NEU | Weihnachtsstube | Mäuse schmücken einen Tannenzweig als eigenen Christbaum |  | offen |
 | 449 | nuss_schmuck | FEST_NEU | Im Winterwald | Ein Eichhörnchen stibitzt die Walnüsse vom geschmückten Baum |  | offen |
@@ -528,7 +528,7 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 456 | spatzen_plustern | WINTER_NEU | Tiere im Winterwald | Bei Frost plustern sich die Spatzen zu runden Kugeln auf | Opus 5.5 | eingespielt |
 | 457 | baerchen_nachmachen | WINTER_NEU | Hoher Norden | Das Eisbärenkind macht der Mutter alles nach | Opus 5.5 | eingespielt |
 | 458 | heuler_mama | WINTER_NEU | Hoher Norden | Der Heuler wartet am Eisloch, bis die Mutter mit einem Fisch auftaucht | Opus 5.5 | eingespielt |
-| 459 | gipfelglueck | WINTER_NEU | Kinder im Schnee | Der Wanderer erreicht den verschneiten Gipfel und jubelt über dem Nebelmeer |  | offen |
+| 459 | gipfelglueck | WINTER_NEU | Kinder im Schnee | Der Wanderer erreicht den verschneiten Gipfel und jubelt über dem Nebelmeer | Opus 5.5 | eingespielt |
 | 460 | hase_haken | WINTER_NEU | Tiere im Winterwald | Der Hase schlägt Haken, der Fuchs purzelt in den Schnee | Opus 5.5 | eingespielt |
 | 461 | pinguin_kette | WINTER_NEU | Hoher Norden | Pinguine rutschen nacheinander ins Wasser, der letzte traut sich nicht | Opus 5.5 | eingespielt |
 | 462 | scholle_kippt | WINTER_NEU | Hoher Norden | Ein Eisbär steigt auf eine kleine Scholle, sie kippt | Opus 5.5 | eingespielt |

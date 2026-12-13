@@ -745,6 +745,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`auto_schieben`](vorschau/winter/auto_schieben_64x16_vorschau.gif) | Winter | Alle schieben | 71.0 |
 | [`drache_taut`](vorschau/winter/drache_taut_64x16_vorschau.gif) | Winter | Streudienst Drache | 52.8 |
 | [`schlittenzug`](vorschau/winter/schlittenzug_64x16_vorschau.gif) | Winter | Der Schlittenzug | 68.6 |
+| [`gipfelglueck`](vorschau/winter/gipfelglueck_64x16_vorschau.gif) | Winter | Über dem Nebelmeer | 58.7 |
+| [`tierbaum`](vorschau/advent/tierbaum_64x16_vorschau.gif) | Advent | Ein Baum für die Tiere | 48.0 |
+| [`eisbaer_muetze`](vorschau/advent/eisbaer_muetze_64x16_vorschau.gif) | Advent | Der Eisbär mit Mütze | 36.7 |
+| [`wm_eislauf`](vorschau/advent/wm_eislauf_64x16_vorschau.gif) | Advent | Pirouette mit Plumps | 56.4 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

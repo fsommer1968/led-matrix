@@ -744,6 +744,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`auto_schieben`](vorschau/winter/auto_schieben_64x16_vorschau.gif) | Winter | Everyone push | 71.0 |
 | [`drache_taut`](vorschau/winter/drache_taut_64x16_vorschau.gif) | Winter | Dragon gritting service | 52.8 |
 | [`schlittenzug`](vorschau/winter/schlittenzug_64x16_vorschau.gif) | Winter | The sledge train | 68.6 |
+| [`gipfelglueck`](vorschau/winter/gipfelglueck_64x16_vorschau.gif) | Winter | Above the sea of fog | 58.7 |
+| [`tierbaum`](vorschau/advent/tierbaum_64x16_vorschau.gif) | Advent | A tree for the animals | 48.0 |
+| [`eisbaer_muetze`](vorschau/advent/eisbaer_muetze_64x16_vorschau.gif) | Advent | The polar bear in a hat | 36.7 |
+| [`wm_eislauf`](vorschau/advent/wm_eislauf_64x16_vorschau.gif) | Advent | Pirouette with a bump | 56.4 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

@@ -108,6 +108,10 @@ Auf dem verschneiten Weihnachtsmarkt kurbelt ein Drehorgelspieler mit Zylinder a
 Die Orange wird Nelke für Nelke gespickt, bis sie lächelt. Dann zieht der Duft durchs Zimmer, und alle kommen schnuppern.  
 *The orange is studded clove by clove until it smiles. Then the scent drifts through the room, and everyone comes to sniff.*
 
+**[`eisbaer_muetze`](advent/eisbaer_muetze_64x16.gif)** · 36.7 KB · [Vorschau / preview](../vorschau/advent/eisbaer_muetze_64x16_vorschau.gif)  
+Auf dem Eis liegt eine rote Weihnachtsmannmütze. Der Eisbär schnuppert daran, setzt sie auf und stolziert stolz davon – das Eisbärkind will auch eine.  
+*A polar bear finds a Santa hat on the ice, puts it on and struts off proudly while its cub wants one too.*
+
 **[`engel_schneeball`](advent/engel_schneeball_64x16.gif)** · 62.5 KB · [Vorschau / preview](../vorschau/advent/engel_schneeball_64x16_vorschau.gif)  
 Zwei Engel formen auf ihrer Wolke Schneebälle und treffen damit zwei Kinder im Schnee. Die werfen zurück – und am Ende lachen alle.  
 *Two angels throw snowballs from their cloud at two children, who throw back until everyone laughs.*
@@ -540,6 +544,10 @@ Dem Teddy fehlen ein Ohr und ein Auge. Oma näht alles wieder an, und er fällt 
 In der Küche knetet die Mama hinten an der Arbeitsplatte mit dem Rücken zum Tisch, vorn steht das Kind mit roten Zöpfen und grünem Pulli neben der großen Teigschüssel, schielt zu ihr hinüber, holt sich mit ausgestrecktem Arm Teig und schleckt ihn mit geschlossenen Augen ab. Dreht sich die Mama um, verschwinden die Hände hinter dem Rücken, das Kind schaut zur Decke und pfeift, bunte Noten steigen auf und am Mundwinkel klebt noch Teig. Beim zweiten Mal stemmt die Mama die Arme in die Hüften, das Kind erstarrt mit der Hand in der Schüssel, pfeift trotzdem und zieht den Arm ganz langsam zurück.  
 *In the kitchen Mum kneads at the counter in the back, facing away from the table, while the child with red pigtails and a green jumper stands next to the big bowl of dough, peeks over at her, reaches out for some dough and licks it off with closed eyes. When Mum turns round, the hands vanish behind the back, the child looks at the ceiling and whistles, coloured notes float up and a bit of dough still sticks to the corner of the mouth. The second time Mum puts her hands on her hips, the child freezes with a hand in the bowl, whistles anyway and pulls the arm back very slowly.*
 
+**[`tierbaum`](advent/tierbaum_64x16.gif)** · 48.0 KB · [Vorschau / preview](../vorschau/advent/tierbaum_64x16_vorschau.gif)  
+Zwei Kinder schmücken eine kleine Tanne im Wald mit Äpfeln, Nüssen und Meisenknödeln. Kaum sind sie weg, kommen Hase, Reh und Rotkehlchen zum Festessen.  
+*Two children decorate a little fir in the woods with food, and then hare, deer and robin come to feast.*
+
 **[`tv_kamin`](advent/tv_kamin_64x16.gif)** · 39.2 KB · [Vorschau / preview](../vorschau/advent/tv_kamin_64x16_vorschau.gif)  
 Im Fernseher prasselt ein Kaminfeuer, und die Katze legt sich zufrieden davor. Dann schaltet das Programm auf ein Aquarium um – und die Katze geht auf Fischjagd.  
 *The cat curls up in front of a fireplace on TV, until the channel switches to an aquarium.*
@@ -603,6 +611,10 @@ Nachts geht die winzige Wichteltür auf. Der Wichtel schleicht an der schlafende
 **[`windlichter`](advent/windlichter_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/advent/windlichter_64x16_vorschau.gif)  
 Eine Gestalt mit Zipfelmütze geht einen verschneiten Weg entlang und zündet sechs Windlichter an. Leuchtet der ganze Weg, verschwindet sie im kleinen Haus am Ende.  
 *A figure in a pointy hat walks along a snowy path lighting six lanterns. When the whole path is glowing, it disappears into the little house at the end.*
+
+**[`wm_eislauf`](advent/wm_eislauf_64x16.gif)** · 56.4 KB · [Vorschau / preview](../vorschau/advent/wm_eislauf_64x16_vorschau.gif)  
+Der Weihnachtsmann gleitet auf Schlittschuhen über den gefrorenen Teich und dreht eine elegante Pirouette. Dann rutscht er aus, plumps – und lacht mit den Kindern.  
+*Santa glides across the frozen pond, spins a pirouette, slips and laughs along with the children.*
 
 **[`wm_training`](advent/wm_training_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/advent/wm_training_64x16_vorschau.gif)  
 Der Weihnachtsmann trainiert für den engen Schornstein: Hanteln stemmen, schwitzen, Bauch einziehen. Dann springt er hinein – und passt genau.  
@@ -1093,6 +1105,10 @@ Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Fut
 **[`gaemse`](winter/gaemse_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/winter/gaemse_64x16_vorschau.gif)  
 Abend im Gebirge: Eine große Gämse mit gebogenen Krickeln, hellem Gesicht und dunklem Fell steht auf einem verschneiten Fels, ihr Atem dampft. Sie duckt sich, springt gestreckt auf den mittleren Fels und weiter auf den rechten, wendet und springt denselben Weg zurück. Bei jedem Absprung und jeder Landung stiebt Schnee unter den Hufen auf und bröselt in die Kluft.  
 *Evening in the mountains: a large chamois with hooked horns, a pale face and dark coat stands on a snow-capped rock, its breath steaming. It crouches, leaps at full stretch onto the middle rock and on to the right one, turns and leaps back the same way. At every take-off and landing snow sprays up under its hooves and crumbles into the cleft.*
+
+**[`gipfelglueck`](winter/gipfelglueck_64x16.gif)** · 58.7 KB · [Vorschau / preview](../vorschau/winter/gipfelglueck_64x16_vorschau.gif)  
+Ein Wanderer stapft gebeugt den verschneiten Hang hinauf. Oben angekommen liegt unter ihm das Nebelmeer, die Sonne geht auf – und er reißt jubelnd die Arme hoch.  
+*A hiker trudges up the snowy slope and cheers at the summit as the sun rises over the sea of fog.*
 
 **[`glasblaeser`](heimat/glasblaeser_64x16.gif)** · 69.5 KB · [Vorschau / preview](../vorschau/heimat/glasblaeser_64x16_vorschau.gif)  
 In der Schwarzwälder Glashütte holt der Glasbläser einen glühenden Tropfen aus dem Ofen. Er bläst ihn zu einer Kugel auf, die abkühlt, sich färbt und an den Christbaum gehängt wird.  
