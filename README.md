@@ -753,6 +753,16 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`nuss_schmuck`](vorschau/advent/nuss_schmuck_64x16_vorschau.gif) | Advent | Der Nussdieb | 44.5 |
 | [`rentierstall`](vorschau/advent/rentierstall_64x16_vorschau.gif) | Advent | Der Schnarcher | 55.5 |
 | [`baum_tanzt`](vorschau/advent/baum_tanzt_64x16_vorschau.gif) | Advent | Der tanzende Christbaum | 66.0 |
+| [`muensterturm`](vorschau/heimat/muensterturm_64x16_vorschau.gif) | Winter | Der Münsterturm | 61.4 |
+| [`baechle`](vorschau/heimat/baechle_64x16_vorschau.gif) | Winter | Ins Bächle getreten | 42.4 |
+| [`rebschnitt`](vorschau/heimat/rebschnitt_64x16_vorschau.gif) | Winter | Rebschnitt im Weinberg | 36.2 |
+| [`fasnet_abstauben`](vorschau/heimat/fasnet_abstauben_64x16_vorschau.gif) | Winter | Das Häs wird abgestaubt | 51.6 |
+| [`ravennaschlucht`](vorschau/heimat/ravennaschlucht_64x16_vorschau.gif) | Winter | Weihnachtsmarkt in der Schlucht | 70.9 |
+| [`vesperbrett`](vorschau/heimat/vesperbrett_64x16_vorschau.gif) | Winter | Das Vesperbrett | 49.7 |
+| [`hirschsprung`](vorschau/heimat/hirschsprung_64x16_vorschau.gif) | Winter | Der Hirschsprung | 42.9 |
+| [`badnerlied`](vorschau/heimat/badnerlied_64x16_vorschau.gif) | Winter | Das Badnerlied | 61.9 |
+| [`christbaum_schlagen`](vorschau/heimat/christbaum_schlagen_64x16_vorschau.gif) | Winter | Den Christbaum selbst schlagen | 71.7 |
+| [`schildermaler`](vorschau/heimat/schildermaler_64x16_vorschau.gif) | Winter | Der Schildermaler | 45.1 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

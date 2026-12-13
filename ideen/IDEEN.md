@@ -613,3 +613,20 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 517 | zapfenwichtel | FEST_NEU | Weihnachtsstube | Die Kinder basteln aus Tannenzapfen Wichtel, einer wird lebendig und hüpft davon | Opus 5.5 | offen |
 | 518 | kekse_zaehlen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann zählt die Kekse auf dem Teller, einer fehlt, ein Wichtel hat Krümel am Mund | Opus 5.5 | offen |
 | 519 | schneeflocke_einzeln | FEST_NEU | Am Himmel | Eine einzelne große Schneeflocke schwebt herab, dreht sich und landet sacht auf der Nase des Kindes | Opus 5.5 | offen |
+
+## Heimat-Ergänzung (13.12.2026): Schwarzwald und Breisgau
+
+Zehn weitere Heimatmotive für diese Saison (Liste HEIMAT, laufen in allen Abschnitten).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 520 | muensterturm | HEIMAT | Breisgau | Über den verschneiten Dächern der Altstadt ragt der Münsterturm, die Glocken läuten, Tauben flattern auf | Opus 5.5 | offen |
+| 521 | baechle | HEIMAT | Breisgau | Ein Fremder tritt aus Versehen ins Bächle, und schon steigt ein Herz auf – wer hineintritt, heiratet hier | Opus 5.5 | offen |
+| 522 | schildermaler | HEIMAT | Schwarzwald | Der Schildermaler bemalt das Schild einer Kuckucksuhr: Blumen, Tannen, ein Hirsch, zuletzt das Zifferblatt – dann ruft der Kuckuck | Opus 5.5 | offen |
+| 523 | rebschnitt | HEIMAT | Breisgau | Im verschneiten Weinberg am Kaiserstuhl schneidet der Winzer die Reben, die Raben schauen zu | Opus 5.5 | offen |
+| 524 | fasnet_abstauben | HEIMAT | Schwarzwald | Das Narrenhäs wird vom Dachboden geholt und ausgeschüttelt, die Holzmaske grinst, und schon juckt es den Narren | Opus 5.5 | offen |
+| 525 | ravennaschlucht | HEIMAT | Schwarzwald | Weihnachtsmarkt unten in der Schlucht: die Buden leuchten, hoch oben fährt der Zug über den Viadukt | Opus 5.5 | offen |
+| 526 | vesperbrett | HEIMAT | Schwarzwald | Nach dem Holzmachen gibt es Vesper: Speck, Bauernbrot und Most, der Hund wartet auf die Schwarte | Opus 5.5 | offen |
+| 527 | hirschsprung | HEIMAT | Schwarzwald | Im Höllental setzt der Hirsch mit einem gewaltigen Sprung über die enge Schlucht, tief unten fährt der Zug | Opus 5.5 | offen |
+| 528 | badnerlied | HEIMAT | Breisgau | Die Kapelle stimmt das Badnerlied an, der ganze Saal steht auf und singt mit, sogar der Hund | Opus 5.5 | offen |
+| 529 | christbaum_schlagen | HEIMAT | Schwarzwald | Die Familie schlägt den Christbaum selbst im verschneiten Wald und zieht ihn auf dem Schlitten heim | Opus 5.5 | offen |

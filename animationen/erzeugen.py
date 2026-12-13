@@ -487,6 +487,16 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "nuss_schmuck",
                "rentierstall",
                "baum_tanzt",
+               "muensterturm",
+               "baechle",
+               "rebschnitt",
+               "fasnet_abstauben",
+               "ravennaschlucht",
+               "vesperbrett",
+               "hirschsprung",
+               "badnerlied",
+               "christbaum_schlagen",
+               "schildermaler",
                # HEIMAT
                # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
                "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",

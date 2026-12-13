@@ -752,6 +752,16 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`nuss_schmuck`](vorschau/advent/nuss_schmuck_64x16_vorschau.gif) | Advent | The nut thief | 44.5 |
 | [`rentierstall`](vorschau/advent/rentierstall_64x16_vorschau.gif) | Advent | The snorer | 55.5 |
 | [`baum_tanzt`](vorschau/advent/baum_tanzt_64x16_vorschau.gif) | Advent | The dancing Christmas tree | 66.0 |
+| [`muensterturm`](vorschau/heimat/muensterturm_64x16_vorschau.gif) | Winter | The minster tower | 61.4 |
+| [`baechle`](vorschau/heimat/baechle_64x16_vorschau.gif) | Winter | Stepped into the Bächle | 42.4 |
+| [`rebschnitt`](vorschau/heimat/rebschnitt_64x16_vorschau.gif) | Winter | Pruning the vines | 36.2 |
+| [`fasnet_abstauben`](vorschau/heimat/fasnet_abstauben_64x16_vorschau.gif) | Winter | Dusting off the carnival costume | 51.6 |
+| [`ravennaschlucht`](vorschau/heimat/ravennaschlucht_64x16_vorschau.gif) | Winter | Christmas market in the gorge | 70.9 |
+| [`vesperbrett`](vorschau/heimat/vesperbrett_64x16_vorschau.gif) | Winter | The snack board | 49.7 |
+| [`hirschsprung`](vorschau/heimat/hirschsprung_64x16_vorschau.gif) | Winter | The stag's leap | 42.9 |
+| [`badnerlied`](vorschau/heimat/badnerlied_64x16_vorschau.gif) | Winter | The Baden anthem | 61.9 |
+| [`christbaum_schlagen`](vorschau/heimat/christbaum_schlagen_64x16_vorschau.gif) | Winter | Cutting our own Christmas tree | 71.7 |
+| [`schildermaler`](vorschau/heimat/schildermaler_64x16_vorschau.gif) | Winter | The clock-shield painter | 45.1 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

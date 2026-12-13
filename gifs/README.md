@@ -906,6 +906,14 @@ Opa schaufelt und kratzt das Auto frei. Da steigt die Nachbarin ein und fährt d
 Das Auto steckt im Schnee fest, die Räder drehen durch. Opa, Mama und das Kind schieben mit aller Kraft – es ruckt, fährt los und ist weg. Ohne sie. Dann hupt es und kommt zurück.  
 *Grandpa, Mum and the child push the stuck car until it drives off without them, then honks and comes back.*
 
+**[`badnerlied`](heimat/badnerlied_64x16.gif)** · 61.9 KB · [Vorschau / preview](../vorschau/heimat/badnerlied_64x16_vorschau.gif)  
+Im Festsaal stimmt die Kapelle das Badnerlied an. Bei den ersten Takten steht der ganze Saal auf und singt mit – sogar der Hund.  
+*The band strikes up the Baden anthem and the whole hall stands up to sing along, even the dog.*
+
+**[`baechle`](heimat/baechle_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/heimat/baechle_64x16_vorschau.gif)  
+Durch die Altstadt fließt ein schmales Bächle. Ein Wanderer schaut nach den Häusern statt auf den Weg, tritt hinein – und schon steigt ein Herz auf, denn wer ins Bächle tritt, heiratet hier.  
+*A hiker looks at the houses instead of the path and steps into the little street stream; a heart rises, because whoever steps in marries here.*
+
 **[`baeckerei`](heimat/baeckerei_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/heimat/baeckerei_64x16_vorschau.gif)  
 Frühmorgens im verschneiten Dorf geht in der Bäckerei das Licht an. Der Bäcker legt Brezeln und einen Hefezopf ins Schaufenster, Kundinnen mit Milchkannen holen ihr Brot, und ist alles verkauft, geht das Licht wieder aus.  
 *Early morning in the snowy village, the lights come on in the bakery. The baker puts pretzels and a plaited loaf in the window, customers with milk cans fetch their bread, and once everything is sold the light goes out again.*
@@ -961,6 +969,10 @@ Im Ofen bläht sich ein roter Apfel, die Schale platzt und die Füllung blubbert
 **[`bus_verschneit`](winter/bus_verschneit_64x16.gif)** · 65.8 KB · [Vorschau / preview](../vorschau/winter/bus_verschneit_64x16_vorschau.gif)  
 Alle warten im Schnee auf den Bus. Dann kommt der Schneepflug, und der Schneehaufen nebenan ist der Bus.  
 *Everybody waits for the bus in the snow. Then the snow plough comes by, and the heap of snow next to them is the bus.*
+
+**[`christbaum_schlagen`](heimat/christbaum_schlagen_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/heimat/christbaum_schlagen_64x16_vorschau.gif)  
+Die Familie zieht in den verschneiten Wald und sucht sich ihren Christbaum selbst aus. Opa sägt, das Bäumchen fällt in den Schnee, und das Kind zieht es auf dem Schlitten heim.  
+*The family picks its tree in the snowy forest, Grandpa saws, and the child pulls it home on the sled.*
 
 **[`curling`](winter/curling_64x16.gif)** · 73.2 KB · [Vorschau / preview](../vorschau/winter/curling_64x16_vorschau.gif)  
 Curling auf dem See: Der Stein gleitet übers Eis, zwei Kinder wischen wie verrückt davor her. Er bleibt genau in der Mitte des Hauses liegen.  
@@ -1082,6 +1094,10 @@ Vor dem großen Vollmond gleitet eine Schneeeule mit ruhigen Flügelschlägen he
 In langer Schlange fahren die Fackeln im Dunkeln den Hang hinab. Unten stellen sie sich zu einem leuchtenden Stern auf.  
 *In a long line the torches ski down the dark slope. At the bottom they form a shining star.*
 
+**[`fasnet_abstauben`](heimat/fasnet_abstauben_64x16.gif)** · 51.6 KB · [Vorschau / preview](../vorschau/heimat/fasnet_abstauben_64x16_vorschau.gif)  
+Auf dem Dachboden holt Opa das Narrenhäs aus der Truhe und schüttelt den Staub eines ganzen Jahres heraus. Kaum hängt es am Haken, grinst die Holzmaske – und das Häs fängt von selbst an zu hüpfen.  
+*Grandpa takes the patchwork fool's costume out of the chest in the attic and shakes out a year's dust; then it starts hopping by itself.*
+
 **[`feldbergturm`](heimat/feldbergturm_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/heimat/feldbergturm_64x16_vorschau.gif)  
 Zwei Wanderer stemmen sich im dunklen Schneetreiben vornübergebeugt den Hang zum Gipfelturm hinauf, der Wind treibt Schneefahnen heran, vom Turm sieht man nur Schattenriss und Lichter. Dann zieht die Wolkenkante ab: blauer Himmel, Sonne, der Turm steht hell da und in der Ferne erscheinen die Berge. Die beiden richten sich auf, reißen am Turm die Arme hoch und gehen hinein, während schon die nächste Schneewand heranzieht.  
 *Two hikers lean into the dark driving snow on their way up the slope to the summit tower; the wind drives streaks of snow, and only the tower's outline and lights can be seen. Then the edge of the cloud moves off: blue sky, sun, the tower stands bright and distant mountains appear. The two straighten up, throw up their arms at the tower and go inside while the next wall of snow is already approaching.*
@@ -1173,6 +1189,10 @@ Ein großer Rothirsch tritt im Mondschein auf die verschneite Lichtung, sein Ate
 **[`hirsch_lichter`](winter/hirsch_lichter_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/winter/hirsch_lichter_64x16_vorschau.gif)  
 Im nächtlichen Wald hängt eine Lichterkette zwischen zwei Tannen. Ein Reh läuft hindurch, verheddert sich – und trägt die bunten Lichter nun stolz im Geweih davon.  
 *A deer walks through fairy lights strung between two fir trees and proudly carries them off on its head.*
+
+**[`hirschsprung`](heimat/hirschsprung_64x16.gif)** · 42.9 KB · [Vorschau / preview](../vorschau/heimat/hirschsprung_64x16_vorschau.gif)  
+Im verschneiten Höllental steht ein Hirsch am Rand der Felsen. Mit einem gewaltigen Satz springt er über die enge Schlucht, während tief unten der Zug hindurchfährt.  
+*In the snowy valley a stag leaps across the narrow gorge while a train passes far below.*
 
 **[`holzfaeller`](winter/holzfaeller_64x16.gif)** · 73.9 KB · [Vorschau / preview](../vorschau/winter/holzfaeller_64x16_vorschau.gif)  
 Am verschneiten Schwarzwaldhang fällt ein Holzfäller in karierter Jacke eine Tanne. Der Stamm rutscht ins Tal, der Flößer bindet ihn ans Floß und stakt flussabwärts davon.  
@@ -1322,6 +1342,10 @@ Ein Hund sitzt im Schnee und heult den Vollmond an. Weit hinten auf dem Hügel a
 Eine alte Schwarzwaldmühle mit verschneitem Walmdach steht am Bach vor dunklen Tannen. Das große Wasserrad dreht sich, Wasser fällt von den Schaufeln, und an der Rinne hängen Eiszapfen.  
 *An old Black Forest mill with a snowy hipped roof stands by a stream in front of dark firs. The big water wheel turns, water spills from its paddles and icicles hang from the flume.*
 
+**[`muensterturm`](heimat/muensterturm_64x16.gif)** · 61.4 KB · [Vorschau / preview](../vorschau/heimat/muensterturm_64x16_vorschau.gif)  
+Über den verschneiten Dächern der Altstadt ragt der durchbrochene Münsterturm in den Winterhimmel. Um Mitternacht schwingt die große Glocke, Töne steigen auf, und die Tauben flattern von den Dächern.  
+*Above the snowy old town rises the open-work minster spire; the great bell swings and the pigeons flutter up.*
+
 **[`muetze_weg`](winter/muetze_weg_64x16.gif)** · 58.7 KB · [Vorschau / preview](../vorschau/winter/muetze_weg_64x16_vorschau.gif)  
 Der Wind weht einem Kind die Bommelmütze vom Kopf. Es rennt hinterher, doch am Ende trägt sie der Schneemann.  
 *The wind blows a child's bobble hat away. The child runs after it, but in the end the snowman is wearing it.*
@@ -1418,6 +1442,14 @@ Ein Räuchermännchen aus dem Erzgebirge mit hohem Hut und Pfeife steht auf der 
 Ein Kind stapft mit dem Schlitten den Rodelberg hinauf, Schritt für Schritt, ganz langsam. Hinunter dauert es nur einen Augenblick – und gleich geht es wieder nach oben.  
 *A child trudges up the sledging hill ever so slowly, whizzes down in a moment, and starts climbing again.*
 
+**[`ravennaschlucht`](heimat/ravennaschlucht_64x16.gif)** · 70.9 KB · [Vorschau / preview](../vorschau/heimat/ravennaschlucht_64x16_vorschau.gif)  
+Tief unten in der Schlucht leuchten die Buden des Weihnachtsmarkts, Leute schlendern von Stand zu Stand. Hoch oben fährt der Zug über den steinernen Viadukt.  
+*Deep down in the gorge the market stalls glow, while high above the train crosses the stone viaduct.*
+
+**[`rebschnitt`](heimat/rebschnitt_64x16.gif)** · 36.2 KB · [Vorschau / preview](../vorschau/heimat/rebschnitt_64x16_vorschau.gif)  
+Im verschneiten Weinberg schneidet der Winzer Stock für Stock die alten Reben zurück. Zwei Raben sitzen auf den Pfählen und schauen ihm dabei zu.  
+*In the snowy vineyard the winegrower cuts back the old vines one by one while two ravens watch from the posts.*
+
 **[`rehe`](winter/rehe_64x16.gif)** · 69.0 KB · [Vorschau / preview](../vorschau/winter/rehe_64x16_vorschau.gif)  
 Die Rehe scharren im Schnee nach Gras. Da knackt es – alle springen davon. Es war aber nur der kleine Hase.  
 *The deer scrape in the snow for grass. Something cracks – and they all leap away. But it was only the little hare.*
@@ -1465,6 +1497,10 @@ Zwei Kinder rodeln in einer alten Badewanne den Hang hinunter, vorn sitzt die Gu
 **[`rotkehlchen`](winter/rotkehlchen_64x16.gif)** · 63.3 KB · [Vorschau / preview](../vorschau/winter/rotkehlchen_64x16_vorschau.gif)  
 Ein Rotkehlchen sitzt auf einem verschneiten Zweig, plustert sich auf und singt. Es schüttelt den Schnee ab, fliegt eine kleine Runde und landet wieder an seinem Platz.  
 *A robin sits on a snowy branch, fluffs itself up and sings. It shakes off the snow, flies a little loop and lands back in its spot.*
+
+**[`schildermaler`](heimat/schildermaler_64x16.gif)** · 45.1 KB · [Vorschau / preview](../vorschau/heimat/schildermaler_64x16_vorschau.gif)  
+Der Schildermaler bemalt das Schild einer Kuckucksuhr: erst rote Blumen, dann Tannen, ein Hirschkopf und zuletzt das Zifferblatt. Kaum ist der letzte Strich getan, springt das Türchen auf und der Kuckuck ruft.  
+*The painter decorates a cuckoo clock shield with flowers, firs, a stag and the dial; then the cuckoo pops out and calls.*
 
 **[`schinken_raeuchern`](heimat/schinken_raeuchern_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/heimat/schinken_raeuchern_64x16_vorschau.gif)  
 In der dunklen Räucherkammer hängen drei große Schinken am Balken über der glimmenden Glut, dazwischen steigen graue Rauchfäden auf, daneben zwei Wurstpaare. Die Tür geht auf, der Bauer mit grünem Hut und blauem Schurz kommt mit der Laterne herein, leuchtet den vordersten Schinken an, schnuppert und stupst ihn an, sodass er auspendelt. Dann nickt er, geht wieder hinaus und die Tür fällt zu.  
@@ -1777,6 +1813,10 @@ Ein Uhrmacher mit Lupe im Auge setzt ein Uhrwerk zusammen, Zahnrad um Zahnrad. Z
 **[`unter_dem_eis`](winter/unter_dem_eis_64x16.gif)** · 57.2 KB · [Vorschau / preview](../vorschau/winter/unter_dem_eis_64x16_vorschau.gif)  
 Ein Kind läuft Schlittschuh, und unter dem Eis schwimmen die Fische neugierig mit. Als es hinfällt, schauen sich alle an.  
 *A child goes ice skating, and under the ice the fish swim along curiously. When it falls over, they all look at each other.*
+
+**[`vesperbrett`](heimat/vesperbrett_64x16.gif)** · 49.7 KB · [Vorschau / preview](../vorschau/heimat/vesperbrett_64x16_vorschau.gif)  
+Nach dem Holzmachen gibt es ein Vesper: Speck, Bauernbrot und ein Krug Most auf dem Holzbrett. Der Hund sitzt daneben und wartet geduldig – zum Schluss fällt die Schwarte für ihn ab.  
+*After chopping wood there is bacon, farmhouse bread and cider; the dog waits patiently and finally gets the rind.*
 
 **[`waermepumpe`](winter/waermepumpe_64x16.gif)** · 58.1 KB · [Vorschau / preview](../vorschau/winter/waermepumpe_64x16_vorschau.gif)  
 Draußen in der Kälte vereist die Wärmepumpe langsam. Dann taut sie ab, eine große Dampfwolke steigt auf, und die Nachbarskatze setzt sich genüsslich in die warme Luft.  
