@@ -669,12 +669,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 551 | marshmallows | WINTER_NEU | Kinder im Schnee | Am Lagerfeuer rösten die Kinder Marshmallows, einer fängt Feuer und wird ausgepustet | Opus 5.5 | nächste Saison |
 | 552 | dick_eingepackt | WINTER_NEU | Kinder im Schnee | Das Kind ist so dick eingepackt, dass es nicht mehr laufen kann und den Hang hinunterrollt | Opus 5.5 | nächste Saison |
 | 553 | fahrrad_schnee | WINTER_NEU | Im verschneiten Dorf | Ein Radfahrer fährt Schlangenlinien durch den Neuschnee und landet weich im Schneehaufen | Opus 5.5 | nächste Saison |
-| 554 | katze_fenster | WINTER_NEU | Weihnachtsstube | Die Katze sitzt am Fenster und tatzt nach den Schneeflocken auf der anderen Seite der Scheibe | Opus 5.5 | offen |
-| 555 | hamster_backen | WINTER_NEU | Tiere im Winterwald | Die Maus stopft sich für den Winter die Backen so voll, dass sie nicht mehr ins Loch passt | Opus 5.5 | offen |
-| 556 | feuerwerk_see | SILVESTER_NEU | Silvesternacht | Das Feuerwerk spiegelt sich im stillen See, die Ente schaut erst nach oben, dann nach unten | Opus 5.5 | offen |
-| 557 | zeiger_schieben | SILVESTER_NEU | Silvesternacht | Das Kind schiebt heimlich den Uhrzeiger vor, damit früher Mitternacht ist, Opa schiebt ihn zurück | Opus 5.5 | offen |
-| 558 | himmelsschrift | SILVESTER_NEU | Silvesternacht | Die Raketen schreiben die neue Jahreszahl in Funken an den Himmel | Opus 5.5 | offen |
-| 559 | marienkaefer | SILVESTER_NEU | Silvesternacht | Ein Glücks-Marienkäfer fliegt durch das Zimmer und landet auf der Nase des Hundes | Opus 5.5 | offen |
+| 554 | katze_fenster | WINTER_NEU | Weihnachtsstube | Die Katze sitzt am Fenster und tatzt nach den Schneeflocken auf der anderen Seite der Scheibe | Opus 5.5 | nächste Saison |
+| 555 | hamster_backen | WINTER_NEU | Tiere im Winterwald | Die Maus stopft sich für den Winter die Backen so voll, dass sie nicht mehr ins Loch passt | Opus 5.5 | nächste Saison |
+| 556 | feuerwerk_see | SILVESTER_NEU | Silvesternacht | Das Feuerwerk spiegelt sich im stillen See, die Ente schaut erst nach oben, dann nach unten | Opus 5.5 | nächste Saison |
+| 557 | zeiger_schieben | SILVESTER_NEU | Silvesternacht | Das Kind schiebt heimlich den Uhrzeiger vor, damit früher Mitternacht ist, Opa schiebt ihn zurück | Opus 5.5 | nächste Saison |
+| 558 | himmelsschrift | SILVESTER_NEU | Silvesternacht | Die Raketen schreiben „Prosit“ in Funken an den Himmel | Opus 5.5 | nächste Saison |
+| 559 | marienkaefer | SILVESTER_NEU | Silvesternacht | Ein Glücks-Marienkäfer fliegt durch das Zimmer und landet auf der Nase des Hundes | Opus 5.5 | nächste Saison |
 | 560 | partyhuetchen | SILVESTER_NEU | Silvesternacht | Alle setzen Partyhütchen auf, der Hund bekommt auch eines und frisst es auf | Opus 5.5 | offen |
 | 561 | neujahrspost | SILVESTER_NEU | Silvesternacht | Eine Taube bringt am Neujahrsmorgen eine Glückwunschkarte und klopft ans Fenster | Opus 5.5 | offen |
 | 562 | wunderkerzen_herz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein leuchtendes Herz in die Nacht | Opus 5.5 | offen |

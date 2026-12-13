@@ -930,6 +930,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | a marshmallow catches fire and still tastes the best |
 | [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | the well-wrapped child rolls down the slope like a ball |
 | [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | a cyclist in fresh snow ends up head first in a snowdrift |
+| [`katze_fenster`](vorschau/winter/katze_fenster_64x16_vorschau.gif) | Winter | the cat paws at the snowflakes on the other side of the window |
+| [`hamster_backen`](vorschau/winter/hamster_backen_64x16_vorschau.gif) | Winter | the mouse stuffs its cheeks so full it no longer fits its hole |
+| [`feuerwerk_see`](vorschau/silvester/feuerwerk_see_64x16_vorschau.gif) | New Year's Eve | fireworks reflect in the lake while a duck looks up and down |
+| [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | New Year's Eve | the child moves the clock forward, Grandpa moves it back, then it's midnight |
+| [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | New Year's Eve | rockets write “Prosit” in sparks across the sky |
+| [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | New Year's Eve | a lucky ladybird lands on the dog's nose |
 
 ## Matrix protocol
 

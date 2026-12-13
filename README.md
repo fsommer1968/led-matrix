@@ -933,6 +933,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | Ein Marshmallow fängt Feuer und schmeckt trotzdem am besten |
 | [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | Das dick eingepackte Kind kullert den Hang hinunter |
 | [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | Ein Radfahrer im Neuschnee landet kopfüber im Schneehaufen |
+| [`katze_fenster`](vorschau/winter/katze_fenster_64x16_vorschau.gif) | Winter | Die Katze tatzt am Fenster nach den Schneeflocken draußen |
+| [`hamster_backen`](vorschau/winter/hamster_backen_64x16_vorschau.gif) | Winter | Die Maus stopft die Backen so voll, dass sie nicht ins Loch passt |
+| [`feuerwerk_see`](vorschau/silvester/feuerwerk_see_64x16_vorschau.gif) | Silvester | Das Feuerwerk spiegelt sich im See, die Ente schaut hin und her |
+| [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | Silvester | Das Kind schiebt die Uhr vor, Opa schiebt zurück, dann ist zwölf |
+| [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | Silvester | Raketen schreiben „Prosit“ in Funken an den Himmel |
+| [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | Silvester | Ein Glücks-Marienkäfer landet auf der Nase des Hundes |
 
 ## Protokoll der Matrix
 
