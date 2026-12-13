@@ -574,14 +574,14 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | nächste Saison |
 | 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | nächste Saison |
 | 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | nächste Saison |
-| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | offen |
-| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | offen |
+| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | nächste Saison |
+| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | nächste Saison |
 | 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | nächste Saison |
-| 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | offen |
-| 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | offen |
-| 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | offen |
+| 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | nächste Saison |
+| 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | nächste Saison |
+| 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | nächste Saison |
 | 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | offen |
-| 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | offen |
+| 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | nächste Saison |
 | 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | offen |
 | 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | offen |
 | 491 | letzte_sonne | SILVESTER_NEU | Zwischen den Jahren | Die letzte Sonne des Jahres geht hinter den Bergen unter, ein Wanderer winkt ihr nach | Opus 5.5 | offen |

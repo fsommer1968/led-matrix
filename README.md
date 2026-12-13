@@ -849,6 +849,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Weihnachten | Die Katze wickelt sich ins Geschenkband und wird selbst zum Paket |
 | [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Weihnachten | Hund und Katze schweben dem Bratenduft nach in die Küche |
 | [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Weihnachten | Omas Strickpullis für alle – auch für den Hund |
+| [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Weihnachten | Der Hund holt sich den neuen Teddy ins Körbchen |
+| [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Weihnachten | Opa spielt nachts heimlich mit der Eisenbahn, bis das Licht angeht |
+| [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | Silvester | Reh, Fuchs und Hase schauen vom Hügel dem Feuerwerk zu |
+| [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | Silvester | Die Wunderkerze brennt herunter, die Möhrennase taut |
+| [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | Silvester | Schlittschuhlaufen um Mitternacht, das Feuerwerk spiegelt sich im Eis |
+| [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | Silvester | Die Tischbombe knallt, alle tragen Hütchen – auch die Katze |
 
 ## Protokoll der Matrix
 

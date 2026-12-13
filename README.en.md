@@ -847,6 +847,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Christmas | the cat wraps itself in ribbon and becomes a present |
 | [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Christmas | dog and cat float after the smell of the roast |
 | [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Christmas | Grandma's knitted jumpers for everyone, the dog included |
+| [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Christmas | the dog takes the new teddy bear to its basket |
+| [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Christmas | Grandpa secretly plays with the toy train at night until the light goes on |
+| [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a deer, a fox and a hare watch the fireworks from a hill |
+| [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | New Year's Eve | the sparkler burns down and the snowman's carrot nose thaws |
+| [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | New Year's Eve | skating at midnight, the fireworks reflected in the ice |
+| [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | New Year's Eve | the party bomb goes off and everyone wears a hat, the cat too |
 
 ## Matrix protocol
 
