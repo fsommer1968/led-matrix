@@ -705,14 +705,14 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 579 | schirm_schnee | WINTER_NEU | Im verschneiten Dorf | Das Kind läuft mit Regenschirm durch den Schnee, der Schirm wird immer schwerer, bis er zuklappt | Opus 5.5 | nächste Saison |
 | 580 | schneemann_wettbau | WINTER_NEU | Kinder im Schnee | Zwei Kinder bauen um die Wette, eines einen Riesen, das andere einen winzigen Schneemann | Opus 5.5 | nächste Saison |
 | 581 | ast_balance | WINTER_NEU | Tiere im Winterwald | Die Katze balanciert über einen verschneiten Ast, bei jedem Schritt rieselt Schnee herunter | Opus 5.5 | nächste Saison |
-| 582 | bagger_schnee | WINTER_NEU | Im verschneiten Dorf | Der kleine Bagger schiebt den Schnee zusammen, die Kinder bauen daraus eine Burg | Opus 5.5 | offen |
+| 582 | bagger_schnee | WINTER_NEU | Im verschneiten Dorf | Der kleine Bagger schiebt den Schnee zusammen, die Kinder bauen daraus eine Burg | Opus 5.5 | nächste Saison |
 | 583 | nachtzug | WINTER_NEU | Am Himmel | Der Nachtzug fährt mit hellen Fenstern durch die verschneite Landschaft, in einem winkt ein Kind | Opus 5.5 | nächste Saison |
-| 584 | baumhaus | WINTER_NEU | Kinder im Schnee | Im verschneiten Baumhaus leuchtet eine Laterne, die Kinder lassen einen Korb mit Keksen herunter | Opus 5.5 | offen |
+| 584 | baumhaus | WINTER_NEU | Kinder im Schnee | Im verschneiten Baumhaus leuchtet eine Laterne, die Kinder lassen einen Korb mit Keksen herunter | Opus 5.5 | nächste Saison |
 | 585 | zaunkoenig | WINTER_NEU | Tiere im Winterwald | Der kleine Zaunkönig singt so laut vom Pfosten, dass der Schnee vom Zaun rieselt | Opus 5.5 | nächste Saison |
-| 586 | fontaene | SILVESTER_NEU | Silvesternacht | Eine Feuerwerksfontäne sprüht auf dem Hof, die Kinder tanzen im Kreis darum | Opus 5.5 | offen |
-| 587 | hufeisen | SILVESTER_NEU | Silvesternacht | Das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür | Opus 5.5 | offen |
-| 588 | linsensuppe | SILVESTER_NEU | Silvesternacht | Zu Neujahr gibt es Linsensuppe, jede Linse wird im Löffel zu einem glänzenden Taler | Opus 5.5 | offen |
-| 589 | schneeball_mitternacht | SILVESTER_NEU | Silvesternacht | Um Mitternacht werfen alle Schneebälle in die Luft statt Raketen, es regnet Schnee | Opus 5.5 | offen |
+| 586 | fontaene | SILVESTER_NEU | Silvesternacht | Eine Feuerwerksfontäne sprüht auf dem Hof, die Kinder tanzen im Kreis darum | Opus 5.5 | nächste Saison |
+| 587 | hufeisen | SILVESTER_NEU | Silvesternacht | Das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür | Opus 5.5 | nächste Saison |
+| 588 | linsensuppe | SILVESTER_NEU | Silvesternacht | Zu Neujahr gibt es Linsensuppe, jede Linse wird im Löffel zu einem glänzenden Taler | Opus 5.5 | nächste Saison |
+| 589 | schneeball_mitternacht | SILVESTER_NEU | Silvesternacht | Um Mitternacht werfen alle Schneebälle in die Luft statt Raketen, es regnet Schnee | Opus 5.5 | nächste Saison |
 | 590 | knicklichter | SILVESTER_NEU | Silvesternacht | Die Kinder knicken Leuchtstäbe und tanzen mit bunten Lichtern durch die Nacht | Opus 5.5 | offen |
 | 591 | wolke_im_weg | SILVESTER_NEU | Silvesternacht | Eine Wolke verdeckt das Feuerwerk, der Wind pustet sie weg, gerade rechtzeitig zum größten Knall | Opus 5.5 | offen |
 | 592 | kuchen_wunderkerze | SILVESTER_NEU | Silvesternacht | Auf der Silvestertorte brennen Wunderkerzen, die Katze schaut gebannt zu | Opus 5.5 | offen |

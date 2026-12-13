@@ -963,6 +963,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | Der Nachtzug fährt durch den Schnee, ein Kind winkt |
 | [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | Rast mit Tee, ein Eichhörnchen wärmt sich am Becher |
 | [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | Die Katze balanciert über den Ast, der Schnee fällt auf den Hund |
+| [`bagger_schnee`](vorschau/winter/bagger_schnee_64x16_vorschau.gif) | Winter | der Schneepflug schiebt einen Haufen zusammen, die Kinder bauen daraus eine Burg mit Fahne |
+| [`baumhaus`](vorschau/winter/baumhaus_64x16_vorschau.gif) | Winter | aus dem Baumhaus mit Laterne kommt ein Korb mit Keksen am Seil herunter |
+| [`fontaene`](vorschau/silvester/fontaene_64x16_vorschau.gif) | Silvester | drei Kinder tanzen im Kreis um eine sprühende Feuerwerksfontäne |
+| [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | Silvester | das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür |
+| [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | Silvester | jede Linse im Löffel wird zum Taler, neben dem Teller wächst ein goldener Stapel |
+| [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | Silvester | um Mitternacht werfen die Kinder Schneebälle hoch, die wie Feuerwerk platzen |
 
 ## Protokoll der Matrix
 

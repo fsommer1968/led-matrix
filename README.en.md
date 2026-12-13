@@ -960,6 +960,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | the night train runs through the snow while a child waves |
 | [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | a tea break where a squirrel warms its paws on the mug |
 | [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | the cat balances along a branch and snow falls on the dog |
+| [`bagger_schnee`](vorschau/winter/bagger_schnee_64x16_vorschau.gif) | Winter | the snowplough pushes up a heap, the children turn it into a castle with a flag |
+| [`baumhaus`](vorschau/winter/baumhaus_64x16_vorschau.gif) | Winter | a basket of cookies comes down on a rope from the lantern-lit tree house |
+| [`fontaene`](vorschau/silvester/fontaene_64x16_vorschau.gif) | New Year's Eve | three children dance in a circle around a sparkling firework fountain |
+| [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | New Year's Eve | the horse loses a horseshoe, the child hangs it over the stable door for luck |
+| [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | New Year's Eve | every lentil on the spoon turns into a coin, a golden stack grows by the plate |
+| [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | New Year's Eve | at midnight the children throw snowballs up that burst like fireworks |
 
 ## Matrix protocol
 
