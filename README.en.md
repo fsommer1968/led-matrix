@@ -954,6 +954,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | a boat strung with lights glides across the dark lake |
 | [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Grandpa chops wood and the dog brings every log back |
 | [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | snowballs at a tower of tins, the last one hits the snowman |
+| [`schirm_schnee`](vorschau/winter/schirm_schnee_64x16_vorschau.gif) | Winter | snow piles up on the umbrella until it snaps shut |
+| [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | a giant and a tiny snowman in a building race |
+| [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | the wren sings so loud the snow falls off the fence |
+| [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | the night train runs through the snow while a child waves |
 
 ## Matrix protocol
 

@@ -957,6 +957,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | Ein Boot mit Lichterkette gleitet über den dunklen See |
 | [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Opa hackt Holz, der Hund bringt jedes Scheit zurück |
 | [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | Schneebälle auf den Dosenturm, der letzte trifft den Schneemann |
+| [`schirm_schnee`](vorschau/winter/schirm_schnee_64x16_vorschau.gif) | Winter | Auf dem Regenschirm türmt sich Schnee, bis er zuklappt |
+| [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | Ein riesiger und ein winziger Schneemann im Wettbau |
+| [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | Der Zaunkönig singt so laut, dass der Schnee vom Zaun rieselt |
+| [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | Der Nachtzug fährt durch den Schnee, ein Kind winkt |
 
 ## Protokoll der Matrix
 
