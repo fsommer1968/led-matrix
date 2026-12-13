@@ -975,6 +975,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | Silvester | die Kuckucksuhr schlägt Mitternacht, beim letzten Ruf trägt der Kuckuck ein Partyhütchen und wirft Konfetti |
 | [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | Silvester | ein Rabe schnappt dem Kind den Glückspfennig weg, krächzt vor Freude und lässt ihn zurück in seine Hände fallen |
 | [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | Silvester | Nachbarn stehen am Feuerkorb, der Hund wärmt sich davor, bis ihn ein Funke an der Nase kitzelt |
+| [`sternputzer`](vorschau/advent/sternputzer_64x16_vorschau.gif) | Advent | ein Engel poliert die Sterne, der größte wird so blank, dass er davonhüpft |
+| [`rentier_niesen`](vorschau/advent/rentier_niesen_64x16_vorschau.gif) | Advent | das Rentier niest beim Abflug, die Geschenke purzeln in den Schnee und ein Wichtel wirft sie zurück |
+| [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Weihnachten | der Christbaum ist zu hoch, die Spitze biegt sich an der Decke und der Stern landet auf dem Kater |
+| [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Weihnachten | eine Maus wärmt sich an der Adventskerze, der Kater tut, als schliefe er, und rückt dann mit ans Licht |
+| [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann |
+| [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Weihnachten | die Kinder schenken dem frierenden Schneemann einen Schal, und er strahlt |
 
 ## Protokoll der Matrix
 

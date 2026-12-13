@@ -727,12 +727,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 596 | sternputzer | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne mit dem Tuch, einer wird so blank, dass er davonhüpft | Opus 5.5 | offen |
-| 597 | rentier_niesen | FEST_NEU | Beim Weihnachtsmann | Das Rentier niest beim Abflug, alle Geschenke purzeln wieder aus dem Schlitten | Opus 5.5 | offen |
-| 598 | deckenbaum | WEIHNACHT_NEU | Weihnachtsstube | Der Christbaum ist zu hoch für die Stube, die Spitze biegt sich, der Stern rutscht der Katze auf den Kopf | Opus 5.5 | offen |
-| 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | offen |
-| 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | offen |
-| 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | offen |
+| 596 | sternputzer | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne mit dem Tuch, einer wird so blank, dass er davonhüpft | Opus 5.5 | nächste Saison |
+| 597 | rentier_niesen | FEST_NEU | Beim Weihnachtsmann | Das Rentier niest beim Abflug, alle Geschenke purzeln wieder aus dem Schlitten | Opus 5.5 | nächste Saison |
+| 598 | deckenbaum | WEIHNACHT_NEU | Weihnachtsstube | Der Christbaum ist zu hoch für die Stube, die Spitze biegt sich, der Stern rutscht der Katze auf den Kopf | Opus 5.5 | nächste Saison |
+| 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | nächste Saison |
+| 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | nächste Saison |
+| 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | nächste Saison |
 | 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | offen |
 | 603 | glockenseil | FEST_NEU | Im verschneiten Dorf | Der Wichtel zieht am Glockenseil und wird bei jedem Läuten mit in die Höhe gezogen | Opus 5.5 | offen |
 | 604 | krippe_schaf | FEST_NEU | Auf dem Bauernhof | Ein Schaf läuft der Krippe davon, der Hirte sucht es und findet es schlafend unterm Stern | Opus 5.5 | offen |

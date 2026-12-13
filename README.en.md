@@ -972,6 +972,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | New Year's Eve | the cuckoo clock strikes midnight and on the last call the cuckoo wears a party hat and throws confetti |
 | [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | New Year's Eve | a raven snatches the child's lucky penny, caws with joy and drops it right back into the child's hands |
 | [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | New Year's Eve | neighbours stand round the fire basket and the dog warms itself until a spark tickles its nose |
+| [`sternputzer`](vorschau/advent/sternputzer_64x16_vorschau.gif) | Advent | an angel polishes the stars, the biggest gets so shiny it hops away |
+| [`rentier_niesen`](vorschau/advent/rentier_niesen_64x16_vorschau.gif) | Advent | the reindeer sneezes at take-off, the presents tumble into the snow and an elf tosses them back |
+| [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Christmas | the Christmas tree is too tall, its tip bends at the ceiling and the star lands on the cat |
+| [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Christmas | a mouse warms its paws at the Advent candle, the cat pretends to sleep and then joins it |
+| [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | the wind snatches the child's wish list, a robin brings it to Santa |
+| [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Christmas | the children give the shivering snowman a scarf, and he beams |
 
 ## Matrix protocol
 
