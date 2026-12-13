@@ -62,3 +62,4 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
 - 13.12.2026: Auftrag aus der lokalen Sitzung übernommen. Zwölfte Welle: 18 von 30 abgelegt, 12 offen.
   Diese Woche (ab Freitag 11.12.2026 06:00) zählt mit 0 abgelegten Cloud-Motiven.
 - 13.12.2026 19:15: abgelegt 6 (bagger_schnee, baumhaus, fontaene, hufeisen, linsensuppe, schneeball_mitternacht), verworfen 0
+- läuft seit 13.12.2026 20:10
