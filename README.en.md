@@ -904,6 +904,14 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | the wind blows the snowman's hat onto the dog |
 | [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | the pig wallows in the snow as if it were mud |
 | [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | freshly waxed, the sleigh whizzes off without Santa |
+| [`engel_backen`](vorschau/advent/engel_backen_64x16_vorschau.gif) | Advent | angels bake biscuits on a cloud and the flour falls as snow |
+| [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | each evening one more window lights up while the neighbours sing |
+| [`wichtel_streik`](vorschau/advent/wichtel_streik_64x16_vorschau.gif) | Advent | the elves go on strike until a tray of cocoa arrives |
+| [`nikolaus_opa`](vorschau/advent/nikolaus_opa_64x16_vorschau.gif) | Advent | St Nicholas loses his beard and the child recognises Grandpa |
+| [`sterne_putzen`](vorschau/advent/sterne_putzen_64x16_vorschau.gif) | Advent | an angel polishes the stars and the last one shines brightest |
+| [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | a pine-cone elf the children made comes alive and hops away |
+| [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | one biscuit is missing and the elf has crumbs round its mouth |
+| [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | a single snowflake drifts down onto a child's nose |
 
 ## Matrix protocol
 

@@ -907,6 +907,14 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | Der Wind weht dem Schneemann den Hut auf den Hund |
 | [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | Das Schwein suhlt sich im Schnee wie im Schlamm |
 | [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | Frisch gewachst saust der Schlitten ohne den Weihnachtsmann davon |
+| [`engel_backen`](vorschau/advent/engel_backen_64x16_vorschau.gif) | Advent | Engel backen auf der Wolke, das Mehl rieselt als Schnee herab |
+| [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | Jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen |
+| [`wichtel_streik`](vorschau/advent/wichtel_streik_64x16_vorschau.gif) | Advent | Die Wichtel streiken, bis ein Tablett Kakao kommt |
+| [`nikolaus_opa`](vorschau/advent/nikolaus_opa_64x16_vorschau.gif) | Advent | Der Nikolaus verliert den Bart, das Kind erkennt Opa |
+| [`sterne_putzen`](vorschau/advent/sterne_putzen_64x16_vorschau.gif) | Advent | Ein Engel poliert die Sterne, der letzte funkelt am hellsten |
+| [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | Ein gebastelter Zapfenwichtel wird lebendig und hüpft davon |
+| [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | Ein Keks fehlt, der Wichtel hat Krümel am Mund |
+| [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | Eine einzelne Schneeflocke landet auf der Nase des Kindes |
 
 ## Protokoll der Matrix
 

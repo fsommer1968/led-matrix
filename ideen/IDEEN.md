@@ -605,14 +605,14 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 509 | schwein_schnee | WINTER_NEU | Auf dem Bauernhof | Das Hausschwein entdeckt den Schnee und suhlt sich darin wie im Schlamm | Opus 5.5 | nächste Saison |
 | 510 | pferdedecke | WINTER_NEU | Auf dem Bauernhof | Das Pferd bekommt seine Winterdecke, schüttelt sich, und der Schnee fliegt auf den Stallburschen | Opus 5.5 | nächste Saison |
 | 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | nächste Saison |
-| 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | offen |
-| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | offen |
-| 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | offen |
-| 515 | nikolaus_opa | FEST_NEU | Weihnachtsstube | Der Nikolaus verliert beim Bücken den Bart, das Kind erkennt Opa und zwinkert ihm zu | Opus 5.5 | offen |
-| 516 | sterne_putzen | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne am Himmel, einer funkelt danach heller als alle anderen | Opus 5.5 | offen |
-| 517 | zapfenwichtel | FEST_NEU | Weihnachtsstube | Die Kinder basteln aus Tannenzapfen Wichtel, einer wird lebendig und hüpft davon | Opus 5.5 | offen |
-| 518 | kekse_zaehlen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann zählt die Kekse auf dem Teller, einer fehlt, ein Wichtel hat Krümel am Mund | Opus 5.5 | offen |
-| 519 | schneeflocke_einzeln | FEST_NEU | Am Himmel | Eine einzelne große Schneeflocke schwebt herab, dreht sich und landet sacht auf der Nase des Kindes | Opus 5.5 | offen |
+| 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | nächste Saison |
+| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | nächste Saison |
+| 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | nächste Saison |
+| 515 | nikolaus_opa | FEST_NEU | Weihnachtsstube | Der Nikolaus verliert beim Bücken den Bart, das Kind erkennt Opa und zwinkert ihm zu | Opus 5.5 | nächste Saison |
+| 516 | sterne_putzen | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne am Himmel, einer funkelt danach heller als alle anderen | Opus 5.5 | nächste Saison |
+| 517 | zapfenwichtel | FEST_NEU | Weihnachtsstube | Die Kinder basteln aus Tannenzapfen Wichtel, einer wird lebendig und hüpft davon | Opus 5.5 | nächste Saison |
+| 518 | kekse_zaehlen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann zählt die Kekse auf dem Teller, einer fehlt, ein Wichtel hat Krümel am Mund | Opus 5.5 | nächste Saison |
+| 519 | schneeflocke_einzeln | FEST_NEU | Am Himmel | Eine einzelne große Schneeflocke schwebt herab, dreht sich und landet sacht auf der Nase des Kindes | Opus 5.5 | nächste Saison |
 
 ## Heimat-Ergänzung (13.12.2026): Schwarzwald und Breisgau
 
