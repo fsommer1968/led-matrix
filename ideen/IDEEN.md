@@ -554,3 +554,62 @@ Diese sieben sind fertig (Modul, GIF, Vorschau), laufen in dieser Saison aber ni
 | 317 | glueckskarpfen | SILVESTER_NEU | Silvesternacht | Der Karpfen verliert eine Schuppe, im Portemonnaie klimpert es | Opus 5.5 | nächste Saison |
 | 318 | smarthome_licht | SILVESTER_NEU | Silvesternacht | Um Mitternacht blinkt die Lichterkette per App in allen falschen Farben, bis das Update durch ist | Opus 5.5 | nächste Saison |
 | 319 | mitternachtskuss | SILVESTER_NEU | Silvesternacht | Zwei Schneemänner küssen sich um Mitternacht, die Möhrennasen fliegen, ein Hase holt sie | Opus 5.5 | nächste Saison |
+
+## Zehnte Welle (13.12.2026): für die nächste Saison
+
+Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprüft; die guten bekommen den Stand
+„nächste Saison“ und kommen wie die Motive oben erst nächstes Jahr in den Wechselplan, die übrigen werden gelöscht
+(Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 470 | wm_heimkehr | WEIHNACHT_NEU | Beim Weihnachtsmann | Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, die Wichtel jubeln, der Weihnachtsmann schläft im Stehen ein | Opus 5.5 | nächste Saison |
+| 471 | weihnachtsschnee | WEIHNACHT_NEU | Im verschneiten Dorf | Am ersten Feiertag fällt endlich Schnee, die Kinder rennen hinaus und fangen Flocken | Opus 5.5 | nächste Saison |
+| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | offen |
+| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | offen |
+| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | offen |
+| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | offen |
+| 476 | engel_feierabend | WEIHNACHT_NEU | Am Himmel | Nach der Heiligen Nacht legen sich die Engel auf eine Wolke und schlafen, einer schnarcht Sternchen | Opus 5.5 | nächste Saison |
+| 477 | krippenbesuch | WEIHNACHT_NEU | Heilige Nacht | Hase, Fuchs und Schaf kommen in der Nacht in den Stall und legen sich friedlich zur Krippe | Opus 5.5 | nächste Saison |
+| 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | nächste Saison |
+| 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | nächste Saison |
+| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | offen |
+| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | offen |
+| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | offen |
+| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | offen |
+| 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | offen |
+| 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | offen |
+| 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | offen |
+| 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | offen |
+| 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | offen |
+| 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | offen |
+| 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | offen |
+| 491 | letzte_sonne | SILVESTER_NEU | Zwischen den Jahren | Die letzte Sonne des Jahres geht hinter den Bergen unter, ein Wanderer winkt ihr nach | Opus 5.5 | offen |
+| 492 | raketenkiste | SILVESTER_NEU | Silvesternacht | Opa stolpert mit der Raketenkiste, alle Raketen liegen im Schnee, der Hund apportiert eine | Opus 5.5 | offen |
+| 493 | pinguin_silvester | SILVESTER_NEU | Silvesternacht | Am Südpol feiern die Pinguine Silvester, aus dem Eisloch springen Fische als Konfetti | Opus 5.5 | offen |
+| 494 | nordlicht_neujahr | SILVESTER_NEU | Silvesternacht | Eisbären schauen dem Nordlicht zu, um Mitternacht mischt sich ein Feuerwerk hinein | Opus 5.5 | offen |
+| 495 | boeller_faehnchen | SILVESTER_NEU | Silvesternacht | Der Nachbar zündet den größten Kracher der Straße, heraus kommt nur ein kleines Fähnchen mit der neuen Jahreszahl | Opus 5.5 | offen |
+| 496 | jahreskerze | SILVESTER_NEU | Silvesternacht | Um Mitternacht pustet die Familie die Kerze des alten Jahres aus und zündet eine neue an | Opus 5.5 | offen |
+| 497 | ueber_den_zaun | SILVESTER_NEU | Silvesternacht | Zwei Nachbarn stoßen über den Gartenzaun an, die Gläser klingen, der Schnee rutscht vom Zaun | Opus 5.5 | offen |
+| 498 | schneewipfel | WINTER_NEU | Tiere im Winterwald | Das Eichhörnchen springt von Tanne zu Tanne, jedes Mal fällt Schnee herab und begräbt den Fuchs darunter | Opus 5.5 | offen |
+| 499 | eishockey_teich | WINTER_NEU | Kinder im Schnee | Kinder spielen Eishockey auf dem Teich, der Puck fliegt in den Schnee, der Hund bringt ihn zurück | Opus 5.5 | offen |
+| 500 | baum_schuetteln | WINTER_NEU | Kinder im Schnee | Das Kind schüttelt den verschneiten Baum, der ganze Schnee fällt auf Papa | Opus 5.5 | offen |
+| 501 | vogeltraenke | WINTER_NEU | Tiere im Winterwald | Ein Spatz will baden, doch die Vogeltränke ist gefroren, er schlittert über das Eis | Opus 5.5 | offen |
+| 502 | hundegespann | WINTER_NEU | Im hohen Norden | Das Hundegespann wartet ungeduldig, beim Startsignal springen alle los, der Fahrer fällt hinten herunter | Opus 5.5 | offen |
+| 503 | hase_schneehoehle | WINTER_NEU | Tiere im Winterwald | Der Hase gräbt sich eine Schneehöhle, der Fuchs schnuppert vorbei, der Hase lugt heraus | Opus 5.5 | offen |
+| 504 | tiger_schnee | WINTER_NEU | Tiere im Winterwald | Ein Tiger sieht zum ersten Mal Schnee, schnuppert, springt hinein und wälzt sich | Opus 5.5 | offen |
+| 505 | schneemann_schatten | WINTER_NEU | Im verschneiten Dorf | Die Sonne kommt heraus, der Schneemann hüpft Stück für Stück in den Schatten des Baumes | Opus 5.5 | offen |
+| 506 | rehkitz_spiel | WINTER_NEU | Tiere im Winterwald | Zwei junge Rehe springen im Schnee übermütig umeinander, bis die Mutter ruft | Opus 5.5 | offen |
+| 507 | schneemann_hut | WINTER_NEU | Kinder im Schnee | Der Wind weht dem Schneemann den Hut fort, ein Kind rennt hinterher, der Hut landet auf dem Hund | Opus 5.5 | offen |
+| 508 | welpe_versinkt | WINTER_NEU | Kinder im Schnee | Der Welpe springt in den Schneehaufen und verschwindet, nur der Schwanz wedelt heraus | Opus 5.5 | offen |
+| 509 | schwein_schnee | WINTER_NEU | Auf dem Bauernhof | Das Hausschwein entdeckt den Schnee und suhlt sich darin wie im Schlamm | Opus 5.5 | offen |
+| 510 | pferdedecke | WINTER_NEU | Auf dem Bauernhof | Das Pferd bekommt seine Winterdecke, schüttelt sich, und der Schnee fliegt auf den Stallburschen | Opus 5.5 | offen |
+| 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | offen |
+| 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | offen |
+| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | offen |
+| 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | offen |
+| 515 | nikolaus_opa | FEST_NEU | Weihnachtsstube | Der Nikolaus verliert beim Bücken den Bart, das Kind erkennt Opa und zwinkert ihm zu | Opus 5.5 | offen |
+| 516 | sterne_putzen | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne am Himmel, einer funkelt danach heller als alle anderen | Opus 5.5 | offen |
+| 517 | zapfenwichtel | FEST_NEU | Weihnachtsstube | Die Kinder basteln aus Tannenzapfen Wichtel, einer wird lebendig und hüpft davon | Opus 5.5 | offen |
+| 518 | kekse_zaehlen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann zählt die Kekse auf dem Teller, einer fehlt, ein Wichtel hat Krümel am Mund | Opus 5.5 | offen |
+| 519 | schneeflocke_einzeln | FEST_NEU | Am Himmel | Eine einzelne große Schneeflocke schwebt herab, dreht sich und landet sacht auf der Nase des Kindes | Opus 5.5 | offen |

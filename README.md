@@ -837,6 +837,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`glueckskarpfen`](vorschau/silvester/glueckskarpfen_64x16_vorschau.gif) | Silvester | Eine Karpfenschuppe im Portemonnaie, und es klimpert |
 | [`smarthome_licht`](vorschau/advent/smarthome_licht_64x16_vorschau.gif) | Silvester | Die Lichterkette per App blinkt um Mitternacht falsch |
 | [`mitternachtskuss`](vorschau/silvester/mitternachtskuss_64x16_vorschau.gif) | Silvester | Zwei Schneemänner küssen sich, die Möhrennasen fliegen |
+| [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Weihnachten | Der Schlitten landet, der Weihnachtsmann schläft im Stehen ein |
+| [`weihnachtsschnee`](vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif) | Weihnachten | Am ersten Feiertag fällt endlich Schnee, die Kinder tanzen |
+| [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Weihnachten | Drei müde Engel schlafen auf einer Wolke, einer schnarcht Sternchen |
+| [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Weihnachten | Hase, Fuchs und Schaf legen sich friedlich zur Krippe |
+| [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Weihnachten | Das Geschenk für den Schneemann: eine prächtige neue Möhre |
+| [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann nimmt ein dampfendes Fußbad und nickt ein |
 
 ## Protokoll der Matrix
 

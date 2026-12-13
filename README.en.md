@@ -835,6 +835,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`glueckskarpfen`](vorschau/silvester/glueckskarpfen_64x16_vorschau.gif) | New Year's Eve | a carp scale in the wallet, and coins jingle |
 | [`smarthome_licht`](vorschau/advent/smarthome_licht_64x16_vorschau.gif) | New Year's Eve | the app-controlled fairy lights blink wrongly at midnight |
 | [`mitternachtskuss`](vorschau/silvester/mitternachtskuss_64x16_vorschau.gif) | New Year's Eve | two snowmen kiss, their carrot noses fly off |
+| [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Christmas | the sleigh lands, Santa falls asleep standing up |
+| [`weihnachtsschnee`](vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif) | Christmas | snow at last on Christmas Day, the children dance |
+| [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Christmas | three tired angels sleep on a cloud, one snores little stars |
+| [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Christmas | a hare, a fox and a sheep settle peacefully by the manger |
+| [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Christmas | the snowman's present: a splendid new carrot nose |
+| [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Christmas | Santa takes a steaming foot bath and dozes off |
 
 ## Matrix protocol
 
