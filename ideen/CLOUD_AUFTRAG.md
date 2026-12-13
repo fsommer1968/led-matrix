@@ -3,27 +3,26 @@
 Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `ideen/IDEEN.md` für die
 **nächste** Saison und legt sie auf GitHub ab. Auf die Matrix kommt davon nichts: einspielen ist hier verboten.
 
-## Was ein Lauf tut
+## Was ein Lauf tut (stündlich, Dauerbetrieb)
 
-1. `pip install pillow` (sonst nichts nachinstallieren).
-2. In `ideen/IDEEN.md` die Zeilen suchen, die auf `| Opus 5.5 | offen |` enden. Gibt es keine mehr:
-   nichts bauen, keine neue Welle anlegen, in den Verlauf unten „fertig, nichts mehr offen“ schreiben, committen, Ende.
-3. Höchstens **sechs** dieser Motive nehmen (von oben nach unten) und je ein Modul `animationen/NAME.py` schreiben.
-4. Bauen, messen, ansehen, nachbessern (siehe unten). Was nach zwei Nachbesserungen nicht gut aussieht: Modul,
+1. `pip install pillow` (sonst nichts nachinstallieren). `git pull` auf `main`.
+2. **Wochengrenze prüfen:** Im Verlauf unten die abgelegten Motive der laufenden Woche zählen (Woche = Freitag 06:00
+   bis Freitag 06:00 deutscher Zeit). Sind es schon **36 oder mehr**: nichts bauen, nichts committen, Ende.
+3. In `ideen/IDEEN.md` die Zeilen suchen, die auf `| Opus 5.5 | offen |` enden.
+4. **Keine offen? Neue Welle anlegen:** 30 neue Ideen als neuer Abschnitt „## N. Welle (TT.MM.JJJJ): für die nächste
+   Saison“ am Ende von IDEEN.md, im Aufbau wie die zwölfte Welle (fortlaufende Nr., Tabellenzeilen auf
+   `| Opus 5.5 | offen |`). Mischung etwa 10 Advent/Weihnachten, 10 Winter, 10 Silvester. Jeder Name muss neu sein:
+   gegen IDEEN.md, `animationen/` und `pi/plan_erzeugen.py` prüfen. Jede Idee ist eine kleine Geschichte mit Wendung,
+   die ohne Text verständlich ist und mit den vorhandenen Figuren (`szene.bk.FIGUREN`) baubar ist. Keine Orte,
+   keine echten Personen. Committen und pushen, dann weiter mit Schritt 5.
+5. Höchstens **sechs** offene Motive nehmen (von oben nach unten), dabei die Wochengrenze nicht überschreiten,
+   und je ein Modul `animationen/NAME.py` schreiben.
+6. Bauen, messen, ansehen, nachbessern (siehe unten). Was nach zwei Nachbesserungen nicht gut aussieht: Modul,
    GIF und Vorschau löschen und die IDEEN-Zeile auf `| Opus 5.5 | verworfen |` setzen.
-5. Die guten mit `python3 werkzeug/naechste_saison.py TEXTE.json` ablegen (setzt den Stand, ergänzt beide READMEs,
+7. Die guten mit `python3 werkzeug/naechste_saison.py TEXTE.json` ablegen (setzt den Stand, ergänzt beide READMEs,
    prüft auf private Daten, committet und pusht nach `main`).
-6. Unten im Verlauf eine Zeile anhängen: Datum, Uhrzeit, abgelegte und verworfene Namen. Committen und pushen.
-
-## Harte Regeln
-
-- **Nie einspielen**, nie den Pi ansprechen, nichts in `pi/` ändern, nichts unter `lokal/` anlegen oder lesen.
-- Keine neuen Wellen und keine neuen Ideen anlegen. Neue Wellen beschließt nur der Besitzer des Repos.
-- Keine Namen echter Personen, keine Orte außer den schon in IDEEN.md stehenden, keine Adressen, keine Pfade.
-- Nur eigene Dateien committen: die neuen Module, ihre GIFs und Vorschauen, IDEEN.md, die READMEs, dieser Verlauf
-  und neue Hilfsmodule `animationen/_*.py`. Fremde Änderungen nicht anfassen.
-- Commits enden mit `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
-- Pro Lauf höchstens sechs Motive. Lieber ein Motiv verwerfen als ein schwaches ablegen.
+8. Unten im Verlauf eine Zeile anhängen: `- TT.MM.JJJJ HH:MM: abgelegt N (Namen), verworfen M (Namen)`.
+   Committen und pushen. Scheitert ein Push nach `main`: nichts erzwingen, den Fehler im Abschlussbericht nennen.
 
 ## So entsteht ein Motiv
 
@@ -57,3 +56,4 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
 ## Verlauf
 
 - 13.12.2026: Auftrag aus der lokalen Sitzung übernommen. Zwölfte Welle: 18 von 30 abgelegt, 12 offen.
+  Diese Woche (ab Freitag 11.12.2026 06:00) zählt mit 0 abgelegten Cloud-Motiven.
