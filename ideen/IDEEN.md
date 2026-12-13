@@ -675,9 +675,9 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 557 | zeiger_schieben | SILVESTER_NEU | Silvesternacht | Das Kind schiebt heimlich den Uhrzeiger vor, damit früher Mitternacht ist, Opa schiebt ihn zurück | Opus 5.5 | nächste Saison |
 | 558 | himmelsschrift | SILVESTER_NEU | Silvesternacht | Die Raketen schreiben „Prosit“ in Funken an den Himmel | Opus 5.5 | nächste Saison |
 | 559 | marienkaefer | SILVESTER_NEU | Silvesternacht | Ein Glücks-Marienkäfer fliegt durch das Zimmer und landet auf der Nase des Hundes | Opus 5.5 | nächste Saison |
-| 560 | partyhuetchen | SILVESTER_NEU | Silvesternacht | Alle setzen Partyhütchen auf, der Hund bekommt auch eines und frisst es auf | Opus 5.5 | offen |
-| 561 | neujahrspost | SILVESTER_NEU | Silvesternacht | Eine Taube bringt am Neujahrsmorgen eine Glückwunschkarte und klopft ans Fenster | Opus 5.5 | offen |
-| 562 | wunderkerzen_herz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein leuchtendes Herz in die Nacht | Opus 5.5 | offen |
-| 563 | jahreszeiten_rueckblick | SILVESTER_NEU | Silvesternacht | Zum Jahresende ziehen die Jahreszeiten noch einmal am Fenster vorbei: Blüten, Sonne, Laub, Schnee | Opus 5.5 | offen |
-| 564 | maus_rakete | SILVESTER_NEU | Silvesternacht | Die Maus zählt den Countdown für ihre eigene winzige Rakete, die puffend ein Fünkchen versprüht | Opus 5.5 | offen |
-| 565 | eisbaer_feuerwerk | SILVESTER_NEU | Im hohen Norden | Über dem Packeis leuchtet ein Feuerwerk, Eisbär und Junges schauen staunend nach oben | Opus 5.5 | offen |
+| 560 | partyhuetchen | SILVESTER_NEU | Silvesternacht | Alle setzen Partyhütchen auf, der Hund bekommt auch eines und frisst es auf | Opus 5.5 | nächste Saison |
+| 561 | neujahrspost | SILVESTER_NEU | Silvesternacht | Eine Taube bringt am Neujahrsmorgen eine Glückwunschkarte und klopft ans Fenster | Opus 5.5 | nächste Saison |
+| 562 | wunderkerzen_herz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein leuchtendes Herz in die Nacht | Opus 5.5 | nächste Saison |
+| 563 | jahreszeiten_rueckblick | SILVESTER_NEU | Silvesternacht | Zum Jahresende ziehen die Jahreszeiten noch einmal am Fenster vorbei: Blüten, Sonne, Laub, Schnee | Opus 5.5 | nächste Saison |
+| 564 | maus_rakete | SILVESTER_NEU | Silvesternacht | Die Maus zählt den Countdown für ihre eigene winzige Rakete, die puffend ein Fünkchen versprüht | Opus 5.5 | nächste Saison |
+| 565 | eisbaer_feuerwerk | SILVESTER_NEU | Im hohen Norden | Über dem Packeis leuchtet ein Feuerwerk, Eisbär und Junges schauen staunend nach oben | Opus 5.5 | nächste Saison |

@@ -939,6 +939,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | Silvester | Das Kind schiebt die Uhr vor, Opa schiebt zurück, dann ist zwölf |
 | [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | Silvester | Raketen schreiben „Prosit“ in Funken an den Himmel |
 | [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | Silvester | Ein Glücks-Marienkäfer landet auf der Nase des Hundes |
+| [`partyhuetchen`](vorschau/silvester/partyhuetchen_64x16_vorschau.gif) | Silvester | Alle tragen Partyhütchen, der Hund frisst seines auf |
+| [`neujahrspost`](vorschau/silvester/neujahrspost_64x16_vorschau.gif) | Silvester | Eine Taube bringt eine Neujahrskarte mit Herz und Klee |
+| [`wunderkerzen_herz`](vorschau/silvester/wunderkerzen_herz_64x16_vorschau.gif) | Silvester | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht |
+| [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | Silvester | Die vier Jahreszeiten ziehen noch einmal am Fenster vorbei |
+| [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | Silvester | Die Maus zählt den Countdown für ihre winzige Rakete |
+| [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | Silvester | Eisbärin und Junges sehen ein Feuerwerk über dem Packeis |
 
 ## Protokoll der Matrix
 

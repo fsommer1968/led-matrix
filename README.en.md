@@ -936,6 +936,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | New Year's Eve | the child moves the clock forward, Grandpa moves it back, then it's midnight |
 | [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | New Year's Eve | rockets write “Prosit” in sparks across the sky |
 | [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | New Year's Eve | a lucky ladybird lands on the dog's nose |
+| [`partyhuetchen`](vorschau/silvester/partyhuetchen_64x16_vorschau.gif) | New Year's Eve | everyone wears party hats and the dog eats his |
+| [`neujahrspost`](vorschau/silvester/neujahrspost_64x16_vorschau.gif) | New Year's Eve | a dove brings a New Year card with a heart and a clover |
+| [`wunderkerzen_herz`](vorschau/silvester/wunderkerzen_herz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart in the night with sparklers |
+| [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | New Year's Eve | the four seasons pass by the window one last time |
+| [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | New Year's Eve | a mouse counts down for her tiny rocket |
+| [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a polar bear and her cub watch fireworks over the pack ice |
 
 ## Matrix protocol
 
