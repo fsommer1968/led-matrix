@@ -620,16 +620,16 @@ Zehn weitere Heimatmotive für diese Saison (Liste HEIMAT, laufen in allen Absch
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 520 | muensterturm | HEIMAT | Breisgau | Über den verschneiten Dächern der Altstadt ragt der Münsterturm, die Glocken läuten, Tauben flattern auf | Opus 5.5 | offen |
-| 521 | baechle | HEIMAT | Breisgau | Ein Fremder tritt aus Versehen ins Bächle, und schon steigt ein Herz auf – wer hineintritt, heiratet hier | Opus 5.5 | offen |
-| 522 | schildermaler | HEIMAT | Schwarzwald | Der Schildermaler bemalt das Schild einer Kuckucksuhr: Blumen, Tannen, ein Hirsch, zuletzt das Zifferblatt – dann ruft der Kuckuck | Opus 5.5 | offen |
-| 523 | rebschnitt | HEIMAT | Breisgau | Im verschneiten Weinberg am Kaiserstuhl schneidet der Winzer die Reben, die Raben schauen zu | Opus 5.5 | offen |
-| 524 | fasnet_abstauben | HEIMAT | Schwarzwald | Das Narrenhäs wird vom Dachboden geholt und ausgeschüttelt, die Holzmaske grinst, und schon juckt es den Narren | Opus 5.5 | offen |
-| 525 | ravennaschlucht | HEIMAT | Schwarzwald | Weihnachtsmarkt unten in der Schlucht: die Buden leuchten, hoch oben fährt der Zug über den Viadukt | Opus 5.5 | offen |
-| 526 | vesperbrett | HEIMAT | Schwarzwald | Nach dem Holzmachen gibt es Vesper: Speck, Bauernbrot und Most, der Hund wartet auf die Schwarte | Opus 5.5 | offen |
-| 527 | hirschsprung | HEIMAT | Schwarzwald | Im Höllental setzt der Hirsch mit einem gewaltigen Sprung über die enge Schlucht, tief unten fährt der Zug | Opus 5.5 | offen |
-| 528 | badnerlied | HEIMAT | Breisgau | Die Kapelle stimmt das Badnerlied an, der ganze Saal steht auf und singt mit, sogar der Hund | Opus 5.5 | offen |
-| 529 | christbaum_schlagen | HEIMAT | Schwarzwald | Die Familie schlägt den Christbaum selbst im verschneiten Wald und zieht ihn auf dem Schlitten heim | Opus 5.5 | offen |
+| 520 | muensterturm | HEIMAT | Breisgau | Über den verschneiten Dächern der Altstadt ragt der Münsterturm, die Glocken läuten, Tauben flattern auf | Opus 5.5 | eingespielt |
+| 521 | baechle | HEIMAT | Breisgau | Ein Fremder tritt aus Versehen ins Bächle, und schon steigt ein Herz auf – wer hineintritt, heiratet hier | Opus 5.5 | eingespielt |
+| 522 | schildermaler | HEIMAT | Schwarzwald | Der Schildermaler bemalt das Schild einer Kuckucksuhr: Blumen, Tannen, ein Hirsch, zuletzt das Zifferblatt – dann ruft der Kuckuck | Opus 5.5 | eingespielt |
+| 523 | rebschnitt | HEIMAT | Breisgau | Im verschneiten Weinberg am Kaiserstuhl schneidet der Winzer die Reben, die Raben schauen zu | Opus 5.5 | eingespielt |
+| 524 | fasnet_abstauben | HEIMAT | Schwarzwald | Das Narrenhäs wird vom Dachboden geholt und ausgeschüttelt, die Holzmaske grinst, und schon juckt es den Narren | Opus 5.5 | eingespielt |
+| 525 | ravennaschlucht | HEIMAT | Schwarzwald | Weihnachtsmarkt unten in der Schlucht: die Buden leuchten, hoch oben fährt der Zug über den Viadukt | Opus 5.5 | eingespielt |
+| 526 | vesperbrett | HEIMAT | Schwarzwald | Nach dem Holzmachen gibt es Vesper: Speck, Bauernbrot und Most, der Hund wartet auf die Schwarte | Opus 5.5 | eingespielt |
+| 527 | hirschsprung | HEIMAT | Schwarzwald | Im Höllental setzt der Hirsch mit einem gewaltigen Sprung über die enge Schlucht, tief unten fährt der Zug | Opus 5.5 | eingespielt |
+| 528 | badnerlied | HEIMAT | Breisgau | Die Kapelle stimmt das Badnerlied an, der ganze Saal steht auf und singt mit, sogar der Hund | Opus 5.5 | eingespielt |
+| 529 | christbaum_schlagen | HEIMAT | Schwarzwald | Die Familie schlägt den Christbaum selbst im verschneiten Wald und zieht ihn auf dem Schlitten heim | Opus 5.5 | eingespielt |
 
 ## Heimat-Ergänzung (13.12.2026): Elztal
 
@@ -637,9 +637,9 @@ Sechs Motive aus dem Elztal für diese Saison (Liste HEIMAT).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 530 | kastelburg | HEIMAT | Elztal | Ein Fackelzug steigt durch den Schnee hinauf zur Burgruine über der Stadt, oben sammeln sich die Lichter | Opus 5.5 | offen |
-| 531 | kandelhexe | HEIMAT | Elztal | In der Winternacht fliegt eine Hexe auf dem Besen über den verschneiten Kandel und lässt Schnee rieseln | Opus 5.5 | offen |
-| 532 | orgelbauer | HEIMAT | Elztal | Der Orgelbauer stimmt Pfeife für Pfeife, jeder Ton höher – beim höchsten heult der Hund mit | Opus 5.5 | offen |
-| 533 | edelsteinschleifer | HEIMAT | Elztal | Der Edelsteinschleifer hält einen Kristall an die Schleifscheibe, Funken sprühen, zum Schluss funkelt der fertige Stein | Opus 5.5 | offen |
-| 534 | elztalbahn | HEIMAT | Elztal | Der rote Zug fährt durch das verschneite Tal an der Elz entlang, ein Kind winkt | Opus 5.5 | offen |
-| 535 | elz_enten | HEIMAT | Elztal | Enten paddeln auf der Elz zwischen treibenden Eisschollen, eine fährt auf einer Scholle mit | Opus 5.5 | offen |
+| 530 | kastelburg | HEIMAT | Elztal | Ein Fackelzug steigt durch den Schnee hinauf zur Burgruine über der Stadt, oben sammeln sich die Lichter | Opus 5.5 | eingespielt |
+| 531 | kandelhexe | HEIMAT | Elztal | In der Winternacht fliegt eine Hexe auf dem Besen über den verschneiten Kandel und lässt Schnee rieseln | Opus 5.5 | eingespielt |
+| 532 | orgelbauer | HEIMAT | Elztal | Der Orgelbauer stimmt Pfeife für Pfeife, jeder Ton höher – beim höchsten heult der Hund mit | Opus 5.5 | eingespielt |
+| 533 | edelsteinschleifer | HEIMAT | Elztal | Der Edelsteinschleifer hält einen Kristall an die Schleifscheibe, Funken sprühen, zum Schluss funkelt der fertige Stein | Opus 5.5 | eingespielt |
+| 534 | elztalbahn | HEIMAT | Elztal | Der rote Zug fährt durch das verschneite Tal an der Elz entlang, ein Kind winkt | Opus 5.5 | eingespielt |
+| 535 | elz_enten | HEIMAT | Elztal | Enten paddeln auf der Elz zwischen treibenden Eisschollen, eine fährt auf einer Scholle mit | Opus 5.5 | eingespielt |
