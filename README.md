@@ -927,6 +927,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | Vier Kerzen brennen um die Wette, die kleinste hält am längsten |
 | [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | Die Vogelscheuche bekommt eine Mütze, drei Krähen setzen sich drauf |
 | [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | Der Rauch aus dem Schornstein wird zu Hase, Fisch und Vogel |
+| [`fuchs_eingerollt`](vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif) | Winter | Der Fuchs rollt sich ein und wird langsam eingeschneit |
+| [`schattenspiel`](vorschau/winter/schattenspiel_64x16_vorschau.gif) | Winter | Im Kerzenschein tanzen Hase, Vogel und Hund als Schatten |
+| [`bergecho`](vorschau/winter/bergecho_64x16_vorschau.gif) | Winter | Das Echo kommt zweimal zurück, beim dritten Mal ruft ein Steinbock |
+| [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | Ein Marshmallow fängt Feuer und schmeckt trotzdem am besten |
+| [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | Das dick eingepackte Kind kullert den Hang hinunter |
+| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | Ein Radfahrer im Neuschnee landet kopfüber im Schneehaufen |
 
 ## Protokoll der Matrix
 

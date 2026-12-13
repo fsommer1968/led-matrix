@@ -924,6 +924,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | four candles race to burn down and the smallest lasts longest |
 | [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | the scarecrow gets a hat and three crows settle on it |
 | [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | chimney smoke turns into a hare, a fish and a bird |
+| [`fuchs_eingerollt`](vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif) | Winter | the fox curls up and is slowly snowed under |
+| [`schattenspiel`](vorschau/winter/schattenspiel_64x16_vorschau.gif) | Winter | by candlelight a hare, a bird and a dog dance as shadows |
+| [`bergecho`](vorschau/winter/bergecho_64x16_vorschau.gif) | Winter | the echo comes back twice, the third time an ibex answers |
+| [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | a marshmallow catches fire and still tastes the best |
+| [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | the well-wrapped child rolls down the slope like a ball |
+| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | a cyclist in fresh snow ends up head first in a snowdrift |
 
 ## Matrix protocol
 

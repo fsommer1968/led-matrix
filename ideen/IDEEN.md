@@ -663,12 +663,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | nächste Saison |
 | 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | nächste Saison |
 | 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | nächste Saison |
-| 548 | fuchs_eingerollt | WINTER_NEU | Tiere im Winterwald | Der Fuchs rollt sich ein, deckt sich mit dem Schwanz zu, und der Schnee deckt ihn ganz zu | Opus 5.5 | offen |
-| 549 | schattenspiel | WINTER_NEU | Weihnachtsstube | Im Kerzenschein macht das Kind Schattenfiguren an der Wand: Hase, Vogel, Hund | Opus 5.5 | offen |
-| 550 | bergecho | WINTER_NEU | In den Bergen | Das Kind ruft vom Gipfel, das Echo kommt dreimal zurück, das dritte Mal antwortet ein Steinbock | Opus 5.5 | offen |
-| 551 | marshmallows | WINTER_NEU | Kinder im Schnee | Am Lagerfeuer rösten die Kinder Marshmallows, einer fängt Feuer und wird ausgepustet | Opus 5.5 | offen |
-| 552 | dick_eingepackt | WINTER_NEU | Kinder im Schnee | Das Kind ist so dick eingepackt, dass es nicht mehr laufen kann und den Hang hinunterrollt | Opus 5.5 | offen |
-| 553 | fahrrad_schnee | WINTER_NEU | Im verschneiten Dorf | Ein Radfahrer fährt Schlangenlinien durch den Neuschnee und landet weich im Schneehaufen | Opus 5.5 | offen |
+| 548 | fuchs_eingerollt | WINTER_NEU | Tiere im Winterwald | Der Fuchs rollt sich ein, deckt sich mit dem Schwanz zu, und der Schnee deckt ihn ganz zu | Opus 5.5 | nächste Saison |
+| 549 | schattenspiel | WINTER_NEU | Weihnachtsstube | Im Kerzenschein macht das Kind Schattenfiguren an der Wand: Hase, Vogel, Hund | Opus 5.5 | nächste Saison |
+| 550 | bergecho | WINTER_NEU | In den Bergen | Das Kind ruft vom Gipfel, das Echo kommt dreimal zurück, das dritte Mal antwortet ein Steinbock | Opus 5.5 | nächste Saison |
+| 551 | marshmallows | WINTER_NEU | Kinder im Schnee | Am Lagerfeuer rösten die Kinder Marshmallows, einer fängt Feuer und wird ausgepustet | Opus 5.5 | nächste Saison |
+| 552 | dick_eingepackt | WINTER_NEU | Kinder im Schnee | Das Kind ist so dick eingepackt, dass es nicht mehr laufen kann und den Hang hinunterrollt | Opus 5.5 | nächste Saison |
+| 553 | fahrrad_schnee | WINTER_NEU | Im verschneiten Dorf | Ein Radfahrer fährt Schlangenlinien durch den Neuschnee und landet weich im Schneehaufen | Opus 5.5 | nächste Saison |
 | 554 | katze_fenster | WINTER_NEU | Weihnachtsstube | Die Katze sitzt am Fenster und tatzt nach den Schneeflocken auf der anderen Seite der Scheibe | Opus 5.5 | offen |
 | 555 | hamster_backen | WINTER_NEU | Tiere im Winterwald | Die Maus stopft sich für den Winter die Backen so voll, dass sie nicht mehr ins Loch passt | Opus 5.5 | offen |
 | 556 | feuerwerk_see | SILVESTER_NEU | Silvesternacht | Das Feuerwerk spiegelt sich im stillen See, die Ente schaut erst nach oben, dann nach unten | Opus 5.5 | offen |
