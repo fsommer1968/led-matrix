@@ -236,6 +236,19 @@ class Regie(unittest.TestCase):
             self.assertEqual(os.listdir(d), [])
 
 
+class RegieTakt(unittest.TestCase):
+    def test_wortlaut_bei_viertelstunde_wie_bisher(self):
+        text = mr.auftrag(dt.date(2026, 12, 11), None, {"kamin": "Kamin"}, 8, 20, minuten=15)[0]["content"]
+        self.assertIn("zeigt jede Viertelstunde eine andere Animation", text)
+        self.assertIn("Aus keiner Welt mehr als vier im ganzen Programm", text)
+
+    def test_andere_takte(self):
+        text = mr.auftrag(dt.date(2026, 12, 11), None, {"kamin": "Kamin"}, 8, 20, minuten=10)[0]["content"]
+        self.assertIn("zeigt alle 10 Minuten eine andere Animation", text)
+        self.assertIn("mehr als sechs im ganzen", text)
+        self.assertEqual((mr.je_welt(30), mr.je_welt(5), mr.takt_wort(30)), (2, 12, "jede halbe Stunde"))
+
+
 class Waechter(unittest.TestCase):
     ZEITEN = ["06:30", "16:15", "16:30"]
 
@@ -268,6 +281,18 @@ class Waechter(unittest.TestCase):
                   {"tag": "2026-12-11", "plan": {"16:15": "../kamin"}}, {"tag": "2026-12-11", "plan": {"16:15": 5}},
                   {"tag": "2026-12-11", "plan": {"16:15": "gibt_es_nicht"}}):
             self.assertIsNone(self.gif("16:15", p), p)
+
+    def test_programm_aus_anderem_takt_gilt_nicht(self):
+        p = {"tag": "2026-12-11", "plan": {"16:15": "kamin", "16:45": "kamin"}}      # 16:45 gibt es im Takt nicht
+        self.assertIsNone(self.gif("16:15", p))
+
+    def test_takt(self):
+        viertel = [f"{h:02d}:{m:02d}" for h in range(24) for m in (0, 15, 30, 45)]
+        self.assertEqual(mw.takt_minuten(viertel), 15)
+        self.assertEqual(mw.takt_minuten(["05:30", "15:00"]), None)
+        self.assertIsNone(mw.takt_warnung(viertel, "15"))
+        self.assertIsNone(mw.takt_warnung(viertel, ""))                     # ohne Angabe: nichts zu prüfen
+        self.assertIn("alle 15 min", mw.takt_warnung(viertel, "10"))
 
     def test_phasenbeginn_geht_vor(self):
         p = {"tag": "2026-12-11", "plan": {"16:15": "kamin"}}

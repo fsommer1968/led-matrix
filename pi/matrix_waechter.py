@@ -54,6 +54,9 @@ NEUSTART_ABSTAND = int(os.environ.get("MATRIX_NEUSTART_ABSTAND", "900"))
 GIFS = os.environ.get("MATRIX_GIFS", "").split()
 GIF_ORDNER = os.environ.get("MATRIX_GIF_ORDNER", "/opt/matrix/gifs")
 GIF_WECHSEL = os.environ.get("MATRIX_GIF_WECHSEL", "15:00").split()
+# Takt, aus dem plan_erzeugen.py MATRIX_GIF_WECHSEL und die Listen gerechnet hat (13.12.2026); passt er
+# nicht zu MATRIX_GIF_WECHSEL, wurde er nur hier geändert – dann meldet der Wächter das beim Start.
+WECHSEL_MINUTEN = os.environ.get("MATRIX_WECHSEL_MINUTEN", "").strip().strip('"')
 GIFS_START = os.environ.get("MATRIX_GIFS_START", "2026-11-23 15:00")
 # Weitere Phasen: MATRIX_GIFS_2 ab MATRIX_GIFS_2_AB, MATRIX_GIFS_3 ab MATRIX_GIFS_3_AB … (z. B.
 # Silvester ab 27.12., Neujahrsgruß ab 31.12. 23:58:40). Ein Phasenbeginn wird sekundengenau
@@ -256,6 +259,8 @@ def regie_gif(jetzt=None, wechsel=None, pfad=None):
             programm = json.load(f)
         if not vorbei or programm["tag"] != jetzt.date().isoformat():
             return None
+        if not set(programm["plan"]) <= {z.strftime("%H:%M") for z in _uhrzeiten(wechsel or GIF_WECHSEL)}:
+            return None                         # Programm aus einem anderen Takt: bis zur neuen Regie gilt der Plan
         name = programm["plan"].get(vorbei[-1].strftime("%H:%M"))
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         return None
@@ -313,6 +318,22 @@ async def schlafen(sekunden, sonder):
         if sonder_gif() != sonder:
             return
         await asyncio.sleep(min(1.0, rest))
+
+
+def takt_minuten(zeiten):
+    """Gleichmäßiger Abstand der Wechselzeiten in Minuten oder None."""
+    minuten = sorted(int(z[:2]) * 60 + int(z[3:5]) for z in zeiten)
+    abstaende = {b - a for a, b in zip(minuten, minuten[1:] + [minuten[0] + 24 * 60])} if minuten else set()
+    return abstaende.pop() if len(abstaende) == 1 else None
+
+
+def takt_warnung(zeiten=None, minuten=None):
+    """Text, wenn MATRIX_WECHSEL_MINUTEN nicht zum erzeugten Plan passt, sonst None."""
+    zeiten, minuten = zeiten or GIF_WECHSEL, WECHSEL_MINUTEN if minuten is None else minuten
+    if not minuten or takt_minuten(zeiten) == (int(minuten) if minuten.isdigit() else minuten):
+        return None
+    return (f"MATRIX_WECHSEL_MINUTEN={minuten}, der Wechselplan wechselt aber {wechsel_text(zeiten)}: "
+            "Plan neu erzeugen (werkzeug/einspielen.sh)")
 
 
 def wechsel_text(zeiten):
@@ -571,6 +592,8 @@ async def main():
     an = matrix_zeitplan.an_text(datetime.datetime.now(matrix_zeitplan.ZONE).date())
     log.info("Matrix-Wächter gestartet, Matrix heute an %s (nur dann Uploads), %s, Tempo %d, "
              "Helligkeit %s, Steckdose %s", an, gif_text, TEMPO, hell_text, STECKDOSE or "keine")
+    if GIFS and (warnung := takt_warnung()):
+        log.warning("%s", warnung)
     haengende_trennen()
     fehlversuche, letzter_neustart, gemeldet, letzter_wunsch = 0, None, None, None
     import datetime
