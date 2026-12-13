@@ -63,3 +63,4 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
   Diese Woche (ab Freitag 11.12.2026 06:00) zählt mit 0 abgelegten Cloud-Motiven.
 - 13.12.2026 19:15: abgelegt 6 (bagger_schnee, baumhaus, fontaene, hufeisen, linsensuppe, schneeball_mitternacht), verworfen 0
 - 13.12.2026 20:10: abgelegt 6 (knicklichter, wolke_im_weg, kuchen_wunderkerze, kuckuck_mitternacht, glueckspfennig, feuerkorb), verworfen 0
+- läuft seit 13.12.2026 21:10
