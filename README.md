@@ -749,6 +749,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`tierbaum`](vorschau/advent/tierbaum_64x16_vorschau.gif) | Advent | Ein Baum für die Tiere | 48.0 |
 | [`eisbaer_muetze`](vorschau/advent/eisbaer_muetze_64x16_vorschau.gif) | Advent | Der Eisbär mit Mütze | 36.7 |
 | [`wm_eislauf`](vorschau/advent/wm_eislauf_64x16_vorschau.gif) | Advent | Pirouette mit Plumps | 56.4 |
+| [`maeusebaum`](vorschau/advent/maeusebaum_64x16_vorschau.gif) | Advent | Der Mäuse-Christbaum | 44.9 |
+| [`nuss_schmuck`](vorschau/advent/nuss_schmuck_64x16_vorschau.gif) | Advent | Der Nussdieb | 44.5 |
+| [`rentierstall`](vorschau/advent/rentierstall_64x16_vorschau.gif) | Advent | Der Schnarcher | 55.5 |
+| [`baum_tanzt`](vorschau/advent/baum_tanzt_64x16_vorschau.gif) | Advent | Der tanzende Christbaum | 66.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

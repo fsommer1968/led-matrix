@@ -52,6 +52,10 @@ Auf der Fensterbank steht ein Kirschzweig in der Vase, daneben brennt eine Kerze
 Der Christbaum steht schief. Opa drückt, der Baum kippt zur anderen Seite, dann wieder zurück – am Ende hält ihn eine Schnur an der Wand.  
 *The Christmas tree is crooked. Grandpa pushes, it tips to the other side, then back again – in the end a string on the wall holds it.*
 
+**[`baum_tanzt`](advent/baum_tanzt_64x16.gif)** · 66.0 KB · [Vorschau / preview](../vorschau/advent/baum_tanzt_64x16_vorschau.gif)  
+Opa schaltet das Radio ein, und der Christbaum hüpft im Takt mit. Schaltet er aus, steht der Baum still, als wäre nichts gewesen – beim nächsten Lied tanzen beide.  
+*Grandpa switches on the radio and the Christmas tree hops to the beat, standing still whenever the music stops.*
+
 **[`baum_treppenhaus`](advent/baum_treppenhaus_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/advent/baum_treppenhaus_64x16_vorschau.gif)  
 Der Christbaum passt nicht ins Treppenhaus, also wird er am Seil in den vierten Stock gezogen. Am Balkon bleibt er hängen, bis die Kinder unten kräftig mitschieben.  
 *The tree won't fit up the stairs, so it is hauled up the outside of the building and gets stuck at a balcony.*
@@ -296,6 +300,10 @@ Drei große goldgelbe Plätzchenböden liegen auf dem dunklen Blech: Ein Löffel
 An der Losbude zieht ein Kind eine Niete nach der anderen. Dann kommt der Hauptgewinn: ein Teddy, größer als das Kind.  
 *At the raffle booth a child draws one blank after another. Then comes the first prize: a teddy bigger than the child.*
 
+**[`maeusebaum`](advent/maeusebaum_64x16.gif)** · 44.9 KB · [Vorschau / preview](../vorschau/advent/maeusebaum_64x16_vorschau.gif)  
+Zwei Mäuse stellen einen Tannenzweig in einen Fingerhut und schmücken ihn mit Krümeln und Perlen. Zum Schluss kommt ein winziger Stern auf die Spitze.  
+*Two mice put a fir sprig in a thimble, decorate it with crumbs and beads and finally add a tiny star.*
+
 **[`malerwichtel`](advent/malerwichtel_64x16.gif)** · 57.3 KB · [Vorschau / preview](../vorschau/advent/malerwichtel_64x16_vorschau.gif)  
 Die Wichtel streichen Schaukelpferde rot-weiß. Dann kippt der Farbeimer um, und am Ende ist der Maler selbst gestreift.  
 *The elves paint rocking horses red and white. Then the paint bucket tips over, and in the end the painter himself is striped.*
@@ -331,6 +339,10 @@ In der Werkstatt des Weihnachtsmanns ist es spät: Die Wichtel schlafen über de
 **[`nikolaus`](advent/nikolaus_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/advent/nikolaus_64x16_vorschau.gif)  
 Der Nikolaus mit Mitra und goldenem Stab stapft mit seinem Sack durch den Schnee. Er wirft Äpfel, Nüsse und Mandarinen in drei Stiefel und winkt zum Abschied.  
 *St Nicholas with his mitre and golden crozier trudges through the snow with his sack. He tosses apples, nuts and tangerines into three boots and waves goodbye.*
+
+**[`nuss_schmuck`](advent/nuss_schmuck_64x16.gif)** · 44.5 KB · [Vorschau / preview](../vorschau/advent/nuss_schmuck_64x16_vorschau.gif)  
+Am geschmückten Baum vor dem Haus hängen drei Walnüsse. Ein Eichhörnchen holt sich eine nach der anderen – als das Kind kommt, sind alle weg.  
+*A squirrel steals the walnuts from the decorated tree one by one; when the child comes, they are all gone.*
 
 **[`oma_strickt`](advent/oma_strickt_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/advent/oma_strickt_64x16_vorschau.gif)  
 Die Oma sitzt im Sessel und strickt, der rot-grün geringelte Schal wächst von den Nadeln über den Boden durch die Stube, an der Wand brennt eine Kerze. Die weiße Katze jagt das rote Wollknäuel hin und zurück und tappt es mit der Pfote an. Am Ende packt sie das Schal-Ende und läuft damit hinaus, die Oma reißt die Arme hoch und fängt einen neuen Schal an.  
@@ -387,6 +399,10 @@ In der dunklen Schmiede des Weihnachtsmanns mit glühender Esse und Amboss schl�
 **[`rentier_tankstelle`](advent/rentier_tankstelle_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/advent/rentier_tankstelle_64x16_vorschau.gif)  
 Der Weihnachtsmann hält mit Schlitten und zwei Rentieren nachts an einer verschneiten Tankstelle unter dem Dach an der blauen Zapfsäule. Aus der Zapfpistole schiebt sich eine Möhre dem vorderen Rentier ins Maul, die nächste fliegt im hohen Bogen zum hinteren, beide kauen, und die Anzeige der Säule zählt mit. Am Ende wirft der Weihnachtsmann eine Münze zur Säule und das Gespann trabt nach rechts davon.  
 *Santa stops his sleigh and two reindeer at a snowy filling station at night, under the canopy next to the blue pump. A carrot slides out of the nozzle straight into the mouth of the front reindeer, the next one flies in a high arc to the rear one, both chew, and the pump display counts along. Finally Santa tosses a coin to the pump and the team trots off to the right.*
+
+**[`rentierstall`](advent/rentierstall_64x16.gif)** · 55.5 KB · [Vorschau / preview](../vorschau/advent/rentierstall_64x16_vorschau.gif)  
+Im Stall schlafen die Rentiere. Eins schnarcht so laut, dass die anderen aufschrecken – ein sanfter Stups, und alle schlafen wieder friedlich.  
+*In the stable one reindeer snores so loudly that the others wake up; a gentle nudge, and all sleep again.*
 
 **[`riesenrad`](advent/riesenrad_64x16.gif)** · 75.5 KB · [Vorschau / preview](../vorschau/advent/riesenrad_64x16_vorschau.gif)  
 Auf dem Weihnachtsmarkt dreht sich ein kleines Riesenrad mit Lichtern und schaukelnden Gondeln. In der roten Gondel sitzt eine Familie und winkt von oben herunter.  

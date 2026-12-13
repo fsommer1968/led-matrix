@@ -494,7 +494,7 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 422 | engel_schneeball | FEST_NEU | Am Himmel | Engel formen Schneebälle aus den Wolken und werfen sie auf die Erde | Opus 5.5 | eingespielt |
 | 423 | wichtel_verstecken | FEST_NEU | Beim Weihnachtsmann | Die Wichtel verstecken sich hinter den Geschenken, eine Zipfelmütze schaut immer heraus | Opus 5.5 | eingespielt |
 | 424 | schneemannchor | FEST_NEU | Im verschneiten Dorf | Drei Schneemänner singen ein Adventslied, der kleinste immer zu spät | Opus 5.5 | eingespielt |
-| 425 | baum_tanzt | FEST_NEU | Weihnachtsstube | Bei Musik aus dem Radio hüpft der Christbaum im Takt mit |  | offen |
+| 425 | baum_tanzt | FEST_NEU | Weihnachtsstube | Bei Musik aus dem Radio hüpft der Christbaum im Takt mit | Opus 5.5 | eingespielt |
 | 426 | stern_verloren | FEST_NEU | Am Himmel | Ein Stern fällt vom Himmel, Kinder fangen ihn auf, ein Engel holt ihn zurück | Opus 5.5 | eingespielt |
 | 427 | mondschaukel | FEST_NEU | Am Himmel | Ein Engel schaukelt auf der Mondsichel | Opus 5.5 | eingespielt |
 | 428 | geschenk_schuetteln | FEST_NEU | Weihnachtsstube | Das Kind schüttelt heimlich jedes Geschenk und lauscht, bis Mama in der Tür steht | Opus 5.5 | eingespielt |
@@ -507,7 +507,7 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 435 | rentier_abschlepp | FEST_NEU | Beim Weihnachtsmann | Ein Schneemobil fährt sich in der Schneewehe fest, ein Rentier zieht es heraus | Opus 5.5 | eingespielt |
 | 436 | lange_liste | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann rollt die Wunschliste aus, sie rollt über die ganze Bühne | Opus 5.5 | eingespielt |
 | 437 | lebkuchen_tanz | FEST_NEU | Weihnachtsbäckerei | Aus dem Ofen hüpfen drei Lebkuchenmänner und tanzen | Opus 5.5 | eingespielt |
-| 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen |  | offen |
+| 438 | rentierstall | FEST_NEU | Beim Weihnachtsmann | Die Rentiere schlafen im Stall, eins schnarcht so laut, dass alle aufwachen | Opus 5.5 | eingespielt |
 | 439 | briefregen | FEST_NEU | Beim Weihnachtsmann | Der Postsack platzt, Wunschzettel regnen herab, die Wichtel sammeln sie ein | Opus 5.5 | eingespielt |
 | 440 | tierbaum | FEST_NEU | Im Winterwald | Kinder schmücken einen Baum im Wald mit Futter, die Tiere kommen | Opus 5.5 | eingespielt |
 | 441 | springteufel | FEST_NEU | Weihnachtsstube | Das Kind öffnet eine Schachtel, ein Springteufel schnellt heraus, die Katze flieht | Opus 5.5 | eingespielt |
@@ -517,8 +517,8 @@ Alle werden gebaut und streng geprüft; nur die besten kommen in den Wechselplan
 | 445 | sterne_aufhaengen | FEST_NEU | Am Himmel | Wichtel hängen von einer Wolke aus die Sterne an den Nachthimmel | Opus 5.5 | eingespielt |
 | 446 | wm_eislauf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann auf Schlittschuhen: eine Pirouette, dann plumpst er | Opus 5.5 | eingespielt |
 | 447 | drache_kerzen | FEST_NEU | Weihnachtsstube | Ein kleiner Drache zündet die Adventskerzen an, einmal etwas zu kräftig | Opus 5.5 | eingespielt |
-| 448 | maeusebaum | FEST_NEU | Weihnachtsstube | Mäuse schmücken einen Tannenzweig als eigenen Christbaum |  | offen |
-| 449 | nuss_schmuck | FEST_NEU | Im Winterwald | Ein Eichhörnchen stibitzt die Walnüsse vom geschmückten Baum |  | offen |
+| 448 | maeusebaum | FEST_NEU | Weihnachtsstube | Mäuse schmücken einen Tannenzweig als eigenen Christbaum | Opus 5.5 | eingespielt |
+| 449 | nuss_schmuck | FEST_NEU | Im Winterwald | Ein Eichhörnchen stibitzt die Walnüsse vom geschmückten Baum | Opus 5.5 | eingespielt |
 | 450 | rentier_buersten | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bürstet sein Rentier, es genießt jeden Strich | Opus 5.5 | verworfen |
 | 451 | gloeckner | FEST_NEU | Im verschneiten Dorf | Ein Wichtel schwingt in der großen Glocke als Klöppel mit | Opus 5.5 | eingespielt |
 | 452 | schneemann_besuch | FEST_NEU | Weihnachtsstube | Der Schneemann will sich am Kamin wärmen und schwitzt sofort | Opus 5.5 | eingespielt |

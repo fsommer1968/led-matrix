@@ -748,6 +748,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`tierbaum`](vorschau/advent/tierbaum_64x16_vorschau.gif) | Advent | A tree for the animals | 48.0 |
 | [`eisbaer_muetze`](vorschau/advent/eisbaer_muetze_64x16_vorschau.gif) | Advent | The polar bear in a hat | 36.7 |
 | [`wm_eislauf`](vorschau/advent/wm_eislauf_64x16_vorschau.gif) | Advent | Pirouette with a bump | 56.4 |
+| [`maeusebaum`](vorschau/advent/maeusebaum_64x16_vorschau.gif) | Advent | The mice's Christmas tree | 44.9 |
+| [`nuss_schmuck`](vorschau/advent/nuss_schmuck_64x16_vorschau.gif) | Advent | The nut thief | 44.5 |
+| [`rentierstall`](vorschau/advent/rentierstall_64x16_vorschau.gif) | Advent | The snorer | 55.5 |
+| [`baum_tanzt`](vorschau/advent/baum_tanzt_64x16_vorschau.gif) | Advent | The dancing Christmas tree | 66.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
