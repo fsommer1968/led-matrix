@@ -695,12 +695,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 569 | eule_im_baum | WEIHNACHT_NEU | Weihnachtsstube | Eine Eule fliegt durchs offene Fenster und setzt sich als Schmuck in den Christbaum | Opus 5.5 | nächste Saison |
 | 570 | wolkenbus | FEST_NEU | Am Himmel | Zwei Engel warten an der Wolkenhaltestelle, ein Wolkenbus holt sie ab | Opus 5.5 | nächste Saison |
 | 571 | geschenk_fallschirm | WEIHNACHT_NEU | Im verschneiten Dorf | Die Geschenke schweben an kleinen Fallschirmen in die Schornsteine, eines landet im Baum | Opus 5.5 | nächste Saison |
-| 572 | wichtel_inventur | FEST_NEU | Beim Weihnachtsmann | Der Wichtel zählt das Spielzeug im Regal, jedes Mal fehlt eins, der Teddy versteckt sich dahinter | Opus 5.5 | offen |
-| 573 | flaschenpost | FEST_NEU | Im hohen Norden | Ein Wunschzettel treibt als Flaschenpost durchs Eismeer, die Robbe bringt ihn zum Nordpol | Opus 5.5 | offen |
-| 574 | waldchor | FEST_NEU | Tiere im Winterwald | Die Tiere im Wald singen zur Laterne ein Adventslied, der Uhu gibt den Ton an | Opus 5.5 | offen |
-| 575 | lichterboot | FEST_NEU | Im verschneiten Dorf | Ein Boot mit Lichterkette fährt über den dunklen See, die Lichter spiegeln sich im Wasser | Opus 5.5 | offen |
-| 576 | holzhacken | WINTER_NEU | Auf dem Bauernhof | Opa spaltet Holz für den Ofen, der Hund apportiert jedes Scheit zurück zum Hackklotz | Opus 5.5 | offen |
-| 577 | dosenwerfen | WINTER_NEU | Kinder im Schnee | Die Kinder werfen mit Schneebällen auf einen Dosenturm, der letzte Wurf trifft den Schneemann | Opus 5.5 | offen |
+| 572 | wichtel_inventur | FEST_NEU | Beim Weihnachtsmann | Der Wichtel zählt das Spielzeug im Regal, jedes Mal fehlt eins, der Teddy versteckt sich dahinter | Opus 5.5 | nächste Saison |
+| 573 | flaschenpost | FEST_NEU | Im hohen Norden | Ein Wunschzettel treibt als Flaschenpost durchs Eismeer, die Robbe bringt ihn zum Nordpol | Opus 5.5 | nächste Saison |
+| 574 | waldchor | FEST_NEU | Tiere im Winterwald | Die Tiere im Wald singen zur Laterne ein Adventslied, der Uhu gibt den Ton an | Opus 5.5 | nächste Saison |
+| 575 | lichterboot | FEST_NEU | Im verschneiten Dorf | Ein Boot mit Lichterkette fährt über den dunklen See, die Lichter spiegeln sich im Wasser | Opus 5.5 | nächste Saison |
+| 576 | holzhacken | WINTER_NEU | Auf dem Bauernhof | Opa spaltet Holz für den Ofen, der Hund apportiert jedes Scheit zurück zum Hackklotz | Opus 5.5 | nächste Saison |
+| 577 | dosenwerfen | WINTER_NEU | Kinder im Schnee | Die Kinder werfen mit Schneebällen auf einen Dosenturm, der letzte Wurf trifft den Schneemann | Opus 5.5 | nächste Saison |
 | 578 | thermoskanne | WINTER_NEU | Tiere im Winterwald | Der Wanderer macht Rast mit heißem Tee, ein Eichhörnchen setzt sich dazu und wärmt die Pfoten | Opus 5.5 | offen |
 | 579 | schirm_schnee | WINTER_NEU | Im verschneiten Dorf | Das Kind läuft mit Regenschirm durch den Schnee, der Schirm wird immer schwerer, bis er zuklappt | Opus 5.5 | offen |
 | 580 | schneemann_wettbau | WINTER_NEU | Kinder im Schnee | Zwei Kinder bauen um die Wette, eines einen Riesen, das andere einen winzigen Schneemann | Opus 5.5 | offen |

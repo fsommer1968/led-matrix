@@ -951,6 +951,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Weihnachten | Eine Eule setzt sich als Schmuck in den Christbaum |
 | [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | Zwei Engel steigen an der Wolkenhaltestelle in den Wolkenbus |
 | [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Weihnachten | Geschenke schweben am Fallschirm in die Schornsteine |
+| [`wichtel_inventur`](vorschau/advent/wichtel_inventur_64x16_vorschau.gif) | Advent | Bei der Inventur fehlt immer ein Teddy, er versteckt sich hinterm Regal |
+| [`flaschenpost`](vorschau/advent/flaschenpost_64x16_vorschau.gif) | Advent | Eine Robbe bringt die Wunschzettel-Flaschenpost zum Nordpol |
+| [`waldchor`](vorschau/advent/waldchor_64x16_vorschau.gif) | Advent | Die Waldtiere singen an der Laterne, der Uhu gibt den Ton an |
+| [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | Ein Boot mit Lichterkette gleitet über den dunklen See |
+| [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Opa hackt Holz, der Hund bringt jedes Scheit zurück |
+| [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | Schneebälle auf den Dosenturm, der letzte trifft den Schneemann |
 
 ## Protokoll der Matrix
 

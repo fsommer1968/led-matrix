@@ -948,6 +948,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Christmas | an owl settles in the Christmas tree like an ornament |
 | [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | two angels board the cloud bus at the cloud stop |
 | [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Christmas | presents float down by parachute into the chimneys |
+| [`wichtel_inventur`](vorschau/advent/wichtel_inventur_64x16_vorschau.gif) | Advent | at stocktaking one teddy is always missing, hiding behind the shelf |
+| [`flaschenpost`](vorschau/advent/flaschenpost_64x16_vorschau.gif) | Advent | a seal carries the wish-list message in a bottle to the North Pole |
+| [`waldchor`](vorschau/advent/waldchor_64x16_vorschau.gif) | Advent | forest animals sing by a lantern while the eagle owl leads |
+| [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | a boat strung with lights glides across the dark lake |
+| [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Grandpa chops wood and the dog brings every log back |
+| [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | snowballs at a tower of tins, the last one hits the snowman |
 
 ## Matrix protocol
 
