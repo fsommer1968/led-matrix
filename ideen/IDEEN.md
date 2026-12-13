@@ -733,12 +733,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | nächste Saison |
 | 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | nächste Saison |
 | 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | nächste Saison |
-| 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | offen |
-| 603 | glockenseil | FEST_NEU | Im verschneiten Dorf | Der Wichtel zieht am Glockenseil und wird bei jedem Läuten mit in die Höhe gezogen | Opus 5.5 | offen |
-| 604 | krippe_schaf | FEST_NEU | Auf dem Bauernhof | Ein Schaf läuft der Krippe davon, der Hirte sucht es und findet es schlafend unterm Stern | Opus 5.5 | offen |
-| 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | offen |
-| 606 | schneeengel_fliegt | WINTER_NEU | Kinder im Schnee | Die Kinder machen Schneeengel, als sie aufstehen, hebt einer der Engel ab und fliegt davon | Opus 5.5 | offen |
-| 607 | rutschkette | WINTER_NEU | Im hohen Norden | Der Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach und landen auf ihm | Opus 5.5 | offen |
+| 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | nächste Saison |
+| 603 | glockenseil | FEST_NEU | Im verschneiten Dorf | Der Wichtel zieht am Glockenseil und wird bei jedem Läuten mit in die Höhe gezogen | Opus 5.5 | verworfen |
+| 604 | krippe_schaf | FEST_NEU | Auf dem Bauernhof | Ein Schaf läuft der Krippe davon, der Hirte sucht es und findet es schlafend unterm Stern | Opus 5.5 | nächste Saison |
+| 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | nächste Saison |
+| 606 | schneeengel_fliegt | WINTER_NEU | Kinder im Schnee | Die Kinder machen Schneeengel, als sie aufstehen, hebt einer der Engel ab und fliegt davon | Opus 5.5 | verworfen |
+| 607 | rutschkette | WINTER_NEU | Im hohen Norden | Der Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach und landen auf ihm | Opus 5.5 | nächste Saison |
 | 608 | spatzenkugel | WINTER_NEU | Tiere im Winterwald | Ein Spatz plustert sich in der Kälte zur Kugel auf und rollt vom Ast in den Schnee | Opus 5.5 | offen |
 | 609 | schattenspender | WINTER_NEU | Kinder im Schnee | Die Sonne kommt heraus, der Schneemann schwitzt, das Kind hält ihm einen Schirm als Schatten | Opus 5.5 | offen |
 | 610 | schneewehe_welpe | WINTER_NEU | Im hohen Norden | Der Husky wälzt sich im Schnee, der Welpe macht es nach und verschwindet ganz in der Schneewehe | Opus 5.5 | offen |

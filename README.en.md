@@ -978,6 +978,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Christmas | a mouse warms its paws at the Advent candle, the cat pretends to sleep and then joins it |
 | [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | the wind snatches the child's wish list, a robin brings it to Santa |
 | [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Christmas | the children give the shivering snowman a scarf, and he beams |
+| [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Christmas | a gingerbread man flees from the dog and hides in the Christmas tree |
+| [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | a sheep wanders off from the manger and ends up asleep under the star |
+| [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Christmas | a child sets out a giant boot and St. Nicholas climbs in himself |
+| [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | a polar bear slides down the slope and two penguins land on top of him |
 
 ## Matrix protocol
 

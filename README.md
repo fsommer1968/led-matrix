@@ -981,6 +981,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Weihnachten | eine Maus wärmt sich an der Adventskerze, der Kater tut, als schliefe er, und rückt dann mit ans Licht |
 | [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann |
 | [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Weihnachten | die Kinder schenken dem frierenden Schneemann einen Schal, und er strahlt |
+| [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Weihnachten | Lebkuchenmann flieht vor dem Hund und versteckt sich im Christbaum |
+| [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | Schaf läuft der Krippe davon und schläft am Ende unterm Stern |
+| [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Weihnachten | Kind stellt einen Riesenstiefel hin, der Nikolaus klettert selbst hinein |
+| [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | Eisbär rutscht den Hang hinunter, zwei Pinguine landen auf ihm |
 
 ## Protokoll der Matrix
 
