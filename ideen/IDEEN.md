@@ -580,7 +580,7 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | nächste Saison |
 | 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | nächste Saison |
 | 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | nächste Saison |
-| 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | offen |
+| 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | nächste Saison |
 | 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | nächste Saison |
 | 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | nächste Saison |
 | 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | nächste Saison |
@@ -588,12 +588,12 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 492 | raketenkiste | SILVESTER_NEU | Silvesternacht | Opa stolpert mit der Raketenkiste, alle Raketen liegen im Schnee, der Hund apportiert eine | Opus 5.5 | nächste Saison |
 | 493 | pinguin_silvester | SILVESTER_NEU | Silvesternacht | Am Südpol feiern die Pinguine Silvester, aus dem Eisloch springen Fische als Konfetti | Opus 5.5 | nächste Saison |
 | 494 | nordlicht_neujahr | SILVESTER_NEU | Silvesternacht | Eisbären schauen dem Nordlicht zu, um Mitternacht mischt sich ein Feuerwerk hinein | Opus 5.5 | nächste Saison |
-| 495 | boeller_faehnchen | SILVESTER_NEU | Silvesternacht | Der Nachbar zündet den größten Kracher der Straße, heraus kommt nur ein kleines Fähnchen mit der neuen Jahreszahl | Opus 5.5 | offen |
-| 496 | jahreskerze | SILVESTER_NEU | Silvesternacht | Um Mitternacht pustet die Familie die Kerze des alten Jahres aus und zündet eine neue an | Opus 5.5 | offen |
-| 497 | ueber_den_zaun | SILVESTER_NEU | Silvesternacht | Zwei Nachbarn stoßen über den Gartenzaun an, die Gläser klingen, der Schnee rutscht vom Zaun | Opus 5.5 | offen |
-| 498 | schneewipfel | WINTER_NEU | Tiere im Winterwald | Das Eichhörnchen springt von Tanne zu Tanne, jedes Mal fällt Schnee herab und begräbt den Fuchs darunter | Opus 5.5 | offen |
+| 495 | boeller_faehnchen | SILVESTER_NEU | Silvesternacht | Der Nachbar zündet den größten Kracher der Straße, heraus kommt nur ein kleines Fähnchen mit der neuen Jahreszahl | Opus 5.5 | nächste Saison |
+| 496 | jahreskerze | SILVESTER_NEU | Silvesternacht | Um Mitternacht pustet die Familie die Kerze des alten Jahres aus und zündet eine neue an | Opus 5.5 | nächste Saison |
+| 497 | ueber_den_zaun | SILVESTER_NEU | Silvesternacht | Zwei Nachbarn stoßen über den Gartenzaun an, die Gläser klingen, der Schnee rutscht vom Zaun | Opus 5.5 | nächste Saison |
+| 498 | schneewipfel | WINTER_NEU | Tiere im Winterwald | Das Eichhörnchen springt von Tanne zu Tanne, jedes Mal fällt Schnee herab und begräbt den Fuchs darunter | Opus 5.5 | nächste Saison |
 | 499 | eishockey_teich | WINTER_NEU | Kinder im Schnee | Kinder spielen Eishockey auf dem Teich, der Puck fliegt in den Schnee, der Hund bringt ihn zurück | Opus 5.5 | offen |
-| 500 | baum_schuetteln | WINTER_NEU | Kinder im Schnee | Das Kind schüttelt den verschneiten Baum, der ganze Schnee fällt auf Papa | Opus 5.5 | offen |
+| 500 | baum_schuetteln | WINTER_NEU | Kinder im Schnee | Das Kind schüttelt den verschneiten Baum, der ganze Schnee fällt auf Papa | Opus 5.5 | nächste Saison |
 | 501 | vogeltraenke | WINTER_NEU | Tiere im Winterwald | Ein Spatz will baden, doch die Vogeltränke ist gefroren, er schlittert über das Eis | Opus 5.5 | offen |
 | 502 | hundegespann | WINTER_NEU | Im hohen Norden | Das Hundegespann wartet ungeduldig, beim Startsignal springen alle los, der Fahrer fällt hinten herunter | Opus 5.5 | offen |
 | 503 | hase_schneehoehle | WINTER_NEU | Tiere im Winterwald | Der Hase gräbt sich eine Schneehöhle, der Fuchs schnuppert vorbei, der Hase lugt heraus | Opus 5.5 | offen |

@@ -871,6 +871,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | Silvester | Opa stolpert mit der Raketenkiste, der Hund apportiert die Raketen |
 | [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | Silvester | Silvester am Südpol: Fische springen als Konfetti aus dem Eisloch |
 | [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | Silvester | Eisbären sehen Nordlicht und Feuerwerk zugleich |
+| [`wunderkerzen_welle`](vorschau/silvester/wunderkerzen_welle_64x16_vorschau.gif) | Silvester | Eine Funkenwelle läuft durch die Reihe der Wunderkerzen |
+| [`boeller_faehnchen`](vorschau/silvester/boeller_faehnchen_64x16_vorschau.gif) | Silvester | Der größte Kracher der Straße – heraus kommt ein Fähnchen |
+| [`jahreskerze`](vorschau/silvester/jahreskerze_64x16_vorschau.gif) | Silvester | Die Kerze des alten Jahres geht aus, die fürs neue Jahr an |
+| [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | Silvester | Zwei Nachbarn stoßen über den Zaun an, der Schnee rutscht ab |
+| [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | Das Eichhörnchen springt, der Schnee fällt auf den Fuchs |
+| [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | Das Kind schüttelt den Baum, der Schnee landet auf Papa |
 
 ## Protokoll der Matrix
 

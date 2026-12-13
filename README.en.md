@@ -869,6 +869,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | New Year's Eve | Grandpa trips with the box of rockets, the dog fetches them back |
 | [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | New Year's Eve | New Year at the South Pole: fish leap from the ice hole like confetti |
 | [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | New Year's Eve | polar bears watch the northern lights and the fireworks |
+| [`wunderkerzen_welle`](vorschau/silvester/wunderkerzen_welle_64x16_vorschau.gif) | New Year's Eve | a wave of sparks runs along a row of children's sparklers |
+| [`boeller_faehnchen`](vorschau/silvester/boeller_faehnchen_64x16_vorschau.gif) | New Year's Eve | the street's biggest banger only pops out a little flag |
+| [`jahreskerze`](vorschau/silvester/jahreskerze_64x16_vorschau.gif) | New Year's Eve | the candle of the old year goes out, one for the new year is lit |
+| [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | New Year's Eve | two neighbours toast over the fence and the snow slides off |
+| [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | the squirrel leaps and the snow lands on the fox |
+| [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | the child shakes the tree and the snow lands on Dad |
 
 ## Matrix protocol
 
