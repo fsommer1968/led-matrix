@@ -582,12 +582,12 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | nächste Saison |
 | 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | offen |
 | 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | nächste Saison |
-| 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | offen |
-| 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | offen |
-| 491 | letzte_sonne | SILVESTER_NEU | Zwischen den Jahren | Die letzte Sonne des Jahres geht hinter den Bergen unter, ein Wanderer winkt ihr nach | Opus 5.5 | offen |
-| 492 | raketenkiste | SILVESTER_NEU | Silvesternacht | Opa stolpert mit der Raketenkiste, alle Raketen liegen im Schnee, der Hund apportiert eine | Opus 5.5 | offen |
-| 493 | pinguin_silvester | SILVESTER_NEU | Silvesternacht | Am Südpol feiern die Pinguine Silvester, aus dem Eisloch springen Fische als Konfetti | Opus 5.5 | offen |
-| 494 | nordlicht_neujahr | SILVESTER_NEU | Silvesternacht | Eisbären schauen dem Nordlicht zu, um Mitternacht mischt sich ein Feuerwerk hinein | Opus 5.5 | offen |
+| 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | nächste Saison |
+| 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | nächste Saison |
+| 491 | letzte_sonne | SILVESTER_NEU | Zwischen den Jahren | Die letzte Sonne des Jahres geht hinter den Bergen unter, ein Wanderer winkt ihr nach | Opus 5.5 | nächste Saison |
+| 492 | raketenkiste | SILVESTER_NEU | Silvesternacht | Opa stolpert mit der Raketenkiste, alle Raketen liegen im Schnee, der Hund apportiert eine | Opus 5.5 | nächste Saison |
+| 493 | pinguin_silvester | SILVESTER_NEU | Silvesternacht | Am Südpol feiern die Pinguine Silvester, aus dem Eisloch springen Fische als Konfetti | Opus 5.5 | nächste Saison |
+| 494 | nordlicht_neujahr | SILVESTER_NEU | Silvesternacht | Eisbären schauen dem Nordlicht zu, um Mitternacht mischt sich ein Feuerwerk hinein | Opus 5.5 | nächste Saison |
 | 495 | boeller_faehnchen | SILVESTER_NEU | Silvesternacht | Der Nachbar zündet den größten Kracher der Straße, heraus kommt nur ein kleines Fähnchen mit der neuen Jahreszahl | Opus 5.5 | offen |
 | 496 | jahreskerze | SILVESTER_NEU | Silvesternacht | Um Mitternacht pustet die Familie die Kerze des alten Jahres aus und zündet eine neue an | Opus 5.5 | offen |
 | 497 | ueber_den_zaun | SILVESTER_NEU | Silvesternacht | Zwei Nachbarn stoßen über den Gartenzaun an, die Gläser klingen, der Schnee rutscht vom Zaun | Opus 5.5 | offen |

@@ -865,6 +865,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | Silvester | Die Wunderkerze brennt herunter, die Möhrennase taut |
 | [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | Silvester | Schlittschuhlaufen um Mitternacht, das Feuerwerk spiegelt sich im Eis |
 | [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | Silvester | Die Tischbombe knallt, alle tragen Hütchen – auch die Katze |
+| [`silvesterschnee`](vorschau/silvester/silvesterschnee_64x16_vorschau.gif) | Silvester | Um Mitternacht beginnt es zu schneien, das Feuerwerk leuchtet durch die Flocken |
+| [`neujahrskonzert`](vorschau/silvester/neujahrskonzert_64x16_vorschau.gif) | Silvester | Die Familie klatscht beim Neujahrskonzert im Takt, der Hund wedelt |
+| [`letzte_sonne`](vorschau/silvester/letzte_sonne_64x16_vorschau.gif) | Silvester | Die letzte Sonne des Jahres sinkt hinter die Berge |
+| [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | Silvester | Opa stolpert mit der Raketenkiste, der Hund apportiert die Raketen |
+| [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | Silvester | Silvester am Südpol: Fische springen als Konfetti aus dem Eisloch |
+| [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | Silvester | Eisbären sehen Nordlicht und Feuerwerk zugleich |
 
 ## Protokoll der Matrix
 

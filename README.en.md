@@ -863,6 +863,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | New Year's Eve | the sparkler burns down and the snowman's carrot nose thaws |
 | [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | New Year's Eve | skating at midnight, the fireworks reflected in the ice |
 | [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | New Year's Eve | the party bomb goes off and everyone wears a hat, the cat too |
+| [`silvesterschnee`](vorschau/silvester/silvesterschnee_64x16_vorschau.gif) | New Year's Eve | snow starts at midnight, fireworks glowing through the flakes |
+| [`neujahrskonzert`](vorschau/silvester/neujahrskonzert_64x16_vorschau.gif) | New Year's Eve | the family claps along to the New Year's concert, the dog wags |
+| [`letzte_sonne`](vorschau/silvester/letzte_sonne_64x16_vorschau.gif) | New Year's Eve | the last sun of the year sets behind the mountains |
+| [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | New Year's Eve | Grandpa trips with the box of rockets, the dog fetches them back |
+| [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | New Year's Eve | New Year at the South Pole: fish leap from the ice hole like confetti |
+| [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | New Year's Eve | polar bears watch the northern lights and the fireworks |
 
 ## Matrix protocol
 
