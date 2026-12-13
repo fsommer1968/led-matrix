@@ -895,6 +895,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | Silvester | Zwei Nachbarn stoßen über den Zaun an, der Schnee rutscht ab |
 | [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | Das Eichhörnchen springt, der Schnee fällt auf den Fuchs |
 | [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | Das Kind schüttelt den Baum, der Schnee landet auf Papa |
+| [`vogeltraenke`](vorschau/winter/vogeltraenke_64x16_vorschau.gif) | Winter | Der Spatz will baden und schlittert über die gefrorene Tränke |
+| [`welpe_versinkt`](vorschau/winter/welpe_versinkt_64x16_vorschau.gif) | Winter | Der Welpe springt in den Schneehaufen, nur der Schwanz wedelt |
+| [`pferdedecke`](vorschau/winter/pferdedecke_64x16_vorschau.gif) | Winter | Das Pferd bekommt die Winterdecke und schüttelt den Schnee ab |
+| [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | Eishockey auf dem Teich, der Hund holt den Puck |
+| [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | Der Hase gräbt eine Schneehöhle, der Fuchs zieht vorbei |
+| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | Ein Tiger sieht zum ersten Mal Schnee und wälzt sich darin |
 
 ## Protokoll der Matrix
 

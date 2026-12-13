@@ -892,6 +892,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | New Year's Eve | two neighbours toast over the fence and the snow slides off |
 | [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | the squirrel leaps and the snow lands on the fox |
 | [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | the child shakes the tree and the snow lands on Dad |
+| [`vogeltraenke`](vorschau/winter/vogeltraenke_64x16_vorschau.gif) | Winter | a sparrow wants a bath and skids across the frozen birdbath |
+| [`welpe_versinkt`](vorschau/winter/welpe_versinkt_64x16_vorschau.gif) | Winter | the puppy dives into a snowdrift and only its tail wags |
+| [`pferdedecke`](vorschau/winter/pferdedecke_64x16_vorschau.gif) | Winter | the horse gets its winter blanket and shakes off the snow |
+| [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | ice hockey on the pond, the dog fetches the puck |
+| [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | a hare digs a snow den while the fox passes by |
+| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | a tiger sees snow for the first time and rolls in it |
 
 ## Matrix protocol
 
