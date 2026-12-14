@@ -4,7 +4,9 @@
   FRITZ!Box (TR-064) → Aufnahme → Whisper (Spracherkennung) → KI wählt aus → wunsch.json
   → der Matrix-Wächter zeigt die Animation WUNSCH_MINUTEN lang oder bis zum nächsten Wunsch.
 
-Der Dienst fragt alle WUNSCH_TAKT Sekunden nach neuen Nachrichten, und zwar nur auf dem
+Der Dienst fragt alle WUNSCH_TAKT Sekunden nach neuen Nachrichten, solange die Matrix nach Zeitplan an
+ist (sonst fragt er die FRITZ!Box gar nicht, damit sie für andere Abfragen im Haus frei bleibt; Wünsche
+von höchstens WUNSCH_ALTER_MAX Minuten vor dem Einschalten laufen beim Einschalten), und zwar nur auf dem
 Anrufbeantworter mit dem Namen WUNSCH_AB (findet er ihn nicht, tut er nichts – private Nachrichten auf
 einem anderen Anrufbeantworter fasst er nicht an). Nachrichten, die beim ersten Start schon da sind,
 gelten als erledigt. Bearbeitete Nachrichten markiert er als gelesen. Aufnahmen, auf denen nichts zu
@@ -407,6 +409,7 @@ class Dienst:
         self.box = box or Box()
         self.gesehen = gesehen_lesen()
         self.versuche = {}
+        self.an = None          # Matrix nach Zeitplan an? (nur für die Meldung beim Wechsel)
 
     def merken(self, alle):
         neu = {kennung(n) for n in alle}        # nur, was es auf der Box noch gibt
@@ -447,13 +450,18 @@ class Dienst:
 
     def runde(self, jetzt=None):
         jetzt = jetzt or datetime.datetime.now(matrix_zeitplan.ZONE)
+        an = matrix_zeitplan.soll_an(jetzt)
+        if an != self.an:
+            log.info("Matrix %s", "an – frage die FRITZ!Box ab" if an else "aus – frage die FRITZ!Box nicht ab")
+            self.an = an
+        if not an:              # die Box nicht unnötig beschäftigen; Wünsche kurz vorher gelten beim Einschalten
+            return None
         alle = self.box.nachrichten()
         if self.gesehen is None:
             log.info("Erster Start: %d vorhandene Nachrichten gelten als erledigt", len(alle))
             return self.merken(alle)
         neue = [n for n in alle if kennung(n) not in self.gesehen]
-        an = matrix_zeitplan.soll_an(jetzt)
-        while (n := wunsch_nachricht(neue, jetzt)) and an:
+        while n := wunsch_nachricht(neue, jetzt):
             k = kennung(n)
             self.versuche[k] = self.versuche.get(k, 0) + 1
             try:
@@ -474,9 +482,7 @@ class Dienst:
                     return None                 # nächste Runde noch einmal
                 fragezeichen()                  # der Anrufer soll sehen, dass es nicht geklappt hat
             break
-        if n and not an:
-            log.info("Neuer Wunsch, aber die Matrix ist gerade aus – übergangen")
-        elif neue and not n:
+        if neue and not n:
             log.info("%d neue Nachricht(en) ohne Wunsch (zu alt oder Anrufer nicht im Telefonbuch)", len(neue))
         self.versuche.clear()
         return self.merken(alle)

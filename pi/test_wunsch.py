@@ -52,6 +52,7 @@ class Nachbau(http.server.BaseHTTPRequestHandler):
         if q.get("sid") != [s.sid]:
             return self.antwort("<html>Fehler</html>", 403)
         if u.path == "/tamcalllist.lua":
+            s.listen += 1
             xml = "".join("<Message>" + "".join(f"<{k}>{v}</{k}>" for k, v in n.items()) + "</Message>"
                           for n in s.nachrichten)
             return self.antwort(f"<?xml version='1.0'?><Root>{xml}</Root>")
@@ -103,6 +104,7 @@ class MitServer(unittest.TestCase):
         self.s.sid, self.s.abs, self.s.nachrichten = "s1", ["Privat", "Matrix"], []
         self.s.geladen, self.s.whisper, self.s.ki, self.s.aktionen = [], [], [], []
         self.s.abgefragt, self.s.markiert, self.s.geloescht, self.s.anmeldungen = [], [], [], 0
+        self.s.listen = 0
         self.s.gesagt, self.s.whisper_status, self.s.wahl = "Ein Eichhörnchen", 200, '{"animation": "eichhoernchen"}'
         threading.Thread(target=self.s.serve_forever, daemon=True).start()
         self.addCleanup(self.s.server_close)
@@ -184,9 +186,27 @@ class Ablauf(MitServer):
                 d = self.dienst()
                 d.runde(ABENDS)
                 self.s.nachrichten = [nachricht(1, f"10.12.26 {stunde}:30")]
+                listen = self.s.listen
                 d.runde(ABENDS.replace(hour=stunde, minute=31))
+                self.assertEqual(self.s.listen, listen)                 # die Box wird gar nicht gefragt
                 self.assertIsNone(self.gewuenscht())
                 self.assertEqual(self.s.geladen, [])
+
+    def test_wunsch_kurz_vor_dem_einschalten_gilt_beim_einschalten(self):
+        aus, an = (dt.datetime(2026, 12, 11, 6, m, tzinfo=Z) for m in (29, 31))
+        self.assertEqual((zp.soll_an(aus), zp.soll_an(an)), (False, True))
+        d = self.dienst()
+        d.runde(ABENDS)                                             # erster Start am Vorabend
+        self.s.nachrichten = [nachricht(1, "11.12.26 06:10"), nachricht(2, "11.12.26 06:20")]
+        listen = self.s.listen
+        d.runde(aus)
+        self.assertEqual(self.s.listen, listen)
+        d.runde(an)
+        self.assertGreater(self.s.listen, listen)
+        self.assertEqual(self.gewuenscht(), "eichhoernchen")
+        self.assertEqual(self.s.geladen, ["/data/tam/rec/rec.1.002"])   # 06:10 ist beim Einschalten zu alt
+        d.runde(an)
+        self.assertEqual(len(self.s.geladen), 1)                    # beide sind erledigt
 
     def frage_dauer(self):
         with open(self.wunsch) as f:
@@ -325,16 +345,19 @@ class Ablauf(MitServer):
     def test_lauf_wartet_nach_abgelehnter_anmeldung_lange(self):
         class Schluss(Exception):
             pass
-        with mock.patch.object(w.time, "sleep", side_effect=Schluss) as sl, self.assertRaises(Schluss):
+        with mock.patch.object(w.time, "sleep", side_effect=Schluss) as sl, self.assertRaises(Schluss), \
+                mock.patch.object(zp, "soll_an", return_value=True):
             w.Dienst(self.box("falsch")).lauf()
         sl.assert_called_once_with(w.PAUSE_ZUGANG)
 
     def test_box_weg_beendet_den_dienst_nicht(self):
         class Schluss(Exception):
             pass
-        with mock.patch.object(w.time, "sleep", side_effect=[None, Schluss]) as sl, self.assertRaises(Schluss):
-            w.Dienst(w.Box("http://127.0.0.1:9", "x", "y")).lauf()
-        self.assertEqual([c.args[0] for c in sl.call_args_list], [w.TAKT * 2, w.TAKT * 4])
+        for an, pausen in ((True, [w.TAKT * 2, w.TAKT * 4]), (False, [w.TAKT, w.TAKT])):   # aus: Box gar nicht gefragt
+            with self.subTest(an=an), self.assertRaises(Schluss), mock.patch.object(zp, "soll_an", return_value=an), \
+                    mock.patch.object(w.time, "sleep", side_effect=[None, Schluss]) as sl:
+                w.Dienst(w.Box("http://127.0.0.1:9", "x", "y")).lauf()
+            self.assertEqual([c.args[0] for c in sl.call_args_list], pausen)
 
     def test_ki_anfrage(self):
         with mock.patch.object(w, "KI_ANMELDUNG", "Apikey"), mock.patch.dict(os.environ, WUNSCH_KI_SCHLUESSEL="k"):
