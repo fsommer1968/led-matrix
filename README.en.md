@@ -988,6 +988,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | the kingfisher waits at the ice hole, but the otter snatches the leaping fish away |
 | [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | the child follows footprints to the fir tree and realises they are its own |
 | [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | the dog pulls the sled up the hill and then rides it down past the puzzled child |
+| [`pflug_ausweichen`](vorschau/winter/pflug_ausweichen_64x16_vorschau.gif) | Winter | the snowman hops onto the pavement to let the snowplough pass, then back again |
+| [`gipfelplatz`](vorschau/winter/gipfelplatz_64x16_vorschau.gif) | Winter | the chamois struggles up to the summit, where a sparrow is already sitting |
+| [`zickzackrakete`](vorschau/silvester/zickzackrakete_64x16_vorschau.gif) | New Year's Eve | a rocket zigzags into a snow pile and bursts back out as a snow fountain |
+| [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | New Year's Eve | at midnight everyone jumps off the bench into the new year, only the dog jumps late |
+| [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | New Year's Eve | a rocket bursts into snowflakes that drift down onto the amazed children |
+| [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | New Year's Eve | the cat chases a paper streamer and ends up wrapped like a present |
 
 ## Matrix protocol
 

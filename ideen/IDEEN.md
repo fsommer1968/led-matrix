@@ -745,12 +745,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 611 | eisloch_otter | WINTER_NEU | Tiere im Winterwald | Der Eisvogel wartet geduldig am Eisloch, da taucht der Otter auf und schnappt ihm den Fisch weg | Opus 5.5 | nächste Saison |
 | 612 | spuren_im_kreis | WINTER_NEU | Kinder im Schnee | Das Kind folgt Fußspuren im Schnee, sie führen im Kreis und es merkt, dass es die eigenen sind | Opus 5.5 | nächste Saison |
 | 613 | hund_rodelt | WINTER_NEU | Kinder im Schnee | Der Hund zieht den Schlitten den Hang hinauf, hinunter fährt er selbst darin mit | Opus 5.5 | nächste Saison |
-| 614 | pflug_ausweichen | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug kommt die Straße entlang, der Schneemann hüpft vorsichtig zur Seite | Opus 5.5 | offen |
-| 615 | gipfelplatz | WINTER_NEU | Tiere im Winterwald | Die Gämse springt mühsam auf den höchsten Felsen, oben sitzt schon ein Spatz | Opus 5.5 | offen |
-| 616 | zickzackrakete | SILVESTER_NEU | Silvesternacht | Eine Rakete fliegt im Zickzack, landet im Schneehaufen und zischt als Schneefontäne wieder heraus | Opus 5.5 | offen |
-| 617 | sprung_ins_neue_jahr | SILVESTER_NEU | Silvesternacht | Um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund springt zu spät | Opus 5.5 | offen |
-| 618 | funkenschnee | SILVESTER_NEU | Silvesternacht | Eine Rakete platzt, aber statt Funken rieseln Schneeflocken auf die staunenden Kinder | Opus 5.5 | offen |
-| 619 | katze_luftschlange | SILVESTER_NEU | Silvesternacht | Die Katze jagt eine Luftschlange und wickelt sich darin ein wie ein Geschenk | Opus 5.5 | offen |
+| 614 | pflug_ausweichen | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug kommt die Straße entlang, der Schneemann hüpft vorsichtig zur Seite | Opus 5.5 | nächste Saison |
+| 615 | gipfelplatz | WINTER_NEU | Tiere im Winterwald | Die Gämse springt mühsam auf den höchsten Felsen, oben sitzt schon ein Spatz | Opus 5.5 | nächste Saison |
+| 616 | zickzackrakete | SILVESTER_NEU | Silvesternacht | Eine Rakete fliegt im Zickzack, landet im Schneehaufen und zischt als Schneefontäne wieder heraus | Opus 5.5 | nächste Saison |
+| 617 | sprung_ins_neue_jahr | SILVESTER_NEU | Silvesternacht | Um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund springt zu spät | Opus 5.5 | nächste Saison |
+| 618 | funkenschnee | SILVESTER_NEU | Silvesternacht | Eine Rakete platzt, aber statt Funken rieseln Schneeflocken auf die staunenden Kinder | Opus 5.5 | nächste Saison |
+| 619 | katze_luftschlange | SILVESTER_NEU | Silvesternacht | Die Katze jagt eine Luftschlange und wickelt sich darin ein wie ein Geschenk | Opus 5.5 | nächste Saison |
 | 620 | schneemann_zylinder | SILVESTER_NEU | Silvesternacht | Um Mitternacht bekommt der Schneemann einen Zylinder und eine Wunderkerze, er wirkt ganz feierlich | Opus 5.5 | offen |
 | 621 | wunderkerzenherz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht, das Herz bleibt kurz in der Luft stehen | Opus 5.5 | offen |
 | 622 | uhr_vorgestellt | SILVESTER_NEU | Silvesternacht | Opa stellt die große Uhr heimlich vor, die Kinder jubeln zu früh und gehen glücklich schlafen | Opus 5.5 | offen |

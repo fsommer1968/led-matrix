@@ -991,6 +991,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | der Eisvogel wartet am Eisloch, doch der Otter schnappt ihm den springenden Fisch weg |
 | [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | das Kind folgt Fußspuren bis zur Tanne und merkt, dass es die eigenen sind |
 | [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | der Hund zieht den Schlitten den Hang hinauf und rodelt dann selbst am verdutzten Kind vorbei |
+| [`pflug_ausweichen`](vorschau/winter/pflug_ausweichen_64x16_vorschau.gif) | Winter | der Schneemann hüpft vor dem Schneepflug auf den Gehweg und danach zurück |
+| [`gipfelplatz`](vorschau/winter/gipfelplatz_64x16_vorschau.gif) | Winter | die Gämse kraxelt mühsam auf den Gipfel, oben sitzt schon ein Spatz |
+| [`zickzackrakete`](vorschau/silvester/zickzackrakete_64x16_vorschau.gif) | Silvester | eine Rakete fliegt im Zickzack in den Schneehaufen und zischt als Schneefontäne wieder heraus |
+| [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | Silvester | um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund zu spät |
+| [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | Silvester | eine Rakete platzt in Schneeflocken, die auf die staunenden Kinder rieseln |
+| [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | Silvester | die Katze jagt eine Luftschlange und sitzt am Ende eingewickelt wie ein Geschenk da |
 
 ## Protokoll der Matrix
 
