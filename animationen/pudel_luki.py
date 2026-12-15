@@ -1,4 +1,4 @@
-"""Der schwarz-weiß gefleckte Harlekinpudel Luki tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon sind seine schwarzen Flecken wieder da, und sein Name erscheint am Himmel."""
+"""Der schwarz-weiße Pudel Luki mit seinem blauen Geschirr tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon ist sein schwarzes Fell wieder da, und sein Name erscheint am Himmel."""
 import math
 
 from szene import eff, szene
@@ -10,24 +10,24 @@ NAME = "pudel_luki"
 TITEL = "Luki im Schnee"
 MODELL = "Opus 5.5"
 
-FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "a": (0, 0, 0), "n": (0, 0, 0)}
-WEISSE = dict(FARBEN, s=FARBEN["w"])               # frisch aus der Schneewehe: die Flecken sind zugeschneit
-RUMPF = ["..........ss..",                         # Harlekinpudel mit Haarschopf, Ohr und Pompons, Blick nach rechts
-         ".........swww.",
-         ".........wwaww",
-         "ss.......swwwn",
-         "ss.......sww..",
-         ".wwssswwwsw...",
-         "..wssswwsss..."]
-BEINE = [["..w.s....s.w..", "..w.s....s.w..", ".ww.ss...ss.ww"],      # stehend
-         ["...ws....sw...", "...ws....sw...", "..wwss..ssw..."],      # im Lauf: Beine zusammen
-         [".w...s..s...w.", "w....s.s.....w", "w....s.s.....w"]]      # im Lauf: Beine weit
-VERBEUGT = ["ss............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
-            ".wwsssw.......",
-            "..wssswws.ss..",
-            "..w.w..sswwww.",
-            "..w.w...swwaww",
-            ".ww.ww.sswwwwn"]
+FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "a": (150, 150, 175), "n": (0, 0, 0), "b": (0, 70, 220)}
+WEISSE = dict(FARBEN, s=FARBEN["w"])               # frisch aus der Schneewehe: alles Schwarze ist zugeschneit
+RUMPF = ["..........sss.",                         # wie der echte Luki: schwarzer Kopf und Rücken, weiße Schnauze,
+         ".........sssss",                         # Brust, Beine und buschige Rute, blaues Geschirr; Blick nach rechts
+         ".........ssaww",
+         "w........sswwn",
+         "ww.......sbww.",
+         ".wssssssssbww.",
+         "..sssssssbbw.."]
+BEINE = [["..ww.....ww...", "..ww.....ww...", "..ww.....ww...", "..ww.....ww..."],      # stehend
+         ["..ww.....ww...", "...ww...ww....", "...ww...ww....", "...ww...ww...."],      # im Lauf: Beine zusammen
+         [".ww......ww...", ".ww.......ww..", "ww........ww..", "w..........ww."]]      # im Lauf: Beine weit
+VERBEUGT = ["w.............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
+            "wwssss........",
+            ".wssssssb.sss.",
+            "..ww..sssbssss",
+            "..ww...ssssaww",
+            "..ww..wwwsswwn"]
 HX = 40                                             # Mitte der Schneewehe
 TOBEN, VERBEUGUNG, SPRUNG, DRIN, RAUS, SCHUETTELN, BUNT = 0, 46, 74, 92, 120, 150, 172
 
@@ -37,7 +37,7 @@ def pudel(bild, x, y, farben, art=0, links=False):
     if art == 3:
         bild.figur(x, y - 5, VERBEUGT, farben, spiegeln=links)
     else:
-        bild.figur(x, y - 9, RUMPF + BEINE[art], farben, spiegeln=links)
+        bild.figur(x, y - 10, RUMPF + BEINE[art], farben, spiegeln=links)
 
 
 def wehe(b, wackel=0):

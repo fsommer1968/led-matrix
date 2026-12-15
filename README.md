@@ -1001,7 +1001,7 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | Silvester | Hund und Kind jagen einem Glücksklee nach, doch das Schwein frisst ihn |
 | [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | Silvester | das große Rentier legt dem erschrockenen Kleinen beim Feuerwerk das Geweih über die Ohren |
 | [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | Silvester | zwei Kinder rodeln unterm Feuerwerk, fliegen über eine Schanze und landen im Schneehaufen |
-| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Harlekinpudel Luki springt in eine Schneewehe, kommt ganz weiß heraus und schüttelt sich die Flecken wieder frei |
+| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Pudel Luki mit blauem Geschirr springt in eine Schneewehe, kommt ganz weiß heraus und schüttelt sich das schwarze Fell wieder frei |
 
 ## Protokoll der Matrix
 
