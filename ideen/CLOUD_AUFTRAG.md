@@ -70,3 +70,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 13.12.2026 22:15: abgelegt 4 (lebkuchen_flucht, krippe_schaf, riesenstiefel, rutschkette), verworfen 2 (glockenseil, schneeengel_fliegt)
 - 15.12.2026 16:30: abgelegt 6 (spatzenkugel, schattenspender, schneewehe_welpe, eisloch_otter, spuren_im_kreis, hund_rodelt), verworfen 0
 - 15.12.2026 20:05: abgelegt 4 (zickzackrakete, sprung_ins_neue_jahr, funkenschnee, katze_luftschlange), verworfen 2 (pflug_ausweichen, gipfelplatz; nachträglich gestrichen)
+- läuft seit 15.12.2026 20:24
