@@ -1,7 +1,7 @@
-"""Der schwarze Pudel Luki mit der weißen Brust und dem blauen Geschirr tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon ist sein schwarzes Fell wieder da, und sein Name erscheint am Himmel."""
+"""Der schwarze Pudel Luki mit weißer Brust, weißen Pfoten und blauem Geschirr schnappt im Schnee nach einem Schneeball, der ihm im Maul zerfällt, und springt danach kopfüber in eine Schneewehe. Schneeweiß kommt er heraus, schüttelt das Kind nass, bis sein schwarzes Fell wieder da ist, und lässt sich zum Schluss kraulen, während sein Name am Himmel erscheint."""
 import math
 
-from szene import eff, szene
+from szene import P, R, ball, eff, fig, szene
 from _winterbild import winterhimmel
 from _pfad import pfad
 from basis import WEISS, textbreite
@@ -13,32 +13,39 @@ MODELL = "Opus 5.5"
 FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "g": (75, 75, 90), "a": (150, 150, 175), "n": (0, 0, 0),
           "b": (0, 70, 220)}
 WEISSE = dict(FARBEN, s=FARBEN["w"], g=FARBEN["w"])     # frisch aus der Schneewehe: alles Schwarze ist zugeschneit
-RUMPF = ["..........sss.",                         # wie der echte Luki: ganz schwarz bis auf die weiße Brust,
+RUMPF = ["..........sss.",                         # wie der echte Luki: schwarz, weiße Brust und Pfoten,
          ".........sssss",                         # graue Schnauze, blaues Geschirr; Blick nach rechts
          ".........ssagg",
-         "s........ssggn",
-         "ss.......sbww.",
-         ".ssssssssssbww",
-         "..sssssssssbw."]
-BEINE = [["..ss.....ss...", "..ss.....ss...", "..ss.....ss...", "..ss.....ss..."],      # stehend
-         ["..ss.....ss...", "...ss...ss....", "...ss...ss....", "...ss...ss...."],      # im Lauf: Beine zusammen
-         [".ss......ss...", ".ss.......ss..", "ss........ss..", "s..........ss."]]      # im Lauf: Beine weit
-VERBEUGT = ["s.............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
+         ".........ssggn",
+         ".s.......sbww.",
+         ".sssssssssbww.",
+         "..ssssssssbww."]
+BEINE = [["..ww.....ww...", "..ww.....ww...", "..ww.....ww...", "..ww.....ww..."],      # stehend
+         ["..ww.....ww...", "...ww...ww....", "...ww...ww....", "...ww...ww...."],      # im Lauf: Beine zusammen
+         [".ww......ww...", ".ww.......ww..", "ww........ww..", "w..........ww."]]      # im Lauf: Beine weit
+VERBEUGT = [".s............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
             "ssssss........",
             ".sssssssb.sss.",
-            "..ss..sssbssss",
-            "..ss...wwssagg",
-            "..ss..ssswsggn"]
-HX = 40                                             # Mitte der Schneewehe
-TOBEN, VERBEUGUNG, SPRUNG, DRIN, RAUS, SCHUETTELN, BUNT = 0, 46, 74, 92, 120, 150, 172
+            "..ww..sssbssss",
+            "..ww...wwssagg",
+            "..ww..wwwwsggn"]
+HX = 44                                             # Mitte der Schneewehe
+KX = 10                                             # wo das Kind steht
+LX = 22                                             # linke Kante von Luki am Anfang
+WURF, FANG, DREHT, SPRUNG, DRIN, RAUS, SCHUETTELN, BUNT, KRAULEN = 12, 28, 46, 70, 88, 110, 132, 152, 168
 
 
-def pudel(bild, x, y, farben, art=0, links=False):
-    """Pudel mit linker Kante x und Fußzeile y; art 0 steht, 1/2 Laufbilder, 3 verbeugt."""
-    if art == 3:
-        bild.figur(x, y - 5, VERBEUGT, farben, spiegeln=links)
-    else:
-        bild.figur(x, y - 10, RUMPF + BEINE[art], farben, spiegeln=links)
+def pudel(bild, x, y, farben, art=0, links=False, wedeln=False, f=0):
+    """Luki mit linker Kante x und Fußzeile y; art 0 steht, 1/2 Laufbilder, 3 verbeugt.
+    Die Rutenspitze ist weiß und wedelt auf Wunsch."""
+    zeilen = VERBEUGT if art == 3 else RUMPF + BEINE[art]
+    oben = y - len(zeilen) + 1
+    bild.figur(x, oben, zeilen, farben, spiegeln=links)
+    spitze = (0, 0) if art == 3 else (0, 3)
+    if wedeln and (f // 3) % 2:
+        spitze = (2, 0) if art == 3 else (2, 3)
+    sx = x + (13 - spitze[0] if links else spitze[0])
+    bild.setze(sx, oben + spitze[1], farben["w"])
 
 
 def wehe(b, wackel=0):
@@ -54,42 +61,37 @@ def hinten(bild, f, leer):
 
 
 def extra(bild, f, leer):
-    if f >= BUNT + 10:                                  # sein Name erscheint Buchstabe für Buchstabe
-        n = min(4, (f - BUNT - 10) // 6 + 1)
-        bild.text(16 - textbreite("LUKI") // 2, 2, "LUKI"[:n], (230, 0, 50))
-    if f < VERBEUGUNG:                                  # Luki tobt in Sprüngen herein
-        x = -14 + f * 30 // VERBEUGUNG
-        hops = abs((f % 12) - 6) // 2
-        pudel(bild, x, 13 - hops, FARBEN, 1 + (f // 4) % 2)
-    elif f < SPRUNG:                                    # Spielverbeugung, der Pompon wedelt
-        if f < VERBEUGUNG + 22:
-            pudel(bild, 16, 13, FARBEN, 3)
-            if (f // 3) % 2:                            # der Schwanzpompon wedelt
-                bild.setze(16, 7, WEISS)
+    if f >= BUNT + 12:                                  # sein Name erscheint Buchstabe für Buchstabe
+        n = min(4, (f - BUNT - 12) // 6 + 1)
+        bild.text(50 - textbreite("LUKI") // 2, 1, "LUKI"[:n], (230, 0, 50))
+    if f < DREHT:                                       # Luki schaut zum Kind und schnappt nach dem Schneeball
+        hops = round(3 * math.sin(math.pi * (f - FANG + 6) / 12)) if FANG - 6 <= f < FANG + 6 else 0
+        pudel(bild, LX, 13 - hops, FARBEN, 0, links=True, wedeln=f < FANG - 6, f=f)
+        ball(bild, f, WURF, FANG - WURF, KX + 3, 8, LX, 4, bogen=6)
+    elif f < SPRUNG:                                    # dreht sich zur Wehe und macht die Spielverbeugung
+        if f < SPRUNG - 6:
+            pudel(bild, LX, 13, FARBEN, 3, wedeln=True, f=f)
         else:
-            pudel(bild, 16, 13, FARBEN, 0)
+            pudel(bild, LX, 13, FARBEN, 0)
     elif f < DRIN:                                      # Satz kopfüber in die Wehe
-        x, y = pfad(f, [(SPRUNG, 16, 13), (SPRUNG + 8, 24, 9), (DRIN, HX - 7, 23)])
-        x, y = round(x), round(y)
-        pudel(bild, x, y, FARBEN, 2)
+        x, y = pfad(f, [(SPRUNG, LX, 13), (SPRUNG + 8, LX + 8, 9), (DRIN, HX - 7, 23)])
+        pudel(bild, round(x), round(y), FARBEN, 2)
         wehe(bild)
     elif f < RAUS:                                      # die Wehe bebt
         wehe(bild, (f // 3) % 2 * 2 - 1 if f >= DRIN + 8 else 0)
         if f < DRIN + 10:
             for k in range(6):
                 bild.setze(HX - 5 + 2 * k, 7 - (f - DRIN) // 2 - k % 2, WEISS)
-    else:                                               # heraus, ganz weiß; Schütteln bringt die Flecken zurück
-        x = round(min(HX + 9, HX - 1 + (f - RAUS) * 10 / 12))
+    else:                                               # heraus, schneeweiß, zurück zum Kind; Schütteln bringt das Schwarz zurück
+        x = round(max(KX + 3, HX - 14 - (f - RAUS) * 17 / 16))
         y = 13 if f >= RAUS + 12 else round(16 - (f - RAUS) / 4)
         farben = FARBEN if f >= BUNT else WEISSE
         wackel = (f // 2) % 2 * 2 - 1 if SCHUETTELN <= f < BUNT else 0
-        art = 0 if f >= RAUS + 12 else 1 + (f // 4) % 2
-        if f >= BUNT + 30 and (f // 20) % 3 == 0:
-            art = 3
-        pudel(bild, x + wackel, y, farben, art, links=True)
+        art = 0 if f >= RAUS + 16 else 1 + (f // 4) % 2
+        pudel(bild, x + wackel, y, farben, art, links=True, wedeln=f >= KRAULEN, f=f)
         if f < RAUS + 12:
             wehe(bild)
-        if SCHUETTELN <= f < BUNT + 8:                 # Schneespritzer beim Schütteln
+        if SCHUETTELN <= f < BUNT + 8:                 # Schneespritzer, auch aufs Kind
             u = f - SCHUETTELN
             for k in range(10):
                 w = k * 0.63 + u * 0.2
@@ -98,6 +100,10 @@ def extra(bild, f, leer):
                            8 - r * 0.6 * abs(math.sin(w)) + (u % 6) * 0.3, WEISS)
 
 
-bilder = szene("kammer", [],
-    [eff("frage", RAUS + 16, 30, HX + 6, 0), eff("herz", BUNT + 6, 40, HX + 2, 0)],
+bilder = szene("kammer", [
+    fig("kind_rot", P(0, KX - 2, **R), P(WURF - 4, KX - 2, haltung="jubelt", **R), P(WURF + 4, KX - 2, **R),
+        P(SCHUETTELN + 2, KX - 2, **R), P(SCHUETTELN + 4, KX - 3, **R), P(KRAULEN - 6, KX - 3, **R), P(KRAULEN, KX, **R),
+        P(KRAULEN + 2, KX, haltung="winkt", **R), P(240, KX, haltung="winkt", **R))],
+    [eff("frage", FANG + 8, 24, LX + 4, 0), eff("ausruf", SCHUETTELN + 4, 16, KX - 3, 0),
+     eff("herz", KRAULEN + 10, 40, KX + 6, 0)],
     ende=240, hinten=hinten, extra=extra)
