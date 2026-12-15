@@ -7,7 +7,7 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
 
 1. `pip install pillow` (sonst nichts nachinstallieren). `git pull` auf `main`.
 2. **Wochengrenze prüfen:** Im Verlauf unten die abgelegten Motive der laufenden Woche zählen (Woche = Freitag 06:00
-   bis Freitag 06:00 deutscher Zeit). Sind es schon **36 oder mehr**: nichts bauen, nichts committen, Ende.
+   bis Freitag 06:00 deutscher Zeit). Sind es schon **36 oder mehr** (nur in der Woche bis Freitag 18.12.2026 06:00 gilt ausnahmsweise **58**): nichts bauen, nichts committen, Ende.
    **Laufsperre** (erst danach): Ist die letzte Zeile im Verlauf `- läuft seit TT.MM.JJJJ HH:MM` und weniger als
    90 Minuten alt (deutsche Zeit), arbeitet ein anderer Lauf noch: sofort Ende ohne Commit. Sonst (eine ältere
    Sperrzeile zuerst löschen) diese Zeile mit der jetzigen Zeit anhängen, committen und pushen. Scheitert der Push: Ende.
@@ -73,3 +73,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 15.12.2026 20:29: abgelegt 4 (schneemann_zylinder, wunderkerzenherz, uhr_vorgestellt, kleeblatt_jagd), verworfen 0; Wochengrenze 36 erreicht
 - 15.12.2026 20:34: abgelegt 2 (ohren_zuhalten, rodeln_feuerwerk), verworfen 0; auf ausdrücklichen Wunsch über die Wochengrenze hinaus (Woche jetzt 38); dreizehnte Welle damit abgeschlossen
 - 15.12.2026 20:48: abgelegt 1 (pudel_luki, Wunschmotiv, Idee 626), verworfen 0; auf ausdrücklichen Wunsch (Woche jetzt 39)
+- 15.12.2026 20:49: Wochengrenze auf Wunsch für diese Woche (bis Fr 18.12.2026 06:00) auf 58 angehoben, danach wieder 36. Stand: 39.
