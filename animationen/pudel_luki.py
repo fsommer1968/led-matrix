@@ -13,22 +13,22 @@ MODELL = "Opus 5.5"
 FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "g": (75, 75, 90), "a": (150, 150, 175), "n": (0, 0, 0),
           "b": (0, 70, 220)}
 WEISSE = dict(FARBEN, s=FARBEN["w"], g=FARBEN["w"])     # frisch aus der Schneewehe: alles Schwarze ist zugeschneit
-RUMPF = ["..........sss.",                         # wie der echte Luki: schwarz, weiße Brust und Pfoten,
-         ".........sssss",                         # graue Schnauze, blaues Geschirr; Blick nach rechts
-         ".........ssagg",
-         ".........ssggn",
-         ".s.......sbss.",
-         ".sssssssssbww.",
-         "..ssssssssbw.."]
+RUMPF = ["..........sss...",                       # wie der echte Luki: schwarzer Kopf mit Lockenschopf und
+         ".........sssss..",                       # Schlappohr, weiße Schnauze mit schwarzer Nase, kleiner
+         ".........ssasss.",                       # weißer Brustfleck, weiße Pfoten, blaues Geschirr;
+         ".........sssswwn",                       # Blick nach rechts
+         ".s.......ssswww.",
+         ".sssssssssbww...",
+         "..ssssssssbw...."]
 BEINE = [["..ww.....ww...", "..ww.....ww...", "..ww.....ww...", "..ww.....ww..."],      # stehend
          ["..ww.....ww...", "...ww...ww....", "...ww...ww....", "...ww...ww...."],      # im Lauf: Beine zusammen
          [".ww......ww...", ".ww.......ww..", "ww........ww..", "w..........ww."]]      # im Lauf: Beine weit
-VERBEUGT = [".s............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
-            "ssssss........",
-            ".sssssssb.sss.",
-            "..ww..sssbssss",
-            "..ww...swssagg",
-            "..ww..wwwwsggn"]
+VERBEUGT = [".s..............",                    # Spielverbeugung: hinten hoch, Brust und Kopf unten
+            "ssssss..........",
+            ".sssssssb.sss...",
+            "..ww..sssbsssss.",
+            "..ww...swssassw.",
+            "..ww..wwwwssswwn"]
 MENSCH = {"p": (240, 240, 245), "t": (0, 200, 190), "T": (0, 120, 115), "h": (34, 34, 44), "x": (240, 240, 245),
           "c": (214, 173, 143), "e": (40, 20, 10), "m": (200, 50, 70), "s": (230, 0, 60), "j": (0, 90, 255),
           "z": (0, 40, 140), "g": (0, 200, 190), "d": (45, 45, 70), "k": (50, 22, 4), "w": (240, 245, 255)}
@@ -58,6 +58,7 @@ HALTUNG = {"steht": STEHT,
            "ausholen": abwandeln((2, "g.TTTTTT."), (3, ".jhccec.."), (4, ".jxcccc.."), (5, ".j.cccm.."), (6, ".jssssss.")),
            "arm_vor": abwandeln((5, "...cccm.g"), (6, "..sssssj."), (7, ".sjjzjj.."), (8, "..jjzjj.."), (9, "..jjzjj.."),
                                 (10, "..dddd...")),
+           "kraulen": abwandeln((4, "..xcccc.g"), (5, "...cccmj."), (10, "..dddd...")),
            "getroffen": abwandeln((3, "..hwwew.."), (4, "..xwcww.w"), (5, "...wcc..."), (2, "..TTTwTT."))}
 PX = 5                                              # linke Kante des Menschen
 HX = 44                                             # Mitte der Schneewehe
@@ -74,7 +75,7 @@ def pudel(bild, x, y, farben, art=0, links=False, wedeln=False, f=0):
     spitze = (0, 0) if art == 3 else (0, 3)
     if wedeln and (f // 3) % 2:
         spitze = (2, 0) if art == 3 else (2, 3)
-    sx = x + (13 - spitze[0] if links else spitze[0])
+    sx = x + (max(map(len, zeilen)) - 1 - spitze[0] if links else spitze[0])
     bild.setze(sx, oben + spitze[1], farben["w"])
 
 
@@ -132,7 +133,7 @@ def extra(bild, f, leer):
     elif SCHUETTELN + 4 <= f < BUNT + 10:
         h = "getroffen"
     elif f >= KRAULEN and (f // 6) % 2:
-        h = "arm_vor"
+        h = "kraulen"
     else:
         h = "steht"
     bild.figur(PX, 1, HALTUNG[h], MENSCH)
