@@ -996,6 +996,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart with sparklers that stays in the air and beats |
 | [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | New Year's Eve | grandpa secretly sets the clock forward, the children celebrate early and happily go to bed |
 | [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | New Year's Eve | a dog and a child chase a lucky clover, but the pig eats it |
+| [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | New Year's Eve | the big reindeer covers the frightened little one's ears with its antlers during the fireworks |
+| [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | New Year's Eve | two children sled under the fireworks, fly over a jump and land in a snow pile |
 
 ## Matrix protocol
 
