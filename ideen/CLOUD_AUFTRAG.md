@@ -66,4 +66,4 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
 - 13.12.2026 21:18: abgelegt 6 (sternputzer, rentier_niesen, deckenbaum, adventskerze_maus, wunschzettel_wind, schneemann_geschenk), verworfen 0; dreizehnte Welle (596–625) angelegt
 - 13.12.2026 22:15: abgelegt 4 (lebkuchen_flucht, krippe_schaf, riesenstiefel, rutschkette), verworfen 2 (glockenseil, schneeengel_fliegt)
 - 15.12.2026 16:30: abgelegt 6 (spatzenkugel, schattenspender, schneewehe_welpe, eisloch_otter, spuren_im_kreis, hund_rodelt), verworfen 0
-- läuft seit 15.12.2026 19:45
+- 15.12.2026 20:05: abgelegt 6 (pflug_ausweichen, gipfelplatz, zickzackrakete, sprung_ins_neue_jahr, funkenschnee, katze_luftschlange), verworfen 0
