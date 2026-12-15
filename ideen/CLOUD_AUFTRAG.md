@@ -72,3 +72,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 15.12.2026 20:05: abgelegt 4 (zickzackrakete, sprung_ins_neue_jahr, funkenschnee, katze_luftschlange), verworfen 2 (pflug_ausweichen, gipfelplatz; nachträglich gestrichen)
 - 15.12.2026 20:29: abgelegt 4 (schneemann_zylinder, wunderkerzenherz, uhr_vorgestellt, kleeblatt_jagd), verworfen 0; Wochengrenze 36 erreicht
 - 15.12.2026 20:34: abgelegt 2 (ohren_zuhalten, rodeln_feuerwerk), verworfen 0; auf ausdrücklichen Wunsch über die Wochengrenze hinaus (Woche jetzt 38); dreizehnte Welle damit abgeschlossen
+- 15.12.2026 20:48: abgelegt 1 (pudel_luki, Wunschmotiv, Idee 626), verworfen 0; auf ausdrücklichen Wunsch (Woche jetzt 39)
