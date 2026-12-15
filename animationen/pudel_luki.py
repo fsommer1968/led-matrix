@@ -1,10 +1,10 @@
-"""Der schwarz-weiß gefleckte Harlekinpudel Luki tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon sind seine schwarzen Flecken wieder da."""
+"""Der schwarz-weiß gefleckte Harlekinpudel Luki tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon sind seine schwarzen Flecken wieder da, und sein Name erscheint am Himmel."""
 import math
 
 from szene import eff, szene
 from _winterbild import winterhimmel
 from _pfad import pfad
-from basis import WEISS
+from basis import WEISS, textbreite
 
 NAME = "pudel_luki"
 TITEL = "Luki im Schnee"
@@ -53,6 +53,9 @@ def hinten(bild, f, leer):
 
 
 def extra(bild, f, leer):
+    if f >= BUNT + 10:                                  # sein Name erscheint Buchstabe für Buchstabe
+        n = min(4, (f - BUNT - 10) // 6 + 1)
+        bild.text(16 - textbreite("LUKI") // 2, 2, "LUKI"[:n], (230, 0, 50))
     if f < VERBEUGUNG:                                  # Luki tobt in Sprüngen herein
         x = -14 + f * 30 // VERBEUGUNG
         hops = abs((f % 12) - 6) // 2
