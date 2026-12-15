@@ -12,22 +12,22 @@ MODELL = "Opus 5.5"
 
 FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "a": (0, 0, 0), "n": (0, 0, 0)}
 WEISSE = dict(FARBEN, s=FARBEN["w"])               # frisch aus der Schneewehe: die Flecken sind zugeschneit
-RUMPF = ["..........ww..",                         # Harlekinpudel mit Haarschopf, Ohr und Pompons, Blick nach rechts
-         ".........wwww.",
+RUMPF = ["..........ss..",                         # Harlekinpudel mit Haarschopf, Ohr und Pompons, Blick nach rechts
+         ".........swww.",
          ".........wwaww",
-         "ww.......swwwn",
-         "ww.......sww..",
+         "ss.......swwwn",
+         "ss.......sww..",
          ".wwssswwwsw...",
-         "..wssswwwww..."]
-BEINE = [["..w.s....w.w..", "..w.s....w.w..", ".ww.ss...ww.ww"],      # stehend
-         ["...ws....ww...", "...ws....ww...", "..wwss..www..."],      # im Lauf: Beine zusammen
-         [".w...s..w...w.", "w....s.w.....w", "w....s.w.....w"]]      # im Lauf: Beine weit
-VERBEUGT = ["ww............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
+         "..wssswwsss..."]
+BEINE = [["..w.s....s.w..", "..w.s....s.w..", ".ww.ss...ss.ww"],      # stehend
+         ["...ws....sw...", "...ws....sw...", "..wwss..ssw..."],      # im Lauf: Beine zusammen
+         [".w...s..s...w.", "w....s.s.....w", "w....s.s.....w"]]      # im Lauf: Beine weit
+VERBEUGT = ["ss............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
             ".wwsssw.......",
-            "..wssswww.ww..",
-            "..w.w..wwwwww.",
+            "..wssswws.ss..",
+            "..w.w..sswwww.",
             "..w.w...swwaww",
-            ".ww.ww.wwswwwn"]
+            ".ww.ww.sswwwwn"]
 HX = 40                                             # Mitte der Schneewehe
 TOBEN, VERBEUGUNG, SPRUNG, DRIN, RAUS, SCHUETTELN, BUNT = 0, 46, 74, 92, 120, 150, 172
 
