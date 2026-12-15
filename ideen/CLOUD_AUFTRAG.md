@@ -54,6 +54,9 @@ python3 werkzeug/groesse_ohne.py NAME FIGUR     # was kostet eine Figur? („eff
 Zu groß: Hintergrund `kammer`, eine Figur weniger, kein Konfetti, kürzeres `ende`.
 Beim Ansehen streng sein: Figuren nicht abgeschnitten, nichts überlappt unschön, die Geschichte ist ohne Text
 verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
+**Keine Schwächen in Kauf nehmen:** Bleibt nach den Nachbesserungen auch nur eine erkennbare Schwäche (etwa eine
+Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird das Motiv ersatzlos verworfen, nicht
+„trotzdem“ abgelegt.
 
 `TEXTE.json` für das Ablegen: `{"name": ["Inhalt deutsch, ein Satzteil", "content in English"], …}`.
 
@@ -66,4 +69,4 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
 - 13.12.2026 21:18: abgelegt 6 (sternputzer, rentier_niesen, deckenbaum, adventskerze_maus, wunschzettel_wind, schneemann_geschenk), verworfen 0; dreizehnte Welle (596–625) angelegt
 - 13.12.2026 22:15: abgelegt 4 (lebkuchen_flucht, krippe_schaf, riesenstiefel, rutschkette), verworfen 2 (glockenseil, schneeengel_fliegt)
 - 15.12.2026 16:30: abgelegt 6 (spatzenkugel, schattenspender, schneewehe_welpe, eisloch_otter, spuren_im_kreis, hund_rodelt), verworfen 0
-- 15.12.2026 20:05: abgelegt 6 (pflug_ausweichen, gipfelplatz, zickzackrakete, sprung_ins_neue_jahr, funkenschnee, katze_luftschlange), verworfen 0
+- 15.12.2026 20:05: abgelegt 4 (zickzackrakete, sprung_ins_neue_jahr, funkenschnee, katze_luftschlange), verworfen 2 (pflug_ausweichen, gipfelplatz; nachträglich gestrichen)
