@@ -766,12 +766,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 627 | sternhebe | FEST_NEU | Beim Weihnachtsmann | Der Wichtel reicht mit dem Stern nicht an die Baumspitze, das Rentier hebt ihn auf dem Rücken hoch, und der Stern sitzt | Opus 5.5 | offen |
-| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | offen |
-| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | offen |
-| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | offen |
-| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | offen |
-| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | offen |
+| 627 | sternhebe | FEST_NEU | Beim Weihnachtsmann | Der Wichtel reicht mit dem Stern nicht an die Baumspitze, das Rentier hebt ihn auf dem Rücken hoch, und der Stern sitzt | Opus 5.5 | nächste Saison |
+| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | nächste Saison |
+| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | nächste Saison |
+| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | nächste Saison |
+| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | nächste Saison |
+| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | nächste Saison |
 | 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | offen |
 | 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | offen |
 | 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | offen |

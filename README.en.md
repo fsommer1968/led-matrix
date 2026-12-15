@@ -999,6 +999,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | New Year's Eve | the big reindeer covers the frightened little one's ears with its antlers during the fireworks |
 | [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | New Year's Eve | two children sled under the fireworks, fly over a jump and land in a snow pile |
 | [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Luki, the black poodle, catches a snowball, dives into a snowdrift, shakes snow all over his lady in the turquoise hat and gets a cuddle |
+| [`sternhebe`](vorschau/advent/sternhebe_64x16_vorschau.gif) | Advent | the elf rides the reindeer to the tree and puts the star on top |
+| [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Christmas | the dog carries off the filled boot and brings it back to the child |
+| [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Christmas | a wobbling present under the tree, out jumps a puppy |
+| [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Christmas | the cat rings the tree bell, the robin at the window sings back |
+| [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Christmas | a freezing mouse snuggles up to the teddy, who tucks her in |
+| [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Christmas | the elf keeps straightening the crooked star until it shines brightest crooked |
 
 ## Matrix protocol
 

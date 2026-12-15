@@ -1002,6 +1002,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | Silvester | das große Rentier legt dem erschrockenen Kleinen beim Feuerwerk das Geweih über die Ohren |
 | [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | Silvester | zwei Kinder rodeln unterm Feuerwerk, fliegen über eine Schanze und landen im Schneehaufen |
 | [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | schwarzer Pudel Luki fängt einen Schneeball, springt in eine Schneewehe, schüttelt sein Frauchen mit türkiser Mütze nass und lässt sich kraulen |
+| [`sternhebe`](vorschau/advent/sternhebe_64x16_vorschau.gif) | Advent | der Wichtel reitet auf dem Rentier zum Baum und setzt den Stern auf die Spitze |
+| [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Weihnachten | der Hund trägt den gefüllten Nikolausstiefel fort und bringt ihn dem Kind zurück |
+| [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Weihnachten | ein wackelndes Paket unterm Baum, heraus springt ein Welpe |
+| [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Weihnachten | der Kater klingelt am Baumglöckchen, das Rotkehlchen am Fenster singt zurück |
+| [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Weihnachten | eine frierende Maus kuschelt sich an den Teddy, der sie zudeckt |
+| [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Weihnachten | der Wichtel rückt den schiefen Stern immer wieder gerade, bis der schief am hellsten strahlt |
 
 ## Protokoll der Matrix
 
