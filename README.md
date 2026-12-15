@@ -995,6 +995,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | Silvester | um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund zu spät |
 | [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | Silvester | eine Rakete platzt in Schneeflocken, die auf die staunenden Kinder rieseln |
 | [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | Silvester | die Katze jagt eine Luftschlange und sitzt am Ende eingewickelt wie ein Geschenk da |
+| [`schneemann_zylinder`](vorschau/silvester/schneemann_zylinder_64x16_vorschau.gif) | Silvester | Schneemann bekommt Zylinder und Wunderkerze und lüftet zum Feuerwerk den Hut |
+| [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | Silvester | zwei Kinder malen mit Wunderkerzen ein Herz, das pochend in der Luft stehen bleibt |
+| [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | Silvester | Opa stellt heimlich die Uhr vor, die Kinder feiern zu früh und gehen glücklich ins Bett |
+| [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | Silvester | Hund und Kind jagen einem Glücksklee nach, doch das Schwein frisst ihn |
 
 ## Protokoll der Matrix
 

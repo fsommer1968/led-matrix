@@ -751,9 +751,9 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 617 | sprung_ins_neue_jahr | SILVESTER_NEU | Silvesternacht | Um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund springt zu spät | Opus 5.5 | nächste Saison |
 | 618 | funkenschnee | SILVESTER_NEU | Silvesternacht | Eine Rakete platzt, aber statt Funken rieseln Schneeflocken auf die staunenden Kinder | Opus 5.5 | nächste Saison |
 | 619 | katze_luftschlange | SILVESTER_NEU | Silvesternacht | Die Katze jagt eine Luftschlange und wickelt sich darin ein wie ein Geschenk | Opus 5.5 | nächste Saison |
-| 620 | schneemann_zylinder | SILVESTER_NEU | Silvesternacht | Um Mitternacht bekommt der Schneemann einen Zylinder und eine Wunderkerze, er wirkt ganz feierlich | Opus 5.5 | offen |
-| 621 | wunderkerzenherz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht, das Herz bleibt kurz in der Luft stehen | Opus 5.5 | offen |
-| 622 | uhr_vorgestellt | SILVESTER_NEU | Silvesternacht | Opa stellt die große Uhr heimlich vor, die Kinder jubeln zu früh und gehen glücklich schlafen | Opus 5.5 | offen |
-| 623 | kleeblatt_jagd | SILVESTER_NEU | Silvesternacht | Ein Glücksklee weht über den Hof, alle jagen ihm nach, am Ende frisst ihn das Schwein | Opus 5.5 | offen |
+| 620 | schneemann_zylinder | SILVESTER_NEU | Silvesternacht | Um Mitternacht bekommt der Schneemann einen Zylinder und eine Wunderkerze, er wirkt ganz feierlich | Opus 5.5 | nächste Saison |
+| 621 | wunderkerzenherz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht, das Herz bleibt kurz in der Luft stehen | Opus 5.5 | nächste Saison |
+| 622 | uhr_vorgestellt | SILVESTER_NEU | Silvesternacht | Opa stellt die große Uhr heimlich vor, die Kinder jubeln zu früh und gehen glücklich schlafen | Opus 5.5 | nächste Saison |
+| 623 | kleeblatt_jagd | SILVESTER_NEU | Silvesternacht | Ein Glücksklee weht über den Hof, alle jagen ihm nach, am Ende frisst ihn das Schwein | Opus 5.5 | nächste Saison |
 | 624 | ohren_zuhalten | SILVESTER_NEU | Silvesternacht | Die Rentiere schauen das Feuerwerk an, das große hält dem kleinen die Ohren mit dem Geweih zu | Opus 5.5 | offen |
 | 625 | rodeln_feuerwerk | SILVESTER_NEU | Silvesternacht | Gleich nach Mitternacht rodeln alle unter dem bunten Feuerwerk den Hang hinunter | Opus 5.5 | offen |

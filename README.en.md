@@ -992,6 +992,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | New Year's Eve | at midnight everyone jumps off the bench into the new year, only the dog jumps late |
 | [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | New Year's Eve | a rocket bursts into snowflakes that drift down onto the amazed children |
 | [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | New Year's Eve | the cat chases a paper streamer and ends up wrapped like a present |
+| [`schneemann_zylinder`](vorschau/silvester/schneemann_zylinder_64x16_vorschau.gif) | New Year's Eve | the snowman gets a top hat and a sparkler and tips his hat when the fireworks start |
+| [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart with sparklers that stays in the air and beats |
+| [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | New Year's Eve | grandpa secretly sets the clock forward, the children celebrate early and happily go to bed |
+| [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | New Year's Eve | a dog and a child chase a lucky clover, but the pig eats it |
 
 ## Matrix protocol
 
