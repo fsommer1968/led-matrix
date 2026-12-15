@@ -1,4 +1,4 @@
-"""Der schwarze Pudel Luki mit weißer Brust, weißen Pfoten und blauem Geschirr schnappt im Schnee nach einem Schneeball, der ihm im Maul zerfällt, und springt danach kopfüber in eine Schneewehe. Schneeweiß kommt er heraus, schüttelt seinen Menschen mit der türkisen Mütze nass, bis sein schwarzes Fell wieder da ist, und lässt sich zum Schluss kraulen, während sein Name am Himmel erscheint."""
+"""Der schwarze Pudel Luki mit weißer Brust, weißen Pfoten und blauem Geschirr schnappt im Schnee nach einem Schneeball, der ihm im Maul zerfällt, und springt danach kopfüber in eine Schneewehe. Schneeweiß kommt er heraus, schüttelt sein Frauchen mit der türkisen Mütze nass, bis sein schwarzes Fell wieder da ist, und lässt sich zum Schluss kraulen, während sein Name am Himmel erscheint."""
 import math
 
 from szene import ball, eff, gestalt, szene
@@ -29,12 +29,18 @@ VERBEUGT = [".s............",                      # Spielverbeugung: hinten hoc
             "..ww..sssbssss",
             "..ww...wwssagg",
             "..ww..wwwwsggn"]
-MENSCH = dict(gestalt("knirps_rot")[1], b=(0, 200, 190))     # Luki-Mensch mit türkiser Mütze
+MENSCH = dict(gestalt("knirps_rot")[1], b=(0, 200, 190), h=(70, 34, 8))     # Lukis Frauchen: türkise Mütze, lange Haare
 
 
 def gross(haltung):
-    """Die Figur mit Gesicht, aber erwachsen: längere Jacke und längere Beine (13 Pixel hoch)."""
-    z = gestalt("knirps_rot", haltung)[0]
+    """Die Figur mit Gesicht, aber erwachsen: längere Jacke und längere Beine (13 Pixel hoch),
+    dazu Haare bis auf die Schultern am Hinterkopf."""
+    z = list(gestalt("knirps_rot", haltung)[0])
+    kopf = min(z[3].index(c) for c in "c" if c in z[3])
+    for y in (2, 3, 4, 5):
+        x = kopf - 1
+        if x >= 0 and z[y][x] == ".":
+            z[y] = z[y][:x] + "h" + z[y][x + 1:]
     return z[:7] + [z[7]] + z[7:9] + [z[9], z[9]] + z[9:]
 
 
