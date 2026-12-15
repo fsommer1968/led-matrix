@@ -29,18 +29,18 @@ VERBEUGT = [".s............",                      # Spielverbeugung: hinten hoc
             "..ww..sssbssss",
             "..ww...wwssagg",
             "..ww..wwwwsggn"]
-MENSCH = dict(gestalt("knirps_rot")[1], b=(0, 200, 190), h=(70, 34, 8))     # Lukis Frauchen: türkise Mütze, lange Haare
+MENSCH = dict(gestalt("knirps_rot")[1], b=(0, 200, 190), h=(34, 34, 44), x=(240, 240, 245))     # Lukis Frauchen: türkise Mütze, kurze schwarze Haare mit weißer Strähne
 
 
 def gross(haltung):
     """Die Figur mit Gesicht, aber erwachsen: längere Jacke und längere Beine (13 Pixel hoch),
-    dazu Haare bis auf die Schultern am Hinterkopf."""
+    dazu kurze schwarze Haare am Hinterkopf mit einem weißen Pixel."""
     z = list(gestalt("knirps_rot", haltung)[0])
     kopf = min(z[3].index(c) for c in "c" if c in z[3])
-    for y in (2, 3, 4, 5):
+    for y, haar in ((2, "h"), (3, "x"), (4, "h")):
         x = kopf - 1
         if x >= 0 and z[y][x] == ".":
-            z[y] = z[y][:x] + "h" + z[y][x + 1:]
+            z[y] = z[y][:x] + haar + z[y][x + 1:]
     return z[:7] + [z[7]] + z[7:9] + [z[9], z[9]] + z[9:]
 
 
