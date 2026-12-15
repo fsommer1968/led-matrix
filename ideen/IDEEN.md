@@ -758,3 +758,41 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 624 | ohren_zuhalten | SILVESTER_NEU | Silvesternacht | Die Rentiere schauen das Feuerwerk an, das große hält dem kleinen die Ohren mit dem Geweih zu | Opus 5.5 | nächste Saison |
 | 625 | rodeln_feuerwerk | SILVESTER_NEU | Silvesternacht | Gleich nach Mitternacht rodeln alle unter dem bunten Feuerwerk den Hang hinunter | Opus 5.5 | nächste Saison |
 | 626 | pudel_luki | WINTER_NEU | Im Schnee | Wunschmotiv: Der schwarze Pudel Luki (weiße Brust, Pfoten und Rutenspitze, blaues Geschirr) fängt einen Schneeball, springt kopfüber in eine Schneewehe, kommt schneeweiß heraus, schüttelt sein Frauchen mit türkiser Mütze nass und lässt sich kraulen | Opus 5.5 | nächste Saison |
+
+## Vierzehnte Welle (15.12.2026): für die nächste Saison
+
+Wie die dreizehnte Welle: gebaut, streng geprüft, die guten bekommen den Stand „nächste Saison“,
+die übrigen werden gelöscht (Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 627 | sternhebe | FEST_NEU | Beim Weihnachtsmann | Der Wichtel reicht mit dem Stern nicht an die Baumspitze, das Rentier hebt ihn auf dem Rücken hoch, und der Stern sitzt | Opus 5.5 | offen |
+| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | offen |
+| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | offen |
+| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | offen |
+| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | offen |
+| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | offen |
+| 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | offen |
+| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | offen |
+| 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | offen |
+| 636 | fingerzeig | FEST_NEU | Heilige Nacht | Der Hirte zeigt auf den Stern, die Schafe starren nur auf seinen Finger, bis das kleinste nach oben schaut | Opus 5.5 | offen |
+| 637 | pinguinkegeln | WINTER_NEU | Im hohen Norden | Die Robbe rollt einen Schneeball, die Pinguine purzeln wie Kegel und jubeln danach | Opus 5.5 | offen |
+| 638 | schwan_schlittert | WINTER_NEU | Tiere im Winterwald | Der Schwan landet auf dem zugefrorenen Teich und schlittert bis in den Schneehaufen am Ufer | Opus 5.5 | offen |
+| 639 | flockenfang_husky | WINTER_NEU | Im hohen Norden | Der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt, weil sie im Maul verschwunden ist | Opus 5.5 | offen |
+| 640 | schneekugel_rollt | WINTER_NEU | Kinder im Schnee | Die Kinder rollen eine Schneekugel, sie wird größer als sie und rollt allein davon | Opus 5.5 | offen |
+| 641 | reh_skispur | WINTER_NEU | Tiere im Winterwald | Der Skifahrer gleitet vorbei, das Reh läuft in seiner Spur hinterher und rutscht auf allen vieren | Opus 5.5 | offen |
+| 642 | eisbaer_kissen | WINTER_NEU | Im hohen Norden | Das Bärchen schläft auf der großen Eisbärin ein, sie hält still, und der Schnee deckt beide zu | Opus 5.5 | offen |
+| 643 | otterzug | WINTER_NEU | Tiere im Winterwald | Die Otter rutschen hintereinander wie ein Zug den Hang hinab, der letzte bleibt stecken und wird nachgeschoben | Opus 5.5 | offen |
+| 644 | spatz_hut | WINTER_NEU | Im verschneiten Dorf | Ein Spatz sitzt auf dem Hut des Wanderers, der sucht ihn überall, nur nicht auf dem eigenen Kopf | Opus 5.5 | offen |
+| 645 | luchs_schwanzmaus | WINTER_NEU | Tiere im Winterwald | Der Luchs schleicht einer Mausspur nach, die Maus sitzt die ganze Zeit auf seinem Rücken | Opus 5.5 | offen |
+| 646 | pferd_moehre | WINTER_NEU | Kinder im Schnee | Das Pferd frisst dem Schneemann die Möhrennase weg, das Kind steckt ihm schnell eine neue an | Opus 5.5 | offen |
+| 647 | raketenmond | SILVESTER_NEU | Silvesternacht | Eine Rakete steigt bis zum Mond, der Mond niest, und es regnet Sterne | Opus 5.5 | offen |
+| 648 | schafe_wachbleiben | SILVESTER_NEU | Silvesternacht | Die Schafe wollen bis Mitternacht wach bleiben, eines nach dem anderen schläft ein, das Feuerwerk weckt alle | Opus 5.5 | offen |
+| 649 | glocke_weckt | SILVESTER_NEU | Silvesternacht | Die Kinder sind vor Mitternacht eingeschlafen, Opa läutet die Glocke, und alle springen jubelnd auf | Opus 5.5 | offen |
+| 650 | funkenfaenger | SILVESTER_NEU | Silvesternacht | Die Katze schaut der Wunderkerze zu und versucht mit der Tatze die Funken zu fangen | Opus 5.5 | offen |
+| 651 | luftschlangenschal | SILVESTER_NEU | Silvesternacht | Der Wichtel wirft eine Luftschlange, sie wickelt sich dem Schneemann um den Hals wie ein Schal | Opus 5.5 | offen |
+| 652 | laolapinguine | SILVESTER_NEU | Silvesternacht | Die Pinguine machen unter dem Feuerwerk eine Welle, nur der letzte ist eingeschlafen | Opus 5.5 | offen |
+| 653 | drachenfeuerwerk | SILVESTER_NEU | Silvesternacht | Der kleine Drache will auch ein Feuerwerk machen, erst kommt nur Rauch, dann ein bunter Stern | Opus 5.5 | offen |
+| 654 | konfettischuettler | SILVESTER_NEU | Silvesternacht | Konfetti regnet auf den Hund, er schüttelt sich, und alle um ihn herum sind bunt | Opus 5.5 | offen |
+| 655 | hasensprung_feuerwerk | SILVESTER_NEU | Silvesternacht | Der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | Opus 5.5 | offen |
+| 656 | verschlafener_waechter | SILVESTER_NEU | Silvesternacht | Der Nachtwächter verschläft Mitternacht auf der Bank, das Feuerwerk weckt ihn, und er läutet hastig hinterher | Opus 5.5 | offen |
