@@ -998,7 +998,7 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | New Year's Eve | a dog and a child chase a lucky clover, but the pig eats it |
 | [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | New Year's Eve | the big reindeer covers the frightened little one's ears with its antlers during the fireworks |
 | [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | New Year's Eve | two children sled under the fireworks, fly over a jump and land in a snow pile |
-| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Luki the poodle in his blue harness dives into a snowdrift, comes out all white and shakes his black coat free again |
+| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Luki, the black poodle in his blue harness, dives into a snowdrift, comes out all white and shakes his black coat free again |
 
 ## Matrix protocol
 

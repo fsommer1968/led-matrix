@@ -1,4 +1,4 @@
-"""Der schwarz-weiße Pudel Luki mit seinem blauen Geschirr tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon ist sein schwarzes Fell wieder da, und sein Name erscheint am Himmel."""
+"""Der schwarze Pudel Luki mit der weißen Brust und dem blauen Geschirr tobt durch den Schnee, macht vor einer Schneewehe eine Spielverbeugung und springt kopfüber hinein. Ganz weiß wie ein Schneepudel kommt er wieder heraus, schüttelt sich kräftig, und schon ist sein schwarzes Fell wieder da, und sein Name erscheint am Himmel."""
 import math
 
 from szene import eff, szene
@@ -10,24 +10,25 @@ NAME = "pudel_luki"
 TITEL = "Luki im Schnee"
 MODELL = "Opus 5.5"
 
-FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "a": (150, 150, 175), "n": (0, 0, 0), "b": (0, 70, 220)}
-WEISSE = dict(FARBEN, s=FARBEN["w"])               # frisch aus der Schneewehe: alles Schwarze ist zugeschneit
-RUMPF = ["..........sss.",                         # wie der echte Luki: schwarzer Kopf und Rücken, weiße Schnauze,
-         ".........sssss",                         # Brust, Beine und buschige Rute, blaues Geschirr; Blick nach rechts
-         ".........ssaww",
-         "w........sswwn",
-         "ww.......sbww.",
-         ".wssssssssbww.",
-         "..sssssssbbw.."]
-BEINE = [["..ww.....ww...", "..ww.....ww...", "..ww.....ww...", "..ww.....ww..."],      # stehend
-         ["..ww.....ww...", "...ww...ww....", "...ww...ww....", "...ww...ww...."],      # im Lauf: Beine zusammen
-         [".ww......ww...", ".ww.......ww..", "ww........ww..", "w..........ww."]]      # im Lauf: Beine weit
-VERBEUGT = ["w.............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
-            "wwssss........",
-            ".wssssssb.sss.",
-            "..ww..sssbssss",
-            "..ww...ssssaww",
-            "..ww..wwwsswwn"]
+FARBEN = {"w": (245, 245, 250), "s": (34, 34, 44), "g": (75, 75, 90), "a": (150, 150, 175), "n": (0, 0, 0),
+          "b": (0, 70, 220)}
+WEISSE = dict(FARBEN, s=FARBEN["w"], g=FARBEN["w"])     # frisch aus der Schneewehe: alles Schwarze ist zugeschneit
+RUMPF = ["..........sss.",                         # wie der echte Luki: ganz schwarz bis auf die weiße Brust,
+         ".........sssss",                         # graue Schnauze, blaues Geschirr; Blick nach rechts
+         ".........ssagg",
+         "s........ssggn",
+         "ss.......sbww.",
+         ".ssssssssssbww",
+         "..sssssssssbw."]
+BEINE = [["..ss.....ss...", "..ss.....ss...", "..ss.....ss...", "..ss.....ss..."],      # stehend
+         ["..ss.....ss...", "...ss...ss....", "...ss...ss....", "...ss...ss...."],      # im Lauf: Beine zusammen
+         [".ss......ss...", ".ss.......ss..", "ss........ss..", "s..........ss."]]      # im Lauf: Beine weit
+VERBEUGT = ["s.............",                      # Spielverbeugung: hinten hoch, Brust und Kopf unten
+            "ssssss........",
+            ".sssssssb.sss.",
+            "..ss..sssbssss",
+            "..ss...wwssagg",
+            "..ss..ssswsggn"]
 HX = 40                                             # Mitte der Schneewehe
 TOBEN, VERBEUGUNG, SPRUNG, DRIN, RAUS, SCHUETTELN, BUNT = 0, 46, 74, 92, 120, 150, 172
 
