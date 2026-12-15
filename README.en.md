@@ -982,6 +982,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | a sheep wanders off from the manger and ends up asleep under the star |
 | [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Christmas | a child sets out a giant boot and St. Nicholas climbs in himself |
 | [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | a polar bear slides down the slope and two penguins land on top of him |
+| [`spatzenkugel`](vorschau/winter/spatzenkugel_64x16_vorschau.gif) | Winter | a freezing sparrow puffs up into a ball of feathers, rolls off the branch into a snowdrift and flies back |
+| [`schattenspender`](vorschau/winter/schattenspender_64x16_vorschau.gif) | Winter | the sun makes the snowman drip until a child holds an umbrella over him for shade |
+| [`schneewehe_welpe`](vorschau/winter/schneewehe_welpe_64x16_vorschau.gif) | Winter | the puppy copies the husky rolling in the snow, jumps into the snowdrift and vanishes |
+| [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | the kingfisher waits at the ice hole, but the otter snatches the leaping fish away |
+| [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | the child follows footprints to the fir tree and realises they are its own |
+| [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | the dog pulls the sled up the hill and then rides it down past the puzzled child |
 
 ## Matrix protocol
 

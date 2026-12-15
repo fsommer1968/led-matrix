@@ -985,6 +985,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | Schaf läuft der Krippe davon und schläft am Ende unterm Stern |
 | [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Weihnachten | Kind stellt einen Riesenstiefel hin, der Nikolaus klettert selbst hinein |
 | [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | Eisbär rutscht den Hang hinunter, zwei Pinguine landen auf ihm |
+| [`spatzenkugel`](vorschau/winter/spatzenkugel_64x16_vorschau.gif) | Winter | ein frierender Spatz plustert sich zur Federkugel auf, kullert vom Ast in die Schneewehe und fliegt zurück |
+| [`schattenspender`](vorschau/winter/schattenspender_64x16_vorschau.gif) | Winter | die Sonne bringt den Schneemann zum Tropfen, bis ihm ein Kind einen Schirm als Schatten hält |
+| [`schneewehe_welpe`](vorschau/winter/schneewehe_welpe_64x16_vorschau.gif) | Winter | der Welpe macht dem Husky das Wälzen nach, springt in die Schneewehe und verschwindet darin |
+| [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | der Eisvogel wartet am Eisloch, doch der Otter schnappt ihm den springenden Fisch weg |
+| [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | das Kind folgt Fußspuren bis zur Tanne und merkt, dass es die eigenen sind |
+| [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | der Hund zieht den Schlitten den Hang hinauf und rodelt dann selbst am verdutzten Kind vorbei |
 
 ## Protokoll der Matrix
 

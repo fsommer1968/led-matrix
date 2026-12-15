@@ -739,12 +739,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | nächste Saison |
 | 606 | schneeengel_fliegt | WINTER_NEU | Kinder im Schnee | Die Kinder machen Schneeengel, als sie aufstehen, hebt einer der Engel ab und fliegt davon | Opus 5.5 | verworfen |
 | 607 | rutschkette | WINTER_NEU | Im hohen Norden | Der Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach und landen auf ihm | Opus 5.5 | nächste Saison |
-| 608 | spatzenkugel | WINTER_NEU | Tiere im Winterwald | Ein Spatz plustert sich in der Kälte zur Kugel auf und rollt vom Ast in den Schnee | Opus 5.5 | offen |
-| 609 | schattenspender | WINTER_NEU | Kinder im Schnee | Die Sonne kommt heraus, der Schneemann schwitzt, das Kind hält ihm einen Schirm als Schatten | Opus 5.5 | offen |
-| 610 | schneewehe_welpe | WINTER_NEU | Im hohen Norden | Der Husky wälzt sich im Schnee, der Welpe macht es nach und verschwindet ganz in der Schneewehe | Opus 5.5 | offen |
-| 611 | eisloch_otter | WINTER_NEU | Tiere im Winterwald | Der Eisvogel wartet geduldig am Eisloch, da taucht der Otter auf und schnappt ihm den Fisch weg | Opus 5.5 | offen |
-| 612 | spuren_im_kreis | WINTER_NEU | Kinder im Schnee | Das Kind folgt Fußspuren im Schnee, sie führen im Kreis und es merkt, dass es die eigenen sind | Opus 5.5 | offen |
-| 613 | hund_rodelt | WINTER_NEU | Kinder im Schnee | Der Hund zieht den Schlitten den Hang hinauf, hinunter fährt er selbst darin mit | Opus 5.5 | offen |
+| 608 | spatzenkugel | WINTER_NEU | Tiere im Winterwald | Ein Spatz plustert sich in der Kälte zur Kugel auf und rollt vom Ast in den Schnee | Opus 5.5 | nächste Saison |
+| 609 | schattenspender | WINTER_NEU | Kinder im Schnee | Die Sonne kommt heraus, der Schneemann schwitzt, das Kind hält ihm einen Schirm als Schatten | Opus 5.5 | nächste Saison |
+| 610 | schneewehe_welpe | WINTER_NEU | Im hohen Norden | Der Husky wälzt sich im Schnee, der Welpe macht es nach und verschwindet ganz in der Schneewehe | Opus 5.5 | nächste Saison |
+| 611 | eisloch_otter | WINTER_NEU | Tiere im Winterwald | Der Eisvogel wartet geduldig am Eisloch, da taucht der Otter auf und schnappt ihm den Fisch weg | Opus 5.5 | nächste Saison |
+| 612 | spuren_im_kreis | WINTER_NEU | Kinder im Schnee | Das Kind folgt Fußspuren im Schnee, sie führen im Kreis und es merkt, dass es die eigenen sind | Opus 5.5 | nächste Saison |
+| 613 | hund_rodelt | WINTER_NEU | Kinder im Schnee | Der Hund zieht den Schlitten den Hang hinauf, hinunter fährt er selbst darin mit | Opus 5.5 | nächste Saison |
 | 614 | pflug_ausweichen | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug kommt die Straße entlang, der Schneemann hüpft vorsichtig zur Seite | Opus 5.5 | offen |
 | 615 | gipfelplatz | WINTER_NEU | Tiere im Winterwald | Die Gämse springt mühsam auf den höchsten Felsen, oben sitzt schon ein Spatz | Opus 5.5 | offen |
 | 616 | zickzackrakete | SILVESTER_NEU | Silvesternacht | Eine Rakete fliegt im Zickzack, landet im Schneehaufen und zischt als Schneefontäne wieder heraus | Opus 5.5 | offen |
