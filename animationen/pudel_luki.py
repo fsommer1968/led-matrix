@@ -17,9 +17,9 @@ RUMPF = ["..........sss.",                         # wie der echte Luki: schwarz
          ".........sssss",                         # graue Schnauze, blaues Geschirr; Blick nach rechts
          ".........ssagg",
          ".........ssggn",
-         ".s.......sbww.",
+         ".s.......sbss.",
          ".sssssssssbww.",
-         "..ssssssssbww."]
+         "..ssssssssbw.."]
 BEINE = [["..ww.....ww...", "..ww.....ww...", "..ww.....ww...", "..ww.....ww..."],      # stehend
          ["..ww.....ww...", "...ww...ww....", "...ww...ww....", "...ww...ww...."],      # im Lauf: Beine zusammen
          [".ww......ww...", ".ww.......ww..", "ww........ww..", "w..........ww."]]      # im Lauf: Beine weit
@@ -27,7 +27,7 @@ VERBEUGT = [".s............",                      # Spielverbeugung: hinten hoc
             "ssssss........",
             ".sssssssb.sss.",
             "..ww..sssbssss",
-            "..ww...wwssagg",
+            "..ww...swssagg",
             "..ww..wwwwsggn"]
 MENSCH = {"p": (240, 240, 245), "t": (0, 200, 190), "T": (0, 120, 115), "h": (34, 34, 44), "x": (240, 240, 245),
           "c": (214, 173, 143), "e": (40, 20, 10), "m": (200, 50, 70), "s": (230, 0, 60), "j": (0, 90, 255),
