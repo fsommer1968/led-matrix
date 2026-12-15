@@ -1,10 +1,10 @@
-"""Der schwarze Pudel Luki mit weißer Brust, weißen Pfoten und blauem Geschirr schnappt im Schnee nach einem Schneeball, der ihm im Maul zerfällt, und springt danach kopfüber in eine Schneewehe. Schneeweiß kommt er heraus, schüttelt sein Frauchen mit der türkisen Mütze nass, bis sein schwarzes Fell wieder da ist, und lässt sich zum Schluss kraulen, während sein Name am Himmel erscheint."""
+"""Der schwarze Pudel Luki mit weißer Brust, weißen Pfoten und blauem Geschirr schnappt im Schnee nach einem Schneeball, der ihm im Maul zerfällt, und springt danach kopfüber in eine Schneewehe. Schneeweiß kommt er heraus, schüttelt sein Frauchen mit der türkisen Mütze nass, bis sein schwarzes Fell wieder da ist, und lässt sich zum Schluss kraulen."""
 import math
 
-from szene import ball, eff, gestalt, szene
+from szene import ball, eff, szene
 from _winterbild import winterhimmel
 from _pfad import pfad
-from basis import WEISS, textbreite
+from basis import WEISS
 
 NAME = "pudel_luki"
 TITEL = "Luki im Schnee"
@@ -29,22 +29,36 @@ VERBEUGT = [".s............",                      # Spielverbeugung: hinten hoc
             "..ww..sssbssss",
             "..ww...wwssagg",
             "..ww..wwwwsggn"]
-MENSCH = dict(gestalt("knirps_rot")[1], b=(0, 200, 190), h=(34, 34, 44), x=(240, 240, 245))     # Lukis Frauchen: türkise Mütze, kurze schwarze Haare mit weißer Strähne
+MENSCH = {"p": (240, 240, 245), "t": (0, 200, 190), "T": (0, 120, 115), "h": (34, 34, 44), "x": (240, 240, 245),
+          "c": (214, 173, 143), "e": (40, 20, 10), "m": (200, 50, 70), "s": (230, 0, 60), "j": (0, 90, 255),
+          "z": (0, 40, 140), "g": (0, 200, 190), "d": (45, 45, 70), "k": (50, 22, 4), "w": (240, 245, 255)}
+STEHT = ["....pp...",                               # Lukis Frauchen: türkise Mütze mit Bommel und Umschlag,
+         "...tttt..",                               # kurze schwarze Haare mit einer weißen Strähne, roter Schal,
+         "..TTTTTT.",                               # blaue Jacke mit Reißverschluss, türkise Handschuhe, Stiefel
+         "..hccec..",
+         "..xcccc..",
+         "...cccm..",
+         "..ssssss.",
+         ".sjjzjjj.",
+         "..jjzjjj.",
+         "..jjzjjj.",
+         "..dddd.g.",
+         "..dd.dd..",
+         "..kk.kkk."]
 
 
-def gross(haltung):
-    """Die Figur mit Gesicht, aber erwachsen: längere Jacke und längere Beine (13 Pixel hoch),
-    dazu kurze schwarze Haare am Hinterkopf mit einem weißen Pixel."""
-    z = list(gestalt("knirps_rot", haltung)[0])
-    kopf = min(z[3].index(c) for c in "c" if c in z[3])
-    for y, haar in ((2, "h"), (3, "x"), (4, "h")):
-        x = kopf - 1
-        if x >= 0 and z[y][x] == ".":
-            z[y] = z[y][:x] + haar + z[y][x + 1:]
-    return z[:7] + [z[7]] + z[7:9] + [z[9], z[9]] + z[9:]
+def abwandeln(*aenderungen):
+    z = list(STEHT)
+    for y, zeile in aenderungen:
+        z[y] = zeile
+    return z
 
 
-HALTUNG = {h: gross(h) for h in ("steht", "ausholen", "wurf", "getroffen")}
+HALTUNG = {"steht": STEHT,
+           "ausholen": abwandeln((2, "g.TTTTTT."), (3, ".jhccec.."), (4, ".jxcccc.."), (5, ".j.cccm.."), (6, ".jssssss.")),
+           "arm_vor": abwandeln((5, "...cccm.g"), (6, "..sssssj."), (7, ".sjjzjj.."), (8, "..jjzjj.."), (9, "..jjzjj.."),
+                                (10, "..dddd...")),
+           "getroffen": abwandeln((3, "..hwwew.."), (4, "..xwcww.w"), (5, "...wcc..."), (2, "..TTTwTT."))}
 PX = 5                                              # linke Kante des Menschen
 HX = 44                                             # Mitte der Schneewehe
 LX = 22                                             # linke Kante von Luki am Anfang
@@ -77,13 +91,10 @@ def hinten(bild, f, leer):
 
 
 def extra(bild, f, leer):
-    if f >= BUNT + 12:                                  # sein Name erscheint Buchstabe für Buchstabe
-        n = min(4, (f - BUNT - 12) // 6 + 1)
-        bild.text(50 - textbreite("LUKI") // 2, 1, "LUKI"[:n], (230, 0, 50))
     if f < DREHT:                                       # Luki schaut zum Kind und schnappt nach dem Schneeball
         hops = round(3 * math.sin(math.pi * (f - FANG + 6) / 12)) if FANG - 6 <= f < FANG + 6 else 0
         pudel(bild, LX, 13 - hops, FARBEN, 0, links=True, wedeln=f < FANG - 6, f=f)
-        ball(bild, f, WURF, FANG - WURF, PX + 9, 4, LX, 4, bogen=6)
+        ball(bild, f, WURF, FANG - WURF, PX + 9, 6, LX, 4, bogen=6)
     elif f < SPRUNG:                                    # dreht sich zur Wehe und macht die Spielverbeugung
         if f < SPRUNG - 6:
             pudel(bild, LX, 13, FARBEN, 3, wedeln=True, f=f)
@@ -117,11 +128,11 @@ def extra(bild, f, leer):
     if WURF - 8 <= f < WURF:                            # der Mensch: ausholen, werfen, nass werden, kraulen
         h = "ausholen"
     elif WURF <= f < WURF + 8:
-        h = "wurf"
+        h = "arm_vor"
     elif SCHUETTELN + 4 <= f < BUNT + 10:
         h = "getroffen"
     elif f >= KRAULEN and (f // 6) % 2:
-        h = "wurf"
+        h = "arm_vor"
     else:
         h = "steht"
     bild.figur(PX, 1, HALTUNG[h], MENSCH)
