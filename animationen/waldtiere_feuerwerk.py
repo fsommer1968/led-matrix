@@ -32,5 +32,5 @@ bilder = szene("kammer", [
     fig("reh", P(0, -8, y=10, **R), P(40, 8, y=10, **R), P(240, 8, y=10, **R)),
     fig("fuchs", P(10, -8, y=10, **R), P(48, 17, y=10, **R), P(52, 17, y=10, haltung="sitzt", **R), P(240, 17, y=10, haltung="sitzt", **R)),
     fig("hase", P(20, -6, y=10, **R), P(55, 24, y=10, **R), P(60, 24, y=10, haltung="maennchen", **R), P(240, 24, y=10, haltung="maennchen", **R))],
-    [eff("herz", 215, 25, 17, 0)],
-    ende=240, hinten=hinten, extra=extra)
+    [eff("herz", 207, 24, 17, 0)],
+    ende=232, hinten=hinten, extra=extra)

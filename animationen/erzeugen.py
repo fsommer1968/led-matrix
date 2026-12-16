@@ -637,6 +637,7 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "konfettischuettler",
                "hasensprung_feuerwerk",
                "verschlafener_waechter",
+               "waldtiere_feuerwerk",
                # HEIMAT
                # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
                "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",

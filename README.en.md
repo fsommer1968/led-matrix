@@ -913,6 +913,7 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | New Year's Eve | the dog is showered with confetti, shakes himself, and the cat and snowman turn colourful | 73.6 |
 | [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | New Year's Eve | the hare jumps at every rocket, highest at the big bang | 38.9 |
 | [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | New Year's Eve | the night watchman sleeps through midnight, the fireworks wake him and he rings hastily | 66.9 |
+| [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a deer, a fox and a hare watch the fireworks from a hill | 73.8 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
@@ -1002,7 +1003,6 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Christmas | Grandma's knitted jumpers for everyone, the dog included |
 | [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Christmas | the dog takes the new teddy bear to its basket |
 | [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Christmas | Grandpa secretly plays with the toy train at night until the light goes on |
-| [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a deer, a fox and a hare watch the fireworks from a hill |
 | [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | each evening one more window lights up while the neighbours sing |
 | [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Christmas | a present inside a present, and in the end a single sweet |
 | [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Christmas | Santa searches for the glasses sitting on his head |

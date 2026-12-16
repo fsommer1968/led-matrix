@@ -2716,6 +2716,10 @@ Die Liste der guten Vorsätze wird länger und länger. Doch dann kommt die Maus
 Der Silvesterbrauch mit Wachs statt Blei: Ein Wachsstück schmilzt im Löffel über der Kerze. Es zischt ins Wasser, erstarrt zu einer Figur und wird herausgehoben und gedeutet.  
 *The New Year's Eve custom with wax instead of lead: a piece of wax melts in a spoon over a candle. It hisses into the water, sets into a shape and is lifted out to be read.*
 
+**[`waldtiere_feuerwerk`](silvester/waldtiere_feuerwerk_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif)  
+In der Silvesternacht sitzen ein Reh, ein Fuchs und ein Hase oben auf dem Hügel. Gemeinsam schauen sie dem Feuerwerk über dem Dorf im Tal zu.  
+*On New Year's Eve a deer, a fox and a hare sit on top of the hill. Together they watch the fireworks over the village in the valley.*
+
 **[`walzer`](silvester/walzer_64x16.gif)** · 55.8 KB · [Vorschau / preview](../vorschau/silvester/walzer_64x16_vorschau.gif)  
 Unter dem Kronleuchter dreht sich ein Paar im Walzertakt. Um Mitternacht gibt es einen Kuss.  
 *Under the chandelier a couple whirls to the waltz. At midnight there is a kiss.*

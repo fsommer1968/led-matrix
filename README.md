@@ -915,6 +915,7 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | Silvester | der Hund wird von Konfetti getroffen, schüttelt sich, und Katze und Schneemann sind bunt | 73.6 |
 | [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | Silvester | der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | 38.9 |
 | [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | Silvester | der Nachtwächter verschläft Mitternacht, das Feuerwerk weckt ihn, und er läutet hastig | 66.9 |
+| [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | Silvester | Reh, Fuchs und Hase schauen vom Hügel dem Feuerwerk zu | 73.8 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
@@ -1005,7 +1006,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Weihnachten | Omas Strickpullis für alle – auch für den Hund |
 | [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Weihnachten | Der Hund holt sich den neuen Teddy ins Körbchen |
 | [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Weihnachten | Opa spielt nachts heimlich mit der Eisenbahn, bis das Licht angeht |
-| [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | Silvester | Reh, Fuchs und Hase schauen vom Hügel dem Feuerwerk zu |
 | [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | Jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen |
 | [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Weihnachten | Im Geschenk steckt ein Geschenk, ganz innen ein Bonbon |
 | [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht die Brille auf seinem Kopf |

@@ -32,5 +32,5 @@ bilder = szene("stube", [
     fig("kind_rot", P(0, 50, **L), P(25, 50, **L), P(45, 70, **R), P(ZURUECK, 70, **L), P(ZURUECK + 25, 30, **L), P(240, 30, **L)),
     fig("hund", P(20, -8, **R), P(PACKT - 10, 34, **R), P(PACKT, 36, **R), P(KORB, 14, **L), P(KORB + 6, 12, haltung="liegt", **L), P(240, 12, haltung="liegt", **L)),
     ],
-    [eff("ausruf", PACKT - 12, 15, 34, 0), eff("frage", ZURUECK + 25, 30, 30, 0), eff("herz", 210, 30, 14, 3), eff("herz", 220, 20, 30, 0)],
-    ende=240, hinten=hinten, extra=extra)
+    [eff("ausruf", PACKT - 12, 15, 34, 0), eff("frage", ZURUECK + 25, 30, 30, 0), eff("herz", 204, 28, 14, 3), eff("herz", 214, 18, 30, 0)],
+    ende=232, hinten=hinten, extra=extra)
