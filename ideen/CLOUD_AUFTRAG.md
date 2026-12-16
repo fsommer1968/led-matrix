@@ -75,4 +75,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 15.12.2026 20:48: abgelegt 1 (pudel_luki, Wunschmotiv, Idee 626), verworfen 0; auf ausdrücklichen Wunsch (Woche jetzt 39)
 - 15.12.2026 20:49: Wochengrenze auf Wunsch für diese Woche (bis Fr 18.12.2026 06:00) auf 58 angehoben, danach wieder 36. Stand: 39.
 - 15.12.2026 23:05: abgelegt 6 (sternhebe, stiefelbote, paketwelpe, baumglocke_katze, teddy_waermt, schiefer_stern), verworfen 0; vierzehnte Welle (627–656) angelegt (Woche jetzt 45 von 58)
-- läuft seit 16.12.2026 06:10
+- 16.12.2026 06:45: abgelegt 5 (engel_wecker, drache_kerze, schlittenschub, pinguinkegeln, schwan_schlittert), verworfen 1 (fingerzeig) (Woche jetzt 50 von 58)
