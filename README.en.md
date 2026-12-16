@@ -1005,6 +1005,11 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Christmas | the cat rings the tree bell, the robin at the window sings back |
 | [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Christmas | a freezing mouse snuggles up to the teddy, who tucks her in |
 | [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Christmas | the elf keeps straightening the crooked star until it shines brightest crooked |
+| [`engel_wecker`](vorschau/advent/engel_wecker_64x16_vorschau.gif) | Advent | a star hops onto the head of the angel asleep on the crescent moon, and he starts singing |
+| [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Christmas | the little dragon relights the blown-out candle and shields it from the draught |
+| [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | elf and children push the stuck sleigh, it takes off and they tumble into the snow |
+| [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | the seal rolls a snowball, three penguins topple like skittles and cheer |
+| [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | the swan lands on the frozen pond and skids into the snowbank |
 
 ## Matrix protocol
 

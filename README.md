@@ -1008,6 +1008,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Weihnachten | der Kater klingelt am Baumglöckchen, das Rotkehlchen am Fenster singt zurück |
 | [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Weihnachten | eine frierende Maus kuschelt sich an den Teddy, der sie zudeckt |
 | [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Weihnachten | der Wichtel rückt den schiefen Stern immer wieder gerade, bis der schief am hellsten strahlt |
+| [`engel_wecker`](vorschau/advent/engel_wecker_64x16_vorschau.gif) | Advent | ein Stern hüpft dem schlafenden Engel auf der Mondsichel auf den Kopf, und er singt los |
+| [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Weihnachten | der kleine Drache haucht die ausgewehte Kerze wieder an und schützt sie vor dem Wind |
+| [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | Wichtel und Kinder schieben den festgefahrenen Schlitten an, er fliegt los, und sie purzeln in den Schnee |
+| [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | die Robbe rollt einen Schneeball, drei Pinguine fallen wie Kegel um und jubeln |
+| [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | der Schwan landet auf dem zugefrorenen Teich und schlittert in den Schneehaufen |
 
 ## Protokoll der Matrix
 

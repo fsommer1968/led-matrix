@@ -772,12 +772,12 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | nächste Saison |
 | 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | nächste Saison |
 | 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | nächste Saison |
-| 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | offen |
-| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | offen |
-| 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | offen |
-| 636 | fingerzeig | FEST_NEU | Heilige Nacht | Der Hirte zeigt auf den Stern, die Schafe starren nur auf seinen Finger, bis das kleinste nach oben schaut | Opus 5.5 | offen |
-| 637 | pinguinkegeln | WINTER_NEU | Im hohen Norden | Die Robbe rollt einen Schneeball, die Pinguine purzeln wie Kegel und jubeln danach | Opus 5.5 | offen |
-| 638 | schwan_schlittert | WINTER_NEU | Tiere im Winterwald | Der Schwan landet auf dem zugefrorenen Teich und schlittert bis in den Schneehaufen am Ufer | Opus 5.5 | offen |
+| 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | nächste Saison |
+| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | nächste Saison |
+| 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | nächste Saison |
+| 636 | fingerzeig | FEST_NEU | Heilige Nacht | Der Hirte zeigt auf den Stern, die Schafe starren nur auf seinen Finger, bis das kleinste nach oben schaut | Opus 5.5 | verworfen |
+| 637 | pinguinkegeln | WINTER_NEU | Im hohen Norden | Die Robbe rollt einen Schneeball, die Pinguine purzeln wie Kegel und jubeln danach | Opus 5.5 | nächste Saison |
+| 638 | schwan_schlittert | WINTER_NEU | Tiere im Winterwald | Der Schwan landet auf dem zugefrorenen Teich und schlittert bis in den Schneehaufen am Ufer | Opus 5.5 | nächste Saison |
 | 639 | flockenfang_husky | WINTER_NEU | Im hohen Norden | Der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt, weil sie im Maul verschwunden ist | Opus 5.5 | offen |
 | 640 | schneekugel_rollt | WINTER_NEU | Kinder im Schnee | Die Kinder rollen eine Schneekugel, sie wird größer als sie und rollt allein davon | Opus 5.5 | offen |
 | 641 | reh_skispur | WINTER_NEU | Tiere im Winterwald | Der Skifahrer gleitet vorbei, das Reh läuft in seiner Spur hinterher und rutscht auf allen vieren | Opus 5.5 | offen |
