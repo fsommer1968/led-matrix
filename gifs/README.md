@@ -292,6 +292,10 @@ Der Weihnachtsmann rollt seine Wunschliste aus – sie rollt und rollt über die
 Der Christbaum kommt auf dem Lastenrad nach Hause und ragt weit nach vorn hinaus. Beim Halt an der Laterne steckt die Spitze genau vor der Nase eines Kindes, und Schnee rieselt aus den Zweigen.  
 *The Christmas tree rides home on a cargo bike, sticking far out in front, right up to a child's nose.*
 
+**[`lebendiger_advent`](advent/lebendiger_advent_64x16.gif)** · 67.5 KB · [Vorschau / preview](../vorschau/advent/lebendiger_advent_64x16_vorschau.gif)  
+Am Haus in der Straße leuchtet jeden Abend ein Fenster mehr – ein lebendiger Adventskalender. Davor stehen die Nachbarn und singen, und zum Schluss strahlen alle Fenster.  
+*Every evening one more window lights up on the house in the street – a living Advent calendar. The neighbours stand outside singing, and at the end every window is shining.*
+
 **[`lebkuchen_tanz`](advent/lebkuchen_tanz_64x16.gif)** · 35.4 KB · [Vorschau / preview](../vorschau/advent/lebkuchen_tanz_64x16_vorschau.gif)  
 Die Ofentür springt auf, und drei Lebkuchenmänner hüpfen heraus. Unten angekommen tanzen sie, winken und verbeugen sich.  
 *The oven door opens and three gingerbread men hop out and dance.*
@@ -311,6 +315,10 @@ Der Ofen klingelt, das Blech mit den Lebkuchenmännern kommt heraus, und einer s
 **[`leiter_stern`](advent/leiter_stern_64x16.gif)** · 56.5 KB · [Vorschau / preview](../vorschau/advent/leiter_stern_64x16_vorschau.gif)  
 Papa steigt auf die wacklige Leiter, um den leuchtenden Stern ins Fenster zu hängen; das Kind hält unten fest. Oben angekommen hängt er ihn auf – und der Stern strahlt.  
 *Dad climbs the wobbly ladder while the child holds it, and hangs up a shining star in the window.*
+
+**[`lichterboot`](advent/lichterboot_64x16.gif)** · 33.1 KB · [Vorschau / preview](../vorschau/advent/lichterboot_64x16_vorschau.gif)  
+Ein kleines Boot mit einer bunten Lichterkette gleitet über den dunklen See. Die Lichter blinken und spiegeln sich zitternd im Wasser.  
+*A small boat with a string of coloured lights glides across the dark lake. The lights twinkle and their reflections shimmer on the water.*
 
 **[`lichterduell`](advent/lichterduell_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/advent/lichterduell_64x16_vorschau.gif)  
 Zwei gleiche verschneite Giebelhäuser, davor die Nachbarn in Rot und in Blau, dazwischen der Mast mit dem Sicherungskasten: Abwechselnd stecken sie Lichter ein und jubeln – Dachkette, Stern auf dem First, Lichternetz über die Wand, Lichter an der Leitung, links in warmen, rechts in kalten Farben –, bis beide Häuser immer schneller um die Wette blinken. Dann funkt es am Kasten und alles ist dunkel: Man sieht nur Mond, Sterne und zwei Augenpaare, bis der linke Nachbar mit der Taschenlampe zum Kasten geht und die Sicherung wieder einlegt.  
@@ -736,6 +744,10 @@ Zwei Engel warten an der Haltestelle auf einer Wolke und schauen immer wieder in
 Ein Kind faltet seinen Wunschzettel zu einem Papierflieger und schickt ihn los. Er segelt über Dächer, Berge und das Meer bis zum Nordpol, wo der Weihnachtsmann ihn auffängt.  
 *A wish list folded into a paper plane glides over roofs, mountains and the sea to the North Pole, where Santa catches it.*
 
+**[`wunschzettel_wind`](advent/wunschzettel_wind_64x16.gif)** · 32.6 KB · [Vorschau / preview](../vorschau/advent/wunschzettel_wind_64x16_vorschau.gif)  
+Ein Kind hält seinen Wunschzettel in der Hand, da reißt ihn ein Windstoß davon. Ein Rotkehlchen schnappt ihn aus der Luft und bringt ihn dem Weihnachtsmann, der ihn liest und dem Kind zuwinkt.  
+*A child is holding their wish list when a gust of wind snatches it away. A robin catches it in mid-air and takes it to Santa, who reads it and waves to the child.*
+
 **[`zapfenwichtel`](advent/zapfenwichtel_64x16.gif)** · 67.4 KB · [Vorschau / preview](../vorschau/advent/zapfenwichtel_64x16_vorschau.gif)  
 Die Kinder basteln am Tisch Wichtel aus Tannenzapfen und setzen jedem ein rotes Mützchen auf. Plötzlich wird einer lebendig und hüpft vergnügt davon.  
 *At the table the children make elves out of pine cones and give each one a little red hat. Suddenly one comes to life and hops merrily away.*
@@ -762,13 +774,25 @@ Die Zuckerwatte wächst und wächst, bis das Kind dahinter verschwindet. Es bei�
 
 ## Weihnachten / Christmas
 
+**[`adventskerze_maus`](weihnachten/adventskerze_maus_64x16.gif)** · 51.3 KB · [Vorschau / preview](../vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif)  
+Eine kleine Maus schleicht in der dunklen Stube zur brennenden Adventskerze und wärmt sich die Pfoten. Der Kater daneben schnarcht scheinbar, linst aber heimlich herüber und rückt am Ende einfach mit ans warme Licht.  
+*In the dark living room a little mouse creeps up to the burning Advent candle and warms its paws. The tomcat beside it seems to be snoring but is secretly peeking, and in the end he simply shuffles up to the warm light too.*
+
 **[`ausziehtisch`](weihnachten/ausziehtisch_64x16.gif)** · 29.4 KB · [Vorschau / preview](../vorschau/weihnachten/ausziehtisch_64x16_vorschau.gif)  
 Am Heiligabend kommen immer mehr Verwandte. Bei jedem Klingeln wird der Tisch ein Stück weiter ausgezogen, bis er aus dem Bild hinausragt.  
 *More and more relatives arrive on Christmas Eve, and the table is pulled out until it reaches beyond the picture.*
 
+**[`baumglocke_katze`](weihnachten/baumglocke_katze_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif)  
+Der Kater entdeckt am Christbaum ein goldenes Glöckchen und stupst es mit der Pfote an, sodass es hell klingelt. Draußen am Fenster antwortet ein Rotkehlchen mit seinem Lied, und bald spielen die beiden ein Frage-und-Antwort-Konzert.  
+*The tomcat spots a little golden bell on the Christmas tree and nudges it with his paw so that it rings brightly. Outside the window a robin answers with its song, and soon the two are playing a call-and-response concert.*
+
 **[`baumkerzen`](weihnachten/baumkerzen_64x16.gif)** · 72.4 KB · [Vorschau / preview](../vorschau/weihnachten/baumkerzen_64x16_vorschau.gif)  
 Heiligabend in der dunklen Stube: Opa zündet mit dem langen Anzündstab die echten Wachskerzen am Christbaum an, eine nach der anderen. Das Enkelkind kommt staunend herein, der Wassereimer steht bereit, und am Ende löscht er die Kerzen mit dem Löschhütchen.  
 *Christmas Eve in the dark living room: grandpa lights the real wax candles on the tree one by one with a long taper. The grandchild comes in amazed, the water bucket stands ready, and at the end he snuffs the candles out.*
+
+**[`baumspitze_engel`](weihnachten/baumspitze_engel_64x16.gif)** · 75.6 KB · [Vorschau / preview](../vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif)  
+Der Baum ist fertig geschmückt, nur die Spitze fehlt – sie ist nirgends zu finden. Da kommt ein kleiner echter Engel angeflogen und setzt sich selbst ganz oben auf den Baum.  
+*The tree is fully decorated, but the topper is missing and nowhere to be found. Then a small real angel flies in and settles at the very top of the tree herself.*
 
 **[`bausatz_puff`](weihnachten/bausatz_puff_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/weihnachten/bausatz_puff_64x16_vorschau.gif)  
 Papa setzt am Gabentisch neben dem Christbaum aus drei Teilen einen Roboter zusammen, die Lampen blinken, er reckt stolz die Arme und die beiden Kinder hüpfen. Dann blinkt es immer schneller und rot, es blitzt, und eine graue Rauchwolke quillt über die ganze Familie und steigt auf. Zurück bleiben drei rußschwarze Gesichter mit weißen Augen und zu Berge stehenden Haaren, die Teile plumpsen zurück in die Kiste und alle wischen sich das Gesicht wieder sauber.  
@@ -778,13 +802,37 @@ Papa setzt am Gabentisch neben dem Christbaum aus drei Teilen einen Roboter zusa
 Zwei Kinder im Schlafanzug warten ungeduldig vor der geschlossenen Wohnzimmertür, eins späht durchs Schlüsselloch. Das Glöckchen klingelt, die Tür schwingt auf, und der Christbaum strahlt mit Kerzen und Geschenken.  
 *Two children in pyjamas wait impatiently outside the closed living-room door, one peeking through the keyhole. The little bell rings, the door swings open and the Christmas tree shines with candles and presents.*
 
+**[`bratenduft`](weihnachten/bratenduft_64x16.gif)** · 53.9 KB · [Vorschau / preview](../vorschau/weihnachten/bratenduft_64x16_vorschau.gif)  
+Aus der Küche zieht der Bratenduft durchs Haus. Hund und Katze heben die Nasen, schweben dem Duft nach bis an den Ofen – und bekommen jeder ein Stückchen.  
+*The smell of the roast drifts from the kitchen through the house. The dog and cat lift their noses, float after the scent all the way to the oven – and each gets a little piece.*
+
+**[`brille_auf_dem_kopf`](weihnachten/brille_auf_dem_kopf_64x16.gif)** · 62.9 KB · [Vorschau / preview](../vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif)  
+Der Weihnachtsmann will die Wunschliste lesen, findet aber seine Brille nicht und sucht überall. Ein Wichtel zeigt nach oben – die Brille sitzt die ganze Zeit auf seinem Kopf.  
+*Santa wants to read the wish list but cannot find his glasses and searches everywhere. An elf points upwards – the glasses have been on his head the whole time.*
+
 **[`christmette`](weihnachten/christmette_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/weihnachten/christmette_64x16_vorschau.gif)  
 Heilige Nacht im verschneiten Dorf: Kleine Gestalten mit Laternen stapfen durch den Schnee zur Kirche mit den bunten Glasfenstern. Im Turm schwingt die Glocke, darüber steht ein großer Stern.  
 *Holy Night in the snowy village: little figures with lanterns trudge through the snow to the church with its coloured windows. The bell swings in the tower beneath a big star.*
 
+**[`deckenbaum`](weihnachten/deckenbaum_64x16.gif)** · 51.1 KB · [Vorschau / preview](../vorschau/weihnachten/deckenbaum_64x16_vorschau.gif)  
+Der Christbaum wird in der Stube aufgerichtet und ist zu hoch: Die Spitze stößt an die Decke und biegt sich zur Seite. Der Stern rutscht langsam herunter und landet genau auf dem Kopf des neugierigen Katers.  
+*The Christmas tree is put up in the living room and is too tall: the top hits the ceiling and bends to one side. The star slowly slides down and lands right on the head of the curious tomcat.*
+
+**[`drache_kerze`](weihnachten/drache_kerze_64x16.gif)** · 40.0 KB · [Vorschau / preview](../vorschau/weihnachten/drache_kerze_64x16_vorschau.gif)  
+Ein kalter Luftzug weht durchs Fenster und bläst die Kerze in der Stube aus, nur ein Rauchfaden bleibt übrig. Der kleine Drache haucht ganz vorsichtig ein Flämmchen hinüber, die Kerze brennt wieder, und beim nächsten Windstoß stellt er sich schützend davor.  
+*A cold draught blows through the window and puts out the candle in the living room, leaving only a wisp of smoke. The little dragon very carefully breathes a tiny flame across, the candle burns again, and at the next gust he stands in front of it to protect it.*
+
+**[`engel_feierabend`](weihnachten/engel_feierabend_64x16.gif)** · 45.9 KB · [Vorschau / preview](../vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif)  
+Nach der Heiligen Nacht schweben drei müde Engel auf eine Wolke und legen sich schlafen. Einer schnarcht – und bei jedem Schnarcher steigt ein Sternchen auf.  
+*After the Holy Night three tired angels float onto a cloud and lie down to sleep. One snores – and with every snore a little star rises.*
+
 **[`engelchor`](weihnachten/engelchor_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/weihnachten/engelchor_64x16_vorschau.gif)  
 Heilige Nacht auf der Schafweide: Eine Wolke mit drei singenden Engeln sinkt herab, goldene Noten und Sternenstaub fliegen. Der Hirte zeigt hinauf und kniet nieder, die Schafe schauen hoch, dann steigt die Wolke wieder auf.  
 *Holy Night on the sheep pasture: a cloud with three singing angels descends, golden notes and stardust drifting out. The shepherd points up and kneels, the sheep look up, and then the cloud rises again.*
+
+**[`eule_im_baum`](weihnachten/eule_im_baum_64x16.gif)** · 60.4 KB · [Vorschau / preview](../vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif)  
+Durch das offene Fenster fliegt eine kleine Eule herein und setzt sich mitten in den Christbaum. Dort sitzt sie still wie ein Schmuckstück und blinzelt nur ab und zu.  
+*A little owl flies in through the open window and settles in the middle of the Christmas tree. There it sits as still as an ornament, blinking only now and then.*
 
 **[`familie_singt`](weihnachten/familie_singt_64x16.gif)** · 75.3 KB · [Vorschau / preview](../vorschau/weihnachten/familie_singt_64x16_vorschau.gif)  
 Links der Christbaum mit Stern und flackernden Kerzen, daneben singen Mama im roten Kleid, das Kind und Papa mit Nikolausmütze, Opa mit weißem Bart schlägt die Gitarre an und bunte Noten steigen auf. Rechts sitzt der weiße Hund und wedelt, dann reckt er die Schnauze hoch und heult zweimal lang mit, das Kind reißt die Arme hoch und hüpft. Danach senkt der Hund den Kopf und alle singen weiter.  
@@ -801,6 +849,18 @@ Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbra
 **[`gedicht_aufsagen`](weihnachten/gedicht_aufsagen_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/weihnachten/gedicht_aufsagen_64x16_vorschau.gif)  
 Heiligabend zwischen Opas Sessel und dem Christbaum: Das Kind im blauen Kleid macht einen Knicks und sagt sein Gedicht auf, in der Sprechblase wächst Zeile um Zeile, Opa nickt den Takt mit. In der dritten Zeile bleibt es stecken, drei Punkte erscheinen, es schielt zu den Geschenken, streckt Opa die Zunge heraus, rennt hinüber und hüpft mit dem kleinen Paket über dem Kopf. Opa wirft den Kopf zurück und lacht, dann winkt er das Kind zurück an seinen Platz.  
 *Christmas Eve between grandpa's armchair and the tree: the child in the blue dress curtsies and recites its poem, line after line grows in the speech bubble while grandpa nods along. In the third line it gets stuck, three dots appear, it glances at the presents, sticks its tongue out at grandpa, runs over and hops with the small parcel held above its head. Grandpa throws his head back and laughs, then beckons the child back to its spot.*
+
+**[`gelaenderrutsche`](weihnachten/gelaenderrutsche_64x16.gif)** · 60.7 KB · [Vorschau / preview](../vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif)  
+Ein Wichtel setzt sich oben auf das Treppengeländer und saust hinunter. Mit Schwung landet er mitten im Berg aus Geschenken.  
+*An elf sits on top of the banister and whizzes down. He lands with a swoosh right in the middle of the pile of presents.*
+
+**[`geschenk_fallschirm`](weihnachten/geschenk_fallschirm_64x16.gif)** · 46.2 KB · [Vorschau / preview](../vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif)  
+In der Heiligen Nacht schweben die Geschenke an kleinen Fallschirmen vom Himmel und verschwinden in den Schornsteinen. Nur das letzte verfehlt sein Ziel und bleibt in der Tanne hängen.  
+*On the Holy Night the presents float down from the sky on little parachutes and disappear into the chimneys. Only the last one misses and gets caught in the fir tree.*
+
+**[`geschenk_im_geschenk`](weihnachten/geschenk_im_geschenk_64x16.gif)** · 48.5 KB · [Vorschau / preview](../vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif)  
+Das Kind packt ein riesiges Geschenk aus – darin steckt ein kleineres, darin ein noch kleineres. Ganz zum Schluss liegt da ein einziges, glänzendes Bonbon.  
+*The child unwraps an enormous present – inside is a smaller one, and inside that an even smaller one. At the very end there is a single shiny sweet.*
 
 **[`geschenke_vertauscht`](weihnachten/geschenke_vertauscht_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/weihnachten/geschenke_vertauscht_64x16_vorschau.gif)  
 Heiligabend neben dem Christbaum: Der Hund stupst den Deckel von seinem Paket und zieht eine rote Krawatte heraus, Opa holt aus seinem einen großen weißen Knochen und staunt. Die beiden sehen sich an, ein Funke blitzt auf, dann fliegen Krawatte und Knochen gleichzeitig hinüber. Opa trägt die Krawatte und winkt, der Hund hüpft mit dem Knochen im Maul, ein Herz steigt auf.  
@@ -830,6 +890,18 @@ Nacht auf dem Feld: In der Mitte lodert ein großes Lagerfeuer mit steigenden Fu
 Große Buchstaben springen herein und hüpfen im Lach-Takt „HO HO HO“, bei jeder Landung platzt Konfetti. Danach läuft „FROHE WEIHNACHTEN“ in Zuckerstangen-Streifen durch.  
 *Big letters bounce in to the rhythm of a laughing “HO HO HO”, with confetti bursting at each landing. Then “FROHE WEIHNACHTEN” (Merry Christmas) scrolls past in candy-cane stripes.*
 
+**[`hund_tanne`](weihnachten/hund_tanne_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/weihnachten/hund_tanne_64x16_vorschau.gif)  
+Der Hund schnüffelt neugierig am frisch aufgestellten Weihnachtsbaum. Dann muss er gewaltig niesen – alle Kugeln wackeln, und eine kullert ihm vor die Pfoten.  
+*The dog sniffs curiously at the freshly set-up Christmas tree. Then he lets out a huge sneeze – all the baubles wobble, and one rolls to his paws.*
+
+**[`katze_schleife`](weihnachten/katze_schleife_64x16.gif)** · 48.2 KB · [Vorschau / preview](../vorschau/weihnachten/katze_schleife_64x16_vorschau.gif)  
+Die Katze spielt mit dem Geschenkband: Sie tatzt danach, springt und rollt sich darin ein. Am Ende sieht sie selbst aus wie ein Paket – nur der Schwanz wedelt heraus.  
+*The cat plays with the gift ribbon: she paws at it, pounces and rolls herself up in it. In the end she looks like a parcel herself – only her tail is sticking out and swishing.*
+
+**[`komet_stall`](weihnachten/komet_stall_64x16.gif)** · 45.8 KB · [Vorschau / preview](../vorschau/weihnachten/komet_stall_64x16_vorschau.gif)  
+Ein heller Komet zieht über den Nachthimmel und bleibt genau über dem Stall stehen. Die Hirten sehen ihn, folgen seinem Licht und kommen staunend am Stall an.  
+*A bright comet crosses the night sky and stops right above the stable. The shepherds see it, follow its light and arrive at the stable in wonder.*
+
 **[`krippe`](weihnachten/krippe_64x16.gif)** · 73.4 KB · [Vorschau / preview](../vorschau/weihnachten/krippe_64x16_vorschau.gif)  
 Der Stern von Bethlehem zieht über den Himmel und bleibt über dem Stall stehen, drinnen wird es hell. Die drei Könige ziehen auf ihren Kamelen heran.  
 *The Star of Bethlehem crosses the sky and stops above the stable, which lights up inside. The three kings approach on their camels.*
@@ -837,6 +909,10 @@ Der Stern von Bethlehem zieht über den Himmel und bleibt über dem Stall stehen
 **[`krippe_dino`](weihnachten/krippe_dino_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/weihnachten/krippe_dino_64x16_vorschau.gif)  
 Die kleine Krippe steht auf der Kommode, Maria, Josef, Ochs und Esel um das Kind. Da stellt ein Kind seinen Dinosaurier dazu, und der Esel rückt höflich zur Seite.  
 *A child adds a dinosaur to the little nativity scene, and the donkey politely moves aside.*
+
+**[`krippenbesuch`](weihnachten/krippenbesuch_64x16.gif)** · 61.2 KB · [Vorschau / preview](../vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif)  
+In der Heiligen Nacht kommen ein Hase, ein Fuchs und ein Schaf leise in den Stall. Sie legen sich friedlich zur Krippe, und der Stern leuchtet heller.  
+*On the Holy Night a hare, a fox and a sheep slip quietly into the stable. They lie down peacefully by the manger, and the star shines brighter.*
 
 **[`krippenspiel`](weihnachten/krippenspiel_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/weihnachten/krippenspiel_64x16_vorschau.gif)  
 Kinder spielen auf einer kleinen Bühne das Krippenspiel: Josef, Maria, ein Engel und ein Kind als Schaf. Das Schaf steht verkehrt herum, bis Josef mit dem Stab klopft, und das Publikum klatscht.  
@@ -846,6 +922,10 @@ Kinder spielen auf einer kleinen Bühne das Krippenspiel: Josef, Maria, ein Enge
 Opa steht in der Stube am Christbaum, nimmt Büschel um Büschel Lametta vom Haufen zu seinen Füßen und wirft sie auf den Baum, bis der ganz silbern ist und sich zu ihm neigt. Opa reißt die Arme hoch und weicht zurück, das Lametta rutscht in einem Schwung vom Baum und fließt zurück auf den Haufen, der Baum schnellt grün zurück. Opa kratzt sich am Kopf, zuckt die Schultern und fängt von vorn an.  
 *Grandpa stands by the Christmas tree in the parlour, takes bunch after bunch of tinsel from the heap at his feet and throws it onto the tree until it is all silver and leans towards him. He throws up his arms and steps back, the tinsel slides off in one go and flows back onto the heap, and the tree springs back green. Grandpa scratches his head, shrugs and starts all over again.*
 
+**[`lebkuchen_flucht`](weihnachten/lebkuchen_flucht_64x16.gif)** · 58.6 KB · [Vorschau / preview](../vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif)  
+Ein frisch gebackener Lebkuchenmann springt vom Blech, hüpft über den schlafenden Hund und rennt davon, der Hund jagt ihn rund um den Christbaum. Am Ende versteckt sich der Lebkuchenmann mitten im Baum, und der Hund schaut sich ratlos um.  
+*A freshly baked gingerbread man jumps off the baking tray, hops over the sleeping dog and runs off, and the dog chases him round the Christmas tree. In the end the gingerbread man hides in the middle of the tree, and the dog looks around, baffled.*
+
 **[`lichterbaum`](weihnachten/lichterbaum_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/weihnachten/lichterbaum_64x16_vorschau.gif)  
 Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und der Baum leuchtet von unten nach oben auf. Zuletzt strahlt der Stern und die Familie jubelt.  
 *Christmas Eve in the dark living room: dad plugs in the fairy lights and the tree lights up from the bottom to the top. Finally the star shines and the family cheers.*
@@ -854,9 +934,17 @@ Heiligabend im dunklen Wohnzimmer: Der Vater steckt die Lichterkette ein, und de
 Das Kind stellt Milch und Kekse für den Weihnachtsmann hin und geht ins Bett. Der Hund ist schneller – der Weihnachtsmann findet nur noch Krümel und einen sehr zufriedenen Hund.  
 *Milk and cookies are left out for Santa, but the dog gets there first and Santa only finds crumbs.*
 
+**[`neue_ski`](weihnachten/neue_ski_64x16.gif)** · 42.4 KB · [Vorschau / preview](../vorschau/weihnachten/neue_ski_64x16_vorschau.gif)  
+Das Kind probiert im Garten die neuen Ski aus: Es stößt sich ab, kommt einen Meter weit und rutscht rückwärts wieder zurück. Beim dritten Versuch hilft der Hund und zieht es quer durch den Garten.  
+*The child tries out the new skis in the garden: they push off, get a metre and slide backwards again. On the third attempt the dog helps and pulls them right across the garden.*
+
 **[`ochs_und_esel`](weihnachten/ochs_und_esel_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/weihnachten/ochs_und_esel_64x16_vorschau.gif)  
 Im dunklen Stall neigt links der Ochse seinen großen braunen Kopf mit hellem Horn zur Krippe, rechts der graue Esel mit langen Ohren und weißem Maul; dazwischen liegt das gewickelte Kind auf dem Stroh unter dem Fenster mit dem Stern. Erst haucht der Ochse seine Atemwolken über die Krippe, dann der Esel, und das Stroh leuchtet wärmer auf. Zuletzt atmen beide zugleich, die Wolken treffen sich über dem Kind, der Stern strahlt auf, sein Lichtstrahl fällt herein und färbt den Atem golden, dann wird es wieder still.  
 *In the dark stable the ox bows its big brown head with a pale horn towards the manger from the left, the grey donkey with long ears and a white muzzle from the right; between them the swaddled child lies on the straw beneath the window with the star. First the ox breathes clouds over the manger, then the donkey, and the straw glows warmer. Finally both breathe at once, the clouds meet above the child, the star flares, its beam falls in and turns the breath golden, then all is still again.*
+
+**[`opa_eisenbahn`](weihnachten/opa_eisenbahn_64x16.gif)** · 48.8 KB · [Vorschau / preview](../vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif)  
+Mitten in der Nacht schleicht Opa ins Wohnzimmer und lässt die neue Eisenbahn des Enkels fahren. Da geht das Licht an – der Enkel steht in der Tür, und dann spielen sie zu zweit.  
+*In the middle of the night Grandad creeps into the living room and runs his grandchild's new train set. Then the light goes on – the grandchild is standing in the doorway, and they play together.*
 
 **[`opa_marschmusik`](weihnachten/opa_marschmusik_64x16.gif)** · 74.8 KB · [Vorschau / preview](../vorschau/weihnachten/opa_marschmusik_64x16_vorschau.gif)  
 Opa mit weißem Bart und lila Strickjacke zeigt Mama und Kind eine Schallplatte, legt sie aufs Grammophon und marschiert dann mit hohem Knie und Taktstock zweimal um den Christbaum, vorn vorbei und hinter dem Baum zurück. Aus dem goldenen Trichter steigen bunte Noten, Mama und Kind halten sich mit offenem Mund die Ohren zu, die Kugeln am Baum schwingen im Takt. Am Ende nimmt Opa die Platte ab, die beiden lassen die Hände sinken, und er zeigt die Platte gleich wieder vor.  
@@ -870,6 +958,10 @@ Eine Kirchenorgel mit silbernen Pfeifen, Tannengirlande und zwei roten Kerzen. E
 Unter dem Christbaum wackelt ein Paket, es hüpft sogar ein Stück. Das Kind hebt den Deckel – und heraus springt ein Welpe.  
 *A parcel under the Christmas tree wobbles and hops, and when the lid comes off a puppy jumps out.*
 
+**[`paketwelpe`](weihnachten/paketwelpe_64x16.gif)** · 62.4 KB · [Vorschau / preview](../vorschau/weihnachten/paketwelpe_64x16_vorschau.gif)  
+Unter dem Christbaum steht ein großes Paket, das plötzlich wackelt und sogar ein Stück hüpft. Das Kind hebt neugierig den Deckel ab, ein Welpe streckt den Kopf heraus, springt ihm entgegen und hechelt vor Freude.  
+*Under the Christmas tree there is a big parcel that suddenly wobbles and even hops a little. The child curiously lifts the lid, a puppy pokes its head out, leaps towards them and pants with joy.*
+
 **[`papierberg`](weihnachten/papierberg_64x16.gif)** · 75.7 KB · [Vorschau / preview](../vorschau/weihnachten/papierberg_64x16_vorschau.gif)  
 Wohnzimmer am Heiligabend: Links am Christbaum kniet ein Kind, reißt Päckchen um Päckchen auf und wirft das zerknüllte Geschenkpapier in hohem Bogen zu Papa im Sessel, um den der bunte Berg Stück für Stück wächst, bis er die Arme hochreißt und ganz darin verschwindet. Oben schauen nur noch zwei winkende Hände heraus, dann wackelt der Berg und platzt, das Papier fliegt nach allen Seiten davon, Papa jubelt mit hochgereckten Armen und das Kind hüpft. Zum Schluss sitzt er wieder ruhig da und das nächste Päckchen liegt bereit.  
 *Living room on Christmas Eve: by the tree on the left a child kneels, tears open parcel after parcel and throws the crumpled wrapping paper in a high arc at Dad in his armchair, where the colourful pile grows piece by piece until he throws up his arms and disappears in it completely. Only two waving hands stick out at the top, then the pile wobbles and bursts, the paper flies off in all directions, Dad cheers with his arms stretched up and the child hops. In the end he sits calmly again and the next parcel is waiting.*
@@ -882,6 +974,10 @@ Beim Weihnachtsoratorium singen die Kinder, der Dirigent schwingt den Stab – u
 Nachts ist im Puppenhaus der Mäuse in jedem Zimmer Licht. Schleicht der Kater vorbei, wird es auf einen Schlag dunkel.  
 *At night there is a light in every room of the mice's doll's house. When the tomcat sneaks past, it goes dark all at once.*
 
+**[`riesenstiefel`](weihnachten/riesenstiefel_64x16.gif)** · 43.3 KB · [Vorschau / preview](../vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif)  
+Ein Kind schiebt einen riesigen Stiefel vor die Haustür, damit der Nikolaus viel hineinlegen kann. Der Nikolaus staunt, klettert kurzerhand selbst hinein und schaut nur noch mit der Mütze heraus, als das Kind wiederkommt.  
+*A child puts a giant boot outside the front door so that St Nicholas can fill it with lots of things. St Nicholas is amazed, climbs in himself, and when the child comes back only his hat is poking out.*
+
 **[`roboter`](weihnachten/roboter_64x16.gif)** · 68.6 KB · [Vorschau / preview](../vorschau/weihnachten/roboter_64x16_vorschau.gif)  
 Der neue Roboter rührt sich nicht. Opa holt die Batterien aus der Fernbedienung, und der Roboter tanzt durchs Zimmer.  
 *The new robot does not move. Grandpa takes the batteries out of the remote control, and the robot dances through the room.*
@@ -890,13 +986,41 @@ Der neue Roboter rührt sich nicht. Opa holt die Batterien aus der Fernbedienung
 Ein kleines Schaf hat die Herde verloren. Da strahlt der Stern auf, es trottet ihm nach und findet die anderen an der Krippe.  
 *A little sheep has lost its flock. The star lights up, the sheep trots after it and finds the others at the manger.*
 
+**[`schiefer_stern`](weihnachten/schiefer_stern_64x16.gif)** · 44.2 KB · [Vorschau / preview](../vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif)  
+Der Stern auf der Spitze des kleinen Christbaums hängt schief, und der Wichtel steigt auf die Leiter und rückt ihn gerade. Doch kaum ist er unten, kippt der Stern wieder, bis der Wichtel aufgibt und der schiefe Stern plötzlich am hellsten von allen strahlt.  
+*The star on top of the little Christmas tree is crooked, so the elf climbs the ladder and straightens it. But as soon as he is down, the star tips over again, until the elf gives up and the crooked star suddenly shines the brightest of all.*
+
+**[`schlitten_einweihen`](weihnachten/schlitten_einweihen_64x16.gif)** · 63.3 KB · [Vorschau / preview](../vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif)  
+Der neue Schlitten wird eingeweiht, und Papa will zuerst. Er saust den Hang hinab, landet kopfüber im Schneehaufen und kommt als Schneemann wieder heraus – die Kinder jubeln.  
+*The new sledge is being tried out, and Dad wants to go first. He whizzes down the slope, lands head first in a snowdrift and emerges as a snowman – the children cheer.*
+
+**[`schlittenstau`](weihnachten/schlittenstau_64x16.gif)** · 61.0 KB · [Vorschau / preview](../vorschau/weihnachten/schlittenstau_64x16_vorschau.gif)  
+Heiligabend herrscht über den Dächern dichter Verkehr: Drei Schlitten stauen sich am Himmel. Ein Engel regelt mit seiner Kelle, und bei Grün sausen alle weiter.  
+*On Christmas Eve the rooftops are busy: three sleighs are stuck in a jam in the sky. An angel directs traffic with her signal paddle, and on green they all speed off.*
+
 **[`schneemann`](weihnachten/schneemann_64x16.gif)** · 72.8 KB · [Vorschau / preview](../vorschau/weihnachten/schneemann_64x16_vorschau.gif)  
 Drei Schneekugeln rollen herein und stapeln sich zum Schneemann. Er bekommt Hut, Augen, Karottennase und einen bunten Schal, winkt, und daneben läuft „FROHES FEST“ durch.  
 *Three snowballs roll in and stack up into a snowman. He gets a hat, eyes, a carrot nose and a colourful scarf, waves, and “FROHES FEST” (happy holidays) scrolls past beside him.*
 
+**[`schneemann_geschenk`](weihnachten/schneemann_geschenk_64x16.gif)** · 46.4 KB · [Vorschau / preview](../vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif)  
+Der Schneemann ohne Schal zittert in der Kälte, da bringen ihm zwei Kinder ein Geschenk. Heraus fliegt ein roter Schal, wickelt sich um seinen Hals, und der Schneemann strahlt vor Freude.  
+*The snowman without a scarf is shivering in the cold when two children bring him a present. Out flies a red scarf, wraps itself round his neck, and the snowman beams with joy.*
+
+**[`schneemann_moehre`](weihnachten/schneemann_moehre_64x16.gif)** · 43.9 KB · [Vorschau / preview](../vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif)  
+Am Weihnachtsmorgen liegt ein Päckchen neben dem Schneemann. Das Kind packt es aus – darin ist eine neue, prächtige Möhrennase.  
+*On Christmas morning there is a little parcel next to the snowman. The child unwraps it – inside is a splendid new carrot nose.*
+
+**[`stiefelbote`](weihnachten/stiefelbote_64x16.gif)** · 50.2 KB · [Vorschau / preview](../vorschau/weihnachten/stiefelbote_64x16_vorschau.gif)  
+Der Nikolaus legt in der Nacht ein Geschenk in den Stiefel vor der Haustür, und kaum ist er fort, schnappt sich der Hund den Stiefel und trägt ihn davon. Das Kind kommt heraus und findet nur den leeren Platz, doch da bringt der Hund den Stiefel stolz zurück und legt ihn ihm vor die Füße.  
+*During the night St Nicholas puts a present in the boot by the front door, and as soon as he has gone the dog grabs the boot and carries it off. The child comes out to find only an empty spot, but then the dog proudly brings the boot back and drops it at their feet.*
+
 **[`stille_nacht`](weihnachten/stille_nacht_64x16.gif)** · 71.8 KB · [Vorschau / preview](../vorschau/weihnachten/stille_nacht_64x16_vorschau.gif)  
 Ein ruhiges Bild: links die Krippe mit dem schlafenden Kind im Heiligenschein, daneben Kerzen. Rechts erscheinen langsam „STILLE“ und „NACHT“ in Gold.  
 *A calm scene: on the left the manger with the sleeping child in a halo, flanked by candles. On the right “STILLE” and “NACHT” (Silent Night) slowly appear in gold.*
+
+**[`strickpullis`](weihnachten/strickpullis_64x16.gif)** · 66.3 KB · [Vorschau / preview](../vorschau/weihnachten/strickpullis_64x16_vorschau.gif)  
+Oma hat gestrickt: Jeder bekommt denselben gelben Pulli mit rotem Muster. Kind, Mama und Opa ziehen ihn brav an – und zum Schluss auch der Hund, der gar nicht begeistert ist.  
+*Grandma has been knitting: everyone gets the same yellow jumper with a red pattern. The child, Mum and Grandad dutifully put theirs on – and finally so does the dog, who is not impressed at all.*
 
 **[`szene_baumspitze`](szenen/szene_baumspitze_64x16.gif)** · 61.2 KB · [Vorschau / preview](../vorschau/szenen/szene_baumspitze_64x16_vorschau.gif)  
 Ein Wichtel ist zu klein für die Spitze des Christbaums. Ein Rotkehlchen trägt den Stern hinauf, und der Baum beginnt zu leuchten.  
@@ -942,6 +1066,18 @@ Ein Kind trifft den Weihnachtsmann mit einem Schneeball. Der schüttelt sich, la
 Ein Geschenk hüpft auf der Stelle. Heraus springen zwei Huskywelpen, die sich im Schnee balgen.  
 *A present hops on the spot. Out jump two husky puppies, which tussle in the snow.*
 
+**[`teddy_adoptiert`](weihnachten/teddy_adoptiert_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif)  
+Kaum ist das Kind aus dem Zimmer, holt sich der Hund den neuen Teddy unter dem Baum. Er schleppt ihn in sein Körbchen und kuschelt sich an ihn – das Kind lässt ihn gewähren.  
+*As soon as the child leaves the room, the dog fetches the new teddy from under the tree. He drags it into his basket and snuggles up to it – and the child lets him.*
+
+**[`teddy_waermt`](weihnachten/teddy_waermt_64x16.gif)** · 73.6 KB · [Vorschau / preview](../vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif)  
+Eine frierende Maus huscht zitternd in die Weihnachtsstube und setzt sich unter dem Christbaum dicht an den großen Teddy. Der Teddy zwinkert, legt ihr heimlich den Arm um und zieht eine Decke über sie, und beide schlafen warm ein.  
+*A freezing mouse scurries, shivering, into the Christmas room and snuggles up to the big teddy under the tree. The teddy winks, secretly puts his arm round her and pulls a blanket over her, and they both fall asleep, warm.*
+
+**[`verdauungsspaziergang`](weihnachten/verdauungsspaziergang_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif)  
+Nach dem Festessen geht es zum Verdauungsspaziergang: Der Hund zieht Mama an der Leine voran, das Kind läuft hinterher, Opa trottet weit abgeschlagen. Am Ende holt der Hund auch Opa ab.  
+*After the feast it is time for a walk to settle dinner: the dog pulls Mum along on the lead, the child follows, and Grandad trudges far behind. In the end the dog goes back for Grandad too.*
+
 **[`videoanruf`](weihnachten/videoanruf_64x16.gif)** · 61.7 KB · [Vorschau / preview](../vorschau/weihnachten/videoanruf_64x16_vorschau.gif)  
 Die Familie ruft Oma per Video an. Oma sieht erst nur die Zimmerdecke, dann Opas Nasenlöcher, dann den Fußboden – bis das Kind das Tablet richtig hält.  
 *Grandma first sees the ceiling, then Grandpa's nostrils, then the floor, until the child finally holds the tablet right.*
@@ -961,6 +1097,14 @@ Nach getaner Arbeit schläft der Weihnachtsmann im Sessel am Kamin, die Katze au
 **[`weihnachtsschnee`](weihnachten/weihnachtsschnee_64x16.gif)** · 73.8 KB · [Vorschau / preview](../vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif)  
 Am ersten Weihnachtsfeiertag fällt endlich der erste Schnee. Die Kinder stürmen aus den Häusern, tanzen und fangen Flocken.  
 *On Christmas Day the first snow finally falls. The children rush out of their houses, dancing and catching flakes.*
+
+**[`wm_fussbad`](weihnachten/wm_fussbad_64x16.gif)** · 69.8 KB · [Vorschau / preview](../vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif)  
+Zu Hause zieht der Weihnachtsmann nach der langen Nacht die Stiefel aus. Er stellt die Füße ins dampfende Wasser, seufzt glücklich und nickt ein.  
+*Home after the long night, Santa pulls off his boots. He puts his feet in the steaming water, sighs happily and nods off.*
+
+**[`wm_heimkehr`](weihnachten/wm_heimkehr_64x16.gif)** · 71.2 KB · [Vorschau / preview](../vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif)  
+Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, und die Wichtel jubeln. Der Weihnachtsmann schafft es noch ein paar Schritte – dann schläft er im Stehen ein.  
+*On Christmas morning the empty sleigh lands at the North Pole and the elves cheer. Santa manages a few more steps – then falls asleep standing up.*
 
 ## Geschenke / Presents
 

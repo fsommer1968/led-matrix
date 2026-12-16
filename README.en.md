@@ -49,7 +49,7 @@ Code comments and most identifiers are in German.
 - **Watchdog service** (`matrix-waechter`) – looks for the matrix every 30 s and uploads only when
   something changed (animation, speed, brightness); retries with growing pauses on errors.
 - **Scheduled rotation** – animations in phases (before Advent, Advent weeks, Christmas, New
-  Year's Eve), a change every 15 minutes (`MATRIX_WECHSEL_MINUTEN`); a planner places animations only at times the matrix is
+  Year's Eve), a change every 10 minutes (`MATRIX_WECHSEL_MINUTEN`); a planner places animations only at times the matrix is
   on. Animations run as little stories one after another (e.g. "Christmas market", "Animals in the
   winter forest", "New Year's Eve"; `GESCHICHTEN` in `pi/plan_erzeugen.py`). A phase can start to the second (New Year greeting just before midnight).
 - **On/off schedule** – mornings and from half an hour before sunset (computed for your
@@ -189,7 +189,7 @@ The plug is **optional**. Without it (`MATRIX_STECKDOSE=` empty):
 
 `pi/plan_erzeugen.py` decides which animation runs when:
 
-- one slot every `MATRIX_WECHSEL_MINUTEN` minutes (default 15), phases with their own start:
+- one slot every `MATRIX_WECHSEL_MINUTEN` minutes (default 10), phases with their own start:
   1. one week before the first Advent Sunday – general winter animations,
   2. to 5. four Advent weeks – each with the matching Advent wreath (Sunday morning and every full
      hour on Sunday evening, Wednesday and Friday 6 pm), Advent calendar daily at 5 pm, St Nicholas
@@ -914,6 +914,42 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | New Year's Eve | the hare jumps at every rocket, highest at the big bang | 38.9 |
 | [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | New Year's Eve | the night watchman sleeps through midnight, the fireworks wake him and he rings hastily | 66.9 |
 | [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a deer, a fox and a hare watch the fireworks from a hill | 73.8 |
+| [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Christmas | the sleigh lands, Santa falls asleep standing up | 71.2 |
+| [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Christmas | three tired angels sleep on a cloud, one snores little stars | 45.9 |
+| [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Christmas | a hare, a fox and a sheep settle peacefully by the manger | 61.2 |
+| [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Christmas | the snowman's present: a splendid new carrot nose | 43.9 |
+| [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Christmas | Santa takes a steaming foot bath and dozes off | 69.8 |
+| [`neue_ski`](vorschau/weihnachten/neue_ski_64x16_vorschau.gif) | Christmas | new skis: a little forward, back again, until the dog pulls | 42.4 |
+| [`schlitten_einweihen`](vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif) | Christmas | Dad tries the new sled first and ends up in a snowdrift | 63.3 |
+| [`verdauungsspaziergang`](vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif) | Christmas | the dog pulls the family through the woods, Grandpa lags behind | 73.1 |
+| [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Christmas | the cat wraps itself in ribbon and becomes a present | 48.2 |
+| [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Christmas | dog and cat float after the smell of the roast | 53.9 |
+| [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Christmas | Grandma's knitted jumpers for everyone, the dog included | 66.3 |
+| [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Christmas | the dog takes the new teddy bear to its basket | 74.7 |
+| [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Christmas | Grandpa secretly plays with the toy train at night until the light goes on | 48.8 |
+| [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | each evening one more window lights up while the neighbours sing | 67.5 |
+| [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Christmas | a present inside a present, and in the end a single sweet | 48.5 |
+| [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Christmas | Santa searches for the glasses sitting on his head | 62.9 |
+| [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Christmas | a comet stops above the stable and the shepherds follow | 45.8 |
+| [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Christmas | the tree topper is missing, so a real little angel sits on top | 75.6 |
+| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | the dog sneezes at the tree and the baubles wobble | 74.1 |
+| [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Christmas | sleighs jam above the rooftops while an angel directs traffic | 61.0 |
+| [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Christmas | an elf slides down the banister into the pile of presents | 60.7 |
+| [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Christmas | an owl settles in the Christmas tree like an ornament | 60.4 |
+| [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Christmas | presents float down by parachute into the chimneys | 46.2 |
+| [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | a boat strung with lights glides across the dark lake | 33.1 |
+| [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Christmas | the Christmas tree is too tall, its tip bends at the ceiling and the star lands on the cat | 51.1 |
+| [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Christmas | a mouse warms its paws at the Advent candle, the cat pretends to sleep and then joins it | 51.3 |
+| [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | the wind snatches the child's wish list, a robin brings it to Santa | 32.6 |
+| [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Christmas | the children give the shivering snowman a scarf, and he beams | 46.4 |
+| [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Christmas | a gingerbread man flees from the dog and hides in the Christmas tree | 58.6 |
+| [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Christmas | a child sets out a giant boot and St. Nicholas climbs in himself | 43.3 |
+| [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Christmas | the dog carries off the filled boot and brings it back to the child | 50.2 |
+| [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Christmas | a wobbling present under the tree, out jumps a puppy | 62.4 |
+| [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Christmas | the cat rings the tree bell, the robin at the window sings back | 73.1 |
+| [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Christmas | a freezing mouse snuggles up to the teddy, who tucks her in | 73.6 |
+| [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Christmas | the elf keeps straightening the crooked star until it shines brightest crooked | 44.2 |
+| [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Christmas | the little dragon relights the blown-out candle and shields it from the draught | 40.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
@@ -990,42 +1026,6 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 
 | Animation | Group | Content |
 |---|---|---|
-| [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Christmas | the sleigh lands, Santa falls asleep standing up |
-| [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Christmas | three tired angels sleep on a cloud, one snores little stars |
-| [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Christmas | a hare, a fox and a sheep settle peacefully by the manger |
-| [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Christmas | the snowman's present: a splendid new carrot nose |
-| [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Christmas | Santa takes a steaming foot bath and dozes off |
-| [`neue_ski`](vorschau/weihnachten/neue_ski_64x16_vorschau.gif) | Christmas | new skis: a little forward, back again, until the dog pulls |
-| [`schlitten_einweihen`](vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif) | Christmas | Dad tries the new sled first and ends up in a snowdrift |
-| [`verdauungsspaziergang`](vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif) | Christmas | the dog pulls the family through the woods, Grandpa lags behind |
-| [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Christmas | the cat wraps itself in ribbon and becomes a present |
-| [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Christmas | dog and cat float after the smell of the roast |
-| [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Christmas | Grandma's knitted jumpers for everyone, the dog included |
-| [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Christmas | the dog takes the new teddy bear to its basket |
-| [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Christmas | Grandpa secretly plays with the toy train at night until the light goes on |
-| [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | each evening one more window lights up while the neighbours sing |
-| [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Christmas | a present inside a present, and in the end a single sweet |
-| [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Christmas | Santa searches for the glasses sitting on his head |
-| [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Christmas | a comet stops above the stable and the shepherds follow |
-| [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Christmas | the tree topper is missing, so a real little angel sits on top |
-| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | the dog sneezes at the tree and the baubles wobble |
-| [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Christmas | sleighs jam above the rooftops while an angel directs traffic |
-| [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Christmas | an elf slides down the banister into the pile of presents |
-| [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Christmas | an owl settles in the Christmas tree like an ornament |
-| [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Christmas | presents float down by parachute into the chimneys |
-| [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | a boat strung with lights glides across the dark lake |
-| [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Christmas | the Christmas tree is too tall, its tip bends at the ceiling and the star lands on the cat |
-| [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Christmas | a mouse warms its paws at the Advent candle, the cat pretends to sleep and then joins it |
-| [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | the wind snatches the child's wish list, a robin brings it to Santa |
-| [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Christmas | the children give the shivering snowman a scarf, and he beams |
-| [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Christmas | a gingerbread man flees from the dog and hides in the Christmas tree |
-| [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Christmas | a child sets out a giant boot and St. Nicholas climbs in himself |
-| [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Christmas | the dog carries off the filled boot and brings it back to the child |
-| [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Christmas | a wobbling present under the tree, out jumps a puppy |
-| [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Christmas | the cat rings the tree bell, the robin at the window sings back |
-| [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Christmas | a freezing mouse snuggles up to the teddy, who tucks her in |
-| [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Christmas | the elf keeps straightening the crooked star until it shines brightest crooked |
-| [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Christmas | the little dragon relights the blown-out candle and shields it from the draught |
 
 ## Matrix protocol
 

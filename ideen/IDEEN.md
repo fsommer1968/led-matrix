@@ -563,20 +563,20 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 470 | wm_heimkehr | WEIHNACHT_NEU | Beim Weihnachtsmann | Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, die Wichtel jubeln, der Weihnachtsmann schläft im Stehen ein | Opus 5.5 | nächste Saison |
+| 470 | wm_heimkehr | WEIHNACHT_NEU | Beim Weihnachtsmann | Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, die Wichtel jubeln, der Weihnachtsmann schläft im Stehen ein | Opus 5.5 | gebaut |
 | 471 | weihnachtsschnee | WEIHNACHT_NEU | Im verschneiten Dorf | Am ersten Feiertag fällt endlich Schnee, die Kinder rennen hinaus und fangen Flocken | Opus 5.5 | gebaut |
-| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | nächste Saison |
-| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | nächste Saison |
-| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | nächste Saison |
-| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | nächste Saison |
-| 476 | engel_feierabend | WEIHNACHT_NEU | Am Himmel | Nach der Heiligen Nacht legen sich die Engel auf eine Wolke und schlafen, einer schnarcht Sternchen | Opus 5.5 | nächste Saison |
-| 477 | krippenbesuch | WEIHNACHT_NEU | Heilige Nacht | Hase, Fuchs und Schaf kommen in der Nacht in den Stall und legen sich friedlich zur Krippe | Opus 5.5 | nächste Saison |
-| 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | nächste Saison |
-| 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | nächste Saison |
-| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | nächste Saison |
-| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | nächste Saison |
-| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | nächste Saison |
-| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | nächste Saison |
+| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | gebaut |
+| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | gebaut |
+| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | gebaut |
+| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | gebaut |
+| 476 | engel_feierabend | WEIHNACHT_NEU | Am Himmel | Nach der Heiligen Nacht legen sich die Engel auf eine Wolke und schlafen, einer schnarcht Sternchen | Opus 5.5 | gebaut |
+| 477 | krippenbesuch | WEIHNACHT_NEU | Heilige Nacht | Hase, Fuchs und Schaf kommen in der Nacht in den Stall und legen sich friedlich zur Krippe | Opus 5.5 | gebaut |
+| 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | gebaut |
+| 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | gebaut |
+| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | gebaut |
+| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | gebaut |
+| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | gebaut |
+| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | gebaut |
 | 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | gebaut |
 | 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | gebaut |
 | 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | gebaut |
@@ -606,7 +606,7 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 | 510 | pferdedecke | WINTER_NEU | Auf dem Bauernhof | Das Pferd bekommt seine Winterdecke, schüttelt sich, und der Schnee fliegt auf den Stallburschen | Opus 5.5 | gebaut |
 | 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | gebaut |
 | 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | gebaut |
-| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | nächste Saison |
+| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | gebaut |
 | 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | gebaut |
 | 515 | nikolaus_opa | FEST_NEU | Weihnachtsstube | Der Nikolaus verliert beim Bücken den Bart, das Kind erkennt Opa und zwinkert ihm zu | Opus 5.5 | gebaut |
 | 516 | sterne_putzen | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne am Himmel, einer funkelt danach heller als alle anderen | Opus 5.5 | gebaut |
@@ -652,14 +652,14 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
 | 536 | adventskranz_wind | FEST_NEU | Weihnachtsstube | Ein Windstoß bläst die Adventskerzen aus, das Kind zündet sie wieder an, die Katze pustet sie erneut aus | Opus 5.5 | gebaut |
-| 537 | geschenk_im_geschenk | WEIHNACHT_NEU | Weihnachtstage | Im großen Geschenk steckt ein kleineres, darin ein noch kleineres, zum Schluss ein einzelnes Bonbon | Opus 5.5 | nächste Saison |
-| 538 | brille_auf_dem_kopf | WEIHNACHT_NEU | Beim Weihnachtsmann | Der Weihnachtsmann sucht überall seine Brille, ein Wichtel zeigt: sie sitzt auf seinem Kopf | Opus 5.5 | nächste Saison |
-| 539 | komet_stall | WEIHNACHT_NEU | Am Himmel | Ein Komet zieht über den Nachthimmel und bleibt über dem Stall stehen, die Hirten folgen ihm | Opus 5.5 | nächste Saison |
+| 537 | geschenk_im_geschenk | WEIHNACHT_NEU | Weihnachtstage | Im großen Geschenk steckt ein kleineres, darin ein noch kleineres, zum Schluss ein einzelnes Bonbon | Opus 5.5 | gebaut |
+| 538 | brille_auf_dem_kopf | WEIHNACHT_NEU | Beim Weihnachtsmann | Der Weihnachtsmann sucht überall seine Brille, ein Wichtel zeigt: sie sitzt auf seinem Kopf | Opus 5.5 | gebaut |
+| 539 | komet_stall | WEIHNACHT_NEU | Am Himmel | Ein Komet zieht über den Nachthimmel und bleibt über dem Stall stehen, die Hirten folgen ihm | Opus 5.5 | gebaut |
 | 540 | pyramide_hebt_ab | FEST_NEU | Weihnachtsstube | Die Weihnachtspyramide dreht sich immer schneller und hebt ab wie ein Hubschrauber | Opus 5.5 | gebaut |
 | 541 | pfotenkeks | FEST_NEU | Weihnachtsbäckerei | Das Kind sticht Plätzchen aus, die Katze tritt in den Teig, der schönste Keks hat einen Pfotenabdruck | Opus 5.5 | gebaut |
-| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | nächste Saison |
+| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | gebaut |
 | 543 | sack_zu_schwer | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bekommt den Sack nicht hoch, alle Wichtel helfen, der Sack hebt sie alle mit | Opus 5.5 | gebaut |
-| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | nächste Saison |
+| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | gebaut |
 | 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | gebaut |
 | 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | gebaut |
 | 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | gebaut |
@@ -690,15 +690,15 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
 | 566 | geschenk_lasso | FEST_NEU | Beim Weihnachtsmann | Ein Geschenk hüpft vom Schlitten und rennt davon, ein Wichtel fängt es mit dem Lasso aus Geschenkband | Opus 5.5 | gebaut |
-| 567 | schlittenstau | WEIHNACHT_NEU | Am Himmel | Über den Dächern stauen sich die Schlitten, ein Engel regelt mit der Kelle den Verkehr | Opus 5.5 | nächste Saison |
-| 568 | gelaenderrutsche | WEIHNACHT_NEU | Weihnachtsstube | Ein Wichtel rutscht das Treppengeländer hinunter und landet mitten im Geschenkeberg | Opus 5.5 | nächste Saison |
-| 569 | eule_im_baum | WEIHNACHT_NEU | Weihnachtsstube | Eine Eule fliegt durchs offene Fenster und setzt sich als Schmuck in den Christbaum | Opus 5.5 | nächste Saison |
+| 567 | schlittenstau | WEIHNACHT_NEU | Am Himmel | Über den Dächern stauen sich die Schlitten, ein Engel regelt mit der Kelle den Verkehr | Opus 5.5 | gebaut |
+| 568 | gelaenderrutsche | WEIHNACHT_NEU | Weihnachtsstube | Ein Wichtel rutscht das Treppengeländer hinunter und landet mitten im Geschenkeberg | Opus 5.5 | gebaut |
+| 569 | eule_im_baum | WEIHNACHT_NEU | Weihnachtsstube | Eine Eule fliegt durchs offene Fenster und setzt sich als Schmuck in den Christbaum | Opus 5.5 | gebaut |
 | 570 | wolkenbus | FEST_NEU | Am Himmel | Zwei Engel warten an der Wolkenhaltestelle, ein Wolkenbus holt sie ab | Opus 5.5 | gebaut |
-| 571 | geschenk_fallschirm | WEIHNACHT_NEU | Im verschneiten Dorf | Die Geschenke schweben an kleinen Fallschirmen in die Schornsteine, eines landet im Baum | Opus 5.5 | nächste Saison |
+| 571 | geschenk_fallschirm | WEIHNACHT_NEU | Im verschneiten Dorf | Die Geschenke schweben an kleinen Fallschirmen in die Schornsteine, eines landet im Baum | Opus 5.5 | gebaut |
 | 572 | wichtel_inventur | FEST_NEU | Beim Weihnachtsmann | Der Wichtel zählt das Spielzeug im Regal, jedes Mal fehlt eins, der Teddy versteckt sich dahinter | Opus 5.5 | gebaut |
 | 573 | flaschenpost | FEST_NEU | Im hohen Norden | Ein Wunschzettel treibt als Flaschenpost durchs Eismeer, die Robbe bringt ihn zum Nordpol | Opus 5.5 | gebaut |
 | 574 | waldchor | FEST_NEU | Tiere im Winterwald | Die Tiere im Wald singen zur Laterne ein Adventslied, der Uhu gibt den Ton an | Opus 5.5 | gebaut |
-| 575 | lichterboot | FEST_NEU | Im verschneiten Dorf | Ein Boot mit Lichterkette fährt über den dunklen See, die Lichter spiegeln sich im Wasser | Opus 5.5 | nächste Saison |
+| 575 | lichterboot | FEST_NEU | Im verschneiten Dorf | Ein Boot mit Lichterkette fährt über den dunklen See, die Lichter spiegeln sich im Wasser | Opus 5.5 | gebaut |
 | 576 | holzhacken | WINTER_NEU | Auf dem Bauernhof | Opa spaltet Holz für den Ofen, der Hund apportiert jedes Scheit zurück zum Hackklotz | Opus 5.5 | gebaut |
 | 577 | dosenwerfen | WINTER_NEU | Kinder im Schnee | Die Kinder werfen mit Schneebällen auf einen Dosenturm, der letzte Wurf trifft den Schneemann | Opus 5.5 | gebaut |
 | 578 | thermoskanne | WINTER_NEU | Tiere im Winterwald | Der Wanderer macht Rast mit heißem Tee, ein Eichhörnchen setzt sich dazu und wärmt die Pfoten | Opus 5.5 | gebaut |
@@ -729,14 +729,14 @@ die übrigen werden gelöscht (Stand „verworfen“).
 |---|---|---|---|---|---|---|
 | 596 | sternputzer | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne mit dem Tuch, einer wird so blank, dass er davonhüpft | Opus 5.5 | gebaut |
 | 597 | rentier_niesen | FEST_NEU | Beim Weihnachtsmann | Das Rentier niest beim Abflug, alle Geschenke purzeln wieder aus dem Schlitten | Opus 5.5 | gebaut |
-| 598 | deckenbaum | WEIHNACHT_NEU | Weihnachtsstube | Der Christbaum ist zu hoch für die Stube, die Spitze biegt sich, der Stern rutscht der Katze auf den Kopf | Opus 5.5 | nächste Saison |
-| 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | nächste Saison |
-| 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | nächste Saison |
-| 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | nächste Saison |
-| 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | nächste Saison |
+| 598 | deckenbaum | WEIHNACHT_NEU | Weihnachtsstube | Der Christbaum ist zu hoch für die Stube, die Spitze biegt sich, der Stern rutscht der Katze auf den Kopf | Opus 5.5 | gebaut |
+| 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | gebaut |
+| 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | gebaut |
+| 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | gebaut |
+| 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | gebaut |
 | 603 | glockenseil | FEST_NEU | Im verschneiten Dorf | Der Wichtel zieht am Glockenseil und wird bei jedem Läuten mit in die Höhe gezogen | Opus 5.5 | verworfen |
 | 604 | krippe_schaf | FEST_NEU | Auf dem Bauernhof | Ein Schaf läuft der Krippe davon, der Hirte sucht es und findet es schlafend unterm Stern | Opus 5.5 | gebaut |
-| 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | nächste Saison |
+| 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | gebaut |
 | 606 | schneeengel_fliegt | WINTER_NEU | Kinder im Schnee | Die Kinder machen Schneeengel, als sie aufstehen, hebt einer der Engel ab und fliegt davon | Opus 5.5 | verworfen |
 | 607 | rutschkette | WINTER_NEU | Im hohen Norden | Der Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach und landen auf ihm | Opus 5.5 | gebaut |
 | 608 | spatzenkugel | WINTER_NEU | Tiere im Winterwald | Ein Spatz plustert sich in der Kälte zur Kugel auf und rollt vom Ast in den Schnee | Opus 5.5 | gebaut |
@@ -767,13 +767,13 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
 | 627 | sternhebe | FEST_NEU | Beim Weihnachtsmann | Der Wichtel reicht mit dem Stern nicht an die Baumspitze, das Rentier hebt ihn auf dem Rücken hoch, und der Stern sitzt | Opus 5.5 | gebaut |
-| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | nächste Saison |
-| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | nächste Saison |
-| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | nächste Saison |
-| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | nächste Saison |
-| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | nächste Saison |
+| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | gebaut |
+| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | gebaut |
+| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | gebaut |
+| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | gebaut |
+| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | gebaut |
 | 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | gebaut |
-| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | nächste Saison |
+| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | gebaut |
 | 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | gebaut |
 | 636 | fingerzeig | FEST_NEU | Heilige Nacht | Der Hirte zeigt auf den Stern, die Schafe starren nur auf seinen Finger, bis das kleinste nach oben schaut | Opus 5.5 | verworfen |
 | 637 | pinguinkegeln | WINTER_NEU | Im hohen Norden | Die Robbe rollt einen Schneeball, die Pinguine purzeln wie Kegel und jubeln danach | Opus 5.5 | gebaut |

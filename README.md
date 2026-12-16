@@ -47,7 +47,7 @@ rund 260 selbst gezeichnete Weihnachts-, Winter- und Silvester-Animationen.
 - **Wächter-Dienst** (`matrix-waechter`) – sucht die Matrix alle 30 s, lädt nur hoch, wenn sich
   etwas geändert hat (Animation, Tempo, Helligkeit), wiederholt bei Fehlern mit wachsender Pause.
 - **Wechsel nach Plan** – Animationen in Phasen (vor dem Advent, Adventswochen, Weihnachten,
-  Silvester), Wechsel alle 15 Minuten (`MATRIX_WECHSEL_MINUTEN`); ein Planer verteilt sie nur auf Zeiten, in denen die Matrix
+  Silvester), Wechsel alle 10 Minuten (`MATRIX_WECHSEL_MINUTEN`); ein Planer verteilt sie nur auf Zeiten, in denen die Matrix
   an ist. Die Animationen laufen als kleine Geschichten nacheinander (z. B. „Weihnachtsmarkt“,
   „Tiere im Winterwald“, „Silvesternacht“; `GESCHICHTEN` in `pi/plan_erzeugen.py`). Ein Phasenbeginn kann sekundengenau sein (Neujahrsgruß kurz vor 0 Uhr).
 - **Zeitplan** – morgens und ab einer halben Stunde vor Sonnenuntergang (für den eigenen Ort
@@ -189,7 +189,7 @@ Die Steckdose ist **optional**. Ohne sie (`MATRIX_STECKDOSE=` leer):
 
 Welche Animation wann läuft, erzeugt `pi/plan_erzeugen.py`:
 
-- ein Platz je `MATRIX_WECHSEL_MINUTEN` Minuten (Standard 15), Phasen mit eigenem Beginn:
+- ein Platz je `MATRIX_WECHSEL_MINUTEN` Minuten (Standard 10), Phasen mit eigenem Beginn:
   1. eine Woche vor dem 1. Advent – allgemeine Winter-Animationen,
   2. bis 5. vier Adventswochen – jeweils mit dem passenden Adventskranz (Sonntag früh und
      Sonntagabend zu jeder vollen Stunde, Mittwoch und Freitag 18 Uhr), Adventskalender täglich
@@ -916,6 +916,42 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | Silvester | der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | 38.9 |
 | [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | Silvester | der Nachtwächter verschläft Mitternacht, das Feuerwerk weckt ihn, und er läutet hastig | 66.9 |
 | [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | Silvester | Reh, Fuchs und Hase schauen vom Hügel dem Feuerwerk zu | 73.8 |
+| [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Weihnachten | Der Schlitten landet, der Weihnachtsmann schläft im Stehen ein | 71.2 |
+| [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Weihnachten | Drei müde Engel schlafen auf einer Wolke, einer schnarcht Sternchen | 45.9 |
+| [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Weihnachten | Hase, Fuchs und Schaf legen sich friedlich zur Krippe | 61.2 |
+| [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Weihnachten | Das Geschenk für den Schneemann: eine prächtige neue Möhre | 43.9 |
+| [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann nimmt ein dampfendes Fußbad und nickt ein | 69.8 |
+| [`neue_ski`](vorschau/weihnachten/neue_ski_64x16_vorschau.gif) | Weihnachten | Die neuen Ski: zwei Meter vor, zwei zurück, dann zieht der Hund | 42.4 |
+| [`schlitten_einweihen`](vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif) | Weihnachten | Papa weiht den Schlitten ein und landet im Schneehaufen | 63.3 |
+| [`verdauungsspaziergang`](vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif) | Weihnachten | Der Hund zieht die Familie durch den Wald, Opa trottet hinterher | 73.1 |
+| [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Weihnachten | Die Katze wickelt sich ins Geschenkband und wird selbst zum Paket | 48.2 |
+| [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Weihnachten | Hund und Katze schweben dem Bratenduft nach in die Küche | 53.9 |
+| [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Weihnachten | Omas Strickpullis für alle – auch für den Hund | 66.3 |
+| [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Weihnachten | Der Hund holt sich den neuen Teddy ins Körbchen | 74.7 |
+| [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Weihnachten | Opa spielt nachts heimlich mit der Eisenbahn, bis das Licht angeht | 48.8 |
+| [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | Jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen | 67.5 |
+| [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Weihnachten | Im Geschenk steckt ein Geschenk, ganz innen ein Bonbon | 48.5 |
+| [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht die Brille auf seinem Kopf | 62.9 |
+| [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Weihnachten | Ein Komet bleibt über dem Stall stehen, die Hirten folgen | 45.8 |
+| [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Weihnachten | Die Baumspitze fehlt, ein echter Engel setzt sich oben drauf | 75.6 |
+| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund niest am Baum, die Kugeln wackeln | 74.1 |
+| [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Weihnachten | Stau der Schlitten über den Dächern, ein Engel regelt den Verkehr | 61.0 |
+| [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Weihnachten | Ein Wichtel rutscht das Treppengeländer hinunter in die Geschenke | 60.7 |
+| [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Weihnachten | Eine Eule setzt sich als Schmuck in den Christbaum | 60.4 |
+| [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Weihnachten | Geschenke schweben am Fallschirm in die Schornsteine | 46.2 |
+| [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | Ein Boot mit Lichterkette gleitet über den dunklen See | 33.1 |
+| [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Weihnachten | der Christbaum ist zu hoch, die Spitze biegt sich an der Decke und der Stern landet auf dem Kater | 51.1 |
+| [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Weihnachten | eine Maus wärmt sich an der Adventskerze, der Kater tut, als schliefe er, und rückt dann mit ans Licht | 51.3 |
+| [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | 32.6 |
+| [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Weihnachten | die Kinder schenken dem frierenden Schneemann einen Schal, und er strahlt | 46.4 |
+| [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Weihnachten | Lebkuchenmann flieht vor dem Hund und versteckt sich im Christbaum | 58.6 |
+| [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Weihnachten | Kind stellt einen Riesenstiefel hin, der Nikolaus klettert selbst hinein | 43.3 |
+| [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Weihnachten | der Hund trägt den gefüllten Nikolausstiefel fort und bringt ihn dem Kind zurück | 50.2 |
+| [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Weihnachten | ein wackelndes Paket unterm Baum, heraus springt ein Welpe | 62.4 |
+| [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Weihnachten | der Kater klingelt am Baumglöckchen, das Rotkehlchen am Fenster singt zurück | 73.1 |
+| [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Weihnachten | eine frierende Maus kuschelt sich an den Teddy, der sie zudeckt | 73.6 |
+| [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Weihnachten | der Wichtel rückt den schiefen Stern immer wieder gerade, bis der schief am hellsten strahlt | 44.2 |
+| [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Weihnachten | der kleine Drache haucht die ausgewehte Kerze wieder an und schützt sie vor dem Wind | 40.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
@@ -993,42 +1029,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 
 | Animation | Gruppe | Inhalt |
 |---|---|---|
-| [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Weihnachten | Der Schlitten landet, der Weihnachtsmann schläft im Stehen ein |
-| [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Weihnachten | Drei müde Engel schlafen auf einer Wolke, einer schnarcht Sternchen |
-| [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Weihnachten | Hase, Fuchs und Schaf legen sich friedlich zur Krippe |
-| [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Weihnachten | Das Geschenk für den Schneemann: eine prächtige neue Möhre |
-| [`wm_fussbad`](vorschau/weihnachten/wm_fussbad_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann nimmt ein dampfendes Fußbad und nickt ein |
-| [`neue_ski`](vorschau/weihnachten/neue_ski_64x16_vorschau.gif) | Weihnachten | Die neuen Ski: zwei Meter vor, zwei zurück, dann zieht der Hund |
-| [`schlitten_einweihen`](vorschau/weihnachten/schlitten_einweihen_64x16_vorschau.gif) | Weihnachten | Papa weiht den Schlitten ein und landet im Schneehaufen |
-| [`verdauungsspaziergang`](vorschau/weihnachten/verdauungsspaziergang_64x16_vorschau.gif) | Weihnachten | Der Hund zieht die Familie durch den Wald, Opa trottet hinterher |
-| [`katze_schleife`](vorschau/weihnachten/katze_schleife_64x16_vorschau.gif) | Weihnachten | Die Katze wickelt sich ins Geschenkband und wird selbst zum Paket |
-| [`bratenduft`](vorschau/weihnachten/bratenduft_64x16_vorschau.gif) | Weihnachten | Hund und Katze schweben dem Bratenduft nach in die Küche |
-| [`strickpullis`](vorschau/weihnachten/strickpullis_64x16_vorschau.gif) | Weihnachten | Omas Strickpullis für alle – auch für den Hund |
-| [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Weihnachten | Der Hund holt sich den neuen Teddy ins Körbchen |
-| [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Weihnachten | Opa spielt nachts heimlich mit der Eisenbahn, bis das Licht angeht |
-| [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | Jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen |
-| [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Weihnachten | Im Geschenk steckt ein Geschenk, ganz innen ein Bonbon |
-| [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht die Brille auf seinem Kopf |
-| [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Weihnachten | Ein Komet bleibt über dem Stall stehen, die Hirten folgen |
-| [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Weihnachten | Die Baumspitze fehlt, ein echter Engel setzt sich oben drauf |
-| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund niest am Baum, die Kugeln wackeln |
-| [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Weihnachten | Stau der Schlitten über den Dächern, ein Engel regelt den Verkehr |
-| [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Weihnachten | Ein Wichtel rutscht das Treppengeländer hinunter in die Geschenke |
-| [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Weihnachten | Eine Eule setzt sich als Schmuck in den Christbaum |
-| [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Weihnachten | Geschenke schweben am Fallschirm in die Schornsteine |
-| [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | Ein Boot mit Lichterkette gleitet über den dunklen See |
-| [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Weihnachten | der Christbaum ist zu hoch, die Spitze biegt sich an der Decke und der Stern landet auf dem Kater |
-| [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Weihnachten | eine Maus wärmt sich an der Adventskerze, der Kater tut, als schliefe er, und rückt dann mit ans Licht |
-| [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann |
-| [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Weihnachten | die Kinder schenken dem frierenden Schneemann einen Schal, und er strahlt |
-| [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Weihnachten | Lebkuchenmann flieht vor dem Hund und versteckt sich im Christbaum |
-| [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Weihnachten | Kind stellt einen Riesenstiefel hin, der Nikolaus klettert selbst hinein |
-| [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Weihnachten | der Hund trägt den gefüllten Nikolausstiefel fort und bringt ihn dem Kind zurück |
-| [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Weihnachten | ein wackelndes Paket unterm Baum, heraus springt ein Welpe |
-| [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Weihnachten | der Kater klingelt am Baumglöckchen, das Rotkehlchen am Fenster singt zurück |
-| [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Weihnachten | eine frierende Maus kuschelt sich an den Teddy, der sie zudeckt |
-| [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Weihnachten | der Wichtel rückt den schiefen Stern immer wieder gerade, bis der schief am hellsten strahlt |
-| [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Weihnachten | der kleine Drache haucht die ausgewehte Kerze wieder an und schützt sie vor dem Wind |
 
 ## Protokoll der Matrix
 

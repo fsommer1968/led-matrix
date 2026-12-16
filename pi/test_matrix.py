@@ -235,9 +235,9 @@ class Takt(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     pe.wechsel_minuten(f.name)
 
-    def test_vorlage_steht_auf_15(self):
+    def test_vorlage_steht_auf_10(self):
         import plan_erzeugen as pe
-        self.assertEqual((pe.MINUTEN, len(pe.WECHSEL.split())), (15, 96))
+        self.assertEqual((pe.MINUTEN, len(pe.WECHSEL.split())), (10, 144))
 
     def test_andere_takte(self):
         import datetime as dt
