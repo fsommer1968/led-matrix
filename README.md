@@ -1013,6 +1013,22 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | Wichtel und Kinder schieben den festgefahrenen Schlitten an, er fliegt los, und sie purzeln in den Schnee |
 | [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | die Robbe rollt einen Schneeball, drei Pinguine fallen wie Kegel um und jubeln |
 | [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | der Schwan landet auf dem zugefrorenen Teich und schlittert in den Schneehaufen |
+| [`flockenfang_husky`](vorschau/winter/flockenfang_husky_64x16_vorschau.gif) | Winter | der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt ins leere Maul |
+| [`schneekugel_rollt`](vorschau/winter/schneekugel_rollt_64x16_vorschau.gif) | Winter | zwei Kinder rollen eine Schneekugel, die größer wird als sie und allein den Hang hinabrollt |
+| [`reh_skispur`](vorschau/winter/reh_skispur_64x16_vorschau.gif) | Winter | das Reh läuft dem Skifahrer in der Spur nach, rutscht auf allen vieren und hüpft hinterher |
+| [`otterzug`](vorschau/winter/otterzug_64x16_vorschau.gif) | Winter | drei Otter rutschen wie ein Zug den Hang hinab und schieben den steckengebliebenen an |
+| [`spatz_hut`](vorschau/winter/spatz_hut_64x16_vorschau.gif) | Winter | ein Spatz sitzt auf der Mütze des Wanderers, der ihn überall sucht, nur nicht auf dem eigenen Kopf |
+| [`luchs_schwanzmaus`](vorschau/winter/luchs_schwanzmaus_64x16_vorschau.gif) | Winter | der Luchs folgt einer Mausspur, die Maus reitet die ganze Zeit auf seinem Rücken |
+| [`raketenmond`](vorschau/silvester/raketenmond_64x16_vorschau.gif) | Silvester | eine Rakete kitzelt den Mond an der Nase, er niest, und es regnet Sterne |
+| [`schafe_wachbleiben`](vorschau/silvester/schafe_wachbleiben_64x16_vorschau.gif) | Silvester | die Schafe nicken vor Mitternacht nacheinander ein, das Feuerwerk weckt alle |
+| [`glocke_weckt`](vorschau/silvester/glocke_weckt_64x16_vorschau.gif) | Silvester | Opa läutet die Glocke, die eingeschlafenen Kinder springen jubelnd ins neue Jahr |
+| [`funkenfaenger`](vorschau/silvester/funkenfaenger_64x16_vorschau.gif) | Silvester | der Kater schlägt mit der Tatze nach den Funken der Wunderkerze und fängt doch keinen |
+| [`luftschlangenschal`](vorschau/silvester/luftschlangenschal_64x16_vorschau.gif) | Silvester | der Wichtel wirft eine Luftschlange, sie wird dem Schneemann zum bunten Schal |
+| [`laolapinguine`](vorschau/silvester/laolapinguine_64x16_vorschau.gif) | Silvester | die Pinguine machen unter dem Feuerwerk eine Welle, nur der letzte verschläft sie |
+| [`drachenfeuerwerk`](vorschau/silvester/drachenfeuerwerk_64x16_vorschau.gif) | Silvester | der kleine Drache pustet erst nur Rauch, dann einen bunten Feuerwerksstern |
+| [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | Silvester | der Hund wird von Konfetti getroffen, schüttelt sich, und Katze und Schneemann sind bunt |
+| [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | Silvester | der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten |
+| [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | Silvester | der Nachtwächter verschläft Mitternacht, das Feuerwerk weckt ihn, und er läutet hastig |
 
 ## Protokoll der Matrix
 

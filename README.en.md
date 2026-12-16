@@ -1010,6 +1010,22 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | elf and children push the stuck sleigh, it takes off and they tumble into the snow |
 | [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | the seal rolls a snowball, three penguins topple like skittles and cheer |
 | [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | the swan lands on the frozen pond and skids into the snowbank |
+| [`flockenfang_husky`](vorschau/winter/flockenfang_husky_64x16_vorschau.gif) | Winter | the husky snaps at snowflakes, catches one and looks puzzled at its empty mouth |
+| [`schneekugel_rollt`](vorschau/winter/schneekugel_rollt_64x16_vorschau.gif) | Winter | two children roll a snowball that grows bigger than them and rolls down the slope on its own |
+| [`reh_skispur`](vorschau/winter/reh_skispur_64x16_vorschau.gif) | Winter | the deer follows the skier's track, slips on all fours and hops after him |
+| [`otterzug`](vorschau/winter/otterzug_64x16_vorschau.gif) | Winter | three otters slide down the slope like a train and push the stuck one free |
+| [`spatz_hut`](vorschau/winter/spatz_hut_64x16_vorschau.gif) | Winter | a sparrow sits on the hiker's cap while he searches everywhere but his own head |
+| [`luchs_schwanzmaus`](vorschau/winter/luchs_schwanzmaus_64x16_vorschau.gif) | Winter | the lynx follows a mouse trail while the mouse rides on its back the whole time |
+| [`raketenmond`](vorschau/silvester/raketenmond_64x16_vorschau.gif) | New Year's Eve | a rocket tickles the moon's nose, it sneezes and stars rain down |
+| [`schafe_wachbleiben`](vorschau/silvester/schafe_wachbleiben_64x16_vorschau.gif) | New Year's Eve | the sheep nod off one by one before midnight, the fireworks wake them all |
+| [`glocke_weckt`](vorschau/silvester/glocke_weckt_64x16_vorschau.gif) | New Year's Eve | grandpa rings the bell, the sleeping children leap up cheering into the new year |
+| [`funkenfaenger`](vorschau/silvester/funkenfaenger_64x16_vorschau.gif) | New Year's Eve | the cat swats at the sparkler's sparks but never catches one |
+| [`luftschlangenschal`](vorschau/silvester/luftschlangenschal_64x16_vorschau.gif) | New Year's Eve | the elf throws a streamer that becomes the snowman's colourful scarf |
+| [`laolapinguine`](vorschau/silvester/laolapinguine_64x16_vorschau.gif) | New Year's Eve | the penguins do a wave under the fireworks, only the last one sleeps through it |
+| [`drachenfeuerwerk`](vorschau/silvester/drachenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the little dragon puffs only smoke at first, then a colourful firework star |
+| [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | New Year's Eve | the dog is showered with confetti, shakes himself, and the cat and snowman turn colourful |
+| [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | New Year's Eve | the hare jumps at every rocket, highest at the big bang |
+| [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | New Year's Eve | the night watchman sleeps through midnight, the fireworks wake him and he rings hastily |
 
 ## Matrix protocol
 
