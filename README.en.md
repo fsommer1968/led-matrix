@@ -779,6 +779,140 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`edelsteinschleifer`](vorschau/heimat/edelsteinschleifer_64x16_vorschau.gif) | Winter | The gem cutter | 42.0 |
 | [`elztalbahn`](vorschau/heimat/elztalbahn_64x16_vorschau.gif) | Winter | The train in the valley | 54.5 |
 | [`elz_enten`](vorschau/heimat/elz_enten_64x16_vorschau.gif) | Winter | Ducks on the river | 40.9 |
+| [`raureif`](vorschau/winter/raureif_64x16_vorschau.gif) | Winter | hoarfrost grows overnight, a robin shakes it off | 51.8 |
+| [`baer_winterschlaf`](vorschau/winter/baer_winterschlaf_64x16_vorschau.gif) | Winter | the bear throws the alarm clock out of its den and sleeps on | 69.2 |
+| [`schneemann_urlaub`](vorschau/winter/schneemann_urlaub_64x16_vorschau.gif) | Winter | the snowman rides a refrigerated van to the beach | 39.3 |
+| [`schindelmacher`](vorschau/winter/schindelmacher_64x16_vorschau.gif) | Winter | splitting shingles and roofing the house before the snow comes | 71.4 |
+| [`glueckskarpfen`](vorschau/silvester/glueckskarpfen_64x16_vorschau.gif) | New Year's Eve | a carp scale in the wallet, and coins jingle | 44.6 |
+| [`smarthome_licht`](vorschau/advent/smarthome_licht_64x16_vorschau.gif) | New Year's Eve | the app-controlled fairy lights blink wrongly at midnight | 61.0 |
+| [`mitternachtskuss`](vorschau/silvester/mitternachtskuss_64x16_vorschau.gif) | New Year's Eve | two snowmen kiss, their carrot noses fly off | 53.0 |
+| [`weihnachtsschnee`](vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif) | Christmas | snow at last on Christmas Day, the children dance | 73.8 |
+| [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | New Year's Eve | the sparkler burns down and the snowman's carrot nose thaws | 51.2 |
+| [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | New Year's Eve | skating at midnight, the fireworks reflected in the ice | 68.0 |
+| [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | New Year's Eve | the party bomb goes off and everyone wears a hat, the cat too | 66.2 |
+| [`silvesterschnee`](vorschau/silvester/silvesterschnee_64x16_vorschau.gif) | New Year's Eve | snow starts at midnight, fireworks glowing through the flakes | 68.9 |
+| [`neujahrskonzert`](vorschau/silvester/neujahrskonzert_64x16_vorschau.gif) | New Year's Eve | the family claps along to the New Year's concert, the dog wags | 74.9 |
+| [`letzte_sonne`](vorschau/silvester/letzte_sonne_64x16_vorschau.gif) | New Year's Eve | the last sun of the year sets behind the mountains | 10.9 |
+| [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | New Year's Eve | Grandpa trips with the box of rockets, the dog fetches them back | 48.6 |
+| [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | New Year's Eve | New Year at the South Pole: fish leap from the ice hole like confetti | 72.6 |
+| [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | New Year's Eve | polar bears watch the northern lights and the fireworks | 73.4 |
+| [`wunderkerzen_welle`](vorschau/silvester/wunderkerzen_welle_64x16_vorschau.gif) | New Year's Eve | a wave of sparks runs along a row of children's sparklers | 61.4 |
+| [`boeller_faehnchen`](vorschau/silvester/boeller_faehnchen_64x16_vorschau.gif) | New Year's Eve | the street's biggest banger only pops out a little flag | 63.6 |
+| [`jahreskerze`](vorschau/silvester/jahreskerze_64x16_vorschau.gif) | New Year's Eve | the candle of the old year goes out, one for the new year is lit | 65.5 |
+| [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | New Year's Eve | two neighbours toast over the fence and the snow slides off | 53.6 |
+| [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | the squirrel leaps and the snow lands on the fox | 72.4 |
+| [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | the child shakes the tree and the snow lands on Dad | 48.1 |
+| [`vogeltraenke`](vorschau/winter/vogeltraenke_64x16_vorschau.gif) | Winter | a sparrow wants a bath and skids across the frozen birdbath | 53.2 |
+| [`welpe_versinkt`](vorschau/winter/welpe_versinkt_64x16_vorschau.gif) | Winter | the puppy dives into a snowdrift and only its tail wags | 35.4 |
+| [`pferdedecke`](vorschau/winter/pferdedecke_64x16_vorschau.gif) | Winter | the horse gets its winter blanket and shakes off the snow | 53.4 |
+| [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | ice hockey on the pond, the dog fetches the puck | 40.2 |
+| [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | a hare digs a snow den while the fox passes by | 39.8 |
+| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | a tiger sees snow for the first time and rolls in it | 45.9 |
+| [`hundegespann`](vorschau/winter/hundegespann_64x16_vorschau.gif) | Winter | the sled dogs dash off and the musher falls off the back | 46.4 |
+| [`schneemann_schatten`](vorschau/winter/schneemann_schatten_64x16_vorschau.gif) | Winter | the snowman hops out of the sun into the shade of a tree | 43.7 |
+| [`rehkitz_spiel`](vorschau/winter/rehkitz_spiel_64x16_vorschau.gif) | Winter | two young deer romp in the snow until their mother calls | 57.0 |
+| [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | the wind blows the snowman's hat onto the dog | 42.3 |
+| [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | the pig wallows in the snow as if it were mud | 46.2 |
+| [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | freshly waxed, the sleigh whizzes off without Santa | 54.2 |
+| [`engel_backen`](vorschau/advent/engel_backen_64x16_vorschau.gif) | Advent | angels bake biscuits on a cloud and the flour falls as snow | 60.4 |
+| [`wichtel_streik`](vorschau/advent/wichtel_streik_64x16_vorschau.gif) | Advent | the elves go on strike until a tray of cocoa arrives | 49.0 |
+| [`nikolaus_opa`](vorschau/advent/nikolaus_opa_64x16_vorschau.gif) | Advent | St Nicholas loses his beard and the child recognises Grandpa | 65.7 |
+| [`sterne_putzen`](vorschau/advent/sterne_putzen_64x16_vorschau.gif) | Advent | an angel polishes the stars and the last one shines brightest | 31.5 |
+| [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | a pine-cone elf the children made comes alive and hops away | 67.4 |
+| [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | one biscuit is missing and the elf has crumbs round its mouth | 70.7 |
+| [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | a single snowflake drifts down onto a child's nose | 30.8 |
+| [`adventskranz_wind`](vorschau/advent/adventskranz_wind_64x16_vorschau.gif) | Advent | the wind blows out the Advent candles, then the cat does too | 59.8 |
+| [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | the Christmas pyramid spins so fast it takes off | 66.4 |
+| [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | the cat walks over the dough and the best biscuit has a paw print | 54.9 |
+| [`sack_zu_schwer`](vorschau/advent/sack_zu_schwer_64x16_vorschau.gif) | Advent | the sack is too heavy, then lifts all the helpers into the air | 54.7 |
+| [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | four candles race to burn down and the smallest lasts longest | 22.1 |
+| [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | the scarecrow gets a hat and three crows settle on it | 41.3 |
+| [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | chimney smoke turns into a hare, a fish and a bird | 42.8 |
+| [`fuchs_eingerollt`](vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif) | Winter | the fox curls up and is slowly snowed under | 41.8 |
+| [`schattenspiel`](vorschau/winter/schattenspiel_64x16_vorschau.gif) | Winter | by candlelight a hare, a bird and a dog dance as shadows | 43.7 |
+| [`bergecho`](vorschau/winter/bergecho_64x16_vorschau.gif) | Winter | the echo comes back twice, the third time an ibex answers | 49.9 |
+| [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | a marshmallow catches fire and still tastes the best | 59.7 |
+| [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | the well-wrapped child rolls down the slope like a ball | 31.9 |
+| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | a cyclist in fresh snow ends up head first in a snowdrift | 37.9 |
+| [`katze_fenster`](vorschau/winter/katze_fenster_64x16_vorschau.gif) | Winter | the cat paws at the snowflakes on the other side of the window | 62.5 |
+| [`hamster_backen`](vorschau/winter/hamster_backen_64x16_vorschau.gif) | Winter | the mouse stuffs its cheeks so full it no longer fits its hole | 30.3 |
+| [`feuerwerk_see`](vorschau/silvester/feuerwerk_see_64x16_vorschau.gif) | New Year's Eve | fireworks reflect in the lake while a duck looks up and down | 26.2 |
+| [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | New Year's Eve | the child moves the clock forward, Grandpa moves it back, then it's midnight | 63.6 |
+| [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | New Year's Eve | rockets write “Prosit” in sparks across the sky | 40.1 |
+| [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | New Year's Eve | a lucky ladybird lands on the dog's nose | 58.6 |
+| [`partyhuetchen`](vorschau/silvester/partyhuetchen_64x16_vorschau.gif) | New Year's Eve | everyone wears party hats and the dog eats his | 60.7 |
+| [`neujahrspost`](vorschau/silvester/neujahrspost_64x16_vorschau.gif) | New Year's Eve | a dove brings a New Year card with a heart and a clover | 57.7 |
+| [`wunderkerzen_herz`](vorschau/silvester/wunderkerzen_herz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart in the night with sparklers | 57.9 |
+| [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | New Year's Eve | the four seasons pass by the window one last time | 69.1 |
+| [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | New Year's Eve | a mouse counts down for her tiny rocket | 31.0 |
+| [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a polar bear and her cub watch fireworks over the pack ice | 48.3 |
+| [`geschenk_lasso`](vorschau/advent/geschenk_lasso_64x16_vorschau.gif) | Advent | a present runs away and the elf lassoes it with ribbon | 40.1 |
+| [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | two angels board the cloud bus at the cloud stop | 32.9 |
+| [`wichtel_inventur`](vorschau/advent/wichtel_inventur_64x16_vorschau.gif) | Advent | at stocktaking one teddy is always missing, hiding behind the shelf | 48.2 |
+| [`flaschenpost`](vorschau/advent/flaschenpost_64x16_vorschau.gif) | Advent | a seal carries the wish-list message in a bottle to the North Pole | 29.2 |
+| [`waldchor`](vorschau/advent/waldchor_64x16_vorschau.gif) | Advent | forest animals sing by a lantern while the eagle owl leads | 74.1 |
+| [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Grandpa chops wood and the dog brings every log back | 40.3 |
+| [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | snowballs at a tower of tins, the last one hits the snowman | 47.5 |
+| [`schirm_schnee`](vorschau/winter/schirm_schnee_64x16_vorschau.gif) | Winter | snow piles up on the umbrella until it snaps shut | 46.3 |
+| [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | a giant and a tiny snowman in a building race | 42.0 |
+| [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | the wren sings so loud the snow falls off the fence | 27.1 |
+| [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | the night train runs through the snow while a child waves | 39.5 |
+| [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | a tea break where a squirrel warms its paws on the mug | 46.2 |
+| [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | the cat balances along a branch and snow falls on the dog | 41.8 |
+| [`bagger_schnee`](vorschau/winter/bagger_schnee_64x16_vorschau.gif) | Winter | the snowplough pushes up a heap, the children turn it into a castle with a flag | 41.0 |
+| [`baumhaus`](vorschau/winter/baumhaus_64x16_vorschau.gif) | Winter | a basket of cookies comes down on a rope from the lantern-lit tree house | 42.0 |
+| [`fontaene`](vorschau/silvester/fontaene_64x16_vorschau.gif) | New Year's Eve | three children dance in a circle around a sparkling firework fountain | 52.6 |
+| [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | New Year's Eve | the horse loses a horseshoe, the child hangs it over the stable door for luck | 41.1 |
+| [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | New Year's Eve | every lentil on the spoon turns into a coin, a golden stack grows by the plate | 39.0 |
+| [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | New Year's Eve | at midnight the children throw snowballs up that burst like fireworks | 51.5 |
+| [`knicklichter`](vorschau/silvester/knicklichter_64x16_vorschau.gif) | New Year's Eve | three children snap glow sticks that light up in colour and dance about swinging their lights | 53.0 |
+| [`wolke_im_weg`](vorschau/silvester/wolke_im_weg_64x16_vorschau.gif) | New Year's Eve | a cloud swallows the fireworks until the wind blows it away just in time for the biggest display | 69.3 |
+| [`kuchen_wunderkerze`](vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif) | New Year's Eve | sparklers fizz on the New Year's cake while the cat watches spellbound and paws at a spark | 43.3 |
+| [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | New Year's Eve | the cuckoo clock strikes midnight and on the last call the cuckoo wears a party hat and throws confetti | 59.8 |
+| [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | New Year's Eve | a raven snatches the child's lucky penny, caws with joy and drops it right back into the child's hands | 31.8 |
+| [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | New Year's Eve | neighbours stand round the fire basket and the dog warms itself until a spark tickles its nose | 68.1 |
+| [`sternputzer`](vorschau/advent/sternputzer_64x16_vorschau.gif) | Advent | an angel polishes the stars, the biggest gets so shiny it hops away | 36.1 |
+| [`rentier_niesen`](vorschau/advent/rentier_niesen_64x16_vorschau.gif) | Advent | the reindeer sneezes at take-off, the presents tumble into the snow and an elf tosses them back | 52.2 |
+| [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | a sheep wanders off from the manger and ends up asleep under the star | 44.1 |
+| [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | a polar bear slides down the slope and two penguins land on top of him | 52.8 |
+| [`spatzenkugel`](vorschau/winter/spatzenkugel_64x16_vorschau.gif) | Winter | a freezing sparrow puffs up into a ball of feathers, rolls off the branch into a snowdrift and flies back | 46.2 |
+| [`schattenspender`](vorschau/winter/schattenspender_64x16_vorschau.gif) | Winter | the sun makes the snowman drip until a child holds an umbrella over him for shade | 45.3 |
+| [`schneewehe_welpe`](vorschau/winter/schneewehe_welpe_64x16_vorschau.gif) | Winter | the puppy copies the husky rolling in the snow, jumps into the snowdrift and vanishes | 58.9 |
+| [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | the kingfisher waits at the ice hole, but the otter snatches the leaping fish away | 39.9 |
+| [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | the child follows footprints to the fir tree and realises they are its own | 38.3 |
+| [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | the dog pulls the sled up the hill and then rides it down past the puzzled child | 62.1 |
+| [`zickzackrakete`](vorschau/silvester/zickzackrakete_64x16_vorschau.gif) | New Year's Eve | a rocket zigzags into a snow pile and bursts back out as a snow fountain | 52.5 |
+| [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | New Year's Eve | at midnight everyone jumps off the bench into the new year, only the dog jumps late | 75.6 |
+| [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | New Year's Eve | a rocket bursts into snowflakes that drift down onto the amazed children | 47.3 |
+| [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | New Year's Eve | the cat chases a paper streamer and ends up wrapped like a present | 35.0 |
+| [`schneemann_zylinder`](vorschau/silvester/schneemann_zylinder_64x16_vorschau.gif) | New Year's Eve | the snowman gets a top hat and a sparkler and tips his hat when the fireworks start | 62.7 |
+| [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart with sparklers that stays in the air and beats | 58.8 |
+| [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | New Year's Eve | grandpa secretly sets the clock forward, the children celebrate early and happily go to bed | 62.8 |
+| [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | New Year's Eve | a dog and a child chase a lucky clover, but the pig eats it | 67.7 |
+| [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | New Year's Eve | the big reindeer covers the frightened little one's ears with its antlers during the fireworks | 54.1 |
+| [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | New Year's Eve | two children sled under the fireworks, fly over a jump and land in a snow pile | 62.7 |
+| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Luki, the black poodle, catches a snowball, dives into a snowdrift, shakes snow all over his lady in the turquoise hat and gets a cuddle | 68.7 |
+| [`sternhebe`](vorschau/advent/sternhebe_64x16_vorschau.gif) | Advent | the elf rides the reindeer to the tree and puts the star on top | 69.7 |
+| [`engel_wecker`](vorschau/advent/engel_wecker_64x16_vorschau.gif) | Advent | a star hops onto the head of the angel asleep on the crescent moon, and he starts singing | 36.7 |
+| [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | elf and children push the stuck sleigh, it takes off and they tumble into the snow | 65.0 |
+| [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | the seal rolls a snowball, three penguins topple like skittles and cheer | 45.9 |
+| [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | the swan lands on the frozen pond and skids into the snowbank | 38.9 |
+| [`flockenfang_husky`](vorschau/winter/flockenfang_husky_64x16_vorschau.gif) | Winter | the husky snaps at snowflakes, catches one and looks puzzled at its empty mouth | 35.6 |
+| [`schneekugel_rollt`](vorschau/winter/schneekugel_rollt_64x16_vorschau.gif) | Winter | two children roll a snowball that grows bigger than them and rolls down the slope on its own | 41.7 |
+| [`reh_skispur`](vorschau/winter/reh_skispur_64x16_vorschau.gif) | Winter | the deer follows the skier's track, slips on all fours and hops after him | 35.7 |
+| [`otterzug`](vorschau/winter/otterzug_64x16_vorschau.gif) | Winter | three otters slide down the slope like a train and push the stuck one free | 48.3 |
+| [`spatz_hut`](vorschau/winter/spatz_hut_64x16_vorschau.gif) | Winter | a sparrow sits on the hiker's cap while he searches everywhere but his own head | 44.9 |
+| [`luchs_schwanzmaus`](vorschau/winter/luchs_schwanzmaus_64x16_vorschau.gif) | Winter | the lynx follows a mouse trail while the mouse rides on its back the whole time | 53.8 |
+| [`raketenmond`](vorschau/silvester/raketenmond_64x16_vorschau.gif) | New Year's Eve | a rocket tickles the moon's nose, it sneezes and stars rain down | 53.2 |
+| [`schafe_wachbleiben`](vorschau/silvester/schafe_wachbleiben_64x16_vorschau.gif) | New Year's Eve | the sheep nod off one by one before midnight, the fireworks wake them all | 60.4 |
+| [`glocke_weckt`](vorschau/silvester/glocke_weckt_64x16_vorschau.gif) | New Year's Eve | grandpa rings the bell, the sleeping children leap up cheering into the new year | 72.4 |
+| [`funkenfaenger`](vorschau/silvester/funkenfaenger_64x16_vorschau.gif) | New Year's Eve | the cat swats at the sparkler's sparks but never catches one | 49.3 |
+| [`luftschlangenschal`](vorschau/silvester/luftschlangenschal_64x16_vorschau.gif) | New Year's Eve | the elf throws a streamer that becomes the snowman's colourful scarf | 54.1 |
+| [`laolapinguine`](vorschau/silvester/laolapinguine_64x16_vorschau.gif) | New Year's Eve | the penguins do a wave under the fireworks, only the last one sleeps through it | 62.1 |
+| [`drachenfeuerwerk`](vorschau/silvester/drachenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the little dragon puffs only smoke at first, then a colourful firework star | 56.1 |
+| [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | New Year's Eve | the dog is showered with confetti, shakes himself, and the cat and snowman turn colourful | 73.6 |
+| [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | New Year's Eve | the hare jumps at every rocket, highest at the big bang | 38.9 |
+| [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | New Year's Eve | the night watchman sleeps through midnight, the fireworks wake him and he rings hastily | 66.9 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
@@ -855,15 +989,7 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 
 | Animation | Group | Content |
 |---|---|---|
-| [`raureif`](vorschau/winter/raureif_64x16_vorschau.gif) | Winter | hoarfrost grows overnight, a robin shakes it off |
-| [`baer_winterschlaf`](vorschau/winter/baer_winterschlaf_64x16_vorschau.gif) | Winter | the bear throws the alarm clock out of its den and sleeps on |
-| [`schneemann_urlaub`](vorschau/winter/schneemann_urlaub_64x16_vorschau.gif) | Winter | the snowman rides a refrigerated van to the beach |
-| [`schindelmacher`](vorschau/winter/schindelmacher_64x16_vorschau.gif) | Winter | splitting shingles and roofing the house before the snow comes |
-| [`glueckskarpfen`](vorschau/silvester/glueckskarpfen_64x16_vorschau.gif) | New Year's Eve | a carp scale in the wallet, and coins jingle |
-| [`smarthome_licht`](vorschau/advent/smarthome_licht_64x16_vorschau.gif) | New Year's Eve | the app-controlled fairy lights blink wrongly at midnight |
-| [`mitternachtskuss`](vorschau/silvester/mitternachtskuss_64x16_vorschau.gif) | New Year's Eve | two snowmen kiss, their carrot noses fly off |
 | [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Christmas | the sleigh lands, Santa falls asleep standing up |
-| [`weihnachtsschnee`](vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif) | Christmas | snow at last on Christmas Day, the children dance |
 | [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Christmas | three tired angels sleep on a cloud, one snores little stars |
 | [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Christmas | a hare, a fox and a sheep settle peacefully by the manger |
 | [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Christmas | the snowman's present: a splendid new carrot nose |
@@ -877,155 +1003,29 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Christmas | the dog takes the new teddy bear to its basket |
 | [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Christmas | Grandpa secretly plays with the toy train at night until the light goes on |
 | [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a deer, a fox and a hare watch the fireworks from a hill |
-| [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | New Year's Eve | the sparkler burns down and the snowman's carrot nose thaws |
-| [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | New Year's Eve | skating at midnight, the fireworks reflected in the ice |
-| [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | New Year's Eve | the party bomb goes off and everyone wears a hat, the cat too |
-| [`silvesterschnee`](vorschau/silvester/silvesterschnee_64x16_vorschau.gif) | New Year's Eve | snow starts at midnight, fireworks glowing through the flakes |
-| [`neujahrskonzert`](vorschau/silvester/neujahrskonzert_64x16_vorschau.gif) | New Year's Eve | the family claps along to the New Year's concert, the dog wags |
-| [`letzte_sonne`](vorschau/silvester/letzte_sonne_64x16_vorschau.gif) | New Year's Eve | the last sun of the year sets behind the mountains |
-| [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | New Year's Eve | Grandpa trips with the box of rockets, the dog fetches them back |
-| [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | New Year's Eve | New Year at the South Pole: fish leap from the ice hole like confetti |
-| [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | New Year's Eve | polar bears watch the northern lights and the fireworks |
-| [`wunderkerzen_welle`](vorschau/silvester/wunderkerzen_welle_64x16_vorschau.gif) | New Year's Eve | a wave of sparks runs along a row of children's sparklers |
-| [`boeller_faehnchen`](vorschau/silvester/boeller_faehnchen_64x16_vorschau.gif) | New Year's Eve | the street's biggest banger only pops out a little flag |
-| [`jahreskerze`](vorschau/silvester/jahreskerze_64x16_vorschau.gif) | New Year's Eve | the candle of the old year goes out, one for the new year is lit |
-| [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | New Year's Eve | two neighbours toast over the fence and the snow slides off |
-| [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | the squirrel leaps and the snow lands on the fox |
-| [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | the child shakes the tree and the snow lands on Dad |
-| [`vogeltraenke`](vorschau/winter/vogeltraenke_64x16_vorschau.gif) | Winter | a sparrow wants a bath and skids across the frozen birdbath |
-| [`welpe_versinkt`](vorschau/winter/welpe_versinkt_64x16_vorschau.gif) | Winter | the puppy dives into a snowdrift and only its tail wags |
-| [`pferdedecke`](vorschau/winter/pferdedecke_64x16_vorschau.gif) | Winter | the horse gets its winter blanket and shakes off the snow |
-| [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | ice hockey on the pond, the dog fetches the puck |
-| [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | a hare digs a snow den while the fox passes by |
-| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | a tiger sees snow for the first time and rolls in it |
-| [`hundegespann`](vorschau/winter/hundegespann_64x16_vorschau.gif) | Winter | the sled dogs dash off and the musher falls off the back |
-| [`schneemann_schatten`](vorschau/winter/schneemann_schatten_64x16_vorschau.gif) | Winter | the snowman hops out of the sun into the shade of a tree |
-| [`rehkitz_spiel`](vorschau/winter/rehkitz_spiel_64x16_vorschau.gif) | Winter | two young deer romp in the snow until their mother calls |
-| [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | the wind blows the snowman's hat onto the dog |
-| [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | the pig wallows in the snow as if it were mud |
-| [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | freshly waxed, the sleigh whizzes off without Santa |
-| [`engel_backen`](vorschau/advent/engel_backen_64x16_vorschau.gif) | Advent | angels bake biscuits on a cloud and the flour falls as snow |
 | [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | each evening one more window lights up while the neighbours sing |
-| [`wichtel_streik`](vorschau/advent/wichtel_streik_64x16_vorschau.gif) | Advent | the elves go on strike until a tray of cocoa arrives |
-| [`nikolaus_opa`](vorschau/advent/nikolaus_opa_64x16_vorschau.gif) | Advent | St Nicholas loses his beard and the child recognises Grandpa |
-| [`sterne_putzen`](vorschau/advent/sterne_putzen_64x16_vorschau.gif) | Advent | an angel polishes the stars and the last one shines brightest |
-| [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | a pine-cone elf the children made comes alive and hops away |
-| [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | one biscuit is missing and the elf has crumbs round its mouth |
-| [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | a single snowflake drifts down onto a child's nose |
-| [`adventskranz_wind`](vorschau/advent/adventskranz_wind_64x16_vorschau.gif) | Advent | the wind blows out the Advent candles, then the cat does too |
 | [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Christmas | a present inside a present, and in the end a single sweet |
 | [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Christmas | Santa searches for the glasses sitting on his head |
 | [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Christmas | a comet stops above the stable and the shepherds follow |
-| [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | the Christmas pyramid spins so fast it takes off |
-| [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | the cat walks over the dough and the best biscuit has a paw print |
 | [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Christmas | the tree topper is missing, so a real little angel sits on top |
-| [`sack_zu_schwer`](vorschau/advent/sack_zu_schwer_64x16_vorschau.gif) | Advent | the sack is too heavy, then lifts all the helpers into the air |
 | [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | the dog sneezes at the tree and the baubles wobble |
-| [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | four candles race to burn down and the smallest lasts longest |
-| [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | the scarecrow gets a hat and three crows settle on it |
-| [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | chimney smoke turns into a hare, a fish and a bird |
-| [`fuchs_eingerollt`](vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif) | Winter | the fox curls up and is slowly snowed under |
-| [`schattenspiel`](vorschau/winter/schattenspiel_64x16_vorschau.gif) | Winter | by candlelight a hare, a bird and a dog dance as shadows |
-| [`bergecho`](vorschau/winter/bergecho_64x16_vorschau.gif) | Winter | the echo comes back twice, the third time an ibex answers |
-| [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | a marshmallow catches fire and still tastes the best |
-| [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | the well-wrapped child rolls down the slope like a ball |
-| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | a cyclist in fresh snow ends up head first in a snowdrift |
-| [`katze_fenster`](vorschau/winter/katze_fenster_64x16_vorschau.gif) | Winter | the cat paws at the snowflakes on the other side of the window |
-| [`hamster_backen`](vorschau/winter/hamster_backen_64x16_vorschau.gif) | Winter | the mouse stuffs its cheeks so full it no longer fits its hole |
-| [`feuerwerk_see`](vorschau/silvester/feuerwerk_see_64x16_vorschau.gif) | New Year's Eve | fireworks reflect in the lake while a duck looks up and down |
-| [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | New Year's Eve | the child moves the clock forward, Grandpa moves it back, then it's midnight |
-| [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | New Year's Eve | rockets write “Prosit” in sparks across the sky |
-| [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | New Year's Eve | a lucky ladybird lands on the dog's nose |
-| [`partyhuetchen`](vorschau/silvester/partyhuetchen_64x16_vorschau.gif) | New Year's Eve | everyone wears party hats and the dog eats his |
-| [`neujahrspost`](vorschau/silvester/neujahrspost_64x16_vorschau.gif) | New Year's Eve | a dove brings a New Year card with a heart and a clover |
-| [`wunderkerzen_herz`](vorschau/silvester/wunderkerzen_herz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart in the night with sparklers |
-| [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | New Year's Eve | the four seasons pass by the window one last time |
-| [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | New Year's Eve | a mouse counts down for her tiny rocket |
-| [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a polar bear and her cub watch fireworks over the pack ice |
-| [`geschenk_lasso`](vorschau/advent/geschenk_lasso_64x16_vorschau.gif) | Advent | a present runs away and the elf lassoes it with ribbon |
 | [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Christmas | sleighs jam above the rooftops while an angel directs traffic |
 | [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Christmas | an elf slides down the banister into the pile of presents |
 | [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Christmas | an owl settles in the Christmas tree like an ornament |
-| [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | two angels board the cloud bus at the cloud stop |
 | [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Christmas | presents float down by parachute into the chimneys |
-| [`wichtel_inventur`](vorschau/advent/wichtel_inventur_64x16_vorschau.gif) | Advent | at stocktaking one teddy is always missing, hiding behind the shelf |
-| [`flaschenpost`](vorschau/advent/flaschenpost_64x16_vorschau.gif) | Advent | a seal carries the wish-list message in a bottle to the North Pole |
-| [`waldchor`](vorschau/advent/waldchor_64x16_vorschau.gif) | Advent | forest animals sing by a lantern while the eagle owl leads |
 | [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | a boat strung with lights glides across the dark lake |
-| [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Grandpa chops wood and the dog brings every log back |
-| [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | snowballs at a tower of tins, the last one hits the snowman |
-| [`schirm_schnee`](vorschau/winter/schirm_schnee_64x16_vorschau.gif) | Winter | snow piles up on the umbrella until it snaps shut |
-| [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | a giant and a tiny snowman in a building race |
-| [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | the wren sings so loud the snow falls off the fence |
-| [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | the night train runs through the snow while a child waves |
-| [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | a tea break where a squirrel warms its paws on the mug |
-| [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | the cat balances along a branch and snow falls on the dog |
-| [`bagger_schnee`](vorschau/winter/bagger_schnee_64x16_vorschau.gif) | Winter | the snowplough pushes up a heap, the children turn it into a castle with a flag |
-| [`baumhaus`](vorschau/winter/baumhaus_64x16_vorschau.gif) | Winter | a basket of cookies comes down on a rope from the lantern-lit tree house |
-| [`fontaene`](vorschau/silvester/fontaene_64x16_vorschau.gif) | New Year's Eve | three children dance in a circle around a sparkling firework fountain |
-| [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | New Year's Eve | the horse loses a horseshoe, the child hangs it over the stable door for luck |
-| [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | New Year's Eve | every lentil on the spoon turns into a coin, a golden stack grows by the plate |
-| [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | New Year's Eve | at midnight the children throw snowballs up that burst like fireworks |
-| [`knicklichter`](vorschau/silvester/knicklichter_64x16_vorschau.gif) | New Year's Eve | three children snap glow sticks that light up in colour and dance about swinging their lights |
-| [`wolke_im_weg`](vorschau/silvester/wolke_im_weg_64x16_vorschau.gif) | New Year's Eve | a cloud swallows the fireworks until the wind blows it away just in time for the biggest display |
-| [`kuchen_wunderkerze`](vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif) | New Year's Eve | sparklers fizz on the New Year's cake while the cat watches spellbound and paws at a spark |
-| [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | New Year's Eve | the cuckoo clock strikes midnight and on the last call the cuckoo wears a party hat and throws confetti |
-| [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | New Year's Eve | a raven snatches the child's lucky penny, caws with joy and drops it right back into the child's hands |
-| [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | New Year's Eve | neighbours stand round the fire basket and the dog warms itself until a spark tickles its nose |
-| [`sternputzer`](vorschau/advent/sternputzer_64x16_vorschau.gif) | Advent | an angel polishes the stars, the biggest gets so shiny it hops away |
-| [`rentier_niesen`](vorschau/advent/rentier_niesen_64x16_vorschau.gif) | Advent | the reindeer sneezes at take-off, the presents tumble into the snow and an elf tosses them back |
 | [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Christmas | the Christmas tree is too tall, its tip bends at the ceiling and the star lands on the cat |
 | [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Christmas | a mouse warms its paws at the Advent candle, the cat pretends to sleep and then joins it |
 | [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | the wind snatches the child's wish list, a robin brings it to Santa |
 | [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Christmas | the children give the shivering snowman a scarf, and he beams |
 | [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Christmas | a gingerbread man flees from the dog and hides in the Christmas tree |
-| [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | a sheep wanders off from the manger and ends up asleep under the star |
 | [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Christmas | a child sets out a giant boot and St. Nicholas climbs in himself |
-| [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | a polar bear slides down the slope and two penguins land on top of him |
-| [`spatzenkugel`](vorschau/winter/spatzenkugel_64x16_vorschau.gif) | Winter | a freezing sparrow puffs up into a ball of feathers, rolls off the branch into a snowdrift and flies back |
-| [`schattenspender`](vorschau/winter/schattenspender_64x16_vorschau.gif) | Winter | the sun makes the snowman drip until a child holds an umbrella over him for shade |
-| [`schneewehe_welpe`](vorschau/winter/schneewehe_welpe_64x16_vorschau.gif) | Winter | the puppy copies the husky rolling in the snow, jumps into the snowdrift and vanishes |
-| [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | the kingfisher waits at the ice hole, but the otter snatches the leaping fish away |
-| [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | the child follows footprints to the fir tree and realises they are its own |
-| [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | the dog pulls the sled up the hill and then rides it down past the puzzled child |
-| [`zickzackrakete`](vorschau/silvester/zickzackrakete_64x16_vorschau.gif) | New Year's Eve | a rocket zigzags into a snow pile and bursts back out as a snow fountain |
-| [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | New Year's Eve | at midnight everyone jumps off the bench into the new year, only the dog jumps late |
-| [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | New Year's Eve | a rocket bursts into snowflakes that drift down onto the amazed children |
-| [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | New Year's Eve | the cat chases a paper streamer and ends up wrapped like a present |
-| [`schneemann_zylinder`](vorschau/silvester/schneemann_zylinder_64x16_vorschau.gif) | New Year's Eve | the snowman gets a top hat and a sparkler and tips his hat when the fireworks start |
-| [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | New Year's Eve | two children draw a heart with sparklers that stays in the air and beats |
-| [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | New Year's Eve | grandpa secretly sets the clock forward, the children celebrate early and happily go to bed |
-| [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | New Year's Eve | a dog and a child chase a lucky clover, but the pig eats it |
-| [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | New Year's Eve | the big reindeer covers the frightened little one's ears with its antlers during the fireworks |
-| [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | New Year's Eve | two children sled under the fireworks, fly over a jump and land in a snow pile |
-| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | Luki, the black poodle, catches a snowball, dives into a snowdrift, shakes snow all over his lady in the turquoise hat and gets a cuddle |
-| [`sternhebe`](vorschau/advent/sternhebe_64x16_vorschau.gif) | Advent | the elf rides the reindeer to the tree and puts the star on top |
 | [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Christmas | the dog carries off the filled boot and brings it back to the child |
 | [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Christmas | a wobbling present under the tree, out jumps a puppy |
 | [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Christmas | the cat rings the tree bell, the robin at the window sings back |
 | [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Christmas | a freezing mouse snuggles up to the teddy, who tucks her in |
 | [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Christmas | the elf keeps straightening the crooked star until it shines brightest crooked |
-| [`engel_wecker`](vorschau/advent/engel_wecker_64x16_vorschau.gif) | Advent | a star hops onto the head of the angel asleep on the crescent moon, and he starts singing |
 | [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Christmas | the little dragon relights the blown-out candle and shields it from the draught |
-| [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | elf and children push the stuck sleigh, it takes off and they tumble into the snow |
-| [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | the seal rolls a snowball, three penguins topple like skittles and cheer |
-| [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | the swan lands on the frozen pond and skids into the snowbank |
-| [`flockenfang_husky`](vorschau/winter/flockenfang_husky_64x16_vorschau.gif) | Winter | the husky snaps at snowflakes, catches one and looks puzzled at its empty mouth |
-| [`schneekugel_rollt`](vorschau/winter/schneekugel_rollt_64x16_vorschau.gif) | Winter | two children roll a snowball that grows bigger than them and rolls down the slope on its own |
-| [`reh_skispur`](vorschau/winter/reh_skispur_64x16_vorschau.gif) | Winter | the deer follows the skier's track, slips on all fours and hops after him |
-| [`otterzug`](vorschau/winter/otterzug_64x16_vorschau.gif) | Winter | three otters slide down the slope like a train and push the stuck one free |
-| [`spatz_hut`](vorschau/winter/spatz_hut_64x16_vorschau.gif) | Winter | a sparrow sits on the hiker's cap while he searches everywhere but his own head |
-| [`luchs_schwanzmaus`](vorschau/winter/luchs_schwanzmaus_64x16_vorschau.gif) | Winter | the lynx follows a mouse trail while the mouse rides on its back the whole time |
-| [`raketenmond`](vorschau/silvester/raketenmond_64x16_vorschau.gif) | New Year's Eve | a rocket tickles the moon's nose, it sneezes and stars rain down |
-| [`schafe_wachbleiben`](vorschau/silvester/schafe_wachbleiben_64x16_vorschau.gif) | New Year's Eve | the sheep nod off one by one before midnight, the fireworks wake them all |
-| [`glocke_weckt`](vorschau/silvester/glocke_weckt_64x16_vorschau.gif) | New Year's Eve | grandpa rings the bell, the sleeping children leap up cheering into the new year |
-| [`funkenfaenger`](vorschau/silvester/funkenfaenger_64x16_vorschau.gif) | New Year's Eve | the cat swats at the sparkler's sparks but never catches one |
-| [`luftschlangenschal`](vorschau/silvester/luftschlangenschal_64x16_vorschau.gif) | New Year's Eve | the elf throws a streamer that becomes the snowman's colourful scarf |
-| [`laolapinguine`](vorschau/silvester/laolapinguine_64x16_vorschau.gif) | New Year's Eve | the penguins do a wave under the fireworks, only the last one sleeps through it |
-| [`drachenfeuerwerk`](vorschau/silvester/drachenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the little dragon puffs only smoke at first, then a colourful firework star |
-| [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | New Year's Eve | the dog is showered with confetti, shakes himself, and the cat and snowman turn colourful |
-| [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | New Year's Eve | the hare jumps at every rocket, highest at the big bang |
-| [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | New Year's Eve | the night watchman sleeps through midnight, the fireworks wake him and he rings hastily |
 
 ## Matrix protocol
 

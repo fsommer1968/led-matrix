@@ -781,6 +781,140 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`edelsteinschleifer`](vorschau/heimat/edelsteinschleifer_64x16_vorschau.gif) | Winter | Der Edelsteinschleifer | 42.0 |
 | [`elztalbahn`](vorschau/heimat/elztalbahn_64x16_vorschau.gif) | Winter | Der Zug im Tal | 54.5 |
 | [`elz_enten`](vorschau/heimat/elz_enten_64x16_vorschau.gif) | Winter | Enten auf dem Fluss | 40.9 |
+| [`raureif`](vorschau/winter/raureif_64x16_vorschau.gif) | Winter | Raureif wächst über Nacht, ein Rotkehlchen schüttelt ihn ab | 51.8 |
+| [`baer_winterschlaf`](vorschau/winter/baer_winterschlaf_64x16_vorschau.gif) | Winter | Der Bär wirft den Wecker aus der Höhle und schläft weiter | 69.2 |
+| [`schneemann_urlaub`](vorschau/winter/schneemann_urlaub_64x16_vorschau.gif) | Winter | Der Schneemann fährt im Kühlwagen an den Strand | 39.3 |
+| [`schindelmacher`](vorschau/winter/schindelmacher_64x16_vorschau.gif) | Winter | Schindeln spalten und das Dach decken, bevor der Schnee kommt | 71.4 |
+| [`glueckskarpfen`](vorschau/silvester/glueckskarpfen_64x16_vorschau.gif) | Silvester | Eine Karpfenschuppe im Portemonnaie, und es klimpert | 44.6 |
+| [`smarthome_licht`](vorschau/advent/smarthome_licht_64x16_vorschau.gif) | Silvester | Die Lichterkette per App blinkt um Mitternacht falsch | 61.0 |
+| [`mitternachtskuss`](vorschau/silvester/mitternachtskuss_64x16_vorschau.gif) | Silvester | Zwei Schneemänner küssen sich, die Möhrennasen fliegen | 53.0 |
+| [`weihnachtsschnee`](vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif) | Weihnachten | Am ersten Feiertag fällt endlich Schnee, die Kinder tanzen | 73.8 |
+| [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | Silvester | Die Wunderkerze brennt herunter, die Möhrennase taut | 51.2 |
+| [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | Silvester | Schlittschuhlaufen um Mitternacht, das Feuerwerk spiegelt sich im Eis | 68.0 |
+| [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | Silvester | Die Tischbombe knallt, alle tragen Hütchen – auch die Katze | 66.2 |
+| [`silvesterschnee`](vorschau/silvester/silvesterschnee_64x16_vorschau.gif) | Silvester | Um Mitternacht beginnt es zu schneien, das Feuerwerk leuchtet durch die Flocken | 68.9 |
+| [`neujahrskonzert`](vorschau/silvester/neujahrskonzert_64x16_vorschau.gif) | Silvester | Die Familie klatscht beim Neujahrskonzert im Takt, der Hund wedelt | 74.9 |
+| [`letzte_sonne`](vorschau/silvester/letzte_sonne_64x16_vorschau.gif) | Silvester | Die letzte Sonne des Jahres sinkt hinter die Berge | 10.9 |
+| [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | Silvester | Opa stolpert mit der Raketenkiste, der Hund apportiert die Raketen | 48.6 |
+| [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | Silvester | Silvester am Südpol: Fische springen als Konfetti aus dem Eisloch | 72.6 |
+| [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | Silvester | Eisbären sehen Nordlicht und Feuerwerk zugleich | 73.4 |
+| [`wunderkerzen_welle`](vorschau/silvester/wunderkerzen_welle_64x16_vorschau.gif) | Silvester | Eine Funkenwelle läuft durch die Reihe der Wunderkerzen | 61.4 |
+| [`boeller_faehnchen`](vorschau/silvester/boeller_faehnchen_64x16_vorschau.gif) | Silvester | Der größte Kracher der Straße – heraus kommt ein Fähnchen | 63.6 |
+| [`jahreskerze`](vorschau/silvester/jahreskerze_64x16_vorschau.gif) | Silvester | Die Kerze des alten Jahres geht aus, die fürs neue Jahr an | 65.5 |
+| [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | Silvester | Zwei Nachbarn stoßen über den Zaun an, der Schnee rutscht ab | 53.6 |
+| [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | Das Eichhörnchen springt, der Schnee fällt auf den Fuchs | 72.4 |
+| [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | Das Kind schüttelt den Baum, der Schnee landet auf Papa | 48.1 |
+| [`vogeltraenke`](vorschau/winter/vogeltraenke_64x16_vorschau.gif) | Winter | Der Spatz will baden und schlittert über die gefrorene Tränke | 53.2 |
+| [`welpe_versinkt`](vorschau/winter/welpe_versinkt_64x16_vorschau.gif) | Winter | Der Welpe springt in den Schneehaufen, nur der Schwanz wedelt | 35.4 |
+| [`pferdedecke`](vorschau/winter/pferdedecke_64x16_vorschau.gif) | Winter | Das Pferd bekommt die Winterdecke und schüttelt den Schnee ab | 53.4 |
+| [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | Eishockey auf dem Teich, der Hund holt den Puck | 40.2 |
+| [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | Der Hase gräbt eine Schneehöhle, der Fuchs zieht vorbei | 39.8 |
+| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | Ein Tiger sieht zum ersten Mal Schnee und wälzt sich darin | 45.9 |
+| [`hundegespann`](vorschau/winter/hundegespann_64x16_vorschau.gif) | Winter | Das Hundegespann startet, der Fahrer fällt hinten herunter | 46.4 |
+| [`schneemann_schatten`](vorschau/winter/schneemann_schatten_64x16_vorschau.gif) | Winter | Der Schneemann hüpft vor der Sonne in den Schatten | 43.7 |
+| [`rehkitz_spiel`](vorschau/winter/rehkitz_spiel_64x16_vorschau.gif) | Winter | Zwei junge Rehe tollen im Schnee, bis die Mutter ruft | 57.0 |
+| [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | Der Wind weht dem Schneemann den Hut auf den Hund | 42.3 |
+| [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | Das Schwein suhlt sich im Schnee wie im Schlamm | 46.2 |
+| [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | Frisch gewachst saust der Schlitten ohne den Weihnachtsmann davon | 54.2 |
+| [`engel_backen`](vorschau/advent/engel_backen_64x16_vorschau.gif) | Advent | Engel backen auf der Wolke, das Mehl rieselt als Schnee herab | 60.4 |
+| [`wichtel_streik`](vorschau/advent/wichtel_streik_64x16_vorschau.gif) | Advent | Die Wichtel streiken, bis ein Tablett Kakao kommt | 49.0 |
+| [`nikolaus_opa`](vorschau/advent/nikolaus_opa_64x16_vorschau.gif) | Advent | Der Nikolaus verliert den Bart, das Kind erkennt Opa | 65.7 |
+| [`sterne_putzen`](vorschau/advent/sterne_putzen_64x16_vorschau.gif) | Advent | Ein Engel poliert die Sterne, der letzte funkelt am hellsten | 31.5 |
+| [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | Ein gebastelter Zapfenwichtel wird lebendig und hüpft davon | 67.4 |
+| [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | Ein Keks fehlt, der Wichtel hat Krümel am Mund | 70.7 |
+| [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | Eine einzelne Schneeflocke landet auf der Nase des Kindes | 30.8 |
+| [`adventskranz_wind`](vorschau/advent/adventskranz_wind_64x16_vorschau.gif) | Advent | Der Wind bläst die Adventskerzen aus, dann pustet die Katze | 59.8 |
+| [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | Die Weihnachtspyramide dreht so schnell, dass sie abhebt | 66.4 |
+| [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | Die Katze läuft über den Teig, der schönste Keks hat eine Pfote | 54.9 |
+| [`sack_zu_schwer`](vorschau/advent/sack_zu_schwer_64x16_vorschau.gif) | Advent | Der Sack ist zu schwer und hebt alle Helfer mit in die Luft | 54.7 |
+| [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | Vier Kerzen brennen um die Wette, die kleinste hält am längsten | 22.1 |
+| [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | Die Vogelscheuche bekommt eine Mütze, drei Krähen setzen sich drauf | 41.3 |
+| [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | Der Rauch aus dem Schornstein wird zu Hase, Fisch und Vogel | 42.8 |
+| [`fuchs_eingerollt`](vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif) | Winter | Der Fuchs rollt sich ein und wird langsam eingeschneit | 41.8 |
+| [`schattenspiel`](vorschau/winter/schattenspiel_64x16_vorschau.gif) | Winter | Im Kerzenschein tanzen Hase, Vogel und Hund als Schatten | 43.7 |
+| [`bergecho`](vorschau/winter/bergecho_64x16_vorschau.gif) | Winter | Das Echo kommt zweimal zurück, beim dritten Mal ruft ein Steinbock | 49.9 |
+| [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | Ein Marshmallow fängt Feuer und schmeckt trotzdem am besten | 59.7 |
+| [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | Das dick eingepackte Kind kullert den Hang hinunter | 31.9 |
+| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | Ein Radfahrer im Neuschnee landet kopfüber im Schneehaufen | 37.9 |
+| [`katze_fenster`](vorschau/winter/katze_fenster_64x16_vorschau.gif) | Winter | Die Katze tatzt am Fenster nach den Schneeflocken draußen | 62.5 |
+| [`hamster_backen`](vorschau/winter/hamster_backen_64x16_vorschau.gif) | Winter | Die Maus stopft die Backen so voll, dass sie nicht ins Loch passt | 30.3 |
+| [`feuerwerk_see`](vorschau/silvester/feuerwerk_see_64x16_vorschau.gif) | Silvester | Das Feuerwerk spiegelt sich im See, die Ente schaut hin und her | 26.2 |
+| [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | Silvester | Das Kind schiebt die Uhr vor, Opa schiebt zurück, dann ist zwölf | 63.6 |
+| [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | Silvester | Raketen schreiben „Prosit“ in Funken an den Himmel | 40.1 |
+| [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | Silvester | Ein Glücks-Marienkäfer landet auf der Nase des Hundes | 58.6 |
+| [`partyhuetchen`](vorschau/silvester/partyhuetchen_64x16_vorschau.gif) | Silvester | Alle tragen Partyhütchen, der Hund frisst seines auf | 60.7 |
+| [`neujahrspost`](vorschau/silvester/neujahrspost_64x16_vorschau.gif) | Silvester | Eine Taube bringt eine Neujahrskarte mit Herz und Klee | 57.7 |
+| [`wunderkerzen_herz`](vorschau/silvester/wunderkerzen_herz_64x16_vorschau.gif) | Silvester | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht | 57.9 |
+| [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | Silvester | Die vier Jahreszeiten ziehen noch einmal am Fenster vorbei | 69.1 |
+| [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | Silvester | Die Maus zählt den Countdown für ihre winzige Rakete | 31.0 |
+| [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | Silvester | Eisbärin und Junges sehen ein Feuerwerk über dem Packeis | 48.3 |
+| [`geschenk_lasso`](vorschau/advent/geschenk_lasso_64x16_vorschau.gif) | Advent | Ein Geschenk läuft davon, der Wichtel fängt es mit dem Lasso | 40.1 |
+| [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | Zwei Engel steigen an der Wolkenhaltestelle in den Wolkenbus | 32.9 |
+| [`wichtel_inventur`](vorschau/advent/wichtel_inventur_64x16_vorschau.gif) | Advent | Bei der Inventur fehlt immer ein Teddy, er versteckt sich hinterm Regal | 48.2 |
+| [`flaschenpost`](vorschau/advent/flaschenpost_64x16_vorschau.gif) | Advent | Eine Robbe bringt die Wunschzettel-Flaschenpost zum Nordpol | 29.2 |
+| [`waldchor`](vorschau/advent/waldchor_64x16_vorschau.gif) | Advent | Die Waldtiere singen an der Laterne, der Uhu gibt den Ton an | 74.1 |
+| [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Opa hackt Holz, der Hund bringt jedes Scheit zurück | 40.3 |
+| [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | Schneebälle auf den Dosenturm, der letzte trifft den Schneemann | 47.5 |
+| [`schirm_schnee`](vorschau/winter/schirm_schnee_64x16_vorschau.gif) | Winter | Auf dem Regenschirm türmt sich Schnee, bis er zuklappt | 46.3 |
+| [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | Ein riesiger und ein winziger Schneemann im Wettbau | 42.0 |
+| [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | Der Zaunkönig singt so laut, dass der Schnee vom Zaun rieselt | 27.1 |
+| [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | Der Nachtzug fährt durch den Schnee, ein Kind winkt | 39.5 |
+| [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | Rast mit Tee, ein Eichhörnchen wärmt sich am Becher | 46.2 |
+| [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | Die Katze balanciert über den Ast, der Schnee fällt auf den Hund | 41.8 |
+| [`bagger_schnee`](vorschau/winter/bagger_schnee_64x16_vorschau.gif) | Winter | der Schneepflug schiebt einen Haufen zusammen, die Kinder bauen daraus eine Burg mit Fahne | 41.0 |
+| [`baumhaus`](vorschau/winter/baumhaus_64x16_vorschau.gif) | Winter | aus dem Baumhaus mit Laterne kommt ein Korb mit Keksen am Seil herunter | 42.0 |
+| [`fontaene`](vorschau/silvester/fontaene_64x16_vorschau.gif) | Silvester | drei Kinder tanzen im Kreis um eine sprühende Feuerwerksfontäne | 52.6 |
+| [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | Silvester | das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür | 41.1 |
+| [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | Silvester | jede Linse im Löffel wird zum Taler, neben dem Teller wächst ein goldener Stapel | 39.0 |
+| [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | Silvester | um Mitternacht werfen die Kinder Schneebälle hoch, die wie Feuerwerk platzen | 51.5 |
+| [`knicklichter`](vorschau/silvester/knicklichter_64x16_vorschau.gif) | Silvester | drei Kinder knicken Leuchtstäbe, die bunt aufleuchten, und tanzen hüpfend mit schwingenden Lichtern | 53.0 |
+| [`wolke_im_weg`](vorschau/silvester/wolke_im_weg_64x16_vorschau.gif) | Silvester | eine Wolke verschluckt das Feuerwerk, der Wind pustet sie weg, gerade rechtzeitig zum größten Feuerwerk | 69.3 |
+| [`kuchen_wunderkerze`](vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif) | Silvester | auf der Silvestertorte sprühen Wunderkerzen, der Kater schaut gebannt zu und tappt nach einem Funken | 43.3 |
+| [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | Silvester | die Kuckucksuhr schlägt Mitternacht, beim letzten Ruf trägt der Kuckuck ein Partyhütchen und wirft Konfetti | 59.8 |
+| [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | Silvester | ein Rabe schnappt dem Kind den Glückspfennig weg, krächzt vor Freude und lässt ihn zurück in seine Hände fallen | 31.8 |
+| [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | Silvester | Nachbarn stehen am Feuerkorb, der Hund wärmt sich davor, bis ihn ein Funke an der Nase kitzelt | 68.1 |
+| [`sternputzer`](vorschau/advent/sternputzer_64x16_vorschau.gif) | Advent | ein Engel poliert die Sterne, der größte wird so blank, dass er davonhüpft | 36.1 |
+| [`rentier_niesen`](vorschau/advent/rentier_niesen_64x16_vorschau.gif) | Advent | das Rentier niest beim Abflug, die Geschenke purzeln in den Schnee und ein Wichtel wirft sie zurück | 52.2 |
+| [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | Schaf läuft der Krippe davon und schläft am Ende unterm Stern | 44.1 |
+| [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | Eisbär rutscht den Hang hinunter, zwei Pinguine landen auf ihm | 52.8 |
+| [`spatzenkugel`](vorschau/winter/spatzenkugel_64x16_vorschau.gif) | Winter | ein frierender Spatz plustert sich zur Federkugel auf, kullert vom Ast in die Schneewehe und fliegt zurück | 46.2 |
+| [`schattenspender`](vorschau/winter/schattenspender_64x16_vorschau.gif) | Winter | die Sonne bringt den Schneemann zum Tropfen, bis ihm ein Kind einen Schirm als Schatten hält | 45.3 |
+| [`schneewehe_welpe`](vorschau/winter/schneewehe_welpe_64x16_vorschau.gif) | Winter | der Welpe macht dem Husky das Wälzen nach, springt in die Schneewehe und verschwindet darin | 58.9 |
+| [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | der Eisvogel wartet am Eisloch, doch der Otter schnappt ihm den springenden Fisch weg | 39.9 |
+| [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | das Kind folgt Fußspuren bis zur Tanne und merkt, dass es die eigenen sind | 38.3 |
+| [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | der Hund zieht den Schlitten den Hang hinauf und rodelt dann selbst am verdutzten Kind vorbei | 62.1 |
+| [`zickzackrakete`](vorschau/silvester/zickzackrakete_64x16_vorschau.gif) | Silvester | eine Rakete fliegt im Zickzack in den Schneehaufen und zischt als Schneefontäne wieder heraus | 52.5 |
+| [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | Silvester | um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund zu spät | 75.6 |
+| [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | Silvester | eine Rakete platzt in Schneeflocken, die auf die staunenden Kinder rieseln | 47.3 |
+| [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | Silvester | die Katze jagt eine Luftschlange und sitzt am Ende eingewickelt wie ein Geschenk da | 35.0 |
+| [`schneemann_zylinder`](vorschau/silvester/schneemann_zylinder_64x16_vorschau.gif) | Silvester | Schneemann bekommt Zylinder und Wunderkerze und lüftet zum Feuerwerk den Hut | 62.7 |
+| [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | Silvester | zwei Kinder malen mit Wunderkerzen ein Herz, das pochend in der Luft stehen bleibt | 58.8 |
+| [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | Silvester | Opa stellt heimlich die Uhr vor, die Kinder feiern zu früh und gehen glücklich ins Bett | 62.8 |
+| [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | Silvester | Hund und Kind jagen einem Glücksklee nach, doch das Schwein frisst ihn | 67.7 |
+| [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | Silvester | das große Rentier legt dem erschrockenen Kleinen beim Feuerwerk das Geweih über die Ohren | 54.1 |
+| [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | Silvester | zwei Kinder rodeln unterm Feuerwerk, fliegen über eine Schanze und landen im Schneehaufen | 62.7 |
+| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | schwarzer Pudel Luki fängt einen Schneeball, springt in eine Schneewehe, schüttelt sein Frauchen mit türkiser Mütze nass und lässt sich kraulen | 68.7 |
+| [`sternhebe`](vorschau/advent/sternhebe_64x16_vorschau.gif) | Advent | der Wichtel reitet auf dem Rentier zum Baum und setzt den Stern auf die Spitze | 69.7 |
+| [`engel_wecker`](vorschau/advent/engel_wecker_64x16_vorschau.gif) | Advent | ein Stern hüpft dem schlafenden Engel auf der Mondsichel auf den Kopf, und er singt los | 36.7 |
+| [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | Wichtel und Kinder schieben den festgefahrenen Schlitten an, er fliegt los, und sie purzeln in den Schnee | 65.0 |
+| [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | die Robbe rollt einen Schneeball, drei Pinguine fallen wie Kegel um und jubeln | 45.9 |
+| [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | der Schwan landet auf dem zugefrorenen Teich und schlittert in den Schneehaufen | 38.9 |
+| [`flockenfang_husky`](vorschau/winter/flockenfang_husky_64x16_vorschau.gif) | Winter | der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt ins leere Maul | 35.6 |
+| [`schneekugel_rollt`](vorschau/winter/schneekugel_rollt_64x16_vorschau.gif) | Winter | zwei Kinder rollen eine Schneekugel, die größer wird als sie und allein den Hang hinabrollt | 41.7 |
+| [`reh_skispur`](vorschau/winter/reh_skispur_64x16_vorschau.gif) | Winter | das Reh läuft dem Skifahrer in der Spur nach, rutscht auf allen vieren und hüpft hinterher | 35.7 |
+| [`otterzug`](vorschau/winter/otterzug_64x16_vorschau.gif) | Winter | drei Otter rutschen wie ein Zug den Hang hinab und schieben den steckengebliebenen an | 48.3 |
+| [`spatz_hut`](vorschau/winter/spatz_hut_64x16_vorschau.gif) | Winter | ein Spatz sitzt auf der Mütze des Wanderers, der ihn überall sucht, nur nicht auf dem eigenen Kopf | 44.9 |
+| [`luchs_schwanzmaus`](vorschau/winter/luchs_schwanzmaus_64x16_vorschau.gif) | Winter | der Luchs folgt einer Mausspur, die Maus reitet die ganze Zeit auf seinem Rücken | 53.8 |
+| [`raketenmond`](vorschau/silvester/raketenmond_64x16_vorschau.gif) | Silvester | eine Rakete kitzelt den Mond an der Nase, er niest, und es regnet Sterne | 53.2 |
+| [`schafe_wachbleiben`](vorschau/silvester/schafe_wachbleiben_64x16_vorschau.gif) | Silvester | die Schafe nicken vor Mitternacht nacheinander ein, das Feuerwerk weckt alle | 60.4 |
+| [`glocke_weckt`](vorschau/silvester/glocke_weckt_64x16_vorschau.gif) | Silvester | Opa läutet die Glocke, die eingeschlafenen Kinder springen jubelnd ins neue Jahr | 72.4 |
+| [`funkenfaenger`](vorschau/silvester/funkenfaenger_64x16_vorschau.gif) | Silvester | der Kater schlägt mit der Tatze nach den Funken der Wunderkerze und fängt doch keinen | 49.3 |
+| [`luftschlangenschal`](vorschau/silvester/luftschlangenschal_64x16_vorschau.gif) | Silvester | der Wichtel wirft eine Luftschlange, sie wird dem Schneemann zum bunten Schal | 54.1 |
+| [`laolapinguine`](vorschau/silvester/laolapinguine_64x16_vorschau.gif) | Silvester | die Pinguine machen unter dem Feuerwerk eine Welle, nur der letzte verschläft sie | 62.1 |
+| [`drachenfeuerwerk`](vorschau/silvester/drachenfeuerwerk_64x16_vorschau.gif) | Silvester | der kleine Drache pustet erst nur Rauch, dann einen bunten Feuerwerksstern | 56.1 |
+| [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | Silvester | der Hund wird von Konfetti getroffen, schüttelt sich, und Katze und Schneemann sind bunt | 73.6 |
+| [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | Silvester | der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | 38.9 |
+| [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | Silvester | der Nachtwächter verschläft Mitternacht, das Feuerwerk weckt ihn, und er läutet hastig | 66.9 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
@@ -858,15 +992,7 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 
 | Animation | Gruppe | Inhalt |
 |---|---|---|
-| [`raureif`](vorschau/winter/raureif_64x16_vorschau.gif) | Winter | Raureif wächst über Nacht, ein Rotkehlchen schüttelt ihn ab |
-| [`baer_winterschlaf`](vorschau/winter/baer_winterschlaf_64x16_vorschau.gif) | Winter | Der Bär wirft den Wecker aus der Höhle und schläft weiter |
-| [`schneemann_urlaub`](vorschau/winter/schneemann_urlaub_64x16_vorschau.gif) | Winter | Der Schneemann fährt im Kühlwagen an den Strand |
-| [`schindelmacher`](vorschau/winter/schindelmacher_64x16_vorschau.gif) | Winter | Schindeln spalten und das Dach decken, bevor der Schnee kommt |
-| [`glueckskarpfen`](vorschau/silvester/glueckskarpfen_64x16_vorschau.gif) | Silvester | Eine Karpfenschuppe im Portemonnaie, und es klimpert |
-| [`smarthome_licht`](vorschau/advent/smarthome_licht_64x16_vorschau.gif) | Silvester | Die Lichterkette per App blinkt um Mitternacht falsch |
-| [`mitternachtskuss`](vorschau/silvester/mitternachtskuss_64x16_vorschau.gif) | Silvester | Zwei Schneemänner küssen sich, die Möhrennasen fliegen |
 | [`wm_heimkehr`](vorschau/weihnachten/wm_heimkehr_64x16_vorschau.gif) | Weihnachten | Der Schlitten landet, der Weihnachtsmann schläft im Stehen ein |
-| [`weihnachtsschnee`](vorschau/weihnachten/weihnachtsschnee_64x16_vorschau.gif) | Weihnachten | Am ersten Feiertag fällt endlich Schnee, die Kinder tanzen |
 | [`engel_feierabend`](vorschau/weihnachten/engel_feierabend_64x16_vorschau.gif) | Weihnachten | Drei müde Engel schlafen auf einer Wolke, einer schnarcht Sternchen |
 | [`krippenbesuch`](vorschau/weihnachten/krippenbesuch_64x16_vorschau.gif) | Weihnachten | Hase, Fuchs und Schaf legen sich friedlich zur Krippe |
 | [`schneemann_moehre`](vorschau/weihnachten/schneemann_moehre_64x16_vorschau.gif) | Weihnachten | Das Geschenk für den Schneemann: eine prächtige neue Möhre |
@@ -880,155 +1006,29 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`teddy_adoptiert`](vorschau/weihnachten/teddy_adoptiert_64x16_vorschau.gif) | Weihnachten | Der Hund holt sich den neuen Teddy ins Körbchen |
 | [`opa_eisenbahn`](vorschau/weihnachten/opa_eisenbahn_64x16_vorschau.gif) | Weihnachten | Opa spielt nachts heimlich mit der Eisenbahn, bis das Licht angeht |
 | [`waldtiere_feuerwerk`](vorschau/silvester/waldtiere_feuerwerk_64x16_vorschau.gif) | Silvester | Reh, Fuchs und Hase schauen vom Hügel dem Feuerwerk zu |
-| [`schneemann_wunderkerze`](vorschau/silvester/schneemann_wunderkerze_64x16_vorschau.gif) | Silvester | Die Wunderkerze brennt herunter, die Möhrennase taut |
-| [`feuerwerk_eis`](vorschau/silvester/feuerwerk_eis_64x16_vorschau.gif) | Silvester | Schlittschuhlaufen um Mitternacht, das Feuerwerk spiegelt sich im Eis |
-| [`tischbombe`](vorschau/silvester/tischbombe_64x16_vorschau.gif) | Silvester | Die Tischbombe knallt, alle tragen Hütchen – auch die Katze |
-| [`silvesterschnee`](vorschau/silvester/silvesterschnee_64x16_vorschau.gif) | Silvester | Um Mitternacht beginnt es zu schneien, das Feuerwerk leuchtet durch die Flocken |
-| [`neujahrskonzert`](vorschau/silvester/neujahrskonzert_64x16_vorschau.gif) | Silvester | Die Familie klatscht beim Neujahrskonzert im Takt, der Hund wedelt |
-| [`letzte_sonne`](vorschau/silvester/letzte_sonne_64x16_vorschau.gif) | Silvester | Die letzte Sonne des Jahres sinkt hinter die Berge |
-| [`raketenkiste`](vorschau/silvester/raketenkiste_64x16_vorschau.gif) | Silvester | Opa stolpert mit der Raketenkiste, der Hund apportiert die Raketen |
-| [`pinguin_silvester`](vorschau/silvester/pinguin_silvester_64x16_vorschau.gif) | Silvester | Silvester am Südpol: Fische springen als Konfetti aus dem Eisloch |
-| [`nordlicht_neujahr`](vorschau/silvester/nordlicht_neujahr_64x16_vorschau.gif) | Silvester | Eisbären sehen Nordlicht und Feuerwerk zugleich |
-| [`wunderkerzen_welle`](vorschau/silvester/wunderkerzen_welle_64x16_vorschau.gif) | Silvester | Eine Funkenwelle läuft durch die Reihe der Wunderkerzen |
-| [`boeller_faehnchen`](vorschau/silvester/boeller_faehnchen_64x16_vorschau.gif) | Silvester | Der größte Kracher der Straße – heraus kommt ein Fähnchen |
-| [`jahreskerze`](vorschau/silvester/jahreskerze_64x16_vorschau.gif) | Silvester | Die Kerze des alten Jahres geht aus, die fürs neue Jahr an |
-| [`ueber_den_zaun`](vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif) | Silvester | Zwei Nachbarn stoßen über den Zaun an, der Schnee rutscht ab |
-| [`schneewipfel`](vorschau/winter/schneewipfel_64x16_vorschau.gif) | Winter | Das Eichhörnchen springt, der Schnee fällt auf den Fuchs |
-| [`baum_schuetteln`](vorschau/winter/baum_schuetteln_64x16_vorschau.gif) | Winter | Das Kind schüttelt den Baum, der Schnee landet auf Papa |
-| [`vogeltraenke`](vorschau/winter/vogeltraenke_64x16_vorschau.gif) | Winter | Der Spatz will baden und schlittert über die gefrorene Tränke |
-| [`welpe_versinkt`](vorschau/winter/welpe_versinkt_64x16_vorschau.gif) | Winter | Der Welpe springt in den Schneehaufen, nur der Schwanz wedelt |
-| [`pferdedecke`](vorschau/winter/pferdedecke_64x16_vorschau.gif) | Winter | Das Pferd bekommt die Winterdecke und schüttelt den Schnee ab |
-| [`eishockey_teich`](vorschau/winter/eishockey_teich_64x16_vorschau.gif) | Winter | Eishockey auf dem Teich, der Hund holt den Puck |
-| [`hase_schneehoehle`](vorschau/winter/hase_schneehoehle_64x16_vorschau.gif) | Winter | Der Hase gräbt eine Schneehöhle, der Fuchs zieht vorbei |
-| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | Ein Tiger sieht zum ersten Mal Schnee und wälzt sich darin |
-| [`hundegespann`](vorschau/winter/hundegespann_64x16_vorschau.gif) | Winter | Das Hundegespann startet, der Fahrer fällt hinten herunter |
-| [`schneemann_schatten`](vorschau/winter/schneemann_schatten_64x16_vorschau.gif) | Winter | Der Schneemann hüpft vor der Sonne in den Schatten |
-| [`rehkitz_spiel`](vorschau/winter/rehkitz_spiel_64x16_vorschau.gif) | Winter | Zwei junge Rehe tollen im Schnee, bis die Mutter ruft |
-| [`schneemann_hut`](vorschau/winter/schneemann_hut_64x16_vorschau.gif) | Winter | Der Wind weht dem Schneemann den Hut auf den Hund |
-| [`schwein_schnee`](vorschau/winter/schwein_schnee_64x16_vorschau.gif) | Winter | Das Schwein suhlt sich im Schnee wie im Schlamm |
-| [`wichtel_kufen`](vorschau/advent/wichtel_kufen_64x16_vorschau.gif) | Advent | Frisch gewachst saust der Schlitten ohne den Weihnachtsmann davon |
-| [`engel_backen`](vorschau/advent/engel_backen_64x16_vorschau.gif) | Advent | Engel backen auf der Wolke, das Mehl rieselt als Schnee herab |
 | [`lebendiger_advent`](vorschau/advent/lebendiger_advent_64x16_vorschau.gif) | Advent | Jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen |
-| [`wichtel_streik`](vorschau/advent/wichtel_streik_64x16_vorschau.gif) | Advent | Die Wichtel streiken, bis ein Tablett Kakao kommt |
-| [`nikolaus_opa`](vorschau/advent/nikolaus_opa_64x16_vorschau.gif) | Advent | Der Nikolaus verliert den Bart, das Kind erkennt Opa |
-| [`sterne_putzen`](vorschau/advent/sterne_putzen_64x16_vorschau.gif) | Advent | Ein Engel poliert die Sterne, der letzte funkelt am hellsten |
-| [`zapfenwichtel`](vorschau/advent/zapfenwichtel_64x16_vorschau.gif) | Advent | Ein gebastelter Zapfenwichtel wird lebendig und hüpft davon |
-| [`kekse_zaehlen`](vorschau/advent/kekse_zaehlen_64x16_vorschau.gif) | Advent | Ein Keks fehlt, der Wichtel hat Krümel am Mund |
-| [`schneeflocke_einzeln`](vorschau/advent/schneeflocke_einzeln_64x16_vorschau.gif) | Advent | Eine einzelne Schneeflocke landet auf der Nase des Kindes |
-| [`adventskranz_wind`](vorschau/advent/adventskranz_wind_64x16_vorschau.gif) | Advent | Der Wind bläst die Adventskerzen aus, dann pustet die Katze |
 | [`geschenk_im_geschenk`](vorschau/weihnachten/geschenk_im_geschenk_64x16_vorschau.gif) | Weihnachten | Im Geschenk steckt ein Geschenk, ganz innen ein Bonbon |
 | [`brille_auf_dem_kopf`](vorschau/weihnachten/brille_auf_dem_kopf_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht die Brille auf seinem Kopf |
 | [`komet_stall`](vorschau/weihnachten/komet_stall_64x16_vorschau.gif) | Weihnachten | Ein Komet bleibt über dem Stall stehen, die Hirten folgen |
-| [`pyramide_hebt_ab`](vorschau/advent/pyramide_hebt_ab_64x16_vorschau.gif) | Advent | Die Weihnachtspyramide dreht so schnell, dass sie abhebt |
-| [`pfotenkeks`](vorschau/advent/pfotenkeks_64x16_vorschau.gif) | Advent | Die Katze läuft über den Teig, der schönste Keks hat eine Pfote |
 | [`baumspitze_engel`](vorschau/weihnachten/baumspitze_engel_64x16_vorschau.gif) | Weihnachten | Die Baumspitze fehlt, ein echter Engel setzt sich oben drauf |
-| [`sack_zu_schwer`](vorschau/advent/sack_zu_schwer_64x16_vorschau.gif) | Advent | Der Sack ist zu schwer und hebt alle Helfer mit in die Luft |
 | [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund niest am Baum, die Kugeln wackeln |
-| [`kerzenrennen`](vorschau/advent/kerzenrennen_64x16_vorschau.gif) | Advent | Vier Kerzen brennen um die Wette, die kleinste hält am längsten |
-| [`vogelscheuche`](vorschau/winter/vogelscheuche_64x16_vorschau.gif) | Winter | Die Vogelscheuche bekommt eine Mütze, drei Krähen setzen sich drauf |
-| [`rauchtiere`](vorschau/winter/rauchtiere_64x16_vorschau.gif) | Winter | Der Rauch aus dem Schornstein wird zu Hase, Fisch und Vogel |
-| [`fuchs_eingerollt`](vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif) | Winter | Der Fuchs rollt sich ein und wird langsam eingeschneit |
-| [`schattenspiel`](vorschau/winter/schattenspiel_64x16_vorschau.gif) | Winter | Im Kerzenschein tanzen Hase, Vogel und Hund als Schatten |
-| [`bergecho`](vorschau/winter/bergecho_64x16_vorschau.gif) | Winter | Das Echo kommt zweimal zurück, beim dritten Mal ruft ein Steinbock |
-| [`marshmallows`](vorschau/winter/marshmallows_64x16_vorschau.gif) | Winter | Ein Marshmallow fängt Feuer und schmeckt trotzdem am besten |
-| [`dick_eingepackt`](vorschau/winter/dick_eingepackt_64x16_vorschau.gif) | Winter | Das dick eingepackte Kind kullert den Hang hinunter |
-| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | Ein Radfahrer im Neuschnee landet kopfüber im Schneehaufen |
-| [`katze_fenster`](vorschau/winter/katze_fenster_64x16_vorschau.gif) | Winter | Die Katze tatzt am Fenster nach den Schneeflocken draußen |
-| [`hamster_backen`](vorschau/winter/hamster_backen_64x16_vorschau.gif) | Winter | Die Maus stopft die Backen so voll, dass sie nicht ins Loch passt |
-| [`feuerwerk_see`](vorschau/silvester/feuerwerk_see_64x16_vorschau.gif) | Silvester | Das Feuerwerk spiegelt sich im See, die Ente schaut hin und her |
-| [`zeiger_schieben`](vorschau/silvester/zeiger_schieben_64x16_vorschau.gif) | Silvester | Das Kind schiebt die Uhr vor, Opa schiebt zurück, dann ist zwölf |
-| [`himmelsschrift`](vorschau/silvester/himmelsschrift_64x16_vorschau.gif) | Silvester | Raketen schreiben „Prosit“ in Funken an den Himmel |
-| [`marienkaefer`](vorschau/silvester/marienkaefer_64x16_vorschau.gif) | Silvester | Ein Glücks-Marienkäfer landet auf der Nase des Hundes |
-| [`partyhuetchen`](vorschau/silvester/partyhuetchen_64x16_vorschau.gif) | Silvester | Alle tragen Partyhütchen, der Hund frisst seines auf |
-| [`neujahrspost`](vorschau/silvester/neujahrspost_64x16_vorschau.gif) | Silvester | Eine Taube bringt eine Neujahrskarte mit Herz und Klee |
-| [`wunderkerzen_herz`](vorschau/silvester/wunderkerzen_herz_64x16_vorschau.gif) | Silvester | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht |
-| [`jahreszeiten_rueckblick`](vorschau/silvester/jahreszeiten_rueckblick_64x16_vorschau.gif) | Silvester | Die vier Jahreszeiten ziehen noch einmal am Fenster vorbei |
-| [`maus_rakete`](vorschau/silvester/maus_rakete_64x16_vorschau.gif) | Silvester | Die Maus zählt den Countdown für ihre winzige Rakete |
-| [`eisbaer_feuerwerk`](vorschau/silvester/eisbaer_feuerwerk_64x16_vorschau.gif) | Silvester | Eisbärin und Junges sehen ein Feuerwerk über dem Packeis |
-| [`geschenk_lasso`](vorschau/advent/geschenk_lasso_64x16_vorschau.gif) | Advent | Ein Geschenk läuft davon, der Wichtel fängt es mit dem Lasso |
 | [`schlittenstau`](vorschau/weihnachten/schlittenstau_64x16_vorschau.gif) | Weihnachten | Stau der Schlitten über den Dächern, ein Engel regelt den Verkehr |
 | [`gelaenderrutsche`](vorschau/weihnachten/gelaenderrutsche_64x16_vorschau.gif) | Weihnachten | Ein Wichtel rutscht das Treppengeländer hinunter in die Geschenke |
 | [`eule_im_baum`](vorschau/weihnachten/eule_im_baum_64x16_vorschau.gif) | Weihnachten | Eine Eule setzt sich als Schmuck in den Christbaum |
-| [`wolkenbus`](vorschau/advent/wolkenbus_64x16_vorschau.gif) | Advent | Zwei Engel steigen an der Wolkenhaltestelle in den Wolkenbus |
 | [`geschenk_fallschirm`](vorschau/weihnachten/geschenk_fallschirm_64x16_vorschau.gif) | Weihnachten | Geschenke schweben am Fallschirm in die Schornsteine |
-| [`wichtel_inventur`](vorschau/advent/wichtel_inventur_64x16_vorschau.gif) | Advent | Bei der Inventur fehlt immer ein Teddy, er versteckt sich hinterm Regal |
-| [`flaschenpost`](vorschau/advent/flaschenpost_64x16_vorschau.gif) | Advent | Eine Robbe bringt die Wunschzettel-Flaschenpost zum Nordpol |
-| [`waldchor`](vorschau/advent/waldchor_64x16_vorschau.gif) | Advent | Die Waldtiere singen an der Laterne, der Uhu gibt den Ton an |
 | [`lichterboot`](vorschau/advent/lichterboot_64x16_vorschau.gif) | Advent | Ein Boot mit Lichterkette gleitet über den dunklen See |
-| [`holzhacken`](vorschau/winter/holzhacken_64x16_vorschau.gif) | Winter | Opa hackt Holz, der Hund bringt jedes Scheit zurück |
-| [`dosenwerfen`](vorschau/winter/dosenwerfen_64x16_vorschau.gif) | Winter | Schneebälle auf den Dosenturm, der letzte trifft den Schneemann |
-| [`schirm_schnee`](vorschau/winter/schirm_schnee_64x16_vorschau.gif) | Winter | Auf dem Regenschirm türmt sich Schnee, bis er zuklappt |
-| [`schneemann_wettbau`](vorschau/winter/schneemann_wettbau_64x16_vorschau.gif) | Winter | Ein riesiger und ein winziger Schneemann im Wettbau |
-| [`zaunkoenig`](vorschau/winter/zaunkoenig_64x16_vorschau.gif) | Winter | Der Zaunkönig singt so laut, dass der Schnee vom Zaun rieselt |
-| [`nachtzug`](vorschau/winter/nachtzug_64x16_vorschau.gif) | Winter | Der Nachtzug fährt durch den Schnee, ein Kind winkt |
-| [`thermoskanne`](vorschau/winter/thermoskanne_64x16_vorschau.gif) | Winter | Rast mit Tee, ein Eichhörnchen wärmt sich am Becher |
-| [`ast_balance`](vorschau/winter/ast_balance_64x16_vorschau.gif) | Winter | Die Katze balanciert über den Ast, der Schnee fällt auf den Hund |
-| [`bagger_schnee`](vorschau/winter/bagger_schnee_64x16_vorschau.gif) | Winter | der Schneepflug schiebt einen Haufen zusammen, die Kinder bauen daraus eine Burg mit Fahne |
-| [`baumhaus`](vorschau/winter/baumhaus_64x16_vorschau.gif) | Winter | aus dem Baumhaus mit Laterne kommt ein Korb mit Keksen am Seil herunter |
-| [`fontaene`](vorschau/silvester/fontaene_64x16_vorschau.gif) | Silvester | drei Kinder tanzen im Kreis um eine sprühende Feuerwerksfontäne |
-| [`hufeisen`](vorschau/silvester/hufeisen_64x16_vorschau.gif) | Silvester | das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür |
-| [`linsensuppe`](vorschau/silvester/linsensuppe_64x16_vorschau.gif) | Silvester | jede Linse im Löffel wird zum Taler, neben dem Teller wächst ein goldener Stapel |
-| [`schneeball_mitternacht`](vorschau/silvester/schneeball_mitternacht_64x16_vorschau.gif) | Silvester | um Mitternacht werfen die Kinder Schneebälle hoch, die wie Feuerwerk platzen |
-| [`knicklichter`](vorschau/silvester/knicklichter_64x16_vorschau.gif) | Silvester | drei Kinder knicken Leuchtstäbe, die bunt aufleuchten, und tanzen hüpfend mit schwingenden Lichtern |
-| [`wolke_im_weg`](vorschau/silvester/wolke_im_weg_64x16_vorschau.gif) | Silvester | eine Wolke verschluckt das Feuerwerk, der Wind pustet sie weg, gerade rechtzeitig zum größten Feuerwerk |
-| [`kuchen_wunderkerze`](vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif) | Silvester | auf der Silvestertorte sprühen Wunderkerzen, der Kater schaut gebannt zu und tappt nach einem Funken |
-| [`kuckuck_mitternacht`](vorschau/silvester/kuckuck_mitternacht_64x16_vorschau.gif) | Silvester | die Kuckucksuhr schlägt Mitternacht, beim letzten Ruf trägt der Kuckuck ein Partyhütchen und wirft Konfetti |
-| [`glueckspfennig`](vorschau/silvester/glueckspfennig_64x16_vorschau.gif) | Silvester | ein Rabe schnappt dem Kind den Glückspfennig weg, krächzt vor Freude und lässt ihn zurück in seine Hände fallen |
-| [`feuerkorb`](vorschau/silvester/feuerkorb_64x16_vorschau.gif) | Silvester | Nachbarn stehen am Feuerkorb, der Hund wärmt sich davor, bis ihn ein Funke an der Nase kitzelt |
-| [`sternputzer`](vorschau/advent/sternputzer_64x16_vorschau.gif) | Advent | ein Engel poliert die Sterne, der größte wird so blank, dass er davonhüpft |
-| [`rentier_niesen`](vorschau/advent/rentier_niesen_64x16_vorschau.gif) | Advent | das Rentier niest beim Abflug, die Geschenke purzeln in den Schnee und ein Wichtel wirft sie zurück |
 | [`deckenbaum`](vorschau/weihnachten/deckenbaum_64x16_vorschau.gif) | Weihnachten | der Christbaum ist zu hoch, die Spitze biegt sich an der Decke und der Stern landet auf dem Kater |
 | [`adventskerze_maus`](vorschau/weihnachten/adventskerze_maus_64x16_vorschau.gif) | Weihnachten | eine Maus wärmt sich an der Adventskerze, der Kater tut, als schliefe er, und rückt dann mit ans Licht |
 | [`wunschzettel_wind`](vorschau/advent/wunschzettel_wind_64x16_vorschau.gif) | Advent | der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann |
 | [`schneemann_geschenk`](vorschau/weihnachten/schneemann_geschenk_64x16_vorschau.gif) | Weihnachten | die Kinder schenken dem frierenden Schneemann einen Schal, und er strahlt |
 | [`lebkuchen_flucht`](vorschau/weihnachten/lebkuchen_flucht_64x16_vorschau.gif) | Weihnachten | Lebkuchenmann flieht vor dem Hund und versteckt sich im Christbaum |
-| [`krippe_schaf`](vorschau/advent/krippe_schaf_64x16_vorschau.gif) | Advent | Schaf läuft der Krippe davon und schläft am Ende unterm Stern |
 | [`riesenstiefel`](vorschau/weihnachten/riesenstiefel_64x16_vorschau.gif) | Weihnachten | Kind stellt einen Riesenstiefel hin, der Nikolaus klettert selbst hinein |
-| [`rutschkette`](vorschau/winter/rutschkette_64x16_vorschau.gif) | Winter | Eisbär rutscht den Hang hinunter, zwei Pinguine landen auf ihm |
-| [`spatzenkugel`](vorschau/winter/spatzenkugel_64x16_vorschau.gif) | Winter | ein frierender Spatz plustert sich zur Federkugel auf, kullert vom Ast in die Schneewehe und fliegt zurück |
-| [`schattenspender`](vorschau/winter/schattenspender_64x16_vorschau.gif) | Winter | die Sonne bringt den Schneemann zum Tropfen, bis ihm ein Kind einen Schirm als Schatten hält |
-| [`schneewehe_welpe`](vorschau/winter/schneewehe_welpe_64x16_vorschau.gif) | Winter | der Welpe macht dem Husky das Wälzen nach, springt in die Schneewehe und verschwindet darin |
-| [`eisloch_otter`](vorschau/winter/eisloch_otter_64x16_vorschau.gif) | Winter | der Eisvogel wartet am Eisloch, doch der Otter schnappt ihm den springenden Fisch weg |
-| [`spuren_im_kreis`](vorschau/winter/spuren_im_kreis_64x16_vorschau.gif) | Winter | das Kind folgt Fußspuren bis zur Tanne und merkt, dass es die eigenen sind |
-| [`hund_rodelt`](vorschau/winter/hund_rodelt_64x16_vorschau.gif) | Winter | der Hund zieht den Schlitten den Hang hinauf und rodelt dann selbst am verdutzten Kind vorbei |
-| [`zickzackrakete`](vorschau/silvester/zickzackrakete_64x16_vorschau.gif) | Silvester | eine Rakete fliegt im Zickzack in den Schneehaufen und zischt als Schneefontäne wieder heraus |
-| [`sprung_ins_neue_jahr`](vorschau/silvester/sprung_ins_neue_jahr_64x16_vorschau.gif) | Silvester | um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund zu spät |
-| [`funkenschnee`](vorschau/silvester/funkenschnee_64x16_vorschau.gif) | Silvester | eine Rakete platzt in Schneeflocken, die auf die staunenden Kinder rieseln |
-| [`katze_luftschlange`](vorschau/silvester/katze_luftschlange_64x16_vorschau.gif) | Silvester | die Katze jagt eine Luftschlange und sitzt am Ende eingewickelt wie ein Geschenk da |
-| [`schneemann_zylinder`](vorschau/silvester/schneemann_zylinder_64x16_vorschau.gif) | Silvester | Schneemann bekommt Zylinder und Wunderkerze und lüftet zum Feuerwerk den Hut |
-| [`wunderkerzenherz`](vorschau/silvester/wunderkerzenherz_64x16_vorschau.gif) | Silvester | zwei Kinder malen mit Wunderkerzen ein Herz, das pochend in der Luft stehen bleibt |
-| [`uhr_vorgestellt`](vorschau/silvester/uhr_vorgestellt_64x16_vorschau.gif) | Silvester | Opa stellt heimlich die Uhr vor, die Kinder feiern zu früh und gehen glücklich ins Bett |
-| [`kleeblatt_jagd`](vorschau/silvester/kleeblatt_jagd_64x16_vorschau.gif) | Silvester | Hund und Kind jagen einem Glücksklee nach, doch das Schwein frisst ihn |
-| [`ohren_zuhalten`](vorschau/silvester/ohren_zuhalten_64x16_vorschau.gif) | Silvester | das große Rentier legt dem erschrockenen Kleinen beim Feuerwerk das Geweih über die Ohren |
-| [`rodeln_feuerwerk`](vorschau/silvester/rodeln_feuerwerk_64x16_vorschau.gif) | Silvester | zwei Kinder rodeln unterm Feuerwerk, fliegen über eine Schanze und landen im Schneehaufen |
-| [`pudel_luki`](vorschau/winter/pudel_luki_64x16_vorschau.gif) | Winter | schwarzer Pudel Luki fängt einen Schneeball, springt in eine Schneewehe, schüttelt sein Frauchen mit türkiser Mütze nass und lässt sich kraulen |
-| [`sternhebe`](vorschau/advent/sternhebe_64x16_vorschau.gif) | Advent | der Wichtel reitet auf dem Rentier zum Baum und setzt den Stern auf die Spitze |
 | [`stiefelbote`](vorschau/weihnachten/stiefelbote_64x16_vorschau.gif) | Weihnachten | der Hund trägt den gefüllten Nikolausstiefel fort und bringt ihn dem Kind zurück |
 | [`paketwelpe`](vorschau/weihnachten/paketwelpe_64x16_vorschau.gif) | Weihnachten | ein wackelndes Paket unterm Baum, heraus springt ein Welpe |
 | [`baumglocke_katze`](vorschau/weihnachten/baumglocke_katze_64x16_vorschau.gif) | Weihnachten | der Kater klingelt am Baumglöckchen, das Rotkehlchen am Fenster singt zurück |
 | [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Weihnachten | eine frierende Maus kuschelt sich an den Teddy, der sie zudeckt |
 | [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Weihnachten | der Wichtel rückt den schiefen Stern immer wieder gerade, bis der schief am hellsten strahlt |
-| [`engel_wecker`](vorschau/advent/engel_wecker_64x16_vorschau.gif) | Advent | ein Stern hüpft dem schlafenden Engel auf der Mondsichel auf den Kopf, und er singt los |
 | [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Weihnachten | der kleine Drache haucht die ausgewehte Kerze wieder an und schützt sie vor dem Wind |
-| [`schlittenschub`](vorschau/advent/schlittenschub_64x16_vorschau.gif) | Advent | Wichtel und Kinder schieben den festgefahrenen Schlitten an, er fliegt los, und sie purzeln in den Schnee |
-| [`pinguinkegeln`](vorschau/winter/pinguinkegeln_64x16_vorschau.gif) | Winter | die Robbe rollt einen Schneeball, drei Pinguine fallen wie Kegel um und jubeln |
-| [`schwan_schlittert`](vorschau/winter/schwan_schlittert_64x16_vorschau.gif) | Winter | der Schwan landet auf dem zugefrorenen Teich und schlittert in den Schneehaufen |
-| [`flockenfang_husky`](vorschau/winter/flockenfang_husky_64x16_vorschau.gif) | Winter | der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt ins leere Maul |
-| [`schneekugel_rollt`](vorschau/winter/schneekugel_rollt_64x16_vorschau.gif) | Winter | zwei Kinder rollen eine Schneekugel, die größer wird als sie und allein den Hang hinabrollt |
-| [`reh_skispur`](vorschau/winter/reh_skispur_64x16_vorschau.gif) | Winter | das Reh läuft dem Skifahrer in der Spur nach, rutscht auf allen vieren und hüpft hinterher |
-| [`otterzug`](vorschau/winter/otterzug_64x16_vorschau.gif) | Winter | drei Otter rutschen wie ein Zug den Hang hinab und schieben den steckengebliebenen an |
-| [`spatz_hut`](vorschau/winter/spatz_hut_64x16_vorschau.gif) | Winter | ein Spatz sitzt auf der Mütze des Wanderers, der ihn überall sucht, nur nicht auf dem eigenen Kopf |
-| [`luchs_schwanzmaus`](vorschau/winter/luchs_schwanzmaus_64x16_vorschau.gif) | Winter | der Luchs folgt einer Mausspur, die Maus reitet die ganze Zeit auf seinem Rücken |
-| [`raketenmond`](vorschau/silvester/raketenmond_64x16_vorschau.gif) | Silvester | eine Rakete kitzelt den Mond an der Nase, er niest, und es regnet Sterne |
-| [`schafe_wachbleiben`](vorschau/silvester/schafe_wachbleiben_64x16_vorschau.gif) | Silvester | die Schafe nicken vor Mitternacht nacheinander ein, das Feuerwerk weckt alle |
-| [`glocke_weckt`](vorschau/silvester/glocke_weckt_64x16_vorschau.gif) | Silvester | Opa läutet die Glocke, die eingeschlafenen Kinder springen jubelnd ins neue Jahr |
-| [`funkenfaenger`](vorschau/silvester/funkenfaenger_64x16_vorschau.gif) | Silvester | der Kater schlägt mit der Tatze nach den Funken der Wunderkerze und fängt doch keinen |
-| [`luftschlangenschal`](vorschau/silvester/luftschlangenschal_64x16_vorschau.gif) | Silvester | der Wichtel wirft eine Luftschlange, sie wird dem Schneemann zum bunten Schal |
-| [`laolapinguine`](vorschau/silvester/laolapinguine_64x16_vorschau.gif) | Silvester | die Pinguine machen unter dem Feuerwerk eine Welle, nur der letzte verschläft sie |
-| [`drachenfeuerwerk`](vorschau/silvester/drachenfeuerwerk_64x16_vorschau.gif) | Silvester | der kleine Drache pustet erst nur Rauch, dann einen bunten Feuerwerksstern |
-| [`konfettischuettler`](vorschau/silvester/konfettischuettler_64x16_vorschau.gif) | Silvester | der Hund wird von Konfetti getroffen, schüttelt sich, und Katze und Schneemann sind bunt |
-| [`hasensprung_feuerwerk`](vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif) | Silvester | der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten |
-| [`verschlafener_waechter`](vorschau/silvester/verschlafener_waechter_64x16_vorschau.gif) | Silvester | der Nachtwächter verschläft Mitternacht, das Feuerwerk weckt ihn, und er läutet hastig |
 
 ## Protokoll der Matrix
 
