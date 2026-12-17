@@ -964,6 +964,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`tiefschnee_hut`](vorschau/winter/tiefschnee_hut_64x16_vorschau.gif) | Winter | der Wanderer sinkt im Tiefschnee Schritt für Schritt ein, bis nur noch seine Mütze wandert, und ein Hase hoppelt leicht obenauf vorbei | 20.8 |
 | [`knaeuelsprung`](vorschau/winter/knaeuelsprung_64x16_vorschau.gif) | Winter | der Welpe springt mitten ins Knäuel der schlafenden Huskys, sie stieben auseinander und rollen sich dann mit ihm in der Mitte wieder zusammen | 45.2 |
 | [`pflugsurfer`](vorschau/winter/pflugsurfer_64x16_vorschau.gif) | Winter | der Schneepflug schiebt einen Schneeberg vor sich her, auf dem ein Hase wie auf einer Welle reitet und am Ende abspringt | 58.3 |
+| [`rehsprung_rodel`](vorschau/winter/rehsprung_rodel_64x16_vorschau.gif) | Winter | ein Reh springt über das rodelnde Kind, das sich staunend umdreht und kopfüber im Schneehaufen landet | 57.3 |
+| [`dachlawine_katze`](vorschau/winter/dachlawine_katze_64x16_vorschau.gif) | Winter | die dösende Katze rutscht mit der Dachlawine in den Schneehaufen und schläft einfach weiter | 72.6 |
+| [`funkentreppe`](vorschau/silvester/funkentreppe_64x16_vorschau.gif) | Silvester | der Wichtel hüpft über immer höhere Funkensterne bis in die Mondsichel und jubelt | 38.3 |
+| [`tunnel_neujahr`](vorschau/silvester/tunnel_neujahr_64x16_vorschau.gif) | Silvester | die verschneite Lok fährt vor Mitternacht in den Tunnel und kommt bunt geschmückt unterm Feuerwerk heraus | 73.0 |
+| [`iglu_knall`](vorschau/silvester/iglu_knall_64x16_vorschau.gif) | Silvester | die Iglu-Kuppel fliegt um Mitternacht wie ein Sektkorken ab und die feiernden Pinguine springen heraus | 67.0 |
+| [`mitternachtsfrieden`](vorschau/silvester/mitternachtsfrieden_64x16_vorschau.gif) | Silvester | Kater und Maus unterbrechen ihre Jagd und schauen Seite an Seite dem Feuerwerk zu | 42.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

@@ -1254,6 +1254,10 @@ Curling auf dem See: Der Stein gleitet übers Eis, zwei Kinder wischen wie verr�
 Ein Passant mit roter Mütze, gelbem Schal und blauer Jacke stapft nachts an Tanne und Laterne vorbei auf ein Holzhaus mit zwei hellen Fenstern zu, auf dessen schrägem Dach ein dickes Schneebrett liegt. Unter der Traufe schaut er hinauf, reißt die Arme hoch, das ganze Brett rutscht ab und begräbt ihn unter einem Haufen, aus dem nur die Mützenspitze schaut. Dann gehen im Haufen zwei Augen auf, der Schnee sackt ab, und ein Schneemann mit Mütze, Schal und Möhrennase hüpft am Haus entlang davon, während oben neuer Schnee an die Traufe nachkriecht.  
 *A passer-by in a red hat, yellow scarf and blue jacket trudges at night past a fir tree and a street lamp towards a wooden house with two lit windows, whose sloping roof carries a thick slab of snow. Under the eaves he looks up and throws his arms in the air as the whole slab slides off and buries him in a heap with only the tip of his hat showing. Then two eyes open in the heap, the snow slumps away, and a snowman with hat, scarf and carrot nose hops off along the house while fresh snow creeps down to the eaves above.*
 
+**[`dachlawine_katze`](winter/dachlawine_katze_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/winter/dachlawine_katze_64x16_vorschau.gif)  
+Die Katze döst zusammengerollt auf dem verschneiten Hausdach, bis sich plötzlich der ganze Schnee löst und als Dachlawine mit ihr hinunterrutscht. Sie plumpst weich in den Schneehaufen vor dem Haus, hebt kurz den Kopf, rollt sich wieder ein und schläft einfach weiter.  
+*The cat is dozing curled up on the snowy roof of the house when suddenly all the snow breaks loose and slides down as a roof avalanche, taking her with it. She plops softly into the snowdrift in front of the house, briefly lifts her head, curls up again and simply carries on sleeping.*
+
 **[`dachs`](winter/dachs_64x16.gif)** · 71.9 KB · [Vorschau / preview](../vorschau/winter/dachs_64x16_vorschau.gif)  
 Winternacht am verschneiten Hang: Im dunklen Bau glimmt ein Auge, dann schiebt der Dachs langsam den großen schwarz-weiß gestreiften Kopf heraus, döst und gähnt weit. Eine dicke Flocke trudelt herab und landet genau auf seiner Nase; er reißt das Auge auf, schnuppert und niest, dass der Schnee stiebt. Dann schüttelt er sich und taucht wieder in den Bau ab, wo das Auge noch einmal kurz aufglimmt.  
 *Winter night on a snowy slope: an eye glows in the dark burrow, then the badger slowly pushes out his big black-and-white striped head, dozes and yawns widely. A fat snowflake tumbles down and lands right on his nose; his eye pops open, he sniffs and sneezes so that the snow flies. Then he shakes himself and ducks back into the burrow, where the eye glows once more.*
@@ -1861,6 +1865,10 @@ Die Rehe scharren im Schnee nach Gras. Da knackt es – alle springen davon. Es 
 **[`rehkitz_spiel`](winter/rehkitz_spiel_64x16.gif)** · 57.0 KB · [Vorschau / preview](../vorschau/winter/rehkitz_spiel_64x16_vorschau.gif)  
 Zwei junge Rehe springen im Schnee übermütig umeinander herum. Erst als die Mutter ruft, trotten sie brav zu ihr zurück.  
 *Two young deer bound boisterously around each other in the snow. Only when their mother calls do they trot obediently back to her.*
+
+**[`rehsprung_rodel`](winter/rehsprung_rodel_64x16.gif)** · 57.3 KB · [Vorschau / preview](../vorschau/winter/rehsprung_rodel_64x16_vorschau.gif)  
+Das Kind saust auf dem Schlitten den Hang hinunter, als ein Reh in hohem Bogen über es hinwegspringt. Das Kind dreht sich staunend nach ihm um, übersieht dabei den Schneehaufen und landet kopfüber darin, krabbelt heraus und winkt dem Reh oben am Hang zu.  
+*The child whizzes down the slope on the sledge just as a deer leaps over it in a high arc. The child turns round in wonder to watch it, misses the snowdrift ahead and lands in it head first, then scrambles out and waves to the deer at the top of the slope.*
 
 **[`rentier`](advent/rentier_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/advent/rentier_64x16_vorschau.gif)  
 Ein großes Rentier galoppiert herein und bleibt stehen, seine Nase beginnt rot zu leuchten und die Lichter im Geweih gehen an. Dann galoppiert es mit einer Glitzerspur davon.  
@@ -2508,6 +2516,10 @@ Das Kind hält in der Silvesternacht eine sprühende Wunderkerze, und der Kater 
 Zwei Kinder schauen dem Silvesterfeuerwerk zu, die erste Rakete platzt in bunten Funken. Die zweite aber zerstiebt in lauter Schneeflocken, die sacht auf die staunenden Kinder herabrieseln, und die beiden fangen sie jubelnd auf.  
 *Two children watch the New Year's Eve fireworks, and the first rocket bursts into colourful sparks. The second, however, scatters into snowflakes that drift gently down onto the amazed children, who catch them with cheers.*
 
+**[`funkentreppe`](silvester/funkentreppe_64x16.gif)** · 38.3 KB · [Vorschau / preview](../vorschau/silvester/funkentreppe_64x16_vorschau.gif)  
+In der Silvesternacht platzt jede Rakete ein Stück höher als die vorige, und aus jedem Funkenregen bleibt ein leuchtender Stern am Himmel stehen. Der Wichtel hüpft von Stern zu Stern hinauf, bis er oben in der Mondsichel landet und von dort jubelnd herunterwinkt.  
+*On New Year's Eve each rocket bursts a little higher than the one before, and every shower of sparks leaves a glowing star hanging in the sky. The elf hops up from star to star until he lands in the crescent moon at the top and waves down cheerfully from there.*
+
 **[`geschenk_testen`](silvester/geschenk_testen_64x16.gif)** · 65.9 KB · [Vorschau / preview](../vorschau/silvester/geschenk_testen_64x16_vorschau.gif)  
 Ein Kind probiert im Schnee sein neues ferngesteuertes Auto aus, der schwarz-weiße Hund jagt hinterher. Das Auto überschlägt sich an der Schanze, der Hund verbellt es, und am Ende jagt das Auto den Hund heim.  
 *A child tries out a new remote-control car in the snow while the black-and-white dog gives chase. The car flips over at the jump, the dog barks at it, and in the end the car chases the dog home.*
@@ -2571,6 +2583,10 @@ An Silvester knallt es draußen, und der Hund versteckt sich zitternd unter dem 
 **[`hund_versteckt`](silvester/hund_versteckt_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/silvester/hund_versteckt_64x16_vorschau.gif)  
 Silvesternacht im Wohnzimmer: Kind und Hund sitzen vor dem großen blauen Sofa, der Hund in eine rot-goldene Decke gewickelt; im Fenster steigt eine Rakete, beim Knall blitzt das Zimmer farbig auf, der Hund springt aus der Decke und flitzt unters Sofa, wo er im Dunkeln zittert und nur das Auge leuchtet. Das Kind kniet sich hin und lockt mit der Decke, der Hund kriecht in einer Pause heraus und wird eingewickelt; die nächsten Raketen sieht er ruhig und schwanzwedelnd aus der Decke heraus an.  
 *New Year's Eve in the living room: a child and a dog sit in front of the big blue sofa, the dog wrapped in a red and gold blanket; a rocket rises in the window, the bang lights the room in colour, the dog jumps out of the blanket and darts under the sofa, where it trembles in the dark with only its eye glowing. The child kneels and coaxes it with the blanket, the dog crawls out during a lull and gets wrapped up; it watches the next rockets calmly from inside the blanket, tail wagging.*
+
+**[`iglu_knall`](silvester/iglu_knall_64x16.gif)** · 67.0 KB · [Vorschau / preview](../vorschau/silvester/iglu_knall_64x16_vorschau.gif)  
+Im Iglu feiern die Pinguine Silvester, und durch die Fugen zwischen den Schneeblöcken blinkt es bunt im Takt der Musik. Um Mitternacht fliegt die Kuppel mit einem Knall ab wie ein Sektkorken, die Pinguine springen jubelnd heraus, und am Ende plumpst die Kuppel genau wieder an ihren Platz.  
+*The penguins are celebrating New Year's Eve in the igloo, and colourful light flashes through the joints between the snow blocks in time with the music. At midnight the dome flies off with a bang like a champagne cork, the penguins jump out cheering, and in the end the dome drops neatly back into place.*
 
 **[`jahreskerze`](silvester/jahreskerze_64x16.gif)** · 65.5 KB · [Vorschau / preview](../vorschau/silvester/jahreskerze_64x16_vorschau.gif)  
 Kurz vor Mitternacht pustet die Familie die Kerze des alten Jahres aus. Mit dem letzten Glockenschlag zündet das Kind eine neue Kerze an – für das neue Jahr.  
@@ -2683,6 +2699,10 @@ In der Silvesternacht schwirrt ein kleiner Glücks-Marienkäfer durch die Stube.
 **[`maus_rakete`](silvester/maus_rakete_64x16.gif)** · 31.0 KB · [Vorschau / preview](../vorschau/silvester/maus_rakete_64x16_vorschau.gif)  
 Die kleine Maus hat ihre eigene winzige Silvesterrakete aufgestellt und zählt feierlich den Countdown. Die Rakete hüpft ein Stückchen hoch und macht ein einziges, stolzes Fünkchen.  
 *The little mouse has set up its own tiny New Year's Eve rocket and solemnly counts down. The rocket hops up a little way and gives off a single, proud spark.*
+
+**[`mitternachtsfrieden`](silvester/mitternachtsfrieden_64x16.gif)** · 42.0 KB · [Vorschau / preview](../vorschau/silvester/mitternachtsfrieden_64x16_vorschau.gif)  
+Der Kater jagt die Maus quer durch die verschneite Silvesternacht, doch als um Mitternacht die erste Rakete platzt, bleiben beide wie angewurzelt stehen. Seite an Seite schauen sie friedlich dem Feuerwerk zu, und kaum ist der letzte Funke verglüht, saust die Maus davon und die Jagd geht weiter.  
+*The tomcat chases the mouse right across the snowy New Year's Eve night, but when the first rocket bursts at midnight both of them stop dead. Side by side they peacefully watch the fireworks, and as soon as the last spark has faded the mouse dashes off and the chase goes on.*
 
 **[`mitternachtsglocke`](silvester/mitternachtsglocke_64x16.gif)** · 74.9 KB · [Vorschau / preview](../vorschau/silvester/mitternachtsglocke_64x16_vorschau.gif)  
 Links ein Kirchturm über Eck mit großem Zifferblatt und Schallfenster: Der große Zeiger springt von zehn vor über fünf vor auf zwölf, der Ring blitzt auf, und die goldene Glocke schwingt weit aus. Auf dem verschneiten Platz gehen ein Mann und eine Frau aufeinander zu, umarmen und wiegen sich, dann stehen sie Hand in Hand und winken drei Raketen zu, die rot, türkis und golden platzen. Zum Schluss schwingt die Glocke aus, beide gehen an ihren Platz zurück und der Zeiger läuft im Zeitraffer wieder auf zehn vor zwölf.  
@@ -2883,6 +2903,10 @@ Auf dem gedeckten Silvestertisch wird die Tischbombe gezündet. Puff – Konfett
 **[`troete`](silvester/troete_64x16.gif)** · 74.3 KB · [Vorschau / preview](../vorschau/silvester/troete_64x16_vorschau.gif)  
 Zwei Nachbarn mit Partyhütchen stehen sich im Profil gegenüber: Der linke bläst die Backe auf, seine rosa-gelbe Papiertröte rollt sich quer durchs Bild aus und trifft den rechten auf die Nase, die rot aufleuchtet. Der linke lacht, der rechte hebt seine türkis-lila Tröte an den Mund und trötet zurück. Jetzt hat der linke die rote Nase und setzt wieder an.  
 *Two neighbours in party hats face each other in profile: the one on the left puffs his cheek, his pink and yellow paper blower unrolls right across the picture and hits the other on the nose, which lights up red. The left one laughs, the right one lifts his turquoise and purple blower to his mouth and toots back. Now the left one has the red nose and takes aim again.*
+
+**[`tunnel_neujahr`](silvester/tunnel_neujahr_64x16.gif)** · 73.0 KB · [Vorschau / preview](../vorschau/silvester/tunnel_neujahr_64x16_vorschau.gif)  
+Kurz vor Mitternacht dampft die kleine Lok ganz verschneit durch die stille Nacht in den Tunnel. Während sie im Berg verschwunden ist, beginnt das neue Jahr, und auf der anderen Seite kommt sie mit bunten Lichtern und einem Fähnchen geschmückt unter dem Feuerwerk wieder heraus.  
+*Shortly before midnight the little engine puffs through the quiet night into the tunnel, all covered in snow. While it has vanished inside the mountain the new year begins, and on the other side it comes back out under the fireworks, decorated with colourful lights and a little flag.*
 
 **[`ueber_den_zaun`](silvester/ueber_den_zaun_64x16.gif)** · 53.6 KB · [Vorschau / preview](../vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif)  
 Um Mitternacht kommen zwei Nachbarn an den verschneiten Gartenzaun und stoßen darüber an. Die Gläser klingen – und der ganze Schnee rutscht vom Zaun.  

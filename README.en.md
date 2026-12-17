@@ -962,6 +962,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`tiefschnee_hut`](vorschau/winter/tiefschnee_hut_64x16_vorschau.gif) | Winter | the hiker sinks deeper into the snow with every step until only his hat is walking along, and a hare hops lightly past on top | 20.8 |
 | [`knaeuelsprung`](vorschau/winter/knaeuelsprung_64x16_vorschau.gif) | Winter | the puppy jumps right into the pile of sleeping huskies, they scatter and then curl up again with him in the middle | 45.2 |
 | [`pflugsurfer`](vorschau/winter/pflugsurfer_64x16_vorschau.gif) | Winter | the snowplough pushes a heap of snow along, and a hare rides on top of it like a surfer on a wave before leaping off at the end | 58.3 |
+| [`rehsprung_rodel`](vorschau/winter/rehsprung_rodel_64x16_vorschau.gif) | Winter | a deer leaps over the sledging child, who turns round in wonder and lands head first in a snowdrift | 57.3 |
+| [`dachlawine_katze`](vorschau/winter/dachlawine_katze_64x16_vorschau.gif) | Winter | the dozing cat slides off the roof with the snow into a snowdrift and simply keeps on sleeping | 72.6 |
+| [`funkentreppe`](vorschau/silvester/funkentreppe_64x16_vorschau.gif) | New Year's Eve | the elf hops up ever higher firework stars into the crescent moon and cheers | 38.3 |
+| [`tunnel_neujahr`](vorschau/silvester/tunnel_neujahr_64x16_vorschau.gif) | New Year's Eve | the snow-covered engine enters the tunnel before midnight and emerges brightly decorated under the fireworks | 73.0 |
+| [`iglu_knall`](vorschau/silvester/iglu_knall_64x16_vorschau.gif) | New Year's Eve | at midnight the igloo dome pops off like a champagne cork and the partying penguins jump out | 67.0 |
+| [`mitternachtsfrieden`](vorschau/silvester/mitternachtsfrieden_64x16_vorschau.gif) | New Year's Eve | the tomcat and the mouse pause their chase to watch the fireworks side by side | 42.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
