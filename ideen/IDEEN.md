@@ -853,11 +853,11 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 | 697 | zauberwurf | SILVESTER_NEU | Silvesternacht | Jedes Mal, wenn das Kind einen Schneeball in den Himmel wirft, platzt dort oben eine Rakete, es wirft immer stolzer, bis das Feuerwerk vorbei ist und der Schneeball ihm auf die Mütze fällt | Opus 5.5 | gebaut |
 | 698 | zylinderzauber | SILVESTER_NEU | Silvesternacht | Der Zauberer will um Mitternacht einen Hasen aus dem Zylinder ziehen, stattdessen zischt eine Rakete heraus und platzt am Himmel, erst danach hüpft der Hase heraus und schaut mit hinauf | Opus 5.5 | gebaut |
 | 699 | gluecksfallschirm | SILVESTER_NEU | Silvesternacht | Die größte Rakete platzt, an einem kleinen Fallschirm schwebt ein Glücksschwein herab, das Kind rennt hin und her, um es aufzufangen, und es landet dem Hund auf dem Rücken | Opus 5.5 | verworfen |
-| 700 | funkenblumen | SILVESTER_NEU | Silvesternacht | Die Funken des Feuerwerks fallen in den Schnee, und wo sie landen, wachsen bunte Blumen, am Neujahrsmorgen steht das Kind staunend in einer blühenden Wiese | Opus 5.5 | offen |
-| 701 | himmelsmaler | SILVESTER_NEU | Silvesternacht | Der Engel malt mit einem großen Pinsel Feuerwerksblüten an den Nachthimmel, eine Wolke wischt sie im Vorbeiziehen weg, und er malt gleich eine noch größere | Opus 5.5 | offen |
-| 702 | korkenschub | SILVESTER_NEU | Silvesternacht | Der Eisbär öffnet um Mitternacht die Sektflasche, der Korken knallt nach oben, und der Rückstoß schießt ihn auf dem Bauch rückwärts quer über das Eis, sich drehend wie ein Kreisel | Opus 5.5 | offen |
-| 703 | schneemann_tanzt | SILVESTER_NEU | Silvesternacht | Beim ersten Knall erwacht der Schneemann und hüpft mit den Kindern unter dem Feuerwerk im Kreis, als die letzte Rakete verglüht, steht er wieder still, nur der Hut sitzt schief | Opus 5.5 | offen |
-| 704 | neuer_stern | SILVESTER_NEU | Silvesternacht | Eine Rakete und eine Sternschnuppe stoßen um Mitternacht am Himmel zusammen, es blitzt hell, und dort leuchtet von nun an ein neuer Stern, dem das Kind zuwinkt | Opus 5.5 | offen |
+| 700 | funkenblumen | SILVESTER_NEU | Silvesternacht | Die Funken des Feuerwerks fallen in den Schnee, und wo sie landen, wachsen bunte Blumen, am Neujahrsmorgen steht das Kind staunend in einer blühenden Wiese | Opus 5.5 | gebaut |
+| 701 | himmelsmaler | SILVESTER_NEU | Silvesternacht | Der Engel malt mit einem großen Pinsel Feuerwerksblüten an den Nachthimmel, eine Wolke wischt sie im Vorbeiziehen weg, und er malt gleich eine noch größere | Opus 5.5 | gebaut |
+| 702 | korkenschub | SILVESTER_NEU | Silvesternacht | Der Eisbär öffnet um Mitternacht die Sektflasche, der Korken knallt nach oben, und der Rückstoß schießt ihn auf dem Bauch rückwärts quer über das Eis, sich drehend wie ein Kreisel | Opus 5.5 | gebaut |
+| 703 | schneemann_tanzt | SILVESTER_NEU | Silvesternacht | Beim ersten Knall erwacht der Schneemann und hüpft mit den Kindern unter dem Feuerwerk im Kreis, als die letzte Rakete verglüht, steht er wieder still, nur der Hut sitzt schief | Opus 5.5 | verworfen |
+| 704 | neuer_stern | SILVESTER_NEU | Silvesternacht | Eine Rakete und eine Sternschnuppe stoßen um Mitternacht am Himmel zusammen, es blitzt hell, und dort leuchtet von nun an ein neuer Stern, dem das Kind zuwinkt | Opus 5.5 | verworfen |
 
 ## Siebzehnte Welle (17.12.2026): für diese Saison
 

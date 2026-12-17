@@ -991,6 +991,9 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`ballonpinguin`](vorschau/silvester/ballonpinguin_64x16_vorschau.gif) | Silvester | das Pinguinkind schwebt mit drei Ballons ins Feuerwerk, die Ballons platzen, und es flattert zurück zu den Großen | 69.4 |
 | [`zauberwurf`](vorschau/silvester/zauberwurf_64x16_vorschau.gif) | Silvester | zu jedem Schneeball des Kindes platzt eine Rakete, bis der letzte ihm auf die Mütze fällt | 38.4 |
 | [`zylinderzauber`](vorschau/silvester/zylinderzauber_64x16_vorschau.gif) | Silvester | aus dem Zylinder des Zauberers zischt statt des Hasen eine Rakete, erst danach hüpft der Hase heraus und schaut mit zu | 59.6 |
+| [`funkenblumen`](vorschau/silvester/funkenblumen_64x16_vorschau.gif) | Silvester | Feuerwerksfunken fallen in den Schnee und treiben aus, am Neujahrsmorgen steht das Kind staunend in einer bunten Blumenwiese | 53.2 |
+| [`himmelsmaler`](vorschau/silvester/himmelsmaler_64x16_vorschau.gif) | Silvester | der Engel malt eine Feuerwerksblüte an den Himmel, eine Wolke wischt sie weg, und er malt eine noch größere | 46.8 |
+| [`korkenschub`](vorschau/silvester/korkenschub_64x16_vorschau.gif) | Silvester | der Eisbär lässt den Sektkorken knallen und saust vom Rückstoß kreiselnd über das Eis | 46.9 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

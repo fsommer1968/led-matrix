@@ -2584,6 +2584,10 @@ Mitten auf dem verschneiten Hof sprüht eine Feuerwerksfontäne goldene Funken i
 Vier Blitze in der Fotobox. Heraus kommen vier Bilder, eines alberner als das andere.  
 *Four flashes in the photo booth. Out come four pictures, each sillier than the last.*
 
+**[`funkenblumen`](silvester/funkenblumen_64x16.gif)** · 53.2 KB · [Vorschau / preview](../vorschau/silvester/funkenblumen_64x16_vorschau.gif)  
+In der Silvesternacht fallen die Funken des Feuerwerks in den Schnee, und wo sie landen, wächst aus jedem ein kleiner leuchtender Trieb. Am Neujahrsmorgen öffnen sich lauter bunte Blumen, und das Kind steht staunend mitten in einer blühenden Wiese.  
+*On New Year's Eve the sparks from the fireworks fall into the snow, and wherever they land a small glowing shoot grows from each one. On New Year's morning lots of colourful flowers open up, and the child stands in amazement in the middle of a meadow in full bloom.*
+
 **[`funkenfaenger`](silvester/funkenfaenger_64x16.gif)** · 49.3 KB · [Vorschau / preview](../vorschau/silvester/funkenfaenger_64x16_vorschau.gif)  
 Das Kind hält in der Silvesternacht eine sprühende Wunderkerze, und der Kater schleicht sich heran und schaut gebannt zu. Immer wieder stellt er sich auf und schlägt mit der Tatze nach den Funken, und als er endlich einen erwischt, ist die Pfote leer.  
 *On New Year's Eve the child holds a fizzing sparkler, and the tomcat creeps closer and watches, spellbound. Again and again he stands up and swipes at the sparks with his paw, and when he finally catches one, his paw is empty.*
@@ -2643,6 +2647,10 @@ Am 2. Januar ist das Fitnessstudio rappelvoll, alle laufen ihren guten Vorsätze
 **[`hasensprung_feuerwerk`](silvester/hasensprung_feuerwerk_64x16.gif)** · 38.9 KB · [Vorschau / preview](../vorschau/silvester/hasensprung_feuerwerk_64x16_vorschau.gif)  
 Der Hase sitzt in der Silvesternacht im Schnee, und bei jeder Rakete, die über ihm platzt, hüpft er erschrocken in die Höhe. Die Raketen werden immer größer, und beim allergrößten Knall springt er so hoch wie noch nie, bevor ein goldener Funkenregen herabrieselt.  
 *On New Year's Eve the hare sits in the snow, and with every rocket that bursts above it, it jumps up in fright. The rockets get bigger and bigger, and at the very biggest bang it leaps higher than ever before a golden shower of sparks rains down.*
+
+**[`himmelsmaler`](silvester/himmelsmaler_64x16.gif)** · 46.8 KB · [Vorschau / preview](../vorschau/silvester/himmelsmaler_64x16_vorschau.gif)  
+Der kleine Engel malt mit einem großen Pinsel Strahl für Strahl eine bunte Feuerwerksblüte an den Nachthimmel. Doch eine Wolke zieht vorbei und wischt das ganze Bild weg, und so malt er gleich eine noch viel größere.  
+*The little angel uses a big paintbrush to paint a colourful firework blossom onto the night sky, ray by ray. But a cloud drifts past and wipes the whole picture away, so he straight away paints a much bigger one.*
 
 **[`himmelsschrift`](silvester/himmelsschrift_64x16.gif)** · 40.1 KB · [Vorschau / preview](../vorschau/silvester/himmelsschrift_64x16_vorschau.gif)  
 Um Mitternacht steigen fünf Raketen nacheinander auf. Ihre Funken bleiben am Himmel stehen und schreiben dort in glitzernden Buchstaben „Prosit“.  
@@ -2731,6 +2739,10 @@ Neujahrsmorgen: Überall liegt noch Konfetti. Papa findet es im Schuh, die Katze
 **[`korken_mond`](silvester/korken_mond_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/silvester/korken_mond_64x16_vorschau.gif)  
 Plopp, der Sektkorken fliegt bis zum Mond und trifft ihn mitten aufs Auge. Der Mond spuckt ihn postwendend zurück.  
 *Pop, the cork flies all the way to the moon and hits it right in the eye. The moon promptly spits it back.*
+
+**[`korkenschub`](silvester/korkenschub_64x16.gif)** · 46.9 KB · [Vorschau / preview](../vorschau/silvester/korkenschub_64x16_vorschau.gif)  
+Um Mitternacht schüttelt der Eisbär die Sektflasche, bis der Korken mit einem Knall nach oben schießt. Der Rückstoß wirft ihn auf den Bauch, und er saust rückwärts quer über das Eis und dreht sich dabei wie ein Kreisel, bis ihm am Ende auch noch der Korken auf den Kopf fällt.  
+*At midnight the polar bear shakes the bottle of sparkling wine until the cork shoots upwards with a bang. The recoil throws him onto his tummy, and he whizzes backwards right across the ice, spinning like a top, until at the end the cork lands on his head as well.*
 
 **[`kuchen_wunderkerze`](silvester/kuchen_wunderkerze_64x16.gif)** · 43.3 KB · [Vorschau / preview](../vorschau/silvester/kuchen_wunderkerze_64x16_vorschau.gif)  
 Auf der Silvestertorte brennen zwei Wunderkerzen, und der Kater sitzt davor und schaut gebannt in die sprühenden Funken. Als ein Funke zu ihm herüberhüpft, tappt er vorsichtig mit der Pfote danach, und als die Kerzen verglühen, ist er ganz verzaubert.  
