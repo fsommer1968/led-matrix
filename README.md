@@ -976,6 +976,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`gaemse_schanze`](vorschau/winter/gaemse_schanze_64x16_vorschau.gif) | Winter | der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | 55.4 |
 | [`falscher_schneemann`](vorschau/winter/falscher_schneemann_64x16_vorschau.gif) | Winter | das Kind steht still, bis es eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | 56.4 |
 | [`drache_niest`](vorschau/winter/drache_niest_64x16_vorschau.gif) | Winter | der kleine Drache niest den Schneemann zur Pfütze und rollt schuldbewusst drei neue Kugeln | 62.0 |
+| [`nordlichtwelpe`](vorschau/winter/nordlichtwelpe_64x16_vorschau.gif) | Winter | der Huskywelpe jagt einen grünen Lichtfleck aus dem Nordlicht, springt hinein und wird selbst grün | 42.0 |
+| [`walfontaene`](vorschau/winter/walfontaene_64x16_vorschau.gif) | Winter | der Wal bläst den neugierigen Pinguin aus dem Eisloch auf den Eisberg, und schon stellt sich der nächste an | 60.5 |
+| [`ski_ausreisser`](vorschau/winter/ski_ausreisser_64x16_vorschau.gif) | Winter | die Skifahrerin verliert am Buckel einen Ski und hüpft ihm auf einem Bein hinterher, unten steckt er schon und wartet | 33.4 |
+| [`geweihgarderobe`](vorschau/winter/geweihgarderobe_64x16_vorschau.gif) | Winter | der Wanderer hängt Mütze und Schal an kahle Äste hinter der Schneewehe, doch es ist ein Rentier und trottet damit davon | 41.3 |
+| [`gegenwind`](vorschau/winter/gegenwind_64x16_vorschau.gif) | Winter | der Wanderer kommt gegen den Schneesturm nicht voran, dann dreht der Wind und bläst ihn bis vor die eigene Haustür | 59.2 |
+| [`schneemann_hundekopf`](vorschau/winter/schneemann_hundekopf_64x16_vorschau.gif) | Winter | der Hund schnappt dem Schneemann den Kopf weg, schubst ihn kaputt und setzt sich dann selbst als Kopf obendrauf | 47.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

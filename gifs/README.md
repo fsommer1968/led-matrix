@@ -1478,9 +1478,17 @@ Abend im Gebirge: Eine große Gämse mit gebogenen Krickeln, hellem Gesicht und 
 Ein Skifahrer nimmt Anlauf und springt über eine Schneekuppe, und eine Gämse springt ihm einfach hinterher. Sie überholt ihn mitten in der Luft, landet ein ganzes Stück weiter und schaut sich dann seelenruhig nach ihm um.  
 *A skier takes a run-up and jumps over a snow mound, and a chamois simply leaps after him. It overtakes him in mid-air, lands a good way further on and then calmly looks round at him.*
 
+**[`gegenwind`](winter/gegenwind_64x16.gif)** · 59.2 KB · [Vorschau / preview](../vorschau/winter/gegenwind_64x16_vorschau.gif)  
+Der Wanderer stemmt sich mit aller Kraft gegen den Schneesturm und kommt doch keinen Schritt voran. Plötzlich dreht der Wind, bläst ihn im Laufschritt durchs ganze Dorf bis vor die eigene Haustür, und er schlüpft ins warme Haus.  
+*The hiker leans into the blizzard with all his strength and still cannot take a single step forward. Suddenly the wind turns, blows him at a run right through the village to his own front door, and he slips into the warm house.*
+
 **[`geweihfang`](winter/geweihfang_64x16.gif)** · 47.3 KB · [Vorschau / preview](../vorschau/winter/geweihfang_64x16_vorschau.gif)  
 Das Kind wirft einen Schneeball nach dem anderen, und das Rentier fängt jeden geschickt mit seinem Geweih auf. Am Ende ist das Geweih so dicht verschneit, dass es aussieht wie eine kleine weiße Baumkrone, und ein Rotkehlchen fliegt herbei und setzt sich mitten hinein.  
 *The child throws one snowball after another, and the reindeer deftly catches every one of them with its antlers. In the end the antlers are so thickly covered in snow that they look like a little white treetop, and a robin flies over and settles right in the middle.*
+
+**[`geweihgarderobe`](winter/geweihgarderobe_64x16.gif)** · 41.3 KB · [Vorschau / preview](../vorschau/winter/geweihgarderobe_64x16_vorschau.gif)  
+Dem Wanderer ist vom Gehen warm geworden, und er hängt Mütze und Schal an die kahlen Äste, die hinter einer Schneewehe herausragen. Da heben sich die Äste, ein Rentier steht auf, und es trottet mitsamt seinen Sachen auf dem Geweih davon.  
+*The hiker has grown warm from walking, so he hangs his hat and scarf on the bare branches sticking up behind a snowdrift. Then the branches rise, a reindeer stands up, and it trots away with his things still on its antlers.*
 
 **[`gipfelglueck`](winter/gipfelglueck_64x16.gif)** · 58.7 KB · [Vorschau / preview](../vorschau/winter/gipfelglueck_64x16_vorschau.gif)  
 Ein Wanderer stapft gebeugt den verschneiten Hang hinauf. Oben angekommen liegt unter ihm das Nebelmeer, die Sonne geht auf – und er reißt jubelnd die Arme hoch.  
@@ -1761,6 +1769,10 @@ Zwei Narwale tauchen im Eisloch auf und fechten mit ihren langen Zähnen. Der kl
 **[`nebelmeer`](heimat/nebelmeer_64x16.gif)** · 64.0 KB · [Vorschau / preview](../vorschau/heimat/nebelmeer_64x16_vorschau.gif)  
 Nur die Gipfel schauen aus dem Nebelmeer. Da taucht ein Wal auf, springt über die Wolken und begeistert den Wanderer.  
 *Only the peaks rise above the sea of fog. Then a whale surfaces, leaps over the clouds and delights the hiker.*
+
+**[`nordlichtwelpe`](winter/nordlichtwelpe_64x16.gif)** · 42.0 KB · [Vorschau / preview](../vorschau/winter/nordlichtwelpe_64x16_vorschau.gif)  
+Ein grüner Lichtfleck fällt aus dem Nordlicht in den Schnee, und der Huskywelpe jagt ihm hinterher wie einem Ball, doch der Fleck huscht jedes Mal davon. Beim dritten Sprung landet er mitten darin und ist plötzlich selbst ganz grün, bis das Licht weiterzieht und wieder in den Himmel steigt.  
+*A green patch of light drops from the northern lights onto the snow, and the husky pup chases it like a ball, but every time the patch darts away. On the third leap he lands right in the middle of it and is suddenly green all over, until the light moves on and rises back into the sky.*
 
 **[`nussknacker`](heimat/nussknacker_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/heimat/nussknacker_64x16_vorschau.gif)  
 Ein Nussknacker aus dem Erzgebirge steht neben einem Häufchen Walnüsse. Dreimal hüpft eine Nuss in seinen Mund, der Kiefer schnappt zu und die Schale springt weg.  
@@ -2062,6 +2074,10 @@ Zwei Kinder rollen im Garten Schneekugeln, die beim Rollen wachsen, und bauen ei
 Am Abend hängt ein großer Schneemann schief und zusammengesackt neben einem Teich aus Schmelzwasser, von der Möhrennase tropft es. In der Nacht zieht der Mond vorbei, der Teich friert glitzernd von den Ufern zur Mitte zu, und der Schneemann richtet sich in drei Rucken wieder auf. Am Morgen schlittern drei Kinder über das Eis – eines dreht eine Pirouette, eines landet auf dem Hosenboden, der Schneemann winkt –, dann sausen alle davon, und in der Abendsonne taut es wieder.  
 *In the evening a big snowman slumps crookedly beside a pond of meltwater, with water dripping from his carrot nose. During the night the moon passes by, the pond freezes over, glittering, from the banks to the middle, and the snowman straightens up again in three jerks. In the morning three children slide across the ice – one spins a pirouette, one lands on their bottom, the snowman waves – then they all whizz off, and in the evening sun it thaws again.*
 
+**[`schneemann_hundekopf`](winter/schneemann_hundekopf_64x16.gif)** · 47.6 KB · [Vorschau / preview](../vorschau/winter/schneemann_hundekopf_64x16_vorschau.gif)  
+Das Kind setzt dem Schneemann gerade den Kopf auf, da springt der Hund hoch, schnappt sich die Kugel und schubst sie mit der Nase davon, bis sie zerfällt. Ratlos schaut er auf die Krümel, dann springt er selbst oben auf den Schneemann und ist der Kopf.  
+*The child is just putting the head on the snowman when the dog leaps up, snatches the ball and nudges it away with his nose until it falls apart. He looks at the crumbs, puzzled, then jumps up onto the snowman himself and becomes its head.*
+
 **[`schneemann_hut`](winter/schneemann_hut_64x16.gif)** · 42.3 KB · [Vorschau / preview](../vorschau/winter/schneemann_hut_64x16_vorschau.gif)  
 Ein Windstoß weht dem Schneemann den Hut vom Kopf. Das Kind rennt hinterher, doch der Hut landet genau auf dem Kopf des Hundes.  
 *A gust of wind blows the snowman's hat off his head. The child chases after it, but the hat lands right on the dog's head.*
@@ -2165,6 +2181,10 @@ Im Sessellift fahren ein Kind, ein Pinguin und ein Schneemann den Berg hinauf. I
 **[`siebenschlaefer`](winter/siebenschlaefer_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/winter/siebenschlaefer_64x16_vorschau.gif)  
 Der Siebenschläfer schläft in seiner Baumhöhle. Der Wecker klingelt, er wirft ihn hinaus – und schnarcht weiter.  
 *The dormouse is asleep in its tree hollow. The alarm clock rings, it throws it out – and snores on.*
+
+**[`ski_ausreisser`](winter/ski_ausreisser_64x16.gif)** · 33.4 KB · [Vorschau / preview](../vorschau/winter/ski_ausreisser_64x16_vorschau.gif)  
+Die Skifahrerin fährt über einen Buckel, verliert dabei einen Ski, und der saust ganz allein den Hang hinunter. Sie hüpft auf einem Bein hinterher, doch unten steckt der Ski schon aufrecht im Schnee und wartet geduldig auf sie.  
+*The skier goes over a bump and loses one of her skis, and it whizzes down the slope all on its own. She hops after it on one leg, but at the bottom the ski is already standing upright in the snow, waiting patiently for her.*
 
 **[`skifahrer`](winter/skifahrer_64x16.gif)** · 70.1 KB · [Vorschau / preview](../vorschau/winter/skifahrer_64x16_vorschau.gif)  
 Zwei Skifahrer wedeln nachts im Slalom um rote und blaue Torstangen ins Tal. Hinten bringt der Sessellift sie wieder nach oben.  
@@ -2357,6 +2377,10 @@ Draußen in der Kälte vereist die Wärmepumpe langsam. Dann taut sie ab, eine g
 **[`wal`](winter/wal_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/winter/wal_64x16_vorschau.gif)  
 Zwischen zwei Eisbergen im Polarmeer taucht ein Wal auf und bläst eine hohe Fontäne. Er zeigt seine Schwanzflosse und taucht wieder ab, während Möwen kreisen.  
 *A whale surfaces between two icebergs in the polar sea and blows a tall spout. It shows its tail fin and dives again while gulls circle.*
+
+**[`walfontaene`](winter/walfontaene_64x16.gif)** · 60.5 KB · [Vorschau / preview](../vorschau/winter/walfontaene_64x16_vorschau.gif)  
+Der Pinguin beugt sich neugierig über das Eisloch, darunter taucht ein Wal auf und bläst seine Fontäne mitten hindurch. Sie schleudert den Pinguin in hohem Bogen auf den Eisberg, wo er begeistert mit den Flügeln schlägt, und sofort stellt sich der nächste Pinguin ans Loch.  
+*The penguin leans curiously over the hole in the ice, and beneath it a whale surfaces and blows its spout straight through. It flings the penguin in a high arc onto the iceberg, where he flaps his wings in delight, and at once the next penguin steps up to the hole.*
 
 **[`wallbox_schnee`](winter/wallbox_schnee_64x16.gif)** · 70.5 KB · [Vorschau / preview](../vorschau/winter/wallbox_schnee_64x16_vorschau.gif)  
 Im Schneetreiben lädt das E-Auto an der Wallbox, Strich um Strich. Daneben bauen zwei Kinder einen Schneemann – als das Auto voll ist, ist auch er fertig.  

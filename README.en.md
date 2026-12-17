@@ -974,6 +974,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`gaemse_schanze`](vorschau/winter/gaemse_schanze_64x16_vorschau.gif) | Winter | the skier jumps over the snow mound, the chamois leaps after him, overtakes him in mid-air and lands further on | 55.4 |
 | [`falscher_schneemann`](vorschau/winter/falscher_schneemann_64x16_vorschau.gif) | Winter | the child stands still until it is snowed in, grandad wraps his scarf round it, and the fake snowman runs away | 56.4 |
 | [`drache_niest`](vorschau/winter/drache_niest_64x16_vorschau.gif) | Winter | the little dragon sneezes the snowman into a puddle and guiltily rolls three new snowballs | 62.0 |
+| [`nordlichtwelpe`](vorschau/winter/nordlichtwelpe_64x16_vorschau.gif) | Winter | the husky pup chases a green patch of northern light, leaps into it and turns green himself | 42.0 |
+| [`walfontaene`](vorschau/winter/walfontaene_64x16_vorschau.gif) | Winter | the whale blows the curious penguin out of the ice hole onto the iceberg, and the next one queues up at once | 60.5 |
+| [`ski_ausreisser`](vorschau/winter/ski_ausreisser_64x16_vorschau.gif) | Winter | the skier loses a ski on a bump and hops after it on one leg, at the bottom it is already standing upright, waiting | 33.4 |
+| [`geweihgarderobe`](vorschau/winter/geweihgarderobe_64x16_vorschau.gif) | Winter | the hiker hangs his hat and scarf on bare branches behind a snowdrift, but it is a reindeer and it trots off with them | 41.3 |
+| [`gegenwind`](vorschau/winter/gegenwind_64x16_vorschau.gif) | Winter | the hiker cannot make headway against the blizzard, then the wind turns and blows him right to his own front door | 59.2 |
+| [`schneemann_hundekopf`](vorschau/winter/schneemann_hundekopf_64x16_vorschau.gif) | Winter | the dog snatches the snowman's head, nudges it until it crumbles and then sits on top as the head himself | 47.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
