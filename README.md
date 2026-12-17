@@ -987,6 +987,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`flummi`](vorschau/weihnachten/flummi_64x16_vorschau.gif) | Weihnachten | ein ausgepackter Flummi hüpft durch die Stube, der Hund jagt ihm nach, und zuletzt springt er genau zurück in seine Schachtel | 73.7 |
 | [`hase_hilft`](vorschau/winter/hase_hilft_64x16_vorschau.gif) | Winter | der Fuchs steckt kopfüber in der Schneewehe fest, ausgerechnet der Hase zieht ihn am Schwanz heraus, und beide purzeln in den Schnee | 63.5 |
 | [`schneebremse`](vorschau/winter/schneebremse_64x16_vorschau.gif) | Winter | das Kind bremst den Schlitten mit den Stiefeln, wird von einer Schneewelle zugedeckt und springt jubelnd aus dem Haufen | 39.2 |
+| [`frostblase`](vorschau/winter/frostblase_64x16_vorschau.gif) | Winter | das Kind pustet eine Seifenblase, die zur Eiskugel gefriert, vor den Schneemann rollt und in Flocken zerspringt | 59.5 |
+| [`ballonpinguin`](vorschau/silvester/ballonpinguin_64x16_vorschau.gif) | Silvester | das Pinguinkind schwebt mit drei Ballons ins Feuerwerk, die Ballons platzen, und es flattert zurück zu den Großen | 69.4 |
+| [`zauberwurf`](vorschau/silvester/zauberwurf_64x16_vorschau.gif) | Silvester | zu jedem Schneeball des Kindes platzt eine Rakete, bis der letzte ihm auf die Mütze fällt | 38.4 |
+| [`zylinderzauber`](vorschau/silvester/zylinderzauber_64x16_vorschau.gif) | Silvester | aus dem Zylinder des Zauberers zischt statt des Hasen eine Rakete, erst danach hüpft der Hase heraus und schaut mit zu | 59.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

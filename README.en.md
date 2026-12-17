@@ -985,6 +985,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`flummi`](vorschau/weihnachten/flummi_64x16_vorschau.gif) | Christmas | an unwrapped bouncy ball hops round the room, the dog chases it, and in the end it bounces right back into its box | 73.7 |
 | [`hase_hilft`](vorschau/winter/hase_hilft_64x16_vorschau.gif) | Winter | the fox gets stuck head first in a snowdrift, of all animals the hare pulls him out by the tail, and both tumble into the snow | 63.5 |
 | [`schneebremse`](vorschau/winter/schneebremse_64x16_vorschau.gif) | Winter | the child brakes the sledge with its boots, gets buried by a wave of snow and jumps out of the heap cheering | 39.2 |
+| [`frostblase`](vorschau/winter/frostblase_64x16_vorschau.gif) | Winter | the child blows a soap bubble that freezes into an ice ball, rolls up to the snowman and shatters into snowflakes | 59.5 |
+| [`ballonpinguin`](vorschau/silvester/ballonpinguin_64x16_vorschau.gif) | New Year's Eve | the penguin chick floats into the fireworks on three balloons, they pop one by one and it flutters back to the grown-ups | 69.4 |
+| [`zauberwurf`](vorschau/silvester/zauberwurf_64x16_vorschau.gif) | New Year's Eve | every snowball the child throws sets off a rocket, until the last one lands on its hat | 38.4 |
+| [`zylinderzauber`](vorschau/silvester/zylinderzauber_64x16_vorschau.gif) | New Year's Eve | instead of a rabbit a rocket whooshes out of the magician's top hat, then the rabbit hops out and watches too | 59.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

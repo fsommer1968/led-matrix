@@ -1466,6 +1466,10 @@ Der Husky schnappt im Sprung nach den dicken Schneeflocken, die ihm immer wieder
 Frau Holle schüttelt oben ihr Kissen aus, und unten schneit es. Sie schüttelt so kräftig, dass vom Häuschen nur noch der Schornstein herausschaut.  
 *Up above, Mother Holle shakes out her pillow, and down below it snows. She shakes so hard that only the chimney of the little house is left to see.*
 
+**[`frostblase`](winter/frostblase_64x16.gif)** · 59.5 KB · [Vorschau / preview](../vorschau/winter/frostblase_64x16_vorschau.gif)  
+In der klirrenden Kälte pustet das Kind eine Seifenblase, und mitten in der Luft gefriert sie zu einer glitzernden Eiskugel. Die Kugel fällt in den Schnee, rollt bis vor den Schneemann und zerspringt dort in lauter Flocken, die ihm sogar auf den Hut rieseln.  
+*In the biting cold the child blows a soap bubble, and in mid-air it freezes into a glittering ball of ice. The ball drops into the snow, rolls right up to the snowman and shatters into countless flakes, some of which even settle on his hat.*
+
 **[`fuchs_eingerollt`](winter/fuchs_eingerollt_64x16.gif)** · 41.8 KB · [Vorschau / preview](../vorschau/winter/fuchs_eingerollt_64x16_vorschau.gif)  
 Der Fuchs dreht sich im Schnee dreimal im Kreis und rollt sich zusammen, den buschigen Schwanz als Decke über der Nase. Der Schnee deckt ihn langsam zu, bis nur noch sein Atem aufsteigt.  
 *The fox turns three times in the snow and curls up, its bushy tail draped over its nose like a blanket. The snow slowly covers it until only its breath still rises.*
@@ -2480,6 +2484,10 @@ Blatt für Blatt wird der Abreißkalender dünner: 29, 30, 31. Um Mitternacht re
 Das alte Jahr kommt müde angeschlichen und übergibt den Staffelstab. Ein Baby nimmt ihn und saust mit dem neuen Jahr davon.  
 *The old year comes trudging along and hands over the baton. A baby takes it and dashes off with the new year.*
 
+**[`ballonpinguin`](silvester/ballonpinguin_64x16.gif)** · 69.4 KB · [Vorschau / preview](../vorschau/silvester/ballonpinguin_64x16_vorschau.gif)  
+Das kleine Pinguinkind hält auf der Silvesterfeier drei Luftballons fest, hebt plötzlich ab und schwebt mitten ins Feuerwerk. Ein Ballon nach dem anderen platzt, und mit flatternden Flügeln sinkt es sanft zurück zu den beiden Großen, die es jubelnd empfangen.  
+*At the New Year's Eve party the little penguin chick holds on to three balloons, suddenly lifts off and floats right into the fireworks. One balloon after another bursts, and with fluttering flippers it sinks gently back down to the two grown-ups, who welcome it with cheers.*
+
 **[`ballonregen`](silvester/ballonregen_64x16.gif)** · 71.1 KB · [Vorschau / preview](../vorschau/silvester/ballonregen_64x16_vorschau.gif)  
 Um Mitternacht regnet es Luftballons. Dann kommt der Igel vorbei und lässt einen nach dem anderen platzen.  
 *At midnight it rains balloons. Then the hedgehog strolls by and pops them one after another.*
@@ -3044,6 +3052,10 @@ Zwei Kinder schwingen in der Silvesternacht ihre Wunderkerzen und malen gemeinsa
 An Silvester binden die Kinder Wunschzettel an bunte Luftballons und lassen sie los. Die Ballons steigen in den Nachthimmel, bis sie zwischen den Sternen funkeln.  
 *Children tie wishes to colourful balloons and let them go, and they rise into the night sky until they twinkle among the stars.*
 
+**[`zauberwurf`](silvester/zauberwurf_64x16.gif)** · 38.4 KB · [Vorschau / preview](../vorschau/silvester/zauberwurf_64x16_vorschau.gif)  
+Jedes Mal, wenn das Kind in der Silvesternacht einen Schneeball in den Himmel wirft, platzt dort oben eine Rakete, und es wirft immer stolzer. Doch beim letzten Wurf ist das Feuerwerk vorbei, und der Schneeball fällt ihm mitten auf die Mütze.  
+*Every time the child throws a snowball into the sky on New Year's Eve, a rocket bursts up there, and it throws more and more proudly. But by the last throw the fireworks are over, and the snowball lands right on its hat.*
+
 **[`zeiger_schieben`](silvester/zeiger_schieben_64x16.gif)** · 63.6 KB · [Vorschau / preview](../vorschau/silvester/zeiger_schieben_64x16_vorschau.gif)  
 Das Kind will nicht mehr bis Mitternacht warten und schiebt heimlich den Zeiger der Wanduhr vor. Opa bemerkt es und schiebt ihn zurück – doch dann ist wirklich zwölf, und alle jubeln.  
 *The child doesn't want to wait until midnight any longer and secretly pushes the wall clock's hand forward. Grandpa notices and pushes it back – but then it really is twelve, and everyone cheers.*
@@ -3059,6 +3071,10 @@ Um Mitternacht steigt ein Arbeiter auf die Leiter an der großen Jahreszahl übe
 **[`zwoelf_trauben`](silvester/zwoelf_trauben_64x16.gif)** · 74.7 KB · [Vorschau / preview](../vorschau/silvester/zwoelf_trauben_64x16_vorschau.gif)  
 Zu jedem Glockenschlag eine Traube, so will es der Brauch. Beim zwölften sind die Backen zum Platzen voll.  
 *One grape for every stroke of the clock, as tradition demands. By the twelfth, the cheeks are full to bursting.*
+
+**[`zylinderzauber`](silvester/zylinderzauber_64x16.gif)** · 59.6 KB · [Vorschau / preview](../vorschau/silvester/zylinderzauber_64x16_vorschau.gif)  
+Um Mitternacht will der Zauberer einen Hasen aus seinem Zylinder zaubern, doch stattdessen zischt eine Rakete heraus und platzt hoch oben am Himmel. Erst danach hüpft der Hase aus dem Hut, setzt sich neben ihn und schaut mit ihm zusammen dem Feuerwerk zu.  
+*At midnight the magician tries to conjure a rabbit out of his top hat, but instead a rocket whooshes out and bursts high up in the sky. Only then does the rabbit hop out of the hat, sit down beside him and watch the fireworks together with him.*
 
 ## Test
 
