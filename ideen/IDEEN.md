@@ -796,3 +796,34 @@ die übrigen werden gelöscht (Stand „verworfen“).
 | 654 | konfettischuettler | SILVESTER_NEU | Silvesternacht | Konfetti regnet auf den Hund, er schüttelt sich, und alle um ihn herum sind bunt | Opus 5.5 | gebaut |
 | 655 | hasensprung_feuerwerk | SILVESTER_NEU | Silvesternacht | Der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | Opus 5.5 | gebaut |
 | 656 | verschlafener_waechter | SILVESTER_NEU | Silvesternacht | Der Nachtwächter verschläft Mitternacht auf der Bank, das Feuerwerk weckt ihn, und er läutet hastig hinterher | Opus 5.5 | gebaut |
+
+## Fünfzehnte Welle (17.12.2026): für diese Saison
+
+Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“), die übrigen werden gelöscht (Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 657 | geschenkwippe | FEST_NEU | Beim Weihnachtsmann | Die Wichtel beladen den Schlitten mit einer Wippe: einer springt aufs Brett, das Geschenk fliegt in hohem Bogen in den Sack, beim letzten fliegt der Wichtel selbst mit hinein | Opus 5.5 | offen |
+| 658 | wolkentrampolin | FEST_NEU | Am Himmel | Der kleine Engel hüpft auf der Wolke wie auf einem Trampolin, immer höher, bis er einen Stern anstupst, der hell aufleuchtet | Opus 5.5 | offen |
+| 659 | stubenrodeln | WEIHNACHT_NEU | Weihnachtsstube | Unter dem Baum steht ein neuer Schlitten, das Kind setzt sich darauf, der Hund schiebt an, und es saust quer durch die Stube zur Tür hinaus in den Schnee | Opus 5.5 | offen |
+| 660 | gaemse_schanze | WINTER_NEU | Tiere im Winterwald | Der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | Opus 5.5 | offen |
+| 661 | falscher_schneemann | WINTER_NEU | Kinder im Schnee | Das Kind steht so lange still neben dem Schneemann, bis es ganz eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | Opus 5.5 | offen |
+| 662 | drache_niest | WINTER_NEU | Im verschneiten Dorf | Der kleine Drache bestaunt den Schneemann, muss niesen, die Flamme schmilzt ihn zur Pfütze, und der Drache rollt schuldbewusst drei neue Kugeln | Opus 5.5 | offen |
+| 663 | schneemann_rodelt | WINTER_NEU | Kinder im Schnee | Die Kinder setzen den Schneemann auf den Schlitten, er saust allein den Hang hinunter, unten rollt sein Kopf hinterher und hüpft wieder obenauf | Opus 5.5 | offen |
+| 664 | geweihfang | WINTER_NEU | Kinder im Schnee | Das Kind wirft Schneebälle, das Rentier fängt jeden mit dem Geweih, bis es weiß ist wie ein verschneiter Baum und sich ein Rotkehlchen hineinsetzt | Opus 5.5 | offen |
+| 665 | huskytauziehen | WINTER_NEU | Im hohen Norden | Die beiden Huskys vor dem Schlitten ziehen in entgegengesetzte Richtungen, er ruckt hin und her, bis ein Hase vorbeihoppelt und beide gemeinsam lossausen | Opus 5.5 | offen |
+| 666 | tiefschnee_hut | WINTER_NEU | Tiere im Winterwald | Der Wanderer sinkt im Tiefschnee bei jedem Schritt tiefer ein, bis nur noch sein Hut über den Schnee wandert, und der Hase hoppelt leicht obenauf vorbei | Opus 5.5 | offen |
+| 667 | knaeuelsprung | WINTER_NEU | Im hohen Norden | Die Huskys schlafen eng im Knäuel, der Welpe springt mitten hinein, alle stieben auseinander und rollen sich dann mit ihm in der Mitte wieder zusammen | Opus 5.5 | offen |
+| 668 | pflugsurfer | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug schiebt einen Schneeberg vor sich her, oben reitet der Hase darauf wie auf einer Welle und springt am Ende mit einem Satz ab | Opus 5.5 | offen |
+| 669 | rehsprung_rodel | WINTER_NEU | Kinder im Schnee | Das Kind rodelt den Hang hinab, ein Reh springt in hohem Bogen über den Schlitten, das Kind dreht sich staunend um und landet im Schneehaufen | Opus 5.5 | offen |
+| 670 | dachlawine_katze | WINTER_NEU | Im verschneiten Dorf | Die Katze döst auf dem verschneiten Dach, die Dachlawine nimmt sie mit, sie landet weich im Schneehaufen und döst einfach weiter | Opus 5.5 | offen |
+| 671 | funkentreppe | SILVESTER_NEU | Silvesternacht | Jede Rakete platzt ein Stück höher, der Wichtel hüpft von Funkenstern zu Funkenstern hinauf bis auf den Mond und winkt | Opus 5.5 | offen |
+| 672 | tunnel_neujahr | SILVESTER_NEU | Silvesternacht | Die kleine Lok fährt kurz vor Mitternacht verschneit in den Tunnel und kommt auf der anderen Seite bunt geschmückt unter dem Feuerwerk wieder heraus | Opus 5.5 | offen |
+| 673 | iglu_knall | SILVESTER_NEU | Silvesternacht | Im Iglu wird gefeiert, durch die Fugen blinkt es bunt, um Mitternacht hebt die Kuppel ab wie ein Sektkorken, und die Pinguine springen jubelnd heraus | Opus 5.5 | offen |
+| 674 | mitternachtsfrieden | SILVESTER_NEU | Silvesternacht | Der Kater jagt die Maus, um Mitternacht halten beide an und schauen Seite an Seite dem Feuerwerk zu, danach geht die Jagd weiter | Opus 5.5 | offen |
+| 675 | luftschlangenseil | SILVESTER_NEU | Silvesternacht | Zwei Kinder schwingen eine lange Luftschlange als Springseil, der Hase hüpft im Takt mit, beim großen Knall springt er so hoch, dass sie zweimal darunter durchschwingt | Opus 5.5 | offen |
+| 676 | pendelkatze | SILVESTER_NEU | Silvesternacht | Die Katze tatzt nach dem schwingenden Pendel der Standuhr, um Mitternacht schlägt die Uhr los, und die Katze macht vor Schreck einen Buckelsprung bis aufs Sofa | Opus 5.5 | offen |
+| 677 | kinderturm | SILVESTER_NEU | Silvesternacht | Das kleine Kind steigt dem großen auf die Schultern, um über die Hecke das Feuerwerk zu sehen, beide kippen in den Schnee, und liegend sehen sie die größte Rakete am besten | Opus 5.5 | offen |
+| 678 | guten_rutsch | SILVESTER_NEU | Silvesternacht | Um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich ins neue Jahr, drüben zischt das Feuerwerk los | Opus 5.5 | offen |
+| 679 | leuchtball | SILVESTER_NEU | Silvesternacht | Zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt am Himmel als Feuerwerk | Opus 5.5 | offen |
+| 680 | moehrenrakete | SILVESTER_NEU | Silvesternacht | Um Mitternacht zischt dem Schneemann die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz zurück | Opus 5.5 | offen |
