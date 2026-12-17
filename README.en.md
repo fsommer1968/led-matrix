@@ -956,6 +956,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`guten_rutsch`](vorschau/silvester/guten_rutsch_64x16_vorschau.gif) | New Year's Eve | at midnight the lucky pig takes a run-up and belly-slides across the frozen pond, and on the far side the fireworks go whizzing up | 63.3 |
 | [`leuchtball`](vorschau/silvester/leuchtball_64x16_vorschau.gif) | New Year's Eve | two children throw a glowing ball to each other, at midnight it flies too high and bursts as fireworks | 51.5 |
 | [`moehrenrakete`](vorschau/silvester/moehrenrakete_64x16_vorschau.gif) | New Year's Eve | the snowman's carrot nose whizzes off like a rocket and bursts into a golden star, then a new carrot falls right back into its place | 41.6 |
+| [`schneemann_rodelt`](vorschau/winter/schneemann_rodelt_64x16_vorschau.gif) | Winter | two children put the snowman on the sledge, he whizzes down the slope alone, loses his head, which rolls after him and hops back on top | 58.3 |
+| [`geweihfang`](vorschau/winter/geweihfang_64x16_vorschau.gif) | Winter | the reindeer catches every one of the child's snowballs with its antlers until they look like a snowy treetop and a robin settles in | 47.3 |
+| [`huskytauziehen`](vorschau/winter/huskytauziehen_64x16_vorschau.gif) | Winter | two huskies pull the sledge in opposite directions until a hare hops over them and both dash off after it together | 49.0 |
+| [`tiefschnee_hut`](vorschau/winter/tiefschnee_hut_64x16_vorschau.gif) | Winter | the hiker sinks deeper into the snow with every step until only his hat is walking along, and a hare hops lightly past on top | 20.8 |
+| [`knaeuelsprung`](vorschau/winter/knaeuelsprung_64x16_vorschau.gif) | Winter | the puppy jumps right into the pile of sleeping huskies, they scatter and then curl up again with him in the middle | 45.2 |
+| [`pflugsurfer`](vorschau/winter/pflugsurfer_64x16_vorschau.gif) | Winter | the snowplough pushes a heap of snow along, and a hare rides on top of it like a surfer on a wave before leaping off at the end | 58.3 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

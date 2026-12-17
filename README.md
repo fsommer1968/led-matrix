@@ -958,6 +958,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`guten_rutsch`](vorschau/silvester/guten_rutsch_64x16_vorschau.gif) | Silvester | um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich, drüben zischt das Feuerwerk los | 63.3 |
 | [`leuchtball`](vorschau/silvester/leuchtball_64x16_vorschau.gif) | Silvester | zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt als Feuerwerk | 51.5 |
 | [`moehrenrakete`](vorschau/silvester/moehrenrakete_64x16_vorschau.gif) | Silvester | dem Schneemann zischt die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz | 41.6 |
+| [`schneemann_rodelt`](vorschau/winter/schneemann_rodelt_64x16_vorschau.gif) | Winter | zwei Kinder setzen den Schneemann auf den Schlitten, er saust allein den Hang hinunter, verliert den Kopf, der hinterherrollt und wieder obenauf hüpft | 58.3 |
+| [`geweihfang`](vorschau/winter/geweihfang_64x16_vorschau.gif) | Winter | das Rentier fängt jeden Schneeball des Kindes mit dem Geweih, bis es wie eine verschneite Baumkrone aussieht und sich ein Rotkehlchen hineinsetzt | 47.3 |
+| [`huskytauziehen`](vorschau/winter/huskytauziehen_64x16_vorschau.gif) | Winter | zwei Huskys ziehen den Schlitten in entgegengesetzte Richtungen, bis ein Hase über sie hinweghoppelt und beide gemeinsam hinterhersausen | 49.0 |
+| [`tiefschnee_hut`](vorschau/winter/tiefschnee_hut_64x16_vorschau.gif) | Winter | der Wanderer sinkt im Tiefschnee Schritt für Schritt ein, bis nur noch seine Mütze wandert, und ein Hase hoppelt leicht obenauf vorbei | 20.8 |
+| [`knaeuelsprung`](vorschau/winter/knaeuelsprung_64x16_vorschau.gif) | Winter | der Welpe springt mitten ins Knäuel der schlafenden Huskys, sie stieben auseinander und rollen sich dann mit ihm in der Mitte wieder zusammen | 45.2 |
+| [`pflugsurfer`](vorschau/winter/pflugsurfer_64x16_vorschau.gif) | Winter | der Schneepflug schiebt einen Schneeberg vor sich her, auf dem ein Hase wie auf einer Welle reitet und am Ende abspringt | 58.3 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

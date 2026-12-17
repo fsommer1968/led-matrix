@@ -1450,6 +1450,10 @@ Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Fut
 Abend im Gebirge: Eine große Gämse mit gebogenen Krickeln, hellem Gesicht und dunklem Fell steht auf einem verschneiten Fels, ihr Atem dampft. Sie duckt sich, springt gestreckt auf den mittleren Fels und weiter auf den rechten, wendet und springt denselben Weg zurück. Bei jedem Absprung und jeder Landung stiebt Schnee unter den Hufen auf und bröselt in die Kluft.  
 *Evening in the mountains: a large chamois with hooked horns, a pale face and dark coat stands on a snow-capped rock, its breath steaming. It crouches, leaps at full stretch onto the middle rock and on to the right one, turns and leaps back the same way. At every take-off and landing snow sprays up under its hooves and crumbles into the cleft.*
 
+**[`geweihfang`](winter/geweihfang_64x16.gif)** · 47.3 KB · [Vorschau / preview](../vorschau/winter/geweihfang_64x16_vorschau.gif)  
+Das Kind wirft einen Schneeball nach dem anderen, und das Rentier fängt jeden geschickt mit seinem Geweih auf. Am Ende ist das Geweih so dicht verschneit, dass es aussieht wie eine kleine weiße Baumkrone, und ein Rotkehlchen fliegt herbei und setzt sich mitten hinein.  
+*The child throws one snowball after another, and the reindeer deftly catches every one of them with its antlers. In the end the antlers are so thickly covered in snow that they look like a little white treetop, and a robin flies over and settles right in the middle.*
+
 **[`gipfelglueck`](winter/gipfelglueck_64x16.gif)** · 58.7 KB · [Vorschau / preview](../vorschau/winter/gipfelglueck_64x16_vorschau.gif)  
 Ein Wanderer stapft gebeugt den verschneiten Hang hinauf. Oben angekommen liegt unter ihm das Nebelmeer, die Sonne geht auf – und er reißt jubelnd die Arme hoch.  
 *A hiker trudges up the snowy slope and cheers at the summit as the sun rises over the sea of fog.*
@@ -1554,6 +1558,10 @@ Das Hundegespann wartet ungeduldig im Schnee und zappelt schon. Beim Startsignal
 Vier Huskys ziehen im Galopp den Schlitten durch die verschneite Nacht, hinten steht der Musher auf den Kufen. Tannen ziehen schnell vorbei, ferne Berge und der Mond langsam.  
 *Four huskies pull the sled at a gallop through the snowy night, the musher standing on the runners. Nearby firs rush past while distant mountains and the moon drift slowly.*
 
+**[`huskytauziehen`](winter/huskytauziehen_64x16.gif)** · 49.0 KB · [Vorschau / preview](../vorschau/winter/huskytauziehen_64x16_vorschau.gif)  
+Zwei Huskys sind an denselben Schlitten gespannt, doch jeder zieht stur in die entgegengesetzte Richtung, und der Schlitten ruckt nur hin und her. Erst als ein Hase über sie hinweghoppelt, drehen sich beide um und sausen gemeinsam mit dem Schlitten hinter ihm her.  
+*Two huskies are harnessed to the same sledge, but each one stubbornly pulls in the opposite direction, so the sledge just jerks back and forth. Only when a hare hops right over them do both turn round and race off after it together, sledge and all.*
+
 **[`huskywelpen`](winter/huskywelpen_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/winter/huskywelpen_64x16_vorschau.gif)  
 Unter einem grünen Nordlichtband sitzt eine große Husky-Mutter im Schnee; ein heller Welpe schleicht sich von links an, packt ihren Schwanz und zerrt daran, bis sie sich umdreht und er rückwärts in den Schnee purzelt. Rechts fordern sich zwei weitere Welpen zum Spiel auf, springen sich an, kugeln als Knäuel durch den Schnee und jagen einander, einer hüpft zum Schluss an der Schnauze der Mutter hoch.  
 *Beneath a green band of northern lights a big husky mother sits in the snow; a pale puppy sneaks up from the left, grabs her tail and tugs until she turns around and he tumbles backwards into the snow. On the right two more puppies invite each other to play, pounce, roll through the snow as one ball of fur and chase each other, and at the end one of them hops up at the mother's muzzle.*
@@ -1609,6 +1617,10 @@ Eine dicke rote Kerze brennt ruhig auf einem Tannenkranz, ihr warmer Schein atme
 **[`kirschtorte`](winter/kirschtorte_64x16.gif)** · 54.4 KB · [Vorschau / preview](../vorschau/winter/kirschtorte_64x16_vorschau.gif)  
 Eine Schwarzwälder Kirschtorte im Anschnitt: Ein Stück wird abgeschnitten und Bissen um Bissen gegessen, bis nur Krümel bleiben. Dann dreht sich die Tortenplatte, und ein frischer Teller kommt.  
 *A Black Forest gateau, already cut: a slice is served and eaten bite by bite until only crumbs remain. Then the cake stand turns and a fresh plate arrives.*
+
+**[`knaeuelsprung`](winter/knaeuelsprung_64x16.gif)** · 45.2 KB · [Vorschau / preview](../vorschau/winter/knaeuelsprung_64x16_vorschau.gif)  
+Zwei Huskys schlafen eng aneinandergekuschelt im Schnee, da kommt der kleine Welpe angelaufen und springt mit einem großen Satz mitten hinein. Die beiden fahren erschrocken auseinander, kommen aber gleich zurück und rollen sich wieder zusammen, diesmal mit dem Welpen in der Mitte.  
+*Two huskies are sleeping snuggled up close together in the snow when the little puppy comes running up and leaps right into the middle of them. The two of them spring apart in fright, but they come straight back and curl up together again, this time with the puppy in the middle.*
 
 **[`koehler`](heimat/koehler_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/heimat/koehler_64x16_vorschau.gif)  
 Auf einer verschneiten Lichtung steht neben einer Tanne ein flacher, rauchender Kohlenmeiler, durch dessen Decke es dunkelrot glimmt. Der Köhler mit blauem Kittel, Filzhut und rotem Halstuch sticht mit seiner langen Stange erst links, dann rechts je zwei Luftlöcher in die Flanke: Funken sprühen, die Löcher leuchten gelb auf, die Glut wandert von Ritze zu Ritze und der ganze Meiler färbt sich rot, bis auch der Scheitel aufglüht und dicker Rauch quillt. Er stützt sich auf die Stange, sieht zu und geht zur Tanne zurück, während die Glut wieder zusammensinkt.  
@@ -1753,6 +1765,10 @@ Ein Schimmel mit Glöckchen zieht im Trab den roten Schlitten durchs verschneite
 **[`pflughaufen`](winter/pflughaufen_64x16.gif)** · 74.2 KB · [Vorschau / preview](../vorschau/winter/pflughaufen_64x16_vorschau.gif)  
 Der Schneepflug schiebt den Schnee der ganzen Straße zu einem Riesenhaufen. Kaum ist er weg, sind die Kinder mit dem Schlitten oben und sausen hinunter.  
 *The snowplough pushes the snow into a huge pile, and the children sled straight down it.*
+
+**[`pflugsurfer`](winter/pflugsurfer_64x16.gif)** · 58.3 KB · [Vorschau / preview](../vorschau/winter/pflugsurfer_64x16_vorschau.gif)  
+Der Schneepflug schiebt einen immer größeren Schneeberg vor sich her und hebt dabei einen Hasen hoch, der gerade im Weg sitzt. Der reitet oben auf dem Schnee wie ein Surfer auf der Welle und springt am Ende mit einem großen Satz ab.  
+*The snowplough pushes an ever bigger heap of snow along in front of it and lifts up a hare that happens to be sitting in the way. The hare rides along on top of the snow like a surfer on a wave and leaps off with one big bound at the end.*
 
 **[`pinguin_haltestelle`](winter/pinguin_haltestelle_64x16.gif)** · 43.4 KB · [Vorschau / preview](../vorschau/winter/pinguin_haltestelle_64x16_vorschau.gif)  
 Drei Pinguine warten ordentlich an der Haltestelle. Der Bus kommt: eine Eisscholle treibt heran, die Pinguine hüpfen auf und schippern winkend davon.  
@@ -2022,6 +2038,10 @@ Ein Windstoß weht dem Schneemann den Hut vom Kopf. Das Kind rennt hinterher, do
 Die Sonne kommt heraus, und dem Schneemann läuft schon das Wasser herunter. Das Kind hat eine Idee: Es öffnet den großen Kühlschrank auf der Terrasse, und der Schneemann rutscht hinein.  
 *The sun comes out and the snowman starts to melt, so a child opens the big fridge and the snowman slides inside.*
 
+**[`schneemann_rodelt`](winter/schneemann_rodelt_64x16.gif)** · 58.3 KB · [Vorschau / preview](../vorschau/winter/schneemann_rodelt_64x16_vorschau.gif)  
+Zwei Kinder heben ihren Schneemann auf den Schlitten und schieben ihn oben am Hang an, sodass er ganz allein hinuntersaust. Unterwegs verliert er seinen Kopf, doch unten kommt der Kopf samt Hut hinterhergerollt und hüpft mit einem Satz wieder obenauf.  
+*Two children lift their snowman onto the sledge and give him a push at the top of the slope, so that he whizzes down all on his own. On the way he loses his head, but at the bottom the head comes rolling after him, hat and all, and hops back on top in a single bound.*
+
 **[`schneemann_schatten`](winter/schneemann_schatten_64x16.gif)** · 43.7 KB · [Vorschau / preview](../vorschau/winter/schneemann_schatten_64x16_vorschau.gif)  
 Die Sonne kommt hinter den Wolken hervor, und dem Schneemann wird es zu warm. Stück für Stück hüpft er hinüber in den kühlen Schatten des Baumes.  
 *The sun comes out from behind the clouds, and the snowman gets too warm. Bit by bit he hops over into the cool shade of the tree.*
@@ -2257,6 +2277,10 @@ Das Thermometer hat Schüttelfrost, die Nase ist schon blau. Erst Mütze, Schal 
 **[`thermoskanne`](winter/thermoskanne_64x16.gif)** · 46.2 KB · [Vorschau / preview](../vorschau/winter/thermoskanne_64x16_vorschau.gif)  
 Der Wanderer macht im verschneiten Wald Rast und gießt sich heißen Tee ein. Ein Eichhörnchen setzt sich neben ihn und wärmt sich die Pfoten am dampfenden Becher.  
 *The hiker stops for a rest in the snowy forest and pours himself some hot tea. A squirrel sits down beside him and warms its paws on the steaming cup.*
+
+**[`tiefschnee_hut`](winter/tiefschnee_hut_64x16.gif)** · 20.8 KB · [Vorschau / preview](../vorschau/winter/tiefschnee_hut_64x16_vorschau.gif)  
+Der Wanderer stapft durch den Tiefschnee und sinkt bei jedem Schritt ein Stückchen tiefer ein, bis nur noch seine Mütze über den Schnee wandert. Da hoppelt ein Hase ganz leicht obenauf vorbei, springt munter über die Mütze hinweg und ist schon wieder fort.  
+*The hiker trudges through the deep snow and sinks a little deeper with every step, until only his hat is wandering across the snow. Then a hare hops lightly past on top, leaps cheerfully over the hat and is gone again.*
 
 **[`tiger_schnee`](winter/tiger_schnee_64x16.gif)** · 45.9 KB · [Vorschau / preview](../vorschau/winter/tiger_schnee_64x16_vorschau.gif)  
 Ein Tiger sieht zum ersten Mal Schnee. Er schnuppert vorsichtig, tatzt hinein – und wälzt sich dann vor Vergnügen darin.  
