@@ -980,6 +980,11 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`geweihgarderobe`](vorschau/winter/geweihgarderobe_64x16_vorschau.gif) | Winter | the hiker hangs his hat and scarf on bare branches behind a snowdrift, but it is a reindeer and it trots off with them | 41.3 |
 | [`gegenwind`](vorschau/winter/gegenwind_64x16_vorschau.gif) | Winter | the hiker cannot make headway against the blizzard, then the wind turns and blows him right to his own front door | 59.2 |
 | [`schneemann_hundekopf`](vorschau/winter/schneemann_hundekopf_64x16_vorschau.gif) | Winter | the dog snatches the snowman's head, nudges it until it crumbles and then sits on top as the head himself | 47.6 |
+| [`rentier_bocksprung`](vorschau/advent/rentier_bocksprung_64x16_vorschau.gif) | Advent | two reindeer play leapfrog and, at Father Christmas's call, land exactly in their places in front of the sleigh | 59.4 |
+| [`sternjongleur`](vorschau/advent/sternjongleur_64x16_vorschau.gif) | Advent | the little angel juggles three stars and catches the runaway one with a flying dive | 46.3 |
+| [`flummi`](vorschau/weihnachten/flummi_64x16_vorschau.gif) | Christmas | an unwrapped bouncy ball hops round the room, the dog chases it, and in the end it bounces right back into its box | 73.7 |
+| [`hase_hilft`](vorschau/winter/hase_hilft_64x16_vorschau.gif) | Winter | the fox gets stuck head first in a snowdrift, of all animals the hare pulls him out by the tail, and both tumble into the snow | 63.5 |
+| [`schneebremse`](vorschau/winter/schneebremse_64x16_vorschau.gif) | Winter | the child brakes the sledge with its boots, gets buried by a wave of snow and jumps out of the heap cheering | 39.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

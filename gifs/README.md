@@ -444,6 +444,10 @@ Die Raumstation zieht über die Erde, im Fenster winkt ein Astronaut mit Weihnac
 Ein Schneemobil fährt sich in einer Schneewehe fest, der Motor qualmt, nichts geht mehr. Ein Rentier spannt sich vor und zieht es heraus – dann braust es davon.  
 *A snowmobile gets stuck in a snowdrift and a reindeer pulls it free.*
 
+**[`rentier_bocksprung`](advent/rentier_bocksprung_64x16.gif)** · 59.4 KB · [Vorschau / preview](../vorschau/advent/rentier_bocksprung_64x16_vorschau.gif)  
+Zwei Rentiere vertreiben sich das Warten vor dem Schlitten mit Bockspringen und hüpfen abwechselnd übereinander hinweg. Als der Weihnachtsmann ruft, drehen sie sich mitten im Sprung um, landen mit dem letzten Satz genau an ihren Plätzen vor dem Schlitten, und schon geht die Fahrt los.  
+*Two reindeer pass the time waiting in front of the sleigh by playing leapfrog, taking turns to hop over each other. When Father Christmas calls, they turn round in mid-air, land with their last leap exactly in their places in front of the sleigh, and off they go.*
+
 **[`rentier_niesen`](advent/rentier_niesen_64x16.gif)** · 52.2 KB · [Vorschau / preview](../vorschau/advent/rentier_niesen_64x16_vorschau.gif)  
 Der Schlitten ist beladen, das Rentier steht zum Abflug bereit, doch seine Nase kitzelt. Ein gewaltiges Niesen lässt den Schlitten hüpfen, die Geschenke purzeln in den Schnee, und ein Wichtel wirft sie wieder hinauf.  
 *The sleigh is loaded and the reindeer is ready for take-off, but its nose is tickling. A mighty sneeze makes the sleigh jump, the presents tumble into the snow, and an elf throws them back up.*
@@ -587,6 +591,10 @@ Ein Wichtel steht auf der langen Leiter und putzt die Sterne blank. Einer fällt
 **[`sternhebe`](advent/sternhebe_64x16.gif)** · 69.7 KB · [Vorschau / preview](../vorschau/advent/sternhebe_64x16_vorschau.gif)  
 Der Wichtel will den Stern auf die Spitze des Christbaums setzen, springt aber vergeblich, denn die Spitze ist viel zu hoch. Da kommt das Rentier, der Wichtel hüpft ihm auf den Rücken, reitet zum Baum und setzt den Stern ganz oben auf.  
 *The elf wants to put the star on top of the Christmas tree, but jumps in vain because the top is far too high. Then the reindeer comes along, the elf hops onto its back, rides to the tree and puts the star right on top.*
+
+**[`sternjongleur`](advent/sternjongleur_64x16.gif)** · 46.3 KB · [Vorschau / preview](../vorschau/advent/sternjongleur_64x16_vorschau.gif)  
+Der kleine Engel steht auf einer Wolke und jongliert mit drei Sternen, bis ihm einer zu weit davonfliegt und als Sternschnuppe über den Himmel saust. Mit einem Hechtsprung von der Wolke fängt er ihn wieder ein, flattert zurück und jongliert vergnügt weiter.  
+*The little angel stands on a cloud juggling three stars until one flies off too far and shoots across the sky as a shooting star. With a flying dive off the cloud he catches it again, flutters back and carries on juggling happily.*
 
 **[`sternkarte`](advent/sternkarte_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/advent/sternkarte_64x16_vorschau.gif)  
 Der Weihnachtsmann sitzt mit Brille vor einer großen Himmelskarte und plant die Route für Heiligabend. Mit dem goldenen Zeigestab tippt er Stern um Stern an, und eine Punktlinie leuchtet auf.  
@@ -853,6 +861,10 @@ Familienfoto mit Selbstauslöser: Im entscheidenden Moment springt der Hund vor 
 **[`festessen`](weihnachten/festessen_64x16.gif)** · 71.7 KB · [Vorschau / preview](../vorschau/weihnachten/festessen_64x16_vorschau.gif)  
 Der festlich gedeckte Tisch mit roter Decke und Kerzen, in der Mitte die goldbraune Gans. Sie wird Scheibe um Scheibe aufgeschnitten, dazu gibt es Knödel und Rotkohl.  
 *The festive table with a red cloth and candles, a golden-brown goose in the middle. It is carved slice by slice and served with dumplings and red cabbage.*
+
+**[`flummi`](weihnachten/flummi_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/weihnachten/flummi_64x16_vorschau.gif)  
+Das Kind packt ein kleines Geschenk aus, und heraus springt ein Flummi, der kreuz und quer durch die Stube hüpft und die Kugeln am Christbaum zum Schaukeln bringt. Der Hund jagt ihm vergeblich nach, und zuletzt hüpft der Ball mit einem großen Satz genau zurück in seine Schachtel.  
+*The child unwraps a small present, and out jumps a bouncy ball that hops all over the living room and sets the baubles on the Christmas tree swinging. The dog chases it in vain, and in the end the ball bounces with one big leap right back into its box.*
 
 **[`gedicht_aufsagen`](weihnachten/gedicht_aufsagen_64x16.gif)** · 74.4 KB · [Vorschau / preview](../vorschau/weihnachten/gedicht_aufsagen_64x16_vorschau.gif)  
 Heiligabend zwischen Opas Sessel und dem Christbaum: Das Kind im blauen Kleid macht einen Knicks und sagt sein Gedicht auf, in der Sprechblase wächst Zeile um Zeile, Opa nickt den Takt mit. In der dritten Zeile bleibt es stecken, drei Punkte erscheinen, es schielt zu den Geschenken, streckt Opa die Zunge heraus, rennt hinüber und hüpft mit dem kleinen Paket über dem Kopf. Opa wirft den Kopf zurück und lacht, dann winkt er das Kind zurück an seinen Platz.  
@@ -1522,6 +1534,10 @@ Ein verlorener Handschuh liegt im Schnee. Eine Maus zieht ein, dann eine zweite 
 Der Fuchs jagt den Schneehasen übers Feld. Der Hase schlägt einen Haken, der Fuchs schießt vorbei und landet kopfüber im Schnee – der Hase macht Männchen.  
 *The fox chases the snow hare; the hare dodges, the fox shoots past and lands head first in the snow.*
 
+**[`hase_hilft`](winter/hase_hilft_64x16.gif)** · 63.5 KB · [Vorschau / preview](../vorschau/winter/hase_hilft_64x16_vorschau.gif)  
+Der Fuchs jagt den Hasen durch den Winterwald, springt ihm über eine Schneewehe nach und steckt plötzlich kopfüber im Schnee fest. Ausgerechnet der Hase kommt zurück und zieht ihn am Schwanz heraus, und beide purzeln rückwärts in den Schnee.  
+*The fox chases the hare through the winter forest, leaps after him over a snowdrift and suddenly gets stuck head first in the snow. Of all animals, it is the hare who comes back and pulls him out by the tail, and both tumble backwards into the snow.*
+
 **[`hase_schneehoehle`](winter/hase_schneehoehle_64x16.gif)** · 39.8 KB · [Vorschau / preview](../vorschau/winter/hase_schneehoehle_64x16_vorschau.gif)  
 Der Hase gräbt sich eine gemütliche Höhle in den Schnee. Der Fuchs schnuppert vorbei, findet nichts und zieht weiter – dann lugt der Hase vorsichtig heraus.  
 *The hare digs itself a cosy burrow in the snow. The fox sniffs past, finds nothing and moves on – then the hare peeks out cautiously.*
@@ -2017,6 +2033,10 @@ Zwei Kinder mit Bommelmützen richten nachts im Schnee ihre messinggelbe Kanone 
 **[`schneeballschlacht`](winter/schneeballschlacht_64x16.gif)** · 67.4 KB · [Vorschau / preview](../vorschau/winter/schneeballschlacht_64x16_vorschau.gif)  
 Zwei Kinder werfen sich hinter ihren Schneewällen Schneebälle zu: ausholen, werfen, ducken, jubeln. Am Ende lassen sich beide in den Schnee fallen und machen Schneeengel.  
 *Two children throw snowballs at each other from behind their snow walls: wind up, throw, duck, cheer. At the end both drop into the snow and make snow angels.*
+
+**[`schneebremse`](winter/schneebremse_64x16.gif)** · 39.2 KB · [Vorschau / preview](../vorschau/winter/schneebremse_64x16_vorschau.gif)  
+Das Kind saust mit dem Schlitten den Hang hinunter und bremst unten mit beiden Stiefeln, bis sich vor ihm eine Schneewelle auftürmt und es ganz zudeckt. Übrig bleibt ein stiller Schneehaufen, doch dann springt das Kind jubelnd heraus.  
+*The child races down the slope on the sledge and brakes at the bottom with both boots until a wave of snow piles up in front and covers it completely. All that is left is a quiet heap of snow, but then the child jumps out cheering.*
 
 **[`schneeburg`](winter/schneeburg_64x16.gif)** · 75.2 KB · [Vorschau / preview](../vorschau/winter/schneeburg_64x16_vorschau.gif)  
 Zwei Kinder bauen eine Schneeburg mit Türmen und roter Fahne. Ein drittes greift mit Schneebällen an und wird vertrieben, doch beim Jubeln springen die beiden so hoch, dass die Burg einstürzt.  

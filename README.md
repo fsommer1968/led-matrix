@@ -982,6 +982,11 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`geweihgarderobe`](vorschau/winter/geweihgarderobe_64x16_vorschau.gif) | Winter | der Wanderer hängt Mütze und Schal an kahle Äste hinter der Schneewehe, doch es ist ein Rentier und trottet damit davon | 41.3 |
 | [`gegenwind`](vorschau/winter/gegenwind_64x16_vorschau.gif) | Winter | der Wanderer kommt gegen den Schneesturm nicht voran, dann dreht der Wind und bläst ihn bis vor die eigene Haustür | 59.2 |
 | [`schneemann_hundekopf`](vorschau/winter/schneemann_hundekopf_64x16_vorschau.gif) | Winter | der Hund schnappt dem Schneemann den Kopf weg, schubst ihn kaputt und setzt sich dann selbst als Kopf obendrauf | 47.6 |
+| [`rentier_bocksprung`](vorschau/advent/rentier_bocksprung_64x16_vorschau.gif) | Advent | zwei Rentiere spielen Bockspringen und landen auf den Ruf des Weihnachtsmanns genau an ihren Plätzen vor dem Schlitten | 59.4 |
+| [`sternjongleur`](vorschau/advent/sternjongleur_64x16_vorschau.gif) | Advent | der kleine Engel jongliert mit drei Sternen und fängt den davonsausenden mit einem Hechtsprung wieder ein | 46.3 |
+| [`flummi`](vorschau/weihnachten/flummi_64x16_vorschau.gif) | Weihnachten | ein ausgepackter Flummi hüpft durch die Stube, der Hund jagt ihm nach, und zuletzt springt er genau zurück in seine Schachtel | 73.7 |
+| [`hase_hilft`](vorschau/winter/hase_hilft_64x16_vorschau.gif) | Winter | der Fuchs steckt kopfüber in der Schneewehe fest, ausgerechnet der Hase zieht ihn am Schwanz heraus, und beide purzeln in den Schnee | 63.5 |
+| [`schneebremse`](vorschau/winter/schneebremse_64x16_vorschau.gif) | Winter | das Kind bremst den Schlitten mit den Stiefeln, wird von einer Schneewelle zugedeckt und springt jubelnd aus dem Haufen | 39.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
