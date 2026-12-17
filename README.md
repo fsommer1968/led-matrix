@@ -970,6 +970,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`tunnel_neujahr`](vorschau/silvester/tunnel_neujahr_64x16_vorschau.gif) | Silvester | die verschneite Lok fährt vor Mitternacht in den Tunnel und kommt bunt geschmückt unterm Feuerwerk heraus | 73.0 |
 | [`iglu_knall`](vorschau/silvester/iglu_knall_64x16_vorschau.gif) | Silvester | die Iglu-Kuppel fliegt um Mitternacht wie ein Sektkorken ab und die feiernden Pinguine springen heraus | 67.0 |
 | [`mitternachtsfrieden`](vorschau/silvester/mitternachtsfrieden_64x16_vorschau.gif) | Silvester | Kater und Maus unterbrechen ihre Jagd und schauen Seite an Seite dem Feuerwerk zu | 42.0 |
+| [`geschenkwippe`](vorschau/advent/geschenkwippe_64x16_vorschau.gif) | Advent | ein Wichtel springt auf die Wippe und das Geschenk fliegt in den Sack auf dem Schlitten, beim letzten fliegt der zweite Wichtel gleich mit | 70.0 |
+| [`wolkentrampolin`](vorschau/advent/wolkentrampolin_64x16_vorschau.gif) | Advent | der kleine Engel hüpft auf der Wolke immer höher, bis er einen blassen Stern anstupst, der hell aufleuchtet | 40.6 |
+| [`stubenrodeln`](vorschau/weihnachten/stubenrodeln_64x16_vorschau.gif) | Weihnachten | das Kind zieht den neuen Schlitten unter dem Baum hervor, der Hund schiebt an, und es saust durch die Stube zur Tür hinaus in den Schnee | 71.4 |
+| [`gaemse_schanze`](vorschau/winter/gaemse_schanze_64x16_vorschau.gif) | Winter | der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | 55.4 |
+| [`falscher_schneemann`](vorschau/winter/falscher_schneemann_64x16_vorschau.gif) | Winter | das Kind steht still, bis es eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | 56.4 |
+| [`drache_niest`](vorschau/winter/drache_niest_64x16_vorschau.gif) | Winter | der kleine Drache niest den Schneemann zur Pfütze und rollt schuldbewusst drei neue Kugeln | 62.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

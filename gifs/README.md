@@ -188,6 +188,10 @@ Beim Weihnachtsmann sausen bunte Pakete über eine lange Rutsche ins Lager und l
 Das Geschenk ist eingepackt, nur oben fehlt ein Stück Papier. Auch quer gelegt reicht es nicht, also wird ein grüner Flicken draufgeklebt.  
 *The present is wrapped, only a strip of paper is missing on top. Turned sideways it still does not fit, so a green patch gets stuck on.*
 
+**[`geschenkwippe`](advent/geschenkwippe_64x16.gif)** · 70.0 KB · [Vorschau / preview](../vorschau/advent/geschenkwippe_64x16_vorschau.gif)  
+Zwei Wichtel beladen den Schlitten des Weihnachtsmanns mit einer Wippe: Der eine springt aufs Brett, und das Geschenk am anderen Ende fliegt in hohem Bogen genau in den Sack. Beim letzten Geschenk steigt der zweite Wichtel selbst mit aufs Brett und landet samt Päckchen im Sack.  
+*Two elves load Father Christmas's sleigh using a seesaw: one jumps onto the plank, and the present at the other end flies in a high arc straight into the sack. With the last present the second elf climbs onto the plank himself and lands in the sack along with the parcel.*
+
 **[`glitzer`](advent/glitzer_64x16.gif)** · 65.2 KB · [Vorschau / preview](../vorschau/advent/glitzer_64x16_vorschau.gif)  
 Das Kind bastelt mit Glitzer, und es staubt ordentlich. Danach glitzern die Katze, der Hund und am Ende sogar Opa.  
 *A child does crafts with glitter, and soon the cat, the dog and even grandpa are sparkling.*
@@ -740,6 +744,10 @@ Der Weihnachtsmann trainiert für den engen Schornstein: Hanteln stemmen, schwit
 Zwei Engel warten an der Haltestelle auf einer Wolke und schauen immer wieder in die Ferne. Endlich kommt der Wolkenbus angeschwebt, sie steigen ein, und er gleitet davon.  
 *Two angels wait at a bus stop on a cloud, peering into the distance again and again. At last the cloud bus floats up, they climb aboard, and it glides away.*
 
+**[`wolkentrampolin`](advent/wolkentrampolin_64x16.gif)** · 40.6 KB · [Vorschau / preview](../vorschau/advent/wolkentrampolin_64x16_vorschau.gif)  
+Der kleine Engel hüpft auf einer Wolke wie auf einem Trampolin und kommt mit jedem Sprung ein Stück höher. Beim letzten Satz stupst er mit dem Kopf an einen blassen Stern, der daraufhin hell aufleuchtet.  
+*The little angel bounces on a cloud as if on a trampoline and gets a bit higher with every jump. On the last leap he nudges a pale star with his head, and it lights up brightly.*
+
 **[`wunschflieger`](advent/wunschflieger_64x16.gif)** · 45.2 KB · [Vorschau / preview](../vorschau/advent/wunschflieger_64x16_vorschau.gif)  
 Ein Kind faltet seinen Wunschzettel zu einem Papierflieger und schickt ihn los. Er segelt über Dächer, Berge und das Meer bis zum Nordpol, wo der Weihnachtsmann ihn auffängt.  
 *A wish list folded into a paper plane glides over roofs, mountains and the sea to the North Pole, where Santa catches it.*
@@ -1022,6 +1030,10 @@ Ein ruhiges Bild: links die Krippe mit dem schlafenden Kind im Heiligenschein, d
 Oma hat gestrickt: Jeder bekommt denselben gelben Pulli mit rotem Muster. Kind, Mama und Opa ziehen ihn brav an – und zum Schluss auch der Hund, der gar nicht begeistert ist.  
 *Grandma has been knitting: everyone gets the same yellow jumper with a red pattern. The child, Mum and Grandad dutifully put theirs on – and finally so does the dog, who is not impressed at all.*
 
+**[`stubenrodeln`](weihnachten/stubenrodeln_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/weihnachten/stubenrodeln_64x16_vorschau.gif)  
+Unter dem Christbaum steht ein neuer Schlitten, und das Kind zieht ihn ganz aufgeregt hervor und setzt sich darauf. Der Hund schiebt kräftig an, und der Schlitten saust quer durch die Stube zur offenen Tür hinaus in den Schnee.  
+*A new sledge stands under the Christmas tree, and the child excitedly pulls it out and sits down on it. The dog gives a hearty push, and the sledge whizzes right across the living room, out of the open door and into the snow.*
+
 **[`szene_baumspitze`](szenen/szene_baumspitze_64x16.gif)** · 61.2 KB · [Vorschau / preview](../vorschau/szenen/szene_baumspitze_64x16_vorschau.gif)  
 Ein Wichtel ist zu klein für die Spitze des Christbaums. Ein Rotkehlchen trägt den Stern hinauf, und der Baum beginnt zu leuchten.  
 *An elf is too small to reach the top of the Christmas tree. A robin carries the star up, and the tree lights up.*
@@ -1274,6 +1286,10 @@ Der Hund leckt am gefrorenen Brunnen, und die Zunge klebt fest. Erst Opas Kanne 
 Die Kinder werfen mit Schneebällen auf einen Turm aus alten Dosen, und zwei Würfe sitzen. Der letzte Wurf geht daneben und trifft den Schneemann, dem der Hut davonfliegt.  
 *The children throw snowballs at a tower of old tins, and two throws hit the mark. The last one misses and hits the snowman, whose hat flies off.*
 
+**[`drache_niest`](winter/drache_niest_64x16.gif)** · 62.0 KB · [Vorschau / preview](../vorschau/winter/drache_niest_64x16_vorschau.gif)  
+Der kleine Drache bestaunt im verschneiten Dorf einen prächtigen Schneemann, bis ihm eine Schneeflocke auf der Nase landet und er heftig niesen muss. Die Flamme schmilzt den Schneemann zu einer Pfütze, und der Drache rollt schuldbewusst drei neue Kugeln und setzt ihm den Hut wieder auf.  
+*In the snowy village the little dragon gazes in wonder at a splendid snowman until a snowflake lands on its nose and it has to sneeze violently. The flame melts the snowman into a puddle, and the dragon guiltily rolls three new balls and puts the hat back on.*
+
 **[`drache_taut`](winter/drache_taut_64x16.gif)** · 52.8 KB · [Vorschau / preview](../vorschau/winter/drache_taut_64x16_vorschau.gif)  
 Der Gehweg ist spiegelglatt, Opa traut sich nicht los. Ein kleiner Drache pustet sachte Feuer und taut Stück für Stück den Weg frei – Opa spaziert dankbar hinterher.  
 *The pavement is icy, so a little dragon gently melts it free and Grandpa follows gratefully.*
@@ -1402,6 +1418,10 @@ In langer Schlange fahren die Fackeln im Dunkeln den Hang hinab. Unten stellen s
 Ein Radfahrer wagt sich durch den frischen Neuschnee und fährt wilde Schlangenlinien. Am Ende landet er kopfüber im Schneehaufen – nur die Beine schauen noch heraus.  
 *A cyclist ventures through the fresh snow, weaving wild zigzags. In the end he lands head first in a snowdrift – only his legs still stick out.*
 
+**[`falscher_schneemann`](winter/falscher_schneemann_64x16.gif)** · 56.4 KB · [Vorschau / preview](../vorschau/winter/falscher_schneemann_64x16_vorschau.gif)  
+Das Kind stellt sich neben den Schneemann und bleibt so lange still stehen, bis es im Schneefall ganz weiß eingeschneit ist. Der Opa hält es für einen zweiten Schneemann und legt ihm liebevoll seinen Schal um, doch da läuft der falsche Schneemann auf einmal davon.  
+*The child stands next to the snowman and keeps perfectly still until it is completely white with falling snow. Grandad takes it for a second snowman and lovingly wraps his scarf round it, but then the fake snowman suddenly runs off.*
+
 **[`fasnet_abstauben`](heimat/fasnet_abstauben_64x16.gif)** · 51.6 KB · [Vorschau / preview](../vorschau/heimat/fasnet_abstauben_64x16_vorschau.gif)  
 Auf dem Dachboden holt Opa das Narrenhäs aus der Truhe und schüttelt den Staub eines ganzen Jahres heraus. Kaum hängt es am Haken, grinst die Holzmaske – und das Häs fängt von selbst an zu hüpfen.  
 *Grandpa takes the patchwork fool's costume out of the chest in the attic and shakes out a year's dust; then it starts hopping by itself.*
@@ -1453,6 +1473,10 @@ Abenddämmerung am Waldrand: Eine Ricke und ihr Kitz kommen zur verschneiten Fut
 **[`gaemse`](winter/gaemse_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/winter/gaemse_64x16_vorschau.gif)  
 Abend im Gebirge: Eine große Gämse mit gebogenen Krickeln, hellem Gesicht und dunklem Fell steht auf einem verschneiten Fels, ihr Atem dampft. Sie duckt sich, springt gestreckt auf den mittleren Fels und weiter auf den rechten, wendet und springt denselben Weg zurück. Bei jedem Absprung und jeder Landung stiebt Schnee unter den Hufen auf und bröselt in die Kluft.  
 *Evening in the mountains: a large chamois with hooked horns, a pale face and dark coat stands on a snow-capped rock, its breath steaming. It crouches, leaps at full stretch onto the middle rock and on to the right one, turns and leaps back the same way. At every take-off and landing snow sprays up under its hooves and crumbles into the cleft.*
+
+**[`gaemse_schanze`](winter/gaemse_schanze_64x16.gif)** · 55.4 KB · [Vorschau / preview](../vorschau/winter/gaemse_schanze_64x16_vorschau.gif)  
+Ein Skifahrer nimmt Anlauf und springt über eine Schneekuppe, und eine Gämse springt ihm einfach hinterher. Sie überholt ihn mitten in der Luft, landet ein ganzes Stück weiter und schaut sich dann seelenruhig nach ihm um.  
+*A skier takes a run-up and jumps over a snow mound, and a chamois simply leaps after him. It overtakes him in mid-air, lands a good way further on and then calmly looks round at him.*
 
 **[`geweihfang`](winter/geweihfang_64x16.gif)** · 47.3 KB · [Vorschau / preview](../vorschau/winter/geweihfang_64x16_vorschau.gif)  
 Das Kind wirft einen Schneeball nach dem anderen, und das Rentier fängt jeden geschickt mit seinem Geweih auf. Am Ende ist das Geweih so dicht verschneit, dass es aussieht wie eine kleine weiße Baumkrone, und ein Rotkehlchen fliegt herbei und setzt sich mitten hinein.  

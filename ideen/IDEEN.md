@@ -803,12 +803,12 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 657 | geschenkwippe | FEST_NEU | Beim Weihnachtsmann | Die Wichtel beladen den Schlitten mit einer Wippe: einer springt aufs Brett, das Geschenk fliegt in hohem Bogen in den Sack, beim letzten fliegt der Wichtel selbst mit hinein | Opus 5.5 | offen |
-| 658 | wolkentrampolin | FEST_NEU | Am Himmel | Der kleine Engel hüpft auf der Wolke wie auf einem Trampolin, immer höher, bis er einen Stern anstupst, der hell aufleuchtet | Opus 5.5 | offen |
-| 659 | stubenrodeln | WEIHNACHT_NEU | Weihnachtsstube | Unter dem Baum steht ein neuer Schlitten, das Kind setzt sich darauf, der Hund schiebt an, und es saust quer durch die Stube zur Tür hinaus in den Schnee | Opus 5.5 | offen |
-| 660 | gaemse_schanze | WINTER_NEU | Tiere im Winterwald | Der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | Opus 5.5 | offen |
-| 661 | falscher_schneemann | WINTER_NEU | Kinder im Schnee | Das Kind steht so lange still neben dem Schneemann, bis es ganz eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | Opus 5.5 | offen |
-| 662 | drache_niest | WINTER_NEU | Im verschneiten Dorf | Der kleine Drache bestaunt den Schneemann, muss niesen, die Flamme schmilzt ihn zur Pfütze, und der Drache rollt schuldbewusst drei neue Kugeln | Opus 5.5 | offen |
+| 657 | geschenkwippe | FEST_NEU | Beim Weihnachtsmann | Die Wichtel beladen den Schlitten mit einer Wippe: einer springt aufs Brett, das Geschenk fliegt in hohem Bogen in den Sack, beim letzten fliegt der Wichtel selbst mit hinein | Opus 5.5 | gebaut |
+| 658 | wolkentrampolin | FEST_NEU | Am Himmel | Der kleine Engel hüpft auf der Wolke wie auf einem Trampolin, immer höher, bis er einen Stern anstupst, der hell aufleuchtet | Opus 5.5 | gebaut |
+| 659 | stubenrodeln | WEIHNACHT_NEU | Weihnachtsstube | Unter dem Baum steht ein neuer Schlitten, das Kind setzt sich darauf, der Hund schiebt an, und es saust quer durch die Stube zur Tür hinaus in den Schnee | Opus 5.5 | gebaut |
+| 660 | gaemse_schanze | WINTER_NEU | Tiere im Winterwald | Der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | Opus 5.5 | gebaut |
+| 661 | falscher_schneemann | WINTER_NEU | Kinder im Schnee | Das Kind steht so lange still neben dem Schneemann, bis es ganz eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | Opus 5.5 | gebaut |
+| 662 | drache_niest | WINTER_NEU | Im verschneiten Dorf | Der kleine Drache bestaunt den Schneemann, muss niesen, die Flamme schmilzt ihn zur Pfütze, und der Drache rollt schuldbewusst drei neue Kugeln | Opus 5.5 | gebaut |
 | 663 | schneemann_rodelt | WINTER_NEU | Kinder im Schnee | Die Kinder setzen den Schneemann auf den Schlitten, er saust allein den Hang hinunter, unten rollt sein Kopf hinterher und hüpft wieder obenauf | Opus 5.5 | gebaut |
 | 664 | geweihfang | WINTER_NEU | Kinder im Schnee | Das Kind wirft Schneebälle, das Rentier fängt jeden mit dem Geweih, bis es weiß ist wie ein verschneiter Baum und sich ein Rotkehlchen hineinsetzt | Opus 5.5 | gebaut |
 | 665 | huskytauziehen | WINTER_NEU | Im hohen Norden | Die beiden Huskys vor dem Schlitten ziehen in entgegengesetzte Richtungen, er ruckt hin und her, bis ein Hase vorbeihoppelt und beide gemeinsam lossausen | Opus 5.5 | gebaut |

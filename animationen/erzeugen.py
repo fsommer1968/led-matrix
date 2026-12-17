@@ -692,6 +692,12 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "tunnel_neujahr",
                "iglu_knall",
                "mitternachtsfrieden",
+               "geschenkwippe",
+               "wolkentrampolin",
+               "stubenrodeln",
+               "gaemse_schanze",
+               "falscher_schneemann",
+               "drache_niest",
                # HEIMAT
                # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
                "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",

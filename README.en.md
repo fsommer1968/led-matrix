@@ -968,6 +968,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`tunnel_neujahr`](vorschau/silvester/tunnel_neujahr_64x16_vorschau.gif) | New Year's Eve | the snow-covered engine enters the tunnel before midnight and emerges brightly decorated under the fireworks | 73.0 |
 | [`iglu_knall`](vorschau/silvester/iglu_knall_64x16_vorschau.gif) | New Year's Eve | at midnight the igloo dome pops off like a champagne cork and the partying penguins jump out | 67.0 |
 | [`mitternachtsfrieden`](vorschau/silvester/mitternachtsfrieden_64x16_vorschau.gif) | New Year's Eve | the tomcat and the mouse pause their chase to watch the fireworks side by side | 42.0 |
+| [`geschenkwippe`](vorschau/advent/geschenkwippe_64x16_vorschau.gif) | Advent | an elf jumps on the seesaw and the present flies into the sack on the sleigh, and with the last one the second elf flies in too | 70.0 |
+| [`wolkentrampolin`](vorschau/advent/wolkentrampolin_64x16_vorschau.gif) | Advent | the little angel bounces ever higher on a cloud until he nudges a pale star, which lights up brightly | 40.6 |
+| [`stubenrodeln`](vorschau/weihnachten/stubenrodeln_64x16_vorschau.gif) | Christmas | the child pulls the new sledge out from under the tree, the dog gives a push, and it whizzes across the room and out of the door into the snow | 71.4 |
+| [`gaemse_schanze`](vorschau/winter/gaemse_schanze_64x16_vorschau.gif) | Winter | the skier jumps over the snow mound, the chamois leaps after him, overtakes him in mid-air and lands further on | 55.4 |
+| [`falscher_schneemann`](vorschau/winter/falscher_schneemann_64x16_vorschau.gif) | Winter | the child stands still until it is snowed in, grandad wraps his scarf round it, and the fake snowman runs away | 56.4 |
+| [`drache_niest`](vorschau/winter/drache_niest_64x16_vorschau.gif) | Winter | the little dragon sneezes the snowman into a puddle and guiltily rolls three new snowballs | 62.0 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
