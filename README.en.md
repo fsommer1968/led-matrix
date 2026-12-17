@@ -950,6 +950,12 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Christmas | a freezing mouse snuggles up to the teddy, who tucks her in | 73.6 |
 | [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Christmas | the elf keeps straightening the crooked star until it shines brightest crooked | 44.2 |
 | [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Christmas | the little dragon relights the blown-out candle and shields it from the draught | 40.0 |
+| [`luftschlangenseil`](vorschau/silvester/luftschlangenseil_64x16_vorschau.gif) | New Year's Eve | two children swing a paper streamer as a skipping rope, the hare hops along and at the big bang leaps so high that it swings under him twice | 71.4 |
+| [`pendelkatze`](vorschau/silvester/pendelkatze_64x16_vorschau.gif) | New Year's Eve | the cat paws at the grandfather clock's pendulum, at midnight the clock starts striking and the cat leaps onto the sofa with an arched back | 63.2 |
+| [`kinderturm`](vorschau/silvester/kinderturm_64x16_vorschau.gif) | New Year's Eve | the little child climbs onto the big one's shoulders to see the fireworks over the hedge, both topple into the snow and watch the biggest rocket lying down | 64.0 |
+| [`guten_rutsch`](vorschau/silvester/guten_rutsch_64x16_vorschau.gif) | New Year's Eve | at midnight the lucky pig takes a run-up and belly-slides across the frozen pond, and on the far side the fireworks go whizzing up | 63.3 |
+| [`leuchtball`](vorschau/silvester/leuchtball_64x16_vorschau.gif) | New Year's Eve | two children throw a glowing ball to each other, at midnight it flies too high and bursts as fireworks | 51.5 |
+| [`moehrenrakete`](vorschau/silvester/moehrenrakete_64x16_vorschau.gif) | New Year's Eve | the snowman's carrot nose whizzes off like a rocket and bursts into a golden star, then a new carrot falls right back into its place | 41.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 

@@ -2520,6 +2520,10 @@ Aus dem Schnee wächst ein fröhlicher Fliegenpilz und schlägt die Augen auf. E
 Ein rosa Glücksschwein mit Zylinder und Kleeblatt im Maul hüpft in großen Sätzen über die Matrix. Bei jeder Landung springen Goldtaler auf, Luftschlangen regnen, und am Ende tanzt es.  
 *A pink lucky pig in a top hat, with a clover in its mouth, bounds across the matrix. Gold coins jump up at every landing, streamers rain down, and at the end it dances.*
 
+**[`guten_rutsch`](silvester/guten_rutsch_64x16.gif)** · 63.3 KB · [Vorschau / preview](../vorschau/silvester/guten_rutsch_64x16_vorschau.gif)  
+Das Glücksschwein steht am zugefrorenen Teich und wartet, bis die Uhr am anderen Ufer auf Mitternacht springt. Dann nimmt es Anlauf, rutscht auf dem Bauch quer über das Eis ins neue Jahr, und kaum ist es drüben, zischt dort das Feuerwerk los.  
+*The lucky pig stands by the frozen pond and waits until the clock on the far bank jumps to midnight. Then it takes a run-up, slides on its belly right across the ice into the new year, and no sooner is it over there than the fireworks go whizzing up.*
+
 **[`gym_januar`](silvester/gym_januar_64x16.gif)** · 72.5 KB · [Vorschau / preview](../vorschau/silvester/gym_januar_64x16_vorschau.gif)  
 Am 2. Januar ist das Fitnessstudio rappelvoll, alle laufen ihren guten Vorsätzen hinterher, und es gibt eine Schlange. Am 20. Januar trainiert dort nur noch eine – und die jubelt.  
 *On 2 January the gym is packed with a queue; on 20 January only one is left, and she cheers.*
@@ -2571,6 +2575,10 @@ Silvester: Die Katze sitzt am Fenster und verfolgt jede Rakete mit dem Kopf – 
 **[`katze_luftschlange`](silvester/katze_luftschlange_64x16.gif)** · 35.0 KB · [Vorschau / preview](../vorschau/silvester/katze_luftschlange_64x16_vorschau.gif)  
 Von der Decke baumelt eine bunte Luftschlange, und die Katze belauert sie, bis sie mit einem großen Satz zuschnappt. Die Schlange reißt ab, die Katze tollt mit ihr herum und sitzt am Ende eingewickelt wie ein Geschenk mit Schleife da.  
 *A colourful paper streamer dangles from the ceiling, and the cat lies in wait until it pounces with a great leap. The streamer tears off, the cat romps about with it and ends up sitting there wrapped like a present with a bow.*
+
+**[`kinderturm`](silvester/kinderturm_64x16.gif)** · 64.0 KB · [Vorschau / preview](../vorschau/silvester/kinderturm_64x16_vorschau.gif)  
+Hinter der hohen Hecke knallt das Silvesterfeuerwerk, und die beiden Kinder sehen nichts davon, bis das kleine dem großen auf die Schultern klettert. Der Turm wackelt und kippt um in den Schnee, und ausgerechnet im Liegen sehen die beiden die allergrößte Rakete am besten.  
+*Behind the tall hedge the New Year's Eve fireworks are banging, and the two children cannot see any of it until the little one climbs onto the big one's shoulders. The tower wobbles and topples over into the snow, and of all things it is lying down that the two of them get the best view of the very biggest rocket.*
 
 **[`kinoabend`](silvester/kinoabend_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/silvester/kinoabend_64x16_vorschau.gif)  
 Links läuft der Fernseher, rechts sitzt die Familie unter einer roten Decke auf dem Sofa, den gestreiften Popcorn-Eimer in der Mitte; das Licht des Films flackert blau, violett, rot und warm auf den Gesichtern, und der Sohn wirft sich Popcorn in den Mund. Als im dunklen Film ein rotes Monster aufblitzt, fahren alle hoch, der Eimer springt und das Popcorn fliegt im hohen Bogen durchs Zimmer und landet auf Köpfen, Armlehnen und Decke. Beim Sonnenaufgang im Film lachen alle und werfen die Körner Stück für Stück zurück in den Eimer.  
@@ -2624,6 +2632,10 @@ Unter dem Silvesterfeuerwerk machen die Pinguine eine Welle, einer nach dem ande
 Am Silvesterabend sinkt die letzte Sonne des Jahres hinter die verschneiten Berge. Ein Wanderer auf dem Gipfel winkt ihr nach, bis die ersten Sterne erscheinen.  
 *On New Year's Eve the last sun of the year sinks behind the snowy mountains. A hiker on the summit waves it goodbye until the first stars appear.*
 
+**[`leuchtball`](silvester/leuchtball_64x16.gif)** · 51.5 KB · [Vorschau / preview](../vorschau/silvester/leuchtball_64x16_vorschau.gif)  
+Zwei Kinder werfen sich in der Silvesternacht einen leuchtenden Ball zu, der in immer neuen Farben durch die Dunkelheit fliegt. Um Mitternacht gerät ein Wurf viel zu hoch, der Ball steigt und steigt und platzt am Himmel als großes Feuerwerk, mit dem das neue Jahr beginnt.  
+*Two children throw a glowing ball to each other on New Year's Eve, and it flies through the darkness in ever-changing colours. At midnight one throw goes far too high, the ball rises and rises and bursts in the sky as a great firework that starts the new year.*
+
 **[`linsensuppe`](silvester/linsensuppe_64x16.gif)** · 39.0 KB · [Vorschau / preview](../vorschau/silvester/linsensuppe_64x16_vorschau.gif)  
 Zu Neujahr steht ein Topf Linsensuppe auf dem Tisch, und das Kind löffelt fleißig, die Mutter schaut zu. Jede Linse im Löffel verwandelt sich dabei in einen glänzenden Taler, und neben dem Teller wächst ein goldener Stapel.  
 *On New Year's Day there is a pot of lentil soup on the table, and the child eats away diligently while Mum watches. Every lentil on the spoon turns into a shiny coin, and a golden stack grows beside the plate.*
@@ -2635,6 +2647,10 @@ An Silvester fliegen Luftschlangen durchs Zimmer. Der kleine Kater springt hinte
 **[`luftschlangenschal`](silvester/luftschlangenschal_64x16.gif)** · 54.1 KB · [Vorschau / preview](../vorschau/silvester/luftschlangenschal_64x16_vorschau.gif)  
 In der Silvesternacht steht der Schneemann ohne Schal da und bibbert, während über ihm das Feuerwerk knallt. Der Wichtel wirft ihm eine bunte Luftschlange zu, die sich ihm Runde um Runde um den Hals wickelt, und nun trägt er sie stolz als Schal.  
 *On New Year's Eve the snowman stands there shivering without a scarf while the fireworks bang above him. The elf throws him a colourful paper streamer that wraps round his neck again and again, and now he wears it proudly as a scarf.*
+
+**[`luftschlangenseil`](silvester/luftschlangenseil_64x16.gif)** · 71.4 KB · [Vorschau / preview](../vorschau/silvester/luftschlangenseil_64x16_vorschau.gif)  
+Zwei Kinder schwingen in der Silvesternacht eine lange bunte Luftschlange als Springseil, und der Hase hüpft im Takt darüber. Beim großen Knall springt er vor Schreck so hoch, dass die Luftschlange zweimal unter ihm durchschwingt, bevor er wieder sicher im Schnee landet.  
+*Two children swing a long, colourful paper streamer as a skipping rope on New Year's Eve, and the hare hops over it in time. At the big bang he jumps so high with fright that the streamer swings under him twice before he lands safely back in the snow.*
 
 **[`marienkaefer`](silvester/marienkaefer_64x16.gif)** · 58.6 KB · [Vorschau / preview](../vorschau/silvester/marienkaefer_64x16_vorschau.gif)  
 In der Silvesternacht schwirrt ein kleiner Glücks-Marienkäfer durch die Stube. Nach ein paar Runden landet er genau auf der Nase des Hundes, der vor Staunen schielt.  
@@ -2651,6 +2667,10 @@ Links ein Kirchturm über Eck mit großem Zifferblatt und Schallfenster: Der gro
 **[`mitternachtskuss`](silvester/mitternachtskuss_64x16.gif)** · 53.0 KB · [Vorschau / preview](../vorschau/silvester/mitternachtskuss_64x16_vorschau.gif)  
 Zwei Schneemänner warten auf Mitternacht. Beim Kuss fliegen die Möhrennasen davon, und ein Hase holt sie sich.  
 *Two snowmen wait for midnight. As they kiss, their carrot noses fly off, and a hare snaps them up.*
+
+**[`moehrenrakete`](silvester/moehrenrakete_64x16.gif)** · 41.6 KB · [Vorschau / preview](../vorschau/silvester/moehrenrakete_64x16_vorschau.gif)  
+Um Mitternacht fängt die Möhrennase des Schneemanns an zu zischen und zu sprühen und schießt wie eine Rakete in den Himmel, wo sie als goldener Stern zerplatzt. Der Schneemann steht verdutzt ohne Nase da, bis aus dem Stern eine neue Möhre herabtrudelt und genau an ihrem alten Platz landet.  
+*At midnight the snowman's carrot nose starts to hiss and spark and shoots into the sky like a rocket, where it bursts into a golden star. The snowman stands there baffled without a nose until a new carrot comes tumbling down from the star and lands exactly in its old place.*
 
 **[`nachtrodeln`](silvester/nachtrodeln_64x16.gif)** · 72.9 KB · [Vorschau / preview](../vorschau/silvester/nachtrodeln_64x16_vorschau.gif)  
 Auf der beleuchteten Rodelbahn flackern Fackeln, drei Rodler mit Stirnlampen sausen nacheinander herab. Unten bremsen sie vor der Hütte, jubeln und kehren ins warme Licht ein.  
@@ -2699,6 +2719,10 @@ Ein großes und ein kleines Rentier schauen dem Silvesterfeuerwerk zu, doch beim
 **[`partyhuetchen`](silvester/partyhuetchen_64x16.gif)** · 60.7 KB · [Vorschau / preview](../vorschau/silvester/partyhuetchen_64x16_vorschau.gif)  
 Zu Silvester setzt sich die ganze Familie bunte Partyhütchen auf. Auch der Hund bekommt eines – und frisst es prompt auf.  
 *On New Year's Eve the whole family puts on colourful party hats. The dog gets one too – and promptly eats it.*
+
+**[`pendelkatze`](silvester/pendelkatze_64x16.gif)** · 63.2 KB · [Vorschau / preview](../vorschau/silvester/pendelkatze_64x16_vorschau.gif)  
+Die Katze sitzt vor der alten Standuhr und tatzt immer wieder nach dem goldenen Pendel, das hinter dem Glas hin und her schwingt. Um Mitternacht schlägt die Uhr plötzlich laut los, und die Katze macht vor Schreck einen Buckelsprung quer durchs Zimmer bis hinauf aufs Sofa.  
+*The cat sits in front of the old grandfather clock and keeps pawing at the golden pendulum swinging back and forth behind the glass. At midnight the clock suddenly strikes loudly, and the startled cat makes an arched-back leap right across the room and up onto the sofa.*
 
 **[`pinguin_silvester`](silvester/pinguin_silvester_64x16.gif)** · 72.6 KB · [Vorschau / preview](../vorschau/silvester/pinguin_silvester_64x16_vorschau.gif)  
 Am Südpol warten die Pinguine auf Mitternacht. Als es so weit ist, springen aus dem Eisloch silberne Fische wie Konfetti, und alle jubeln.  

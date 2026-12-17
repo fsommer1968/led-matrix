@@ -952,6 +952,12 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`teddy_waermt`](vorschau/weihnachten/teddy_waermt_64x16_vorschau.gif) | Weihnachten | eine frierende Maus kuschelt sich an den Teddy, der sie zudeckt | 73.6 |
 | [`schiefer_stern`](vorschau/weihnachten/schiefer_stern_64x16_vorschau.gif) | Weihnachten | der Wichtel rückt den schiefen Stern immer wieder gerade, bis der schief am hellsten strahlt | 44.2 |
 | [`drache_kerze`](vorschau/weihnachten/drache_kerze_64x16_vorschau.gif) | Weihnachten | der kleine Drache haucht die ausgewehte Kerze wieder an und schützt sie vor dem Wind | 40.0 |
+| [`luftschlangenseil`](vorschau/silvester/luftschlangenseil_64x16_vorschau.gif) | Silvester | zwei Kinder schwingen eine Luftschlange als Springseil, der Hase hüpft mit und springt beim großen Knall so hoch, dass sie zweimal unter ihm durchschwingt | 71.4 |
+| [`pendelkatze`](vorschau/silvester/pendelkatze_64x16_vorschau.gif) | Silvester | die Katze tatzt nach dem Pendel der Standuhr, um Mitternacht schlägt die Uhr los und die Katze springt mit Buckel aufs Sofa | 63.2 |
+| [`kinderturm`](vorschau/silvester/kinderturm_64x16_vorschau.gif) | Silvester | das kleine Kind klettert dem großen auf die Schultern, um über die Hecke das Feuerwerk zu sehen, beide kippen in den Schnee und sehen liegend die größte Rakete | 64.0 |
+| [`guten_rutsch`](vorschau/silvester/guten_rutsch_64x16_vorschau.gif) | Silvester | um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich, drüben zischt das Feuerwerk los | 63.3 |
+| [`leuchtball`](vorschau/silvester/leuchtball_64x16_vorschau.gif) | Silvester | zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt als Feuerwerk | 51.5 |
+| [`moehrenrakete`](vorschau/silvester/moehrenrakete_64x16_vorschau.gif) | Silvester | dem Schneemann zischt die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz | 41.6 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

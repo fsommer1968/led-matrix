@@ -821,12 +821,12 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 | 672 | tunnel_neujahr | SILVESTER_NEU | Silvesternacht | Die kleine Lok fährt kurz vor Mitternacht verschneit in den Tunnel und kommt auf der anderen Seite bunt geschmückt unter dem Feuerwerk wieder heraus | Opus 5.5 | offen |
 | 673 | iglu_knall | SILVESTER_NEU | Silvesternacht | Im Iglu wird gefeiert, durch die Fugen blinkt es bunt, um Mitternacht hebt die Kuppel ab wie ein Sektkorken, und die Pinguine springen jubelnd heraus | Opus 5.5 | offen |
 | 674 | mitternachtsfrieden | SILVESTER_NEU | Silvesternacht | Der Kater jagt die Maus, um Mitternacht halten beide an und schauen Seite an Seite dem Feuerwerk zu, danach geht die Jagd weiter | Opus 5.5 | offen |
-| 675 | luftschlangenseil | SILVESTER_NEU | Silvesternacht | Zwei Kinder schwingen eine lange Luftschlange als Springseil, der Hase hüpft im Takt mit, beim großen Knall springt er so hoch, dass sie zweimal darunter durchschwingt | Opus 5.5 | offen |
-| 676 | pendelkatze | SILVESTER_NEU | Silvesternacht | Die Katze tatzt nach dem schwingenden Pendel der Standuhr, um Mitternacht schlägt die Uhr los, und die Katze macht vor Schreck einen Buckelsprung bis aufs Sofa | Opus 5.5 | offen |
-| 677 | kinderturm | SILVESTER_NEU | Silvesternacht | Das kleine Kind steigt dem großen auf die Schultern, um über die Hecke das Feuerwerk zu sehen, beide kippen in den Schnee, und liegend sehen sie die größte Rakete am besten | Opus 5.5 | offen |
-| 678 | guten_rutsch | SILVESTER_NEU | Silvesternacht | Um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich ins neue Jahr, drüben zischt das Feuerwerk los | Opus 5.5 | offen |
-| 679 | leuchtball | SILVESTER_NEU | Silvesternacht | Zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt am Himmel als Feuerwerk | Opus 5.5 | offen |
-| 680 | moehrenrakete | SILVESTER_NEU | Silvesternacht | Um Mitternacht zischt dem Schneemann die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz zurück | Opus 5.5 | offen |
+| 675 | luftschlangenseil | SILVESTER_NEU | Silvesternacht | Zwei Kinder schwingen eine lange Luftschlange als Springseil, der Hase hüpft im Takt mit, beim großen Knall springt er so hoch, dass sie zweimal darunter durchschwingt | Opus 5.5 | gebaut |
+| 676 | pendelkatze | SILVESTER_NEU | Silvesternacht | Die Katze tatzt nach dem schwingenden Pendel der Standuhr, um Mitternacht schlägt die Uhr los, und die Katze macht vor Schreck einen Buckelsprung bis aufs Sofa | Opus 5.5 | gebaut |
+| 677 | kinderturm | SILVESTER_NEU | Silvesternacht | Das kleine Kind steigt dem großen auf die Schultern, um über die Hecke das Feuerwerk zu sehen, beide kippen in den Schnee, und liegend sehen sie die größte Rakete am besten | Opus 5.5 | gebaut |
+| 678 | guten_rutsch | SILVESTER_NEU | Silvesternacht | Um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich ins neue Jahr, drüben zischt das Feuerwerk los | Opus 5.5 | gebaut |
+| 679 | leuchtball | SILVESTER_NEU | Silvesternacht | Zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt am Himmel als Feuerwerk | Opus 5.5 | gebaut |
+| 680 | moehrenrakete | SILVESTER_NEU | Silvesternacht | Um Mitternacht zischt dem Schneemann die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz zurück | Opus 5.5 | gebaut |
 
 ## Sechzehnte Welle (17.12.2026): für diese Saison
 
