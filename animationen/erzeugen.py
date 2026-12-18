@@ -721,6 +721,16 @@ ANIMATIONEN = ["bunt", "kamin", "schlitten", "schneemann", "polarlicht", "advent
                "schneemann_domino",
                "kitz_sprung",
                "robbenaufzug",
+               "neugieriger_mond",
+               "pinguinraketen",
+               "knall_lawine",
+               "raketenslalom",
+               "pinguin_fliegt",
+               "schneefussball",
+               "drachenschlitten",
+               "lok_schneeschieber",
+               "astbruch",
+               "zeigerfahrt",
                # HEIMAT
                # kleine Szenen mit Figuren aus den anderen Animationen (szene.py); nicht in der Wechselliste
                "szene_teddy", "szene_rutschpartie", "szene_baumspitze", "szene_versteckt", "szene_treffer",

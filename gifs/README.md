@@ -1166,6 +1166,10 @@ Beim Eisangeln biegt sich die Rute: Etwas Großes hat angebissen! Der Opa zieht 
 Die Katze balanciert vorsichtig über einen langen, verschneiten Ast. Bei jedem Schritt rieselt ein Häufchen Schnee herunter – genau auf den Hund, der unten wartet.  
 *The cat carefully balances along a long, snowy branch. With every step a little heap of snow trickles down – right onto the dog waiting below.*
 
+**[`astbruch`](winter/astbruch_64x16.gif)** · 37.1 KB · [Vorschau / preview](../vorschau/winter/astbruch_64x16_vorschau.gif)  
+Der Luchs lauert auf dem verschneiten Ast über dem Weg, als das Reh daherkommt, doch da bricht der Ast. Der Luchs plumpst genau vor dem Reh in den Schnee, und beide rennen erschrocken in entgegengesetzte Richtungen davon.  
+*The lynx lies in wait on the snowy branch above the path as the deer comes along, but then the branch snaps. The lynx tumbles into the snow right in front of the deer, and both of them run off in fright in opposite directions.*
+
 **[`atemwolken`](winter/atemwolken_64x16.gif)** · 36.5 KB · [Vorschau / preview](../vorschau/winter/atemwolken_64x16_vorschau.gif)  
 Ein eiskalter Wintermorgen: Zwei Kinder pusten um die Wette Atemwolken in die Luft. Die Wolken werden immer größer – und die letzte wird ein Herz.  
 *On an icy morning two children compete at blowing clouds of breath, and the last one turns into a heart.*
@@ -1305,6 +1309,10 @@ Der kleine Drache bestaunt im verschneiten Dorf einen prächtigen Schneemann, bi
 **[`drache_taut`](winter/drache_taut_64x16.gif)** · 52.8 KB · [Vorschau / preview](../vorschau/winter/drache_taut_64x16_vorschau.gif)  
 Der Gehweg ist spiegelglatt, Opa traut sich nicht los. Ein kleiner Drache pustet sachte Feuer und taut Stück für Stück den Weg frei – Opa spaziert dankbar hinterher.  
 *The pavement is icy, so a little dragon gently melts it free and Grandpa follows gratefully.*
+
+**[`drachenschlitten`](winter/drachenschlitten_64x16.gif)** · 58.8 KB · [Vorschau / preview](../vorschau/winter/drachenschlitten_64x16_vorschau.gif)  
+Der Wind packt den Papierdrachen des Kindes und zieht es auf dem Schlitten quer über das Schneefeld, immer schneller. Erst als der Drache in einer Tanne hängen bleibt, rutscht der Schlitten sanft in einen Schneehaufen und bleibt stecken.  
+*The wind catches the child's paper kite and pulls the child on the sledge right across the snowfield, faster and faster. Only when the kite gets caught in a fir tree does the sledge slide gently into a snowdrift and get stuck.*
 
 **[`edelsteinschleifer`](heimat/edelsteinschleifer_64x16.gif)** · 42.0 KB · [Vorschau / preview](../vorschau/heimat/edelsteinschleifer_64x16_vorschau.gif)  
 Der Edelsteinschleifer hält einen rohen Kristall an die surrende Schleifscheibe, und Funken sprühen. Zum Schluss hebt er den fertigen Stein ins Licht, und er funkelt in allen Farben.  
@@ -1726,6 +1734,10 @@ Ein Fischerboot hat sich im Sturm verirrt. Da geht das Licht im Leuchtturm an, u
 Ein dunkles Haus wird Licht für Licht geschmückt: Dachkante, Fenster, Tür, Tanne und Leucht-Rentier. Dann blinkt und läuft alles in bunten Mustern.  
 *A dark house is decorated light by light: roof edge, windows, door, fir tree and a light-up reindeer. Then everything flashes and chases in colourful patterns.*
 
+**[`lok_schneeschieber`](winter/lok_schneeschieber_64x16.gif)** · 44.2 KB · [Vorschau / preview](../vorschau/winter/lok_schneeschieber_64x16_vorschau.gif)  
+Die kleine Lok schiebt sich durch die Schneewehe, und vor ihr türmt sich der Schnee immer höher, bis sie ganz darin steckt. Dann pfeift sie einmal kräftig, und der ganze Schneeberg zerstiebt in einer weißen Dampfwolke.  
+*The little engine pushes its way through the snowdrift, and the snow in front of it piles up higher and higher until it is completely stuck inside. Then it gives one mighty whistle, and the whole mountain of snow bursts apart in a white cloud of steam.*
+
 **[`luchs`](winter/luchs_64x16.gif)** · 67.2 KB · [Vorschau / preview](../vorschau/winter/luchs_64x16_vorschau.gif)  
 Ein weißer Schneehase hoppelt auf die verschneite Lichtung und mümmelt, hinter ihm schleicht ein sandgelber, getupfter Luchs mit Pinselohren tief geduckt heran und erstarrt, als der Hase Männchen macht. Der Luchs springt im hohen Bogen, der Hase flitzt zum Rand, und beim zweiten Sprung schlägt er einen Haken und saust unter dem fliegenden Luchs hindurch davon. Der Luchs bremst im stiebenden Schnee, schaut ihm nach, setzt sich verdutzt hin und trottet mit hängendem Kopf hinterher, ein Windstoß verweht die Spuren.  
 *A white snow hare hops into the snowy clearing and nibbles while a sandy, spotted lynx with tufted ears creeps up behind it, crouched low, and freezes when the hare sits up. The lynx leaps in a high arc, the hare darts to the edge, and at the second leap it doubles back and races away underneath the flying lynx. The lynx skids to a halt in a spray of snow, looks after it, sits down baffled and trots off with its head hanging, and a gust of wind blows the tracks away.*
@@ -1837,6 +1849,10 @@ Der Schneepflug schiebt den Schnee der ganzen Straße zu einem Riesenhaufen. Kau
 **[`pflugsurfer`](winter/pflugsurfer_64x16.gif)** · 58.3 KB · [Vorschau / preview](../vorschau/winter/pflugsurfer_64x16_vorschau.gif)  
 Der Schneepflug schiebt einen immer größeren Schneeberg vor sich her und hebt dabei einen Hasen hoch, der gerade im Weg sitzt. Der reitet oben auf dem Schnee wie ein Surfer auf der Welle und springt am Ende mit einem großen Satz ab.  
 *The snowplough pushes an ever bigger heap of snow along in front of it and lifts up a hare that happens to be sitting in the way. The hare rides along on top of the snow like a surfer on a wave and leaps off with one big bound at the end.*
+
+**[`pinguin_fliegt`](winter/pinguin_fliegt_64x16.gif)** · 59.1 KB · [Vorschau / preview](../vorschau/winter/pinguin_fliegt_64x16_vorschau.gif)  
+Der Pinguin nimmt Anlauf, wirft sich auf den Bauch und rutscht über die verschneite Kuppe. Oben hebt er ab, flattert einen Augenblick wirklich durch die Luft und landet stolz jubelnd mitten auf dem Kopf des Eisbären.  
+*The penguin takes a run-up, throws himself onto his belly and slides over the snowy hump. At the top he takes off, really does flap through the air for a moment and lands, proudly cheering, right on top of the polar bear's head.*
 
 **[`pinguin_haltestelle`](winter/pinguin_haltestelle_64x16.gif)** · 43.4 KB · [Vorschau / preview](../vorschau/winter/pinguin_haltestelle_64x16_vorschau.gif)  
 Drei Pinguine warten ordentlich an der Haltestelle. Der Bus kommt: eine Eisscholle treibt heran, die Pinguine hüpfen auf und schippern winkend davon.  
@@ -2077,6 +2093,10 @@ Opa bläst mit der Schneefräse alles zum Nachbarn hinüber. Der schippt zurück
 **[`schneefrau`](winter/schneefrau_64x16.gif)** · 74.1 KB · [Vorschau / preview](../vorschau/winter/schneefrau_64x16_vorschau.gif)  
 Ein Schneemann steht allein im Abendschnee und schaut ernst. Zwei Kinder bauen ihm eine Schneefrau mit Hütchen, beide bekommen Schals, und zwischen ihnen erscheint ein Herz.  
 *A snowman stands alone in the evening snow looking serious. Two children build him a snow woman with a little hat, both get scarves, and a heart appears between them.*
+
+**[`schneefussball`](winter/schneefussball_64x16.gif)** · 45.1 KB · [Vorschau / preview](../vorschau/winter/schneefussball_64x16_vorschau.gif)  
+Zwei Kinder spielen Fußball im Schnee, und bei jedem Schuss wird der Ball ein Stück dicker. Am Ende passt er nicht mehr ins Tor, da setzen sie ihm eine zweite Kugel auf, und vor dem Tor steht ein Schneemann.  
+*Two children are playing football in the snow, and with every kick the ball gets a little bigger. In the end it no longer fits into the goal, so they put a second ball on top of it, and a snowman stands in front of the goal.*
 
 **[`schneegloeckchen`](winter/schneegloeckchen_64x16.gif)** · 61.5 KB · [Vorschau / preview](../vorschau/winter/schneegloeckchen_64x16_vorschau.gif)  
 Der Schnee schmilzt, und das Schneeglöckchen läutet den Frühling ein. Nur der Schneemann fragt sich, warum er immer kleiner wird.  
@@ -2736,6 +2756,10 @@ Im verschneiten Dorf rückt der Zeiger der Kirchturmuhr auf Mitternacht. Die Glo
 In der Silvesternacht weht ein Glücksklee über den verschneiten Hof, und der Hund und das Kind jagen ihm mit großen Sprüngen hinterher. Gerade als er vor ihnen zu Boden sinkt, schnappt ihn sich das Schwein, das die ganze Zeit ruhig dastand, und frisst ihn genüsslich auf.  
 *On New Year's Eve a lucky clover blows across the snowy yard, and the dog and the child chase after it with big leaps. Just as it sinks to the ground in front of them, the pig, which has been standing calmly the whole time, snaps it up and eats it with relish.*
 
+**[`knall_lawine`](silvester/knall_lawine_64x16.gif)** · 75.4 KB · [Vorschau / preview](../vorschau/silvester/knall_lawine_64x16_vorschau.gif)  
+Beim großen Knall um Mitternacht rutscht der ganze Schnee vom Dach und begräbt den Schneemann unter einem dicken Haufen. Die Kinder graben ihn eilig aus, doch heraus kommt ein doppelt so dicker Schneemann.  
+*At the big bang at midnight all the snow slides off the roof and buries the snowman under a thick heap. The children hurry to dig him out, but out comes a snowman twice as fat.*
+
 **[`knallbonbon`](silvester/knallbonbon_64x16.gif)** · 55.2 KB · [Vorschau / preview](../vorschau/silvester/knallbonbon_64x16_vorschau.gif)  
 Zwei Kinder ziehen mit aller Kraft am Knallbonbon. Es knallt, beide purzeln um – und der Hund hat die Krone auf.  
 *Two children pull the cracker with all their might. It goes bang, both tumble over – and the dog is wearing the crown.*
@@ -2832,6 +2856,10 @@ Auf der beleuchteten Rodelbahn flackern Fackeln, drei Rodler mit Stirnlampen sau
 Kurz vor Mitternacht fliegen ein paar Neujahrsgrüße durch die Leitung. Um Punkt null Uhr schicken alle gleichzeitig – die Briefe stauen sich, die Leitung hängt durch, und dann platzt alles auf einmal heraus.  
 *At midnight everyone sends greetings at once; the messages jam the line, then burst through all together.*
 
+**[`neugieriger_mond`](silvester/neugieriger_mond_64x16.gif)** · 66.6 KB · [Vorschau / preview](../vorschau/silvester/neugieriger_mond_64x16_vorschau.gif)  
+Der Mond will das Feuerwerk aus der Nähe sehen und sinkt immer tiefer, bis er unten im Schnee aufsitzt. Die Kinder staunen, stellen sich hintereinander auf und schieben ihn mit vereinten Kräften zurück an den Himmel.  
+*The moon wants to see the fireworks up close and sinks lower and lower until it comes to rest in the snow. The children marvel, line up one behind the other and, pulling together, push it back up into the sky.*
+
 **[`neujahr_2027`](silvester/neujahr_2027_64x16.gif)** · 68.2 KB · [Vorschau / preview](../vorschau/silvester/neujahr_2027_64x16_vorschau.gif)  
 Der Neujahrsgruß, der am 31.12. kurz vor Mitternacht startet. Nacheinander erscheinen „ALLES GUTE“, „FÜR“ und die neue Jahreszahl, dazu Feuerwerk.  
 *The New Year greeting that starts on 31 December just before midnight. “ALLES GUTE” (all the best), “FÜR” (for) and the new year's number appear in turn, with fireworks.*
@@ -2880,6 +2908,10 @@ Die Katze sitzt vor der alten Standuhr und tatzt immer wieder nach dem goldenen 
 Am Südpol warten die Pinguine auf Mitternacht. Als es so weit ist, springen aus dem Eisloch silberne Fische wie Konfetti, und alle jubeln.  
 *At the South Pole the penguins wait for midnight. When the moment comes, silver fish leap out of the ice hole like confetti, and everyone cheers.*
 
+**[`pinguinraketen`](silvester/pinguinraketen_64x16.gif)** · 62.4 KB · [Vorschau / preview](../vorschau/silvester/pinguinraketen_64x16_vorschau.gif)  
+Kurz vor Mitternacht tauchen drei Pinguine nacheinander ins Eisloch und bleiben verschwunden, während die Glocke im Turm schlägt. Beim letzten Glockenschlag schießen sie zugleich wie Raketen aus dem Wasser in den Himmel, und genau über ihnen platzt das Feuerwerk.  
+*Shortly before midnight three penguins dive one after another into the hole in the ice and stay out of sight while the bell in the tower strikes. At the last stroke they shoot out of the water together like rockets into the sky, and the fireworks burst right above them.*
+
 **[`polonaise`](silvester/polonaise_64x16.gif)** · 61.9 KB · [Vorschau / preview](../vorschau/silvester/polonaise_64x16_vorschau.gif)  
 Eine Polonaise hüpft durchs Wohnzimmer. Beim zweiten Mal ist sie viel länger: Rentier, Pinguin und Weihnachtsmann tanzen mit, und am Ende läuft der Hund hinterher.  
 *A conga line hops through the living room. The second time it is much longer, with the dog running along at the end.*
@@ -2911,6 +2943,10 @@ Opa trägt die Raketenkiste stolz hinaus in den Schnee – und stolpert. Alle Ra
 **[`raketenmond`](silvester/raketenmond_64x16.gif)** · 53.2 KB · [Vorschau / preview](../vorschau/silvester/raketenmond_64x16_vorschau.gif)  
 Das Kind zündet in der Silvesternacht eine Rakete, und sie steigt höher und höher, bis sie dem Mond mitten an der Nase kitzelt. Der Mond holt Luft, niest gewaltig, und über dem jubelnden Kind regnet es lauter funkelnde Sterne in den Schnee.  
 *On New Year's Eve the child lights a rocket, and it climbs higher and higher until it tickles the moon right on the nose. The moon takes a breath, sneezes mightily, and sparkling stars rain down into the snow above the cheering child.*
+
+**[`raketenslalom`](silvester/raketenslalom_64x16.gif)** · 48.6 KB · [Vorschau / preview](../vorschau/silvester/raketenslalom_64x16_vorschau.gif)  
+Die Rentiere ziehen den leeren Schlitten heim und geraten mitten ins Silvesterfeuerwerk, also weichen sie den Raketen im Zickzack aus. Die letzte Rakete platzt direkt hinter ihnen und zieht ihnen wie ein bunter Schweif hinterher.  
+*The reindeer are pulling the empty sleigh home and fly right into the middle of the New Year's fireworks, so they dodge the rockets in a zigzag. The last rocket bursts just behind them and trails after them like a colourful tail.*
 
 **[`reste_essen`](silvester/reste_essen_64x16.gif)** · 66.2 KB · [Vorschau / preview](../vorschau/silvester/reste_essen_64x16_vorschau.gif)  
 Nachts schleicht Papa im gestreiften Schlafanzug mit roter Zipfelmütze in die dunkle Küche und zieht den großen Kühlschrank auf: Innen leuchten gestapelte bunte Restedosen und ein Braten auf der Platte. Er hebt fünf Dosen nacheinander über den Kopf auf einen Turm auf seinem Arm, stößt die Tür zu und balanciert den schwankenden Turm vor und zurück tapsend nach rechts hinaus, im Fenster stehen Mond und Schnee.  
@@ -3091,6 +3127,10 @@ Jedes Mal, wenn das Kind in der Silvesternacht einen Schneeball in den Himmel wi
 **[`zeiger_schieben`](silvester/zeiger_schieben_64x16.gif)** · 63.6 KB · [Vorschau / preview](../vorschau/silvester/zeiger_schieben_64x16_vorschau.gif)  
 Das Kind will nicht mehr bis Mitternacht warten und schiebt heimlich den Zeiger der Wanduhr vor. Opa bemerkt es und schiebt ihn zurück – doch dann ist wirklich zwölf, und alle jubeln.  
 *The child doesn't want to wait until midnight any longer and secretly pushes the wall clock's hand forward. Grandpa notices and pushes it back – but then it really is twelve, and everyone cheers.*
+
+**[`zeigerfahrt`](silvester/zeigerfahrt_64x16.gif)** · 51.2 KB · [Vorschau / preview](../vorschau/silvester/zeigerfahrt_64x16_vorschau.gif)  
+Der Wichtel setzt sich auf den großen Zeiger der Turmuhr und fährt Minute für Minute nach oben. Um Mitternacht thront er ganz oben mitten im Feuerwerk, dann rückt der Zeiger weiter, und er rutscht wie auf einer Rutsche hinunter.  
+*The elf sits down on the big hand of the tower clock and rides upwards minute by minute. At midnight he sits enthroned right at the top in the middle of the fireworks, then the hand moves on and he slides down it as if it were a slide.*
 
 **[`zickzackrakete`](silvester/zickzackrakete_64x16.gif)** · 52.5 KB · [Vorschau / preview](../vorschau/silvester/zickzackrakete_64x16_vorschau.gif)  
 Das Kind zündet eine Rakete, doch die fliegt wild im Zickzack über den Hof und bohrt sich kopfüber in den Schneehaufen. Der Haufen bebt, zischt eine weiße Schneefontäne in die Luft, und dann schießt die Rakete doch noch nach oben und platzt in bunten Farben.  

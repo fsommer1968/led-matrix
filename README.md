@@ -999,6 +999,16 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`schneemann_domino`](vorschau/winter/schneemann_domino_64x16_vorschau.gif) | Winter | der Hund stupst den ersten kleinen Schneemann an, alle kippen wie Dominosteine, nur der große bleibt stehen | 64.7 |
 | [`kitz_sprung`](vorschau/winter/kitz_sprung_64x16_vorschau.gif) | Winter | das Rehkitz bleibt zweimal auf dem Baumstamm hängen und springt beim dritten Mal sogar über die Mutter | 44.4 |
 | [`robbenaufzug`](vorschau/winter/robbenaufzug_64x16_vorschau.gif) | Winter | der kleine Pinguin plumpst immer wieder ins Wasser, bis die Robbe ihn wie ein Aufzug auf die Scholle hebt | 44.4 |
+| [`neugieriger_mond`](vorschau/silvester/neugieriger_mond_64x16_vorschau.gif) | Silvester | der Mond sinkt dem Feuerwerk entgegen bis in den Schnee, und drei Kinder schieben ihn zurück an den Himmel | 66.6 |
+| [`pinguinraketen`](vorschau/silvester/pinguinraketen_64x16_vorschau.gif) | Silvester | drei Pinguine tauchen ins Eisloch und schießen beim letzten Glockenschlag wie Raketen heraus, genau unters Feuerwerk | 62.4 |
+| [`knall_lawine`](vorschau/silvester/knall_lawine_64x16_vorschau.gif) | Silvester | beim großen Knall begräbt die Dachlawine den Schneemann, und die Kinder graben einen doppelt so dicken aus | 75.4 |
+| [`raketenslalom`](vorschau/silvester/raketenslalom_64x16_vorschau.gif) | Silvester | die Rentiere ziehen den leeren Schlitten im Zickzack durchs Feuerwerk, und die letzte Rakete wird ihr bunter Schweif | 48.6 |
+| [`pinguin_fliegt`](vorschau/winter/pinguin_fliegt_64x16_vorschau.gif) | Winter | der Pinguin rutscht bäuchlings über die Schneekuppe, flattert durch die Luft und landet jubelnd auf dem Kopf des Eisbären | 59.1 |
+| [`schneefussball`](vorschau/winter/schneefussball_64x16_vorschau.gif) | Winter | zwei Kinder kicken einen Schneeball, der bei jedem Schuss dicker wird, bis er nicht mehr ins Tor passt und zum Schneemann wird | 45.1 |
+| [`drachenschlitten`](vorschau/winter/drachenschlitten_64x16_vorschau.gif) | Winter | der Drachen zieht das Kind auf dem Schlitten immer schneller übers Schneefeld, bis er in einer Tanne hängen bleibt | 58.8 |
+| [`lok_schneeschieber`](vorschau/winter/lok_schneeschieber_64x16_vorschau.gif) | Winter | die kleine Lok steckt in der aufgetürmten Schneewehe fest, pfeift, und der Schneeberg zerstiebt in einer Dampfwolke | 44.2 |
+| [`astbruch`](vorschau/winter/astbruch_64x16_vorschau.gif) | Winter | der Ast unter dem lauernden Luchs bricht, er plumpst vor das Reh, und beide fliehen in entgegengesetzte Richtungen | 37.1 |
+| [`zeigerfahrt`](vorschau/silvester/zeigerfahrt_64x16_vorschau.gif) | Silvester | der Wichtel fährt auf dem Minutenzeiger der Turmuhr bis Mitternacht nach oben und rutscht nach dem Feuerwerk wieder hinunter | 51.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

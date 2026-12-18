@@ -997,6 +997,16 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`schneemann_domino`](vorschau/winter/schneemann_domino_64x16_vorschau.gif) | Winter | the dog nudges the first little snowman, they all topple like dominoes, only the big one stays standing | 64.7 |
 | [`kitz_sprung`](vorschau/winter/kitz_sprung_64x16_vorschau.gif) | Winter | the fawn gets stuck on the log twice and on the third try leaps right over its mother | 44.4 |
 | [`robbenaufzug`](vorschau/winter/robbenaufzug_64x16_vorschau.gif) | Winter | the little penguin keeps flopping back into the water until the seal lifts him onto the floe like a lift | 44.4 |
+| [`neugieriger_mond`](vorschau/silvester/neugieriger_mond_64x16_vorschau.gif) | New Year's Eve | the moon sinks towards the fireworks into the snow, and three children push it back up into the sky | 66.6 |
+| [`pinguinraketen`](vorschau/silvester/pinguinraketen_64x16_vorschau.gif) | New Year's Eve | three penguins dive into the ice hole and shoot out like rockets at the last bell stroke, right beneath the fireworks | 62.4 |
+| [`knall_lawine`](vorschau/silvester/knall_lawine_64x16_vorschau.gif) | New Year's Eve | at the big bang snow slides off the roof onto the snowman, and the children dig out one twice as fat | 75.4 |
+| [`raketenslalom`](vorschau/silvester/raketenslalom_64x16_vorschau.gif) | New Year's Eve | the reindeer zigzag the empty sleigh through the fireworks, and the last rocket becomes their colourful tail | 48.6 |
+| [`pinguin_fliegt`](vorschau/winter/pinguin_fliegt_64x16_vorschau.gif) | Winter | the penguin belly-slides over the snowy hump, flaps through the air and lands cheering on the polar bear's head | 59.1 |
+| [`schneefussball`](vorschau/winter/schneefussball_64x16_vorschau.gif) | Winter | two children kick a snowball that grows with every shot until it no longer fits in the goal and becomes a snowman | 45.1 |
+| [`drachenschlitten`](vorschau/winter/drachenschlitten_64x16_vorschau.gif) | Winter | the kite pulls the child on the sledge ever faster across the snowfield until it gets caught in a fir tree | 58.8 |
+| [`lok_schneeschieber`](vorschau/winter/lok_schneeschieber_64x16_vorschau.gif) | Winter | the little engine gets stuck in the piled-up snowdrift, whistles, and the snow mountain bursts into a cloud of steam | 44.2 |
+| [`astbruch`](vorschau/winter/astbruch_64x16_vorschau.gif) | Winter | the branch under the lurking lynx breaks, it tumbles down in front of the deer, and both flee in opposite directions | 37.1 |
+| [`zeigerfahrt`](vorschau/silvester/zeigerfahrt_64x16_vorschau.gif) | New Year's Eve | the elf rides the minute hand of the tower clock up to midnight and slides back down after the fireworks | 51.2 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
