@@ -1630,6 +1630,10 @@ Unter einem bunten Laubhaufen schläft ein Igel, der Haufen hebt und senkt sich 
 Ein Kind baut aus Schneeblöcken Reihe für Reihe ein Iglu und kriecht hinein. Drinnen geht das Licht an, Rauch steigt aus dem Dach, und eine Sternschnuppe fällt.  
 *A child builds an igloo row by row from snow blocks and crawls inside. The light comes on inside, smoke rises from the roof and a shooting star falls.*
 
+**[`iglu_ohne_tuer`](winter/iglu_ohne_tuer_64x16.gif)** · 65.6 KB · [Vorschau / preview](../vorschau/winter/iglu_ohne_tuer_64x16_vorschau.gif)  
+Der Eisbär baut sich ein Iglu, Block für Block rings um sich herum, bis er oben den letzten Block aufsetzt und sich damit selbst eingemauert hat. Mit einem kräftigen Ruck bricht er seitlich heraus, und durch das Loch, das nun die Tür ist, ziehen die drei Pinguine ein.  
+*The polar bear builds himself an igloo, block by block all around him, until he sets the last block on top and has walled himself in. With a mighty heave he breaks out through the side, and the three penguins move in through the hole, which is now the door.*
+
 **[`kachelofen`](heimat/kachelofen_64x16.gif)** · 66.4 KB · [Vorschau / preview](../vorschau/heimat/kachelofen_64x16_vorschau.gif)  
 Am Kachelofen ist es so warm, dass einer nach dem anderen einnickt: die Katze, Opa, der Hund – und zuletzt auch das Feuer.  
 *It is so warm by the tiled stove that one after another nods off: the cat, grandpa, the dog – and finally even the fire.*
@@ -1673,6 +1677,10 @@ Eine dicke rote Kerze brennt ruhig auf einem Tannenkranz, ihr warmer Schein atme
 **[`kirschtorte`](winter/kirschtorte_64x16.gif)** · 54.4 KB · [Vorschau / preview](../vorschau/winter/kirschtorte_64x16_vorschau.gif)  
 Eine Schwarzwälder Kirschtorte im Anschnitt: Ein Stück wird abgeschnitten und Bissen um Bissen gegessen, bis nur Krümel bleiben. Dann dreht sich die Tortenplatte, und ein frischer Teller kommt.  
 *A Black Forest gateau, already cut: a slice is served and eaten bite by bite until only crumbs remain. Then the cake stand turns and a fresh plate arrives.*
+
+**[`kitz_sprung`](winter/kitz_sprung_64x16.gif)** · 44.4 KB · [Vorschau / preview](../vorschau/winter/kitz_sprung_64x16_vorschau.gif)  
+Die Rehmutter springt elegant über einen verschneiten Baumstamm, und ihr Kitz will es ihr nachmachen, bleibt aber zweimal bäuchlings auf dem Stamm hängen. Beim dritten Anlauf nimmt es so viel Schwung, dass es hoch durch die Luft fliegt und sogar über die Mutter hinwegsetzt.  
+*The mother deer leaps elegantly over a snow-covered log, and her fawn wants to copy her but gets stuck on its belly on the log twice. On the third run-up it builds up so much speed that it flies high through the air and even clears its mother.*
 
 **[`knaeuelsprung`](winter/knaeuelsprung_64x16.gif)** · 45.2 KB · [Vorschau / preview](../vorschau/winter/knaeuelsprung_64x16_vorschau.gif)  
 Zwei Huskys schlafen eng aneinandergekuschelt im Schnee, da kommt der kleine Welpe angelaufen und springt mit einem großen Satz mitten hinein. Die beiden fahren erschrocken auseinander, kommen aber gleich zurück und rollen sich wieder zusammen, diesmal mit dem Welpen in der Mitte.  
@@ -1958,6 +1966,10 @@ Ein Robbenbaby und seine Mutter schlafen auf dem Packeis, die Mutter geht fische
 Ein Pinguin wirft der Robbe einen Schneeball zu, und sie fängt ihn mit der Nase. Sie lässt ihn hüpfen, immer höher – und fängt ihn jedes Mal wieder.  
 *A penguin throws a snowball to a seal, which catches it on its nose and bounces it higher and higher.*
 
+**[`robbenaufzug`](winter/robbenaufzug_64x16.gif)** · 44.4 KB · [Vorschau / preview](../vorschau/winter/robbenaufzug_64x16_vorschau.gif)  
+Der kleine Pinguin hüpft aus dem Wasser vergeblich an der hohen Eisscholle hoch und plumpst jedes Mal zurück, während oben die anderen zuschauen. Da taucht die Robbe genau unter ihm auf und hebt ihn wie ein Aufzug hinauf zu seinen Freunden.  
+*The little penguin hops out of the water and tries in vain to get up the tall ice floe, flopping back every time while the others watch from above. Then the seal surfaces right beneath him and lifts him up like a lift to his friends.*
+
 **[`rodeln`](winter/rodeln_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/winter/rodeln_64x16_vorschau.gif)  
 Drei Kinder sausen nacheinander auf dem Schlitten den verschneiten Hang hinunter, die Schals flattern. Unten jubeln sie und stapfen mit dem Schlitten wieder hinauf.  
 *Three children race down the snowy hill on their sledges one after another, scarves flying. At the bottom they cheer and trudge back up pulling their sledges.*
@@ -2093,6 +2105,10 @@ Die Kinder stapeln Schneebälle zu einem Kegel und stellen ein Licht hinein. Da 
 **[`schneemann_bauen`](winter/schneemann_bauen_64x16.gif)** · 73.1 KB · [Vorschau / preview](../vorschau/winter/schneemann_bauen_64x16_vorschau.gif)  
 Zwei Kinder rollen im Garten Schneekugeln, die beim Rollen wachsen, und bauen einen Schneemann mit Hut, Schal und Besen. Er zwinkert, die Kinder laufen weg, und in der Sonne schmilzt er langsam.  
 *Two children roll snowballs in the garden that grow as they roll, and build a snowman with a hat, scarf and broom. He winks, the children run off and he slowly melts in the sun.*
+
+**[`schneemann_domino`](winter/schneemann_domino_64x16.gif)** · 64.7 KB · [Vorschau / preview](../vorschau/winter/schneemann_domino_64x16_vorschau.gif)  
+Die Kinder haben eine lange Reihe kleiner Schneemänner gebaut, und der Hund stupst den ersten neugierig mit der Nase an. Einer nach dem anderen kippt um wie ein Dominostein, nur der große Schneemann am Ende bleibt stehen, und als die Kinder zurückkommen, sitzt der Hund ganz unschuldig daneben.  
+*The children have built a long row of little snowmen, and the dog curiously nudges the first one with his nose. One after another they topple like dominoes, only the big snowman at the end stays standing, and when the children come back, the dog is sitting next to it looking perfectly innocent.*
 
 **[`schneemann_frost`](winter/schneemann_frost_64x16.gif)** · 75.9 KB · [Vorschau / preview](../vorschau/winter/schneemann_frost_64x16_vorschau.gif)  
 Am Abend hängt ein großer Schneemann schief und zusammengesackt neben einem Teich aus Schmelzwasser, von der Möhrennase tropft es. In der Nacht zieht der Mond vorbei, der Teich friert glitzernd von den Ufern zur Mitte zu, und der Schneemann richtet sich in drei Rucken wieder auf. Am Morgen schlittern drei Kinder über das Eis – eines dreht eine Pirouette, eines landet auf dem Hosenboden, der Schneemann winkt –, dann sausen alle davon, und in der Abendsonne taut es wieder.  
@@ -2465,6 +2481,10 @@ Der Yeti stapft durch den Schnee. Als ein Kind kommt, versteckt er sich scheu hi
 **[`zaunkoenig`](winter/zaunkoenig_64x16.gif)** · 27.1 KB · [Vorschau / preview](../vorschau/winter/zaunkoenig_64x16_vorschau.gif)  
 Der winzige Zaunkönig hüpft auf den verschneiten Gartenzaun und schmettert sein Lied. Er singt so laut, dass der Schnee Stück für Stück vom Zaun rieselt.  
 *The tiny wren hops onto the snowy garden fence and belts out its song. It sings so loudly that the snow trickles off the fence bit by bit.*
+
+**[`zirkuskugel`](winter/zirkuskugel_64x16.gif)** · 54.5 KB · [Vorschau / preview](../vorschau/winter/zirkuskugel_64x16_vorschau.gif)  
+Zwei Kinder rollen eine Schneekugel durch den Schnee, und der Hund springt hinauf und trippelt obenauf mit wie ein Zirkushund. Die Kugel wird dabei immer größer, bis er nicht mehr mitkommt und kopfüber hinten in den Schnee purzelt.  
+*Two children roll a snowball through the snow, and the dog jumps on top and trots along like a circus dog. The ball keeps growing all the while, until he can no longer keep up and tumbles head over heels off the back into the snow.*
 
 **[`zug`](advent/zug_64x16.gif)** · 73.7 KB · [Vorschau / preview](../vorschau/advent/zug_64x16_vorschau.gif)  
 Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die verschneite Nacht. Er pfeift „TUUT“, Tannen und Häuser ziehen vorbei.  

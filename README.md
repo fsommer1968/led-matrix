@@ -994,6 +994,11 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`funkenblumen`](vorschau/silvester/funkenblumen_64x16_vorschau.gif) | Silvester | Feuerwerksfunken fallen in den Schnee und treiben aus, am Neujahrsmorgen steht das Kind staunend in einer bunten Blumenwiese | 53.2 |
 | [`himmelsmaler`](vorschau/silvester/himmelsmaler_64x16_vorschau.gif) | Silvester | der Engel malt eine Feuerwerksblüte an den Himmel, eine Wolke wischt sie weg, und er malt eine noch größere | 46.8 |
 | [`korkenschub`](vorschau/silvester/korkenschub_64x16_vorschau.gif) | Silvester | der Eisbär lässt den Sektkorken knallen und saust vom Rückstoß kreiselnd über das Eis | 46.9 |
+| [`zirkuskugel`](vorschau/winter/zirkuskugel_64x16_vorschau.gif) | Winter | der Hund trippelt wie ein Zirkushund auf der wachsenden Schneekugel der Kinder, bis er hinunterpurzelt | 54.5 |
+| [`iglu_ohne_tuer`](vorschau/winter/iglu_ohne_tuer_64x16_vorschau.gif) | Winter | der Eisbär mauert sich beim Iglubauen selbst ein, bricht heraus, und die Pinguine ziehen durch das Loch ein | 65.6 |
+| [`schneemann_domino`](vorschau/winter/schneemann_domino_64x16_vorschau.gif) | Winter | der Hund stupst den ersten kleinen Schneemann an, alle kippen wie Dominosteine, nur der große bleibt stehen | 64.7 |
+| [`kitz_sprung`](vorschau/winter/kitz_sprung_64x16_vorschau.gif) | Winter | das Rehkitz bleibt zweimal auf dem Baumstamm hängen und springt beim dritten Mal sogar über die Mutter | 44.4 |
+| [`robbenaufzug`](vorschau/winter/robbenaufzug_64x16_vorschau.gif) | Winter | der kleine Pinguin plumpst immer wieder ins Wasser, bis die Robbe ihn wie ein Aufzug auf die Scholle hebt | 44.4 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

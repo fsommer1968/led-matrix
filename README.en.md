@@ -992,6 +992,11 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`funkenblumen`](vorschau/silvester/funkenblumen_64x16_vorschau.gif) | New Year's Eve | firework sparks fall into the snow and sprout, and on New Year's morning the child stands amazed in a colourful flower meadow | 53.2 |
 | [`himmelsmaler`](vorschau/silvester/himmelsmaler_64x16_vorschau.gif) | New Year's Eve | the angel paints a firework blossom onto the sky, a cloud wipes it away, and he paints an even bigger one | 46.8 |
 | [`korkenschub`](vorschau/silvester/korkenschub_64x16_vorschau.gif) | New Year's Eve | the polar bear pops the champagne cork and the recoil sends him spinning across the ice | 46.9 |
+| [`zirkuskugel`](vorschau/winter/zirkuskugel_64x16_vorschau.gif) | Winter | the dog trots like a circus dog on the children's growing snowball until he tumbles off | 54.5 |
+| [`iglu_ohne_tuer`](vorschau/winter/iglu_ohne_tuer_64x16_vorschau.gif) | Winter | the polar bear walls himself into his igloo, bursts out, and the penguins move in through the hole | 65.6 |
+| [`schneemann_domino`](vorschau/winter/schneemann_domino_64x16_vorschau.gif) | Winter | the dog nudges the first little snowman, they all topple like dominoes, only the big one stays standing | 64.7 |
+| [`kitz_sprung`](vorschau/winter/kitz_sprung_64x16_vorschau.gif) | Winter | the fawn gets stuck on the log twice and on the third try leaps right over its mother | 44.4 |
+| [`robbenaufzug`](vorschau/winter/robbenaufzug_64x16_vorschau.gif) | Winter | the little penguin keeps flopping back into the water until the seal lifts him onto the floe like a lift | 44.4 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
