@@ -547,13 +547,13 @@ Diese sieben sind fertig (Modul, GIF, Vorschau), laufen in dieser Saison aber ni
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 313 | raureif | WINTER_NEU | Tiere im Winterwald | Über Nacht wächst Raureif an jedem Zweig, am Morgen glitzert er, ein Rotkehlchen schüttelt ihn ab | Opus 5.5 | gebaut |
-| 314 | baer_winterschlaf | WINTER_NEU | Tiere im Winterwald | Der Wecker klingelt in der Bärenhöhle, der Bär wirft ihn hinaus und schläft weiter | Opus 5.5 | gebaut |
-| 315 | schneemann_urlaub | WINTER_NEU | Kinder im Schnee | Der Schneemann fährt im Kühlwagen in den Süden und schmilzt am Strand vor Glück | Opus 5.5 | gebaut |
-| 316 | schindelmacher | WINTER_NEU | Schwarzwald | Ein Schwarzwälder spaltet Schindeln und deckt damit das Dach, bevor der Schnee kommt | Opus 5.5 | gebaut |
-| 317 | glueckskarpfen | SILVESTER_NEU | Silvesternacht | Der Karpfen verliert eine Schuppe, im Portemonnaie klimpert es | Opus 5.5 | gebaut |
-| 318 | smarthome_licht | SILVESTER_NEU | Silvesternacht | Um Mitternacht blinkt die Lichterkette per App in allen falschen Farben, bis das Update durch ist | Opus 5.5 | gebaut |
-| 319 | mitternachtskuss | SILVESTER_NEU | Silvesternacht | Zwei Schneemänner küssen sich um Mitternacht, die Möhrennasen fliegen, ein Hase holt sie | Opus 5.5 | gebaut |
+| 313 | raureif | WINTER_NEU | Tiere im Winterwald | Über Nacht wächst Raureif an jedem Zweig, am Morgen glitzert er, ein Rotkehlchen schüttelt ihn ab | Opus 5.5 | eingespielt |
+| 314 | baer_winterschlaf | WINTER_NEU | Tiere im Winterwald | Der Wecker klingelt in der Bärenhöhle, der Bär wirft ihn hinaus und schläft weiter | Opus 5.5 | eingespielt |
+| 315 | schneemann_urlaub | WINTER_NEU | Kinder im Schnee | Der Schneemann fährt im Kühlwagen in den Süden und schmilzt am Strand vor Glück | Opus 5.5 | eingespielt |
+| 316 | schindelmacher | WINTER_NEU | Schwarzwald | Ein Schwarzwälder spaltet Schindeln und deckt damit das Dach, bevor der Schnee kommt | Opus 5.5 | eingespielt |
+| 317 | glueckskarpfen | SILVESTER_NEU | Silvesternacht | Der Karpfen verliert eine Schuppe, im Portemonnaie klimpert es | Opus 5.5 | eingespielt |
+| 318 | smarthome_licht | SILVESTER_NEU | Silvesternacht | Um Mitternacht blinkt die Lichterkette per App in allen falschen Farben, bis das Update durch ist | Opus 5.5 | eingespielt |
+| 319 | mitternachtskuss | SILVESTER_NEU | Silvesternacht | Zwei Schneemänner küssen sich um Mitternacht, die Möhrennasen fliegen, ein Hase holt sie | Opus 5.5 | eingespielt |
 
 ## Zehnte Welle (13.12.2026): für die nächste Saison
 
@@ -563,56 +563,56 @@ Der Wechselplan dieser Saison ist voll. Diese 50 werden gebaut und streng geprü
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 470 | wm_heimkehr | WEIHNACHT_NEU | Beim Weihnachtsmann | Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, die Wichtel jubeln, der Weihnachtsmann schläft im Stehen ein | Opus 5.5 | gebaut |
-| 471 | weihnachtsschnee | WEIHNACHT_NEU | Im verschneiten Dorf | Am ersten Feiertag fällt endlich Schnee, die Kinder rennen hinaus und fangen Flocken | Opus 5.5 | gebaut |
-| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | gebaut |
-| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | gebaut |
-| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | gebaut |
-| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | gebaut |
-| 476 | engel_feierabend | WEIHNACHT_NEU | Am Himmel | Nach der Heiligen Nacht legen sich die Engel auf eine Wolke und schlafen, einer schnarcht Sternchen | Opus 5.5 | gebaut |
-| 477 | krippenbesuch | WEIHNACHT_NEU | Heilige Nacht | Hase, Fuchs und Schaf kommen in der Nacht in den Stall und legen sich friedlich zur Krippe | Opus 5.5 | gebaut |
-| 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | gebaut |
-| 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | gebaut |
-| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | gebaut |
-| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | gebaut |
-| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | gebaut |
-| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | gebaut |
-| 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | gebaut |
-| 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | gebaut |
-| 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | gebaut |
-| 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | gebaut |
-| 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | gebaut |
-| 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | gebaut |
-| 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | gebaut |
-| 491 | letzte_sonne | SILVESTER_NEU | Zwischen den Jahren | Die letzte Sonne des Jahres geht hinter den Bergen unter, ein Wanderer winkt ihr nach | Opus 5.5 | gebaut |
-| 492 | raketenkiste | SILVESTER_NEU | Silvesternacht | Opa stolpert mit der Raketenkiste, alle Raketen liegen im Schnee, der Hund apportiert eine | Opus 5.5 | gebaut |
-| 493 | pinguin_silvester | SILVESTER_NEU | Silvesternacht | Am Südpol feiern die Pinguine Silvester, aus dem Eisloch springen Fische als Konfetti | Opus 5.5 | gebaut |
-| 494 | nordlicht_neujahr | SILVESTER_NEU | Silvesternacht | Eisbären schauen dem Nordlicht zu, um Mitternacht mischt sich ein Feuerwerk hinein | Opus 5.5 | gebaut |
-| 495 | boeller_faehnchen | SILVESTER_NEU | Silvesternacht | Der Nachbar zündet den größten Kracher der Straße, heraus kommt nur ein kleines Fähnchen mit der neuen Jahreszahl | Opus 5.5 | gebaut |
-| 496 | jahreskerze | SILVESTER_NEU | Silvesternacht | Um Mitternacht pustet die Familie die Kerze des alten Jahres aus und zündet eine neue an | Opus 5.5 | gebaut |
-| 497 | ueber_den_zaun | SILVESTER_NEU | Silvesternacht | Zwei Nachbarn stoßen über den Gartenzaun an, die Gläser klingen, der Schnee rutscht vom Zaun | Opus 5.5 | gebaut |
-| 498 | schneewipfel | WINTER_NEU | Tiere im Winterwald | Das Eichhörnchen springt von Tanne zu Tanne, jedes Mal fällt Schnee herab und begräbt den Fuchs darunter | Opus 5.5 | gebaut |
-| 499 | eishockey_teich | WINTER_NEU | Kinder im Schnee | Kinder spielen Eishockey auf dem Teich, der Puck fliegt in den Schnee, der Hund bringt ihn zurück | Opus 5.5 | gebaut |
-| 500 | baum_schuetteln | WINTER_NEU | Kinder im Schnee | Das Kind schüttelt den verschneiten Baum, der ganze Schnee fällt auf Papa | Opus 5.5 | gebaut |
-| 501 | vogeltraenke | WINTER_NEU | Tiere im Winterwald | Ein Spatz will baden, doch die Vogeltränke ist gefroren, er schlittert über das Eis | Opus 5.5 | gebaut |
-| 502 | hundegespann | WINTER_NEU | Im hohen Norden | Das Hundegespann wartet ungeduldig, beim Startsignal springen alle los, der Fahrer fällt hinten herunter | Opus 5.5 | gebaut |
-| 503 | hase_schneehoehle | WINTER_NEU | Tiere im Winterwald | Der Hase gräbt sich eine Schneehöhle, der Fuchs schnuppert vorbei, der Hase lugt heraus | Opus 5.5 | gebaut |
-| 504 | tiger_schnee | WINTER_NEU | Tiere im Winterwald | Ein Tiger sieht zum ersten Mal Schnee, schnuppert, springt hinein und wälzt sich | Opus 5.5 | gebaut |
-| 505 | schneemann_schatten | WINTER_NEU | Im verschneiten Dorf | Die Sonne kommt heraus, der Schneemann hüpft Stück für Stück in den Schatten des Baumes | Opus 5.5 | gebaut |
-| 506 | rehkitz_spiel | WINTER_NEU | Tiere im Winterwald | Zwei junge Rehe springen im Schnee übermütig umeinander, bis die Mutter ruft | Opus 5.5 | gebaut |
-| 507 | schneemann_hut | WINTER_NEU | Kinder im Schnee | Der Wind weht dem Schneemann den Hut fort, ein Kind rennt hinterher, der Hut landet auf dem Hund | Opus 5.5 | gebaut |
-| 508 | welpe_versinkt | WINTER_NEU | Kinder im Schnee | Der Welpe springt in den Schneehaufen und verschwindet, nur der Schwanz wedelt heraus | Opus 5.5 | gebaut |
-| 509 | schwein_schnee | WINTER_NEU | Auf dem Bauernhof | Das Hausschwein entdeckt den Schnee und suhlt sich darin wie im Schlamm | Opus 5.5 | gebaut |
-| 510 | pferdedecke | WINTER_NEU | Auf dem Bauernhof | Das Pferd bekommt seine Winterdecke, schüttelt sich, und der Schnee fliegt auf den Stallburschen | Opus 5.5 | gebaut |
-| 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | gebaut |
-| 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | gebaut |
-| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | gebaut |
-| 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | gebaut |
-| 515 | nikolaus_opa | FEST_NEU | Weihnachtsstube | Der Nikolaus verliert beim Bücken den Bart, das Kind erkennt Opa und zwinkert ihm zu | Opus 5.5 | gebaut |
-| 516 | sterne_putzen | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne am Himmel, einer funkelt danach heller als alle anderen | Opus 5.5 | gebaut |
-| 517 | zapfenwichtel | FEST_NEU | Weihnachtsstube | Die Kinder basteln aus Tannenzapfen Wichtel, einer wird lebendig und hüpft davon | Opus 5.5 | gebaut |
-| 518 | kekse_zaehlen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann zählt die Kekse auf dem Teller, einer fehlt, ein Wichtel hat Krümel am Mund | Opus 5.5 | gebaut |
-| 519 | schneeflocke_einzeln | FEST_NEU | Am Himmel | Eine einzelne große Schneeflocke schwebt herab, dreht sich und landet sacht auf der Nase des Kindes | Opus 5.5 | gebaut |
+| 470 | wm_heimkehr | WEIHNACHT_NEU | Beim Weihnachtsmann | Am Weihnachtsmorgen landet der leere Schlitten am Nordpol, die Wichtel jubeln, der Weihnachtsmann schläft im Stehen ein | Opus 5.5 | eingespielt |
+| 471 | weihnachtsschnee | WEIHNACHT_NEU | Im verschneiten Dorf | Am ersten Feiertag fällt endlich Schnee, die Kinder rennen hinaus und fangen Flocken | Opus 5.5 | eingespielt |
+| 472 | neue_ski | WEIHNACHT_NEU | Kinder im Schnee | Das Kind probiert die neuen Ski im Garten aus, kommt einen Meter weit und rutscht rückwärts zurück | Opus 5.5 | eingespielt |
+| 473 | schlitten_einweihen | WEIHNACHT_NEU | Kinder im Schnee | Der neue Schlitten wird eingeweiht: Papa fährt zuerst und landet im Schneehaufen, die Kinder jubeln | Opus 5.5 | eingespielt |
+| 474 | verdauungsspaziergang | WEIHNACHT_NEU | Weihnachtstage | Nach dem Festessen zieht der Hund die ganze Familie durch den Schnee, Opa trottet hinterher | Opus 5.5 | eingespielt |
+| 475 | katze_schleife | WEIHNACHT_NEU | Weihnachtstage | Die Katze spielt mit der Geschenkschleife und wickelt sich darin ein, bis sie selbst aussieht wie ein Paket | Opus 5.5 | eingespielt |
+| 476 | engel_feierabend | WEIHNACHT_NEU | Am Himmel | Nach der Heiligen Nacht legen sich die Engel auf eine Wolke und schlafen, einer schnarcht Sternchen | Opus 5.5 | eingespielt |
+| 477 | krippenbesuch | WEIHNACHT_NEU | Heilige Nacht | Hase, Fuchs und Schaf kommen in der Nacht in den Stall und legen sich friedlich zur Krippe | Opus 5.5 | eingespielt |
+| 478 | schneemann_moehre | WEIHNACHT_NEU | Im verschneiten Dorf | Am Weihnachtsmorgen liegt beim Schneemann ein Geschenk: eine neue, prächtige Möhre | Opus 5.5 | eingespielt |
+| 479 | wm_fussbad | WEIHNACHT_NEU | Beim Weihnachtsmann | Zu Hause zieht der Weihnachtsmann die Stiefel aus und stellt die Füße ins dampfende Wasser | Opus 5.5 | eingespielt |
+| 480 | bratenduft | WEIHNACHT_NEU | Weihnachtstage | Der Bratenduft zieht durchs Haus, Hund und Katze schweben ihm mit der Nase voran in die Küche nach | Opus 5.5 | eingespielt |
+| 481 | teddy_adoptiert | WEIHNACHT_NEU | Weihnachtstage | Der Hund schleppt den neuen Teddy des Kindes in sein Körbchen und kuschelt sich an ihn | Opus 5.5 | eingespielt |
+| 482 | opa_eisenbahn | WEIHNACHT_NEU | Weihnachtstage | Opa spielt nachts heimlich mit der neuen Eisenbahn des Enkels, da geht das Licht an | Opus 5.5 | eingespielt |
+| 483 | strickpullis | WEIHNACHT_NEU | Weihnachtstage | Oma schenkt allen denselben gestrickten Pulli, am Ende trägt ihn auch der Hund | Opus 5.5 | eingespielt |
+| 484 | waldtiere_feuerwerk | SILVESTER_NEU | Silvesternacht | Reh, Hase und Fuchs sitzen auf dem Hügel und schauen dem Feuerwerk im Tal zu | Opus 5.5 | eingespielt |
+| 485 | schneemann_wunderkerze | SILVESTER_NEU | Silvesternacht | Der Schneemann hält eine Wunderkerze, sie sprüht so lange, bis ihm die Möhrennase abtaut | Opus 5.5 | eingespielt |
+| 486 | feuerwerk_eis | SILVESTER_NEU | Silvesternacht | Ein Paar läuft um Mitternacht Schlittschuh auf dem See, das Feuerwerk spiegelt sich im Eis | Opus 5.5 | eingespielt |
+| 487 | wunderkerzen_welle | SILVESTER_NEU | Silvesternacht | Die Kinder stehen in einer Reihe und zünden nacheinander ihre Wunderkerzen an, eine Lichterwelle läuft hin und her | Opus 5.5 | eingespielt |
+| 488 | tischbombe | SILVESTER_NEU | Silvesterabend | Die Tischbombe platzt, Hütchen und Tröten fliegen, die Katze trägt plötzlich einen Hut | Opus 5.5 | eingespielt |
+| 489 | silvesterschnee | SILVESTER_NEU | Silvesternacht | Um Mitternacht beginnt es zu schneien, die Raketen steigen durch die Flocken | Opus 5.5 | eingespielt |
+| 490 | neujahrskonzert | SILVESTER_NEU | Neujahr | Am Neujahrsmittag klatscht die Familie vor dem Fernseher im Takt, der Hund wedelt mit | Opus 5.5 | eingespielt |
+| 491 | letzte_sonne | SILVESTER_NEU | Zwischen den Jahren | Die letzte Sonne des Jahres geht hinter den Bergen unter, ein Wanderer winkt ihr nach | Opus 5.5 | eingespielt |
+| 492 | raketenkiste | SILVESTER_NEU | Silvesternacht | Opa stolpert mit der Raketenkiste, alle Raketen liegen im Schnee, der Hund apportiert eine | Opus 5.5 | eingespielt |
+| 493 | pinguin_silvester | SILVESTER_NEU | Silvesternacht | Am Südpol feiern die Pinguine Silvester, aus dem Eisloch springen Fische als Konfetti | Opus 5.5 | eingespielt |
+| 494 | nordlicht_neujahr | SILVESTER_NEU | Silvesternacht | Eisbären schauen dem Nordlicht zu, um Mitternacht mischt sich ein Feuerwerk hinein | Opus 5.5 | eingespielt |
+| 495 | boeller_faehnchen | SILVESTER_NEU | Silvesternacht | Der Nachbar zündet den größten Kracher der Straße, heraus kommt nur ein kleines Fähnchen mit der neuen Jahreszahl | Opus 5.5 | eingespielt |
+| 496 | jahreskerze | SILVESTER_NEU | Silvesternacht | Um Mitternacht pustet die Familie die Kerze des alten Jahres aus und zündet eine neue an | Opus 5.5 | eingespielt |
+| 497 | ueber_den_zaun | SILVESTER_NEU | Silvesternacht | Zwei Nachbarn stoßen über den Gartenzaun an, die Gläser klingen, der Schnee rutscht vom Zaun | Opus 5.5 | eingespielt |
+| 498 | schneewipfel | WINTER_NEU | Tiere im Winterwald | Das Eichhörnchen springt von Tanne zu Tanne, jedes Mal fällt Schnee herab und begräbt den Fuchs darunter | Opus 5.5 | eingespielt |
+| 499 | eishockey_teich | WINTER_NEU | Kinder im Schnee | Kinder spielen Eishockey auf dem Teich, der Puck fliegt in den Schnee, der Hund bringt ihn zurück | Opus 5.5 | eingespielt |
+| 500 | baum_schuetteln | WINTER_NEU | Kinder im Schnee | Das Kind schüttelt den verschneiten Baum, der ganze Schnee fällt auf Papa | Opus 5.5 | eingespielt |
+| 501 | vogeltraenke | WINTER_NEU | Tiere im Winterwald | Ein Spatz will baden, doch die Vogeltränke ist gefroren, er schlittert über das Eis | Opus 5.5 | eingespielt |
+| 502 | hundegespann | WINTER_NEU | Im hohen Norden | Das Hundegespann wartet ungeduldig, beim Startsignal springen alle los, der Fahrer fällt hinten herunter | Opus 5.5 | eingespielt |
+| 503 | hase_schneehoehle | WINTER_NEU | Tiere im Winterwald | Der Hase gräbt sich eine Schneehöhle, der Fuchs schnuppert vorbei, der Hase lugt heraus | Opus 5.5 | eingespielt |
+| 504 | tiger_schnee | WINTER_NEU | Tiere im Winterwald | Ein Tiger sieht zum ersten Mal Schnee, schnuppert, springt hinein und wälzt sich | Opus 5.5 | eingespielt |
+| 505 | schneemann_schatten | WINTER_NEU | Im verschneiten Dorf | Die Sonne kommt heraus, der Schneemann hüpft Stück für Stück in den Schatten des Baumes | Opus 5.5 | eingespielt |
+| 506 | rehkitz_spiel | WINTER_NEU | Tiere im Winterwald | Zwei junge Rehe springen im Schnee übermütig umeinander, bis die Mutter ruft | Opus 5.5 | eingespielt |
+| 507 | schneemann_hut | WINTER_NEU | Kinder im Schnee | Der Wind weht dem Schneemann den Hut fort, ein Kind rennt hinterher, der Hut landet auf dem Hund | Opus 5.5 | eingespielt |
+| 508 | welpe_versinkt | WINTER_NEU | Kinder im Schnee | Der Welpe springt in den Schneehaufen und verschwindet, nur der Schwanz wedelt heraus | Opus 5.5 | eingespielt |
+| 509 | schwein_schnee | WINTER_NEU | Auf dem Bauernhof | Das Hausschwein entdeckt den Schnee und suhlt sich darin wie im Schlamm | Opus 5.5 | eingespielt |
+| 510 | pferdedecke | WINTER_NEU | Auf dem Bauernhof | Das Pferd bekommt seine Winterdecke, schüttelt sich, und der Schnee fliegt auf den Stallburschen | Opus 5.5 | eingespielt |
+| 511 | wichtel_kufen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wachsen die Kufen des Schlittens so gut, dass er ohne den Weihnachtsmann davonsaust | Opus 5.5 | eingespielt |
+| 512 | engel_backen | FEST_NEU | Am Himmel | Engel backen auf der Wolke Plätzchen, das Mehl rieselt als Schnee auf die Erde | Opus 5.5 | eingespielt |
+| 513 | lebendiger_advent | FEST_NEU | Im verschneiten Dorf | Lebendiger Adventskalender: jeden Abend leuchtet ein Fenster mehr, die Nachbarn singen davor | Opus 5.5 | eingespielt |
+| 514 | wichtel_streik | FEST_NEU | Beim Weihnachtsmann | Die Wichtel legen das Werkzeug nieder, erst ein Tablett Kakao bringt die Werkstatt wieder in Gang | Opus 5.5 | eingespielt |
+| 515 | nikolaus_opa | FEST_NEU | Weihnachtsstube | Der Nikolaus verliert beim Bücken den Bart, das Kind erkennt Opa und zwinkert ihm zu | Opus 5.5 | eingespielt |
+| 516 | sterne_putzen | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne am Himmel, einer funkelt danach heller als alle anderen | Opus 5.5 | eingespielt |
+| 517 | zapfenwichtel | FEST_NEU | Weihnachtsstube | Die Kinder basteln aus Tannenzapfen Wichtel, einer wird lebendig und hüpft davon | Opus 5.5 | eingespielt |
+| 518 | kekse_zaehlen | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann zählt die Kekse auf dem Teller, einer fehlt, ein Wichtel hat Krümel am Mund | Opus 5.5 | eingespielt |
+| 519 | schneeflocke_einzeln | FEST_NEU | Am Himmel | Eine einzelne große Schneeflocke schwebt herab, dreht sich und landet sacht auf der Nase des Kindes | Opus 5.5 | eingespielt |
 
 ## Heimat-Ergänzung (13.12.2026): Schwarzwald und Breisgau
 
@@ -651,36 +651,36 @@ die übrigen werden gelöscht (Stand „verworfen“).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 536 | adventskranz_wind | FEST_NEU | Weihnachtsstube | Ein Windstoß bläst die Adventskerzen aus, das Kind zündet sie wieder an, die Katze pustet sie erneut aus | Opus 5.5 | gebaut |
-| 537 | geschenk_im_geschenk | WEIHNACHT_NEU | Weihnachtstage | Im großen Geschenk steckt ein kleineres, darin ein noch kleineres, zum Schluss ein einzelnes Bonbon | Opus 5.5 | gebaut |
-| 538 | brille_auf_dem_kopf | WEIHNACHT_NEU | Beim Weihnachtsmann | Der Weihnachtsmann sucht überall seine Brille, ein Wichtel zeigt: sie sitzt auf seinem Kopf | Opus 5.5 | gebaut |
-| 539 | komet_stall | WEIHNACHT_NEU | Am Himmel | Ein Komet zieht über den Nachthimmel und bleibt über dem Stall stehen, die Hirten folgen ihm | Opus 5.5 | gebaut |
-| 540 | pyramide_hebt_ab | FEST_NEU | Weihnachtsstube | Die Weihnachtspyramide dreht sich immer schneller und hebt ab wie ein Hubschrauber | Opus 5.5 | gebaut |
-| 541 | pfotenkeks | FEST_NEU | Weihnachtsbäckerei | Das Kind sticht Plätzchen aus, die Katze tritt in den Teig, der schönste Keks hat einen Pfotenabdruck | Opus 5.5 | gebaut |
-| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | gebaut |
-| 543 | sack_zu_schwer | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bekommt den Sack nicht hoch, alle Wichtel helfen, der Sack hebt sie alle mit | Opus 5.5 | gebaut |
-| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | gebaut |
-| 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | gebaut |
-| 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | gebaut |
-| 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | gebaut |
-| 548 | fuchs_eingerollt | WINTER_NEU | Tiere im Winterwald | Der Fuchs rollt sich ein, deckt sich mit dem Schwanz zu, und der Schnee deckt ihn ganz zu | Opus 5.5 | gebaut |
-| 549 | schattenspiel | WINTER_NEU | Weihnachtsstube | Im Kerzenschein macht das Kind Schattenfiguren an der Wand: Hase, Vogel, Hund | Opus 5.5 | gebaut |
-| 550 | bergecho | WINTER_NEU | In den Bergen | Das Kind ruft vom Gipfel, das Echo kommt dreimal zurück, das dritte Mal antwortet ein Steinbock | Opus 5.5 | gebaut |
-| 551 | marshmallows | WINTER_NEU | Kinder im Schnee | Am Lagerfeuer rösten die Kinder Marshmallows, einer fängt Feuer und wird ausgepustet | Opus 5.5 | gebaut |
-| 552 | dick_eingepackt | WINTER_NEU | Kinder im Schnee | Das Kind ist so dick eingepackt, dass es nicht mehr laufen kann und den Hang hinunterrollt | Opus 5.5 | gebaut |
-| 553 | fahrrad_schnee | WINTER_NEU | Im verschneiten Dorf | Ein Radfahrer fährt Schlangenlinien durch den Neuschnee und landet weich im Schneehaufen | Opus 5.5 | gebaut |
-| 554 | katze_fenster | WINTER_NEU | Weihnachtsstube | Die Katze sitzt am Fenster und tatzt nach den Schneeflocken auf der anderen Seite der Scheibe | Opus 5.5 | gebaut |
-| 555 | hamster_backen | WINTER_NEU | Tiere im Winterwald | Die Maus stopft sich für den Winter die Backen so voll, dass sie nicht mehr ins Loch passt | Opus 5.5 | gebaut |
-| 556 | feuerwerk_see | SILVESTER_NEU | Silvesternacht | Das Feuerwerk spiegelt sich im stillen See, die Ente schaut erst nach oben, dann nach unten | Opus 5.5 | gebaut |
-| 557 | zeiger_schieben | SILVESTER_NEU | Silvesternacht | Das Kind schiebt heimlich den Uhrzeiger vor, damit früher Mitternacht ist, Opa schiebt ihn zurück | Opus 5.5 | gebaut |
-| 558 | himmelsschrift | SILVESTER_NEU | Silvesternacht | Die Raketen schreiben „Prosit“ in Funken an den Himmel | Opus 5.5 | gebaut |
-| 559 | marienkaefer | SILVESTER_NEU | Silvesternacht | Ein Glücks-Marienkäfer fliegt durch das Zimmer und landet auf der Nase des Hundes | Opus 5.5 | gebaut |
-| 560 | partyhuetchen | SILVESTER_NEU | Silvesternacht | Alle setzen Partyhütchen auf, der Hund bekommt auch eines und frisst es auf | Opus 5.5 | gebaut |
-| 561 | neujahrspost | SILVESTER_NEU | Silvesternacht | Eine Taube bringt am Neujahrsmorgen eine Glückwunschkarte und klopft ans Fenster | Opus 5.5 | gebaut |
-| 562 | wunderkerzen_herz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein leuchtendes Herz in die Nacht | Opus 5.5 | gebaut |
-| 563 | jahreszeiten_rueckblick | SILVESTER_NEU | Silvesternacht | Zum Jahresende ziehen die Jahreszeiten noch einmal am Fenster vorbei: Blüten, Sonne, Laub, Schnee | Opus 5.5 | gebaut |
-| 564 | maus_rakete | SILVESTER_NEU | Silvesternacht | Die Maus zählt den Countdown für ihre eigene winzige Rakete, die puffend ein Fünkchen versprüht | Opus 5.5 | gebaut |
-| 565 | eisbaer_feuerwerk | SILVESTER_NEU | Im hohen Norden | Über dem Packeis leuchtet ein Feuerwerk, Eisbär und Junges schauen staunend nach oben | Opus 5.5 | gebaut |
+| 536 | adventskranz_wind | FEST_NEU | Weihnachtsstube | Ein Windstoß bläst die Adventskerzen aus, das Kind zündet sie wieder an, die Katze pustet sie erneut aus | Opus 5.5 | eingespielt |
+| 537 | geschenk_im_geschenk | WEIHNACHT_NEU | Weihnachtstage | Im großen Geschenk steckt ein kleineres, darin ein noch kleineres, zum Schluss ein einzelnes Bonbon | Opus 5.5 | eingespielt |
+| 538 | brille_auf_dem_kopf | WEIHNACHT_NEU | Beim Weihnachtsmann | Der Weihnachtsmann sucht überall seine Brille, ein Wichtel zeigt: sie sitzt auf seinem Kopf | Opus 5.5 | eingespielt |
+| 539 | komet_stall | WEIHNACHT_NEU | Am Himmel | Ein Komet zieht über den Nachthimmel und bleibt über dem Stall stehen, die Hirten folgen ihm | Opus 5.5 | eingespielt |
+| 540 | pyramide_hebt_ab | FEST_NEU | Weihnachtsstube | Die Weihnachtspyramide dreht sich immer schneller und hebt ab wie ein Hubschrauber | Opus 5.5 | eingespielt |
+| 541 | pfotenkeks | FEST_NEU | Weihnachtsbäckerei | Das Kind sticht Plätzchen aus, die Katze tritt in den Teig, der schönste Keks hat einen Pfotenabdruck | Opus 5.5 | eingespielt |
+| 542 | baumspitze_engel | WEIHNACHT_NEU | Weihnachtsstube | Die Baumspitze fehlt, da setzt sich ein kleiner echter Engel oben auf den Baum | Opus 5.5 | eingespielt |
+| 543 | sack_zu_schwer | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann bekommt den Sack nicht hoch, alle Wichtel helfen, der Sack hebt sie alle mit | Opus 5.5 | eingespielt |
+| 544 | hund_tanne | WEIHNACHT_NEU | Weihnachtsstube | Der Hund schnüffelt am frisch aufgestellten Baum und niest, dass die Kugeln wackeln | Opus 5.5 | eingespielt |
+| 545 | kerzenrennen | FEST_NEU | Weihnachtsstube | Vier Kerzen brennen um die Wette herunter, die kleinste hält am längsten durch | Opus 5.5 | eingespielt |
+| 546 | vogelscheuche | WINTER_NEU | Auf dem Bauernhof | Die Vogelscheuche im Schnee bekommt eine Mütze, sofort setzen sich drei Krähen darauf | Opus 5.5 | eingespielt |
+| 547 | rauchtiere | WINTER_NEU | Im verschneiten Dorf | Der Rauch aus dem Schornstein formt sich zu einem Hasen, einem Fisch und einem Vogel | Opus 5.5 | eingespielt |
+| 548 | fuchs_eingerollt | WINTER_NEU | Tiere im Winterwald | Der Fuchs rollt sich ein, deckt sich mit dem Schwanz zu, und der Schnee deckt ihn ganz zu | Opus 5.5 | eingespielt |
+| 549 | schattenspiel | WINTER_NEU | Weihnachtsstube | Im Kerzenschein macht das Kind Schattenfiguren an der Wand: Hase, Vogel, Hund | Opus 5.5 | eingespielt |
+| 550 | bergecho | WINTER_NEU | In den Bergen | Das Kind ruft vom Gipfel, das Echo kommt dreimal zurück, das dritte Mal antwortet ein Steinbock | Opus 5.5 | eingespielt |
+| 551 | marshmallows | WINTER_NEU | Kinder im Schnee | Am Lagerfeuer rösten die Kinder Marshmallows, einer fängt Feuer und wird ausgepustet | Opus 5.5 | eingespielt |
+| 552 | dick_eingepackt | WINTER_NEU | Kinder im Schnee | Das Kind ist so dick eingepackt, dass es nicht mehr laufen kann und den Hang hinunterrollt | Opus 5.5 | eingespielt |
+| 553 | fahrrad_schnee | WINTER_NEU | Im verschneiten Dorf | Ein Radfahrer fährt Schlangenlinien durch den Neuschnee und landet weich im Schneehaufen | Opus 5.5 | eingespielt |
+| 554 | katze_fenster | WINTER_NEU | Weihnachtsstube | Die Katze sitzt am Fenster und tatzt nach den Schneeflocken auf der anderen Seite der Scheibe | Opus 5.5 | eingespielt |
+| 555 | hamster_backen | WINTER_NEU | Tiere im Winterwald | Die Maus stopft sich für den Winter die Backen so voll, dass sie nicht mehr ins Loch passt | Opus 5.5 | eingespielt |
+| 556 | feuerwerk_see | SILVESTER_NEU | Silvesternacht | Das Feuerwerk spiegelt sich im stillen See, die Ente schaut erst nach oben, dann nach unten | Opus 5.5 | eingespielt |
+| 557 | zeiger_schieben | SILVESTER_NEU | Silvesternacht | Das Kind schiebt heimlich den Uhrzeiger vor, damit früher Mitternacht ist, Opa schiebt ihn zurück | Opus 5.5 | eingespielt |
+| 558 | himmelsschrift | SILVESTER_NEU | Silvesternacht | Die Raketen schreiben „Prosit“ in Funken an den Himmel | Opus 5.5 | eingespielt |
+| 559 | marienkaefer | SILVESTER_NEU | Silvesternacht | Ein Glücks-Marienkäfer fliegt durch das Zimmer und landet auf der Nase des Hundes | Opus 5.5 | eingespielt |
+| 560 | partyhuetchen | SILVESTER_NEU | Silvesternacht | Alle setzen Partyhütchen auf, der Hund bekommt auch eines und frisst es auf | Opus 5.5 | eingespielt |
+| 561 | neujahrspost | SILVESTER_NEU | Silvesternacht | Eine Taube bringt am Neujahrsmorgen eine Glückwunschkarte und klopft ans Fenster | Opus 5.5 | eingespielt |
+| 562 | wunderkerzen_herz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein leuchtendes Herz in die Nacht | Opus 5.5 | eingespielt |
+| 563 | jahreszeiten_rueckblick | SILVESTER_NEU | Silvesternacht | Zum Jahresende ziehen die Jahreszeiten noch einmal am Fenster vorbei: Blüten, Sonne, Laub, Schnee | Opus 5.5 | eingespielt |
+| 564 | maus_rakete | SILVESTER_NEU | Silvesternacht | Die Maus zählt den Countdown für ihre eigene winzige Rakete, die puffend ein Fünkchen versprüht | Opus 5.5 | eingespielt |
+| 565 | eisbaer_feuerwerk | SILVESTER_NEU | Im hohen Norden | Über dem Packeis leuchtet ein Feuerwerk, Eisbär und Junges schauen staunend nach oben | Opus 5.5 | eingespielt |
 
 ## Zwölfte Welle (13.12.2026): für die nächste Saison
 
@@ -689,36 +689,36 @@ die übrigen werden gelöscht (Stand „verworfen“).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 566 | geschenk_lasso | FEST_NEU | Beim Weihnachtsmann | Ein Geschenk hüpft vom Schlitten und rennt davon, ein Wichtel fängt es mit dem Lasso aus Geschenkband | Opus 5.5 | gebaut |
-| 567 | schlittenstau | WEIHNACHT_NEU | Am Himmel | Über den Dächern stauen sich die Schlitten, ein Engel regelt mit der Kelle den Verkehr | Opus 5.5 | gebaut |
-| 568 | gelaenderrutsche | WEIHNACHT_NEU | Weihnachtsstube | Ein Wichtel rutscht das Treppengeländer hinunter und landet mitten im Geschenkeberg | Opus 5.5 | gebaut |
-| 569 | eule_im_baum | WEIHNACHT_NEU | Weihnachtsstube | Eine Eule fliegt durchs offene Fenster und setzt sich als Schmuck in den Christbaum | Opus 5.5 | gebaut |
-| 570 | wolkenbus | FEST_NEU | Am Himmel | Zwei Engel warten an der Wolkenhaltestelle, ein Wolkenbus holt sie ab | Opus 5.5 | gebaut |
-| 571 | geschenk_fallschirm | WEIHNACHT_NEU | Im verschneiten Dorf | Die Geschenke schweben an kleinen Fallschirmen in die Schornsteine, eines landet im Baum | Opus 5.5 | gebaut |
-| 572 | wichtel_inventur | FEST_NEU | Beim Weihnachtsmann | Der Wichtel zählt das Spielzeug im Regal, jedes Mal fehlt eins, der Teddy versteckt sich dahinter | Opus 5.5 | gebaut |
-| 573 | flaschenpost | FEST_NEU | Im hohen Norden | Ein Wunschzettel treibt als Flaschenpost durchs Eismeer, die Robbe bringt ihn zum Nordpol | Opus 5.5 | gebaut |
-| 574 | waldchor | FEST_NEU | Tiere im Winterwald | Die Tiere im Wald singen zur Laterne ein Adventslied, der Uhu gibt den Ton an | Opus 5.5 | gebaut |
-| 575 | lichterboot | FEST_NEU | Im verschneiten Dorf | Ein Boot mit Lichterkette fährt über den dunklen See, die Lichter spiegeln sich im Wasser | Opus 5.5 | gebaut |
-| 576 | holzhacken | WINTER_NEU | Auf dem Bauernhof | Opa spaltet Holz für den Ofen, der Hund apportiert jedes Scheit zurück zum Hackklotz | Opus 5.5 | gebaut |
-| 577 | dosenwerfen | WINTER_NEU | Kinder im Schnee | Die Kinder werfen mit Schneebällen auf einen Dosenturm, der letzte Wurf trifft den Schneemann | Opus 5.5 | gebaut |
-| 578 | thermoskanne | WINTER_NEU | Tiere im Winterwald | Der Wanderer macht Rast mit heißem Tee, ein Eichhörnchen setzt sich dazu und wärmt die Pfoten | Opus 5.5 | gebaut |
-| 579 | schirm_schnee | WINTER_NEU | Im verschneiten Dorf | Das Kind läuft mit Regenschirm durch den Schnee, der Schirm wird immer schwerer, bis er zuklappt | Opus 5.5 | gebaut |
-| 580 | schneemann_wettbau | WINTER_NEU | Kinder im Schnee | Zwei Kinder bauen um die Wette, eines einen Riesen, das andere einen winzigen Schneemann | Opus 5.5 | gebaut |
-| 581 | ast_balance | WINTER_NEU | Tiere im Winterwald | Die Katze balanciert über einen verschneiten Ast, bei jedem Schritt rieselt Schnee herunter | Opus 5.5 | gebaut |
-| 582 | bagger_schnee | WINTER_NEU | Im verschneiten Dorf | Der kleine Bagger schiebt den Schnee zusammen, die Kinder bauen daraus eine Burg | Opus 5.5 | gebaut |
-| 583 | nachtzug | WINTER_NEU | Am Himmel | Der Nachtzug fährt mit hellen Fenstern durch die verschneite Landschaft, in einem winkt ein Kind | Opus 5.5 | gebaut |
-| 584 | baumhaus | WINTER_NEU | Kinder im Schnee | Im verschneiten Baumhaus leuchtet eine Laterne, die Kinder lassen einen Korb mit Keksen herunter | Opus 5.5 | gebaut |
-| 585 | zaunkoenig | WINTER_NEU | Tiere im Winterwald | Der kleine Zaunkönig singt so laut vom Pfosten, dass der Schnee vom Zaun rieselt | Opus 5.5 | gebaut |
-| 586 | fontaene | SILVESTER_NEU | Silvesternacht | Eine Feuerwerksfontäne sprüht auf dem Hof, die Kinder tanzen im Kreis darum | Opus 5.5 | gebaut |
-| 587 | hufeisen | SILVESTER_NEU | Silvesternacht | Das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür | Opus 5.5 | gebaut |
-| 588 | linsensuppe | SILVESTER_NEU | Silvesternacht | Zu Neujahr gibt es Linsensuppe, jede Linse wird im Löffel zu einem glänzenden Taler | Opus 5.5 | gebaut |
-| 589 | schneeball_mitternacht | SILVESTER_NEU | Silvesternacht | Um Mitternacht werfen alle Schneebälle in die Luft statt Raketen, es regnet Schnee | Opus 5.5 | gebaut |
-| 590 | knicklichter | SILVESTER_NEU | Silvesternacht | Die Kinder knicken Leuchtstäbe und tanzen mit bunten Lichtern durch die Nacht | Opus 5.5 | gebaut |
-| 591 | wolke_im_weg | SILVESTER_NEU | Silvesternacht | Eine Wolke verdeckt das Feuerwerk, der Wind pustet sie weg, gerade rechtzeitig zum größten Knall | Opus 5.5 | gebaut |
-| 592 | kuchen_wunderkerze | SILVESTER_NEU | Silvesternacht | Auf der Silvestertorte brennen Wunderkerzen, die Katze schaut gebannt zu | Opus 5.5 | gebaut |
-| 593 | kuckuck_mitternacht | SILVESTER_NEU | Silvesternacht | Die Kuckucksuhr schlägt Mitternacht, der Kuckuck trägt ein Partyhütchen und wirft Konfetti | Opus 5.5 | gebaut |
-| 594 | glueckspfennig | SILVESTER_NEU | Silvesternacht | Das Kind findet einen Glückspfennig im Schnee, ein Rabe will ihn stibitzen | Opus 5.5 | gebaut |
-| 595 | feuerkorb | SILVESTER_NEU | Silvesternacht | Die Nachbarn stehen um den Feuerkorb, Funken steigen in den Himmel, der Hund wärmt sich die Pfoten | Opus 5.5 | gebaut |
+| 566 | geschenk_lasso | FEST_NEU | Beim Weihnachtsmann | Ein Geschenk hüpft vom Schlitten und rennt davon, ein Wichtel fängt es mit dem Lasso aus Geschenkband | Opus 5.5 | eingespielt |
+| 567 | schlittenstau | WEIHNACHT_NEU | Am Himmel | Über den Dächern stauen sich die Schlitten, ein Engel regelt mit der Kelle den Verkehr | Opus 5.5 | eingespielt |
+| 568 | gelaenderrutsche | WEIHNACHT_NEU | Weihnachtsstube | Ein Wichtel rutscht das Treppengeländer hinunter und landet mitten im Geschenkeberg | Opus 5.5 | eingespielt |
+| 569 | eule_im_baum | WEIHNACHT_NEU | Weihnachtsstube | Eine Eule fliegt durchs offene Fenster und setzt sich als Schmuck in den Christbaum | Opus 5.5 | eingespielt |
+| 570 | wolkenbus | FEST_NEU | Am Himmel | Zwei Engel warten an der Wolkenhaltestelle, ein Wolkenbus holt sie ab | Opus 5.5 | eingespielt |
+| 571 | geschenk_fallschirm | WEIHNACHT_NEU | Im verschneiten Dorf | Die Geschenke schweben an kleinen Fallschirmen in die Schornsteine, eines landet im Baum | Opus 5.5 | eingespielt |
+| 572 | wichtel_inventur | FEST_NEU | Beim Weihnachtsmann | Der Wichtel zählt das Spielzeug im Regal, jedes Mal fehlt eins, der Teddy versteckt sich dahinter | Opus 5.5 | eingespielt |
+| 573 | flaschenpost | FEST_NEU | Im hohen Norden | Ein Wunschzettel treibt als Flaschenpost durchs Eismeer, die Robbe bringt ihn zum Nordpol | Opus 5.5 | eingespielt |
+| 574 | waldchor | FEST_NEU | Tiere im Winterwald | Die Tiere im Wald singen zur Laterne ein Adventslied, der Uhu gibt den Ton an | Opus 5.5 | eingespielt |
+| 575 | lichterboot | FEST_NEU | Im verschneiten Dorf | Ein Boot mit Lichterkette fährt über den dunklen See, die Lichter spiegeln sich im Wasser | Opus 5.5 | eingespielt |
+| 576 | holzhacken | WINTER_NEU | Auf dem Bauernhof | Opa spaltet Holz für den Ofen, der Hund apportiert jedes Scheit zurück zum Hackklotz | Opus 5.5 | eingespielt |
+| 577 | dosenwerfen | WINTER_NEU | Kinder im Schnee | Die Kinder werfen mit Schneebällen auf einen Dosenturm, der letzte Wurf trifft den Schneemann | Opus 5.5 | eingespielt |
+| 578 | thermoskanne | WINTER_NEU | Tiere im Winterwald | Der Wanderer macht Rast mit heißem Tee, ein Eichhörnchen setzt sich dazu und wärmt die Pfoten | Opus 5.5 | eingespielt |
+| 579 | schirm_schnee | WINTER_NEU | Im verschneiten Dorf | Das Kind läuft mit Regenschirm durch den Schnee, der Schirm wird immer schwerer, bis er zuklappt | Opus 5.5 | eingespielt |
+| 580 | schneemann_wettbau | WINTER_NEU | Kinder im Schnee | Zwei Kinder bauen um die Wette, eines einen Riesen, das andere einen winzigen Schneemann | Opus 5.5 | eingespielt |
+| 581 | ast_balance | WINTER_NEU | Tiere im Winterwald | Die Katze balanciert über einen verschneiten Ast, bei jedem Schritt rieselt Schnee herunter | Opus 5.5 | eingespielt |
+| 582 | bagger_schnee | WINTER_NEU | Im verschneiten Dorf | Der kleine Bagger schiebt den Schnee zusammen, die Kinder bauen daraus eine Burg | Opus 5.5 | eingespielt |
+| 583 | nachtzug | WINTER_NEU | Am Himmel | Der Nachtzug fährt mit hellen Fenstern durch die verschneite Landschaft, in einem winkt ein Kind | Opus 5.5 | eingespielt |
+| 584 | baumhaus | WINTER_NEU | Kinder im Schnee | Im verschneiten Baumhaus leuchtet eine Laterne, die Kinder lassen einen Korb mit Keksen herunter | Opus 5.5 | eingespielt |
+| 585 | zaunkoenig | WINTER_NEU | Tiere im Winterwald | Der kleine Zaunkönig singt so laut vom Pfosten, dass der Schnee vom Zaun rieselt | Opus 5.5 | eingespielt |
+| 586 | fontaene | SILVESTER_NEU | Silvesternacht | Eine Feuerwerksfontäne sprüht auf dem Hof, die Kinder tanzen im Kreis darum | Opus 5.5 | eingespielt |
+| 587 | hufeisen | SILVESTER_NEU | Silvesternacht | Das Pferd verliert ein Hufeisen, das Kind hängt es als Glücksbringer über die Stalltür | Opus 5.5 | eingespielt |
+| 588 | linsensuppe | SILVESTER_NEU | Silvesternacht | Zu Neujahr gibt es Linsensuppe, jede Linse wird im Löffel zu einem glänzenden Taler | Opus 5.5 | eingespielt |
+| 589 | schneeball_mitternacht | SILVESTER_NEU | Silvesternacht | Um Mitternacht werfen alle Schneebälle in die Luft statt Raketen, es regnet Schnee | Opus 5.5 | eingespielt |
+| 590 | knicklichter | SILVESTER_NEU | Silvesternacht | Die Kinder knicken Leuchtstäbe und tanzen mit bunten Lichtern durch die Nacht | Opus 5.5 | eingespielt |
+| 591 | wolke_im_weg | SILVESTER_NEU | Silvesternacht | Eine Wolke verdeckt das Feuerwerk, der Wind pustet sie weg, gerade rechtzeitig zum größten Knall | Opus 5.5 | eingespielt |
+| 592 | kuchen_wunderkerze | SILVESTER_NEU | Silvesternacht | Auf der Silvestertorte brennen Wunderkerzen, die Katze schaut gebannt zu | Opus 5.5 | eingespielt |
+| 593 | kuckuck_mitternacht | SILVESTER_NEU | Silvesternacht | Die Kuckucksuhr schlägt Mitternacht, der Kuckuck trägt ein Partyhütchen und wirft Konfetti | Opus 5.5 | eingespielt |
+| 594 | glueckspfennig | SILVESTER_NEU | Silvesternacht | Das Kind findet einen Glückspfennig im Schnee, ein Rabe will ihn stibitzen | Opus 5.5 | eingespielt |
+| 595 | feuerkorb | SILVESTER_NEU | Silvesternacht | Die Nachbarn stehen um den Feuerkorb, Funken steigen in den Himmel, der Hund wärmt sich die Pfoten | Opus 5.5 | eingespielt |
 
 ## Dreizehnte Welle (13.12.2026): für die nächste Saison
 
@@ -727,37 +727,37 @@ die übrigen werden gelöscht (Stand „verworfen“).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 596 | sternputzer | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne mit dem Tuch, einer wird so blank, dass er davonhüpft | Opus 5.5 | gebaut |
-| 597 | rentier_niesen | FEST_NEU | Beim Weihnachtsmann | Das Rentier niest beim Abflug, alle Geschenke purzeln wieder aus dem Schlitten | Opus 5.5 | gebaut |
-| 598 | deckenbaum | WEIHNACHT_NEU | Weihnachtsstube | Der Christbaum ist zu hoch für die Stube, die Spitze biegt sich, der Stern rutscht der Katze auf den Kopf | Opus 5.5 | gebaut |
-| 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | gebaut |
-| 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | gebaut |
-| 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | gebaut |
-| 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | gebaut |
+| 596 | sternputzer | FEST_NEU | Am Himmel | Ein Engel poliert die Sterne mit dem Tuch, einer wird so blank, dass er davonhüpft | Opus 5.5 | eingespielt |
+| 597 | rentier_niesen | FEST_NEU | Beim Weihnachtsmann | Das Rentier niest beim Abflug, alle Geschenke purzeln wieder aus dem Schlitten | Opus 5.5 | eingespielt |
+| 598 | deckenbaum | WEIHNACHT_NEU | Weihnachtsstube | Der Christbaum ist zu hoch für die Stube, die Spitze biegt sich, der Stern rutscht der Katze auf den Kopf | Opus 5.5 | eingespielt |
+| 599 | adventskerze_maus | WEIHNACHT_NEU | Weihnachtsstube | Eine Maus wärmt sich an der Adventskerze die Pfoten, der Kater tut so, als schliefe er | Opus 5.5 | eingespielt |
+| 600 | wunschzettel_wind | FEST_NEU | Im verschneiten Dorf | Der Wind reißt dem Kind den Wunschzettel weg, ein Rotkehlchen bringt ihn zum Weihnachtsmann | Opus 5.5 | eingespielt |
+| 601 | schneemann_geschenk | WEIHNACHT_NEU | Kinder im Schnee | Die Kinder legen dem Schneemann ein Geschenk hin, darin ist ein Schal, und er strahlt | Opus 5.5 | eingespielt |
+| 602 | lebkuchen_flucht | WEIHNACHT_NEU | Weihnachtsstube | Der Lebkuchenmann springt vom Blech und flieht, der Hund jagt ihn rund um den Baum | Opus 5.5 | eingespielt |
 | 603 | glockenseil | FEST_NEU | Im verschneiten Dorf | Der Wichtel zieht am Glockenseil und wird bei jedem Läuten mit in die Höhe gezogen | Opus 5.5 | verworfen |
-| 604 | krippe_schaf | FEST_NEU | Auf dem Bauernhof | Ein Schaf läuft der Krippe davon, der Hirte sucht es und findet es schlafend unterm Stern | Opus 5.5 | gebaut |
-| 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | gebaut |
+| 604 | krippe_schaf | FEST_NEU | Auf dem Bauernhof | Ein Schaf läuft der Krippe davon, der Hirte sucht es und findet es schlafend unterm Stern | Opus 5.5 | eingespielt |
+| 605 | riesenstiefel | WEIHNACHT_NEU | Im verschneiten Dorf | Das Kind stellt einen riesigen Stiefel vor die Tür, der Nikolaus passt fast selbst hinein | Opus 5.5 | eingespielt |
 | 606 | schneeengel_fliegt | WINTER_NEU | Kinder im Schnee | Die Kinder machen Schneeengel, als sie aufstehen, hebt einer der Engel ab und fliegt davon | Opus 5.5 | verworfen |
-| 607 | rutschkette | WINTER_NEU | Im hohen Norden | Der Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach und landen auf ihm | Opus 5.5 | gebaut |
-| 608 | spatzenkugel | WINTER_NEU | Tiere im Winterwald | Ein Spatz plustert sich in der Kälte zur Kugel auf und rollt vom Ast in den Schnee | Opus 5.5 | gebaut |
-| 609 | schattenspender | WINTER_NEU | Kinder im Schnee | Die Sonne kommt heraus, der Schneemann schwitzt, das Kind hält ihm einen Schirm als Schatten | Opus 5.5 | gebaut |
-| 610 | schneewehe_welpe | WINTER_NEU | Im hohen Norden | Der Husky wälzt sich im Schnee, der Welpe macht es nach und verschwindet ganz in der Schneewehe | Opus 5.5 | gebaut |
-| 611 | eisloch_otter | WINTER_NEU | Tiere im Winterwald | Der Eisvogel wartet geduldig am Eisloch, da taucht der Otter auf und schnappt ihm den Fisch weg | Opus 5.5 | gebaut |
-| 612 | spuren_im_kreis | WINTER_NEU | Kinder im Schnee | Das Kind folgt Fußspuren im Schnee, sie führen im Kreis und es merkt, dass es die eigenen sind | Opus 5.5 | gebaut |
-| 613 | hund_rodelt | WINTER_NEU | Kinder im Schnee | Der Hund zieht den Schlitten den Hang hinauf, hinunter fährt er selbst darin mit | Opus 5.5 | gebaut |
+| 607 | rutschkette | WINTER_NEU | Im hohen Norden | Der Eisbär rutscht auf dem Bauch den Hang hinunter, die Pinguine machen es nach und landen auf ihm | Opus 5.5 | eingespielt |
+| 608 | spatzenkugel | WINTER_NEU | Tiere im Winterwald | Ein Spatz plustert sich in der Kälte zur Kugel auf und rollt vom Ast in den Schnee | Opus 5.5 | eingespielt |
+| 609 | schattenspender | WINTER_NEU | Kinder im Schnee | Die Sonne kommt heraus, der Schneemann schwitzt, das Kind hält ihm einen Schirm als Schatten | Opus 5.5 | eingespielt |
+| 610 | schneewehe_welpe | WINTER_NEU | Im hohen Norden | Der Husky wälzt sich im Schnee, der Welpe macht es nach und verschwindet ganz in der Schneewehe | Opus 5.5 | eingespielt |
+| 611 | eisloch_otter | WINTER_NEU | Tiere im Winterwald | Der Eisvogel wartet geduldig am Eisloch, da taucht der Otter auf und schnappt ihm den Fisch weg | Opus 5.5 | eingespielt |
+| 612 | spuren_im_kreis | WINTER_NEU | Kinder im Schnee | Das Kind folgt Fußspuren im Schnee, sie führen im Kreis und es merkt, dass es die eigenen sind | Opus 5.5 | eingespielt |
+| 613 | hund_rodelt | WINTER_NEU | Kinder im Schnee | Der Hund zieht den Schlitten den Hang hinauf, hinunter fährt er selbst darin mit | Opus 5.5 | eingespielt |
 | 614 | pflug_ausweichen | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug kommt die Straße entlang, der Schneemann hüpft vorsichtig zur Seite | Opus 5.5 | verworfen |
 | 615 | gipfelplatz | WINTER_NEU | Tiere im Winterwald | Die Gämse springt mühsam auf den höchsten Felsen, oben sitzt schon ein Spatz | Opus 5.5 | verworfen |
-| 616 | zickzackrakete | SILVESTER_NEU | Silvesternacht | Eine Rakete fliegt im Zickzack, landet im Schneehaufen und zischt als Schneefontäne wieder heraus | Opus 5.5 | gebaut |
-| 617 | sprung_ins_neue_jahr | SILVESTER_NEU | Silvesternacht | Um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund springt zu spät | Opus 5.5 | gebaut |
-| 618 | funkenschnee | SILVESTER_NEU | Silvesternacht | Eine Rakete platzt, aber statt Funken rieseln Schneeflocken auf die staunenden Kinder | Opus 5.5 | gebaut |
-| 619 | katze_luftschlange | SILVESTER_NEU | Silvesternacht | Die Katze jagt eine Luftschlange und wickelt sich darin ein wie ein Geschenk | Opus 5.5 | gebaut |
-| 620 | schneemann_zylinder | SILVESTER_NEU | Silvesternacht | Um Mitternacht bekommt der Schneemann einen Zylinder und eine Wunderkerze, er wirkt ganz feierlich | Opus 5.5 | gebaut |
-| 621 | wunderkerzenherz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht, das Herz bleibt kurz in der Luft stehen | Opus 5.5 | gebaut |
-| 622 | uhr_vorgestellt | SILVESTER_NEU | Silvesternacht | Opa stellt die große Uhr heimlich vor, die Kinder jubeln zu früh und gehen glücklich schlafen | Opus 5.5 | gebaut |
-| 623 | kleeblatt_jagd | SILVESTER_NEU | Silvesternacht | Ein Glücksklee weht über den Hof, alle jagen ihm nach, am Ende frisst ihn das Schwein | Opus 5.5 | gebaut |
-| 624 | ohren_zuhalten | SILVESTER_NEU | Silvesternacht | Die Rentiere schauen das Feuerwerk an, das große hält dem kleinen die Ohren mit dem Geweih zu | Opus 5.5 | gebaut |
-| 625 | rodeln_feuerwerk | SILVESTER_NEU | Silvesternacht | Gleich nach Mitternacht rodeln alle unter dem bunten Feuerwerk den Hang hinunter | Opus 5.5 | gebaut |
-| 626 | pudel_luki | WINTER_NEU | Im Schnee | Wunschmotiv: Der schwarze Pudel Luki (weiße Brust, Pfoten und Rutenspitze, blaues Geschirr) fängt einen Schneeball, springt kopfüber in eine Schneewehe, kommt schneeweiß heraus, schüttelt sein Frauchen mit türkiser Mütze nass und lässt sich kraulen | Opus 5.5 | gebaut |
+| 616 | zickzackrakete | SILVESTER_NEU | Silvesternacht | Eine Rakete fliegt im Zickzack, landet im Schneehaufen und zischt als Schneefontäne wieder heraus | Opus 5.5 | eingespielt |
+| 617 | sprung_ins_neue_jahr | SILVESTER_NEU | Silvesternacht | Um Mitternacht springen alle von der Bank ins neue Jahr, nur der Hund springt zu spät | Opus 5.5 | eingespielt |
+| 618 | funkenschnee | SILVESTER_NEU | Silvesternacht | Eine Rakete platzt, aber statt Funken rieseln Schneeflocken auf die staunenden Kinder | Opus 5.5 | eingespielt |
+| 619 | katze_luftschlange | SILVESTER_NEU | Silvesternacht | Die Katze jagt eine Luftschlange und wickelt sich darin ein wie ein Geschenk | Opus 5.5 | eingespielt |
+| 620 | schneemann_zylinder | SILVESTER_NEU | Silvesternacht | Um Mitternacht bekommt der Schneemann einen Zylinder und eine Wunderkerze, er wirkt ganz feierlich | Opus 5.5 | eingespielt |
+| 621 | wunderkerzenherz | SILVESTER_NEU | Silvesternacht | Zwei Kinder malen mit Wunderkerzen ein Herz in die Nacht, das Herz bleibt kurz in der Luft stehen | Opus 5.5 | eingespielt |
+| 622 | uhr_vorgestellt | SILVESTER_NEU | Silvesternacht | Opa stellt die große Uhr heimlich vor, die Kinder jubeln zu früh und gehen glücklich schlafen | Opus 5.5 | eingespielt |
+| 623 | kleeblatt_jagd | SILVESTER_NEU | Silvesternacht | Ein Glücksklee weht über den Hof, alle jagen ihm nach, am Ende frisst ihn das Schwein | Opus 5.5 | eingespielt |
+| 624 | ohren_zuhalten | SILVESTER_NEU | Silvesternacht | Die Rentiere schauen das Feuerwerk an, das große hält dem kleinen die Ohren mit dem Geweih zu | Opus 5.5 | eingespielt |
+| 625 | rodeln_feuerwerk | SILVESTER_NEU | Silvesternacht | Gleich nach Mitternacht rodeln alle unter dem bunten Feuerwerk den Hang hinunter | Opus 5.5 | eingespielt |
+| 626 | pudel_luki | WINTER_NEU | Im Schnee | Wunschmotiv: Der schwarze Pudel Luki (weiße Brust, Pfoten und Rutenspitze, blaues Geschirr) fängt einen Schneeball, springt kopfüber in eine Schneewehe, kommt schneeweiß heraus, schüttelt sein Frauchen mit türkiser Mütze nass und lässt sich kraulen | Opus 5.5 | eingespielt |
 
 ## Vierzehnte Welle (15.12.2026): für die nächste Saison
 
@@ -766,36 +766,36 @@ die übrigen werden gelöscht (Stand „verworfen“).
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 627 | sternhebe | FEST_NEU | Beim Weihnachtsmann | Der Wichtel reicht mit dem Stern nicht an die Baumspitze, das Rentier hebt ihn auf dem Rücken hoch, und der Stern sitzt | Opus 5.5 | gebaut |
-| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | gebaut |
-| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | gebaut |
-| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | gebaut |
-| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | gebaut |
-| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | gebaut |
-| 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | gebaut |
-| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | gebaut |
-| 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | gebaut |
+| 627 | sternhebe | FEST_NEU | Beim Weihnachtsmann | Der Wichtel reicht mit dem Stern nicht an die Baumspitze, das Rentier hebt ihn auf dem Rücken hoch, und der Stern sitzt | Opus 5.5 | eingespielt |
+| 628 | stiefelbote | WEIHNACHT_NEU | Im verschneiten Dorf | Der Nikolaus füllt den Stiefel vor der Tür, der Hund schnappt ihn und bringt ihn schwanzwedelnd dem Kind | Opus 5.5 | eingespielt |
+| 629 | paketwelpe | WEIHNACHT_NEU | Weihnachtsstube | Ein Paket unter dem Baum wackelt und hüpft, das Kind öffnet es, und ein Welpe springt heraus | Opus 5.5 | eingespielt |
+| 630 | baumglocke_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze stupst die Glocke am Baum an, sie klingelt, und das Rotkehlchen am Fenster singt zurück | Opus 5.5 | eingespielt |
+| 631 | teddy_waermt | WEIHNACHT_NEU | Weihnachtsstube | Eine frierende Maus schleicht unter den Baum und kuschelt sich an den Teddy, der sie zudeckt | Opus 5.5 | eingespielt |
+| 632 | schiefer_stern | WEIHNACHT_NEU | Weihnachtsstube | Der Stern auf der Baumspitze kippt immer wieder schief, der Wichtel richtet ihn, bis er aufgibt und der schiefe Stern am hellsten strahlt | Opus 5.5 | eingespielt |
+| 633 | engel_wecker | FEST_NEU | Am Himmel | Der Engel schläft auf dem Mond ein, ein Stern hüpft ihm auf die Nase, er schreckt auf und singt gleich los | Opus 5.5 | eingespielt |
+| 634 | drache_kerze | WEIHNACHT_NEU | Weihnachtsstube | Ein Luftzug bläst die Kerze aus, der kleine Drache haucht sie vorsichtig wieder an | Opus 5.5 | eingespielt |
+| 635 | schlittenschub | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsschlitten steckt im Schnee fest, alle schieben, er hebt ab und die Schieber purzeln in den Schnee | Opus 5.5 | eingespielt |
 | 636 | fingerzeig | FEST_NEU | Heilige Nacht | Der Hirte zeigt auf den Stern, die Schafe starren nur auf seinen Finger, bis das kleinste nach oben schaut | Opus 5.5 | verworfen |
-| 637 | pinguinkegeln | WINTER_NEU | Im hohen Norden | Die Robbe rollt einen Schneeball, die Pinguine purzeln wie Kegel und jubeln danach | Opus 5.5 | gebaut |
-| 638 | schwan_schlittert | WINTER_NEU | Tiere im Winterwald | Der Schwan landet auf dem zugefrorenen Teich und schlittert bis in den Schneehaufen am Ufer | Opus 5.5 | gebaut |
-| 639 | flockenfang_husky | WINTER_NEU | Im hohen Norden | Der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt, weil sie im Maul verschwunden ist | Opus 5.5 | gebaut |
-| 640 | schneekugel_rollt | WINTER_NEU | Kinder im Schnee | Die Kinder rollen eine Schneekugel, sie wird größer als sie und rollt allein davon | Opus 5.5 | gebaut |
-| 641 | reh_skispur | WINTER_NEU | Tiere im Winterwald | Der Skifahrer gleitet vorbei, das Reh läuft in seiner Spur hinterher und rutscht auf allen vieren | Opus 5.5 | gebaut |
+| 637 | pinguinkegeln | WINTER_NEU | Im hohen Norden | Die Robbe rollt einen Schneeball, die Pinguine purzeln wie Kegel und jubeln danach | Opus 5.5 | eingespielt |
+| 638 | schwan_schlittert | WINTER_NEU | Tiere im Winterwald | Der Schwan landet auf dem zugefrorenen Teich und schlittert bis in den Schneehaufen am Ufer | Opus 5.5 | eingespielt |
+| 639 | flockenfang_husky | WINTER_NEU | Im hohen Norden | Der Husky schnappt nach Schneeflocken, fängt eine und schaut verdutzt, weil sie im Maul verschwunden ist | Opus 5.5 | eingespielt |
+| 640 | schneekugel_rollt | WINTER_NEU | Kinder im Schnee | Die Kinder rollen eine Schneekugel, sie wird größer als sie und rollt allein davon | Opus 5.5 | eingespielt |
+| 641 | reh_skispur | WINTER_NEU | Tiere im Winterwald | Der Skifahrer gleitet vorbei, das Reh läuft in seiner Spur hinterher und rutscht auf allen vieren | Opus 5.5 | eingespielt |
 | 642 | eisbaer_kissen | WINTER_NEU | Im hohen Norden | Das Bärchen schläft auf der großen Eisbärin ein, sie hält still, und der Schnee deckt beide zu | Opus 5.5 | verworfen |
-| 643 | otterzug | WINTER_NEU | Tiere im Winterwald | Die Otter rutschen hintereinander wie ein Zug den Hang hinab, der letzte bleibt stecken und wird nachgeschoben | Opus 5.5 | gebaut |
-| 644 | spatz_hut | WINTER_NEU | Im verschneiten Dorf | Ein Spatz sitzt auf dem Hut des Wanderers, der sucht ihn überall, nur nicht auf dem eigenen Kopf | Opus 5.5 | gebaut |
-| 645 | luchs_schwanzmaus | WINTER_NEU | Tiere im Winterwald | Der Luchs schleicht einer Mausspur nach, die Maus sitzt die ganze Zeit auf seinem Rücken | Opus 5.5 | gebaut |
+| 643 | otterzug | WINTER_NEU | Tiere im Winterwald | Die Otter rutschen hintereinander wie ein Zug den Hang hinab, der letzte bleibt stecken und wird nachgeschoben | Opus 5.5 | eingespielt |
+| 644 | spatz_hut | WINTER_NEU | Im verschneiten Dorf | Ein Spatz sitzt auf dem Hut des Wanderers, der sucht ihn überall, nur nicht auf dem eigenen Kopf | Opus 5.5 | eingespielt |
+| 645 | luchs_schwanzmaus | WINTER_NEU | Tiere im Winterwald | Der Luchs schleicht einer Mausspur nach, die Maus sitzt die ganze Zeit auf seinem Rücken | Opus 5.5 | eingespielt |
 | 646 | pferd_moehre | WINTER_NEU | Kinder im Schnee | Das Pferd frisst dem Schneemann die Möhrennase weg, das Kind steckt ihm schnell eine neue an | Opus 5.5 | verworfen |
-| 647 | raketenmond | SILVESTER_NEU | Silvesternacht | Eine Rakete steigt bis zum Mond, der Mond niest, und es regnet Sterne | Opus 5.5 | gebaut |
-| 648 | schafe_wachbleiben | SILVESTER_NEU | Silvesternacht | Die Schafe wollen bis Mitternacht wach bleiben, eines nach dem anderen schläft ein, das Feuerwerk weckt alle | Opus 5.5 | gebaut |
-| 649 | glocke_weckt | SILVESTER_NEU | Silvesternacht | Die Kinder sind vor Mitternacht eingeschlafen, Opa läutet die Glocke, und alle springen jubelnd auf | Opus 5.5 | gebaut |
-| 650 | funkenfaenger | SILVESTER_NEU | Silvesternacht | Die Katze schaut der Wunderkerze zu und versucht mit der Tatze die Funken zu fangen | Opus 5.5 | gebaut |
-| 651 | luftschlangenschal | SILVESTER_NEU | Silvesternacht | Der Wichtel wirft eine Luftschlange, sie wickelt sich dem Schneemann um den Hals wie ein Schal | Opus 5.5 | gebaut |
-| 652 | laolapinguine | SILVESTER_NEU | Silvesternacht | Die Pinguine machen unter dem Feuerwerk eine Welle, nur der letzte ist eingeschlafen | Opus 5.5 | gebaut |
-| 653 | drachenfeuerwerk | SILVESTER_NEU | Silvesternacht | Der kleine Drache will auch ein Feuerwerk machen, erst kommt nur Rauch, dann ein bunter Stern | Opus 5.5 | gebaut |
-| 654 | konfettischuettler | SILVESTER_NEU | Silvesternacht | Konfetti regnet auf den Hund, er schüttelt sich, und alle um ihn herum sind bunt | Opus 5.5 | gebaut |
-| 655 | hasensprung_feuerwerk | SILVESTER_NEU | Silvesternacht | Der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | Opus 5.5 | gebaut |
-| 656 | verschlafener_waechter | SILVESTER_NEU | Silvesternacht | Der Nachtwächter verschläft Mitternacht auf der Bank, das Feuerwerk weckt ihn, und er läutet hastig hinterher | Opus 5.5 | gebaut |
+| 647 | raketenmond | SILVESTER_NEU | Silvesternacht | Eine Rakete steigt bis zum Mond, der Mond niest, und es regnet Sterne | Opus 5.5 | eingespielt |
+| 648 | schafe_wachbleiben | SILVESTER_NEU | Silvesternacht | Die Schafe wollen bis Mitternacht wach bleiben, eines nach dem anderen schläft ein, das Feuerwerk weckt alle | Opus 5.5 | eingespielt |
+| 649 | glocke_weckt | SILVESTER_NEU | Silvesternacht | Die Kinder sind vor Mitternacht eingeschlafen, Opa läutet die Glocke, und alle springen jubelnd auf | Opus 5.5 | eingespielt |
+| 650 | funkenfaenger | SILVESTER_NEU | Silvesternacht | Die Katze schaut der Wunderkerze zu und versucht mit der Tatze die Funken zu fangen | Opus 5.5 | eingespielt |
+| 651 | luftschlangenschal | SILVESTER_NEU | Silvesternacht | Der Wichtel wirft eine Luftschlange, sie wickelt sich dem Schneemann um den Hals wie ein Schal | Opus 5.5 | eingespielt |
+| 652 | laolapinguine | SILVESTER_NEU | Silvesternacht | Die Pinguine machen unter dem Feuerwerk eine Welle, nur der letzte ist eingeschlafen | Opus 5.5 | eingespielt |
+| 653 | drachenfeuerwerk | SILVESTER_NEU | Silvesternacht | Der kleine Drache will auch ein Feuerwerk machen, erst kommt nur Rauch, dann ein bunter Stern | Opus 5.5 | eingespielt |
+| 654 | konfettischuettler | SILVESTER_NEU | Silvesternacht | Konfetti regnet auf den Hund, er schüttelt sich, und alle um ihn herum sind bunt | Opus 5.5 | eingespielt |
+| 655 | hasensprung_feuerwerk | SILVESTER_NEU | Silvesternacht | Der Hase springt bei jeder Rakete hoch, beim großen Knall am höchsten | Opus 5.5 | eingespielt |
+| 656 | verschlafener_waechter | SILVESTER_NEU | Silvesternacht | Der Nachtwächter verschläft Mitternacht auf der Bank, das Feuerwerk weckt ihn, und er läutet hastig hinterher | Opus 5.5 | eingespielt |
 
 ## Fünfzehnte Welle (17.12.2026): für diese Saison
 
@@ -803,30 +803,30 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 657 | geschenkwippe | FEST_NEU | Beim Weihnachtsmann | Die Wichtel beladen den Schlitten mit einer Wippe: einer springt aufs Brett, das Geschenk fliegt in hohem Bogen in den Sack, beim letzten fliegt der Wichtel selbst mit hinein | Opus 5.5 | gebaut |
-| 658 | wolkentrampolin | FEST_NEU | Am Himmel | Der kleine Engel hüpft auf der Wolke wie auf einem Trampolin, immer höher, bis er einen Stern anstupst, der hell aufleuchtet | Opus 5.5 | gebaut |
-| 659 | stubenrodeln | WEIHNACHT_NEU | Weihnachtsstube | Unter dem Baum steht ein neuer Schlitten, das Kind setzt sich darauf, der Hund schiebt an, und es saust quer durch die Stube zur Tür hinaus in den Schnee | Opus 5.5 | gebaut |
-| 660 | gaemse_schanze | WINTER_NEU | Tiere im Winterwald | Der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | Opus 5.5 | gebaut |
-| 661 | falscher_schneemann | WINTER_NEU | Kinder im Schnee | Das Kind steht so lange still neben dem Schneemann, bis es ganz eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | Opus 5.5 | gebaut |
-| 662 | drache_niest | WINTER_NEU | Im verschneiten Dorf | Der kleine Drache bestaunt den Schneemann, muss niesen, die Flamme schmilzt ihn zur Pfütze, und der Drache rollt schuldbewusst drei neue Kugeln | Opus 5.5 | gebaut |
-| 663 | schneemann_rodelt | WINTER_NEU | Kinder im Schnee | Die Kinder setzen den Schneemann auf den Schlitten, er saust allein den Hang hinunter, unten rollt sein Kopf hinterher und hüpft wieder obenauf | Opus 5.5 | gebaut |
-| 664 | geweihfang | WINTER_NEU | Kinder im Schnee | Das Kind wirft Schneebälle, das Rentier fängt jeden mit dem Geweih, bis es weiß ist wie ein verschneiter Baum und sich ein Rotkehlchen hineinsetzt | Opus 5.5 | gebaut |
-| 665 | huskytauziehen | WINTER_NEU | Im hohen Norden | Die beiden Huskys vor dem Schlitten ziehen in entgegengesetzte Richtungen, er ruckt hin und her, bis ein Hase vorbeihoppelt und beide gemeinsam lossausen | Opus 5.5 | gebaut |
-| 666 | tiefschnee_hut | WINTER_NEU | Tiere im Winterwald | Der Wanderer sinkt im Tiefschnee bei jedem Schritt tiefer ein, bis nur noch sein Hut über den Schnee wandert, und der Hase hoppelt leicht obenauf vorbei | Opus 5.5 | gebaut |
-| 667 | knaeuelsprung | WINTER_NEU | Im hohen Norden | Die Huskys schlafen eng im Knäuel, der Welpe springt mitten hinein, alle stieben auseinander und rollen sich dann mit ihm in der Mitte wieder zusammen | Opus 5.5 | gebaut |
-| 668 | pflugsurfer | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug schiebt einen Schneeberg vor sich her, oben reitet der Hase darauf wie auf einer Welle und springt am Ende mit einem Satz ab | Opus 5.5 | gebaut |
-| 669 | rehsprung_rodel | WINTER_NEU | Kinder im Schnee | Das Kind rodelt den Hang hinab, ein Reh springt in hohem Bogen über den Schlitten, das Kind dreht sich staunend um und landet im Schneehaufen | Opus 5.5 | gebaut |
-| 670 | dachlawine_katze | WINTER_NEU | Im verschneiten Dorf | Die Katze döst auf dem verschneiten Dach, die Dachlawine nimmt sie mit, sie landet weich im Schneehaufen und döst einfach weiter | Opus 5.5 | gebaut |
-| 671 | funkentreppe | SILVESTER_NEU | Silvesternacht | Jede Rakete platzt ein Stück höher, der Wichtel hüpft von Funkenstern zu Funkenstern hinauf bis auf den Mond und winkt | Opus 5.5 | gebaut |
-| 672 | tunnel_neujahr | SILVESTER_NEU | Silvesternacht | Die kleine Lok fährt kurz vor Mitternacht verschneit in den Tunnel und kommt auf der anderen Seite bunt geschmückt unter dem Feuerwerk wieder heraus | Opus 5.5 | gebaut |
-| 673 | iglu_knall | SILVESTER_NEU | Silvesternacht | Im Iglu wird gefeiert, durch die Fugen blinkt es bunt, um Mitternacht hebt die Kuppel ab wie ein Sektkorken, und die Pinguine springen jubelnd heraus | Opus 5.5 | gebaut |
-| 674 | mitternachtsfrieden | SILVESTER_NEU | Silvesternacht | Der Kater jagt die Maus, um Mitternacht halten beide an und schauen Seite an Seite dem Feuerwerk zu, danach geht die Jagd weiter | Opus 5.5 | gebaut |
-| 675 | luftschlangenseil | SILVESTER_NEU | Silvesternacht | Zwei Kinder schwingen eine lange Luftschlange als Springseil, der Hase hüpft im Takt mit, beim großen Knall springt er so hoch, dass sie zweimal darunter durchschwingt | Opus 5.5 | gebaut |
-| 676 | pendelkatze | SILVESTER_NEU | Silvesternacht | Die Katze tatzt nach dem schwingenden Pendel der Standuhr, um Mitternacht schlägt die Uhr los, und die Katze macht vor Schreck einen Buckelsprung bis aufs Sofa | Opus 5.5 | gebaut |
-| 677 | kinderturm | SILVESTER_NEU | Silvesternacht | Das kleine Kind steigt dem großen auf die Schultern, um über die Hecke das Feuerwerk zu sehen, beide kippen in den Schnee, und liegend sehen sie die größte Rakete am besten | Opus 5.5 | gebaut |
-| 678 | guten_rutsch | SILVESTER_NEU | Silvesternacht | Um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich ins neue Jahr, drüben zischt das Feuerwerk los | Opus 5.5 | gebaut |
-| 679 | leuchtball | SILVESTER_NEU | Silvesternacht | Zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt am Himmel als Feuerwerk | Opus 5.5 | gebaut |
-| 680 | moehrenrakete | SILVESTER_NEU | Silvesternacht | Um Mitternacht zischt dem Schneemann die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz zurück | Opus 5.5 | gebaut |
+| 657 | geschenkwippe | FEST_NEU | Beim Weihnachtsmann | Die Wichtel beladen den Schlitten mit einer Wippe: einer springt aufs Brett, das Geschenk fliegt in hohem Bogen in den Sack, beim letzten fliegt der Wichtel selbst mit hinein | Opus 5.5 | eingespielt |
+| 658 | wolkentrampolin | FEST_NEU | Am Himmel | Der kleine Engel hüpft auf der Wolke wie auf einem Trampolin, immer höher, bis er einen Stern anstupst, der hell aufleuchtet | Opus 5.5 | eingespielt |
+| 659 | stubenrodeln | WEIHNACHT_NEU | Weihnachtsstube | Unter dem Baum steht ein neuer Schlitten, das Kind setzt sich darauf, der Hund schiebt an, und es saust quer durch die Stube zur Tür hinaus in den Schnee | Opus 5.5 | eingespielt |
+| 660 | gaemse_schanze | WINTER_NEU | Tiere im Winterwald | Der Skifahrer springt über die Schneekuppe, die Gämse springt hinterher, überholt ihn in der Luft und landet weiter | Opus 5.5 | eingespielt |
+| 661 | falscher_schneemann | WINTER_NEU | Kinder im Schnee | Das Kind steht so lange still neben dem Schneemann, bis es ganz eingeschneit ist, Opa legt ihm den Schal um, und der falsche Schneemann läuft davon | Opus 5.5 | eingespielt |
+| 662 | drache_niest | WINTER_NEU | Im verschneiten Dorf | Der kleine Drache bestaunt den Schneemann, muss niesen, die Flamme schmilzt ihn zur Pfütze, und der Drache rollt schuldbewusst drei neue Kugeln | Opus 5.5 | eingespielt |
+| 663 | schneemann_rodelt | WINTER_NEU | Kinder im Schnee | Die Kinder setzen den Schneemann auf den Schlitten, er saust allein den Hang hinunter, unten rollt sein Kopf hinterher und hüpft wieder obenauf | Opus 5.5 | eingespielt |
+| 664 | geweihfang | WINTER_NEU | Kinder im Schnee | Das Kind wirft Schneebälle, das Rentier fängt jeden mit dem Geweih, bis es weiß ist wie ein verschneiter Baum und sich ein Rotkehlchen hineinsetzt | Opus 5.5 | eingespielt |
+| 665 | huskytauziehen | WINTER_NEU | Im hohen Norden | Die beiden Huskys vor dem Schlitten ziehen in entgegengesetzte Richtungen, er ruckt hin und her, bis ein Hase vorbeihoppelt und beide gemeinsam lossausen | Opus 5.5 | eingespielt |
+| 666 | tiefschnee_hut | WINTER_NEU | Tiere im Winterwald | Der Wanderer sinkt im Tiefschnee bei jedem Schritt tiefer ein, bis nur noch sein Hut über den Schnee wandert, und der Hase hoppelt leicht obenauf vorbei | Opus 5.5 | eingespielt |
+| 667 | knaeuelsprung | WINTER_NEU | Im hohen Norden | Die Huskys schlafen eng im Knäuel, der Welpe springt mitten hinein, alle stieben auseinander und rollen sich dann mit ihm in der Mitte wieder zusammen | Opus 5.5 | eingespielt |
+| 668 | pflugsurfer | WINTER_NEU | Im verschneiten Dorf | Der Schneepflug schiebt einen Schneeberg vor sich her, oben reitet der Hase darauf wie auf einer Welle und springt am Ende mit einem Satz ab | Opus 5.5 | eingespielt |
+| 669 | rehsprung_rodel | WINTER_NEU | Kinder im Schnee | Das Kind rodelt den Hang hinab, ein Reh springt in hohem Bogen über den Schlitten, das Kind dreht sich staunend um und landet im Schneehaufen | Opus 5.5 | eingespielt |
+| 670 | dachlawine_katze | WINTER_NEU | Im verschneiten Dorf | Die Katze döst auf dem verschneiten Dach, die Dachlawine nimmt sie mit, sie landet weich im Schneehaufen und döst einfach weiter | Opus 5.5 | eingespielt |
+| 671 | funkentreppe | SILVESTER_NEU | Silvesternacht | Jede Rakete platzt ein Stück höher, der Wichtel hüpft von Funkenstern zu Funkenstern hinauf bis auf den Mond und winkt | Opus 5.5 | eingespielt |
+| 672 | tunnel_neujahr | SILVESTER_NEU | Silvesternacht | Die kleine Lok fährt kurz vor Mitternacht verschneit in den Tunnel und kommt auf der anderen Seite bunt geschmückt unter dem Feuerwerk wieder heraus | Opus 5.5 | eingespielt |
+| 673 | iglu_knall | SILVESTER_NEU | Silvesternacht | Im Iglu wird gefeiert, durch die Fugen blinkt es bunt, um Mitternacht hebt die Kuppel ab wie ein Sektkorken, und die Pinguine springen jubelnd heraus | Opus 5.5 | eingespielt |
+| 674 | mitternachtsfrieden | SILVESTER_NEU | Silvesternacht | Der Kater jagt die Maus, um Mitternacht halten beide an und schauen Seite an Seite dem Feuerwerk zu, danach geht die Jagd weiter | Opus 5.5 | eingespielt |
+| 675 | luftschlangenseil | SILVESTER_NEU | Silvesternacht | Zwei Kinder schwingen eine lange Luftschlange als Springseil, der Hase hüpft im Takt mit, beim großen Knall springt er so hoch, dass sie zweimal darunter durchschwingt | Opus 5.5 | eingespielt |
+| 676 | pendelkatze | SILVESTER_NEU | Silvesternacht | Die Katze tatzt nach dem schwingenden Pendel der Standuhr, um Mitternacht schlägt die Uhr los, und die Katze macht vor Schreck einen Buckelsprung bis aufs Sofa | Opus 5.5 | eingespielt |
+| 677 | kinderturm | SILVESTER_NEU | Silvesternacht | Das kleine Kind steigt dem großen auf die Schultern, um über die Hecke das Feuerwerk zu sehen, beide kippen in den Schnee, und liegend sehen sie die größte Rakete am besten | Opus 5.5 | eingespielt |
+| 678 | guten_rutsch | SILVESTER_NEU | Silvesternacht | Um Mitternacht nimmt das Glücksschwein Anlauf und rutscht auf dem Bauch über den zugefrorenen Teich ins neue Jahr, drüben zischt das Feuerwerk los | Opus 5.5 | eingespielt |
+| 679 | leuchtball | SILVESTER_NEU | Silvesternacht | Zwei Kinder werfen sich einen leuchtenden Ball zu, um Mitternacht fliegt er zu hoch und platzt am Himmel als Feuerwerk | Opus 5.5 | eingespielt |
+| 680 | moehrenrakete | SILVESTER_NEU | Silvesternacht | Um Mitternacht zischt dem Schneemann die Möhrennase wie eine Rakete davon und platzt als goldener Stern, dann fällt eine neue Möhre genau an ihren Platz zurück | Opus 5.5 | eingespielt |
 
 ## Sechzehnte Welle (17.12.2026): für diese Saison
 
@@ -834,28 +834,28 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 681 | rentier_bocksprung | FEST_NEU | Beim Weihnachtsmann | Zwei Rentiere vertreiben sich das Warten mit Bockspringen und hüpfen abwechselnd übereinander hinweg, als der Weihnachtsmann ruft, landet jedes mit dem letzten Satz genau an seinem Platz vor dem Schlitten | Opus 5.5 | gebaut |
-| 682 | sternjongleur | FEST_NEU | Am Himmel | Der kleine Engel jongliert auf der Wolke mit drei Sternen, einer fliegt zu weit und saust als Sternschnuppe davon, der Engel fängt ihn mit einem Hechtsprung von der Wolke und flattert zurück | Opus 5.5 | gebaut |
-| 683 | flummi | WEIHNACHT_NEU | Weihnachtsstube | Das Kind packt einen Flummi aus, er springt kreuz und quer durch die Stube und bringt die Kugeln am Baum zum Schaukeln, der Hund jagt ihm nach, und zuletzt hüpft der Ball genau zurück in seine Schachtel | Opus 5.5 | gebaut |
-| 684 | hase_hilft | WINTER_NEU | Tiere im Winterwald | Der Fuchs springt dem Hasen nach und steckt kopfüber im Schnee fest, ausgerechnet der Hase zieht ihn am Schwanz heraus, und beide purzeln rückwärts in den Schnee | Opus 5.5 | gebaut |
-| 685 | schneebremse | WINTER_NEU | Kinder im Schnee | Das Kind rodelt den Hang hinab und bremst mit den Stiefeln, vor ihm türmt sich eine Schneewelle auf, die es ganz zudeckt, unten bleibt ein Schneehaufen stehen, und heraus springt jubelnd das Kind | Opus 5.5 | gebaut |
+| 681 | rentier_bocksprung | FEST_NEU | Beim Weihnachtsmann | Zwei Rentiere vertreiben sich das Warten mit Bockspringen und hüpfen abwechselnd übereinander hinweg, als der Weihnachtsmann ruft, landet jedes mit dem letzten Satz genau an seinem Platz vor dem Schlitten | Opus 5.5 | eingespielt |
+| 682 | sternjongleur | FEST_NEU | Am Himmel | Der kleine Engel jongliert auf der Wolke mit drei Sternen, einer fliegt zu weit und saust als Sternschnuppe davon, der Engel fängt ihn mit einem Hechtsprung von der Wolke und flattert zurück | Opus 5.5 | eingespielt |
+| 683 | flummi | WEIHNACHT_NEU | Weihnachtsstube | Das Kind packt einen Flummi aus, er springt kreuz und quer durch die Stube und bringt die Kugeln am Baum zum Schaukeln, der Hund jagt ihm nach, und zuletzt hüpft der Ball genau zurück in seine Schachtel | Opus 5.5 | eingespielt |
+| 684 | hase_hilft | WINTER_NEU | Tiere im Winterwald | Der Fuchs springt dem Hasen nach und steckt kopfüber im Schnee fest, ausgerechnet der Hase zieht ihn am Schwanz heraus, und beide purzeln rückwärts in den Schnee | Opus 5.5 | eingespielt |
+| 685 | schneebremse | WINTER_NEU | Kinder im Schnee | Das Kind rodelt den Hang hinab und bremst mit den Stiefeln, vor ihm türmt sich eine Schneewelle auf, die es ganz zudeckt, unten bleibt ein Schneehaufen stehen, und heraus springt jubelnd das Kind | Opus 5.5 | eingespielt |
 | 686 | waldlauf | WINTER_NEU | Tiere im Winterwald | Die Läuferin joggt stolz durch den Winterwald, erst überholt sie der Hase mit großen Sätzen, dann das Reh, sie spurtet hinterher und landet bäuchlings im Schnee | Opus 5.5 | verworfen |
-| 687 | nordlichtwelpe | WINTER_NEU | Im hohen Norden | Der Huskywelpe jagt den grünen Lichtfleck des Nordlichts über den Schnee wie einen Ball, springt mitten hinein und ist plötzlich selbst ganz grün, bis das Licht weiterzieht | Opus 5.5 | gebaut |
-| 688 | walfontaene | WINTER_NEU | Im hohen Norden | Der Pinguin stellt sich neugierig ans Eisloch, darunter bläst der Wal, und die Fontäne schleudert ihn in hohem Bogen auf den Eisberg, sofort stellt sich der nächste Pinguin an | Opus 5.5 | gebaut |
-| 689 | ski_ausreisser | WINTER_NEU | Kinder im Schnee | Die Skifahrerin verliert am Hang einen Ski, er saust allein voraus, sie jagt auf einem Bein hinterher, und unten steckt der Ski schon aufrecht im Schnee und wartet | Opus 5.5 | gebaut |
-| 690 | geweihgarderobe | WINTER_NEU | Tiere im Winterwald | Der Wanderer hängt Mütze und Schal an die kahlen Äste hinter der Schneewehe, die Äste heben sich, es ist ein Rentier, und es trottet mit seinen Sachen davon | Opus 5.5 | gebaut |
-| 691 | gegenwind | WINTER_NEU | Im verschneiten Dorf | Der Wanderer stemmt sich gegen den Schneesturm und kommt keinen Schritt voran, plötzlich dreht der Wind und weht ihn im Laufschritt durchs Dorf bis vor die eigene Haustür | Opus 5.5 | gebaut |
-| 692 | schneemann_hundekopf | WINTER_NEU | Kinder im Schnee | Das Kind will den Kopf auf den Schneemann setzen, der Hund schnappt sich die Kugel und stupst sie davon, bis sie zerfällt, da springt er selbst oben auf und ist der Kopf | Opus 5.5 | gebaut |
-| 693 | frostblase | WINTER_NEU | Kinder im Schnee | Das Kind pustet in der klirrenden Kälte eine Seifenblase, sie gefriert in der Luft zu einer glitzernden Kugel, rollt über den Schnee bis vor den Schneemann und zerspringt dort in lauter Flocken | Opus 5.5 | gebaut |
+| 687 | nordlichtwelpe | WINTER_NEU | Im hohen Norden | Der Huskywelpe jagt den grünen Lichtfleck des Nordlichts über den Schnee wie einen Ball, springt mitten hinein und ist plötzlich selbst ganz grün, bis das Licht weiterzieht | Opus 5.5 | eingespielt |
+| 688 | walfontaene | WINTER_NEU | Im hohen Norden | Der Pinguin stellt sich neugierig ans Eisloch, darunter bläst der Wal, und die Fontäne schleudert ihn in hohem Bogen auf den Eisberg, sofort stellt sich der nächste Pinguin an | Opus 5.5 | eingespielt |
+| 689 | ski_ausreisser | WINTER_NEU | Kinder im Schnee | Die Skifahrerin verliert am Hang einen Ski, er saust allein voraus, sie jagt auf einem Bein hinterher, und unten steckt der Ski schon aufrecht im Schnee und wartet | Opus 5.5 | eingespielt |
+| 690 | geweihgarderobe | WINTER_NEU | Tiere im Winterwald | Der Wanderer hängt Mütze und Schal an die kahlen Äste hinter der Schneewehe, die Äste heben sich, es ist ein Rentier, und es trottet mit seinen Sachen davon | Opus 5.5 | eingespielt |
+| 691 | gegenwind | WINTER_NEU | Im verschneiten Dorf | Der Wanderer stemmt sich gegen den Schneesturm und kommt keinen Schritt voran, plötzlich dreht der Wind und weht ihn im Laufschritt durchs Dorf bis vor die eigene Haustür | Opus 5.5 | eingespielt |
+| 692 | schneemann_hundekopf | WINTER_NEU | Kinder im Schnee | Das Kind will den Kopf auf den Schneemann setzen, der Hund schnappt sich die Kugel und stupst sie davon, bis sie zerfällt, da springt er selbst oben auf und ist der Kopf | Opus 5.5 | eingespielt |
+| 693 | frostblase | WINTER_NEU | Kinder im Schnee | Das Kind pustet in der klirrenden Kälte eine Seifenblase, sie gefriert in der Luft zu einer glitzernden Kugel, rollt über den Schnee bis vor den Schneemann und zerspringt dort in lauter Flocken | Opus 5.5 | eingespielt |
 | 694 | teewolke | WINTER_NEU | Im verschneiten Dorf | Opa schüttet bei klirrendem Frost heißen Tee in hohem Bogen in die Luft, der Tee wird sofort zu einer Schneewolke und rieselt dem staunenden Hund auf den Kopf | Opus 5.5 | verworfen |
-| 695 | ballonpinguin | SILVESTER_NEU | Silvesternacht | Der Pinguin hält drei Luftballons von der Feier fest, hebt ab und schwebt mitten ins Feuerwerk, ein Ballon nach dem anderen platzt, und er sinkt sanft zurück zu den anderen | Opus 5.5 | gebaut |
+| 695 | ballonpinguin | SILVESTER_NEU | Silvesternacht | Der Pinguin hält drei Luftballons von der Feier fest, hebt ab und schwebt mitten ins Feuerwerk, ein Ballon nach dem anderen platzt, und er sinkt sanft zurück zu den anderen | Opus 5.5 | eingespielt |
 | 696 | funkenrad | SILVESTER_NEU | Silvesternacht | Das Kind dreht sich mit der Wunderkerze im Kreis, bis ein leuchtendes Feuerrad in der Luft steht, dann plumpst es schwindelig in den Schnee, und das Rad dreht sich allein weiter | Opus 5.5 | verworfen |
-| 697 | zauberwurf | SILVESTER_NEU | Silvesternacht | Jedes Mal, wenn das Kind einen Schneeball in den Himmel wirft, platzt dort oben eine Rakete, es wirft immer stolzer, bis das Feuerwerk vorbei ist und der Schneeball ihm auf die Mütze fällt | Opus 5.5 | gebaut |
-| 698 | zylinderzauber | SILVESTER_NEU | Silvesternacht | Der Zauberer will um Mitternacht einen Hasen aus dem Zylinder ziehen, stattdessen zischt eine Rakete heraus und platzt am Himmel, erst danach hüpft der Hase heraus und schaut mit hinauf | Opus 5.5 | gebaut |
+| 697 | zauberwurf | SILVESTER_NEU | Silvesternacht | Jedes Mal, wenn das Kind einen Schneeball in den Himmel wirft, platzt dort oben eine Rakete, es wirft immer stolzer, bis das Feuerwerk vorbei ist und der Schneeball ihm auf die Mütze fällt | Opus 5.5 | eingespielt |
+| 698 | zylinderzauber | SILVESTER_NEU | Silvesternacht | Der Zauberer will um Mitternacht einen Hasen aus dem Zylinder ziehen, stattdessen zischt eine Rakete heraus und platzt am Himmel, erst danach hüpft der Hase heraus und schaut mit hinauf | Opus 5.5 | eingespielt |
 | 699 | gluecksfallschirm | SILVESTER_NEU | Silvesternacht | Die größte Rakete platzt, an einem kleinen Fallschirm schwebt ein Glücksschwein herab, das Kind rennt hin und her, um es aufzufangen, und es landet dem Hund auf dem Rücken | Opus 5.5 | verworfen |
-| 700 | funkenblumen | SILVESTER_NEU | Silvesternacht | Die Funken des Feuerwerks fallen in den Schnee, und wo sie landen, wachsen bunte Blumen, am Neujahrsmorgen steht das Kind staunend in einer blühenden Wiese | Opus 5.5 | gebaut |
-| 701 | himmelsmaler | SILVESTER_NEU | Silvesternacht | Der Engel malt mit einem großen Pinsel Feuerwerksblüten an den Nachthimmel, eine Wolke wischt sie im Vorbeiziehen weg, und er malt gleich eine noch größere | Opus 5.5 | gebaut |
-| 702 | korkenschub | SILVESTER_NEU | Silvesternacht | Der Eisbär öffnet um Mitternacht die Sektflasche, der Korken knallt nach oben, und der Rückstoß schießt ihn auf dem Bauch rückwärts quer über das Eis, sich drehend wie ein Kreisel | Opus 5.5 | gebaut |
+| 700 | funkenblumen | SILVESTER_NEU | Silvesternacht | Die Funken des Feuerwerks fallen in den Schnee, und wo sie landen, wachsen bunte Blumen, am Neujahrsmorgen steht das Kind staunend in einer blühenden Wiese | Opus 5.5 | eingespielt |
+| 701 | himmelsmaler | SILVESTER_NEU | Silvesternacht | Der Engel malt mit einem großen Pinsel Feuerwerksblüten an den Nachthimmel, eine Wolke wischt sie im Vorbeiziehen weg, und er malt gleich eine noch größere | Opus 5.5 | eingespielt |
+| 702 | korkenschub | SILVESTER_NEU | Silvesternacht | Der Eisbär öffnet um Mitternacht die Sektflasche, der Korken knallt nach oben, und der Rückstoß schießt ihn auf dem Bauch rückwärts quer über das Eis, sich drehend wie ein Kreisel | Opus 5.5 | eingespielt |
 | 703 | schneemann_tanzt | SILVESTER_NEU | Silvesternacht | Beim ersten Knall erwacht der Schneemann und hüpft mit den Kindern unter dem Feuerwerk im Kreis, als die letzte Rakete verglüht, steht er wieder still, nur der Hut sitzt schief | Opus 5.5 | verworfen |
 | 704 | neuer_stern | SILVESTER_NEU | Silvesternacht | Eine Rakete und eine Sternschnuppe stoßen um Mitternacht am Himmel zusammen, es blitzt hell, und dort leuchtet von nun an ein neuer Stern, dem das Kind zuwinkt | Opus 5.5 | verworfen |
 
@@ -865,29 +865,29 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 705 | zirkuskugel | WINTER_NEU | Kinder im Schnee | Die Kinder rollen eine Schneekugel, der Hund springt hinauf und trippelt obenauf mit wie ein Zirkushund, die Kugel wird immer größer, bis er nicht mehr mitkommt und hinten in den Schnee purzelt | Opus 5.5 | gebaut |
-| 706 | iglu_ohne_tuer | WINTER_NEU | Im hohen Norden | Der Eisbär baut ein Iglu Block für Block, setzt oben den letzten Block auf und hat sich selbst eingemauert, er bricht mit einem Ruck heraus, und das Loch ist nun die Tür, durch die die Pinguine einziehen | Opus 5.5 | gebaut |
-| 707 | schneemann_domino | WINTER_NEU | Kinder im Schnee | Die Kinder haben eine lange Reihe kleiner Schneemänner gebaut, der Hund stupst den ersten an, alle kippen wie Dominosteine, nur der große am Ende bleibt stehen, und der Hund setzt sich unschuldig daneben | Opus 5.5 | gebaut |
-| 708 | kitz_sprung | WINTER_NEU | Tiere im Winterwald | Das Rehkitz will wie die Mutter über den verschneiten Baumstamm springen, bleibt zweimal bäuchlings darauf hängen, beim dritten Anlauf fliegt es so hoch, dass es sogar über die Mutter hinwegsetzt | Opus 5.5 | gebaut |
-| 709 | robbenaufzug | WINTER_NEU | Im hohen Norden | Der kleine Pinguin hüpft vergeblich an der hohen Eisscholle hoch und plumpst jedes Mal zurück ins Wasser, da taucht die Robbe unter ihm auf und hebt ihn wie ein Aufzug hinauf zu den anderen | Opus 5.5 | gebaut |
+| 705 | zirkuskugel | WINTER_NEU | Kinder im Schnee | Die Kinder rollen eine Schneekugel, der Hund springt hinauf und trippelt obenauf mit wie ein Zirkushund, die Kugel wird immer größer, bis er nicht mehr mitkommt und hinten in den Schnee purzelt | Opus 5.5 | eingespielt |
+| 706 | iglu_ohne_tuer | WINTER_NEU | Im hohen Norden | Der Eisbär baut ein Iglu Block für Block, setzt oben den letzten Block auf und hat sich selbst eingemauert, er bricht mit einem Ruck heraus, und das Loch ist nun die Tür, durch die die Pinguine einziehen | Opus 5.5 | eingespielt |
+| 707 | schneemann_domino | WINTER_NEU | Kinder im Schnee | Die Kinder haben eine lange Reihe kleiner Schneemänner gebaut, der Hund stupst den ersten an, alle kippen wie Dominosteine, nur der große am Ende bleibt stehen, und der Hund setzt sich unschuldig daneben | Opus 5.5 | eingespielt |
+| 708 | kitz_sprung | WINTER_NEU | Tiere im Winterwald | Das Rehkitz will wie die Mutter über den verschneiten Baumstamm springen, bleibt zweimal bäuchlings darauf hängen, beim dritten Anlauf fliegt es so hoch, dass es sogar über die Mutter hinwegsetzt | Opus 5.5 | eingespielt |
+| 709 | robbenaufzug | WINTER_NEU | Im hohen Norden | Der kleine Pinguin hüpft vergeblich an der hohen Eisscholle hoch und plumpst jedes Mal zurück ins Wasser, da taucht die Robbe unter ihm auf und hebt ihn wie ein Aufzug hinauf zu den anderen | Opus 5.5 | eingespielt |
 | 710 | atemlok | WINTER_NEU | Im verschneiten Dorf | Das Kind schnauft in der Kälte dicke Atemwolken wie eine Dampflok, der Hund und ein zweites Kind hängen sich als Wagen an, und der Zug tuckert in großen Runden um den Schneemann | Opus 5.5 | verworfen |
-| 711 | pinguin_fliegt | WINTER_NEU | Im hohen Norden | Der Pinguin nimmt Anlauf, rutscht bäuchlings über die Schneekuppe, flattert für einen Augenblick wirklich durch die Luft und landet stolz jubelnd mitten auf dem Kopf des Eisbären | Opus 5.5 | gebaut |
-| 712 | schneefussball | WINTER_NEU | Kinder im Schnee | Zwei Kinder spielen Fußball im Schnee, der Ball wird bei jedem Schuss dicker, bis er nicht mehr ins Tor passt, da setzen sie ihm eine zweite Kugel auf, und es ist ein Schneemann | Opus 5.5 | gebaut |
-| 713 | drachenschlitten | WINTER_NEU | Kinder im Schnee | Der Wind packt den Papierdrachen des Kindes und zieht es auf dem Schlitten quer über das Schneefeld, immer schneller, bis der Drache in einer Tanne hängen bleibt und der Schlitten sanft im Schneehaufen stoppt | Opus 5.5 | gebaut |
-| 714 | lok_schneeschieber | WINTER_NEU | Im verschneiten Dorf | Die kleine Lok schiebt sich durch die Schneewehe, vor ihr türmt sich der Schnee, bis sie ganz darin steckt, dann pfeift sie, und der ganze Schneeberg zerstiebt in einer weißen Dampfwolke | Opus 5.5 | gebaut |
-| 715 | astbruch | WINTER_NEU | Tiere im Winterwald | Der Luchs lauert auf dem verschneiten Ast über dem Weg, als das Reh kommt, bricht der Ast, der Luchs plumpst genau vor ihm in den Schnee, und beide rennen erschrocken in entgegengesetzte Richtungen davon | Opus 5.5 | gebaut |
-| 716 | zeigerfahrt | SILVESTER_NEU | Silvesternacht | Der Wichtel setzt sich auf den großen Zeiger der Turmuhr und fährt Minute für Minute nach oben, um Mitternacht thront er ganz oben mitten im Feuerwerk, dann rückt der Zeiger weiter und er rutscht wie auf einer Rutsche hinunter | Opus 5.5 | gebaut |
-| 717 | neugieriger_mond | SILVESTER_NEU | Silvesternacht | Der Mond will das Feuerwerk aus der Nähe sehen und sinkt immer tiefer, bis er im Schnee aufsitzt, die Kinder staunen, und mit vereinten Kräften schubsen sie ihn zurück an den Himmel | Opus 5.5 | gebaut |
+| 711 | pinguin_fliegt | WINTER_NEU | Im hohen Norden | Der Pinguin nimmt Anlauf, rutscht bäuchlings über die Schneekuppe, flattert für einen Augenblick wirklich durch die Luft und landet stolz jubelnd mitten auf dem Kopf des Eisbären | Opus 5.5 | eingespielt |
+| 712 | schneefussball | WINTER_NEU | Kinder im Schnee | Zwei Kinder spielen Fußball im Schnee, der Ball wird bei jedem Schuss dicker, bis er nicht mehr ins Tor passt, da setzen sie ihm eine zweite Kugel auf, und es ist ein Schneemann | Opus 5.5 | eingespielt |
+| 713 | drachenschlitten | WINTER_NEU | Kinder im Schnee | Der Wind packt den Papierdrachen des Kindes und zieht es auf dem Schlitten quer über das Schneefeld, immer schneller, bis der Drache in einer Tanne hängen bleibt und der Schlitten sanft im Schneehaufen stoppt | Opus 5.5 | eingespielt |
+| 714 | lok_schneeschieber | WINTER_NEU | Im verschneiten Dorf | Die kleine Lok schiebt sich durch die Schneewehe, vor ihr türmt sich der Schnee, bis sie ganz darin steckt, dann pfeift sie, und der ganze Schneeberg zerstiebt in einer weißen Dampfwolke | Opus 5.5 | eingespielt |
+| 715 | astbruch | WINTER_NEU | Tiere im Winterwald | Der Luchs lauert auf dem verschneiten Ast über dem Weg, als das Reh kommt, bricht der Ast, der Luchs plumpst genau vor ihm in den Schnee, und beide rennen erschrocken in entgegengesetzte Richtungen davon | Opus 5.5 | eingespielt |
+| 716 | zeigerfahrt | SILVESTER_NEU | Silvesternacht | Der Wichtel setzt sich auf den großen Zeiger der Turmuhr und fährt Minute für Minute nach oben, um Mitternacht thront er ganz oben mitten im Feuerwerk, dann rückt der Zeiger weiter und er rutscht wie auf einer Rutsche hinunter | Opus 5.5 | eingespielt |
+| 717 | neugieriger_mond | SILVESTER_NEU | Silvesternacht | Der Mond will das Feuerwerk aus der Nähe sehen und sinkt immer tiefer, bis er im Schnee aufsitzt, die Kinder staunen, und mit vereinten Kräften schubsen sie ihn zurück an den Himmel | Opus 5.5 | eingespielt |
 | 718 | sternpolonaise | SILVESTER_NEU | Am Himmel | Um Mitternacht verlassen die Sterne ihre Plätze und tanzen in einer langen Schlange um den Mond, beim letzten Glockenschlag huschen alle zurück, nur der kleinste kommt zu spät und rennt hinterher | Opus 5.5 | verworfen |
-| 719 | pinguinraketen | SILVESTER_NEU | Silvesternacht | Kurz vor Mitternacht tauchen drei Pinguine nacheinander ins Eisloch, beim letzten Glockenschlag schießen sie zugleich wie Raketen heraus, und genau über ihnen platzt das Feuerwerk | Opus 5.5 | gebaut |
+| 719 | pinguinraketen | SILVESTER_NEU | Silvesternacht | Kurz vor Mitternacht tauchen drei Pinguine nacheinander ins Eisloch, beim letzten Glockenschlag schießen sie zugleich wie Raketen heraus, und genau über ihnen platzt das Feuerwerk | Opus 5.5 | eingespielt |
 | 720 | robbe_klatscht | SILVESTER_NEU | Silvesternacht | Die Robbe klatscht bei jeder Rakete begeistert mit den Flossen, beim großen Knall so heftig, dass sie rückwärts ins Wasser plumpst und mit einem Fisch im Maul wieder auftaucht | Opus 5.5 | verworfen |
-| 721 | knall_lawine | SILVESTER_NEU | Silvesternacht | Beim großen Knall rutscht der ganze Schnee vom Dach und begräbt den Schneemann, die Kinder graben ihn eilig aus, und heraus kommt ein doppelt so dicker Schneemann | Opus 5.5 | gebaut |
-| 722 | raketenslalom | SILVESTER_NEU | Silvesternacht | Die Rentiere ziehen den leeren Schlitten heim und geraten mitten ins Feuerwerk, im Zickzack weichen sie den Raketen aus, und die letzte platzt direkt hinter ihnen wie ein bunter Schweif | Opus 5.5 | gebaut |
-| 723 | huskyspurt | SILVESTER_NEU | Silvesternacht | Die Huskys ziehen das Kind im Schlitten den Hügel hinauf, um das Feuerwerk von oben zu sehen, oben ist es schon vorbei, da steigt eine letzte riesige Rakete nur für sie empor | Opus 5.5 | gebaut |
+| 721 | knall_lawine | SILVESTER_NEU | Silvesternacht | Beim großen Knall rutscht der ganze Schnee vom Dach und begräbt den Schneemann, die Kinder graben ihn eilig aus, und heraus kommt ein doppelt so dicker Schneemann | Opus 5.5 | eingespielt |
+| 722 | raketenslalom | SILVESTER_NEU | Silvesternacht | Die Rentiere ziehen den leeren Schlitten heim und geraten mitten ins Feuerwerk, im Zickzack weichen sie den Raketen aus, und die letzte platzt direkt hinter ihnen wie ein bunter Schweif | Opus 5.5 | eingespielt |
+| 723 | huskyspurt | SILVESTER_NEU | Silvesternacht | Die Huskys ziehen das Kind im Schlitten den Hügel hinauf, um das Feuerwerk von oben zu sehen, oben ist es schon vorbei, da steigt eine letzte riesige Rakete nur für sie empor | Opus 5.5 | eingespielt |
 | 724 | mondsprung | SILVESTER_NEU | Silvesternacht | Um Mitternacht nimmt das Rentier Anlauf und springt in einem riesigen Bogen über den Mond, unter seinen Hufen platzt das Feuerwerk, und der Mond dreht sich vor Staunen einmal um sich selbst | Opus 5.5 | verworfen |
-| 725 | turm_huepft | SILVESTER_NEU | Silvesternacht | Um Mitternacht läutet die Glocke so kräftig, dass der kleine Kirchturm mithüpft und seine Schneemütze hoch in die Luft wirft, beim letzten Schlag landet sie genau wieder auf seiner Spitze | Opus 5.5 | gebaut |
-| 726 | sackhuepfen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel machen in leeren Geschenksäcken ein Sackhüpfrennen, der Weihnachtsmann hüpft im großen Sack mit, überholt alle mit riesigen Sätzen und plumpst im Ziel kopfüber in den Schnee | Opus 5.5 | gebaut |
-| 727 | sternangler | FEST_NEU | Am Himmel | Der kleine Engel wirft vom Mond aus die Angel nach den Sternen aus, einer beißt an und zieht ihn wie auf Wasserskiern quer über den Himmel, bis beide außer Atem auf einer Wolke landen | Opus 5.5 | gebaut |
+| 725 | turm_huepft | SILVESTER_NEU | Silvesternacht | Um Mitternacht läutet die Glocke so kräftig, dass der kleine Kirchturm mithüpft und seine Schneemütze hoch in die Luft wirft, beim letzten Schlag landet sie genau wieder auf seiner Spitze | Opus 5.5 | eingespielt |
+| 726 | sackhuepfen | FEST_NEU | Beim Weihnachtsmann | Die Wichtel machen in leeren Geschenksäcken ein Sackhüpfrennen, der Weihnachtsmann hüpft im großen Sack mit, überholt alle mit riesigen Sätzen und plumpst im Ziel kopfüber in den Schnee | Opus 5.5 | eingespielt |
+| 727 | sternangler | FEST_NEU | Am Himmel | Der kleine Engel wirft vom Mond aus die Angel nach den Sternen aus, einer beißt an und zieht ihn wie auf Wasserskiern quer über den Himmel, bis beide außer Atem auf einer Wolke landen | Opus 5.5 | eingespielt |
 | 728 | katerauto | WEIHNACHT_NEU | Weihnachtsstube | Das Kind lenkt sein neues ferngesteuertes Auto um den Christbaum, der Kater springt auf und fährt Runde um Runde mit, bis das Auto am Geschenkberg anstößt und er in hohem Bogen in einen leeren Karton plumpst | Opus 5.5 | verworfen |
 
 ## Achtzehnte Welle (18.12.2026): für diese Saison
