@@ -762,7 +762,7 @@ def bogen(bilder, pfad, anzahl=16, faktor=5):
     b.save(pfad)
 
 
-def erzeugen(modulname, mit_bogen=False, ordner=GIFS, vorschau=True):
+def erzeugen(modulname, mit_bogen=False, ordner=None, vorschau=True):
     m = importlib.import_module(modulname)
     for name, titel, kw in getattr(m, "VARIANTEN", [(m.NAME, m.TITEL, {})]):
         _eine(m, name, titel, kw, mit_bogen, ordner, vorschau)
@@ -771,7 +771,9 @@ def erzeugen(modulname, mit_bogen=False, ordner=GIFS, vorschau=True):
 def _eine(m, name, titel, kw, mit_bogen, ordner, vorschau):
     bilder = [b.image() for b in m.bilder(**kw)]
     assert len(bilder) <= MAX_BILDER, f"{name}: {len(bilder)} Bilder"
-    if ordner == GIFS:                          # im Repo: Themenordner (ablage.py gibt es auf dem Pi nicht)
+    # Ohne --ziel: Themenordner im Repo. Nicht mit GIFS vergleichen: auf dem Pi ist --ziel genau dieser
+    # Ordner (/opt/matrix/gifs), dort liegt alles flach und ablage.py gibt es nicht.
+    if ordner is None:
         import ablage
         ziel, vziel = ablage.gif(name), ablage.vorschau(name)
         os.makedirs(os.path.dirname(ziel), exist_ok=True)
@@ -785,13 +787,13 @@ def _eine(m, name, titel, kw, mit_bogen, ordner, vorschau):
     if vorschau:
         speichern(bilder, vziel, faktor=8)
     if mit_bogen:
-        bogen(bilder, os.path.join(LED if ordner == GIFS else ordner, f"{name}_bogen.png"))
+        bogen(bilder, os.path.join(ordner or LED, f"{name}_bogen.png"))
     print(f"{name}_64x16.gif: {len(bilder)} Bilder, {n} Farben – {titel}")
 
 
 if __name__ == "__main__":
     argv = sys.argv[1:]
-    ordner = GIFS
+    ordner = None
     if "--ziel" in argv:
         i = argv.index("--ziel")
         ordner = argv[i + 1]
