@@ -480,6 +480,10 @@ Der Sack vom Weihnachtsmann hat ein Loch, und hinter ihm purzeln die Geschenke a
 Der Weihnachtsmann zerrt am Geschenkesack, doch der ist viel zu schwer. Alle Wichtel packen mit an – da hebt der Sack plötzlich ab und nimmt die ganze Mannschaft ein Stück mit in die Luft.  
 *Santa tugs at the sack of presents, but it is far too heavy. All the elves lend a hand – then the sack suddenly lifts off and carries the whole crew a little way into the air.*
 
+**[`sackhuepfen`](advent/sackhuepfen_64x16.gif)** · 60.6 KB · [Vorschau / preview](../vorschau/advent/sackhuepfen_64x16_vorschau.gif)  
+Die Wichtel machen in leeren Geschenksäcken ein Sackhüpfrennen, und der Weihnachtsmann hüpft im großen Sack hinterher. Mit riesigen Sätzen überholt er alle, springt über die Ziellinie und plumpst kopfüber in den Schneehaufen.  
+*The elves hold a sack race in empty present sacks, and Father Christmas hops along behind them in his big sack. With giant leaps he overtakes everyone, jumps over the finishing line and tumbles head first into the snowdrift.*
+
 **[`saugroboter`](advent/saugroboter_64x16.gif)** · 49.4 KB · [Vorschau / preview](../vorschau/advent/saugroboter_64x16_vorschau.gif)  
 Der Saugroboter fährt unter den Christbaum und verheddert sich im Lametta. Unbeirrt zieht er den ganzen Baum quer durchs Zimmer bis an seine Ladestation.  
 *The robot vacuum drives under the Christmas tree and gets tangled in the tinsel. Undeterred, it drags the whole tree across the room to its charging dock.*
@@ -575,6 +579,10 @@ Das Kind steckt die Lichterkette ein, der Christbaum leuchtet. Kaum ist es weg, 
 **[`stern_verloren`](advent/stern_verloren_64x16.gif)** · 53.1 KB · [Vorschau / preview](../vorschau/advent/stern_verloren_64x16_vorschau.gif)  
 Ein Stern löst sich vom Himmel und fällt herab, zwei Kinder fangen ihn auf. Ein Engel holt ihn ab und hängt ihn wieder an seinen Platz.  
 *A star falls from the sky, two children catch it, and an angel hangs it back in its place.*
+
+**[`sternangler`](advent/sternangler_64x16.gif)** · 52.7 KB · [Vorschau / preview](../vorschau/advent/sternangler_64x16_vorschau.gif)  
+Der kleine Engel sitzt auf dem Mond und wirft seine Angel nach den Sternen aus, bis einer anbeißt. Der Stern zieht ihn wie auf Wasserskiern quer über den Himmel, bis beide außer Atem auf einer Wolke landen.  
+*The little angel sits on the moon and casts his fishing line out towards the stars until one bites. The star pulls him across the sky as if he were water-skiing, until the two of them land out of breath on a cloud.*
 
 **[`sterne_aufhaengen`](advent/sterne_aufhaengen_64x16.gif)** · 35.5 KB · [Vorschau / preview](../vorschau/advent/sterne_aufhaengen_64x16_vorschau.gif)  
 Zwei Wichtel tragen eine Leiter über den dunklen Himmel, einer klettert hinauf und hängt Stern für Stern auf. Am Ende funkelt der ganze Nachthimmel.  
@@ -2708,6 +2716,10 @@ An Silvester knallt es draußen, und der Hund versteckt sich zitternd unter dem 
 Silvesternacht im Wohnzimmer: Kind und Hund sitzen vor dem großen blauen Sofa, der Hund in eine rot-goldene Decke gewickelt; im Fenster steigt eine Rakete, beim Knall blitzt das Zimmer farbig auf, der Hund springt aus der Decke und flitzt unters Sofa, wo er im Dunkeln zittert und nur das Auge leuchtet. Das Kind kniet sich hin und lockt mit der Decke, der Hund kriecht in einer Pause heraus und wird eingewickelt; die nächsten Raketen sieht er ruhig und schwanzwedelnd aus der Decke heraus an.  
 *New Year's Eve in the living room: a child and a dog sit in front of the big blue sofa, the dog wrapped in a red and gold blanket; a rocket rises in the window, the bang lights the room in colour, the dog jumps out of the blanket and darts under the sofa, where it trembles in the dark with only its eye glowing. The child kneels and coaxes it with the blanket, the dog crawls out during a lull and gets wrapped up; it watches the next rockets calmly from inside the blanket, tail wagging.*
 
+**[`huskyspurt`](silvester/huskyspurt_64x16.gif)** · 67.9 KB · [Vorschau / preview](../vorschau/silvester/huskyspurt_64x16_vorschau.gif)  
+In der Silvesternacht ziehen zwei Huskys das Kind im Schlitten den Hügel hinauf, damit es das Feuerwerk von oben sehen kann. Doch oben ist das Feuerwerk schon vorbei, und gerade da steigt eine letzte, riesige Rakete nur für die drei in den Himmel.  
+*On New Year's Eve two huskies pull the child up the hill on a sledge so that it can watch the fireworks from the top. But by the time they get there the fireworks are already over, and just then one last, giant rocket climbs into the sky just for the three of them.*
+
 **[`iglu_knall`](silvester/iglu_knall_64x16.gif)** · 67.0 KB · [Vorschau / preview](../vorschau/silvester/iglu_knall_64x16_vorschau.gif)  
 Im Iglu feiern die Pinguine Silvester, und durch die Fugen zwischen den Schneeblöcken blinkt es bunt im Takt der Musik. Um Mitternacht fliegt die Kuppel mit einem Knall ab wie ein Sektkorken, die Pinguine springen jubelnd heraus, und am Ende plumpst die Kuppel genau wieder an ihren Platz.  
 *The penguins are celebrating New Year's Eve in the igloo, and colourful light flashes through the joints between the snow blocks in time with the music. At midnight the dome flies off with a bang like a champagne cork, the penguins jump out cheering, and in the end the dome drops neatly back into place.*
@@ -3051,6 +3063,10 @@ Zwei Nachbarn mit Partyhütchen stehen sich im Profil gegenüber: Der linke blä
 **[`tunnel_neujahr`](silvester/tunnel_neujahr_64x16.gif)** · 73.0 KB · [Vorschau / preview](../vorschau/silvester/tunnel_neujahr_64x16_vorschau.gif)  
 Kurz vor Mitternacht dampft die kleine Lok ganz verschneit durch die stille Nacht in den Tunnel. Während sie im Berg verschwunden ist, beginnt das neue Jahr, und auf der anderen Seite kommt sie mit bunten Lichtern und einem Fähnchen geschmückt unter dem Feuerwerk wieder heraus.  
 *Shortly before midnight the little engine puffs through the quiet night into the tunnel, all covered in snow. While it has vanished inside the mountain the new year begins, and on the other side it comes back out under the fireworks, decorated with colourful lights and a little flag.*
+
+**[`turm_huepft`](silvester/turm_huepft_64x16.gif)** · 37.9 KB · [Vorschau / preview](../vorschau/silvester/turm_huepft_64x16_vorschau.gif)  
+Um Mitternacht läutet die Glocke so kräftig, dass der kleine Kirchturm bei jedem Schlag mithüpft und seine Schneemütze hoch in die Luft wirft. Beim letzten Schlag fällt die Mütze vom Himmel und landet genau wieder auf seiner Spitze.  
+*At midnight the bell rings so hard that the little church tower hops along with every stroke and throws its snow cap high into the air. On the last stroke the cap falls from the sky and lands exactly back on its tip.*
 
 **[`ueber_den_zaun`](silvester/ueber_den_zaun_64x16.gif)** · 53.6 KB · [Vorschau / preview](../vorschau/silvester/ueber_den_zaun_64x16_vorschau.gif)  
 Um Mitternacht kommen zwei Nachbarn an den verschneiten Gartenzaun und stoßen darüber an. Die Gläser klingen – und der ganze Schnee rutscht vom Zaun.  

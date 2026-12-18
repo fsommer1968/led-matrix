@@ -1009,6 +1009,10 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`lok_schneeschieber`](vorschau/winter/lok_schneeschieber_64x16_vorschau.gif) | Winter | die kleine Lok steckt in der aufgetürmten Schneewehe fest, pfeift, und der Schneeberg zerstiebt in einer Dampfwolke | 44.2 |
 | [`astbruch`](vorschau/winter/astbruch_64x16_vorschau.gif) | Winter | der Ast unter dem lauernden Luchs bricht, er plumpst vor das Reh, und beide fliehen in entgegengesetzte Richtungen | 37.1 |
 | [`zeigerfahrt`](vorschau/silvester/zeigerfahrt_64x16_vorschau.gif) | Silvester | der Wichtel fährt auf dem Minutenzeiger der Turmuhr bis Mitternacht nach oben und rutscht nach dem Feuerwerk wieder hinunter | 51.2 |
+| [`huskyspurt`](vorschau/silvester/huskyspurt_64x16_vorschau.gif) | Silvester | zwei Huskys ziehen das Kind im Schlitten den Hügel hinauf, oben ist das Feuerwerk vorbei, da steigt eine letzte riesige Rakete nur für sie | 67.9 |
+| [`turm_huepft`](vorschau/silvester/turm_huepft_64x16_vorschau.gif) | Silvester | der kleine Kirchturm hüpft bei jedem Glockenschlag mit, wirft seine Schneemütze in die Luft und fängt sie beim letzten Schlag wieder auf | 37.9 |
+| [`sackhuepfen`](vorschau/advent/sackhuepfen_64x16_vorschau.gif) | Advent | die Wichtel hüpfen in Säcken um die Wette, der Weihnachtsmann überholt mit riesigen Sätzen und plumpst im Ziel kopfüber in den Schnee | 60.6 |
+| [`sternangler`](vorschau/advent/sternangler_64x16_vorschau.gif) | Advent | der kleine Engel angelt vom Mond aus einen Stern, der ihn quer über den Himmel zieht, bis beide auf einer Wolke landen | 52.7 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 

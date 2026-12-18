@@ -1007,6 +1007,10 @@ All 64×16, 255 frames each, at most 76 KB compressed; 8× enlarged previews in 
 | [`lok_schneeschieber`](vorschau/winter/lok_schneeschieber_64x16_vorschau.gif) | Winter | the little engine gets stuck in the piled-up snowdrift, whistles, and the snow mountain bursts into a cloud of steam | 44.2 |
 | [`astbruch`](vorschau/winter/astbruch_64x16_vorschau.gif) | Winter | the branch under the lurking lynx breaks, it tumbles down in front of the deer, and both flee in opposite directions | 37.1 |
 | [`zeigerfahrt`](vorschau/silvester/zeigerfahrt_64x16_vorschau.gif) | New Year's Eve | the elf rides the minute hand of the tower clock up to midnight and slides back down after the fireworks | 51.2 |
+| [`huskyspurt`](vorschau/silvester/huskyspurt_64x16_vorschau.gif) | New Year's Eve | two huskies pull the child up the hill on a sledge, the fireworks are over at the top, then one last giant rocket rises just for them | 67.9 |
+| [`turm_huepft`](vorschau/silvester/turm_huepft_64x16_vorschau.gif) | New Year's Eve | the little church tower hops with every stroke of the bell, throws its snow cap into the air and catches it again on the last stroke | 37.9 |
+| [`sackhuepfen`](vorschau/advent/sackhuepfen_64x16_vorschau.gif) | Advent | the elves race in sacks, Father Christmas overtakes with giant leaps and tumbles head first into the snow at the finish | 60.6 |
+| [`sternangler`](vorschau/advent/sternangler_64x16_vorschau.gif) | Advent | the little angel fishes for a star from the moon, which pulls him across the sky until both land on a cloud | 52.7 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | test GIF from the app capture (used by the tests, not a Christmas animation) | – |
 
 
