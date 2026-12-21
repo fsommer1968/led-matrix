@@ -1135,6 +1135,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | Silvester | aus der letzten Rakete regnen Kleeblätter, der Hase fängt eines und hüpft im Kreis |
 | [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | Silvester | der Eisbär verschläft das Feuerwerk, erst die winzige Knallerbse der Maus weckt ihn |
 | [`nordlicht_zugabe`](vorschau/silvester/nordlicht_zugabe_64x16_vorschau.gif) | Silvester | nach dem Feuerwerk wenden sich Fuchs und Hase ab, da tanzt das Nordlicht als Zugabe |
+| [`kalendermaus`](vorschau/advent/kalendermaus_64x16_vorschau.gif) | Advent | Die dünne Maus schlüpft ins erste Türchen des Adventskalenders, futtert sich durch alle durch und kommt aus dem letzten kugelrund wieder heraus |
+| [`muetze_laeuft`](vorschau/advent/muetze_laeuft_64x16_vorschau.gif) | Advent | Der Wind weht dem Weihnachtsmann die Mütze auf eine kleine Maus, und nun läuft die Mütze ganz allein davon |
+| [`lichterkettenhund`](vorschau/advent/lichterkettenhund_64x16_vorschau.gif) | Advent | Der Hund verfängt sich in der Lichterkette und rennt so lange um den Christbaum, bis der fertig geschmückt ist |
+| [`wolkenschub`](vorschau/advent/wolkenschub_64x16_vorschau.gif) | Advent | Der kleine Engel schiebt eine Schneewolke über das Dorf, Dach für Dach wird weiß, und den Rest setzt er sich als Mütze auf |
+| [`moehrenantrieb`](vorschau/advent/moehrenantrieb_64x16_vorschau.gif) | Advent | Das dösende Rentier zieht den Schlitten erst, als der Wichtel ihm eine Möhre an der Angel vor die Nase hält |
+| [`kugelbrueter`](vorschau/advent/kugelbrueter_64x16_vorschau.gif) | Advent | Der Pinguin brütet neben einem echten Ei eine rote Christbaumkugel aus, bis die Robbe ein Bäumchen dafür bringt |
+| [`wandergeschenk`](vorschau/weihnachten/wandergeschenk_64x16_vorschau.gif) | Weihnachten | Ein Päckchen wandert vom Kind zu Opa, zu Mama, zum Hund und wieder zum Kind, da springt ein großes Herz heraus |
+| [`keksangel`](vorschau/weihnachten/keksangel_64x16_vorschau.gif) | Weihnachten | Die Maus angelt mit einer Zuckerstange Kekse vom Teller, direkt an der Nase der schlafenden Katze vorbei |
+| [`mausezug`](vorschau/weihnachten/mausezug_64x16_vorschau.gif) | Weihnachten | Der Kater springt der Maus in die Spielzeugeisenbahn hinterher und fährt dann ganz friedlich im letzten Wagen mit |
+| [`geschenk_schnarcht`](vorschau/weihnachten/geschenk_schnarcht_64x16_vorschau.gif) | Weihnachten | Unter dem Christbaum schnarcht ein Geschenk, das Kind lüpft den Deckel, und darin schläft die Katze |
+| [`ohren_im_schnee`](vorschau/winter/ohren_im_schnee_64x16_vorschau.gif) | Winter | Der Fuchs schleicht sich an zwei weiße Öhrchen im Schnee an, da erhebt sich darunter ein riesiger Eisbär |
+| [`riesenmoehre`](vorschau/winter/riesenmoehre_64x16_vorschau.gif) | Winter | Hase und Fuchs ziehen vergeblich an der Möhre, erst mit der kleinen Maus flutscht eine riesige heraus |
 
 ## Protokoll der Matrix
 

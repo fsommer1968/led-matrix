@@ -1132,6 +1132,18 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | New Year's Eve | the last rocket rains four-leaf clovers, the hare catches one and hops in circles |
 | [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | New Year's Eve | the polar bear sleeps through the fireworks until the mouse's tiny snapper wakes him |
 | [`nordlicht_zugabe`](vorschau/silvester/nordlicht_zugabe_64x16_vorschau.gif) | New Year's Eve | after the fireworks fox and hare turn away, then the northern lights dance as an encore |
+| [`kalendermaus`](vorschau/advent/kalendermaus_64x16_vorschau.gif) | Advent | A skinny mouse slips into the first door of the advent calendar, eats its way through all of them and comes out of the last one round as a ball |
+| [`muetze_laeuft`](vorschau/advent/muetze_laeuft_64x16_vorschau.gif) | Advent | The wind blows Santa's hat onto a little mouse, and now the hat runs away all by itself |
+| [`lichterkettenhund`](vorschau/advent/lichterkettenhund_64x16_vorschau.gif) | Advent | The dog gets tangled in the string of lights and runs around the Christmas tree until it is fully decorated |
+| [`wolkenschub`](vorschau/advent/wolkenschub_64x16_vorschau.gif) | Advent | The little angel pushes a snow cloud over the village, roof after roof turns white, and he wears what is left of it as a hat |
+| [`moehrenantrieb`](vorschau/advent/moehrenantrieb_64x16_vorschau.gif) | Advent | The dozing reindeer only pulls the sleigh once the elf dangles a carrot from a rod in front of its nose |
+| [`kugelbrueter`](vorschau/advent/kugelbrueter_64x16_vorschau.gif) | Advent | Next to a real egg, the penguin tries to hatch a red Christmas bauble until the seal brings a little tree for it |
+| [`wandergeschenk`](vorschau/weihnachten/wandergeschenk_64x16_vorschau.gif) | Christmas | A present travels from the child to grandpa, to mum, to the dog and back to the child, and a big heart pops out |
+| [`keksangel`](vorschau/weihnachten/keksangel_64x16_vorschau.gif) | Christmas | The mouse fishes for cookies with a candy cane, right past the nose of the sleeping cat |
+| [`mausezug`](vorschau/weihnachten/mausezug_64x16_vorschau.gif) | Christmas | The cat leaps after the mouse into the toy train and then peacefully rides along in the last wagon |
+| [`geschenk_schnarcht`](vorschau/weihnachten/geschenk_schnarcht_64x16_vorschau.gif) | Christmas | A present is snoring under the Christmas tree, the child lifts the lid, and the cat is asleep inside |
+| [`ohren_im_schnee`](vorschau/winter/ohren_im_schnee_64x16_vorschau.gif) | Winter | The fox sneaks up on two little white ears in the snow when a huge polar bear rises beneath them |
+| [`riesenmoehre`](vorschau/winter/riesenmoehre_64x16_vorschau.gif) | Winter | Hare and fox tug at the carrot in vain, only with the little mouse's help does a giant one pop out |
 
 ## Matrix protocol
 
