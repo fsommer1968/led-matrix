@@ -1134,6 +1134,7 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`jahreszug`](vorschau/silvester/jahreszug_64x16_vorschau.gif) | Silvester | um Mitternacht fährt die Lok mit winkenden Tieren durchs Bild, hinten steigen Raketen auf |
 | [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | Silvester | aus der letzten Rakete regnen Kleeblätter, der Hase fängt eines und hüpft im Kreis |
 | [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | Silvester | der Eisbär verschläft das Feuerwerk, erst die winzige Knallerbse der Maus weckt ihn |
+| [`nordlicht_zugabe`](vorschau/silvester/nordlicht_zugabe_64x16_vorschau.gif) | Silvester | nach dem Feuerwerk wenden sich Fuchs und Hase ab, da tanzt das Nordlicht als Zugabe |
 
 ## Protokoll der Matrix
 

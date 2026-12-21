@@ -1131,6 +1131,7 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`jahreszug`](vorschau/silvester/jahreszug_64x16_vorschau.gif) | New Year's Eve | at midnight the little train rolls by with waving animals, rockets rising behind it |
 | [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | New Year's Eve | the last rocket rains four-leaf clovers, the hare catches one and hops in circles |
 | [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | New Year's Eve | the polar bear sleeps through the fireworks until the mouse's tiny snapper wakes him |
+| [`nordlicht_zugabe`](vorschau/silvester/nordlicht_zugabe_64x16_vorschau.gif) | New Year's Eve | after the fireworks fox and hare turn away, then the northern lights dance as an encore |
 
 ## Matrix protocol
 
