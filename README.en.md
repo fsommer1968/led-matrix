@@ -1100,6 +1100,11 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`falsche_seite`](vorschau/silvester/falsche_seite_64x16_vorschau.gif) | New Year's Eve | the child watches the wrong side of the sky until the dog tugs its scarf just in time for the biggest rocket |
 | [`pinguindirigent`](vorschau/silvester/pinguindirigent_64x16_vorschau.gif) | New Year's Eve | the penguin conducts the fireworks in time and topples into the water on his bow |
 | [`bunter_schwan`](vorschau/silvester/bunter_schwan_64x16_vorschau.gif) | New Year's Eve | the swan flies through the fireworks and lands with shimmering rainbow feathers |
+| [`echorakete`](vorschau/silvester/echorakete_64x16_vorschau.gif) | New Year's Eve | an echo rocket bursts over the opposite mountain, the last one twice as big |
+| [`sternlaterne`](vorschau/silvester/sternlaterne_64x16_vorschau.gif) | New Year's Eve | a shooting star falls into the night watchman's lantern, which now sparkles in colour |
+| [`baer_wacht_auf`](vorschau/silvester/baer_wacht_auf_64x16_vorschau.gif) | New Year's Eve | the bear shuffles out at the first bang, gapes at the fireworks, yawns and falls asleep on the doorstep |
+| [`rentier_verpackt`](vorschau/advent/rentier_verpackt_64x16_vorschau.gif) | Advent | the freshly wrapped giant present stands up and walks off, the reindeer peeking out on top |
+| [`weihnachtsmann_ski`](vorschau/advent/weihnachtsmann_ski_64x16_vorschau.gif) | Advent | Santa ski-jumps right into the chimney, only his sack stays on the roof |
 
 ## Matrix protocol
 
