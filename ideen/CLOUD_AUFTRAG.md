@@ -9,7 +9,8 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
 2. **Wochengrenze prüfen:** Im Verlauf unten die abgelegten Motive der laufenden Woche zählen (Woche = Freitag 06:00
    bis Freitag 06:00 deutscher Zeit). Sind es schon **36 oder mehr** (nur in der Woche bis Freitag 18.12.2026 06:00 galt ausnahmsweise **58**; in der Woche bis Freitag 25.12.2026 06:00 gilt auf ausdrücklichen Wunsch **keine** Grenze): nichts bauen, nichts committen, Ende.
    **Laufsperre** (erst danach): Ist die letzte Zeile im Verlauf `- läuft seit TT.MM.JJJJ HH:MM` und weniger als
-   90 Minuten alt (deutsche Zeit), arbeitet ein anderer Lauf noch: sofort Ende ohne Commit. Sonst (eine ältere
+   90 Minuten alt (in der Woche bis Freitag 25.12.2026 06:00: 150 Minuten; deutsche Zeit), arbeitet ein anderer Lauf
+   noch: sofort Ende ohne Commit. Sonst (eine ältere
    Sperrzeile zuerst löschen) diese Zeile mit der jetzigen Zeit anhängen, committen und pushen. Scheitert der Push: Ende.
 3. In `ideen/IDEEN.md` die Zeilen suchen, die auf `| Opus 5.5 | offen |` enden.
 4. **Keine offen? Neue Welle anlegen:** 30 neue Ideen als neuer Abschnitt „## N. Welle (TT.MM.JJJJ): für die nächste
@@ -18,7 +19,7 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
    gegen IDEEN.md, `animationen/` und `pi/plan_erzeugen.py` prüfen. Jede Idee ist eine kleine Geschichte mit Wendung,
    die ohne Text verständlich ist und mit den vorhandenen Figuren (`szene.bk.FIGUREN`) baubar ist. Keine Orte,
    keine echten Personen. Committen und pushen, dann weiter mit Schritt 5.
-5. Höchstens **sechs** offene Motive nehmen (von oben nach unten), dabei die Wochengrenze nicht überschreiten,
+5. Höchstens **sechs** offene Motive nehmen (in der Woche bis Freitag 25.12.2026 06:00 auf Wunsch höchstens **zwölf**; von oben nach unten), dabei die Wochengrenze nicht überschreiten,
    und je ein Modul `animationen/NAME.py` schreiben.
 6. Bauen, messen, ansehen, nachbessern (siehe unten). Was nach zwei Nachbesserungen nicht gut aussieht: Modul,
    GIF und Vorschau löschen und die IDEEN-Zeile auf `| Opus 5.5 | verworfen |` setzen.
@@ -90,3 +91,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 21.12.2026 23:35: abgelegt 6 (schirm_fuer_schneemann, pinguin_eislauf, muetzenflug, bonbonkrone, fensterschlag, konfettipuff), verworfen 0 (Woche jetzt 58, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 00:20: abgelegt 5 (neujahrsbad, spiegelfeuerwerk, jahreszug, kleeregen, knallerbse), verworfen 1 (eistanz: auch nach zwei Nachbesserungen war der Tanz kaum als Tanz zu erkennen) (Woche jetzt 63, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 00:35: abgelegt 1 (nordlicht_zugabe), verworfen 0; neunzehnte Welle damit abgeschlossen (24 abgelegt, 6 verworfen) (Woche jetzt 64, Grenze auf Wunsch aufgehoben)
+- 22.12.2026 00:50: auf Wunsch stündliche Aufgabe wieder eingeschaltet; bis Fr 25.12.2026 06:00 keine Wochengrenze, bis zu zwölf Motive pro Lauf, Laufsperre 150 Minuten.
