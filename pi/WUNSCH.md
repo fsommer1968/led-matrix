@@ -16,6 +16,9 @@ Anruf → Anrufbeantworter → matrix_wunsch.py (alle 15 s, nur bei Matrix an) �
 - Phasenbeginne des Plans (Neujahrsgruß) gehen vor: ab 2 min davor bis 15 min danach gilt der Plan.
 - Nach `MATRIX_ENDE` ist die Matrix aus, also gibt es auch keine Wünsche mehr.
 - Wird kein Wunsch erkannt, laufen eine Minute lang Fragezeichen, danach geht es nach Plan weiter.
+- Die KI wählt in zwei Stufen: erst sucht sie in Paketen von 80 Animationen Kandidaten, dann nimmt sie den
+  besten. Die Kandidaten stehen im Journal. Wünschbar ist nur, was in `gifs/README.md` auf dem Pi steht
+  (`werkzeug/einspielen.sh` kopiert sie mit).
 - Alle Rufnummern dürfen wünschen (`WUNSCH_NUR_TELEFONBUCH=1`: nur das Telefonbuch der FRITZ!Box).
 - Ist auf einer Aufnahme nichts zu hören, passiert nichts (keine Fragezeichen, ein laufender Wunsch läuft
   weiter). Mit `WUNSCH_STILLE_LOESCHEN=1` wird sie von der FRITZ!Box gelöscht, sonst wird nichts gelöscht.

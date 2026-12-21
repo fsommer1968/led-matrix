@@ -67,7 +67,8 @@ class Nachbau(http.server.BaseHTTPRequestHandler):
             return self.antwort(json.dumps({"text": s.gesagt}), s.whisper_status)
         if self.path.endswith("/chat/completions"):
             s.ki.append((dict(self.headers), json.loads(text)))
-            return self.antwort(json.dumps({"choices": [{"message": {"content": s.wahl}}]}))
+            wahl = s.wahl(json.loads(text)["messages"]) if callable(s.wahl) else s.wahl
+            return self.antwort(json.dumps({"choices": [{"message": {"content": wahl}}]}))
         auth = self.headers.get("Authorization")
         kopf = 'Digest realm="HTTPS Access",nonce="abc",algorithm=MD5,qop="auth"'
         if not auth:
@@ -114,7 +115,7 @@ class MitServer(unittest.TestCase):
         self.wunsch, self.gesehen = os.path.join(d.name, "wunsch.json"), os.path.join(d.name, "gesehen.json")
         self.url = f"http://127.0.0.1:{self.s.server_port}"
         for ziel, name, wert in [(w, "WHISPER_URL", self.url + "/v1"), (w, "KI_URL", self.url + "/ki"),
-                                 (w, "GESEHEN", self.gesehen), (w, "katalog", lambda: KAT),
+                                 (w, "GESEHEN", self.gesehen), (w, "katalog", lambda **_: KAT),
                                  (zp, "WUNSCH", self.wunsch), (zp, "ENDE", "")]:
             p = mock.patch.object(ziel, name, wert)
             p.start()
@@ -367,8 +368,39 @@ class Ablauf(MitServer):
         self.assertNotIn("tools", frage)
         self.assertNotIn("Ignoriere", frage["messages"][0]["content"])   # Anrufertext nie in der Anweisung
 
+    def test_grosser_katalog_in_zwei_stufen(self):
+        kat = {f"motiv_{i}": "Schnee" for i in range(3 * w.PAKET - 5)} | {"sackhuepfen": "Weihnachtsmann hüpft" + "." * 300 + "Ende"}
+
+        def wahl(nachrichten):
+            liste = nachrichten[0]["content"]
+            if '"animationen"' in liste:
+                return json.dumps({"animationen": ["erfunden"] + (["sackhuepfen"] if "sackhuepfen: " in liste else [])})
+            return '{"animation": "sackhuepfen"}'
+        self.s.wahl = wahl
+        self.assertEqual(w.auswaehlen(["hüpfender Weihnachtsmann"], kat), "sackhuepfen")
+        self.assertEqual(len(self.s.ki), 4)                         # drei Pakete, eine Endauswahl
+        ende = self.s.ki[-1][1]["messages"][0]["content"]
+        self.assertIn("Ende", ende)                                 # dort die ganze Beschreibung
+        self.assertNotIn("motiv_", ende)
+        self.assertNotIn("erfunden\n", ende)
+        self.s.wahl, self.s.ki = '{"animationen": []}', []
+        self.assertIsNone(w.auswaehlen(["Licht aus"], kat))
+        self.assertEqual(len(self.s.ki), 3)                         # ohne Kandidaten keine Endauswahl
+
 
 class Reines(unittest.TestCase):
+    def test_pakete_vollstaendig(self):
+        kat = {str(i): "" for i in range(784)}
+        teile = w.pakete(kat)
+        self.assertEqual(sorted(n for t in teile for n in t), sorted(kat))
+        self.assertLessEqual(max(map(len, teile)), w.PAKET)
+
+    def test_kandidaten_lesen(self):
+        self.assertEqual(w.kandidaten_lesen('```json\n{"animationen": ["keksdieb", "x", 1, "keksdieb"]}\n```', KAT), ["keksdieb"])
+        for roh in ("", "keksdieb", '["keksdieb"]', '{"animationen": "keksdieb"}', '{"animationen": [], "befehl": "aus"}'):
+            with self.assertLogs("matrix-wunsch", "WARNING"):
+                self.assertEqual(w.kandidaten_lesen(roh, KAT), [])
+
     def test_digest_wie_rfc2617(self):
         kopf = ('Digest realm="testrealm@host.com", qop="auth", nonce="dcd98b7102dd2f0e8b11d0f600bfb0c093", '
                 'opaque="5ccc069c403ebaf9f0171e9517f40e41"')

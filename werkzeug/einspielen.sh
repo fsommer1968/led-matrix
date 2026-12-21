@@ -44,6 +44,7 @@ cp "$vorlage" pi/matrix-waechter.default; rm -f "$vorlage"
 
 echo "Einspielen: ${namen[*]:-(nur Plan und Einstellungen)}"
 for n in $namen; do scp -q "$(python3 animationen/ablage.py gif $n)" $PI:/opt/matrix/gifs/; scp -q animationen/$n.py $PI:/opt/matrix/animationen/; done   # im Repo gifs/THEMA/, auf dem Pi flach
+scp -q gifs/README.md $PI:/opt/matrix/gifs/    # Beschreibungen für Wunsch, Ansage und Regie: ohne sie sind neue Motive nicht wünschbar
 scp -q animationen/erzeugen.py animationen/basis.py $PI:/opt/matrix/animationen/
 alt=$(ssh $PI "grep '^MATRIX_GIF_WECHSEL=' /etc/default/matrix-waechter" || true)
 neu=$(grep '^MATRIX_GIF_WECHSEL=' "$conf")
