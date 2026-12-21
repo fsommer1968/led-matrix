@@ -1156,6 +1156,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`huettenplatz`](vorschau/silvester/huettenplatz_64x16_vorschau.gif) | New Year's Eve | Dog and cat hide from the bangs in the kennel, and together they dare to watch the fireworks |
 | [`monddecke`](vorschau/silvester/monddecke_64x16_vorschau.gif) | New Year's Eve | Before every bang the moon pulls the cloud over its head like a blanket, and only beams at the last rocket |
 | [`blasenfeuerwerk`](vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The child blows soap bubbles that burst as little fireworks, and the dog snaps up the last one |
+| [`schornsteinkonfetti`](vorschau/silvester/schornsteinkonfetti_64x16_vorschau.gif) | New Year's Eve | The gnome pours a sack of confetti down the chimney, it rumbles, and at midnight colourful fireworks shoot out |
+| [`kleespur`](vorschau/silvester/kleespur_64x16_vorschau.gif) | New Year's Eve | Clover sprouts in the lucky pig's footprints, the hare nibbles it all up and saves only the last leaf for the pig |
+| [`raketenbrief`](vorschau/silvester/raketenbrief_64x16_vorschau.gif) | New Year's Eve | The penguin sends the seal its heart in a little rocket, and the seal answers with a giant heart in the sky |
+| [`hut_hopst`](vorschau/silvester/hut_hopst_64x16_vorschau.gif) | New Year's Eve | With every bang the snowman's top hat hops off his head, and at the biggest one it lands on the hare with only the ears sticking out |
+| [`robbe_duckt_sich`](vorschau/silvester/robbe_duckt_sich_64x16_vorschau.gif) | New Year's Eve | The curious seal ducks under at every bang and only stays up to marvel at the quiet heart rocket |
+| [`lichtgruss`](vorschau/silvester/lichtgruss_64x16_vorschau.gif) | New Year's Eve | A child flashes a lamp across the valley, more and more windows answer until the lights on the slope form a big heart |
 
 ## Matrix protocol
 

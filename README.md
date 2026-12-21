@@ -1159,6 +1159,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`huettenplatz`](vorschau/silvester/huettenplatz_64x16_vorschau.gif) | Silvester | Hund und Katze verkriechen sich vor dem Knallen in der Hütte, und zusammen trauen sie sich, dem Feuerwerk zuzuschauen |
 | [`monddecke`](vorschau/silvester/monddecke_64x16_vorschau.gif) | Silvester | Der Mond zieht sich vor jedem Knall die Wolke wie eine Bettdecke über den Kopf und strahlt erst bei der letzten Rakete |
 | [`blasenfeuerwerk`](vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif) | Silvester | Das Kind pustet Seifenblasen, die als kleines Feuerwerk zerplatzen, und die letzte schnappt sich der Hund |
+| [`schornsteinkonfetti`](vorschau/silvester/schornsteinkonfetti_64x16_vorschau.gif) | Silvester | Der Wichtel schüttet einen Sack Konfetti in den Schornstein, es rumpelt, und um Mitternacht sprüht ein buntes Feuerwerk heraus |
+| [`kleespur`](vorschau/silvester/kleespur_64x16_vorschau.gif) | Silvester | In den Spuren des Glücksschweins wächst Klee, der Hase knabbert alles auf und hebt nur das letzte Blatt für das Schwein auf |
+| [`raketenbrief`](vorschau/silvester/raketenbrief_64x16_vorschau.gif) | Silvester | Der Pinguin schickt der Robbe sein Herz mit einer kleinen Rakete, und die Robbe antwortet mit einem riesigen Herz am Himmel |
+| [`hut_hopst`](vorschau/silvester/hut_hopst_64x16_vorschau.gif) | Silvester | Bei jedem Knall hüpft dem Schneemann der Zylinder vom Kopf, beim größten landet er auf dem Hasen, und nur die Ohren schauen heraus |
+| [`robbe_duckt_sich`](vorschau/silvester/robbe_duckt_sich_64x16_vorschau.gif) | Silvester | Die neugierige Robbe taucht bei jedem Knall blitzschnell ab, erst bei der leisen Herzrakete bleibt sie oben und staunt |
+| [`lichtgruss`](vorschau/silvester/lichtgruss_64x16_vorschau.gif) | Silvester | Ein Kind blinkt mit der Lampe über das Tal, immer mehr Fenster antworten, bis die Lichter am Hang ein großes Herz bilden |
 
 ## Protokoll der Matrix
 
