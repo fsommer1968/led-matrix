@@ -920,3 +920,40 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 | 750 | rentier_verpackt | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wickeln ein riesiges Geschenk ein und binden die Schleife, da wackelt das Paket, läuft auf vier Beinen davon, und aus dem Papier schaut das Rentier heraus | Opus 5.5 | nächste Saison |
 | 751 | weihnachtsmann_ski | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann schnallt zum Ausliefern Ski an, rast mit dem Sack den Hang hinab, springt über die Schneekuppe und landet genau im Schornstein, nur der Sack bleibt oben auf dem Dach liegen | Opus 5.5 | nächste Saison |
 | 752 | knochen_quer | WEIHNACHT_NEU | Weihnachtsstube | Der Hund packt einen riesigen Knochen aus, trägt ihn quer im Maul und bleibt in der Stubentür hängen, nach drei Anläufen dreht er den Kopf schräg und marschiert stolz hindurch | Opus 5.5 | offen |
+
+## Neunzehnte Welle (21.12.2026): für die nächste Saison
+
+Für die nächste Saison gebaut und streng geprüft; die guten werden abgelegt (Stand „nächste Saison“), die übrigen gelöscht (Stand „verworfen“).
+
+| Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
+|---|---|---|---|---|---|---|
+| 753 | keksrueckgabe | WEIHNACHT_NEU | Weihnachtsstube | Die Maus schleicht zum Keksteller und nimmt einen Keks, da blinzelt die Katze, schnell legt die Maus ihn zurück und tut unschuldig, die Katze schläft wieder ein, und die Maus trägt diesmal zwei davon | Opus 5.5 | offen |
+| 754 | geschenkstapel_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze schläft oben auf dem Geschenkestapel, das Kind zieht ein Paket nach dem anderen unten heraus, die Katze sinkt Stück für Stück tiefer und schläft am Ende seelenruhig auf dem Boden weiter | Opus 5.5 | offen |
+| 755 | kugelspiegel | WEIHNACHT_NEU | Weihnachtsstube | Der Kater entdeckt sich in der großen roten Christbaumkugel, macht einen Buckel, die Spiegelkatze auch, vorsichtig stupst er mit der Pfote, die Kugel schaukelt, und er flitzt davon | Opus 5.5 | offen |
+| 756 | briefretter | FEST_NEU | Beim Weihnachtsmann | Der Wichtel bringt den Wunschzettel zum Weihnachtsmann, ein Windstoß reißt ihn fort, das Rotkehlchen fängt ihn im Flug und legt ihn dem Weihnachtsmann direkt in die Hand | Opus 5.5 | offen |
+| 757 | nikolausstiefel | FEST_NEU | Im verschneiten Dorf | Der Nikolaus füllt die Stiefel vor der Tür, einen nach dem anderen, im letzten Stiefel sitzt schon der Welpe und schaut heraus, der Nikolaus lacht und legt ihm einen Keks hinein | Opus 5.5 | offen |
+| 758 | paketberg | FEST_NEU | Beim Weihnachtsmann | Die Wichtel türmen Pakete auf den Schlitten, das Rentier zieht an, alle Pakete purzeln herunter, nur das oberste landet genau auf der Mütze des Wichtels | Opus 5.5 | offen |
+| 759 | wichtel_fleiss | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann nickt im Sessel ein, die Wichtel packen leise alles in den Schlitten, als er aufwacht, ist alles fertig, und die Wichtel jubeln | Opus 5.5 | offen |
+| 760 | schaf_stern | FEST_NEU | Krippe | Das Schaf läuft dem leuchtenden Stern hinterher, der immer ein Stück vorausschwebt, bis er über dem Stall stehen bleibt und das Schaf staunend davor sitzt | Opus 5.5 | offen |
+| 761 | schornsteinwurf | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann wirft vom fliegenden Schlitten Geschenke in die Schornsteine, eines verfehlt sein Ziel, doch unten fängt es der Hund und trägt es stolz zur Tür | Opus 5.5 | offen |
+| 762 | baumtraeger | FEST_NEU | Im verschneiten Dorf | Opa und das Kind tragen den Tannenbaum nach Hause, der Hund läuft hinterher und hält die Baumspitze im Maul, als sie absetzen, steht der Hund mit dem Bäumchen allein da | Opus 5.5 | offen |
+| 763 | eiszapfenmusik | WINTER_NEU | Kinder im Schnee | Das Kind tippt mit dem Stock an die Eiszapfen am Dach, jeder klingt anders, beim letzten fallen alle herunter und stecken wie ein kleiner Zaun im Schnee | Opus 5.5 | offen |
+| 764 | bauchrutsche | WINTER_NEU | Im hohen Norden | Die Robbe rutscht auf dem Bauch die Eisscholle hinunter, die Pinguine machen es nach, einer nach dem anderen, der letzte bleibt oben kleben und muss angeschoben werden | Opus 5.5 | offen |
+| 765 | mausesprung | WINTER_NEU | Tiere im Winterwald | Der Fuchs hört die Maus unter dem Schnee, springt im hohen Bogen kopfüber hinein, und hinter ihm schaut die Maus aus einem ganz anderen Loch | Opus 5.5 | offen |
+| 766 | lawinenball | WINTER_NEU | Kinder im Schnee | Das Kind lässt einen kleinen Schneeball den Hang hinunterrollen, er wird immer größer und rollt den Schneemann um, der danach doppelt so dick wieder dasteht | Opus 5.5 | offen |
+| 767 | nussversteck | WINTER_NEU | Tiere im Winterwald | Das Eichhörnchen sucht seine vergrabene Nuss, gräbt überall Löcher in den Schnee, bis der Hase ihm mit der Pfote die richtige Stelle zeigt | Opus 5.5 | offen |
+| 768 | schattenjagd | WINTER_NEU | Im hohen Norden | Der Welpe jagt im Mondschein seinen eigenen Schatten über den Schnee, als eine Wolke vor den Mond zieht, ist der Schatten weg und der Welpe sucht ihn verdutzt | Opus 5.5 | offen |
+| 769 | futterraufe | WINTER_NEU | Tiere im Winterwald | Opa füllt Heu in die Futterraufe, erst kommt das Reh, dann der Hase, dann das Eichhörnchen, als Opa sich umdreht, erstarren alle, und als er geht, fressen sie weiter | Opus 5.5 | offen |
+| 770 | schirm_fuer_schneemann | WINTER_NEU | Kinder im Schnee | Die Wintersonne lässt den Schneemann tropfen, das Kind stellt ihm einen bunten Schirm hin, und der Schneemann strahlt im Schatten wieder | Opus 5.5 | offen |
+| 771 | pinguin_eislauf | WINTER_NEU | Im hohen Norden | Der Pinguin wagt sich wackelig aufs Eis, rudert mit den Flossen, die Robbe schiebt ihn sanft an, und am Ende dreht er elegante Pirouetten | Opus 5.5 | offen |
+| 772 | muetzenflug | WINTER_NEU | Kinder im Schnee | Beim Rodeln fliegt dem Kind die Mütze vom Kopf, segelt durch die Luft und landet genau auf dem Kopf des Schneemanns, der nun viel fröhlicher aussieht | Opus 5.5 | offen |
+| 773 | bonbonkrone | SILVESTER_NEU | Silvesternacht | Zwei Wichtel ziehen am Knallbonbon, es knallt, beide purzeln rückwärts, und heraus fliegt eine winzige Papierkrone, die genau auf der Katze landet | Opus 5.5 | offen |
+| 774 | fensterschlag | SILVESTER_NEU | Silvesternacht | Mit jedem Glockenschlag um Mitternacht geht im Haus ein Fenster auf und ein Tier schaut heraus, beim letzten Schlag jubeln alle, und das Feuerwerk beginnt | Opus 5.5 | offen |
+| 775 | konfettipuff | SILVESTER_NEU | Silvesternacht | Der Welpe zieht an der Schnur der Konfettikanone, nichts passiert, er schaut neugierig hinein, puff, und er ist über und über bunt | Opus 5.5 | offen |
+| 776 | neujahrsbad | SILVESTER_NEU | Silvesternacht | Um Mitternacht springen die Pinguine einer nach dem anderen ins Eiswasser, der letzte zögert, bis ihn die Robbe mit der Nase anstupst | Opus 5.5 | offen |
+| 777 | spiegelfeuerwerk | SILVESTER_NEU | Silvesternacht | Der zugefrorene See spiegelt jede Rakete, der Fuchs versucht die Spiegelblume auf dem Eis mit der Pfote zu fangen und rutscht dabei quer über den See | Opus 5.5 | offen |
+| 778 | jahreszug | SILVESTER_NEU | Silvesternacht | Um Mitternacht fährt die kleine Lok durchs Bild, aus jedem Wagen schaut ein anderes Tier und winkt, und hinter dem letzten Wagen steigen bunte Raketen auf | Opus 5.5 | offen |
+| 779 | kleeregen | SILVESTER_NEU | Silvesternacht | Aus der letzten Rakete regnet es statt Funken grüne Kleeblätter, der Hase fängt eines und hüpft vor Freude im Kreis | Opus 5.5 | offen |
+| 780 | knallerbse | SILVESTER_NEU | Silvesternacht | Der Eisbär schläft seelenruhig durch das ganze große Feuerwerk, erst eine winzige Knallerbse direkt neben ihm lässt ihn hochschrecken | Opus 5.5 | offen |
+| 781 | eistanz | SILVESTER_NEU | Silvesternacht | Pinguin und Robbe tanzen um Mitternacht auf dem Eis, bei jeder Drehung platzt eine Rakete, und zum Schluss verbeugen sich beide voreinander | Opus 5.5 | offen |
+| 782 | nordlicht_zugabe | SILVESTER_NEU | Silvesternacht | Nach der letzten Rakete wenden sich die Tiere enttäuscht ab, da tanzt plötzlich das grüne Nordlicht über den Himmel, und alle drehen sich staunend wieder um | Opus 5.5 | offen |
