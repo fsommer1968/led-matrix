@@ -89,4 +89,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 21.12.2026 22:50: abgelegt 6 (bauchrutsche, mausesprung, lawinenball, nussversteck, schattenjagd, futterraufe), verworfen 0 (Woche jetzt 52, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 23:35: abgelegt 6 (schirm_fuer_schneemann, pinguin_eislauf, muetzenflug, bonbonkrone, fensterschlag, konfettipuff), verworfen 0 (Woche jetzt 58, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 00:20: abgelegt 5 (neujahrsbad, spiegelfeuerwerk, jahreszug, kleeregen, knallerbse), verworfen 1 (eistanz: auch nach zwei Nachbesserungen war der Tanz kaum als Tanz zu erkennen) (Woche jetzt 63, Grenze auf Wunsch aufgehoben)
-- läuft seit 22.12.2026 00:20
+- 22.12.2026 00:35: abgelegt 1 (nordlicht_zugabe), verworfen 0; neunzehnte Welle damit abgeschlossen (24 abgelegt, 6 verworfen) (Woche jetzt 64, Grenze auf Wunsch aufgehoben)
