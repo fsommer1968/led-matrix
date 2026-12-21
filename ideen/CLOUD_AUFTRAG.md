@@ -81,4 +81,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 16.12.2026 07:43: auf Wunsch Takt auf 10 Minuten, reine Weihnachtsmotive zuerst eingeplant; die letzten 36 Motive (35 Weihnachtsmotive und teddy_adoptiert) aufgenommen, dazu waldtiere_feuerwerk. Keine Motive mehr auf „nächste Saison“.
 - 18.12.2026 07:31: Szenen-Nacht auf Wunsch beendet: Wellen 15–17 gebaut und geprüft, 61 Motive in den Wechselplan aufgenommen (Stand gebaut, bereit für werkzeug/einspielen.sh), 11 verworfen (davon 4 aus Sicherheitsgründen, eine Idee schon vor dem Bau gestrichen); Welle 18 (729–752) steht offen in IDEEN.md.
 - 21.12.2026 12:23: abgelegt 4 (schaukelschnee, schulterwurf, mitfahrer, hasenwette), verworfen 2 (spurhilfe, huskyrutsche) (Woche ab Fr 18.12.2026 06:00 jetzt 23 von 36: 19 aus der Szenen-Nacht nach 06:00 und diese 4)
-- läuft seit 21.12.2026 13:40
+- 21.12.2026 13:58: abgelegt 5 (nordlichtrutsche, eisberg_versteck, pinguinwaerme, abgehaengt, welcher_haufen), verworfen 1 (stallturm: Pferd, Schwein und Katze passen übereinander nicht in 16 Zeilen) (Woche ab Fr 18.12.2026 06:00 jetzt 28 von 36)
