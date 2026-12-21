@@ -1105,6 +1105,11 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`baer_wacht_auf`](vorschau/silvester/baer_wacht_auf_64x16_vorschau.gif) | New Year's Eve | the bear shuffles out at the first bang, gapes at the fireworks, yawns and falls asleep on the doorstep |
 | [`rentier_verpackt`](vorschau/advent/rentier_verpackt_64x16_vorschau.gif) | Advent | the freshly wrapped giant present stands up and walks off, the reindeer peeking out on top |
 | [`weihnachtsmann_ski`](vorschau/advent/weihnachtsmann_ski_64x16_vorschau.gif) | Advent | Santa ski-jumps right into the chimney, only his sack stays on the roof |
+| [`keksrueckgabe`](vorschau/weihnachten/keksrueckgabe_64x16_vorschau.gif) | Christmas | the mouse quickly puts the cookie back when the cat blinks, then sneaks off with two |
+| [`geschenkstapel_katze`](vorschau/weihnachten/geschenkstapel_katze_64x16_vorschau.gif) | Christmas | the child unpacks the gift pile from the bottom while the cat on top keeps sleeping |
+| [`kugelspiegel`](vorschau/weihnachten/kugelspiegel_64x16_vorschau.gif) | Christmas | the cat arches its back at its reflection in a bauble and dashes off |
+| [`briefretter`](vorschau/advent/briefretter_64x16_vorschau.gif) | Advent | the robin catches the wind-blown wish list and delivers it to Santa |
+| [`nikolausstiefel`](vorschau/advent/nikolausstiefel_64x16_vorschau.gif) | Advent | St Nicholas tosses gifts into the boots, a puppy already sits in the last one |
 
 ## Matrix protocol
 

@@ -1108,6 +1108,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`baer_wacht_auf`](vorschau/silvester/baer_wacht_auf_64x16_vorschau.gif) | Silvester | der Bär tappt beim ersten Knall aus der Höhle, staunt, gähnt und schläft auf der Schwelle wieder ein |
 | [`rentier_verpackt`](vorschau/advent/rentier_verpackt_64x16_vorschau.gif) | Advent | das frisch verpackte Riesengeschenk steht auf und läuft davon, oben schaut das Rentier heraus |
 | [`weihnachtsmann_ski`](vorschau/advent/weihnachtsmann_ski_64x16_vorschau.gif) | Advent | der Weihnachtsmann springt auf Ski genau in den Schornstein, nur der Sack bleibt auf dem Dach |
+| [`keksrueckgabe`](vorschau/weihnachten/keksrueckgabe_64x16_vorschau.gif) | Weihnachten | die Maus legt den Keks schnell zurück, als die Katze blinzelt, und holt sich danach gleich zwei |
+| [`geschenkstapel_katze`](vorschau/weihnachten/geschenkstapel_katze_64x16_vorschau.gif) | Weihnachten | das Kind packt den Geschenkestapel von unten aus, die Katze obendrauf schläft einfach weiter |
+| [`kugelspiegel`](vorschau/weihnachten/kugelspiegel_64x16_vorschau.gif) | Weihnachten | der Kater macht vor seinem Spiegelbild in der Christbaumkugel einen Buckel und flitzt davon |
+| [`briefretter`](vorschau/advent/briefretter_64x16_vorschau.gif) | Advent | das Rotkehlchen fängt den weggewehten Wunschzettel und bringt ihn dem Weihnachtsmann |
+| [`nikolausstiefel`](vorschau/advent/nikolausstiefel_64x16_vorschau.gif) | Advent | der Nikolaus wirft Gaben in die Stiefel, im letzten sitzt schon der Welpe |
 
 ## Protokoll der Matrix
 

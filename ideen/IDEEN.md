@@ -919,7 +919,7 @@ Gebaut, streng geprüft, die guten kommen in den Wechselplan (Stand „gebaut“
 | 749 | baer_wacht_auf | SILVESTER_NEU | Silvesternacht | Beim ersten Knall tappt der Bär verschlafen aus seiner Winterhöhle, schaut mit offenem Maul dem ganzen Feuerwerk zu, gähnt bei der letzten Rakete und schläft gleich auf der Schwelle wieder ein | Opus 5.5 | nächste Saison |
 | 750 | rentier_verpackt | FEST_NEU | Beim Weihnachtsmann | Die Wichtel wickeln ein riesiges Geschenk ein und binden die Schleife, da wackelt das Paket, läuft auf vier Beinen davon, und aus dem Papier schaut das Rentier heraus | Opus 5.5 | nächste Saison |
 | 751 | weihnachtsmann_ski | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann schnallt zum Ausliefern Ski an, rast mit dem Sack den Hang hinab, springt über die Schneekuppe und landet genau im Schornstein, nur der Sack bleibt oben auf dem Dach liegen | Opus 5.5 | nächste Saison |
-| 752 | knochen_quer | WEIHNACHT_NEU | Weihnachtsstube | Der Hund packt einen riesigen Knochen aus, trägt ihn quer im Maul und bleibt in der Stubentür hängen, nach drei Anläufen dreht er den Kopf schräg und marschiert stolz hindurch | Opus 5.5 | offen |
+| 752 | knochen_quer | WEIHNACHT_NEU | Weihnachtsstube | Der Hund packt einen riesigen Knochen aus, trägt ihn quer im Maul und bleibt in der Stubentür hängen, nach drei Anläufen dreht er den Kopf schräg und marschiert stolz hindurch | Opus 5.5 | verworfen |
 
 ## Neunzehnte Welle (21.12.2026): für die nächste Saison
 
@@ -927,11 +927,11 @@ Für die nächste Saison gebaut und streng geprüft; die guten werden abgelegt (
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 753 | keksrueckgabe | WEIHNACHT_NEU | Weihnachtsstube | Die Maus schleicht zum Keksteller und nimmt einen Keks, da blinzelt die Katze, schnell legt die Maus ihn zurück und tut unschuldig, die Katze schläft wieder ein, und die Maus trägt diesmal zwei davon | Opus 5.5 | offen |
-| 754 | geschenkstapel_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze schläft oben auf dem Geschenkestapel, das Kind zieht ein Paket nach dem anderen unten heraus, die Katze sinkt Stück für Stück tiefer und schläft am Ende seelenruhig auf dem Boden weiter | Opus 5.5 | offen |
-| 755 | kugelspiegel | WEIHNACHT_NEU | Weihnachtsstube | Der Kater entdeckt sich in der großen roten Christbaumkugel, macht einen Buckel, die Spiegelkatze auch, vorsichtig stupst er mit der Pfote, die Kugel schaukelt, und er flitzt davon | Opus 5.5 | offen |
-| 756 | briefretter | FEST_NEU | Beim Weihnachtsmann | Der Wichtel bringt den Wunschzettel zum Weihnachtsmann, ein Windstoß reißt ihn fort, das Rotkehlchen fängt ihn im Flug und legt ihn dem Weihnachtsmann direkt in die Hand | Opus 5.5 | offen |
-| 757 | nikolausstiefel | FEST_NEU | Im verschneiten Dorf | Der Nikolaus füllt die Stiefel vor der Tür, einen nach dem anderen, im letzten Stiefel sitzt schon der Welpe und schaut heraus, der Nikolaus lacht und legt ihm einen Keks hinein | Opus 5.5 | offen |
+| 753 | keksrueckgabe | WEIHNACHT_NEU | Weihnachtsstube | Die Maus schleicht zum Keksteller und nimmt einen Keks, da blinzelt die Katze, schnell legt die Maus ihn zurück und tut unschuldig, die Katze schläft wieder ein, und die Maus trägt diesmal zwei davon | Opus 5.5 | nächste Saison |
+| 754 | geschenkstapel_katze | WEIHNACHT_NEU | Weihnachtsstube | Die Katze schläft oben auf dem Geschenkestapel, das Kind zieht ein Paket nach dem anderen unten heraus, die Katze sinkt Stück für Stück tiefer und schläft am Ende seelenruhig auf dem Boden weiter | Opus 5.5 | nächste Saison |
+| 755 | kugelspiegel | WEIHNACHT_NEU | Weihnachtsstube | Der Kater entdeckt sich in der großen roten Christbaumkugel, macht einen Buckel, die Spiegelkatze auch, vorsichtig stupst er mit der Pfote, die Kugel schaukelt, und er flitzt davon | Opus 5.5 | nächste Saison |
+| 756 | briefretter | FEST_NEU | Beim Weihnachtsmann | Der Wichtel bringt den Wunschzettel zum Weihnachtsmann, ein Windstoß reißt ihn fort, das Rotkehlchen fängt ihn im Flug und legt ihn dem Weihnachtsmann direkt in die Hand | Opus 5.5 | nächste Saison |
+| 757 | nikolausstiefel | FEST_NEU | Im verschneiten Dorf | Der Nikolaus füllt die Stiefel vor der Tür, einen nach dem anderen, im letzten Stiefel sitzt schon der Welpe und schaut heraus, der Nikolaus lacht und legt ihm einen Keks hinein | Opus 5.5 | nächste Saison |
 | 758 | paketberg | FEST_NEU | Beim Weihnachtsmann | Die Wichtel türmen Pakete auf den Schlitten, das Rentier zieht an, alle Pakete purzeln herunter, nur das oberste landet genau auf der Mütze des Wichtels | Opus 5.5 | offen |
 | 759 | wichtel_fleiss | FEST_NEU | Beim Weihnachtsmann | Der Weihnachtsmann nickt im Sessel ein, die Wichtel packen leise alles in den Schlitten, als er aufwacht, ist alles fertig, und die Wichtel jubeln | Opus 5.5 | offen |
 | 760 | schaf_stern | FEST_NEU | Krippe | Das Schaf läuft dem leuchtenden Stern hinterher, der immer ein Stück vorausschwebt, bis er über dem Stall stehen bleibt und das Schaf staunend davor sitzt | Opus 5.5 | offen |
