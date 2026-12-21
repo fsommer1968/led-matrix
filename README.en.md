@@ -1126,6 +1126,11 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`bonbonkrone`](vorschau/silvester/bonbonkrone_64x16_vorschau.gif) | New Year's Eve | two elves pull a cracker, both tumble over and the paper crown lands on the cat |
 | [`fensterschlag`](vorschau/silvester/fensterschlag_64x16_vorschau.gif) | New Year's Eve | every third midnight chime opens a window with an animal, at the twelfth the fireworks start |
 | [`konfettipuff`](vorschau/silvester/konfettipuff_64x16_vorschau.gif) | New Year's Eve | the puppy peers into the confetti cannon, puff, and turns all colourful |
+| [`neujahrsbad`](vorschau/silvester/neujahrsbad_64x16_vorschau.gif) | New Year's Eve | the penguins jump into the icy water at midnight, the seal nudges the last one in |
+| [`spiegelfeuerwerk`](vorschau/silvester/spiegelfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the frozen lake mirrors the fireworks, the fox paws at a reflection and slides away |
+| [`jahreszug`](vorschau/silvester/jahreszug_64x16_vorschau.gif) | New Year's Eve | at midnight the little train rolls by with waving animals, rockets rising behind it |
+| [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | New Year's Eve | the last rocket rains four-leaf clovers, the hare catches one and hops in circles |
+| [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | New Year's Eve | the polar bear sleeps through the fireworks until the mouse's tiny snapper wakes him |
 
 ## Matrix protocol
 

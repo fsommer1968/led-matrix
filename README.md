@@ -1129,6 +1129,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`bonbonkrone`](vorschau/silvester/bonbonkrone_64x16_vorschau.gif) | Silvester | zwei Wichtel ziehen am Knallbonbon, beide purzeln um, die Papierkrone landet auf der Katze |
 | [`fensterschlag`](vorschau/silvester/fensterschlag_64x16_vorschau.gif) | Silvester | bei jedem dritten Glockenschlag öffnet sich ein Fenster mit einem Tier, beim zwölften beginnt das Feuerwerk |
 | [`konfettipuff`](vorschau/silvester/konfettipuff_64x16_vorschau.gif) | Silvester | der Welpe schaut in die Konfettikanone, puff, und ist über und über bunt |
+| [`neujahrsbad`](vorschau/silvester/neujahrsbad_64x16_vorschau.gif) | Silvester | die Pinguine springen um Mitternacht ins Eiswasser, den letzten stupst die Robbe an |
+| [`spiegelfeuerwerk`](vorschau/silvester/spiegelfeuerwerk_64x16_vorschau.gif) | Silvester | der See spiegelt das Feuerwerk, der Fuchs greift nach einer Spiegelblume und rutscht davon |
+| [`jahreszug`](vorschau/silvester/jahreszug_64x16_vorschau.gif) | Silvester | um Mitternacht fährt die Lok mit winkenden Tieren durchs Bild, hinten steigen Raketen auf |
+| [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | Silvester | aus der letzten Rakete regnen Kleeblätter, der Hase fängt eines und hüpft im Kreis |
+| [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | Silvester | der Eisbär verschläft das Feuerwerk, erst die winzige Knallerbse der Maus weckt ihn |
 
 ## Protokoll der Matrix
 
