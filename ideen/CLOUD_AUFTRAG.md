@@ -103,3 +103,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 21.12.2026 21:50: auf Wunsch laufen die stündlichen Cloud-Läufe ab jetzt mit Opus 5.6 (neue Aufgabe, hängt das Repository selbst an); Modellkennung in Modulen und IDEEN-Zeilen entsprechend „Opus 5.6“.
 - 21.12.2026 22:06: abgelegt 12 (kalendermaus, muetze_laeuft, lichterkettenhund, wolkenschub, moehrenantrieb, kugelbrueter, wandergeschenk, keksangel, mausezug, geschenk_schnarcht, ohren_im_schnee, riesenmoehre), verworfen 0; zwanzigste Welle (783–812) angelegt, davon 18 offen (Woche jetzt 76, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 22:52: abgelegt 12 (schneeball_zurueck, sternball, schirmflug, muetze_taucht, schneekatze, opa_schlittert, kugelhund, wanderhuegel, fischfeuerwerk, huettenplatz, monddecke, blasenfeuerwerk), verworfen 0; zwanzigste Welle: noch 6 offen (807–812) (Woche jetzt 88, Grenze auf Wunsch aufgehoben)
+- läuft seit 21.12.2026 23:35
