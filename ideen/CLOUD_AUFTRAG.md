@@ -88,4 +88,5 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 21.12.2026 22:05: abgelegt 4 (paketberg, wichtel_fleiss, schaf_stern, baumtraeger), verworfen 2 (schornsteinwurf: der fliegende Schlitten lässt nur winzige Häuser zu, der Hund wäre größer als ein Haus; eiszapfenmusik: ohne Bau aus Sicherheitsgründen, Eiszapfen vom Dach schlagen soll kein Kind nachmachen) (Woche jetzt 46, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 22:50: abgelegt 6 (bauchrutsche, mausesprung, lawinenball, nussversteck, schattenjagd, futterraufe), verworfen 0 (Woche jetzt 52, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 23:35: abgelegt 6 (schirm_fuer_schneemann, pinguin_eislauf, muetzenflug, bonbonkrone, fensterschlag, konfettipuff), verworfen 0 (Woche jetzt 58, Grenze auf Wunsch aufgehoben)
-- läuft seit 21.12.2026 23:35
+- 22.12.2026 00:20: abgelegt 5 (neujahrsbad, spiegelfeuerwerk, jahreszug, kleeregen, knallerbse), verworfen 1 (eistanz: auch nach zwei Nachbesserungen war der Tanz kaum als Tanz zu erkennen) (Woche jetzt 63, Grenze auf Wunsch aufgehoben)
+- läuft seit 22.12.2026 00:20
