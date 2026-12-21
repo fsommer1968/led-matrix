@@ -12,17 +12,17 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
    90 Minuten alt (in der Woche bis Freitag 25.12.2026 06:00: 150 Minuten; deutsche Zeit), arbeitet ein anderer Lauf
    noch: sofort Ende ohne Commit. Sonst (eine ältere
    Sperrzeile zuerst löschen) diese Zeile mit der jetzigen Zeit anhängen, committen und pushen. Scheitert der Push: Ende.
-3. In `ideen/IDEEN.md` die Zeilen suchen, die auf `| Opus 5.5 | offen |` enden.
+3. In `ideen/IDEEN.md` die Zeilen suchen, die auf `| Opus 5.5 | offen |` oder `| Opus 5.6 | offen |` enden.
 4. **Keine offen? Neue Welle anlegen:** 30 neue Ideen als neuer Abschnitt „## N. Welle (TT.MM.JJJJ): für die nächste
    Saison“ am Ende von IDEEN.md, im Aufbau wie die zwölfte Welle (fortlaufende Nr., Tabellenzeilen auf
-   `| Opus 5.5 | offen |`). Mischung etwa 10 Advent/Weihnachten, 10 Winter, 10 Silvester. Jeder Name muss neu sein:
+   `| Opus 5.6 | offen |`, also mit dem Modell, das den Lauf ausführt). Mischung etwa 10 Advent/Weihnachten, 10 Winter, 10 Silvester. Jeder Name muss neu sein:
    gegen IDEEN.md, `animationen/` und `pi/plan_erzeugen.py` prüfen. Jede Idee ist eine kleine Geschichte mit Wendung,
    die ohne Text verständlich ist und mit den vorhandenen Figuren (`szene.bk.FIGUREN`) baubar ist. Keine Orte,
    keine echten Personen. Committen und pushen, dann weiter mit Schritt 5.
 5. Höchstens **sechs** offene Motive nehmen (in der Woche bis Freitag 25.12.2026 06:00 auf Wunsch höchstens **zwölf**; von oben nach unten), dabei die Wochengrenze nicht überschreiten,
    und je ein Modul `animationen/NAME.py` schreiben.
 6. Bauen, messen, ansehen, nachbessern (siehe unten). Was nach zwei Nachbesserungen nicht gut aussieht: Modul,
-   GIF und Vorschau löschen und die IDEEN-Zeile auf `| Opus 5.5 | verworfen |` setzen.
+   GIF und Vorschau löschen und in der IDEEN-Zeile `offen` durch `verworfen` ersetzen (Modellspalte bleibt).
 7. Die guten mit `python3 werkzeug/naechste_saison.py TEXTE.json` ablegen (setzt den Stand, ergänzt beide READMEs,
    prüft auf private Daten, committet und pusht nach `main`).
 8. Unten im Verlauf die Zeile „läuft seit …“ ersetzen durch: `- TT.MM.JJJJ HH:MM: abgelegt N (Namen), verworfen M (Namen)`.
@@ -34,7 +34,8 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
 - Farb- und Speicherregeln der Matrix stehen in `ideen/AUFTRAG.md` (gilt auch hier, außer: Länge wie die Vorbilder,
   kein `--bogen`, Prüfbogen mit `werkzeug/sichtbogen.py`).
 - Vorbild sind die zuletzt gebauten Module (z. B. `animationen/thermoskanne.py`, `ast_balance.py`, `waldchor.py`).
-- Kopf: deutscher Docstring aus zwei Sätzen, dann `NAME`, `TITEL`, `MODELL = "Opus 5.5"`.
+- Kopf: deutscher Docstring aus zwei Sätzen, dann `NAME`, `TITEL`, `MODELL` mit dem Modell, das den Lauf ausführt
+  (seit 21.12.2026 abends `MODELL = "Opus 5.6"`; ältere Module tragen „Opus 5.5“).
 - Baukasten `animationen/szene.py`: `szene(hintergrund, figuren, effekte, ende=, hinten=, extra=)`,
   `fig(name, P(t, x, y=, haltung=, bewegung=, bogen=, **R oder **L), …)`, `eff(art, t, dauer, x, y)`.
   Effekte: ausruf, frage, funken, herz, konfetti, licht, note, rauch, stern, wurf. Bewegungen: huepfen, schweben, wackeln.
@@ -99,3 +100,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 21.12.2026 20:18: abgelegt 5 (neujahrsbad, spiegelfeuerwerk, jahreszug, kleeregen, knallerbse), verworfen 1 (eistanz: auch nach zwei Nachbesserungen war der Tanz kaum als Tanz zu erkennen) (Woche jetzt 63, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 20:19: abgelegt 1 (nordlicht_zugabe), verworfen 0; neunzehnte Welle damit abgeschlossen (24 abgelegt, 6 verworfen) (Woche jetzt 64, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 21:36: auf Wunsch neue stündliche Aufgabe angelegt (die alte ließ sich nicht ändern und bleibt aus); bis Fr 25.12.2026 06:00 keine Wochengrenze, bis zu zwölf Motive pro Lauf, Laufsperre 150 Minuten.
+- 21.12.2026 21:50: auf Wunsch laufen die stündlichen Cloud-Läufe ab jetzt mit Opus 5.6 (neue Aufgabe, hängt das Repository selbst an); Modellkennung in Modulen und IDEEN-Zeilen entsprechend „Opus 5.6“.

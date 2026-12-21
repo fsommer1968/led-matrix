@@ -4,7 +4,7 @@
   python3 werkzeug/naechste_saison.py TEXTE.json
 
 TEXTE.json: {"name": ["Inhalt deutsch", "content English"], …}. Jedes Motiv braucht eine IDEEN-Zeile, die auf
-„| Opus 5.5 | offen |“ endet, ein Modul animationen/NAME.py und ein gebautes GIF mit Vorschau. Der Pi wird nicht berührt.
+„| Opus 5.x | offen |“ endet (5.5 oder 5.6), ein Modul animationen/NAME.py und ein gebautes GIF mit Vorschau. Der Pi wird nicht berührt.
 
 Vor dem Commit läuft eine Privat-Prüfung. Ihre Suchwörter stehen absichtlich nicht im Repo: sie kommen aus der
 Umgebungsvariablen PRIVAT_MUSTER (grep -E) oder aus lokal/privat_muster.txt (eine Zeile, grep -E). Fehlt beides,
@@ -12,6 +12,7 @@ prüft sie nur allgemeine Spuren (lokale Pfade, Heimnetz-Adressen, Mailadressen)
 """
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -48,10 +49,13 @@ def muster():
 idee = lesen("ideen/IDEEN.md").split("\n")
 dateien = ["ideen/IDEEN.md", "README.md", "README.en.md"]
 zeilen_de, zeilen_en = [], []
+OFFEN = re.compile(r"\| (Opus 5\.[0-9]+) \| offen \|$")      # die Modellspalte nennt, wer das Motiv gebaut hat
+modelle = set()
 for n, (de, en) in T.items():
     for i, s in enumerate(idee):
-        if f"| {n} |" in s and s.endswith("| Opus 5.5 | offen |"):
+        if f"| {n} |" in s and OFFEN.search(s):
             idee[i] = s[: -len("offen |")] + "nächste Saison |"
+            modelle.add(OFFEN.search(s).group(1))
             break
     else:
         sys.exit("keine offene IDEEN-Zeile: " + n)
@@ -80,7 +84,7 @@ subprocess.run(["git", "add", "--"] + dateien + hilfen, check=True)
 subprocess.run(["git", "commit", "-q", "-m", "Motive für die nächste Saison: " + ", ".join(T), "-m",
                 "Aus ideen/IDEEN.md: Modul, GIF und Vorschau fertig, Stand „nächste Saison“, in den READMEs unter\n"
                 "„Nächste Saison vorbereiten“. Nicht im Wechselplan dieser Saison, nicht auf der Matrix.",
-                "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
+                "-m", "\n".join(f"Co-Authored-By: Claude {m} <noreply@anthropic.com>" for m in sorted(modelle))], check=True)
 subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], check=True)
 p = subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], capture_output=True, text=True)
 print("gepusht" if not p.returncode else "PUSH FEHLGESCHLAGEN " + p.stderr[-300:])
