@@ -1099,6 +1099,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`pinguinwaerme`](vorschau/winter/pinguinwaerme_64x16_vorschau.gif) | Winter | drei Pinguine wärmen sich im Schneesturm, der äußerste wechselt immer auf die windstille Seite |
 | [`abgehaengt`](vorschau/winter/abgehaengt_64x16_vorschau.gif) | Winter | der Schlitten löst sich, das Pferd trabt allein weiter, merkt es und holt Opa wieder ab |
 | [`welcher_haufen`](vorschau/winter/welcher_haufen_64x16_vorschau.gif) | Winter | Opa gräbt drei Schneehügel auf: Schneemann, Hund und endlich sein Auto |
+| [`dampfwerk`](vorschau/silvester/dampfwerk_64x16_vorschau.gif) | Silvester | die kleine Lok pfeift um Mitternacht bunte Kringel aus dem Schlot, die als Feuerwerk platzen |
+| [`falsche_seite`](vorschau/silvester/falsche_seite_64x16_vorschau.gif) | Silvester | das Kind schaut in die falsche Richtung, bis der Hund es am Schal zur größten Rakete umdreht |
+| [`pinguindirigent`](vorschau/silvester/pinguindirigent_64x16_vorschau.gif) | Silvester | der Pinguin dirigiert das Feuerwerk im Takt und kippt bei der Verbeugung ins Wasser |
+| [`bunter_schwan`](vorschau/silvester/bunter_schwan_64x16_vorschau.gif) | Silvester | der Schwan fliegt durchs Feuerwerk und landet mit schimmernd buntem Gefieder |
 
 ## Protokoll der Matrix
 

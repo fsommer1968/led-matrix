@@ -1096,6 +1096,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`pinguinwaerme`](vorschau/winter/pinguinwaerme_64x16_vorschau.gif) | Winter | three penguins huddle in a blizzard, the outermost keeps moving to the sheltered side |
 | [`abgehaengt`](vorschau/winter/abgehaengt_64x16_vorschau.gif) | Winter | the sleigh comes loose, the horse trots on alone, notices and comes back for Grandpa |
 | [`welcher_haufen`](vorschau/winter/welcher_haufen_64x16_vorschau.gif) | Winter | Grandpa digs into three snow mounds: a snowman, the dog and finally his car |
+| [`dampfwerk`](vorschau/silvester/dampfwerk_64x16_vorschau.gif) | New Year's Eve | at midnight the little engine whistles colourful rings from its chimney that burst into fireworks |
+| [`falsche_seite`](vorschau/silvester/falsche_seite_64x16_vorschau.gif) | New Year's Eve | the child watches the wrong side of the sky until the dog tugs its scarf just in time for the biggest rocket |
+| [`pinguindirigent`](vorschau/silvester/pinguindirigent_64x16_vorschau.gif) | New Year's Eve | the penguin conducts the fireworks in time and topples into the water on his bow |
+| [`bunter_schwan`](vorschau/silvester/bunter_schwan_64x16_vorschau.gif) | New Year's Eve | the swan flies through the fireworks and lands with shimmering rainbow feathers |
 
 ## Matrix protocol
 
