@@ -1117,6 +1117,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wichtel_fleiss`](vorschau/advent/wichtel_fleiss_64x16_vorschau.gif) | Advent | der Weihnachtsmann schläft im Sessel, die Wichtel packen derweil den ganzen Schlitten |
 | [`schaf_stern`](vorschau/advent/schaf_stern_64x16_vorschau.gif) | Advent | ein Schaf folgt dem leuchtenden Stern, bis er über dem Stall stehen bleibt |
 | [`baumtraeger`](vorschau/advent/baumtraeger_64x16_vorschau.gif) | Advent | Opa, Kind und Hund tragen den Tannenbaum heim, der Hund hält die Spitze |
+| [`bauchrutsche`](vorschau/winter/bauchrutsche_64x16_vorschau.gif) | Winter | Robbe und Pinguine rutschen auf dem Bauch ins Wasser, der letzte muss angeschubst werden |
+| [`mausesprung`](vorschau/winter/mausesprung_64x16_vorschau.gif) | Winter | der Fuchs springt kopfüber in den Schnee, die Maus schaut aus einem anderen Loch |
+| [`lawinenball`](vorschau/winter/lawinenball_64x16_vorschau.gif) | Winter | ein rollender Schneeball wirft den Schneemann um, neu gebaut ist er doppelt so dick |
+| [`nussversteck`](vorschau/winter/nussversteck_64x16_vorschau.gif) | Winter | das Eichhörnchen gräbt vergeblich nach seiner Nuss, bis der Hase die Stelle zeigt |
+| [`schattenjagd`](vorschau/winter/schattenjagd_64x16_vorschau.gif) | Winter | der Welpe jagt im Mondschein seinen Schatten, bis eine Wolke ihn verschluckt |
+| [`futterraufe`](vorschau/winter/futterraufe_64x16_vorschau.gif) | Winter | Reh, Hase und Eichhörnchen fressen an der Futterraufe und erstarren, als Opa zurückschaut |
 
 ## Protokoll der Matrix
 

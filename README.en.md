@@ -1114,6 +1114,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wichtel_fleiss`](vorschau/advent/wichtel_fleiss_64x16_vorschau.gif) | Advent | Santa naps in his armchair while the elves pack the whole sleigh |
 | [`schaf_stern`](vorschau/advent/schaf_stern_64x16_vorschau.gif) | Advent | a sheep follows the shining star until it stops above the stable |
 | [`baumtraeger`](vorschau/advent/baumtraeger_64x16_vorschau.gif) | Advent | Grandpa, child and dog carry the Christmas tree home, the dog holding the tip |
+| [`bauchrutsche`](vorschau/winter/bauchrutsche_64x16_vorschau.gif) | Winter | seal and penguins belly-slide into the water, the last one needs a push |
+| [`mausesprung`](vorschau/winter/mausesprung_64x16_vorschau.gif) | Winter | the fox dives head-first into the snow while the mouse peeks out of another hole |
+| [`lawinenball`](vorschau/winter/lawinenball_64x16_vorschau.gif) | Winter | a rolling snowball knocks the snowman over, rebuilt he is twice as plump |
+| [`nussversteck`](vorschau/winter/nussversteck_64x16_vorschau.gif) | Winter | the squirrel digs in vain for its nut until the hare points out the spot |
+| [`schattenjagd`](vorschau/winter/schattenjagd_64x16_vorschau.gif) | Winter | the puppy chases its moonlit shadow until a cloud swallows it |
+| [`futterraufe`](vorschau/winter/futterraufe_64x16_vorschau.gif) | Winter | deer, hare and squirrel feed at the hay rack and freeze when Grandpa looks back |
 
 ## Matrix protocol
 
