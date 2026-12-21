@@ -86,4 +86,5 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 21.12.2026 20:40: Wochengrenze auf ausdrücklichen Wunsch für diese Woche (bis Fr 25.12.2026 06:00) aufgehoben. Abgelegt 5 (echorakete, sternlaterne, baer_wacht_auf, rentier_verpackt, weihnachtsmann_ski), verworfen 1 (spatzenleine: die kopfüber gestürzten Spatzen waren auch nach zwei Nachbesserungen nicht zu erkennen) (Woche jetzt 37)
 - 21.12.2026 21:25: abgelegt 5 (keksrueckgabe, geschenkstapel_katze, kugelspiegel, briefretter, nikolausstiefel), verworfen 1 (knochen_quer: in der Seitenansicht gibt es keine Türbreite, in der der Knochen hängen bleiben kann); neunzehnte Welle (753–782) angelegt (Woche jetzt 42, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 22:05: abgelegt 4 (paketberg, wichtel_fleiss, schaf_stern, baumtraeger), verworfen 2 (schornsteinwurf: der fliegende Schlitten lässt nur winzige Häuser zu, der Hund wäre größer als ein Haus; eiszapfenmusik: ohne Bau aus Sicherheitsgründen, Eiszapfen vom Dach schlagen soll kein Kind nachmachen) (Woche jetzt 46, Grenze auf Wunsch aufgehoben)
-- läuft seit 21.12.2026 22:05
+- 21.12.2026 22:50: abgelegt 6 (bauchrutsche, mausesprung, lawinenball, nussversteck, schattenjagd, futterraufe), verworfen 0 (Woche jetzt 52, Grenze auf Wunsch aufgehoben)
+- läuft seit 21.12.2026 22:50
