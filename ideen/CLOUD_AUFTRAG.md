@@ -84,4 +84,5 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 21.12.2026 13:58: abgelegt 5 (nordlichtrutsche, eisberg_versteck, pinguinwaerme, abgehaengt, welcher_haufen), verworfen 1 (stallturm: Pferd, Schwein und Katze passen übereinander nicht in 16 Zeilen) (Woche ab Fr 18.12.2026 06:00 jetzt 28 von 36)
 - 21.12.2026 20:05: abgelegt 4 (dampfwerk, falsche_seite, pinguindirigent, bunter_schwan), verworfen 1 (funkenlaufrad: ein Rad, in dem der 12 Pixel breite Kater laufen kann, passt mit Dach und Schornstein nicht in 16 Zeilen) (Woche ab Fr 18.12.2026 06:00 jetzt 32 von 36; auf Wunsch bei rund 90 % angehalten)
 - 21.12.2026 20:40: Wochengrenze auf ausdrücklichen Wunsch für diese Woche (bis Fr 25.12.2026 06:00) aufgehoben. Abgelegt 5 (echorakete, sternlaterne, baer_wacht_auf, rentier_verpackt, weihnachtsmann_ski), verworfen 1 (spatzenleine: die kopfüber gestürzten Spatzen waren auch nach zwei Nachbesserungen nicht zu erkennen) (Woche jetzt 37)
-- läuft seit 21.12.2026 20:40
+- 21.12.2026 21:25: abgelegt 5 (keksrueckgabe, geschenkstapel_katze, kugelspiegel, briefretter, nikolausstiefel), verworfen 1 (knochen_quer: in der Seitenansicht gibt es keine Türbreite, in der der Knochen hängen bleiben kann); neunzehnte Welle (753–782) angelegt (Woche jetzt 42, Grenze auf Wunsch aufgehoben)
+- läuft seit 21.12.2026 21:25
