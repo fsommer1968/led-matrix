@@ -101,4 +101,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 21.12.2026 20:19: abgelegt 1 (nordlicht_zugabe), verworfen 0; neunzehnte Welle damit abgeschlossen (24 abgelegt, 6 verworfen) (Woche jetzt 64, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 21:36: auf Wunsch neue stündliche Aufgabe angelegt (die alte ließ sich nicht ändern und bleibt aus); bis Fr 25.12.2026 06:00 keine Wochengrenze, bis zu zwölf Motive pro Lauf, Laufsperre 150 Minuten.
 - 21.12.2026 21:50: auf Wunsch laufen die stündlichen Cloud-Läufe ab jetzt mit Opus 5.6 (neue Aufgabe, hängt das Repository selbst an); Modellkennung in Modulen und IDEEN-Zeilen entsprechend „Opus 5.6“.
-- läuft seit 21.12.2026 21:48
+- 21.12.2026 22:06: abgelegt 12 (kalendermaus, muetze_laeuft, lichterkettenhund, wolkenschub, moehrenantrieb, kugelbrueter, wandergeschenk, keksangel, mausezug, geschenk_schnarcht, ohren_im_schnee, riesenmoehre), verworfen 0; zwanzigste Welle (783–812) angelegt, davon 18 offen (Woche jetzt 76, Grenze auf Wunsch aufgehoben)
