@@ -59,6 +59,13 @@ verständlich, nichts sieht nach etwas anderem aus (Waffen, Unanständiges).
 Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird das Motiv ersatzlos verworfen, nicht
 „trotzdem“ abgelegt.
 
+Häufige Schwächen aus früheren Läufen (schon beim Anlegen einer Welle bedenken): Figurentürme und hohe Figuren
+passen selten in 16 Zeilen (Pferd 8, Schwein 9, Weihnachtsmann 13, Weihnachtsschlitten 10 Zeilen); was nur von vorn
+verständlich ist (z. B. „quer in der Tür“), geht in der Seitenansicht nicht; dunkles Braun (Rentier, Reh, Pferd) nicht
+vor Nachthimmel oder dunkle Wände; sitzende Vögel sind so groß wie Wichtel; Spiegelbilder und Abprallbahnen nachrechnen
+(liegen sie im Bild?); Figuren, die über andere hinweglaufen, besser hintereinander staffeln oder warten lassen;
+nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, Feuer).
+
 `TEXTE.json` für das Ablegen: `{"name": ["Inhalt deutsch, ein Satzteil", "content in English"], …}`.
 
 ## Verlauf
