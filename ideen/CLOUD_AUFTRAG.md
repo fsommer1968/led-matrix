@@ -83,3 +83,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 21.12.2026 12:23: abgelegt 4 (schaukelschnee, schulterwurf, mitfahrer, hasenwette), verworfen 2 (spurhilfe, huskyrutsche) (Woche ab Fr 18.12.2026 06:00 jetzt 23 von 36: 19 aus der Szenen-Nacht nach 06:00 und diese 4)
 - 21.12.2026 13:58: abgelegt 5 (nordlichtrutsche, eisberg_versteck, pinguinwaerme, abgehaengt, welcher_haufen), verworfen 1 (stallturm: Pferd, Schwein und Katze passen übereinander nicht in 16 Zeilen) (Woche ab Fr 18.12.2026 06:00 jetzt 28 von 36)
 - 21.12.2026 20:05: abgelegt 4 (dampfwerk, falsche_seite, pinguindirigent, bunter_schwan), verworfen 1 (funkenlaufrad: ein Rad, in dem der 12 Pixel breite Kater laufen kann, passt mit Dach und Schornstein nicht in 16 Zeilen) (Woche ab Fr 18.12.2026 06:00 jetzt 32 von 36; auf Wunsch bei rund 90 % angehalten)
+- läuft seit 21.12.2026 19:56
