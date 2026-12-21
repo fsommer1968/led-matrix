@@ -1147,6 +1147,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`geschenk_schnarcht`](vorschau/weihnachten/geschenk_schnarcht_64x16_vorschau.gif) | Weihnachten | Unter dem Christbaum schnarcht ein Geschenk, das Kind lüpft den Deckel, und darin schläft die Katze |
 | [`ohren_im_schnee`](vorschau/winter/ohren_im_schnee_64x16_vorschau.gif) | Winter | Der Fuchs schleicht sich an zwei weiße Öhrchen im Schnee an, da erhebt sich darunter ein riesiger Eisbär |
 | [`riesenmoehre`](vorschau/winter/riesenmoehre_64x16_vorschau.gif) | Winter | Hase und Fuchs ziehen vergeblich an der Möhre, erst mit der kleinen Maus flutscht eine riesige heraus |
+| [`schneeball_zurueck`](vorschau/winter/schneeball_zurueck_64x16_vorschau.gif) | Winter | Jeder Schneeball kommt größer über den Hügel zurück, bis das Kind zur Mütze im Schnee steckt, und dahinter schaut ein winziges Bärchen hervor |
+| [`sternball`](vorschau/winter/sternball_64x16_vorschau.gif) | Winter | Ein Stern fällt vom Himmel, die Robbe balanciert ihn auf der Nase und wirft ihn zurück an seinen Platz |
+| [`schirmflug`](vorschau/winter/schirmflug_64x16_vorschau.gif) | Winter | Der Schneesturm trägt den Pinguin mit seinem roten Schirm über das Wasser zu den anderen Pinguinen |
+| [`muetze_taucht`](vorschau/winter/muetze_taucht_64x16_vorschau.gif) | Winter | Dem Pinguin fällt die Mütze ins Eisloch, da taucht die Robbe damit auf dem Kopf auf und wirft sie ihm zurück |
+| [`schneekatze`](vorschau/winter/schneekatze_64x16_vorschau.gif) | Winter | Die Kinder bauen eine Katze aus Schnee, der Kater erschrickt erst und schmiegt sich dann an seine neue Freundin |
+| [`opa_schlittert`](vorschau/winter/opa_schlittert_64x16_vorschau.gif) | Winter | Opa schüttelt über die schlitternden Kinder den Kopf, und kaum sind sie weg, schlittert er selbst jubelnd über das Eis |
+| [`kugelhund`](vorschau/winter/kugelhund_64x16_vorschau.gif) | Winter | Das Kind rollt aus Versehen den kleinen Hund in die Schneekugel ein, bis die Kugel plötzlich mit dem Schwanz wedelt |
+| [`wanderhuegel`](vorschau/winter/wanderhuegel_64x16_vorschau.gif) | Winter | Der Hund verfolgt einen wandernden Schneehügel, darin steckt ein Maulwurf und setzt ihm ein Schneehäubchen auf die Nase |
+| [`fischfeuerwerk`](vorschau/silvester/fischfeuerwerk_64x16_vorschau.gif) | Silvester | Die Fische unter dem Eis pusten Blasen, die im gleichen Takt so bunt zerplatzen wie die Raketen darüber |
+| [`huettenplatz`](vorschau/silvester/huettenplatz_64x16_vorschau.gif) | Silvester | Hund und Katze verkriechen sich vor dem Knallen in der Hütte, und zusammen trauen sie sich, dem Feuerwerk zuzuschauen |
+| [`monddecke`](vorschau/silvester/monddecke_64x16_vorschau.gif) | Silvester | Der Mond zieht sich vor jedem Knall die Wolke wie eine Bettdecke über den Kopf und strahlt erst bei der letzten Rakete |
+| [`blasenfeuerwerk`](vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif) | Silvester | Das Kind pustet Seifenblasen, die als kleines Feuerwerk zerplatzen, und die letzte schnappt sich der Hund |
 
 ## Protokoll der Matrix
 

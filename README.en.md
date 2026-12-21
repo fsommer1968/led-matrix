@@ -1144,6 +1144,18 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`geschenk_schnarcht`](vorschau/weihnachten/geschenk_schnarcht_64x16_vorschau.gif) | Christmas | A present is snoring under the Christmas tree, the child lifts the lid, and the cat is asleep inside |
 | [`ohren_im_schnee`](vorschau/winter/ohren_im_schnee_64x16_vorschau.gif) | Winter | The fox sneaks up on two little white ears in the snow when a huge polar bear rises beneath them |
 | [`riesenmoehre`](vorschau/winter/riesenmoehre_64x16_vorschau.gif) | Winter | Hare and fox tug at the carrot in vain, only with the little mouse's help does a giant one pop out |
+| [`schneeball_zurueck`](vorschau/winter/schneeball_zurueck_64x16_vorschau.gif) | Winter | Every snowball comes back over the hill bigger, until the child is stuck in snow up to the hat, and a tiny bear cub peeks out from behind |
+| [`sternball`](vorschau/winter/sternball_64x16_vorschau.gif) | Winter | A star falls from the sky, the seal balances it on its nose and tosses it back to its place |
+| [`schirmflug`](vorschau/winter/schirmflug_64x16_vorschau.gif) | Winter | The snowstorm carries the penguin with its red umbrella across the water to the other penguins |
+| [`muetze_taucht`](vorschau/winter/muetze_taucht_64x16_vorschau.gif) | Winter | The penguin's hat falls into the ice hole, then the seal surfaces wearing it and tosses it back |
+| [`schneekatze`](vorschau/winter/schneekatze_64x16_vorschau.gif) | Winter | The children build a cat out of snow, the tomcat is startled at first and then snuggles up to his new friend |
+| [`opa_schlittert`](vorschau/winter/opa_schlittert_64x16_vorschau.gif) | Winter | Grandpa shakes his head at the sliding children, and as soon as they are gone he slides across the ice cheering himself |
+| [`kugelhund`](vorschau/winter/kugelhund_64x16_vorschau.gif) | Winter | The child accidentally rolls the little dog into the giant snowball, until the ball suddenly wags its tail |
+| [`wanderhuegel`](vorschau/winter/wanderhuegel_64x16_vorschau.gif) | Winter | The dog chases a wandering mound of snow, inside is a mole who puts a little snow cap on its nose |
+| [`fischfeuerwerk`](vorschau/silvester/fischfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The fish under the ice blow bubbles that burst as colorfully and in time with the rockets above |
+| [`huettenplatz`](vorschau/silvester/huettenplatz_64x16_vorschau.gif) | New Year's Eve | Dog and cat hide from the bangs in the kennel, and together they dare to watch the fireworks |
+| [`monddecke`](vorschau/silvester/monddecke_64x16_vorschau.gif) | New Year's Eve | Before every bang the moon pulls the cloud over its head like a blanket, and only beams at the last rocket |
+| [`blasenfeuerwerk`](vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The child blows soap bubbles that burst as little fireworks, and the dog snaps up the last one |
 
 ## Matrix protocol
 
