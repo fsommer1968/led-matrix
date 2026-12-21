@@ -80,3 +80,4 @@ Figur, die eine andere verdeckt, oder unpassende Größenverhältnisse), wird da
 - 16.12.2026 07:14: auf Wunsch 134 Motive der nächsten Saison in den Wechselplan dieser Saison aufgenommen (Stand gebaut, bereit für werkzeug/einspielen.sh im Heimnetz); 37 bleiben „nächste Saison“ (35 reine Weihnachtsmotive passen nicht mehr in die Weihnachtstage, teddy_adoptiert und waldtiere_feuerwerk knapp zu groß).
 - 16.12.2026 07:43: auf Wunsch Takt auf 10 Minuten, reine Weihnachtsmotive zuerst eingeplant; die letzten 36 Motive (35 Weihnachtsmotive und teddy_adoptiert) aufgenommen, dazu waldtiere_feuerwerk. Keine Motive mehr auf „nächste Saison“.
 - 18.12.2026 07:31: Szenen-Nacht auf Wunsch beendet: Wellen 15–17 gebaut und geprüft, 61 Motive in den Wechselplan aufgenommen (Stand gebaut, bereit für werkzeug/einspielen.sh), 11 verworfen (davon 4 aus Sicherheitsgründen, eine Idee schon vor dem Bau gestrichen); Welle 18 (729–752) steht offen in IDEEN.md.
+- läuft seit 21.12.2026 12:13
