@@ -1113,6 +1113,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kugelspiegel`](vorschau/weihnachten/kugelspiegel_64x16_vorschau.gif) | Weihnachten | der Kater macht vor seinem Spiegelbild in der Christbaumkugel einen Buckel und flitzt davon |
 | [`briefretter`](vorschau/advent/briefretter_64x16_vorschau.gif) | Advent | das Rotkehlchen fängt den weggewehten Wunschzettel und bringt ihn dem Weihnachtsmann |
 | [`nikolausstiefel`](vorschau/advent/nikolausstiefel_64x16_vorschau.gif) | Advent | der Nikolaus wirft Gaben in die Stiefel, im letzten sitzt schon der Welpe |
+| [`paketberg`](vorschau/advent/paketberg_64x16_vorschau.gif) | Advent | das Rentier zieht an, die Pakete purzeln vom Schlitten, das oberste landet auf dem Wichtel |
+| [`wichtel_fleiss`](vorschau/advent/wichtel_fleiss_64x16_vorschau.gif) | Advent | der Weihnachtsmann schläft im Sessel, die Wichtel packen derweil den ganzen Schlitten |
+| [`schaf_stern`](vorschau/advent/schaf_stern_64x16_vorschau.gif) | Advent | ein Schaf folgt dem leuchtenden Stern, bis er über dem Stall stehen bleibt |
+| [`baumtraeger`](vorschau/advent/baumtraeger_64x16_vorschau.gif) | Advent | Opa, Kind und Hund tragen den Tannenbaum heim, der Hund hält die Spitze |
 
 ## Protokoll der Matrix
 

@@ -1110,6 +1110,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kugelspiegel`](vorschau/weihnachten/kugelspiegel_64x16_vorschau.gif) | Christmas | the cat arches its back at its reflection in a bauble and dashes off |
 | [`briefretter`](vorschau/advent/briefretter_64x16_vorschau.gif) | Advent | the robin catches the wind-blown wish list and delivers it to Santa |
 | [`nikolausstiefel`](vorschau/advent/nikolausstiefel_64x16_vorschau.gif) | Advent | St Nicholas tosses gifts into the boots, a puppy already sits in the last one |
+| [`paketberg`](vorschau/advent/paketberg_64x16_vorschau.gif) | Advent | the reindeer pulls off, the parcels tumble from the sleigh, the top one lands on the elf |
+| [`wichtel_fleiss`](vorschau/advent/wichtel_fleiss_64x16_vorschau.gif) | Advent | Santa naps in his armchair while the elves pack the whole sleigh |
+| [`schaf_stern`](vorschau/advent/schaf_stern_64x16_vorschau.gif) | Advent | a sheep follows the shining star until it stops above the stable |
+| [`baumtraeger`](vorschau/advent/baumtraeger_64x16_vorschau.gif) | Advent | Grandpa, child and dog carry the Christmas tree home, the dog holding the tip |
 
 ## Matrix protocol
 
