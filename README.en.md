@@ -1120,6 +1120,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`nussversteck`](vorschau/winter/nussversteck_64x16_vorschau.gif) | Winter | the squirrel digs in vain for its nut until the hare points out the spot |
 | [`schattenjagd`](vorschau/winter/schattenjagd_64x16_vorschau.gif) | Winter | the puppy chases its moonlit shadow until a cloud swallows it |
 | [`futterraufe`](vorschau/winter/futterraufe_64x16_vorschau.gif) | Winter | deer, hare and squirrel feed at the hay rack and freeze when Grandpa looks back |
+| [`schirm_fuer_schneemann`](vorschau/winter/schirm_fuer_schneemann_64x16_vorschau.gif) | Winter | the snowman drips in the sun until the child puts up a colourful umbrella for him |
+| [`pinguin_eislauf`](vorschau/winter/pinguin_eislauf_64x16_vorschau.gif) | Winter | the wobbly penguin gets a push from the seal and then spins pirouettes |
+| [`muetzenflug`](vorschau/winter/muetzenflug_64x16_vorschau.gif) | Winter | while sledding, the child's hat flies right onto the snowman's head |
+| [`bonbonkrone`](vorschau/silvester/bonbonkrone_64x16_vorschau.gif) | New Year's Eve | two elves pull a cracker, both tumble over and the paper crown lands on the cat |
+| [`fensterschlag`](vorschau/silvester/fensterschlag_64x16_vorschau.gif) | New Year's Eve | every third midnight chime opens a window with an animal, at the twelfth the fireworks start |
+| [`konfettipuff`](vorschau/silvester/konfettipuff_64x16_vorschau.gif) | New Year's Eve | the puppy peers into the confetti cannon, puff, and turns all colourful |
 
 ## Matrix protocol
 

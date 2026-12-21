@@ -1123,6 +1123,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`nussversteck`](vorschau/winter/nussversteck_64x16_vorschau.gif) | Winter | das Eichhörnchen gräbt vergeblich nach seiner Nuss, bis der Hase die Stelle zeigt |
 | [`schattenjagd`](vorschau/winter/schattenjagd_64x16_vorschau.gif) | Winter | der Welpe jagt im Mondschein seinen Schatten, bis eine Wolke ihn verschluckt |
 | [`futterraufe`](vorschau/winter/futterraufe_64x16_vorschau.gif) | Winter | Reh, Hase und Eichhörnchen fressen an der Futterraufe und erstarren, als Opa zurückschaut |
+| [`schirm_fuer_schneemann`](vorschau/winter/schirm_fuer_schneemann_64x16_vorschau.gif) | Winter | der Schneemann tropft in der Sonne, bis das Kind ihm einen bunten Schirm aufspannt |
+| [`pinguin_eislauf`](vorschau/winter/pinguin_eislauf_64x16_vorschau.gif) | Winter | der wackelige Pinguin wird von der Robbe angeschoben und dreht danach Pirouetten |
+| [`muetzenflug`](vorschau/winter/muetzenflug_64x16_vorschau.gif) | Winter | beim Rodeln fliegt die Mütze des Kindes genau auf den Kopf des Schneemanns |
+| [`bonbonkrone`](vorschau/silvester/bonbonkrone_64x16_vorschau.gif) | Silvester | zwei Wichtel ziehen am Knallbonbon, beide purzeln um, die Papierkrone landet auf der Katze |
+| [`fensterschlag`](vorschau/silvester/fensterschlag_64x16_vorschau.gif) | Silvester | bei jedem dritten Glockenschlag öffnet sich ein Fenster mit einem Tier, beim zwölften beginnt das Feuerwerk |
+| [`konfettipuff`](vorschau/silvester/konfettipuff_64x16_vorschau.gif) | Silvester | der Welpe schaut in die Konfettikanone, puff, und ist über und über bunt |
 
 ## Protokoll der Matrix
 
