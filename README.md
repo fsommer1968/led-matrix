@@ -1165,6 +1165,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`hut_hopst`](vorschau/silvester/hut_hopst_64x16_vorschau.gif) | Silvester | Bei jedem Knall hüpft dem Schneemann der Zylinder vom Kopf, beim größten landet er auf dem Hasen, und nur die Ohren schauen heraus |
 | [`robbe_duckt_sich`](vorschau/silvester/robbe_duckt_sich_64x16_vorschau.gif) | Silvester | Die neugierige Robbe taucht bei jedem Knall blitzschnell ab, erst bei der leisen Herzrakete bleibt sie oben und staunt |
 | [`lichtgruss`](vorschau/silvester/lichtgruss_64x16_vorschau.gif) | Silvester | Ein Kind blinkt mit der Lampe über das Tal, immer mehr Fenster antworten, bis die Lichter am Hang ein großes Herz bilden |
+| [`sternpuster`](vorschau/advent/sternpuster_64x16_vorschau.gif) | Advent | der kleine Engel muss niesen und pustet alle Sterne aus, da holt er sich Licht beim Mond und zündet einen nach dem anderen wieder an |
+| [`kugelwetter`](vorschau/advent/kugelwetter_64x16_vorschau.gif) | Advent | das Kind schüttelt die Schneekugel, und draußen vor dem Fenster schneit es im selben Augenblick mit, bis alles zugeschneit ist und der Hase aus dem Schnee hereinschaut |
+| [`baumgiesser`](vorschau/advent/baumgiesser_64x16_vorschau.gif) | Advent | das Kind gießt ein winziges Bäumchen, das mit jedem Guss höher schießt, bis die Spitze an den Stern stößt und der ganze Baum aufleuchtet |
+| [`nusshelfer`](vorschau/advent/nusshelfer_64x16_vorschau.gif) | Advent | das Eichhörnchen bekommt seine Nuss nicht auf und wirft sie dem Nussknacker in den Mund, knack, der Kern fällt ihm vor die Pfoten |
+| [`mausschatten`](vorschau/advent/mausschatten_64x16_vorschau.gif) | Advent | ein riesiger Schatten mit runden Ohren erschreckt die Katze, doch er wird immer kleiner, und vor ihr steht nur das winzige Mäuschen und winkt |
+| [`keksversteck`](vorschau/advent/keksversteck_64x16_vorschau.gif) | Advent | die Maus futtert einen Lebkuchen aus der Reihe und stellt sich starr in die Lücke, als die Katze kommt, die schnuppert, schüttelt den Kopf und geht |
+| [`stiefelkitzel`](vorschau/weihnachten/stiefelkitzel_64x16_vorschau.gif) | Weihnachten | der Weihnachtsmann steckt im Schornstein fest, bis ihn der Kater unten an den Stiefeln kitzelt und er lachend herausschießt, zum Dank fällt ein Päckchen herunter |
+| [`bartmaus`](vorschau/weihnachten/bartmaus_64x16_vorschau.gif) | Weihnachten | den Weihnachtsmann kitzelt es im Bart, er schaut nach links und nach rechts, und heraus schauen zwei Mäuschen |
+| [`bandtanz`](vorschau/weihnachten/bandtanz_64x16_vorschau.gif) | Weihnachten | der Wichtel bekommt das Paket nicht zugebunden, da spielt er Flöte, und das rote Band tanzt wie eine Schlange und bindet sich selbst zur Schleife |
+| [`wackelpudding`](vorschau/weihnachten/wackelpudding_64x16_vorschau.gif) | Weihnachten | der Kater stupst den grünen Wackelpudding an und wackelt mit dem Kopf mit, beim dritten Mal schwingt der Pudding zurück und wirft ihn um |
+| [`sonnenmuetze`](vorschau/winter/sonnenmuetze_64x16_vorschau.gif) | Winter | die Wintersonne bibbert, taucht hinter dem Berg unter und kommt mit Bommelmütze und Schal zurück, um über das ganze Tal zu strahlen |
+| [`gaehnkette`](vorschau/winter/gaehnkette_64x16_vorschau.gif) | Winter | der Eisbär gähnt, davon gähnen Robbe und Pinguin und schlafen ein, und zuletzt gähnt sogar der Mond und macht das Licht aus |
 
 ## Protokoll der Matrix
 

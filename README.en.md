@@ -1162,6 +1162,18 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`hut_hopst`](vorschau/silvester/hut_hopst_64x16_vorschau.gif) | New Year's Eve | With every bang the snowman's top hat hops off his head, and at the biggest one it lands on the hare with only the ears sticking out |
 | [`robbe_duckt_sich`](vorschau/silvester/robbe_duckt_sich_64x16_vorschau.gif) | New Year's Eve | The curious seal ducks under at every bang and only stays up to marvel at the quiet heart rocket |
 | [`lichtgruss`](vorschau/silvester/lichtgruss_64x16_vorschau.gif) | New Year's Eve | A child flashes a lamp across the valley, more and more windows answer until the lights on the slope form a big heart |
+| [`sternpuster`](vorschau/advent/sternpuster_64x16_vorschau.gif) | Advent | the little angel sneezes and blows out all the stars, so it fetches some light from the moon and lights them again one by one |
+| [`kugelwetter`](vorschau/advent/kugelwetter_64x16_vorschau.gif) | Advent | a child shakes the snow globe and it snows outside the window at the very same moment, until everything is snowed in and a hare peeks in through the snow |
+| [`baumgiesser`](vorschau/advent/baumgiesser_64x16_vorschau.gif) | Advent | a child waters a tiny fir that shoots up with every pour until its tip meets the star in the sky and the whole tree lights up |
+| [`nusshelfer`](vorschau/advent/nusshelfer_64x16_vorschau.gif) | Advent | the squirrel cannot open its nut and tosses it into the nutcracker's mouth, crack, and the kernel lands right at its paws |
+| [`mausschatten`](vorschau/advent/mausschatten_64x16_vorschau.gif) | Advent | a huge shadow with round ears frightens the cat, but it shrinks and shrinks until only a tiny mouse stands there waving |
+| [`keksversteck`](vorschau/advent/keksversteck_64x16_vorschau.gif) | Advent | the mouse eats a gingerbread man from the row and stands stock-still in the gap when the cat comes, sniffs, shakes its head and leaves |
+| [`stiefelkitzel`](vorschau/weihnachten/stiefelkitzel_64x16_vorschau.gif) | Christmas | Santa is stuck in the chimney until the cat tickles his boots from below and he shoots out laughing, and a present drops down as a thank-you |
+| [`bartmaus`](vorschau/weihnachten/bartmaus_64x16_vorschau.gif) | Christmas | something tickles in Santa's beard, he looks left and right, and out peek two little mice |
+| [`bandtanz`](vorschau/weihnachten/bandtanz_64x16_vorschau.gif) | Christmas | the elf cannot tie up the parcel, so he plays the flute, and the red ribbon dances like a snake and ties itself into a bow |
+| [`wackelpudding`](vorschau/weihnachten/wackelpudding_64x16_vorschau.gif) | Christmas | the cat pokes the green jelly and wobbles its head along, until the third time the jelly swings back and knocks it over |
+| [`sonnenmuetze`](vorschau/winter/sonnenmuetze_64x16_vorschau.gif) | Winter | the winter sun shivers, ducks behind the mountain and returns with a bobble hat and scarf to beam across the valley |
+| [`gaehnkette`](vorschau/winter/gaehnkette_64x16_vorschau.gif) | Winter | the polar bear yawns, which makes the seal and the penguin yawn and fall asleep, and finally even the moon yawns and turns off the light |
 
 ## Matrix protocol
 
