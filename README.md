@@ -1094,6 +1094,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schulterwurf`](vorschau/winter/schulterwurf_64x16_vorschau.gif) | Winter | das Kind schippt Schnee über die Schulter, hinter ihm wächst ein riesiger Schneemann, beim Umdrehen plumpst es vor Schreck in den Schnee |
 | [`mitfahrer`](vorschau/winter/mitfahrer_64x16_vorschau.gif) | Winter | das Kind zieht den Schlitten, und bei jedem Umdrehen sitzt jemand anderes darauf: Hund, Katze, zuletzt ein Schneemann |
 | [`hasenwette`](vorschau/winter/hasenwette_64x16_vorschau.gif) | Winter | der Fuchs rennt mit dem Hasen um die Tanne, doch an beiden Enden sitzt schon ein Hase, denn es sind zwei |
+| [`nordlichtrutsche`](vorschau/winter/nordlichtrutsche_64x16_vorschau.gif) | Winter | ein Pinguin lässt sich vom Nordlicht hinauftragen und rutscht auf dem Bauch den Lichtbogen hinunter |
+| [`eisberg_versteck`](vorschau/winter/eisberg_versteck_64x16_vorschau.gif) | Winter | der Pinguin versteckt sich hinter einem Eisberg, der davontreibt, bis die Robbe ihn findet |
+| [`pinguinwaerme`](vorschau/winter/pinguinwaerme_64x16_vorschau.gif) | Winter | drei Pinguine wärmen sich im Schneesturm, der äußerste wechselt immer auf die windstille Seite |
+| [`abgehaengt`](vorschau/winter/abgehaengt_64x16_vorschau.gif) | Winter | der Schlitten löst sich, das Pferd trabt allein weiter, merkt es und holt Opa wieder ab |
+| [`welcher_haufen`](vorschau/winter/welcher_haufen_64x16_vorschau.gif) | Winter | Opa gräbt drei Schneehügel auf: Schneemann, Hund und endlich sein Auto |
 
 ## Protokoll der Matrix
 

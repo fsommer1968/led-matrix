@@ -1091,6 +1091,11 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schulterwurf`](vorschau/winter/schulterwurf_64x16_vorschau.gif) | Winter | the child shovels snow over its shoulder, a giant snowman grows behind it, and when it turns round it plops into the snow in fright |
 | [`mitfahrer`](vorschau/winter/mitfahrer_64x16_vorschau.gif) | Winter | the child pulls the sledge, and every time it looks back someone else is riding: the dog, the cat, finally a snowman |
 | [`hasenwette`](vorschau/winter/hasenwette_64x16_vorschau.gif) | Winter | the fox races the hare around the fir tree, but a hare is already waiting at each end, because there are two of them |
+| [`nordlichtrutsche`](vorschau/winter/nordlichtrutsche_64x16_vorschau.gif) | Winter | a penguin rides the northern lights up and belly-slides down the glowing arc |
+| [`eisberg_versteck`](vorschau/winter/eisberg_versteck_64x16_vorschau.gif) | Winter | a penguin hides behind an iceberg that drifts away until the seal finds him |
+| [`pinguinwaerme`](vorschau/winter/pinguinwaerme_64x16_vorschau.gif) | Winter | three penguins huddle in a blizzard, the outermost keeps moving to the sheltered side |
+| [`abgehaengt`](vorschau/winter/abgehaengt_64x16_vorschau.gif) | Winter | the sleigh comes loose, the horse trots on alone, notices and comes back for Grandpa |
+| [`welcher_haufen`](vorschau/winter/welcher_haufen_64x16_vorschau.gif) | Winter | Grandpa digs into three snow mounds: a snowman, the dog and finally his car |
 
 ## Matrix protocol
 
