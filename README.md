@@ -1090,6 +1090,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 
 | Animation | Gruppe | Inhalt |
 |---|---|---|
+| [`schaukelschnee`](vorschau/winter/schaukelschnee_64x16_vorschau.gif) | Winter | das Kind schaukelt unter dem verschneiten Ast, bis es ganz weiß ist, springt aus seiner Schneehülle, und ein kleiner Schneemann schaukelt allein weiter |
+| [`schulterwurf`](vorschau/winter/schulterwurf_64x16_vorschau.gif) | Winter | das Kind schippt Schnee über die Schulter, hinter ihm wächst ein riesiger Schneemann, beim Umdrehen plumpst es vor Schreck in den Schnee |
+| [`mitfahrer`](vorschau/winter/mitfahrer_64x16_vorschau.gif) | Winter | das Kind zieht den Schlitten, und bei jedem Umdrehen sitzt jemand anderes darauf: Hund, Katze, zuletzt ein Schneemann |
+| [`hasenwette`](vorschau/winter/hasenwette_64x16_vorschau.gif) | Winter | der Fuchs rennt mit dem Hasen um die Tanne, doch an beiden Enden sitzt schon ein Hase, denn es sind zwei |
 
 ## Protokoll der Matrix
 

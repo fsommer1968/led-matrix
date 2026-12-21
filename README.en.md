@@ -1087,6 +1087,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 
 | Animation | Group | Content |
 |---|---|---|
+| [`schaukelschnee`](vorschau/winter/schaukelschnee_64x16_vorschau.gif) | Winter | the child swings under the snowy branch until it is all white, jumps out of its snow shell, and a little snowman keeps swinging on its own |
+| [`schulterwurf`](vorschau/winter/schulterwurf_64x16_vorschau.gif) | Winter | the child shovels snow over its shoulder, a giant snowman grows behind it, and when it turns round it plops into the snow in fright |
+| [`mitfahrer`](vorschau/winter/mitfahrer_64x16_vorschau.gif) | Winter | the child pulls the sledge, and every time it looks back someone else is riding: the dog, the cat, finally a snowman |
+| [`hasenwette`](vorschau/winter/hasenwette_64x16_vorschau.gif) | Winter | the fox races the hare around the fir tree, but a hare is already waiting at each end, because there are two of them |
 
 ## Matrix protocol
 
