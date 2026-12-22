@@ -1474,6 +1474,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`rollkeks`](vorschau/advent/rollkeks_64x16_vorschau.gif) | Advent | Maus, Hase und Kater jagen einem rollenden Keks nach, bis er sich umdreht, grinst und nun sie verfolgt |
 | [`sternbesen`](vorschau/weihnachten/sternbesen_64x16_vorschau.gif) | Weihnachten | Der große Stern fegt mit seinem goldenen Schweif den zugeschneiten Stall frei, und das Schaf findet zur Krippe |
 | [`strohkitzel`](vorschau/weihnachten/strohkitzel_64x16_vorschau.gif) | Weihnachten | Die Gaben der drei Könige trösten das weinende Kind nicht, erst die Maus bringt es mit einem Strohhalm zum Lachen |
+| [`igelkuschel`](vorschau/winter/igelkuschel_64x16_vorschau.gif) | Winter | Zwei frierende Igel piksen sich beim Kuscheln, bis ihnen die Maus dicke Bommelmützen über die Stacheln wirft |
+| [`schneeballei`](vorschau/winter/schneeballei_64x16_vorschau.gif) | Winter | Der Pinguin brütet geduldig auf einem Schneeball, und heraus schlüpft ein winziger Schneemann |
+| [`eisspiegel`](vorschau/winter/eisspiegel_64x16_vorschau.gif) | Winter | Das Spiegelbild des tanzenden Pinguins tanzt einfach allein weiter, denn unter dem Eis schwimmt ein zweiter Pinguin kopfunter |
+| [`schneeraupe`](vorschau/winter/schneeraupe_64x16_vorschau.gif) | Winter | Die Schneekugeln sind zu schwer zum Stapeln, also legt das Kind sie in eine Reihe und reitet auf der Schneeraupe davon |
+| [`ruessellift`](vorschau/winter/ruessellift_64x16_vorschau.gif) | Winter | Der Elefant hebt die Maus mit dem Rüssel immer wieder auf den Rodelhügel, bis er selbst hinuntersaust |
+| [`maulwurfbahn`](vorschau/winter/maulwurfbahn_64x16_vorschau.gif) | Winter | Der Maulwurf holt Hase und Maus aus dem Schneesturm ab und bringt sie mit seiner Untergrundbahn in die Sonne |
+| [`wolkenleine`](vorschau/winter/wolkenleine_64x16_vorschau.gif) | Winter | Eine kleine Schneewolke an der Leine hält wie ein Hund an jedem Pfosten und schneit am Ende den echten Hund ein |
+| [`fuchsfeuer`](vorschau/winter/fuchsfeuer_64x16_vorschau.gif) | Winter | Der Schwanz des laufenden Fuchses zaubert grünes Nordlicht an den Himmel, und das Fuchskind malt ein rosa Herz dazu |
+| [`walfaehre`](vorschau/winter/walfaehre_64x16_vorschau.gif) | Winter | Drei Pinguine fahren im Maul des Wals über das Meer, zwei steigen brav aus, der dritte kommt mit der Fontäne heraus |
+| [`rauchzeichen`](vorschau/winter/rauchzeichen_64x16_vorschau.gif) | Winter | Zwei Häuser schicken sich Kringel und Sterne aus dem Schornstein, bis aus zwei Hälften ein großes Herz wird |
 
 ## Protokoll der Matrix
 

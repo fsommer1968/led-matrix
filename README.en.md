@@ -1471,6 +1471,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`rollkeks`](vorschau/advent/rollkeks_64x16_vorschau.gif) | Advent | Mouse, hare and cat chase a rolling cookie until it turns around, grins and starts chasing them |
 | [`sternbesen`](vorschau/weihnachten/sternbesen_64x16_vorschau.gif) | Christmas | The great star sweeps the snowed-in stable clear with its golden tail, and the sheep finds the manger |
 | [`strohkitzel`](vorschau/weihnachten/strohkitzel_64x16_vorschau.gif) | Christmas | The gifts of the three kings can't console the crying child, but a mouse makes it laugh with a single straw |
+| [`igelkuschel`](vorschau/winter/igelkuschel_64x16_vorschau.gif) | Winter | Two freezing hedgehogs prick each other until the mouse tosses thick bobble hats over their spines |
+| [`schneeballei`](vorschau/winter/schneeballei_64x16_vorschau.gif) | Winter | The penguin patiently sits on a snowball, and out hatches a tiny snowman |
+| [`eisspiegel`](vorschau/winter/eisspiegel_64x16_vorschau.gif) | Winter | The dancing penguin's reflection keeps dancing on its own, because a second penguin is swimming upside down below the ice |
+| [`schneeraupe`](vorschau/winter/schneeraupe_64x16_vorschau.gif) | Winter | The snowballs are too heavy to stack, so the child lines them up and rides away on a snow caterpillar |
+| [`ruessellift`](vorschau/winter/ruessellift_64x16_vorschau.gif) | Winter | The elephant keeps lifting the mouse onto the sledding hill with his trunk until he slides down himself |
+| [`maulwurfbahn`](vorschau/winter/maulwurfbahn_64x16_vorschau.gif) | Winter | The mole picks up hare and mouse from the snowstorm and takes them to the sunshine on his underground train |
+| [`wolkenleine`](vorschau/winter/wolkenleine_64x16_vorschau.gif) | Winter | A little snow cloud on a leash stops at every post like a dog and finally snows the real dog white |
+| [`fuchsfeuer`](vorschau/winter/fuchsfeuer_64x16_vorschau.gif) | Winter | The running fox's tail conjures green northern lights, and the fox cub adds a pink heart |
+| [`walfaehre`](vorschau/winter/walfaehre_64x16_vorschau.gif) | Winter | Three penguins cross the sea in the whale's mouth, two get off politely, the third comes out with the spout |
+| [`rauchzeichen`](vorschau/winter/rauchzeichen_64x16_vorschau.gif) | Winter | Two houses send each other smoke rings and stars until two halves become one big heart |
 
 ## Matrix protocol
 
