@@ -1234,6 +1234,14 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`zuckerski`](vorschau/weihnachten/zuckerski_64x16_vorschau.gif) | Christmas | the mouse skis down the gingerbread roof on two candy canes right up to the dog, who licks the skis away from under her feet |
 | [`kakao_eis`](vorschau/winter/kakao_eis_64x16_vorschau.gif) | Winter | the cocoa is far too hot for the snowman, so he sticks a twig in, blows an icy breath and pulls out a chocolate ice lolly |
 | [`walinsel`](vorschau/winter/walinsel_64x16_vorschau.gif) | Winter | two penguins plant their flag on a small dark island, which opens an eye, blows a fountain and swims away with them |
+| [`hauchherz`](vorschau/winter/hauchherz_64x16_vorschau.gif) | Winter | the child draws half a heart in the breath on the window pane, and the snowman outside adds the other half with his twig arm |
+| [`kurze_decke`](vorschau/winter/kurze_decke_64x16_vorschau.gif) | Winter | the bear's blanket covers either his nose or his feet, never both, until the snow gently tucks him in from top to toe |
+| [`hundeengel`](vorschau/winter/hundeengel_64x16_vorschau.gif) | Winter | seen from above, the dog makes a snow angel next to the child's, with a big fan drawn by his wagging tail |
+| [`dackelpulli`](vorschau/winter/dackelpulli_64x16_vorschau.gif) | Winter | Grandma knits a sweater for the shivering dachshund, who is so long that she has to add stripe after stripe right to the tip of the tail |
+| [`igelbommel`](vorschau/winter/igelbommel_64x16_vorschau.gif) | Winter | every hat tears on the hedgehog's spines, so the child puts a colourful pompom on each spine and he rolls off happily |
+| [`russspatzen`](vorschau/winter/russspatzen_64x16_vorschau.gif) | Winter | three sparrows warm themselves on the chimney, a cloud of soot turns them raven-black, and the raven happily joins them |
+| [`robbenschneemann`](vorschau/winter/robbenschneemann_64x16_vorschau.gif) | Winter | the seal catches the penguin's snowballs on her nose, and with his hat on top the snowman on the nose is complete |
+| [`kissenschlacht`](vorschau/winter/kissenschlacht_64x16_vorschau.gif) | Winter | two clouds have a pillow fight, the feathers fall on the village as thick snow, until both fall asleep on their pillows |
 
 ## Matrix protocol
 

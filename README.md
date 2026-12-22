@@ -1237,6 +1237,14 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zuckerski`](vorschau/weihnachten/zuckerski_64x16_vorschau.gif) | Weihnachten | die Maus fährt auf zwei Zuckerstangen das Lebkuchendach hinunter bis vor den Hund, und der schleckt ihr die Ski unter den Füßen weg |
 | [`kakao_eis`](vorschau/winter/kakao_eis_64x16_vorschau.gif) | Winter | dem Schneemann ist der Kakao viel zu heiß, da steckt er ein Zweiglein hinein, pustet eiskalt und zieht ein Schokoladeneis am Stiel heraus |
 | [`walinsel`](vorschau/winter/walinsel_64x16_vorschau.gif) | Winter | zwei Pinguine stecken ihre Fahne in eine kleine dunkle Insel, da öffnet sie ein Auge, bläst eine Fontäne und schwimmt mit ihnen davon |
+| [`hauchherz`](vorschau/winter/hauchherz_64x16_vorschau.gif) | Winter | das Kind malt ein halbes Herz in den Hauch auf der Fensterscheibe, und der Schneemann draußen malt mit seinem Zweigarm die andere Hälfte dazu |
+| [`kurze_decke`](vorschau/winter/kurze_decke_64x16_vorschau.gif) | Winter | die Decke des Bären reicht nur bis zur Nase oder bis zu den Füßen, bis ihn der Schnee sanft von oben bis unten zudeckt |
+| [`hundeengel`](vorschau/winter/hundeengel_64x16_vorschau.gif) | Winter | von oben sieht man, wie der Hund neben dem Kind auch einen Schneeengel macht, mit einem großen Fächer vom wedelnden Schwanz |
+| [`dackelpulli`](vorschau/winter/dackelpulli_64x16_vorschau.gif) | Winter | Oma strickt dem frierenden Dackel einen Pullover, doch der ist so lang, dass sie Streifen um Streifen anfügen muss bis zur Schwanzspitze |
+| [`igelbommel`](vorschau/winter/igelbommel_64x16_vorschau.gif) | Winter | an den Stacheln des Igels zerreißt jede Mütze, da steckt ihm das Kind auf jeden Stachel einen bunten Bommel, und er kugelt davon |
+| [`russspatzen`](vorschau/winter/russspatzen_64x16_vorschau.gif) | Winter | drei Spatzen wärmen sich auf dem Schornstein, eine Rußwolke färbt sie rabenschwarz, und der Rabe setzt sich erfreut dazu |
+| [`robbenschneemann`](vorschau/winter/robbenschneemann_64x16_vorschau.gif) | Winter | die Robbe fängt die Schneekugeln des Pinguins mit der Nase, und mit seiner Mütze obenauf ist der Schneemann auf der Nase fertig |
+| [`kissenschlacht`](vorschau/winter/kissenschlacht_64x16_vorschau.gif) | Winter | zwei Wolken machen eine Kissenschlacht, die Federn fallen als dicker Schnee aufs Dorf, bis beide auf ihren Kissen einschlafen |
 
 ## Protokoll der Matrix
 
