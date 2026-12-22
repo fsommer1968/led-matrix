@@ -1561,6 +1561,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`engelsfeder`](vorschau/weihnachten/engelsfeder_64x16_vorschau.gif) | Christmas | whatever the lonely mouse draws with the golden angel feather becomes real, and last of all she draws a second mouse |
 | [`falscher_stern`](vorschau/weihnachten/falscher_stern_64x16_vorschau.gif) | Christmas | the three kings follow a light that is only the mouse's lantern on her way to the outhouse, then the real star rises behind them |
 | [`bauchtrampolin`](vorschau/weihnachten/bauchtrampolin_64x16_vorschau.gif) | Christmas | the mouse bounces higher and higher on sleeping Santa's belly until she can put the star on the tree |
+| [`rundumball`](vorschau/winter/rundumball_64x16_vorschau.gif) | Winter | the snowball leaves on the right and hits the child from the left, and in the end the dog catches it |
+| [`baumrunde`](vorschau/winter/baumrunde_64x16_vorschau.gif) | Winter | the fox chases the hare round the tree, the hare sits down, and the fox bites his own tail |
+| [`saegefisch`](vorschau/winter/saegefisch_64x16_vorschau.gif) | Winter | the sawfish saws around the sleeping penguin, but it is the rest of the ice that sinks, polar bear and all |
+| [`wolkenschnitt`](vorschau/winter/wolkenschnitt_64x16_vorschau.gif) | Winter | mouse and child give the shaggy cloud a haircut, the clippings turn to snow and the cloud into a pink heart |
+| [`fiebermond`](vorschau/winter/fiebermond_64x16_vorschau.gif) | Winter | the moon has a fever, the child puts a snowball on its forehead, and it shines again |
+| [`angelfisch`](vorschau/winter/angelfisch_64x16_vorschau.gif) | Winter | a fish in a hat hooks the penguin, measures him and throws him back, much too small |
+| [`schwarzes_schaf`](vorschau/winter/schwarzes_schaf_64x16_vorschau.gif) | Winter | in the snow the black sheep is always found first, but at night only its eyes can be seen |
+| [`ruesselkanne`](vorschau/winter/ruesselkanne_64x16_vorschau.gif) | Winter | a giant teapot pours for the mice in the steam, then it turns out to be an elephant |
+| [`kopfroller`](vorschau/winter/kopfroller_64x16_vorschau.gif) | Winter | a tiny beetle rolls a ball uphill to the headless snowman, and the third time the mouse helps |
+| [`eimermond`](vorschau/winter/eimermond_64x16_vorschau.gif) | Winter | the hare wants the moon from the bucket, and only when the water freezes can he carry it home |
 
 ## Matrix protocol
 

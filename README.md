@@ -1564,6 +1564,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`engelsfeder`](vorschau/weihnachten/engelsfeder_64x16_vorschau.gif) | Weihnachten | Was die einsame Maus mit der goldenen Engelsfeder malt, wird echt, zuletzt malt sie eine zweite Maus |
 | [`falscher_stern`](vorschau/weihnachten/falscher_stern_64x16_vorschau.gif) | Weihnachten | Die drei Könige folgen einem Licht, das nur die Laterne der Maus auf dem Weg zum Häuschen ist, da geht hinter ihnen der richtige Stern auf |
 | [`bauchtrampolin`](vorschau/weihnachten/bauchtrampolin_64x16_vorschau.gif) | Weihnachten | Auf dem Bauch des schlafenden Weihnachtsmanns hüpft die Maus immer höher, bis sie den Stern auf den Baum setzt |
+| [`rundumball`](vorschau/winter/rundumball_64x16_vorschau.gif) | Winter | Der Schneeball fliegt rechts aus dem Bild und trifft das Kind von links am Hinterkopf, zuletzt schnappt ihn der Hund |
+| [`baumrunde`](vorschau/winter/baumrunde_64x16_vorschau.gif) | Winter | Der Fuchs jagt den Hasen um den Baum, der Hase setzt sich hin, und der Fuchs beißt in den eigenen Schwanz |
+| [`saegefisch`](vorschau/winter/saegefisch_64x16_vorschau.gif) | Winter | Der Sägefisch sägt rund um den schlafenden Pinguin, doch ins Wasser fällt das ganze Eis mit dem Eisbären |
+| [`wolkenschnitt`](vorschau/winter/wolkenschnitt_64x16_vorschau.gif) | Winter | Maus und Kind schneiden der struppigen Wolke die Haare, die Schnipsel werden Schnee und die Wolke ein rosa Herz |
+| [`fiebermond`](vorschau/winter/fiebermond_64x16_vorschau.gif) | Winter | Der Mond hat Fieber, das Kind legt ihm einen Schneeball auf die Stirn, und er strahlt wieder |
+| [`angelfisch`](vorschau/winter/angelfisch_64x16_vorschau.gif) | Winter | Ein Fisch mit Hut angelt den Pinguin ins Wasser, misst ihn und wirft ihn zurück, viel zu klein |
+| [`schwarzes_schaf`](vorschau/winter/schwarzes_schaf_64x16_vorschau.gif) | Winter | Im Schnee wird das schwarze Schaf immer zuerst gefunden, doch in der Nacht sieht man von ihm nur noch die Augen |
+| [`ruesselkanne`](vorschau/winter/ruesselkanne_64x16_vorschau.gif) | Winter | Im Dampf schenkt eine riesige Teekanne den Mäusen ein, dann zeigt sich, dass sie ein Elefant ist |
+| [`kopfroller`](vorschau/winter/kopfroller_64x16_vorschau.gif) | Winter | Ein winziger Käfer rollt dem Schneemann ohne Kopf eine Kugel hinauf, beim dritten Mal hilft die Maus |
+| [`eimermond`](vorschau/winter/eimermond_64x16_vorschau.gif) | Winter | Der Hase will den Mond aus dem Eimer holen, erst als das Wasser gefriert, kann er ihn nach Hause tragen |
 
 ## Protokoll der Matrix
 
