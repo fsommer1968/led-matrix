@@ -1192,6 +1192,18 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`netzfeuerwerk`](vorschau/silvester/netzfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the little spider marvels at the fireworks and spins them thread by thread, until the hoarfrost makes her web glitter in the very same colours |
 | [`sparschwein`](vorschau/silvester/sparschwein_64x16_vorschau.gif) | New Year's Eve | at midnight the piggy bank jumps for joy, with every leap a gold coin pops out and bursts into fireworks, then it hastily gathers all its coins again |
 | [`winkekatze`](vorschau/silvester/winkekatze_64x16_vorschau.gif) | New Year's Eve | the tomcat waves back at the golden lucky cat, shyly at first, then in time, and at midnight the two high-five so that lucky coins rain down |
+| [`stollenrodeln`](vorschau/advent/stollenrodeln_64x16_vorschau.gif) | Advent | icing sugar falls on the Christmas stollen, the mouse takes it for snow, sledges down in a nutshell and pops out of the sugar heap all white |
+| [`zipfelbaum`](vorschau/advent/zipfelbaum_64x16_vorschau.gif) | Advent | two mice mistake the sleeping gnome's green pointed hat for a Christmas tree and decorate it, and when he wakes up he laughs and makes it glow |
+| [`gluehnase`](vorschau/advent/gluehnase_64x16_vorschau.gif) | Advent | the reindeer's red nose goes out, the gnome screws in a green and then a blue one like light bulbs, and only the red one makes it beam again |
+| [`kugelpendel`](vorschau/advent/kugelpendel_64x16_vorschau.gif) | Advent | the tomcat and the dog take turns nudging five hanging baubles, and click clack, only the last one swings out and back |
+| [`lebkuchenarzt`](vorschau/advent/lebkuchenarzt_64x16_vorschau.gif) | Advent | the gingerbread man waves so hard that his arm breaks off, the gnome glues it back on with icing and gets a big hug in return |
+| [`orgelmaeuse`](vorschau/advent/orgelmaeuse_64x16_vorschau.gif) | Advent | the gnome plays the organ, with every note a little mouse peeps out of a pipe behind him, and at the final chord they all sing along |
+| [`spiegeltrick`](vorschau/weihnachten/spiegeltrick_64x16_vorschau.gif) | Christmas | Santa's mirror image copies his every move until its false beard slips off and a gnome is standing in the empty frame |
+| [`mondteig`](vorschau/weihnachten/mondteig_64x16_vorschau.gif) | Christmas | the little angel cuts stars out of the full moon like cookies, hangs them in the sky and falls asleep in the crescent that is left |
+| [`nickduell`](vorschau/weihnachten/nickduell_64x16_vorschau.gif) | Christmas | the reindeer nods hello to the rocking horse, which nods back and never stops until the reindeer sits down dizzy |
+| [`muetzenfaden`](vorschau/weihnachten/muetzenfaden_64x16_vorschau.gif) | Christmas | the tomcat pulls a thread and unravels Santa's hat, then curls up on the cold head as a new hat himself |
+| [`ohrensocken`](vorschau/winter/ohrensocken_64x16_vorschau.gif) | Winter | the child pulls colourful socks over the freezing hare's ears, and at once two more hares turn up and hold out theirs |
+| [`nase_zu`](vorschau/winter/nase_zu_64x16_vorschau.gif) | Winter | playing hide-and-seek, the polar bear covers his black nose and vanishes in the snow until the penguin's bobble makes him sneeze |
 
 ## Matrix protocol
 

@@ -1195,6 +1195,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`netzfeuerwerk`](vorschau/silvester/netzfeuerwerk_64x16_vorschau.gif) | Silvester | die kleine Spinne schaut staunend das Feuerwerk an und spinnt es Faden für Faden nach, bis der Raureif ihr Netz genauso bunt glitzern lässt |
 | [`sparschwein`](vorschau/silvester/sparschwein_64x16_vorschau.gif) | Silvester | um Mitternacht hüpft das Sparschwein vor Freude, bei jedem Satz springt ein goldener Taler heraus und platzt oben als Feuerwerk, dann sammelt es hastig alle Taler wieder ein |
 | [`winkekatze`](vorschau/silvester/winkekatze_64x16_vorschau.gif) | Silvester | der Kater winkt der goldenen Winkekatze zurück, erst zaghaft, dann im gleichen Takt, und um Mitternacht klatschen beide die Pfoten aneinander, dass es Glückstaler regnet |
+| [`stollenrodeln`](vorschau/advent/stollenrodeln_64x16_vorschau.gif) | Advent | Puderzucker rieselt auf den Christstollen, die Maus hält das für Schnee, rodelt in einer Nussschale hinunter und taucht schneeweiß aus dem Zuckerhaufen auf |
+| [`zipfelbaum`](vorschau/advent/zipfelbaum_64x16_vorschau.gif) | Advent | zwei Mäuse halten die grüne Zipfelmütze des schlafenden Wichtels für einen Christbaum und schmücken sie, als er aufwacht, lacht er und lässt sie leuchten |
+| [`gluehnase`](vorschau/advent/gluehnase_64x16_vorschau.gif) | Advent | dem Rentier geht die rote Nase aus, der Wichtel schraubt wie bei einer Glühbirne erst eine grüne, dann eine blaue ein, und erst mit der roten strahlt es wieder |
+| [`kugelpendel`](vorschau/advent/kugelpendel_64x16_vorschau.gif) | Advent | Kater und Hund stupsen abwechselnd fünf Christbaumkugeln an, klick klack schwingt immer nur die letzte hinaus und zurück |
+| [`lebkuchenarzt`](vorschau/advent/lebkuchenarzt_64x16_vorschau.gif) | Advent | dem Lebkuchenmann bricht beim Winken der Arm ab, der Wichtel klebt ihn mit Zuckerguss wieder an und wird zum Dank fest gedrückt |
+| [`orgelmaeuse`](vorschau/advent/orgelmaeuse_64x16_vorschau.gif) | Advent | der Wichtel spielt Orgel, bei jedem Ton schaut hinter ihm ein Mäuschen aus einer Pfeife, und beim Schlussakkord singen alle mit |
+| [`spiegeltrick`](vorschau/weihnachten/spiegeltrick_64x16_vorschau.gif) | Weihnachten | das Spiegelbild macht dem Weihnachtsmann alles nach, bis ihm der falsche Bart herunterrutscht und im leeren Rahmen der Wichtel steht |
+| [`mondteig`](vorschau/weihnachten/mondteig_64x16_vorschau.gif) | Weihnachten | der kleine Engel sticht aus dem Vollmond Sterne aus wie Plätzchen, hängt sie an den Himmel und schläft in der übrigen Sichel ein |
+| [`nickduell`](vorschau/weihnachten/nickduell_64x16_vorschau.gif) | Weihnachten | das Rentier nickt dem Schaukelpferd zum Gruß zu, das nickt zurück und hört nicht mehr auf, bis das Rentier schwindelig auf dem Po sitzt |
+| [`muetzenfaden`](vorschau/weihnachten/muetzenfaden_64x16_vorschau.gif) | Weihnachten | der Kater zieht am Faden und ribbelt dem Weihnachtsmann die Mütze auf, dann legt er sich selbst als neue Mütze auf den kalten Kopf |
+| [`ohrensocken`](vorschau/winter/ohrensocken_64x16_vorschau.gif) | Winter | das Kind zieht dem frierenden Hasen bunte Socken über die Ohren, und sofort kommen zwei weitere Hasen und halten ihm die Ohren hin |
+| [`nase_zu`](vorschau/winter/nase_zu_64x16_vorschau.gif) | Winter | beim Versteckspiel hält sich der Eisbär im Schnee die schwarze Nase zu und ist verschwunden, bis ihn der Bommel des Pinguins zum Niesen bringt |
 
 ## Protokoll der Matrix
 
