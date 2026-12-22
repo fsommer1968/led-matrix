@@ -1355,6 +1355,15 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sternschlepper`](vorschau/weihnachten/sternschlepper_64x16_vorschau.gif) | Weihnachten | Das Kamel streikt, da werfen die drei Könige ein Seil um den Stern, und der zieht sie alle bis zum Stall |
 | [`mondschlitten`](vorschau/weihnachten/mondschlitten_64x16_vorschau.gif) | Weihnachten | Dem Weihnachtsmann bricht der Schlitten entzwei, da nimmt ihn die Mondsichel wie ein Boot auf und fährt mit ihm weiter |
 | [`pelikansack`](vorschau/weihnachten/pelikansack_64x16_vorschau.gif) | Weihnachten | Der Sack des Weihnachtsmanns reißt, da trägt der Pelikan alle Geschenke in seinem riesigen Schnabel zum Christbaum |
+| [`flockenrad`](vorschau/winter/flockenrad_64x16_vorschau.gif) | Winter | Eine riesige Schneeflocke bleibt aufrecht im Schnee stehen und dreht sich mit drei Mäusen als Riesenrad |
+| [`schalwurm`](vorschau/winter/schalwurm_64x16_vorschau.gif) | Winter | Das Rotkehlchen zieht und zieht an einem roten Wurm, doch der ist der Schal des verschlafenen Bären |
+| [`wanderiglu`](vorschau/winter/wanderiglu_64x16_vorschau.gif) | Winter | Die Pinguine bauen ihr Iglu auf einem Hügel, der am Morgen als Schildkröte mit ihnen davonspaziert |
+| [`nashornringe`](vorschau/winter/nashornringe_64x16_vorschau.gif) | Winter | Die Mäuse werfen dem schlafenden Nashorn bunte Ringe aufs Horn, und es schleudert jeder genau einen zurück |
+| [`sonnenschnur`](vorschau/winter/sonnenschnur_64x16_vorschau.gif) | Winter | Der müde Eisbär knipst die Sonne an ihrer Schnur aus, der Pinguin knipst sie wieder an, bis sie selbst einschläft |
+| [`keksschuhe`](vorschau/winter/keksschuhe_64x16_vorschau.gif) | Winter | Auf zwei großen Keksen stapft die Maus über den tiefen Schnee, bis sie Hunger bekommt und ihre Schuhe aufisst |
+| [`froschkuss`](vorschau/winter/froschkuss_64x16_vorschau.gif) | Winter | Die Prinzessin küsst den eingefrorenen Frosch frei, er küsst sie zurück, und schon ist sie selbst ein Frosch mit Krone |
+| [`vogelkoffer`](vorschau/winter/vogelkoffer_64x16_vorschau.gif) | Winter | Der Koffer ist dem kleinen Vogel viel zu schwer, denn darin sitzt die Maus mit der Sonnenbrille |
+| [`spurenbild`](vorschau/winter/spurenbild_64x16_vorschau.gif) | Winter | Maus, Hase und Hund malen mit ihren Spuren ein riesiges lachendes Gesicht in den Schnee |
 
 ## Protokoll der Matrix
 

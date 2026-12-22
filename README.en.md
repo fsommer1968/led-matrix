@@ -1352,6 +1352,15 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`sternschlepper`](vorschau/weihnachten/sternschlepper_64x16_vorschau.gif) | Christmas | the camel is on strike, so the three kings throw a rope around the star, and it tows them all to the stable |
 | [`mondschlitten`](vorschau/weihnachten/mondschlitten_64x16_vorschau.gif) | Christmas | Santa's sleigh breaks in two, so the crescent moon picks him up like a boat and carries him on |
 | [`pelikansack`](vorschau/weihnachten/pelikansack_64x16_vorschau.gif) | Christmas | Santa's sack rips, so the pelican carries all the presents to the Christmas tree in its huge beak |
+| [`flockenrad`](vorschau/winter/flockenrad_64x16_vorschau.gif) | Winter | a giant snowflake lands upright in the snow and turns into a Ferris wheel for three mice |
+| [`schalwurm`](vorschau/winter/schalwurm_64x16_vorschau.gif) | Winter | the robin pulls and pulls at a red worm, but it is the scarf of a very sleepy bear |
+| [`wanderiglu`](vorschau/winter/wanderiglu_64x16_vorschau.gif) | Winter | the penguins build their igloo on a hill that turns out to be a tortoise and walks off with them in the morning |
+| [`nashornringe`](vorschau/winter/nashornringe_64x16_vorschau.gif) | Winter | the mice toss coloured rings onto the sleeping rhino's horn, and it flings exactly one back to each of them |
+| [`sonnenschnur`](vorschau/winter/sonnenschnur_64x16_vorschau.gif) | Winter | the tired polar bear switches the sun off by its cord, the penguin switches it on again, until the sun falls asleep itself |
+| [`keksschuhe`](vorschau/winter/keksschuhe_64x16_vorschau.gif) | Winter | the mouse walks across deep snow on two big biscuits until it gets hungry and eats its shoes |
+| [`froschkuss`](vorschau/winter/froschkuss_64x16_vorschau.gif) | Winter | the princess kisses the frozen frog free, he kisses her back, and suddenly she is a frog with a crown |
+| [`vogelkoffer`](vorschau/winter/vogelkoffer_64x16_vorschau.gif) | Winter | the suitcase is far too heavy for the little bird, because the mouse with the sunglasses is hiding inside |
+| [`spurenbild`](vorschau/winter/spurenbild_64x16_vorschau.gif) | Winter | mouse, hare and dog draw a huge smiling face in the snow with their tracks |
 
 ## Matrix protocol
 
