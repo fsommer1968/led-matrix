@@ -1186,6 +1186,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`sonne_feiert_mit`](vorschau/silvester/sonne_feiert_mit_64x16_vorschau.gif) | New Year's Eve | the moon celebrates New Year's Eve all alone until the sun drops by in her nightcap, clinks glasses with him and goes back to bed yawning |
 | [`konfettiruessel`](vorschau/silvester/konfettiruessel_64x16_vorschau.gif) | New Year's Eve | the elephant sucks up all the confetti, it tickles, and he sneezes a huge colourful firework into the air |
 | [`feuerwerkknaeuel`](vorschau/silvester/feuerwerkknaeuel_64x16_vorschau.gif) | New Year's Eve | the cat pulls the glowing thread of a firework blossom, it unravels ring by ring, and he ends up playing with a colourful ball of yarn |
+| [`funkenhund`](vorschau/silvester/funkenhund_64x16_vorschau.gif) | New Year's Eve | a child draws a dog in the night air with a sparkler, it comes to life, romps through the snow and at midnight bursts into stars that stay in the sky as a constellation |
+| [`kuerbiskutsche`](vorschau/silvester/kuerbiskutsche_64x16_vorschau.gif) | New Year's Eve | a golden coach with a white horse rides through the night, at the stroke of midnight it goes poof, leaving a pumpkin in the snow, and a little mouse shrugs and rolls it home |
+| [`rakete_verschlaeft`](vorschau/silvester/rakete_verschlaeft_64x16_vorschau.gif) | New Year's Eve | two rockets whizz off while the third snores on under its nightcap, only the last bang wakes it, it hurries after them and makes the biggest burst of all |
+| [`netzfeuerwerk`](vorschau/silvester/netzfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the little spider marvels at the fireworks and spins them thread by thread, until the hoarfrost makes her web glitter in the very same colours |
+| [`sparschwein`](vorschau/silvester/sparschwein_64x16_vorschau.gif) | New Year's Eve | at midnight the piggy bank jumps for joy, with every leap a gold coin pops out and bursts into fireworks, then it hastily gathers all its coins again |
+| [`winkekatze`](vorschau/silvester/winkekatze_64x16_vorschau.gif) | New Year's Eve | the tomcat waves back at the golden lucky cat, shyly at first, then in time, and at midnight the two high-five so that lucky coins rain down |
 
 ## Matrix protocol
 

@@ -1189,6 +1189,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sonne_feiert_mit`](vorschau/silvester/sonne_feiert_mit_64x16_vorschau.gif) | Silvester | der Mond feiert Silvester ganz allein, da schaut die Sonne mit der Schlafmütze vorbei, stößt mit ihm an und geht gähnend wieder schlafen |
 | [`konfettiruessel`](vorschau/silvester/konfettiruessel_64x16_vorschau.gif) | Silvester | der Elefant saugt das ganze Konfetti auf, es kitzelt, und er niest ein riesiges buntes Feuerwerk in die Luft |
 | [`feuerwerkknaeuel`](vorschau/silvester/feuerwerkknaeuel_64x16_vorschau.gif) | Silvester | der Kater zieht am leuchtenden Faden der Feuerwerksblüte, sie ribbelt sich Ring für Ring auf, und er spielt mit einem bunten Wollknäuel |
+| [`funkenhund`](vorschau/silvester/funkenhund_64x16_vorschau.gif) | Silvester | das Kind malt mit der Wunderkerze einen Hund in die Nachtluft, er wird lebendig, tollt mit ihm durch den Schnee und zerspringt um Mitternacht in lauter Sterne, die als Sternbild am Himmel stehen bleiben |
+| [`kuerbiskutsche`](vorschau/silvester/kuerbiskutsche_64x16_vorschau.gif) | Silvester | eine goldene Kutsche mit einem Schimmel fährt durch die Nacht, beim Glockenschlag um Mitternacht macht es puff, da liegt ein Kürbis im Schnee, und ein Mäuschen zuckt mit den Achseln und rollt ihn nach Hause |
+| [`rakete_verschlaeft`](vorschau/silvester/rakete_verschlaeft_64x16_vorschau.gif) | Silvester | zwei Raketen zischen los, die dritte schnarcht unter ihrer Schlafmütze weiter, erst der letzte Knall weckt sie, sie saust hastig hinterher und platzt am allergrößten |
+| [`netzfeuerwerk`](vorschau/silvester/netzfeuerwerk_64x16_vorschau.gif) | Silvester | die kleine Spinne schaut staunend das Feuerwerk an und spinnt es Faden für Faden nach, bis der Raureif ihr Netz genauso bunt glitzern lässt |
+| [`sparschwein`](vorschau/silvester/sparschwein_64x16_vorschau.gif) | Silvester | um Mitternacht hüpft das Sparschwein vor Freude, bei jedem Satz springt ein goldener Taler heraus und platzt oben als Feuerwerk, dann sammelt es hastig alle Taler wieder ein |
+| [`winkekatze`](vorschau/silvester/winkekatze_64x16_vorschau.gif) | Silvester | der Kater winkt der goldenen Winkekatze zurück, erst zaghaft, dann im gleichen Takt, und um Mitternacht klatschen beide die Pfoten aneinander, dass es Glückstaler regnet |
 
 ## Protokoll der Matrix
 
