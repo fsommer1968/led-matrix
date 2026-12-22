@@ -1219,6 +1219,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sanduhrwende`](vorschau/silvester/sanduhrwende_64x16_vorschau.gif) | Silvester | nach dem letzten Sandkorn des Jahres drehen Kater und Maus gemeinsam die große Sanduhr um, und nun rieseln bunte Funken |
 | [`viertes_blatt`](vorschau/silvester/viertes_blatt_64x16_vorschau.gif) | Silvester | das Glücksschwein findet nur ein dreiblättriges Kleeblatt und lässt die Ohren hängen, bis um Mitternacht ein grüner Funke als viertes Blatt daran landet |
 | [`geweihballon`](vorschau/silvester/geweihballon_64x16_vorschau.gif) | Silvester | jeder Luftballon platzt dem Rentier am Geweih, bis die Freunde um Mitternacht ihre Ballons bringen und es bei jedem Peng buntes Konfetti regnet |
+| [`kopfkreisel`](vorschau/silvester/kopfkreisel_64x16_vorschau.gif) | Silvester | Der Schneemann dreht den Kopf den Raketen nach, bis sein Gesicht hinten feststeckt, und der Hase schiebt ihn an der Möhrennase wieder nach vorn |
+| [`mitternachtskueken`](vorschau/silvester/mitternachtskueken_64x16_vorschau.gif) | Silvester | Bei jeder Rakete wackelt das Ei auf den Füßen des Pinguins ein bisschen mehr, um Mitternacht springt es auf, und heraus hüpft ein winziges Küken mit Partyhütchen |
+| [`falsche_luftschlange`](vorschau/silvester/falsche_luftschlange_64x16_vorschau.gif) | Silvester | Die Maus zieht eine Luftschlange nach der anderen vom Sofa, doch die dritte ist der Schwanz der schlafenden Tigerkatze, und sie deckt ihn ganz leise zu |
+| [`drachenballon`](vorschau/silvester/drachenballon_64x16_vorschau.gif) | Silvester | Der heiße Atem des kleinen Drachen macht den Luftballon immer größer, der hebt ihn über das Dorf bis ins Feuerwerk, dann zischt er im Zickzack zurück |
+| [`glaeserklang`](vorschau/silvester/glaeserklang_64x16_vorschau.gif) | Silvester | Die Maus tippt fünf Gläser mit dem Löffel an, aus jedem steigt eine bunte Blase, und zuletzt zerplatzen alle zugleich als Feuerwerk |
+| [`mondtroete`](vorschau/silvester/mondtroete_64x16_vorschau.gif) | Silvester | Das Kind grüßt den Mond mit der Papiertröte, da rollt der Mond seine eigene quer über den Himmel aus und kitzelt es damit an der Nase |
 
 ## Protokoll der Matrix
 

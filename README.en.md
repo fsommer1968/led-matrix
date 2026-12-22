@@ -1216,6 +1216,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`sanduhrwende`](vorschau/silvester/sanduhrwende_64x16_vorschau.gif) | New Year's Eve | after the last grain of the year the tomcat and the mouse turn the big hourglass over together, and now colourful sparks trickle down |
 | [`viertes_blatt`](vorschau/silvester/viertes_blatt_64x16_vorschau.gif) | New Year's Eve | the lucky pig finds only a three-leaf clover and droops its ears until at midnight a green spark lands on it as the fourth leaf |
 | [`geweihballon`](vorschau/silvester/geweihballon_64x16_vorschau.gif) | New Year's Eve | every balloon pops on the reindeer's antlers until at midnight his friends bring theirs and each bang rains colourful confetti |
+| [`kopfkreisel`](vorschau/silvester/kopfkreisel_64x16_vorschau.gif) | New Year's Eve | The snowman turns his head after the rockets until his face is stuck at the back, and the hare pushes him round again by his carrot nose |
+| [`mitternachtskueken`](vorschau/silvester/mitternachtskueken_64x16_vorschau.gif) | New Year's Eve | With every rocket the egg on the penguin's feet wobbles a little more, at midnight it bursts open and out hops a tiny chick in a party hat |
+| [`falsche_luftschlange`](vorschau/silvester/falsche_luftschlange_64x16_vorschau.gif) | New Year's Eve | The mouse pulls one paper streamer after another off the sofa, but the third is the sleeping tabby's tail, and she tucks it in very quietly |
+| [`drachenballon`](vorschau/silvester/drachenballon_64x16_vorschau.gif) | New Year's Eve | The little dragon's hot breath makes the balloon grow and grow, it lifts him over the village into the fireworks, then he whizzes back in zigzags |
+| [`glaeserklang`](vorschau/silvester/glaeserklang_64x16_vorschau.gif) | New Year's Eve | The mouse taps five glasses with a spoon, a coloured bubble rises from each, and in the end they all burst at once as fireworks |
+| [`mondtroete`](vorschau/silvester/mondtroete_64x16_vorschau.gif) | New Year's Eve | The child greets the moon with a party blower, and the moon unrolls his own right across the sky and tickles the child's nose with it |
 
 ## Matrix protocol
 
