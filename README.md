@@ -1245,6 +1245,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`russspatzen`](vorschau/winter/russspatzen_64x16_vorschau.gif) | Winter | drei Spatzen wärmen sich auf dem Schornstein, eine Rußwolke färbt sie rabenschwarz, und der Rabe setzt sich erfreut dazu |
 | [`robbenschneemann`](vorschau/winter/robbenschneemann_64x16_vorschau.gif) | Winter | die Robbe fängt die Schneekugeln des Pinguins mit der Nase, und mit seiner Mütze obenauf ist der Schneemann auf der Nase fertig |
 | [`kissenschlacht`](vorschau/winter/kissenschlacht_64x16_vorschau.gif) | Winter | zwei Wolken machen eine Kissenschlacht, die Federn fallen als dicker Schnee aufs Dorf, bis beide auf ihren Kissen einschlafen |
+| [`funkenglas`](vorschau/silvester/funkenglas_64x16_vorschau.gif) | Silvester | das Kind fängt die letzten Funken des Feuerwerks in einem Einmachglas, das zu Hause die ganze Nacht neben seinem Bett leuchtet |
+| [`fliege_fliegt`](vorschau/silvester/fliege_fliegt_64x16_vorschau.gif) | Silvester | die bunte Fliege des Pinguins schlägt mit den Flügeln und flattert davon, bis sie der Robbe stolz am Hals sitzt |
+| [`gaehnuhr`](vorschau/silvester/gaehnuhr_64x16_vorschau.gif) | Silvester | kurz vor Mitternacht schläft die große Uhr ein, und die Maus schiebt den Zeiger mit aller Kraft wieder hinauf, bis sie funkensprühend läutet |
+| [`krakenfeuerwerk`](vorschau/silvester/krakenfeuerwerk_64x16_vorschau.gif) | Silvester | aus dem Eisloch taucht ein Krake mit einer Wunderkerze in jedem Arm auf und schwingt sie zu einem bunten Feuerrad |
+| [`pusteblume`](vorschau/silvester/pusteblume_64x16_vorschau.gif) | Silvester | das Kind bläst eine riesige Pusteblume an, und die Schirmchen steigen in den Nachthimmel und platzen als kleine bunte Feuerwerke |
+| [`pfauenrad`](vorschau/silvester/pfauenrad_64x16_vorschau.gif) | Silvester | der Pfau ist neidisch auf das Feuerwerk und schlägt sein Rad auf, so bunt, dass sich alle umdrehen und ihm zujubeln |
+| [`chamaeleon`](vorschau/silvester/chamaeleon_64x16_vorschau.gif) | Silvester | das Chamäleon nimmt die Farbe jeder Rakete an, beim großen bunten Knall kommt es durcheinander und ist auf einmal kunterbunt gestreift |
+| [`schildkroete_spaet`](vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif) | Silvester | alle überholen die Schildkröte, sie kommt zu spät zum Feuerwerk, doch der Hase hat ihr die allerschönste Rakete aufgehoben |
+| [`discomond`](vorschau/silvester/discomond_64x16_vorschau.gif) | Silvester | um Mitternacht wird der Mond zur glitzernden Discokugel, bunte Lichter wandern über den Schnee, und zwei Schneemänner tanzen |
+| [`konfettihaufen`](vorschau/silvester/konfettihaufen_64x16_vorschau.gif) | Silvester | der Wichtel fegt das Konfetti zusammen, zweimal springt ihm der Welpe in den Haufen, beim dritten Mal springt er selbst |
 
 ## Protokoll der Matrix
 

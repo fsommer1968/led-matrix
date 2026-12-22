@@ -1242,6 +1242,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`russspatzen`](vorschau/winter/russspatzen_64x16_vorschau.gif) | Winter | three sparrows warm themselves on the chimney, a cloud of soot turns them raven-black, and the raven happily joins them |
 | [`robbenschneemann`](vorschau/winter/robbenschneemann_64x16_vorschau.gif) | Winter | the seal catches the penguin's snowballs on her nose, and with his hat on top the snowman on the nose is complete |
 | [`kissenschlacht`](vorschau/winter/kissenschlacht_64x16_vorschau.gif) | Winter | two clouds have a pillow fight, the feathers fall on the village as thick snow, until both fall asleep on their pillows |
+| [`funkenglas`](vorschau/silvester/funkenglas_64x16_vorschau.gif) | New Year's Eve | the child catches the last sparks of the fireworks in a jam jar that glows beside the bed all night long |
+| [`fliege_fliegt`](vorschau/silvester/fliege_fliegt_64x16_vorschau.gif) | New Year's Eve | the penguin's colourful bow tie starts flapping its wings and flutters off until it sits proudly at the seal's neck |
+| [`gaehnuhr`](vorschau/silvester/gaehnuhr_64x16_vorschau.gif) | New Year's Eve | just before midnight the big clock falls asleep, and the mouse pushes the hand back up until it wakes ringing in a shower of sparks |
+| [`krakenfeuerwerk`](vorschau/silvester/krakenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | an octopus rises from the ice hole with a sparkler in every arm and whirls them into a colourful wheel of fire |
+| [`pusteblume`](vorschau/silvester/pusteblume_64x16_vorschau.gif) | New Year's Eve | the child blows on a giant dandelion clock, and the seeds rise into the night sky and burst as tiny colourful fireworks |
+| [`pfauenrad`](vorschau/silvester/pfauenrad_64x16_vorschau.gif) | New Year's Eve | the peacock envies the fireworks and fans out his tail, so colourful that everyone turns round and cheers for him |
+| [`chamaeleon`](vorschau/silvester/chamaeleon_64x16_vorschau.gif) | New Year's Eve | the chameleon takes on the colour of every rocket, gets confused by the big finale and suddenly wears rainbow stripes |
+| [`schildkroete_spaet`](vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif) | New Year's Eve | everyone overtakes the tortoise and she misses the fireworks, but the hare has saved the most beautiful rocket for her |
+| [`discomond`](vorschau/silvester/discomond_64x16_vorschau.gif) | New Year's Eve | at midnight the moon turns into a glittering disco ball, coloured lights wander across the snow and two snowmen dance |
+| [`konfettihaufen`](vorschau/silvester/konfettihaufen_64x16_vorschau.gif) | New Year's Eve | the elf sweeps up the confetti, twice the puppy jumps into the pile, and the third time he jumps in himself |
 
 ## Matrix protocol
 
