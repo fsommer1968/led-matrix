@@ -1285,16 +1285,26 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | Silvester | ein langer bunter Drache tanzt durch die Neujahrsnacht, da reißt ihm der Wind das Tuch vom Leib, und darunter stehen fünf kleine Mäuse und winken verlegen |
 | [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | Silvester | ein Hamster treibt im Rad die große Uhr an und schläft kurz vor Mitternacht ein, da hält ihm die Maus eine Möhre hin, er spurtet los, und die Uhr schlägt zwölf |
 | [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | Silvester | das Stinktier hebt den Schwanz, und alle Tiere rennen davon, doch heraus sprüht ein buntes Feuerwerk, und einer nach dem anderen kommt staunend zurück |
-| [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | Die große Kerze zündet die ausgeblasene kleine wieder an, und wo sich die Flammen berühren, entsteht ein Herz |
-| [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | Der Pinguin hält den Adventskranz für einen Schwimmreifen und treibt mit vier Kerzen um den Bauch übers Wasser |
-| [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | Der Wichtel stutzt den struppigen Christbaum so lange zurecht, bis nur ein winziges Bäumchen mit einer riesigen Kugel übrig ist |
-| [`kalendergesicht`](vorschau/advent/kalendergesicht_64x16_vorschau.gif) | Advent | Hinter jedem Türchen steckt nur ein rätselhaftes Stück, bis der ganze Weihnachtsmann aus dem Adventskalender zwinkert |
-| [`marshmallowmann`](vorschau/advent/marshmallowmann_64x16_vorschau.gif) | Advent | Ein Schneemann aus Marshmallows badet im Kakao und schmilzt selig, bis nur sein Lächeln im Schaum schwimmt |
-| [`schneckenpost`](vorschau/advent/schneckenpost_64x16_vorschau.gif) | Advent | Die Schnecke bringt das Weihnachtspäckchen, doch bis sie beim Hasen ankommt, blühen schon die Blumen |
-| [`heiligenschein`](vorschau/weihnachten/heiligenschein_64x16_vorschau.gif) | Weihnachten | Der Heiligenschein des Engels rollt davon und landet auf dem Hund, dem prompt Flügel wachsen |
-| [`chef_vergessen`](vorschau/weihnachten/chef_vergessen_64x16_vorschau.gif) | Weihnachten | Der Schlitten zieht ohne den Weihnachtsmann am Vollmond vorbei und muss im Rückwärtsgang zurück |
-| [`eselsohren`](vorschau/weihnachten/eselsohren_64x16_vorschau.gif) | Weihnachten | Der Stern blendet das Kind in der Krippe, da legt der Esel sein langes Ohr als Vorhang davor |
-| [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Weihnachten | Dem Stern geht das Licht aus, er steckt sein Kabel in die Steckdose, lädt sich auf und hüpft zurück auf den Baum |
+| [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | die große Kerze zündet die ausgeblasene kleine wieder an, und wo sich die Flammen berühren, entsteht ein Herz |
+| [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | der Pinguin hält den Adventskranz für einen Schwimmreifen und treibt mit vier Kerzen um den Bauch übers Wasser |
+| [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | der Wichtel stutzt den struppigen Christbaum so lange zurecht, bis nur ein winziges Bäumchen mit einer riesigen Kugel übrig ist |
+| [`kalendergesicht`](vorschau/advent/kalendergesicht_64x16_vorschau.gif) | Advent | hinter jedem Türchen steckt nur ein rätselhaftes Stück, bis der ganze Weihnachtsmann aus dem Adventskalender zwinkert |
+| [`marshmallowmann`](vorschau/advent/marshmallowmann_64x16_vorschau.gif) | Advent | ein Schneemann aus Marshmallows badet im Kakao und schmilzt selig, bis nur sein Lächeln im Schaum schwimmt |
+| [`schneckenpost`](vorschau/advent/schneckenpost_64x16_vorschau.gif) | Advent | die Schnecke bringt das Weihnachtspäckchen, doch bis sie beim Hasen ankommt, blühen schon die Blumen |
+| [`heiligenschein`](vorschau/weihnachten/heiligenschein_64x16_vorschau.gif) | Weihnachten | der Heiligenschein des Engels rollt davon und landet auf dem Hund, dem prompt Flügel wachsen |
+| [`chef_vergessen`](vorschau/weihnachten/chef_vergessen_64x16_vorschau.gif) | Weihnachten | der Schlitten zieht ohne den Weihnachtsmann am Vollmond vorbei und muss im Rückwärtsgang zurück |
+| [`eselsohren`](vorschau/weihnachten/eselsohren_64x16_vorschau.gif) | Weihnachten | der Stern blendet das Kind in der Krippe, da legt der Esel sein langes Ohr als Vorhang davor |
+| [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Weihnachten | dem Stern geht das Licht aus, er steckt sein Kabel in die Steckdose, lädt sich auf und hüpft zurück auf den Baum |
+| [`froschmond`](vorschau/winter/froschmond_64x16_vorschau.gif) | Winter | der Frosch schnappt mit der Zunge erst Schneeflocken, dann den Mond, es wird stockdunkel, und nur sein Bauch leuchtet |
+| [`pinguinfrack`](vorschau/winter/pinguinfrack_64x16_vorschau.gif) | Winter | der Pinguin hängt seinen Frack an den Haken und geht baden, da schlüpft die Robbe hinein und stolziert davon |
+| [`eulenschal`](vorschau/winter/eulenschal_64x16_vorschau.gif) | Winter | die Eule dreht einfach den Kopf rundherum und wickelt sich so den langen Schal um, bis auch die Maus mit drinsteckt |
+| [`storchenstiefel`](vorschau/winter/storchenstiefel_64x16_vorschau.gif) | Winter | dem Storch frieren im Schnee die Beine, das Kind bringt ihm einen einzigen Gummistiefel, denn er steht ja immer nur auf einem Bein |
+| [`kaengurubeutel`](vorschau/winter/kaengurubeutel_64x16_vorschau.gif) | Winter | das Kind wirft dem Känguru einen Schneeball an die Nase, da kommt aus dem Beutel eine ganze Salve zurück |
+| [`strausskopf`](vorschau/winter/strausskopf_64x16_vorschau.gif) | Winter | der Strauß steckt vor Schreck den Kopf in den Schnee und kommt genau hinter der Maus wieder heraus |
+| [`schollenklavier`](vorschau/winter/schollenklavier_64x16_vorschau.gif) | Winter | der Pinguin spielt auf fünf Eisschollen Klavier, und den tiefsten Ton bläst der Wal |
+| [`rosa_baer`](vorschau/winter/rosa_baer_64x16_vorschau.gif) | Winter | der Eisbär badet mit seiner roten Mütze, kommt rosarot wieder heraus und schüttelt sich, bis auch der Pinguin rosa ist |
+| [`waeschetanz`](vorschau/winter/waeschetanz_64x16_vorschau.gif) | Winter | Schlafanzug und Nachthemd frieren auf der Leine steif, springen herunter und tanzen, bis die Sonne sie wieder weich macht |
+| [`eisblumenbiene`](vorschau/winter/eisblumenbiene_64x16_vorschau.gif) | Winter | die Biene hält die Eisblumen am Fenster für echte Blüten und friert, bis das Kind ihr eine rote Blume auf den Sims stellt |
 
 ## Protokoll der Matrix
 

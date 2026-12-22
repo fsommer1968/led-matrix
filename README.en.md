@@ -1282,16 +1282,26 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | New Year's Eve | a long colourful dragon dances through New Year's night until the wind tears off the cloth and five little mice wave shyly |
 | [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | New Year's Eve | a hamster wheel drives the big clock, but the hamster dozes off just before midnight; a mouse holds out a carrot, it sprints and the clock strikes twelve |
 | [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the skunk lifts its tail and all the animals run away, but out come colourful fireworks and one by one they return amazed |
-| [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | The big candle relights the little one that was blown out, and where their flames touch, a heart appears |
-| [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | The penguin takes the Advent wreath for a swim ring and floats along with four candles around his belly |
-| [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | The gnome trims the shaggy Christmas tree until only a tiny one with a giant bauble is left |
-| [`kalendergesicht`](vorschau/advent/kalendergesicht_64x16_vorschau.gif) | Advent | Behind every door there is just a puzzling piece, until the whole Santa winks out of the Advent calendar |
-| [`marshmallowmann`](vorschau/advent/marshmallowmann_64x16_vorschau.gif) | Advent | A marshmallow snowman bathes in the cocoa and melts blissfully until only his smile floats in the foam |
-| [`schneckenpost`](vorschau/advent/schneckenpost_64x16_vorschau.gif) | Advent | The snail delivers the Christmas parcel, but by the time she reaches the hare, the flowers are in bloom |
-| [`heiligenschein`](vorschau/weihnachten/heiligenschein_64x16_vorschau.gif) | Christmas | The angel's halo rolls away and lands on the dog, who promptly sprouts wings |
-| [`chef_vergessen`](vorschau/weihnachten/chef_vergessen_64x16_vorschau.gif) | Christmas | The sleigh passes the full moon without Santa and has to come back in reverse |
-| [`eselsohren`](vorschau/weihnachten/eselsohren_64x16_vorschau.gif) | Christmas | The star dazzles the child in the manger, so the donkey uses his long ear as a curtain |
-| [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Christmas | The star runs out of light, plugs itself into the socket, recharges and hops back onto the tree |
+| [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | the big candle relights the little one that was blown out, and where their flames touch, a heart appears |
+| [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | the penguin takes the Advent wreath for a swim ring and floats along with four candles around his belly |
+| [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | the gnome trims the shaggy Christmas tree until only a tiny one with a giant bauble is left |
+| [`kalendergesicht`](vorschau/advent/kalendergesicht_64x16_vorschau.gif) | Advent | behind every door there is just a puzzling piece, until the whole Santa winks out of the Advent calendar |
+| [`marshmallowmann`](vorschau/advent/marshmallowmann_64x16_vorschau.gif) | Advent | a marshmallow snowman bathes in the cocoa and melts blissfully until only his smile floats in the foam |
+| [`schneckenpost`](vorschau/advent/schneckenpost_64x16_vorschau.gif) | Advent | the snail delivers the Christmas parcel, but by the time she reaches the hare, the flowers are in bloom |
+| [`heiligenschein`](vorschau/weihnachten/heiligenschein_64x16_vorschau.gif) | Christmas | the angel's halo rolls away and lands on the dog, who promptly sprouts wings |
+| [`chef_vergessen`](vorschau/weihnachten/chef_vergessen_64x16_vorschau.gif) | Christmas | the sleigh passes the full moon without Santa and has to come back in reverse |
+| [`eselsohren`](vorschau/weihnachten/eselsohren_64x16_vorschau.gif) | Christmas | the star dazzles the child in the manger, so the donkey uses his long ear as a curtain |
+| [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Christmas | the star runs out of light, plugs itself into the socket, recharges and hops back onto the tree |
+| [`froschmond`](vorschau/winter/froschmond_64x16_vorschau.gif) | Winter | the frog snaps up snowflakes with its tongue, then the moon, everything goes pitch dark and only its belly glows |
+| [`pinguinfrack`](vorschau/winter/pinguinfrack_64x16_vorschau.gif) | Winter | the penguin hangs up his tailcoat to go for a swim, and the seal slips into it and struts away |
+| [`eulenschal`](vorschau/winter/eulenschal_64x16_vorschau.gif) | Winter | the owl simply spins its head and winds the long scarf around itself until the mouse is wrapped up too |
+| [`storchenstiefel`](vorschau/winter/storchenstiefel_64x16_vorschau.gif) | Winter | the stork's legs are freezing in the snow, the child brings him just one wellington, since he only ever stands on one leg |
+| [`kaengurubeutel`](vorschau/winter/kaengurubeutel_64x16_vorschau.gif) | Winter | the child throws a snowball at the kangaroo's nose, and a whole volley comes back out of the pouch |
+| [`strausskopf`](vorschau/winter/strausskopf_64x16_vorschau.gif) | Winter | the startled ostrich sticks its head into the snow and pops up again right behind the mouse |
+| [`schollenklavier`](vorschau/winter/schollenklavier_64x16_vorschau.gif) | Winter | the penguin plays the piano on five ice floes, and the whale blows the deepest note |
+| [`rosa_baer`](vorschau/winter/rosa_baer_64x16_vorschau.gif) | Winter | the polar bear bathes in his red hat, comes out pink all over and shakes himself until the penguin is pink as well |
+| [`waeschetanz`](vorschau/winter/waeschetanz_64x16_vorschau.gif) | Winter | pyjamas and nightgown freeze stiff on the line, hop down and dance until the sun turns them soft again |
+| [`eisblumenbiene`](vorschau/winter/eisblumenbiene_64x16_vorschau.gif) | Winter | the bee mistakes the frost flowers on the window for real ones and freezes until the child puts a red flower on the sill |
 
 ## Matrix protocol
 
