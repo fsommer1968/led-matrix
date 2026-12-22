@@ -1461,6 +1461,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wahrsagekugel`](vorschau/silvester/wahrsagekugel_64x16_vorschau.gif) | New Year's Eve | in the crystal ball the mouse sees a cheese and the cat a fish, and together they see a heart |
 | [`nilpferdwalzer`](vorschau/silvester/nilpferdwalzer_64x16_vorschau.gif) | New Year's Eve | the hippo in a pink tutu dances light as a feather, but after the final leap all the mice bounce and the stars tumble down |
 | [`knallfrisur`](vorschau/silvester/knallfrisur_64x16_vorschau.gif) | New Year's Eve | with every bang the sheep wears a new colourful hairdo, and the last one lands on the mouse |
+| [`zuckerlimbo`](vorschau/advent/zuckerlimbo_64x16_vorschau.gif) | Advent | The hare and the cat limbo under a candy cane until it hangs too low, so the mouse nibbles a gap and strolls right through |
+| [`wolkenmilch`](vorschau/advent/wolkenmilch_64x16_vorschau.gif) | Advent | A little angel squeezes a cloud into Santa's dark cocoa, and the last wisp becomes the whipped cream |
+| [`lochsocke`](vorschau/advent/lochsocke_64x16_vorschau.gif) | Advent | The big stocking never fills up, because there is a hole in the toe and the mouse loads every present onto her cart |
+| [`ofenkino`](vorschau/advent/ofenkino_64x16_vorschau.gif) | Advent | Cat, mouse and hare watch the oven like a cinema until the dancing gingerbread man steps out and takes a bow |
+| [`zuckerbart`](vorschau/advent/zuckerbart_64x16_vorschau.gif) | Advent | An elf spins Santa a new beard of pink candy floss, but the reindeer licks it down to a tiny moustache |
+| [`keksturm`](vorschau/advent/keksturm_64x16_vorschau.gif) | Advent | The mouse can't reach the star from her cookie tower, eats every cookie and then, round as a ball, bounces up to it |
+| [`bandachterbahn`](vorschau/advent/bandachterbahn_64x16_vorschau.gif) | Advent | A red gift ribbon loops through the parlour, and two mice ride it like a roller coaster in a nutshell |
+| [`rollkeks`](vorschau/advent/rollkeks_64x16_vorschau.gif) | Advent | Mouse, hare and cat chase a rolling cookie until it turns around, grins and starts chasing them |
+| [`sternbesen`](vorschau/weihnachten/sternbesen_64x16_vorschau.gif) | Christmas | The great star sweeps the snowed-in stable clear with its golden tail, and the sheep finds the manger |
+| [`strohkitzel`](vorschau/weihnachten/strohkitzel_64x16_vorschau.gif) | Christmas | The gifts of the three kings can't console the crying child, but a mouse makes it laugh with a single straw |
 
 ## Matrix protocol
 

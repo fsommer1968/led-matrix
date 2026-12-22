@@ -1464,6 +1464,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wahrsagekugel`](vorschau/silvester/wahrsagekugel_64x16_vorschau.gif) | Silvester | In der Kristallkugel sieht die Maus einen Käse und der Kater einen Fisch, und zusammen sehen sie ein Herz |
 | [`nilpferdwalzer`](vorschau/silvester/nilpferdwalzer_64x16_vorschau.gif) | Silvester | Das Nilpferd im rosa Röckchen tanzt federleicht, doch nach dem letzten Sprung hüpfen alle Mäuse, und die Sterne purzeln herunter |
 | [`knallfrisur`](vorschau/silvester/knallfrisur_64x16_vorschau.gif) | Silvester | Bei jedem Knall trägt das Schaf eine neue bunte Frisur, und die letzte landet auf der Maus |
+| [`zuckerlimbo`](vorschau/advent/zuckerlimbo_64x16_vorschau.gif) | Advent | Hase und Kater tanzen Limbo unter der Zuckerstange, bis sie zu tief hängt, da knabbert die Maus ein Stück heraus und spaziert hindurch |
+| [`wolkenmilch`](vorschau/advent/wolkenmilch_64x16_vorschau.gif) | Advent | Der kleine Engel drückt eine Wolke über dem dunklen Kakao des Weihnachtsmanns aus, und das letzte Wölkchen wird zur Sahnehaube |
+| [`lochsocke`](vorschau/advent/lochsocke_64x16_vorschau.gif) | Advent | Die große Socke wird einfach nicht voll, denn vorn ist ein Loch, und dort lädt die Maus alle Päckchen auf ihr Wägelchen |
+| [`ofenkino`](vorschau/advent/ofenkino_64x16_vorschau.gif) | Advent | Kater, Maus und Hase sitzen vor dem Backofen wie im Kino, bis der tanzende Lebkuchenmann herauskommt und sich verbeugt |
+| [`zuckerbart`](vorschau/advent/zuckerbart_64x16_vorschau.gif) | Advent | Der Wichtel dreht dem Weihnachtsmann einen neuen Bart aus rosa Zuckerwatte, doch das Rentier schleckt ihn bis auf den Schnurrbart weg |
+| [`keksturm`](vorschau/advent/keksturm_64x16_vorschau.gif) | Advent | Die Maus reicht vom Keksturm nicht an den Stern, isst vor Kummer alle Kekse auf und hüpft dann kugelrund bis zu ihm hinauf |
+| [`bandachterbahn`](vorschau/advent/bandachterbahn_64x16_vorschau.gif) | Advent | Das rote Geschenkband legt Hügel und Looping durch die Stube, und zwei Mäuse fahren in der Nussschale darauf Achterbahn |
+| [`rollkeks`](vorschau/advent/rollkeks_64x16_vorschau.gif) | Advent | Maus, Hase und Kater jagen einem rollenden Keks nach, bis er sich umdreht, grinst und nun sie verfolgt |
+| [`sternbesen`](vorschau/weihnachten/sternbesen_64x16_vorschau.gif) | Weihnachten | Der große Stern fegt mit seinem goldenen Schweif den zugeschneiten Stall frei, und das Schaf findet zur Krippe |
+| [`strohkitzel`](vorschau/weihnachten/strohkitzel_64x16_vorschau.gif) | Weihnachten | Die Gaben der drei Könige trösten das weinende Kind nicht, erst die Maus bringt es mit einem Strohhalm zum Lachen |
 
 ## Protokoll der Matrix
 
