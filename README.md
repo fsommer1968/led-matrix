@@ -1454,6 +1454,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`dackelbruecke`](vorschau/winter/dackelbruecke_64x16_vorschau.gif) | Winter | Die Eisschollen treiben auseinander, und der Dackel wird länger und länger, bis die Maus über ihn hinüberlaufen kann |
 | [`spiegelfleck`](vorschau/winter/spiegelfleck_64x16_vorschau.gif) | Winter | Der Kater jagt einem Lichtfleck nach, bis ihm der Schneemannkopf auf den Ohren sitzt, und am Zaun kichert die Maus mit dem Spiegel |
 | [`yetifoto`](vorschau/winter/yetifoto_64x16_vorschau.gif) | Winter | Das Kind sucht den Yeti vergeblich und knipst sich selbst, doch auf dem Bild macht ihm der Yeti Hasenohren |
+| [`uhrstriche`](vorschau/silvester/uhrstriche_64x16_vorschau.gif) | Silvester | Die Leuchtstriche der Digitaluhr legen sich zu Haus, Fisch und Rakete und rieseln nach dem Knall als vier Nullen herunter |
+| [`ringelkorken`](vorschau/silvester/ringelkorken_64x16_vorschau.gif) | Silvester | Das Glücksschwein zieht mit seinem Ringelschwanz den Korken aus der großen Flasche, und es sprüht bunt über alle |
+| [`zweiter_mond`](vorschau/silvester/zweiter_mond_64x16_vorschau.gif) | Silvester | Der gelbe Luftballon steht wie ein zweiter Mond am Himmel, der echte schielt verdutzt hinüber, bis eine Rakete ihn in Sterne zerplatzen lässt |
+| [`konfettischneemann`](vorschau/silvester/konfettischneemann_64x16_vorschau.gif) | Silvester | Die Kinder rollen am Neujahrsmorgen einen Schneemann aus Konfettischnee, er muss niesen, und nun sind sie selbst bunt |
+| [`froschfontaene`](vorschau/silvester/froschfontaene_64x16_vorschau.gif) | Silvester | Der Springbrunnen ist zugefroren, da spritzen fünf Frösche bunte Wasserbögen und zuletzt einen Regenbogen in die Nacht |
+| [`teppichflug`](vorschau/silvester/teppichflug_64x16_vorschau.gif) | Silvester | Der ausgeklopfte Teppich muss niesen, reißt sich los und fliegt mit der Maus durch das Feuerwerk |
+| [`gluecksrad`](vorschau/silvester/gluecksrad_64x16_vorschau.gif) | Silvester | Dreimal bleibt das Glücksrad auf Schwarz stehen, um Mitternacht sprüht es alle Farben davon und ist ganz aus Gold |
+| [`wahrsagekugel`](vorschau/silvester/wahrsagekugel_64x16_vorschau.gif) | Silvester | In der Kristallkugel sieht die Maus einen Käse und der Kater einen Fisch, und zusammen sehen sie ein Herz |
+| [`nilpferdwalzer`](vorschau/silvester/nilpferdwalzer_64x16_vorschau.gif) | Silvester | Das Nilpferd im rosa Röckchen tanzt federleicht, doch nach dem letzten Sprung hüpfen alle Mäuse, und die Sterne purzeln herunter |
+| [`knallfrisur`](vorschau/silvester/knallfrisur_64x16_vorschau.gif) | Silvester | Bei jedem Knall trägt das Schaf eine neue bunte Frisur, und die letzte landet auf der Maus |
 
 ## Protokoll der Matrix
 

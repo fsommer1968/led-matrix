@@ -1451,6 +1451,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`dackelbruecke`](vorschau/winter/dackelbruecke_64x16_vorschau.gif) | Winter | the ice floes drift apart, and the dachshund grows longer and longer until the mouse can walk across him |
 | [`spiegelfleck`](vorschau/winter/spiegelfleck_64x16_vorschau.gif) | Winter | the cat chases a spot of light until the snowman's head lands on his ears, and on the fence the mouse with the mirror giggles |
 | [`yetifoto`](vorschau/winter/yetifoto_64x16_vorschau.gif) | Winter | the child looks for the yeti in vain and takes a selfie, but in the picture the yeti gives him bunny ears |
+| [`uhrstriche`](vorschau/silvester/uhrstriche_64x16_vorschau.gif) | New Year's Eve | the glowing bars of the digital clock form a house, a fish and a rocket, and after the bang they drift down as four zeros |
+| [`ringelkorken`](vorschau/silvester/ringelkorken_64x16_vorschau.gif) | New Year's Eve | the lucky pig pulls the cork out of the big bottle with its curly tail, and colours spray over everyone |
+| [`zweiter_mond`](vorschau/silvester/zweiter_mond_64x16_vorschau.gif) | New Year's Eve | the yellow balloon hangs in the sky like a second moon, the real one squints at it, until a rocket bursts it into stars |
+| [`konfettischneemann`](vorschau/silvester/konfettischneemann_64x16_vorschau.gif) | New Year's Eve | on New Year's morning the children roll a snowman out of confetti snow, he sneezes, and now they are the colourful ones |
+| [`froschfontaene`](vorschau/silvester/froschfontaene_64x16_vorschau.gif) | New Year's Eve | the fountain is frozen, so five frogs spout colourful arcs of water and finally a rainbow into the night |
+| [`teppichflug`](vorschau/silvester/teppichflug_64x16_vorschau.gif) | New Year's Eve | the beaten carpet has to sneeze, breaks loose and flies through the fireworks with the mouse |
+| [`gluecksrad`](vorschau/silvester/gluecksrad_64x16_vorschau.gif) | New Year's Eve | three times the wheel of fortune stops on black, at midnight it sprays off all its colours and is pure gold |
+| [`wahrsagekugel`](vorschau/silvester/wahrsagekugel_64x16_vorschau.gif) | New Year's Eve | in the crystal ball the mouse sees a cheese and the cat a fish, and together they see a heart |
+| [`nilpferdwalzer`](vorschau/silvester/nilpferdwalzer_64x16_vorschau.gif) | New Year's Eve | the hippo in a pink tutu dances light as a feather, but after the final leap all the mice bounce and the stars tumble down |
+| [`knallfrisur`](vorschau/silvester/knallfrisur_64x16_vorschau.gif) | New Year's Eve | with every bang the sheep wears a new colourful hairdo, and the last one lands on the mouse |
 
 ## Matrix protocol
 
