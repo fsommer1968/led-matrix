@@ -1312,6 +1312,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`vulkanfest`](vorschau/silvester/vulkanfest_64x16_vorschau.gif) | New Year's Eve | the rockets wake the little volcano with its cap of snow, and it erupts in colourful stars |
 | [`tortenmaus`](vorschau/silvester/tortenmaus_64x16_vorschau.gif) | New Year's Eve | one candle after another vanishes into the New Year's cake, then the lid pops off and three mice are partying inside |
 | [`staubsaugerknall`](vorschau/silvester/staubsaugerknall_64x16_vorschau.gif) | New Year's Eve | the gnome vacuums up the confetti until the bag grows huge and bursts, and everything is more colourful than before |
+| [`krokokerzen`](vorschau/advent/krokokerzen_64x16_vorschau.gif) | Advent | four toppling Advent candles finally stand firm between the spikes on a crocodile's back |
+| [`lebkuchenschnecke`](vorschau/advent/lebkuchenschnecke_64x16_vorschau.gif) | Advent | a snail wears a gingerbread house, the mice nibble it away and give her a red bauble as a new home |
+| [`krakenschleife`](vorschau/advent/krakenschleife_64x16_vorschau.gif) | Advent | an octopus wraps presents with all arms at once until his own arms are tied into a big bow |
+| [`kaktusbaum`](vorschau/advent/kaktusbaum_64x16_vorschau.gif) | Advent | every bauble bursts on the little cactus, so he pops out colourful blossoms all by himself |
+| [`teig_geht`](vorschau/advent/teig_geht_64x16_vorschau.gif) | Advent | the yeast dough rises, climbs out of the bowl and walks off, with the elf chasing it with a rolling pin |
+| [`fernrohrmaus`](vorschau/advent/fernrohrmaus_64x16_vorschau.gif) | Advent | a huge monster appears in the telescope, but it is only the little mouse sitting in front of the lens |
+| [`bartspende`](vorschau/advent/bartspende_64x16_vorschau.gif) | Advent | Santa cuts off his beard to warm a freshly shorn sheep, and a new one pops out |
+| [`kronentausch`](vorschau/weihnachten/kronentausch_64x16_vorschau.gif) | Christmas | the three kings bow so low that their crowns land on the donkey, the ox and the sheep |
+| [`posaunenmaus`](vorschau/weihnachten/posaunenmaus_64x16_vorschau.gif) | Christmas | a sock, a cookie and a sleepy mouse tumble out of the little angel's silent trombone |
+| [`schluesselloch`](vorschau/weihnachten/schluesselloch_64x16_vorschau.gif) | Christmas | through the keyhole you see the Christmas tree and a red hat, until a huge eye looks back |
 
 ## Matrix protocol
 

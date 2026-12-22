@@ -1315,6 +1315,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`vulkanfest`](vorschau/silvester/vulkanfest_64x16_vorschau.gif) | Silvester | die Raketen wecken den kleinen Vulkan mit der Schneemütze, und er speit lauter bunte Sterne |
 | [`tortenmaus`](vorschau/silvester/tortenmaus_64x16_vorschau.gif) | Silvester | eine Kerze nach der anderen verschwindet in der Silvestertorte, dann klappt der Deckel auf, und drei Mäuse feiern darin |
 | [`staubsaugerknall`](vorschau/silvester/staubsaugerknall_64x16_vorschau.gif) | Silvester | der Wichtel saugt das Konfetti auf, bis der Beutel riesig wird und platzt, und alles ist bunter als vorher |
+| [`krokokerzen`](vorschau/advent/krokokerzen_64x16_vorschau.gif) | Advent | Zwischen den Rückenzacken des Krokodils finden die vier umgekippten Adventskerzen festen Halt |
+| [`lebkuchenschnecke`](vorschau/advent/lebkuchenschnecke_64x16_vorschau.gif) | Advent | Die Schnecke trägt ein Lebkuchenhaus, die Mäuse knabbern es heimlich weg und schenken ihr dafür eine rote Christbaumkugel |
+| [`krakenschleife`](vorschau/advent/krakenschleife_64x16_vorschau.gif) | Advent | Der Krake packt mit allen Armen zugleich Geschenke ein, bis seine eigenen Arme zu einer Schleife verknotet sind |
+| [`kaktusbaum`](vorschau/advent/kaktusbaum_64x16_vorschau.gif) | Advent | Am kleinen Kaktus zerplatzt jede Christbaumkugel, da lässt er aus eigener Kraft bunte Blüten springen |
+| [`teig_geht`](vorschau/advent/teig_geht_64x16_vorschau.gif) | Advent | Der Hefeteig geht nicht nur auf, sondern auf zwei Beinen davon, und der Wichtel rennt mit dem Nudelholz hinterher |
+| [`fernrohrmaus`](vorschau/advent/fernrohrmaus_64x16_vorschau.gif) | Advent | Im Fernrohr erscheint ein riesiges Ungeheuer, dabei sitzt nur die kleine Maus vor der Linse |
+| [`bartspende`](vorschau/advent/bartspende_64x16_vorschau.gif) | Advent | Der Weihnachtsmann schneidet sich den Bart ab und wärmt damit das frisch geschorene Schaf, und ihm wächst mit einem Plopp ein neuer |
+| [`kronentausch`](vorschau/weihnachten/kronentausch_64x16_vorschau.gif) | Weihnachten | Die drei Könige verneigen sich so tief, dass ihre Kronen auf Esel, Ochse und Schaf landen |
+| [`posaunenmaus`](vorschau/weihnachten/posaunenmaus_64x16_vorschau.gif) | Weihnachten | Aus der stummen Posaune des kleinen Engels purzeln eine Socke, ein Keks und eine verschlafene Maus |
+| [`schluesselloch`](vorschau/weihnachten/schluesselloch_64x16_vorschau.gif) | Weihnachten | Durch das Schlüsselloch sieht man den Christbaum und eine rote Mütze, bis ein riesiges Auge zurückschaut |
 
 ## Protokoll der Matrix
 
