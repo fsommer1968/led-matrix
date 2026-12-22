@@ -1444,6 +1444,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schirmbaum`](vorschau/advent/schirmbaum_64x16_vorschau.gif) | Advent | Der Wichtel steckt drei grüne Regenschirme übereinander auf eine Stange, und fertig ist der leuchtende Christbaum |
 | [`atemwiege`](vorschau/weihnachten/atemwiege_64x16_vorschau.gif) | Weihnachten | Ochse und Esel pusten abwechselnd gegen die Krippe, die schaukelt wie eine Wiege, und das Kind schläft ein |
 | [`glaskugelmaus`](vorschau/weihnachten/glaskugelmaus_64x16_vorschau.gif) | Weihnachten | Die Maus rollt in einer Glaskugel durch die Stube und über den Kater hinweg, bis sie winkend am Christbaum hängt |
+| [`ohrenpropeller`](vorschau/winter/ohrenpropeller_64x16_vorschau.gif) | Winter | Der Hase lässt seine langen Ohren kreisen wie einen Propeller und hebt vor der Nase des Fuchses ab |
+| [`schwanzbesen`](vorschau/winter/schwanzbesen_64x16_vorschau.gif) | Winter | Der Fuchs fegt mit dem Schwanz alle Spuren weg, und der Hund folgt einfach dem blanken Streifen |
+| [`gaensepfeil`](vorschau/winter/gaensepfeil_64x16_vorschau.gif) | Winter | Die Wildgänse bilden am Himmel einen Pfeil, der auf die verlorene Kleine zeigt, und mit ihr zusammen ein Herz |
+| [`erdmaennchen`](vorschau/winter/erdmaennchen_64x16_vorschau.gif) | Winter | Fünf Erdmännchen schauen im Takt nach links und rechts, nur das kleinste schaut falsch und sieht als Einziges den Schneeball kommen |
+| [`spatzenhotel`](vorschau/winter/spatzenhotel_64x16_vorschau.gif) | Winter | In das winzige Vogelhaus schlüpfen immer mehr Vögel, und als auch die dicke Eule hineinwill, schießen alle oben heraus |
+| [`sonnenangler`](vorschau/winter/sonnenangler_64x16_vorschau.gif) | Winter | Der Pinguin wirft in der Polarnacht seine Angel hinter den Horizont und zieht die verdutzte Sonne herauf |
+| [`farbrolle`](vorschau/winter/farbrolle_64x16_vorschau.gif) | Winter | Der Wichtel streicht mit der Farbrolle den Herbst weiß und den Hasen gleich mit, da streicht der Hase ihn zum Schneemann |
+| [`dackelbruecke`](vorschau/winter/dackelbruecke_64x16_vorschau.gif) | Winter | Die Eisschollen treiben auseinander, und der Dackel wird länger und länger, bis die Maus über ihn hinüberlaufen kann |
+| [`spiegelfleck`](vorschau/winter/spiegelfleck_64x16_vorschau.gif) | Winter | Der Kater jagt einem Lichtfleck nach, bis ihm der Schneemannkopf auf den Ohren sitzt, und am Zaun kichert die Maus mit dem Spiegel |
+| [`yetifoto`](vorschau/winter/yetifoto_64x16_vorschau.gif) | Winter | Das Kind sucht den Yeti vergeblich und knipst sich selbst, doch auf dem Bild macht ihm der Yeti Hasenohren |
 
 ## Protokoll der Matrix
 

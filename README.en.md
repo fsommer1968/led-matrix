@@ -1441,6 +1441,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schirmbaum`](vorschau/advent/schirmbaum_64x16_vorschau.gif) | Advent | the gnome stacks three green umbrellas on a pole, and there is the glowing Christmas tree |
 | [`atemwiege`](vorschau/weihnachten/atemwiege_64x16_vorschau.gif) | Christmas | ox and donkey take turns blowing at the manger, it rocks like a cradle, and the child falls asleep |
 | [`glaskugelmaus`](vorschau/weihnachten/glaskugelmaus_64x16_vorschau.gif) | Christmas | the mouse rolls through the room and right over the cat inside a glass bauble, until she hangs waving on the tree |
+| [`ohrenpropeller`](vorschau/winter/ohrenpropeller_64x16_vorschau.gif) | Winter | the hare spins his long ears like a propeller and takes off right in front of the fox |
+| [`schwanzbesen`](vorschau/winter/schwanzbesen_64x16_vorschau.gif) | Winter | the fox sweeps away all his tracks with his tail, and the dog simply follows the shiny strip |
+| [`gaensepfeil`](vorschau/winter/gaensepfeil_64x16_vorschau.gif) | Winter | the wild geese form an arrow in the sky pointing at the lost little one, and together with her a heart |
+| [`erdmaennchen`](vorschau/winter/erdmaennchen_64x16_vorschau.gif) | Winter | five meerkats look left and right in step, only the smallest looks the wrong way and is the only one to see the snowball coming |
+| [`spatzenhotel`](vorschau/winter/spatzenhotel_64x16_vorschau.gif) | Winter | more and more birds slip into the tiny birdhouse, and when the fat owl squeezes in too, they all shoot out of the top |
+| [`sonnenangler`](vorschau/winter/sonnenangler_64x16_vorschau.gif) | Winter | in the polar night the penguin casts his line beyond the horizon and pulls up the astonished sun |
+| [`farbrolle`](vorschau/winter/farbrolle_64x16_vorschau.gif) | Winter | the gnome paints autumn white with a roller, and the hare too, so the hare paints him into a snowman |
+| [`dackelbruecke`](vorschau/winter/dackelbruecke_64x16_vorschau.gif) | Winter | the ice floes drift apart, and the dachshund grows longer and longer until the mouse can walk across him |
+| [`spiegelfleck`](vorschau/winter/spiegelfleck_64x16_vorschau.gif) | Winter | the cat chases a spot of light until the snowman's head lands on his ears, and on the fence the mouse with the mirror giggles |
+| [`yetifoto`](vorschau/winter/yetifoto_64x16_vorschau.gif) | Winter | the child looks for the yeti in vain and takes a selfie, but in the picture the yeti gives him bunny ears |
 
 ## Matrix protocol
 
