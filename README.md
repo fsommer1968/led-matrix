@@ -1345,6 +1345,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kaesefenster`](vorschau/silvester/kaesefenster_64x16_vorschau.gif) | Silvester | Der Flaschengeist zaubert einen so großen Käse, dass sich die Maus ein Fenster zum Feuerwerk hineinnagt |
 | [`buntmilch`](vorschau/silvester/buntmilch_64x16_vorschau.gif) | Silvester | Die Kuh frisst das Konfetti auf und gibt bunte Milch, und der weiße Kater wird davon zum Regenbogen |
 | [`schreckeier`](vorschau/silvester/schreckeier_64x16_vorschau.gif) | Silvester | Bei jedem Knall legt die Henne vor Schreck ein buntes Ei, und zum Schluss schlüpfen lauter bunte Küken |
+| [`spinnenlametta`](vorschau/advent/spinnenlametta_64x16_vorschau.gif) | Advent | Die große Spinne spinnt den kahlen Christbaum ringsum mit silbernen Fäden ein, bis er wie mit Lametta glitzert |
+| [`katzenkeks`](vorschau/advent/katzenkeks_64x16_vorschau.gif) | Advent | Der Kater schläft auf dem weichen Teig ein, und aus seinem Abdruck wird ein Keks, der genauso aussieht wie er |
+| [`wurmapfel`](vorschau/advent/wurmapfel_64x16_vorschau.gif) | Advent | Im roten Apfel am Christbaum richtet sich ein Wurm mit Zipfelmütze ein Haus mit Fenster, Tür und Schornstein ein |
+| [`schlangenstrumpf`](vorschau/advent/schlangenstrumpf_64x16_vorschau.gif) | Advent | Handschuhe und Stiefel passen der frierenden Schlange nicht, da strickt ihr die Maus den längsten Ringelstrumpf der Welt |
+| [`flamingostange`](vorschau/advent/flamingostange_64x16_vorschau.gif) | Advent | Die Maus schleckt eine Zuckerstange nach der anderen weg, doch die letzte ist der Hals eines Flamingos |
+| [`zitteraal`](vorschau/advent/zitteraal_64x16_vorschau.gif) | Advent | Im Dorf gehen die Lichter aus, da wickelt sich der Zitteraal um den Christbaum und leuchtet in allen Farben |
+| [`engelshaar`](vorschau/weihnachten/engelshaar_64x16_vorschau.gif) | Weihnachten | Der kleine Engel kämmt sein langes Haar, und Strähne um Strähne schmückt den Christbaum unten auf der Erde |
+| [`sternschlepper`](vorschau/weihnachten/sternschlepper_64x16_vorschau.gif) | Weihnachten | Das Kamel streikt, da werfen die drei Könige ein Seil um den Stern, und der zieht sie alle bis zum Stall |
+| [`mondschlitten`](vorschau/weihnachten/mondschlitten_64x16_vorschau.gif) | Weihnachten | Dem Weihnachtsmann bricht der Schlitten entzwei, da nimmt ihn die Mondsichel wie ein Boot auf und fährt mit ihm weiter |
+| [`pelikansack`](vorschau/weihnachten/pelikansack_64x16_vorschau.gif) | Weihnachten | Der Sack des Weihnachtsmanns reißt, da trägt der Pelikan alle Geschenke in seinem riesigen Schnabel zum Christbaum |
 
 ## Protokoll der Matrix
 

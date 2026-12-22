@@ -1342,6 +1342,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kaesefenster`](vorschau/silvester/kaesefenster_64x16_vorschau.gif) | New Year's Eve | the genie conjures a cheese so big that the mouse gnaws a window into it to see the fireworks |
 | [`buntmilch`](vorschau/silvester/buntmilch_64x16_vorschau.gif) | New Year's Eve | the cow eats up the confetti and gives rainbow milk, which turns the white cat into a rainbow |
 | [`schreckeier`](vorschau/silvester/schreckeier_64x16_vorschau.gif) | New Year's Eve | with every bang the startled hen lays a coloured egg, and in the end colourful chicks hatch |
+| [`spinnenlametta`](vorschau/advent/spinnenlametta_64x16_vorschau.gif) | Advent | a big spider wraps the bare Christmas tree in silver threads until it glitters like tinsel |
+| [`katzenkeks`](vorschau/advent/katzenkeks_64x16_vorschau.gif) | Advent | the cat falls asleep on the soft dough, and its imprint becomes a biscuit that looks exactly like it |
+| [`wurmapfel`](vorschau/advent/wurmapfel_64x16_vorschau.gif) | Advent | a worm in a bobble hat turns the red apple on the Christmas tree into a house with window, door and chimney |
+| [`schlangenstrumpf`](vorschau/advent/schlangenstrumpf_64x16_vorschau.gif) | Advent | gloves and boots do not fit the shivering snake, so the mouse knits her the longest striped sock in the world |
+| [`flamingostange`](vorschau/advent/flamingostange_64x16_vorschau.gif) | Advent | the mouse licks away one candy cane after another, but the last one is the neck of a flamingo |
+| [`zitteraal`](vorschau/advent/zitteraal_64x16_vorschau.gif) | Advent | the village lights go out, so the electric eel winds itself around the Christmas tree and glows in every colour |
+| [`engelshaar`](vorschau/weihnachten/engelshaar_64x16_vorschau.gif) | Christmas | the little angel combs its long hair, and strand by strand it decorates the Christmas tree down on earth |
+| [`sternschlepper`](vorschau/weihnachten/sternschlepper_64x16_vorschau.gif) | Christmas | the camel is on strike, so the three kings throw a rope around the star, and it tows them all to the stable |
+| [`mondschlitten`](vorschau/weihnachten/mondschlitten_64x16_vorschau.gif) | Christmas | Santa's sleigh breaks in two, so the crescent moon picks him up like a boat and carries him on |
+| [`pelikansack`](vorschau/weihnachten/pelikansack_64x16_vorschau.gif) | Christmas | Santa's sack rips, so the pelican carries all the presents to the Christmas tree in its huge beak |
 
 ## Matrix protocol
 
