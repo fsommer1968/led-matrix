@@ -1504,6 +1504,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schleifenwichtel`](vorschau/weihnachten/schleifenwichtel_64x16_vorschau.gif) | Weihnachten | Der letzte Karton bekommt Arme und Beine, wickelt den Wichtel in rotes Papier und stellt ihn mit Schleife unter den Christbaum |
 | [`kranzkarussell`](vorschau/weihnachten/kranzkarussell_64x16_vorschau.gif) | Weihnachten | Drei Mäuse hängen am Adventskranz, der Kater stupst ihn an, und sie fliegen im Kreis wie im Kettenkarussell, bis dem Kater schwindelig ist |
 | [`schattenbaum`](vorschau/weihnachten/schattenbaum_64x16_vorschau.gif) | Weihnachten | Maus mit winzigem Zweiglein holt die Laterne, und an der Wand wächst sein Schatten zu einem riesigen Christbaum voller Glühwürmchen |
+| [`eiswuerfelbaer`](vorschau/winter/eiswuerfelbaer_64x16_vorschau.gif) | Winter | Eisbär treibt auf seiner Scholle, das Meer sinkt und sinkt, denn es ist ein Glas Limonade, aus dem ein Kind trinkt |
+| [`sommerpumpe`](vorschau/winter/sommerpumpe_64x16_vorschau.gif) | Winter | Maus pumpt das Thermometer auf Sommer, der Schneemann schmilzt, sie lässt die Luft wieder heraus und bekommt seinen Schal |
+| [`roentgenbild`](vorschau/winter/roentgenbild_64x16_vorschau.gif) | Winter | Dem Schneemann rumpelt der Bauch, der Röntgenschirm der Eule zeigt darin ein schlafendes Mäuschen im Bett |
+| [`muetzenangel`](vorschau/winter/muetzenangel_64x16_vorschau.gif) | Winter | Pinguin hängt Mützen statt Köder an die Angel und wärmt damit die Fische und zuletzt sogar den Wal |
+| [`schneestorch`](vorschau/winter/schneestorch_64x16_vorschau.gif) | Winter | Storch bringt Schneemann und Schneefrau ein Bündel, und heraus schaut ein winziger Schneemann |
+| [`zweigarme`](vorschau/winter/zweigarme_64x16_vorschau.gif) | Winter | Die Zweigarme des Schneemanns treiben Blätter und Blüten, er schmilzt lächelnd, und zwei blühende Bäumchen bleiben zurück |
+| [`mondjojo`](vorschau/winter/mondjojo_64x16_vorschau.gif) | Winter | Yeti spielt mit dem Mond Jo-Jo, bis dem ganz schwindelig ist und er lachend an den Himmel zurückspringt |
+| [`schneesumo`](vorschau/winter/schneesumo_64x16_vorschau.gif) | Winter | Zwei dicke Schneemänner ringen Sumo, und aus der Schneewolke kommt ein einziger mit zwei Köpfen heraus |
+| [`pfannkuchenmond`](vorschau/winter/pfannkuchenmond_64x16_vorschau.gif) | Winter | Bär wirft den Pfannkuchen so hoch, dass er am Himmel hängen bleibt und dafür der Mond in der Pfanne liegt |
+| [`nordpolstange`](vorschau/winter/nordpolstange_64x16_vorschau.gif) | Winter | Die Stange am Nordpol ist eine Zuckerstange, der Eisbär schleckt sie auf und ist mit der goldenen Kugel auf dem Kopf selbst der Nordpol |
 
 ## Protokoll der Matrix
 

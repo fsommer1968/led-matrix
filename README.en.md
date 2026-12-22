@@ -1501,6 +1501,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schleifenwichtel`](vorschau/weihnachten/schleifenwichtel_64x16_vorschau.gif) | Christmas | the last box grows arms and legs, wraps the elf in red paper and puts him under the tree with a bow |
 | [`kranzkarussell`](vorschau/weihnachten/kranzkarussell_64x16_vorschau.gif) | Christmas | three mice hang from the Advent wreath, the cat gives it a push and they fly round like on a chairoplane until the cat is dizzy |
 | [`schattenbaum`](vorschau/weihnachten/schattenbaum_64x16_vorschau.gif) | Christmas | a mouse with a tiny twig fetches her lantern and its shadow grows into a huge Christmas tree full of fireflies |
+| [`eiswuerfelbaer`](vorschau/winter/eiswuerfelbaer_64x16_vorschau.gif) | Winter | a polar bear drifts on his ice floe while the sea keeps sinking, because it is a glass of lemonade and a child is drinking |
+| [`sommerpumpe`](vorschau/winter/sommerpumpe_64x16_vorschau.gif) | Winter | a mouse pumps the thermometer up to summer, the snowman melts, so she lets the air out again and gets his scarf |
+| [`roentgenbild`](vorschau/winter/roentgenbild_64x16_vorschau.gif) | Winter | the snowman's tummy rumbles and the owl's X-ray screen shows a little mouse asleep in bed inside |
+| [`muetzenangel`](vorschau/winter/muetzenangel_64x16_vorschau.gif) | Winter | a penguin fishes with woolly hats instead of bait and warms the fish and finally even the whale |
+| [`schneestorch`](vorschau/winter/schneestorch_64x16_vorschau.gif) | Winter | the stork brings a bundle to the snowman and his wife, and out peeks a tiny snowman |
+| [`zweigarme`](vorschau/winter/zweigarme_64x16_vorschau.gif) | Winter | the snowman's twig arms sprout leaves and blossoms; he melts with a smile and leaves two flowering trees |
+| [`mondjojo`](vorschau/winter/mondjojo_64x16_vorschau.gif) | Winter | a yeti plays yo-yo with the moon until it is quite dizzy and jumps back into the sky laughing |
+| [`schneesumo`](vorschau/winter/schneesumo_64x16_vorschau.gif) | Winter | two fat snowmen wrestle sumo and out of the snow cloud comes a single one with two heads |
+| [`pfannkuchenmond`](vorschau/winter/pfannkuchenmond_64x16_vorschau.gif) | Winter | a bear tosses his pancake so high that it sticks to the sky and the moon lands in the pan instead |
+| [`nordpolstange`](vorschau/winter/nordpolstange_64x16_vorschau.gif) | Winter | the pole at the North Pole is a candy cane; the polar bear licks it up, puts the golden ball on his head and becomes the pole himself |
 
 ## Matrix protocol
 
