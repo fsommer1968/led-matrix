@@ -1265,6 +1265,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kamelrutsche`](vorschau/weihnachten/kamelrutsche_64x16_vorschau.gif) | Weihnachten | das Lamm rutscht jauchzend über die Höcker des liegenden Kamels, und das macht sich extra lang, damit die Rutsche noch schöner wird |
 | [`bumerangpaket`](vorschau/weihnachten/bumerangpaket_64x16_vorschau.gif) | Weihnachten | das krumme Päckchen des Wichtels fliegt immer wieder zurück, bis das Papier abreißt und ein Bumerang zum Vorschein kommt |
 | [`kranzufo`](vorschau/weihnachten/kranzufo_64x16_vorschau.gif) | Weihnachten | ein kleiner grüner Außerirdischer hält den Adventskranz für ein Raumschiff, grüßt höflich und fliegt mit vier eigenen Kerzen davon |
+| [`mondnase`](vorschau/winter/mondnase_64x16_vorschau.gif) | Winter | der Junge wirft einen Schneeball in den Himmel, der Mond bekommt ihn genau auf die Nase und schickt lachend eine ganze Schneehaube zurück |
+| [`maulwurfbesuch`](vorschau/winter/maulwurfbesuch_64x16_vorschau.gif) | Winter | der Hase trinkt gemütlich Tee in seinem Bau, da bricht der Maulwurf mit gelbem Helm durch die Wand, wird rot vor Verlegenheit und bekommt auch eine Tasse |
+| [`pirouettenbohrer`](vorschau/winter/pirouettenbohrer_64x16_vorschau.gif) | Winter | der Pinguin dreht eine Pirouette, schneller und schneller, bis er sich durch das Eis bohrt, und taucht daneben ganz schwindelig mit einem Fisch im Schnabel wieder auf |
+| [`schwindelhahn`](vorschau/winter/schwindelhahn_64x16_vorschau.gif) | Winter | der Wind pustet den goldenen Wetterhahn im Kreis, bis ihm schwindelig ist, da kräht der Hahn so laut, dass der Wind erschrocken davonweht |
+| [`kuhatem`](vorschau/winter/kuhatem_64x16_vorschau.gif) | Winter | auf dem Pfosten sitzt ein Spatz, vor Kälte ganz blau, die Kuh schnauft ihn dreimal mit warmem Atem an, da wird er wieder braun und kuschelt sich zwischen ihre Hörner |
+| [`affenbad`](vorschau/winter/affenbad_64x16_vorschau.gif) | Winter | der Affe sitzt im dampfenden Bad, der Schnee auf seinem Kopf wächst zu einem Turm, und als sich noch ein Vogel daraufsetzt, geht er unter |
+| [`tausendfuessler`](vorschau/winter/tausendfuessler_64x16_vorschau.gif) | Winter | der Tausendfüßler schlüpft in einen Schlittschuh nach dem anderen, bis die Sonne untergegangen ist, und saust dann im Mondschein über das Eis |
+| [`drachenofen`](vorschau/winter/drachenofen_64x16_vorschau.gif) | Winter | zwei durchgefrorene Kinder kommen in die Stube, der kleine Drache legt sich hin, sie hängen ihre Handschuhe an seine Zacken und lehnen sich an seinen warmen Bauch |
+| [`riesenspur`](vorschau/winter/riesenspur_64x16_vorschau.gif) | Winter | der Wanderer folgt mit schlotternden Knien riesigen Fußspuren um den Felsen, dort stapft eine winzige Maus in viel zu großen Schneeschuhen |
+| [`zebrastreifen`](vorschau/winter/zebrastreifen_64x16_vorschau.gif) | Winter | kein Auto lässt die Igel über die Straße, da legt sich das Zebra quer über die Fahrbahn, und sie spazieren über den Zebrastreifen |
 
 ## Protokoll der Matrix
 

@@ -1262,6 +1262,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kamelrutsche`](vorschau/weihnachten/kamelrutsche_64x16_vorschau.gif) | Christmas | the lamb slides over the humps of the resting camel, who stretches out extra long to make the slide even better |
 | [`bumerangpaket`](vorschau/weihnachten/bumerangpaket_64x16_vorschau.gif) | Christmas | the elf's crooked parcel keeps flying back to him until the paper tears off and reveals a boomerang |
 | [`kranzufo`](vorschau/weihnachten/kranzufo_64x16_vorschau.gif) | Christmas | a little green alien takes the Advent wreath for a spaceship, greets it politely and flies off with four candles of his own |
+| [`mondnase`](vorschau/winter/mondnase_64x16_vorschau.gif) | Winter | a boy throws a snowball into the sky, hits the moon right on the nose, and the laughing moon sends a whole cap of snow back |
+| [`maulwurfbesuch`](vorschau/winter/maulwurfbesuch_64x16_vorschau.gif) | Winter | a hare is having tea in its burrow when a mole in a yellow helmet breaks through the wall, blushes and is given a cup too |
+| [`pirouettenbohrer`](vorschau/winter/pirouettenbohrer_64x16_vorschau.gif) | Winter | a penguin spins a pirouette faster and faster until it drills through the ice, then pops up dizzy next door with a fish in its beak |
+| [`schwindelhahn`](vorschau/winter/schwindelhahn_64x16_vorschau.gif) | Winter | the wind spins the golden weathercock until it is dizzy, so the cock crows so loudly that the wind flees |
+| [`kuhatem`](vorschau/winter/kuhatem_64x16_vorschau.gif) | Winter | a sparrow sits on a post, blue with cold; the cow breathes warm air on it three times and it snuggles up between her horns |
+| [`affenbad`](vorschau/winter/affenbad_64x16_vorschau.gif) | Winter | a monkey sits in a steaming bath while snow piles up on its head, and when a bird lands on top it goes under |
+| [`tausendfuessler`](vorschau/winter/tausendfuessler_64x16_vorschau.gif) | Winter | a millipede puts on one skate after another until the sun has set, then whizzes across the ice by moonlight |
+| [`drachenofen`](vorschau/winter/drachenofen_64x16_vorschau.gif) | Winter | two frozen children come indoors, the little dragon lies down, they hang their mittens on its spikes and lean against its warm belly |
+| [`riesenspur`](vorschau/winter/riesenspur_64x16_vorschau.gif) | Winter | a hiker follows giant footprints around the rock with trembling knees and finds a tiny mouse in far too big snowshoes |
+| [`zebrastreifen`](vorschau/winter/zebrastreifen_64x16_vorschau.gif) | Winter | no car lets the hedgehogs cross, so a zebra lies down across the road and they walk over the zebra crossing |
 
 ## Matrix protocol
 
