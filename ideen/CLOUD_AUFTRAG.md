@@ -108,3 +108,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 22.12.2026 01:52: abgelegt 12 (hasenherz, mondkaese, badewelle, ochs_am_berg, muetzentausch, wolkenschaf, eiswippe, augen_im_wald, zeigerkuss, sonne_feiert_mit, konfettiruessel, feuerwerkknaeuel), verworfen 0; einundzwanzigste Welle: noch 6 offen (837–842) (Woche jetzt 118, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 02:49: abgelegt 6 (funkenhund, kuerbiskutsche, rakete_verschlaeft, netzfeuerwerk, sparschwein, winkekatze), verworfen 0; einundzwanzigste Welle damit abgeschlossen (30 abgelegt, 0 verworfen) (Woche jetzt 124, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 03:57: abgelegt 12 (stollenrodeln, zipfelbaum, gluehnase, kugelpendel, lebkuchenarzt, orgelmaeuse, spiegeltrick, mondteig, nickduell, muetzenfaden, ohrensocken, nase_zu), verworfen 0; zweiundzwanzigste Welle (843–872) angelegt, davon 18 offen (Woche jetzt 136, Grenze auf Wunsch aufgehoben)
+- läuft seit 22.12.2026 04:36
