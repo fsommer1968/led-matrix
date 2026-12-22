@@ -1384,6 +1384,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`dampferschornstein`](vorschau/weihnachten/dampferschornstein_64x16_vorschau.gif) | Weihnachten | Im Nebel steigt der Weihnachtsmann in den falschen Schornstein, er gehört einem Dampfer auf hoher See |
 | [`glockenkleid`](vorschau/weihnachten/glockenkleid_64x16_vorschau.gif) | Weihnachten | Die Maus hat kein Kleid für den Tanz, da schlüpft sie in ein goldenes Glöckchen |
 | [`heuperuecke`](vorschau/weihnachten/heuperuecke_64x16_vorschau.gif) | Weihnachten | Das Kind in der Krippe weint, bis der Esel niest und das Heu als Frisur auf dem Ochsen landet |
+| [`giraffeniglu`](vorschau/winter/giraffeniglu_64x16_vorschau.gif) | Winter | Die frierende Giraffe kriecht zu den Pinguinen ins Iglu, da ragt ihr Hals oben aus dem Dach |
+| [`gemalte_tuer`](vorschau/winter/gemalte_tuer_64x16_vorschau.gif) | Winter | Der Hase malt eine Tür auf die Schneewand und schlüpft hindurch, der Fuchs stößt sich die Nase |
+| [`flockenschirme`](vorschau/winter/flockenschirme_64x16_vorschau.gif) | Winter | Drei Mäuse segeln mit Schneeflocken als Fallschirm vom Ast, der dicke Bär plumpst tief in den Schnee |
+| [`faultierschaukel`](vorschau/winter/faultierschaukel_64x16_vorschau.gif) | Winter | Das Faultier wird zur Hängematte für zwei Mäuse und deckt sie mit seinen langen Armen zu |
+| [`netztrampolin`](vorschau/winter/netztrampolin_64x16_vorschau.gif) | Winter | Die Mäuse hüpfen im Spinnennetz Trampolin, und der Bär fliegt bis hinauf auf die Mondsichel |
+| [`zugvoegel`](vorschau/winter/zugvoegel_64x16_vorschau.gif) | Winter | Drei frierende Vögel nehmen einfach den Zug in den Süden und steigen am Strand wieder aus |
+| [`regenbogenrutsche`](vorschau/winter/regenbogenrutsche_64x16_vorschau.gif) | Winter | Weiße Schafe rutschen den Regenbogen hinunter und werden bunt, das schwarze wird geringelt |
+| [`wolfspelz`](vorschau/winter/wolfspelz_64x16_vorschau.gif) | Winter | Der Wolf schleicht sich im Schafspelz in die Herde, doch darunter stecken lauter Wölfe |
+| [`kuhflecken`](vorschau/winter/kuhflecken_64x16_vorschau.gif) | Winter | Die Kuh niest dem Schneemann ihre Flecken an den Bauch und bekommt lauter Herzen zurück |
+| [`tukannase`](vorschau/winter/tukannase_64x16_vorschau.gif) | Winter | Der Hase frisst die Möhrennase, da leiht der Tukan dem Schneemann seinen bunten Schnabel |
 
 ## Protokoll der Matrix
 

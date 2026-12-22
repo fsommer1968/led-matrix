@@ -1381,6 +1381,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`dampferschornstein`](vorschau/weihnachten/dampferschornstein_64x16_vorschau.gif) | Christmas | in the fog Santa climbs into the wrong chimney, it belongs to a steamship at sea |
 | [`glockenkleid`](vorschau/weihnachten/glockenkleid_64x16_vorschau.gif) | Christmas | the mouse has no dress for the dance, so she slips into a little golden bell |
 | [`heuperuecke`](vorschau/weihnachten/heuperuecke_64x16_vorschau.gif) | Christmas | the baby in the manger cries until the donkey sneezes and the hay lands on the ox as a hairdo |
+| [`giraffeniglu`](vorschau/winter/giraffeniglu_64x16_vorschau.gif) | Winter | the freezing giraffe crawls into the penguins' igloo, and her neck pops out through the roof |
+| [`gemalte_tuer`](vorschau/winter/gemalte_tuer_64x16_vorschau.gif) | Winter | the hare paints a door on the wall of snow and slips through, the fox bumps his nose |
+| [`flockenschirme`](vorschau/winter/flockenschirme_64x16_vorschau.gif) | Winter | three mice float down on snowflake parachutes, the fat bear plops deep into the snow |
+| [`faultierschaukel`](vorschau/winter/faultierschaukel_64x16_vorschau.gif) | Winter | the sloth becomes a hammock for two mice and tucks them in with its long arms |
+| [`netztrampolin`](vorschau/winter/netztrampolin_64x16_vorschau.gif) | Winter | the mice use the spider's web as a trampoline, and the bear flies all the way up to the moon |
+| [`zugvoegel`](vorschau/winter/zugvoegel_64x16_vorschau.gif) | Winter | three freezing birds simply take the train south and get off at the beach |
+| [`regenbogenrutsche`](vorschau/winter/regenbogenrutsche_64x16_vorschau.gif) | Winter | white sheep slide down the rainbow and turn colourful, the black one ends up striped |
+| [`wolfspelz`](vorschau/winter/wolfspelz_64x16_vorschau.gif) | Winter | the wolf sneaks into the flock in sheep's clothing, but they are all wolves underneath |
+| [`kuhflecken`](vorschau/winter/kuhflecken_64x16_vorschau.gif) | Winter | the cow sneezes her spots onto the snowman and gets nothing but hearts back |
+| [`tukannase`](vorschau/winter/tukannase_64x16_vorschau.gif) | Winter | the hare eats the carrot nose, so the toucan lends the snowman its colourful beak |
 
 ## Matrix protocol
 
