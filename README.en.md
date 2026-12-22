@@ -1731,6 +1731,36 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kuckucksmaus`](vorschau/silvester/kuckucksmaus_64x16_vorschau.gif) | New Year's Eve | The cuckoo has lost his voice, so at midnight the mouse calls from the clock wearing a yellow paper beak |
 | [`gipsbein`](vorschau/silvester/gipsbein_64x16_vorschau.gif) | New Year's Eve | The bear cannot see the fireworks because of his leg in plaster, so the mice paint some on it, and at midnight they really sparkle |
 | [`schweineflug`](vorschau/silvester/schweineflug_64x16_vorschau.gif) | New Year's Eve | The lucky pig ties on clover leaves as wings and flops on its belly twice, but at midnight it really flies through the fireworks |
+| [`kranzschlange`](vorschau/advent/kranzschlange_64x16_vorschau.gif) | Advent | A snake swallows red candles that keep burning on her back, bites her own tail and lies there as an Advent wreath |
+| [`angsttanne`](vorschau/advent/angsttanne_64x16_vorschau.gif) | Advent | The little fir tree hides trembling from the elf with the big box, but it only holds colourful baubles, and she lets herself be decorated |
+| [`gleichschritt`](vorschau/advent/gleichschritt_64x16_vorschau.gif) | Advent | Three proud tin soldiers march off the edge of the table with their noses in the air; the little one who is out of step helps them up and leads the way |
+| [`feuerwehrkater`](vorschau/advent/feuerwehrkater_64x16_vorschau.gif) | Advent | The firefighter mouse wants to rescue the tomcat from the fir tree, but he drives off in the fire engine, and she is left shining as the tree topper |
+| [`stiefelhaus`](vorschau/advent/stiefelhaus_64x16_vorschau.gif) | Advent | St Nicholas drops a nut into a big red boot, but a mouse lives in there, throws it back and gets a tiny parcel instead |
+| [`auspusten`](vorschau/weihnachten/auspusten_64x16_vorschau.gif) | Christmas | The mouse blows out her candle so hard that the windows, lantern, stars and moon go out too, and quickly sucks it all back in |
+| [`kaesefaden`](vorschau/weihnachten/kaesefaden_64x16_vorschau.gif) | Christmas | The string of cheese from the fondue pot will not break, so the mouse wraps up the cat and then the Christmas tree in a golden garland |
+| [`tarnkappe`](vorschau/weihnachten/tarnkappe_64x16_vorschau.gif) | Christmas | The starry cap makes the child invisible and a biscuit floats off the plate, until the dog steals the cap and all the biscuits vanish |
+| [`beide_verschlafen`](vorschau/weihnachten/beide_verschlafen_64x16_vorschau.gif) | Christmas | The child and Santa both fall asleep in their armchairs, tuck each other in one after the other, and in the end the child is wearing his cap |
+| [`kamelkuss`](vorschau/weihnachten/kamelkuss_64x16_vorschau.gif) | Christmas | The child in the manger cries despite all the gifts of the three kings, until the camel licks its face and makes it laugh |
+| [`himmelswippe`](vorschau/winter/himmelswippe_64x16_vorschau.gif) | Winter | The sun and the moon seesaw between day and night, faster and faster, until the mouse stands in the middle and the sky glows pink |
+| [`skikreuz`](vorschau/winter/skikreuz_64x16_vorschau.gif) | Winter | The pirate mouse digs at the big red cross on her treasure map, but it is the skis of the bear stuck head first in the snow |
+| [`blechritter`](vorschau/winter/blechritter_64x16_vorschau.gif) | Winter | The hares hide from the clanking tin knight, then he falls apart, and inside is only a tiny freezing mouse |
+| [`haengematte`](vorschau/winter/haengematte_64x16_vorschau.gif) | Winter | Hare, bear and elephant lie in the hammock and it holds, until a single tiny snowflake joins them |
+| [`stoeckchen`](vorschau/winter/stoeckchen_64x16_vorschau.gif) | Winter | Instead of the stick the dog brings back a log, then a whole fir tree and finally a mammoth, which hands the child the stick |
+| [`zauberlehrling`](vorschau/winter/zauberlehrling_64x16_vorschau.gif) | Winter | The mouse enchants the broom to sweep the snow and cannot stop it, and soon four brooms have buried her up to her hat |
+| [`radiergummi`](vorschau/winter/radiergummi_64x16_vorschau.gif) | Winter | The pencil draws and the eraser rubs it all out, until the angrily scribbled page turns into a white winter night |
+| [`klingelstreich`](vorschau/winter/klingelstreich_64x16_vorschau.gif) | Winter | Three mice ring the bear's bell and hide, but the third time he towers behind them with a plate of biscuits |
+| [`schneeportraet`](vorschau/winter/schneeportraet_64x16_vorschau.gif) | Winter | The tiny mouse secretly builds a giant snow bear, the big bear a tiny snow mouse, and they fall into each other's arms |
+| [`schneeteppich`](vorschau/winter/schneeteppich_64x16_vorschau.gif) | Winter | The elf rolls out winter like a carpet, a bump wanders about underneath, and out comes the brown hare, now completely white |
+| [`bananenmond`](vorschau/silvester/bananenmond_64x16_vorschau.gif) | New Year's Eve | The monkey takes the crescent moon for a banana and eats it, then in the pitch dark hangs his own one in the sky |
+| [`kinderwagen`](vorschau/silvester/kinderwagen_64x16_vorschau.gif) | New Year's Eve | The old year pushes the new one in a pram, but at midnight the baby puts the tired old man in and dashes off with him |
+| [`schaukelstuhl`](vorschau/silvester/schaukelstuhl_64x16_vorschau.gif) | New Year's Eve | Granny rocks her chair ever more wildly until she flies a loop through the fireworks while knitting, the tomcat trailing on the wool |
+| [`deckenklopfer`](vorschau/silvester/deckenklopfer_64x16_vorschau.gif) | New Year's Eve | The tired bear bangs on the ceiling, the mice upstairs take it for the beat and dance until they crash through onto his soft belly |
+| [`konfettifresser`](vorschau/silvester/konfettifresser_64x16_vorschau.gif) | New Year's Eve | A round cheese gobbles up the confetti and, after the golden ball, even chases the ghosts, but runs away from a tiny mouse |
+| [`lampenhuete`](vorschau/silvester/lampenhuete_64x16_vorschau.gif) | New Year's Eve | So that the fireworks can be seen, the mouse puts party hats on all the bright street lamps and finally even on the moon |
+| [`trapezmaus`](vorschau/silvester/trapezmaus_64x16_vorschau.gif) | New Year's Eve | The trapeze mouse somersaults straight towards the tomcat's open mouth, but he catches her with his paws |
+| [`roboterherz`](vorschau/silvester/roboterherz_64x16_vorschau.gif) | New Year's Eve | The grey robot cannot be happy until the mouse puts a red heart into his empty chest, and he turns colourful and dances |
+| [`ballonhaus`](vorschau/silvester/ballonhaus_64x16_vorschau.gif) | New Year's Eve | In the thick fog the mouse cannot see the fireworks, so she ties balloons to her little house and floats up into the clear sky |
+| [`radiomaus`](vorschau/silvester/radiomaus_64x16_vorschau.gif) | New Year's Eve | The old radio falls silent, and when the bear looks inside he finds three hungry mice with instruments who play on for cheese |
 
 ## Matrix protocol
 

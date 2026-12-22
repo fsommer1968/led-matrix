@@ -1734,6 +1734,36 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kuckucksmaus`](vorschau/silvester/kuckucksmaus_64x16_vorschau.gif) | Silvester | Der Kuckuck ist heiser, und so ruft um Mitternacht die Maus mit einem gelben Papierschnabel aus der Uhr |
 | [`gipsbein`](vorschau/silvester/gipsbein_64x16_vorschau.gif) | Silvester | Der Bär kann mit seinem Gipsbein das Feuerwerk nicht sehen, da malen ihm die Mäuse eines auf den Gips, und um Mitternacht sprüht es wirklich |
 | [`schweineflug`](vorschau/silvester/schweineflug_64x16_vorschau.gif) | Silvester | Das Glücksschwein bindet sich Kleeblätter als Flügel um und plumpst zweimal auf den Bauch, doch um Mitternacht fliegt es wirklich durch das Feuerwerk |
+| [`kranzschlange`](vorschau/advent/kranzschlange_64x16_vorschau.gif) | Advent | Die Schlange verschluckt rote Kerzen, die auf ihrem Rücken weiterbrennen, beißt sich in den eigenen Schwanz und liegt als Adventskranz da |
+| [`angsttanne`](vorschau/advent/angsttanne_64x16_vorschau.gif) | Advent | Die kleine Tanne versteckt sich zitternd vor dem Wichtel mit der großen Kiste, doch darin sind nur bunte Kugeln, und sie lässt sich schmücken |
+| [`gleichschritt`](vorschau/advent/gleichschritt_64x16_vorschau.gif) | Advent | Drei stolze Zinnsoldaten marschieren mit der Nase in der Luft über die Tischkante, der kleine aus dem Takt passt auf, hilft ihnen und führt sie an |
+| [`feuerwehrkater`](vorschau/advent/feuerwehrkater_64x16_vorschau.gif) | Advent | Die Feuerwehrmaus will den Kater von der Tanne retten, doch er fährt mit dem Feuerwehrauto davon, und sie leuchtet nun selbst als Baumspitze |
+| [`stiefelhaus`](vorschau/advent/stiefelhaus_64x16_vorschau.gif) | Advent | Der Nikolaus wirft eine Nuss in den großen roten Stiefel, doch darin wohnt die Maus, wirft sie zurück und bekommt dafür ein winziges Päckchen |
+| [`auspusten`](vorschau/weihnachten/auspusten_64x16_vorschau.gif) | Weihnachten | Die Maus pustet ihre Kerze so kräftig aus, dass auch Fenster, Laterne, Sterne und Mond erlöschen, und saugt alles schnell wieder ein |
+| [`kaesefaden`](vorschau/weihnachten/kaesefaden_64x16_vorschau.gif) | Weihnachten | Der Käsefaden aus dem Fonduetopf reißt nicht ab, die Maus wickelt damit den Kater ein und dann den Christbaum als goldene Girlande |
+| [`tarnkappe`](vorschau/weihnachten/tarnkappe_64x16_vorschau.gif) | Weihnachten | Mit der Sternenmütze wird das Kind unsichtbar, und ein Keks schwebt vom Teller, bis der Hund die Mütze klaut und alle Kekse verschwinden |
+| [`beide_verschlafen`](vorschau/weihnachten/beide_verschlafen_64x16_vorschau.gif) | Weihnachten | Kind und Weihnachtsmann schlafen beide im Sessel ein, decken sich nacheinander gegenseitig zu, und zum Schluss trägt das Kind seine Mütze |
+| [`kamelkuss`](vorschau/weihnachten/kamelkuss_64x16_vorschau.gif) | Weihnachten | Das Kind in der Krippe weint trotz aller Geschenke der drei Könige, bis ihm das Kamel quer übers Gesicht schleckt und es lachen muss |
+| [`himmelswippe`](vorschau/winter/himmelswippe_64x16_vorschau.gif) | Winter | Sonne und Mond wippen Tag und Nacht herbei, immer schneller, bis die Maus sich in die Mitte stellt und der Himmel rosa leuchtet |
+| [`skikreuz`](vorschau/winter/skikreuz_64x16_vorschau.gif) | Winter | Die Piratenmaus gräbt am großen roten Kreuz ihrer Schatzkarte, doch das sind die Skier des Bären, der kopfüber im Schnee steckt |
+| [`blechritter`](vorschau/winter/blechritter_64x16_vorschau.gif) | Winter | Vor dem scheppernden Blechritter verstecken sich die Hasen, da fällt er auseinander, und darin steckt nur eine winzige frierende Maus |
+| [`haengematte`](vorschau/winter/haengematte_64x16_vorschau.gif) | Winter | Hase, Bär und Elefant liegen in der Hängematte, und sie hält, bis sich eine einzige winzige Schneeflocke dazusetzt |
+| [`stoeckchen`](vorschau/winter/stoeckchen_64x16_vorschau.gif) | Winter | Der Hund bringt statt des Stöckchens erst einen Baumstamm, dann eine ganze Tanne und zuletzt ein Mammut, das dem Kind das Stöckchen reicht |
+| [`zauberlehrling`](vorschau/winter/zauberlehrling_64x16_vorschau.gif) | Winter | Die Maus verzaubert den Besen zum Schneefegen und wird ihn nicht mehr los, bald fegen vier Besen sie bis zum Hut ein |
+| [`radiergummi`](vorschau/winter/radiergummi_64x16_vorschau.gif) | Winter | Der Bleistift malt, der Radiergummi rubbelt alles weg, bis aus der wütend dunkel gekritzelten Seite eine weiße Winternacht wird |
+| [`klingelstreich`](vorschau/winter/klingelstreich_64x16_vorschau.gif) | Winter | Drei Mäuse klingeln beim Bären und verstecken sich, doch beim dritten Mal steht er riesengroß mit einem Teller Kekse hinter ihnen |
+| [`schneeportraet`](vorschau/winter/schneeportraet_64x16_vorschau.gif) | Winter | Die winzige Maus baut heimlich einen riesigen Schneebären, der große Bär eine winzige Schneemaus, und beide fallen sich in die Arme |
+| [`schneeteppich`](vorschau/winter/schneeteppich_64x16_vorschau.gif) | Winter | Der Wichtel rollt den Winter wie einen Teppich aus, darunter wandert eine Beule, und heraus kommt der braune Hase ganz weiß |
+| [`bananenmond`](vorschau/silvester/bananenmond_64x16_vorschau.gif) | Silvester | Der Affe hält die Mondsichel für eine Banane und isst sie auf, da hängt er im Stockdunkeln seine eigene an den Himmel |
+| [`kinderwagen`](vorschau/silvester/kinderwagen_64x16_vorschau.gif) | Silvester | Das alte Jahr schiebt das neue im Kinderwagen, doch um Mitternacht setzt das Baby den müden Alten hinein und saust mit ihm davon |
+| [`schaukelstuhl`](vorschau/silvester/schaukelstuhl_64x16_vorschau.gif) | Silvester | Oma schaukelt im Schaukelstuhl immer wilder, bis sie strickend einen Looping durch das Feuerwerk fliegt, der Kater hängt am Wollfaden hinterher |
+| [`deckenklopfer`](vorschau/silvester/deckenklopfer_64x16_vorschau.gif) | Silvester | Der müde Bär klopft an die Decke, die Mäuse oben halten es für den Takt und tanzen, bis sie auf seinen weichen Bauch durchbrechen |
+| [`konfettifresser`](vorschau/silvester/konfettifresser_64x16_vorschau.gif) | Silvester | Ein runder Käse frisst das Konfetti auf und jagt nach der goldenen Kugel sogar die Gespenster, doch vor einer winzigen Maus nimmt er Reißaus |
+| [`lampenhuete`](vorschau/silvester/lampenhuete_64x16_vorschau.gif) | Silvester | Damit man das Feuerwerk sieht, setzt die Maus allen hellen Laternen Partyhüte auf und zuletzt sogar dem Mond |
+| [`trapezmaus`](vorschau/silvester/trapezmaus_64x16_vorschau.gif) | Silvester | Die Trapezmaus fliegt mit einem Salto genau auf das offene Maul des Katers zu, doch er fängt sie mit den Pfoten auf |
+| [`roboterherz`](vorschau/silvester/roboterherz_64x16_vorschau.gif) | Silvester | Der graue Roboter kann sich nicht freuen, bis ihm die Maus ein rotes Herz in die leere Brust legt und er bunt wird und tanzt |
+| [`ballonhaus`](vorschau/silvester/ballonhaus_64x16_vorschau.gif) | Silvester | Im dichten Nebel sieht die Maus kein Feuerwerk, da bindet sie Luftballons an ihr Häuschen und schwebt damit hinauf in den klaren Himmel |
+| [`radiomaus`](vorschau/silvester/radiomaus_64x16_vorschau.gif) | Silvester | Das alte Radio verstummt, und als der Bär hineinschaut, sitzen darin drei hungrige Mäuse mit Instrumenten, die für Käse weiterspielen |
 
 ## Protokoll der Matrix
 
