@@ -1431,6 +1431,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`eulenuhr`](vorschau/silvester/eulenuhr_64x16_vorschau.gif) | New Year's Eve | clock hands turn in the big owl's eyes, and at midnight fireworks sparkle inside them |
 | [`riesenhut`](vorschau/silvester/riesenhut_64x16_vorschau.gif) | New Year's Eve | the giant behind the mountains puts on the snow-capped peak as his party hat |
 | [`wunschbrunnen`](vorschau/silvester/wunschbrunnen_64x16_vorschau.gif) | New Year's Eve | after the mouse's third coin the wishing well sprays a golden fountain into the sky |
+| [`knabberherz`](vorschau/advent/knabberherz_64x16_vorschau.gif) | Advent | the mouse nibbles three round gingerbreads into a crescent moon, a star and a heart, and gives the heart to the other mouse |
+| [`muetzenzwiebel`](vorschau/advent/muetzenzwiebel_64x16_vorschau.gif) | Advent | under Santa's hat sits a smaller one and under that another, until at last a little mouse tips its own hat |
+| [`zimtschnecken`](vorschau/advent/zimtschnecken_64x16_vorschau.gif) | Advent | four cinnamon rolls on the baking tray put out feelers and crawl away, with the mouse riding on the last one |
+| [`sockentheater`](vorschau/advent/sockentheater_64x16_vorschau.gif) | Advent | a red and a green sock quarrel behind the chest and make up with a kiss, then the two mice inside them take a bow |
+| [`pfotenpapier`](vorschau/advent/pfotenpapier_64x16_vorschau.gif) | Advent | cat and mouse walk across the white wrapping paper with painted paws, and the present turns out the prettiest of all |
+| [`paketbaum`](vorschau/advent/paketbaum_64x16_vorschau.gif) | Advent | the mouse waters a planted parcel, a tree full of presents grows, and one drops down for each animal |
+| [`igelbuerste`](vorschau/advent/igelbuerste_64x16_vorschau.gif) | Advent | sleepy Santa brushes his beard until the brush starts to giggle, because it is the hedgehog |
+| [`schirmbaum`](vorschau/advent/schirmbaum_64x16_vorschau.gif) | Advent | the gnome stacks three green umbrellas on a pole, and there is the glowing Christmas tree |
+| [`atemwiege`](vorschau/weihnachten/atemwiege_64x16_vorschau.gif) | Christmas | ox and donkey take turns blowing at the manger, it rocks like a cradle, and the child falls asleep |
+| [`glaskugelmaus`](vorschau/weihnachten/glaskugelmaus_64x16_vorschau.gif) | Christmas | the mouse rolls through the room and right over the cat inside a glass bauble, until she hangs waving on the tree |
 
 ## Matrix protocol
 

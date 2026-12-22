@@ -1434,6 +1434,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`eulenuhr`](vorschau/silvester/eulenuhr_64x16_vorschau.gif) | Silvester | In den Augen der großen Eule drehen sich Uhrzeiger, und um Mitternacht sprüht darin das Feuerwerk |
 | [`riesenhut`](vorschau/silvester/riesenhut_64x16_vorschau.gif) | Silvester | Der Riese hinter den Bergen setzt sich den Berg mit dem Schneegipfel als Partyhut auf |
 | [`wunschbrunnen`](vorschau/silvester/wunschbrunnen_64x16_vorschau.gif) | Silvester | Nach dem dritten Taler der Maus sprüht der Wunschbrunnen eine goldene Fontäne in den Himmel |
+| [`knabberherz`](vorschau/advent/knabberherz_64x16_vorschau.gif) | Advent | Die Maus knabbert aus drei runden Lebkuchen eine Mondsichel, einen Stern und ein Herz, und das Herz schenkt sie der anderen Maus |
+| [`muetzenzwiebel`](vorschau/advent/muetzenzwiebel_64x16_vorschau.gif) | Advent | Unter der Mütze des Weihnachtsmanns sitzt eine kleinere und darunter noch eine, bis zuletzt ein Mäuschen zurückgrüßt |
+| [`zimtschnecken`](vorschau/advent/zimtschnecken_64x16_vorschau.gif) | Advent | Vier Zimtschnecken strecken auf dem Backblech Fühler aus und kriechen davon, und die Maus reitet auf der letzten mit |
+| [`sockentheater`](vorschau/advent/sockentheater_64x16_vorschau.gif) | Advent | Eine rote und eine grüne Socke streiten sich hinter der Kiste und küssen sich, dann verbeugen sich die zwei Mäuse, die darin stecken |
+| [`pfotenpapier`](vorschau/advent/pfotenpapier_64x16_vorschau.gif) | Advent | Kater und Maus tappen mit bunten Pfoten über das weiße Geschenkpapier, und das Geschenk wird das schönste von allen |
+| [`paketbaum`](vorschau/advent/paketbaum_64x16_vorschau.gif) | Advent | Die Maus gießt ein eingepflanztes Päckchen, daraus wächst ein Baum voller Geschenke, und für jedes Tier fällt eines herunter |
+| [`igelbuerste`](vorschau/advent/igelbuerste_64x16_vorschau.gif) | Advent | Der Weihnachtsmann kämmt sich verschlafen den Bart, bis die Bürste kichert, denn es ist der Igel |
+| [`schirmbaum`](vorschau/advent/schirmbaum_64x16_vorschau.gif) | Advent | Der Wichtel steckt drei grüne Regenschirme übereinander auf eine Stange, und fertig ist der leuchtende Christbaum |
+| [`atemwiege`](vorschau/weihnachten/atemwiege_64x16_vorschau.gif) | Weihnachten | Ochse und Esel pusten abwechselnd gegen die Krippe, die schaukelt wie eine Wiege, und das Kind schläft ein |
+| [`glaskugelmaus`](vorschau/weihnachten/glaskugelmaus_64x16_vorschau.gif) | Weihnachten | Die Maus rollt in einer Glaskugel durch die Stube und über den Kater hinweg, bis sie winkend am Christbaum hängt |
 
 ## Protokoll der Matrix
 
