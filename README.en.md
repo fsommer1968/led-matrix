@@ -1601,6 +1601,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneekraehe`](vorschau/winter/schneekraehe_64x16_vorschau.gif) | Winter | three crows steal hat, carrot and scarf, build themselves a snow crow and bring the snowman a feather in return |
 | [`maehnennest`](vorschau/winter/maehnennest_64x16_vorschau.gif) | Winter | three freezing birds slip into the lion's mane, he roars them away and then lets them back in |
 | [`waschbaerball`](vorschau/winter/waschbaerball_64x16_vorschau.gif) | Winter | the raccoon washes snowballs until nothing is left, and then washes the snowman's carrot sparkling clean |
+| [`drehtuer`](vorschau/silvester/drehtuer_64x16_vorschau.gif) | New Year's Eve | going through the revolving door into the new year turns Grandpa into a boy, the dog into a puppy and the hen into an egg |
+| [`knallfrosch`](vorschau/silvester/knallfrosch_64x16_vorschau.gif) | New Year's Eve | every leap of the big frog sets off a bang, the little one's only go pff, until he gets the hiccups |
+| [`maskenball`](vorschau/silvester/maskenball_64x16_vorschau.gif) | New Year's Eve | the tomcat in a mouse mask flees from the mouse in a cat mask until both take them off at midnight |
+| [`stuhltanz`](vorschau/silvester/stuhltanz_64x16_vorschau.gif) | New Year's Eve | at musical chairs the last chair collapses under the bear, and the mouse wins sitting on his belly |
+| [`gedankenblase`](vorschau/silvester/gedankenblase_64x16_vorschau.gif) | New Year's Eve | the mouse takes the rocket out of her thought bubble, the tomcat a fish and the dog a big heart |
+| [`knallpapagei`](vorschau/silvester/knallpapagei_64x16_vorschau.gif) | New Year's Eve | the parrot imitates the bangs and frightens the dog until it really bangs and he flees under the blanket himself |
+| [`himmelsflicken`](vorschau/silvester/himmelsflicken_64x16_vorschau.gif) | New Year's Eve | a rocket tears a hole in the night sky, and the mouse sews a chequered patch over it |
+| [`pfuetzenfeuerwerk`](vorschau/silvester/pfuetzenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | in the rain mouse, child and bear jump into the puddles, and every splash becomes a bigger firework |
+| [`wegweiser`](vorschau/silvester/wegweiser_64x16_vorschau.gif) | New Year's Eve | the signpost argues with itself about the way to the party and in the end simply hops along |
+| [`zittergong`](vorschau/silvester/zittergong_64x16_vorschau.gif) | New Year's Eve | the bear strikes the gong and trembles, the mouse trembles, the moon trembles, and the stars tumble from the sky |
 
 ## Matrix protocol
 

@@ -1604,6 +1604,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneekraehe`](vorschau/winter/schneekraehe_64x16_vorschau.gif) | Winter | Drei Krähen stibitzen Hut, Möhre und Schal, bauen sich eine Schneekrähe und bringen dem Schneemann zum Dank eine Feder |
 | [`maehnennest`](vorschau/winter/maehnennest_64x16_vorschau.gif) | Winter | Drei frierende Vögel schlüpfen in die Mähne des Löwen, er brüllt sie erst fort und holt sie dann wieder herein |
 | [`waschbaerball`](vorschau/winter/waschbaerball_64x16_vorschau.gif) | Winter | Der Waschbär wäscht Schneebälle, bis nichts mehr da ist, und dann dem Schneemann die Möhre blitzblank |
+| [`drehtuer`](vorschau/silvester/drehtuer_64x16_vorschau.gif) | Silvester | Durch die Drehtür ins neue Jahr wird Opa zum Jungen, der Hund zum Welpen und die Henne zum Ei |
+| [`knallfrosch`](vorschau/silvester/knallfrosch_64x16_vorschau.gif) | Silvester | Unter dem großen Frosch knallt es bei jedem Satz, beim kleinen macht es nur pff, bis er Schluckauf bekommt |
+| [`maskenball`](vorschau/silvester/maskenball_64x16_vorschau.gif) | Silvester | Der Kater mit Mausmaske flieht vor der Maus mit Katzenmaske, bis beide um Mitternacht die Masken abnehmen |
+| [`stuhltanz`](vorschau/silvester/stuhltanz_64x16_vorschau.gif) | Silvester | Beim Stuhltanz kracht der letzte Stuhl unter dem Bären zusammen, und die Maus gewinnt auf seinem Bauch |
+| [`gedankenblase`](vorschau/silvester/gedankenblase_64x16_vorschau.gif) | Silvester | Die Maus holt die Rakete aus ihrer Gedankenblase, der Kater einen Fisch und der Hund ein großes Herz |
+| [`knallpapagei`](vorschau/silvester/knallpapagei_64x16_vorschau.gif) | Silvester | Der Papagei ahmt das Knallen nach und erschreckt den Hund, bis es wirklich knallt und er selbst unter die Decke flieht |
+| [`himmelsflicken`](vorschau/silvester/himmelsflicken_64x16_vorschau.gif) | Silvester | Eine Rakete reißt ein Loch in den Nachthimmel, und die Maus näht einen karierten Flicken darüber |
+| [`pfuetzenfeuerwerk`](vorschau/silvester/pfuetzenfeuerwerk_64x16_vorschau.gif) | Silvester | Im Regen springen Maus, Kind und Bär in die Pfützen, und jeder Spritzer wird ein größeres Feuerwerk |
+| [`wegweiser`](vorschau/silvester/wegweiser_64x16_vorschau.gif) | Silvester | Der Wegweiser streitet mit sich selbst, wo es zum Fest geht, und hüpft am Ende einfach mit |
+| [`zittergong`](vorschau/silvester/zittergong_64x16_vorschau.gif) | Silvester | Der Bär schlägt auf den Gong und zittert, die Maus zittert, der Mond zittert, und die Sterne purzeln vom Himmel |
 
 ## Protokoll der Matrix
 
