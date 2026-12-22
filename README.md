@@ -1404,6 +1404,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kaleidoskop`](vorschau/silvester/kaleidoskop_64x16_vorschau.gif) | Silvester | Der Nebel verdeckt das Feuerwerk, da zeigt Opas buntes Rohr dem Kind ein viel schöneres |
 | [`kuhsprung`](vorschau/silvester/kuhsprung_64x16_vorschau.gif) | Silvester | Zweimal scheitert die Kuh, da macht sich der Mond klein, und sie springt über ihn hinweg |
 | [`sehrohr`](vorschau/silvester/sehrohr_64x16_vorschau.gif) | Silvester | Das Sehrohr der Maus neckt den Pinguin und hebt ihn dann zum besten Platz für das Feuerwerk hinauf |
+| [`golfmaus`](vorschau/advent/golfmaus_64x16_vorschau.gif) | Advent | Die Maus schlägt mit der Zuckerstange drei Christbaumkugeln ins Loch, und der Maulwurf hebt ein fertig geschmücktes Bäumchen heraus |
+| [`packmaschine`](vorschau/advent/packmaschine_64x16_vorschau.gif) | Advent | Der Kater schläft auf dem Band der Packmaschine ein und kommt als Päckchen mit Ohren und wedelndem Schwanz wieder heraus |
+| [`lebkuchenlang`](vorschau/advent/lebkuchenlang_64x16_vorschau.gif) | Advent | Die Maus rollt den kleinen Lebkuchenmann mit dem Nudelholz so lang, dass er an den Stern reicht und sich dann zur Rutsche biegt |
+| [`laternenfisch`](vorschau/advent/laternenfisch_64x16_vorschau.gif) | Advent | Der furchterregende Laternenfisch hängt sein Licht auf die Koralle, die wie ein Christbaum aufleuchtet |
+| [`goldigel`](vorschau/advent/goldigel_64x16_vorschau.gif) | Advent | Der Igel kugelt durch den Goldglitzer und landet als stachliger Stern auf der Spitze des Christbaums |
+| [`kranstern`](vorschau/advent/kranstern_64x16_vorschau.gif) | Advent | Der Arm des kleinen Krans ist zu kurz, da verbeugt sich der Christbaum und lässt sich den Stern aufsetzen |
+| [`drei_hoecker`](vorschau/weihnachten/drei_hoecker_64x16_vorschau.gif) | Weihnachten | Für den dritten König ist kein Platz mehr auf dem Kamel, da wächst ihm mit einem Plopp ein dritter Höcker |
+| [`deckenbeine`](vorschau/weihnachten/deckenbeine_64x16_vorschau.gif) | Weihnachten | Vier Rentierbeine brechen durch die Stubendecke, das Kind zieht ihnen bunte Socken an, und zum Dank fallen vier Päckchen herunter |
+| [`sternstoeckchen`](vorschau/weihnachten/sternstoeckchen_64x16_vorschau.gif) | Weihnachten | Der Hund bringt dem Hirten statt des Stöckchens einen leuchtenden Stern, und der findet seinen Platz über dem Stall |
+| [`elefantenpaket`](vorschau/weihnachten/elefantenpaket_64x16_vorschau.gif) | Weihnachten | Im Paket mit Ohren und Rüssel steckt wirklich ein Elefant, doch er ist nur der Bote für ein winziges Päckchen |
 
 ## Protokoll der Matrix
 

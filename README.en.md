@@ -1401,6 +1401,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kaleidoskop`](vorschau/silvester/kaleidoskop_64x16_vorschau.gif) | New Year's Eve | fog hides the fireworks, but grandpa's colourful tube shows the child something even better |
 | [`kuhsprung`](vorschau/silvester/kuhsprung_64x16_vorschau.gif) | New Year's Eve | the cow fails twice, so the moon sinks a little lower, and she leaps right over it |
 | [`sehrohr`](vorschau/silvester/sehrohr_64x16_vorschau.gif) | New Year's Eve | the mouse's periscope teases the penguin and then lifts him to the best seat for the fireworks |
+| [`golfmaus`](vorschau/advent/golfmaus_64x16_vorschau.gif) | Advent | the mouse putts three baubles into the hole with a candy cane, and the mole lifts out a fully decorated little tree |
+| [`packmaschine`](vorschau/advent/packmaschine_64x16_vorschau.gif) | Advent | the cat falls asleep on the conveyor of the wrapping machine and comes out as a parcel with ears and a wagging tail |
+| [`lebkuchenlang`](vorschau/advent/lebkuchenlang_64x16_vorschau.gif) | Advent | the mouse rolls the little gingerbread man so long that he reaches the star and then bends over into a slide |
+| [`laternenfisch`](vorschau/advent/laternenfisch_64x16_vorschau.gif) | Advent | the fearsome anglerfish hangs his light on the coral, which lights up like a Christmas tree |
+| [`goldigel`](vorschau/advent/goldigel_64x16_vorschau.gif) | Advent | the hedgehog rolls through gold glitter and lands on the treetop as a prickly star |
+| [`kranstern`](vorschau/advent/kranstern_64x16_vorschau.gif) | Advent | the little crane's arm is too short, so the Christmas tree bows down to receive its star |
+| [`drei_hoecker`](vorschau/weihnachten/drei_hoecker_64x16_vorschau.gif) | Christmas | there is no room for the third king on the camel until it grows a third hump with a pop |
+| [`deckenbeine`](vorschau/weihnachten/deckenbeine_64x16_vorschau.gif) | Christmas | four reindeer legs break through the ceiling, the child puts colourful socks on them, and four presents drop down in return |
+| [`sternstoeckchen`](vorschau/weihnachten/sternstoeckchen_64x16_vorschau.gif) | Christmas | instead of the stick the dog brings the shepherd a glowing star, which finds its place above the stable |
+| [`elefantenpaket`](vorschau/weihnachten/elefantenpaket_64x16_vorschau.gif) | Christmas | the parcel with ears and a trunk really holds an elephant, but he is only the messenger with a tiny present |
 
 ## Matrix protocol
 
