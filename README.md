@@ -1674,6 +1674,36 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zauberwuerfel`](vorschau/silvester/zauberwuerfel_64x16_vorschau.gif) | Silvester | Die Maus verdreht den Zauberwürfel immer mehr, bis ein Stups vom Kater alles richtig macht |
 | [`hypnosekater`](vorschau/silvester/hypnosekater_64x16_vorschau.gif) | Silvester | Die Maus hypnotisiert den Kater, der flattert wie ein Huhn und legt ein Ei |
 | [`blasenhund`](vorschau/silvester/blasenhund_64x16_vorschau.gif) | Silvester | Eine Seifenblase trägt den Hund bis ins Feuerwerk, und er landet mit Zylinder auf dem Schneemann |
+| [`treppenkater`](vorschau/advent/treppenkater_64x16_vorschau.gif) | Advent | Der Kater steigt wie eine Sprungfeder in lauter Bögen die Treppe hinunter |
+| [`toaststern`](vorschau/advent/toaststern_64x16_vorschau.gif) | Advent | Die Maus knabbert eine Brotscheibe zum Stern, und der Toaster schießt ihn auf die Baumspitze |
+| [`maeusemantel`](vorschau/advent/maeusemantel_64x16_vorschau.gif) | Advent | Ein dünner Weihnachtsmann holt sich beim Kater Kekse, und im Mantel stecken drei Mäuse |
+| [`keksscanner`](vorschau/advent/keksscanner_64x16_vorschau.gif) | Advent | Am Leuchtschirm für die Pakete sieht man, wer die Kekse gegessen hat: der Wichtel |
+| [`stehaufmann`](vorschau/advent/stehaufmann_64x16_vorschau.gif) | Advent | Der Kater wirft sich auf das Stehaufmännchen, das schwingt zurück, und er fliegt in die Geschenke |
+| [`kofferband`](vorschau/weihnachten/kofferband_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann verschläft seinen Sack am Gepäckband und kommt darauf sitzend zurück |
+| [`verkehrte_tannen`](vorschau/weihnachten/verkehrte_tannen_64x16_vorschau.gif) | Weihnachten | Zwei kleine Tannen schmücken den schlafenden Weihnachtsmann, und als er aufwacht, leuchtet er |
+| [`schnarchlied`](vorschau/weihnachten/schnarchlied_64x16_vorschau.gif) | Weihnachten | Weder Harfe noch Eselsgesang helfen, erst das Schnarchen des Ochsen wiegt das Kind in der Krippe in den Schlaf |
+| [`schrumpfstock`](vorschau/weihnachten/schrumpfstock_64x16_vorschau.gif) | Weihnachten | Der Hund schleckt an Opas Zuckerstangenstock, und Opa geht immer gebückter |
+| [`steinzeitrad`](vorschau/weihnachten/steinzeitrad_64x16_vorschau.gif) | Weihnachten | In der Steinzeit bringt der Weihnachtsmann das Rad, und der Höhlenmann hält es erst für einen Hut |
+| [`stoepsel`](vorschau/winter/stoepsel_64x16_vorschau.gif) | Winter | Der Pinguin zieht den Stöpsel aus dem See, und die Fische sitzen auf dem Trockenen |
+| [`durchhaenger`](vorschau/winter/durchhaenger_64x16_vorschau.gif) | Winter | Der Bär setzt sich in den Sessellift, das Seil hängt durch, und Maus und Hase rutschen zu ihm |
+| [`zauberfass`](vorschau/winter/zauberfass_64x16_vorschau.gif) | Winter | Der Bernhardiner zieht aus seinem Fässchen Tasse, Lehnstuhl, Lampe und einen ganzen Kaminofen |
+| [`elchkostuem`](vorschau/winter/elchkostuem_64x16_vorschau.gif) | Winter | Zwei Elche verlieben sich, doch in dem einen stecken zwei Mäuse und in dem anderen zwei Hasen |
+| [`knochenfreund`](vorschau/winter/knochenfreund_64x16_vorschau.gif) | Winter | Der Hund gräbt Knochen um Knochen aus, hinter ihm wird ein Gerippe daraus, das spielen will |
+| [`puderzuckerberg`](vorschau/winter/puderzuckerberg_64x16_vorschau.gif) | Winter | Der Schnee schmeckt süß, denn die Maus sitzt auf einem Kuchen unter einem riesigen Sieb |
+| [`bettrodeln`](vorschau/winter/bettrodeln_64x16_vorschau.gif) | Winter | Das Bett saust mit dem schlafenden Kind den Hang hinunter, über den Schneemann und zurück in die Stube |
+| [`kopfjongleur`](vorschau/winter/kopfjongleur_64x16_vorschau.gif) | Winter | Der Schneemann jongliert mit Schneebällen, bis der eigene Kopf mitfliegt |
+| [`fernbedienung`](vorschau/winter/fernbedienung_64x16_vorschau.gif) | Winter | Mit der Fernbedienung hält das Kind den Winter an und spult ihn zurück, bis der Hund sie sich schnappt |
+| [`luftspiegelung`](vorschau/winter/luftspiegelung_64x16_vorschau.gif) | Winter | Palme und Badewanne sind nur Luftspiegelungen, doch der Eisbär mit dem Kakao ist echt |
+| [`mauerball`](vorschau/silvester/mauerball_64x16_vorschau.gif) | Silvester | Maus und Bär sitzen allein auf beiden Seiten der Mauer, bis der Ball ein Loch hineinschlägt |
+| [`tandem`](vorschau/silvester/tandem_64x16_vorschau.gif) | Silvester | Die Maus strampelt, der Bär schläft auf dem Tandem, bis ihn eine Rakete weckt und sie abheben |
+| [`zauberkasten`](vorschau/silvester/zauberkasten_64x16_vorschau.gif) | Silvester | Die beiden Hälften des Katers laufen davon und werden falsch herum zusammengeschoben |
+| [`krakenkarussell`](vorschau/silvester/krakenkarussell_64x16_vorschau.gif) | Silvester | Der Krake ersetzt das kaputte Karussell und wirbelt die Mäuse an seinen Armen herum |
+| [`rauchkatze`](vorschau/silvester/rauchkatze_64x16_vorschau.gif) | Silvester | Die Maus malt mit dem Flugzeug eine Katze aus Rauch, und die schnappt nach ihr |
+| [`schnickschnack`](vorschau/silvester/schnickschnack_64x16_vorschau.gif) | Silvester | Maus und Kater spielen Schere, Stein, Papier um den letzten Krapfen, da zeigt der Krake alles zugleich |
+| [`ufokuh`](vorschau/silvester/ufokuh_64x16_vorschau.gif) | Silvester | Das Ufo holt Maus und Huhn, doch die dicke Kuh zieht es zu sich herunter |
+| [`strickuhr`](vorschau/silvester/strickuhr_64x16_vorschau.gif) | Silvester | Die Standuhr strickt mit ihren Zeigern einen Schal, der Maus, Kater und Uhr wärmt |
+| [`liegestuhl`](vorschau/silvester/liegestuhl_64x16_vorschau.gif) | Silvester | Der Bär kämpft mit dem Liegestuhl, und am Ende liegt die Maus darin |
+| [`baggerballett`](vorschau/silvester/baggerballett_64x16_vorschau.gif) | Silvester | Zwei Bagger verneigen sich, tanzen um Mitternacht Ballett und reichen sich die Arme über einem Herz |
 
 ## Protokoll der Matrix
 

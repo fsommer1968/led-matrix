@@ -1671,6 +1671,36 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`zauberwuerfel`](vorschau/silvester/zauberwuerfel_64x16_vorschau.gif) | New Year's Eve | The mouse scrambles the puzzle cube more and more until a nudge from the cat puts everything right |
 | [`hypnosekater`](vorschau/silvester/hypnosekater_64x16_vorschau.gif) | New Year's Eve | The mouse hypnotises the cat, who flaps like a chicken and lays an egg |
 | [`blasenhund`](vorschau/silvester/blasenhund_64x16_vorschau.gif) | New Year's Eve | A soap bubble carries the dog up into the fireworks, and he lands on the snowman wearing the top hat |
+| [`treppenkater`](vorschau/advent/treppenkater_64x16_vorschau.gif) | Advent | The cat walks down the stairs in arches, just like a coil spring toy |
+| [`toaststern`](vorschau/advent/toaststern_64x16_vorschau.gif) | Advent | The mouse nibbles a slice of bread into a star, and the toaster pops it onto the treetop |
+| [`maeusemantel`](vorschau/advent/maeusemantel_64x16_vorschau.gif) | Advent | A skinny Santa collects biscuits from the cat, and three mice are hiding in the coat |
+| [`keksscanner`](vorschau/advent/keksscanner_64x16_vorschau.gif) | Advent | The parcel scanner reveals who ate all the biscuits: the elf |
+| [`stehaufmann`](vorschau/advent/stehaufmann_64x16_vorschau.gif) | Advent | The cat throws himself at the roly-poly toy, it swings back, and he flies into the presents |
+| [`kofferband`](vorschau/weihnachten/kofferband_64x16_vorschau.gif) | Christmas | Santa sleeps through his sack on the baggage belt and comes back round riding on it |
+| [`verkehrte_tannen`](vorschau/weihnachten/verkehrte_tannen_64x16_vorschau.gif) | Christmas | Two little fir trees decorate the sleeping Santa, and when he wakes up he is all lit up |
+| [`schnarchlied`](vorschau/weihnachten/schnarchlied_64x16_vorschau.gif) | Christmas | Neither harp nor donkey song helps, only the snoring ox lulls the child in the manger to sleep |
+| [`schrumpfstock`](vorschau/weihnachten/schrumpfstock_64x16_vorschau.gif) | Christmas | The dog licks grandpa's candy cane walking stick, and grandpa stoops lower and lower |
+| [`steinzeitrad`](vorschau/weihnachten/steinzeitrad_64x16_vorschau.gif) | Christmas | In the Stone Age Santa brings the wheel, and the caveman first takes it for a hat |
+| [`stoepsel`](vorschau/winter/stoepsel_64x16_vorschau.gif) | Winter | The penguin pulls the plug out of the lake, and the fish are left high and dry |
+| [`durchhaenger`](vorschau/winter/durchhaenger_64x16_vorschau.gif) | Winter | The bear sits down in the chairlift, the cable sags, and mouse and hare slide towards him |
+| [`zauberfass`](vorschau/winter/zauberfass_64x16_vorschau.gif) | Winter | The St Bernard pulls a cup, an armchair, a lamp and a whole stove out of his little barrel |
+| [`elchkostuem`](vorschau/winter/elchkostuem_64x16_vorschau.gif) | Winter | Two moose fall in love, but one is really two mice and the other two hares |
+| [`knochenfreund`](vorschau/winter/knochenfreund_64x16_vorschau.gif) | Winter | The dog digs up bone after bone, and behind him they become a skeleton that wants to play |
+| [`puderzuckerberg`](vorschau/winter/puderzuckerberg_64x16_vorschau.gif) | Winter | The snow tastes sweet, because the mouse is sitting on a cake under a giant sieve |
+| [`bettrodeln`](vorschau/winter/bettrodeln_64x16_vorschau.gif) | Winter | The bed races downhill with the sleeping child, over the snowman and back into the room |
+| [`kopfjongleur`](vorschau/winter/kopfjongleur_64x16_vorschau.gif) | Winter | The snowman juggles snowballs until his own head joins in |
+| [`fernbedienung`](vorschau/winter/fernbedienung_64x16_vorschau.gif) | Winter | With a remote control the child pauses and rewinds winter, until the dog grabs it |
+| [`luftspiegelung`](vorschau/winter/luftspiegelung_64x16_vorschau.gif) | Winter | The palm tree and the bathtub are only mirages, but the polar bear with the cocoa is real |
+| [`mauerball`](vorschau/silvester/mauerball_64x16_vorschau.gif) | New Year's Eve | Mouse and bear sit alone on either side of a wall until the ball knocks a hole through it |
+| [`tandem`](vorschau/silvester/tandem_64x16_vorschau.gif) | New Year's Eve | The mouse pedals while the bear sleeps on the tandem, until a rocket wakes him and they take off |
+| [`zauberkasten`](vorschau/silvester/zauberkasten_64x16_vorschau.gif) | New Year's Eve | The two halves of the cat run off and get pushed back together the wrong way round |
+| [`krakenkarussell`](vorschau/silvester/krakenkarussell_64x16_vorschau.gif) | New Year's Eve | The octopus replaces the broken carousel and whirls the mice around on its arms |
+| [`rauchkatze`](vorschau/silvester/rauchkatze_64x16_vorschau.gif) | New Year's Eve | The mouse draws a smoke cat with her plane, and it snatches at her |
+| [`schnickschnack`](vorschau/silvester/schnickschnack_64x16_vorschau.gif) | New Year's Eve | Mouse and cat play rock, paper, scissors for the last doughnut, then the octopus shows all three at once |
+| [`ufokuh`](vorschau/silvester/ufokuh_64x16_vorschau.gif) | New Year's Eve | The UFO beams up mouse and hen, but the heavy cow pulls it down instead |
+| [`strickuhr`](vorschau/silvester/strickuhr_64x16_vorschau.gif) | New Year's Eve | The grandfather clock knits a scarf with its hands that keeps mouse, cat and clock warm |
+| [`liegestuhl`](vorschau/silvester/liegestuhl_64x16_vorschau.gif) | New Year's Eve | The bear battles the deckchair, and in the end the mouse is lying in it |
+| [`baggerballett`](vorschau/silvester/baggerballett_64x16_vorschau.gif) | New Year's Eve | Two excavators bow, dance ballet at midnight and join arms above a heart |
 
 ## Matrix protocol
 
