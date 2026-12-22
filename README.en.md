@@ -1571,6 +1571,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`ruesselkanne`](vorschau/winter/ruesselkanne_64x16_vorschau.gif) | Winter | a giant teapot pours for the mice in the steam, then it turns out to be an elephant |
 | [`kopfroller`](vorschau/winter/kopfroller_64x16_vorschau.gif) | Winter | a tiny beetle rolls a ball uphill to the headless snowman, and the third time the mouse helps |
 | [`eimermond`](vorschau/winter/eimermond_64x16_vorschau.gif) | Winter | the hare wants the moon from the bucket, and only when the water freezes can he carry it home |
+| [`elefantenangst`](vorschau/silvester/elefantenangst_64x16_vorschau.gif) | New Year's Eve | scared of the rockets, the big elephant jumps into the little mouse's arms |
+| [`gespensterstunde`](vorschau/silvester/gespensterstunde_64x16_vorschau.gif) | New Year's Eve | nobody is scared of the little ghost until the rockets light up its sheet in every colour |
+| [`tonleiter`](vorschau/silvester/tonleiter_64x16_vorschau.gif) | New Year's Eve | every note of the mouse's flute becomes a coloured step, so she climbs to the moon and slides back down |
+| [`wackelzahn`](vorschau/silvester/wackelzahn_64x16_vorschau.gif) | New Year's Eve | the hippo's wobbly tooth won't come out until the midnight bang sends it into the sky as a star |
+| [`weisse_flagge`](vorschau/silvester/weisse_flagge_64x16_vorschau.gif) | New Year's Eve | a little alien raises the white flag amid the fireworks until the child shows him a heart |
+| [`schlafwandelbaer`](vorschau/silvester/schlafwandelbaer_64x16_vorschau.gif) | New Year's Eve | the bear sleepwalks through the party and wonders about his little hat when he wakes up |
+| [`lochkaese`](vorschau/silvester/lochkaese_64x16_vorschau.gif) | New Year's Eve | the mouse punches confetti out of yellow paper, and the others mistake the sheet full of holes for cheese |
+| [`wischmopp`](vorschau/silvester/wischmopp_64x16_vorschau.gif) | New Year's Eve | the elf mops up the confetti, but the mop turns out to be a shaggy dog that shakes it all out again |
+| [`tanzschuhe`](vorschau/silvester/tanzschuhe_64x16_vorschau.gif) | New Year's Eve | two red shoes dance on their own, then with the dog and finally with two little mice |
+| [`jahrestor`](vorschau/silvester/jahrestor_64x16_vorschau.gif) | New Year's Eve | no key fits the gate to the new year, only the mouse's curly tail opens it |
 
 ## Matrix protocol
 

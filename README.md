@@ -1574,6 +1574,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`ruesselkanne`](vorschau/winter/ruesselkanne_64x16_vorschau.gif) | Winter | Im Dampf schenkt eine riesige Teekanne den Mäusen ein, dann zeigt sich, dass sie ein Elefant ist |
 | [`kopfroller`](vorschau/winter/kopfroller_64x16_vorschau.gif) | Winter | Ein winziger Käfer rollt dem Schneemann ohne Kopf eine Kugel hinauf, beim dritten Mal hilft die Maus |
 | [`eimermond`](vorschau/winter/eimermond_64x16_vorschau.gif) | Winter | Der Hase will den Mond aus dem Eimer holen, erst als das Wasser gefriert, kann er ihn nach Hause tragen |
+| [`elefantenangst`](vorschau/silvester/elefantenangst_64x16_vorschau.gif) | Silvester | Vor lauter Angst vor den Raketen springt der große Elefant der kleinen Maus auf den Arm |
+| [`gespensterstunde`](vorschau/silvester/gespensterstunde_64x16_vorschau.gif) | Silvester | Vor dem kleinen Gespenst erschrickt niemand, bis die Raketen sein Tuch in allen Farben leuchten lassen |
+| [`tonleiter`](vorschau/silvester/tonleiter_64x16_vorschau.gif) | Silvester | Jeder Flötenton der Maus wird eine bunte Stufe, so steigt sie bis zum Mond und rutscht wieder hinunter |
+| [`wackelzahn`](vorschau/silvester/wackelzahn_64x16_vorschau.gif) | Silvester | Der Wackelzahn des Nilpferds sitzt fest, bis der Mitternachtsknall ihn als Stern an den Himmel schickt |
+| [`weisse_flagge`](vorschau/silvester/weisse_flagge_64x16_vorschau.gif) | Silvester | Ein kleiner Außerirdischer hisst im Feuerwerk die weiße Fahne, bis das Kind ihm ein Herz zeigt |
+| [`schlafwandelbaer`](vorschau/silvester/schlafwandelbaer_64x16_vorschau.gif) | Silvester | Der Bär schlafwandelt durch das Silvesterfest und wundert sich beim Aufwachen über sein Hütchen |
+| [`lochkaese`](vorschau/silvester/lochkaese_64x16_vorschau.gif) | Silvester | Die Maus stanzt Konfetti aus gelbem Papier, und die anderen halten das löchrige Blatt für einen Käse |
+| [`wischmopp`](vorschau/silvester/wischmopp_64x16_vorschau.gif) | Silvester | Der Wichtel wischt das Konfetti mit einem Mopp auf, der sich als Zottelhund entpuppt und alles wieder verteilt |
+| [`tanzschuhe`](vorschau/silvester/tanzschuhe_64x16_vorschau.gif) | Silvester | Zwei rote Schuhe tanzen allein, dann mit dem Hund und zuletzt mit zwei kleinen Mäusen |
+| [`jahrestor`](vorschau/silvester/jahrestor_64x16_vorschau.gif) | Silvester | Kein Schlüssel passt ins Tor zum neuen Jahr, nur der geringelte Schwanz der Maus öffnet es |
 
 ## Protokoll der Matrix
 
