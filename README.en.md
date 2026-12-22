@@ -1174,6 +1174,18 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wackelpudding`](vorschau/weihnachten/wackelpudding_64x16_vorschau.gif) | Christmas | the cat pokes the green jelly and wobbles its head along, until the third time the jelly swings back and knocks it over |
 | [`sonnenmuetze`](vorschau/winter/sonnenmuetze_64x16_vorschau.gif) | Winter | the winter sun shivers, ducks behind the mountain and returns with a bobble hat and scarf to beam across the valley |
 | [`gaehnkette`](vorschau/winter/gaehnkette_64x16_vorschau.gif) | Winter | the polar bear yawns, which makes the seal and the penguin yawn and fall asleep, and finally even the moon yawns and turns off the light |
+| [`hasenherz`](vorschau/winter/hasenherz_64x16_vorschau.gif) | Winter | two sulking hares hop apart in wide arcs, meet nose to nose at the bottom, and their tracks form one big heart |
+| [`mondkaese`](vorschau/winter/mondkaese_64x16_vorschau.gif) | Winter | the mouse takes the full moon for a cheese, climbs the highest roof, nibbles it down to a crescent and falls asleep in it, round as a ball |
+| [`badewelle`](vorschau/winter/badewelle_64x16_vorschau.gif) | Winter | hare and fox enjoy their bath until the big bear plops in, all the water sloshes out, and the three of them sit there high and dry |
+| [`ochs_am_berg`](vorschau/winter/ochs_am_berg_64x16_vorschau.gif) | Winter | a child counts facing the fir tree, the hare sneaks up and freezes at every turn, but it is the snowman who tags the child first |
+| [`muetzentausch`](vorschau/winter/muetzentausch_64x16_vorschau.gif) | Winter | two penguins slide into each other, their hats fly up and land swapped, both laugh and waddle on wearing the other's hat |
+| [`wolkenschaf`](vorschau/winter/wolkenschaf_64x16_vorschau.gif) | Winter | a little cloud grows a head and legs, copies everything the sheep does and says goodbye with a few snowflakes |
+| [`eiswippe`](vorschau/winter/eiswippe_64x16_vorschau.gif) | Winter | the big polar bear sits on one end of the seesaw, three mice cannot budge him, but one tiny robin lifts him into the air |
+| [`augen_im_wald`](vorschau/winter/augen_im_wald_64x16_vorschau.gif) | Winter | more and more eyes light up in the dark forest and the hare trembles, then the moon rises and it is only the owl, the fox and the squirrel |
+| [`zeigerkuss`](vorschau/silvester/zeigerkuss_64x16_vorschau.gif) | New Year's Eve | the clock's big hand chases the little one, at midnight they kiss at the very top while fireworks burst all around |
+| [`sonne_feiert_mit`](vorschau/silvester/sonne_feiert_mit_64x16_vorschau.gif) | New Year's Eve | the moon celebrates New Year's Eve all alone until the sun drops by in her nightcap, clinks glasses with him and goes back to bed yawning |
+| [`konfettiruessel`](vorschau/silvester/konfettiruessel_64x16_vorschau.gif) | New Year's Eve | the elephant sucks up all the confetti, it tickles, and he sneezes a huge colourful firework into the air |
+| [`feuerwerkknaeuel`](vorschau/silvester/feuerwerkknaeuel_64x16_vorschau.gif) | New Year's Eve | the cat pulls the glowing thread of a firework blossom, it unravels ring by ring, and he ends up playing with a colourful ball of yarn |
 
 ## Matrix protocol
 

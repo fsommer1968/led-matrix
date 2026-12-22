@@ -1177,6 +1177,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wackelpudding`](vorschau/weihnachten/wackelpudding_64x16_vorschau.gif) | Weihnachten | der Kater stupst den grünen Wackelpudding an und wackelt mit dem Kopf mit, beim dritten Mal schwingt der Pudding zurück und wirft ihn um |
 | [`sonnenmuetze`](vorschau/winter/sonnenmuetze_64x16_vorschau.gif) | Winter | die Wintersonne bibbert, taucht hinter dem Berg unter und kommt mit Bommelmütze und Schal zurück, um über das ganze Tal zu strahlen |
 | [`gaehnkette`](vorschau/winter/gaehnkette_64x16_vorschau.gif) | Winter | der Eisbär gähnt, davon gähnen Robbe und Pinguin und schlafen ein, und zuletzt gähnt sogar der Mond und macht das Licht aus |
+| [`hasenherz`](vorschau/winter/hasenherz_64x16_vorschau.gif) | Winter | zwei Hasen hoppeln beleidigt in weiten Bögen auseinander, unten treffen sie sich Nase an Nase, und ihre Spuren ergeben ein großes Herz |
+| [`mondkaese`](vorschau/winter/mondkaese_64x16_vorschau.gif) | Winter | die Maus hält den Vollmond für einen Käse, klettert auf das höchste Dach, knabbert ihn bis auf eine Sichel ab und schläft kugelrund darin ein |
+| [`badewelle`](vorschau/winter/badewelle_64x16_vorschau.gif) | Winter | Hase und Fuchs baden gemütlich, da plumpst der dicke Bär dazu, das ganze Wasser schwappt hinaus, und alle drei sitzen verdutzt im Trockenen |
+| [`ochs_am_berg`](vorschau/winter/ochs_am_berg_64x16_vorschau.gif) | Winter | das Kind zählt an der Tanne, der Hase schleicht heran und erstarrt bei jedem Umdrehen, doch der Schneemann tippt es als Erster an |
+| [`muetzentausch`](vorschau/winter/muetzentausch_64x16_vorschau.gif) | Winter | zwei Pinguine rutschen zusammen, ihre Mützen fliegen hoch und landen vertauscht, beide lachen und watscheln mit der fremden Mütze weiter |
+| [`wolkenschaf`](vorschau/winter/wolkenschaf_64x16_vorschau.gif) | Winter | eine kleine Wolke bekommt Kopf und Beine, macht dem Schaf am Himmel alles nach und verabschiedet sich mit ein paar Schneeflocken |
+| [`eiswippe`](vorschau/winter/eiswippe_64x16_vorschau.gif) | Winter | links sitzt der dicke Eisbär auf der Wippe, drei Mäuse richten nichts aus, erst ein winziges Rotkehlchen hebt ihn in die Höhe |
+| [`augen_im_wald`](vorschau/winter/augen_im_wald_64x16_vorschau.gif) | Winter | im dunklen Wald leuchten immer mehr Augen auf, der Hase zittert, da geht der Mond auf, und es sind nur Eule, Fuchs und Eichhörnchen |
+| [`zeigerkuss`](vorschau/silvester/zeigerkuss_64x16_vorschau.gif) | Silvester | der große Zeiger der Uhr läuft dem kleinen hinterher, um Mitternacht küssen sie sich ganz oben, und rundherum platzt das Feuerwerk |
+| [`sonne_feiert_mit`](vorschau/silvester/sonne_feiert_mit_64x16_vorschau.gif) | Silvester | der Mond feiert Silvester ganz allein, da schaut die Sonne mit der Schlafmütze vorbei, stößt mit ihm an und geht gähnend wieder schlafen |
+| [`konfettiruessel`](vorschau/silvester/konfettiruessel_64x16_vorschau.gif) | Silvester | der Elefant saugt das ganze Konfetti auf, es kitzelt, und er niest ein riesiges buntes Feuerwerk in die Luft |
+| [`feuerwerkknaeuel`](vorschau/silvester/feuerwerkknaeuel_64x16_vorschau.gif) | Silvester | der Kater zieht am leuchtenden Faden der Feuerwerksblüte, sie ribbelt sich Ring für Ring auf, und er spielt mit einem bunten Wollknäuel |
 
 ## Protokoll der Matrix
 
