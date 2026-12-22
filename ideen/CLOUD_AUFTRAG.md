@@ -105,3 +105,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 21.12.2026 22:52: abgelegt 12 (schneeball_zurueck, sternball, schirmflug, muetze_taucht, schneekatze, opa_schlittert, kugelhund, wanderhuegel, fischfeuerwerk, huettenplatz, monddecke, blasenfeuerwerk), verworfen 0; zwanzigste Welle: noch 6 offen (807–812) (Woche jetzt 88, Grenze auf Wunsch aufgehoben)
 - 21.12.2026 23:47: abgelegt 6 (schornsteinkonfetti, kleespur, raketenbrief, hut_hopst, robbe_duckt_sich, lichtgruss), verworfen 0; zwanzigste Welle damit abgeschlossen (30 abgelegt, 0 verworfen) (Woche jetzt 94, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 00:53: abgelegt 12 (sternpuster, kugelwetter, baumgiesser, nusshelfer, mausschatten, keksversteck, stiefelkitzel, bartmaus, bandtanz, wackelpudding, sonnenmuetze, gaehnkette), verworfen 0; einundzwanzigste Welle (813–842) angelegt, davon 18 offen (Woche jetzt 106, Grenze auf Wunsch aufgehoben)
+- läuft seit 22.12.2026 01:35
