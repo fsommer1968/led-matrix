@@ -1421,6 +1421,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kugelschnecke`](vorschau/winter/kugelschnecke_64x16_vorschau.gif) | Winter | the snail rolls over the sleeping hare as a snowball and wins the race |
 | [`windhose`](vorschau/winter/windhose_64x16_vorschau.gif) | Winter | a little whirlwind borrows trousers and a hat from the washing line and dances through the snow |
 | [`hausmuetze`](vorschau/winter/hausmuetze_64x16_vorschau.gif) | Winter | the little house shivers in the snowstorm until a child and a dog give it a giant bobble hat |
+| [`tintennacht`](vorschau/silvester/tintennacht_64x16_vorschau.gif) | New Year's Eve | the sun will not set, so the octopus squirts the sky dark with ink and the fireworks can start |
+| [`glueckmagnet`](vorschau/silvester/glueckmagnet_64x16_vorschau.gif) | New Year's Eve | the mouse's magnet attracts a coin, a clover and a horseshoe, and finally the lucky pig itself comes flying |
+| [`pilzpunkte`](vorschau/silvester/pilzpunkte_64x16_vorschau.gif) | New Year's Eve | the white dots of the toadstool take off as rockets and come back as colourful dots |
+| [`himmelsvorhang`](vorschau/silvester/himmelsvorhang_64x16_vorschau.gif) | New Year's Eve | the mouse pulls the golden cord, the night sky opens like a curtain, and behind it the rockets are dancing |
+| [`schatzkiste`](vorschau/silvester/schatzkiste_64x16_vorschau.gif) | New Year's Eve | the pirate mouse digs up a chest that holds a whole firework display and a piece of cheese |
+| [`flaschenschiff`](vorschau/silvester/flaschenschiff_64x16_vorschau.gif) | New Year's Eve | at midnight the cork pops out and the ship sails out of its bottle right into the fireworks |
+| [`quallenfeuerwerk`](vorschau/silvester/quallenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | for the sad little seahorse the jellyfish rise from the seabed and glow like rockets |
+| [`eulenuhr`](vorschau/silvester/eulenuhr_64x16_vorschau.gif) | New Year's Eve | clock hands turn in the big owl's eyes, and at midnight fireworks sparkle inside them |
+| [`riesenhut`](vorschau/silvester/riesenhut_64x16_vorschau.gif) | New Year's Eve | the giant behind the mountains puts on the snow-capped peak as his party hat |
+| [`wunschbrunnen`](vorschau/silvester/wunschbrunnen_64x16_vorschau.gif) | New Year's Eve | after the mouse's third coin the wishing well sprays a golden fountain into the sky |
 
 ## Matrix protocol
 

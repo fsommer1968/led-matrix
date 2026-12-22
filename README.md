@@ -1424,6 +1424,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kugelschnecke`](vorschau/winter/kugelschnecke_64x16_vorschau.gif) | Winter | Die Schnecke rollt als Schneeball über den schlafenden Hasen hinweg und gewinnt das Rennen |
 | [`windhose`](vorschau/winter/windhose_64x16_vorschau.gif) | Winter | Ein kleiner Wirbelwind leiht sich Hose und Hut von der Wäscheleine und tanzt damit durch den Schnee |
 | [`hausmuetze`](vorschau/winter/hausmuetze_64x16_vorschau.gif) | Winter | Das kleine Haus bibbert im Schneesturm, bis Kind und Hund ihm eine riesige Bommelmütze aufsetzen |
+| [`tintennacht`](vorschau/silvester/tintennacht_64x16_vorschau.gif) | Silvester | Die Sonne will nicht untergehen, da spritzt der Tintenfisch den Himmel dunkel, und das Feuerwerk kann beginnen |
+| [`glueckmagnet`](vorschau/silvester/glueckmagnet_64x16_vorschau.gif) | Silvester | Der Magnet der Maus zieht Taler, Kleeblatt und Hufeisen an, und zuletzt kommt das Glücksschwein selbst geflogen |
+| [`pilzpunkte`](vorschau/silvester/pilzpunkte_64x16_vorschau.gif) | Silvester | Die weißen Punkte des Fliegenpilzes steigen als Raketen auf und kehren als bunte Punkte zurück |
+| [`himmelsvorhang`](vorschau/silvester/himmelsvorhang_64x16_vorschau.gif) | Silvester | Die Maus zieht an der goldenen Kordel, der Nachthimmel öffnet sich wie ein Vorhang, und dahinter tanzen die Raketen |
+| [`schatzkiste`](vorschau/silvester/schatzkiste_64x16_vorschau.gif) | Silvester | Die Piratenmaus gräbt eine Truhe aus, in der ein ganzes Feuerwerk und ein Stück Käse stecken |
+| [`flaschenschiff`](vorschau/silvester/flaschenschiff_64x16_vorschau.gif) | Silvester | Um Mitternacht springt der Korken heraus, und das Schiff segelt aus seiner Flasche mitten ins Feuerwerk |
+| [`quallenfeuerwerk`](vorschau/silvester/quallenfeuerwerk_64x16_vorschau.gif) | Silvester | Für das traurige Seepferdchen steigen die Quallen vom Meeresgrund auf und leuchten wie Raketen |
+| [`eulenuhr`](vorschau/silvester/eulenuhr_64x16_vorschau.gif) | Silvester | In den Augen der großen Eule drehen sich Uhrzeiger, und um Mitternacht sprüht darin das Feuerwerk |
+| [`riesenhut`](vorschau/silvester/riesenhut_64x16_vorschau.gif) | Silvester | Der Riese hinter den Bergen setzt sich den Berg mit dem Schneegipfel als Partyhut auf |
+| [`wunschbrunnen`](vorschau/silvester/wunschbrunnen_64x16_vorschau.gif) | Silvester | Nach dem dritten Taler der Maus sprüht der Wunschbrunnen eine goldene Fontäne in den Himmel |
 
 ## Protokoll der Matrix
 
