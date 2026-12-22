@@ -1332,6 +1332,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneepunkte`](vorschau/winter/schneepunkte_64x16_vorschau.gif) | Winter | black dots in the snow start to wander, and suddenly a big Dalmatian stands there |
 | [`schneewand`](vorschau/winter/schneewand_64x16_vorschau.gif) | Winter | dog, child, hare and bear jump through the wall of snow, each leaving a hole in their own shape |
 | [`pantoffelrodeln`](vorschau/winter/pantoffelrodeln_64x16_vorschau.gif) | Winter | two mice sled away in the bear's slippers, and he races after them in his bathtub |
+| [`sterntausch`](vorschau/silvester/sterntausch_64x16_vorschau.gif) | New Year's Eve | a tired star drops into the sea to sleep, and the starfish climbs up to shine in its place |
+| [`flohfest`](vorschau/silvester/flohfest_64x16_vorschau.gif) | New Year's Eve | under the magnifying glass the mouse sees the fleas on the sleeping dog having their own fireworks |
+| [`ballonhund`](vorschau/silvester/ballonhund_64x16_vorschau.gif) | New Year's Eve | a balloon dog plays with the puppy, loses his air in the excitement and gets blown up again |
+| [`maulwurfbrille`](vorschau/silvester/maulwurfbrille_64x16_vorschau.gif) | New Year's Eve | the mole sees only blurry blobs of the fireworks until the mouse puts glasses on him |
+| [`fernsehrakete`](vorschau/silvester/fernsehrakete_64x16_vorschau.gif) | New Year's Eve | a rocket flies out of the TV into the living room, and in the end the cat waves from the screen |
+| [`schirmfeuerwerk`](vorschau/silvester/schirmfeuerwerk_64x16_vorschau.gif) | New Year's Eve | in the New Year's Eve rain, colourful umbrellas seen from above open up like fireworks |
+| [`fensterfeuerwerk`](vorschau/silvester/fensterfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the neighbours conjure rockets, blossoms and a heart onto the house front with their window lights |
+| [`kaesefenster`](vorschau/silvester/kaesefenster_64x16_vorschau.gif) | New Year's Eve | the genie conjures a cheese so big that the mouse gnaws a window into it to see the fireworks |
+| [`buntmilch`](vorschau/silvester/buntmilch_64x16_vorschau.gif) | New Year's Eve | the cow eats up the confetti and gives rainbow milk, which turns the white cat into a rainbow |
+| [`schreckeier`](vorschau/silvester/schreckeier_64x16_vorschau.gif) | New Year's Eve | with every bang the startled hen lays a coloured egg, and in the end colourful chicks hatch |
 
 ## Matrix protocol
 

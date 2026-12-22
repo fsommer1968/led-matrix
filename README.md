@@ -1335,6 +1335,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneepunkte`](vorschau/winter/schneepunkte_64x16_vorschau.gif) | Winter | Schwarze Punkte im Schnee fangen an zu wandern, und auf einmal steht ein großer Dalmatiner da |
 | [`schneewand`](vorschau/winter/schneewand_64x16_vorschau.gif) | Winter | Hund, Kind, Hase und Bär springen durch die Schneewand und hinterlassen Löcher in ihrer eigenen Form |
 | [`pantoffelrodeln`](vorschau/winter/pantoffelrodeln_64x16_vorschau.gif) | Winter | Zwei Mäuse rodeln in den Pantoffeln des Bären davon, und er saust ihnen in der Badewanne nach |
+| [`sterntausch`](vorschau/silvester/sterntausch_64x16_vorschau.gif) | Silvester | Ein müder Stern plumpst ins Meer und schläft, und der Seestern leuchtet an seiner Stelle am Himmel |
+| [`flohfest`](vorschau/silvester/flohfest_64x16_vorschau.gif) | Silvester | Unter der Lupe sieht die Maus, wie die Flöhe auf dem schlafenden Hund ihr eigenes Feuerwerk feiern |
+| [`ballonhund`](vorschau/silvester/ballonhund_64x16_vorschau.gif) | Silvester | Der Luftballonhund tollt mit dem Welpen, verliert vor Aufregung seine Luft und wird wieder aufgeblasen |
+| [`maulwurfbrille`](vorschau/silvester/maulwurfbrille_64x16_vorschau.gif) | Silvester | Der Maulwurf sieht vom Feuerwerk nur bunte Kleckse, bis ihm die Maus eine Brille aufsetzt |
+| [`fernsehrakete`](vorschau/silvester/fernsehrakete_64x16_vorschau.gif) | Silvester | Eine Rakete fliegt aus dem Fernseher in die Stube, und der Kater winkt zum Schluss selbst vom Bildschirm |
+| [`schirmfeuerwerk`](vorschau/silvester/schirmfeuerwerk_64x16_vorschau.gif) | Silvester | Im Silvesterregen gehen von oben gesehen lauter bunte Schirme auf wie ein großes Feuerwerk |
+| [`fensterfeuerwerk`](vorschau/silvester/fensterfeuerwerk_64x16_vorschau.gif) | Silvester | Die Nachbarn zaubern mit ihren Fensterlichtern Raketen, Blumen und ein Herz auf die Hauswand |
+| [`kaesefenster`](vorschau/silvester/kaesefenster_64x16_vorschau.gif) | Silvester | Der Flaschengeist zaubert einen so großen Käse, dass sich die Maus ein Fenster zum Feuerwerk hineinnagt |
+| [`buntmilch`](vorschau/silvester/buntmilch_64x16_vorschau.gif) | Silvester | Die Kuh frisst das Konfetti auf und gibt bunte Milch, und der weiße Kater wird davon zum Regenbogen |
+| [`schreckeier`](vorschau/silvester/schreckeier_64x16_vorschau.gif) | Silvester | Bei jedem Knall legt die Henne vor Schreck ein buntes Ei, und zum Schluss schlüpfen lauter bunte Küken |
 
 ## Protokoll der Matrix
 
