@@ -1231,6 +1231,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`bartleine`](vorschau/advent/bartleine_64x16_vorschau.gif) | Advent | die Maus spannt den langen Bart des schlafenden Weihnachtsmanns als Wäscheleine quer durch die Stube, und als er lacht, tanzen alle Socken mit |
 | [`ersatzstern`](vorschau/advent/ersatzstern_64x16_vorschau.gif) | Advent | ein Lämpchen der Lichterkette bleibt dunkel, da klettert ein kleiner Stern vom Himmel und setzt sich strahlend in die Lücke |
 | [`baumschal`](vorschau/advent/baumschal_64x16_vorschau.gif) | Advent | das Kind wickelt die frierende Tanne in einen langen roten Schal, bis sie wie ein geschmückter Christbaum aussieht und mit den Zweigen winkt |
+| [`mausesocke`](vorschau/weihnachten/mausesocke_64x16_vorschau.gif) | Weihnachten | der Weihnachtsmann füllt die großen Socken am Kamin, und in die winzige der Maus steckt er einen riesigen Käse, bis sie sich zum Boden dehnt |
+| [`hirten_zaehlen`](vorschau/weihnachten/hirten_zaehlen_64x16_vorschau.gif) | Weihnachten | das Schaf kann nicht einschlafen und zählt in Gedanken Hirten, die über den Zaun springen, bis sich der vierte gleich dazulegt |
+| [`mondgarderobe`](vorschau/weihnachten/mondgarderobe_64x16_vorschau.gif) | Weihnachten | der Weihnachtsmann hängt seine Mütze für ein Nickerchen an die Mondsichel, die mit ihr weiterzieht und sie so stolz trägt, dass er sie ihr schenkt |
+| [`zuckerski`](vorschau/weihnachten/zuckerski_64x16_vorschau.gif) | Weihnachten | die Maus fährt auf zwei Zuckerstangen das Lebkuchendach hinunter bis vor den Hund, und der schleckt ihr die Ski unter den Füßen weg |
+| [`kakao_eis`](vorschau/winter/kakao_eis_64x16_vorschau.gif) | Winter | dem Schneemann ist der Kakao viel zu heiß, da steckt er ein Zweiglein hinein, pustet eiskalt und zieht ein Schokoladeneis am Stiel heraus |
+| [`walinsel`](vorschau/winter/walinsel_64x16_vorschau.gif) | Winter | zwei Pinguine stecken ihre Fahne in eine kleine dunkle Insel, da öffnet sie ein Auge, bläst eine Fontäne und schwimmt mit ihnen davon |
 
 ## Protokoll der Matrix
 

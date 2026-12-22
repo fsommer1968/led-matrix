@@ -1228,6 +1228,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`bartleine`](vorschau/advent/bartleine_64x16_vorschau.gif) | Advent | the mouse stretches sleeping Santa's long beard across the room as a washing line, and when he laughs all the socks dance |
 | [`ersatzstern`](vorschau/advent/ersatzstern_64x16_vorschau.gif) | Advent | one bulb on the string of lights stays dark, so a little star climbs down from the sky and settles beaming into the gap |
 | [`baumschal`](vorschau/advent/baumschal_64x16_vorschau.gif) | Advent | the child winds a long red scarf around the shivering fir until it looks like a decorated Christmas tree and waves its branches |
+| [`mausesocke`](vorschau/weihnachten/mausesocke_64x16_vorschau.gif) | Christmas | Santa fills the big stockings by the fireplace and squeezes a huge cheese into the mouse's tiny one until it stretches to the floor |
+| [`hirten_zaehlen`](vorschau/weihnachten/hirten_zaehlen_64x16_vorschau.gif) | Christmas | the sheep cannot fall asleep and counts shepherds jumping over a fence until the fourth one simply lies down as well |
+| [`mondgarderobe`](vorschau/weihnachten/mondgarderobe_64x16_vorschau.gif) | Christmas | Santa hangs his hat on the crescent moon for a nap, the moon drifts off wearing it so proudly that he lets it keep the hat |
+| [`zuckerski`](vorschau/weihnachten/zuckerski_64x16_vorschau.gif) | Christmas | the mouse skis down the gingerbread roof on two candy canes right up to the dog, who licks the skis away from under her feet |
+| [`kakao_eis`](vorschau/winter/kakao_eis_64x16_vorschau.gif) | Winter | the cocoa is far too hot for the snowman, so he sticks a twig in, blows an icy breath and pulls out a chocolate ice lolly |
+| [`walinsel`](vorschau/winter/walinsel_64x16_vorschau.gif) | Winter | two penguins plant their flag on a small dark island, which opens an eye, blows a fountain and swims away with them |
 
 ## Matrix protocol
 
