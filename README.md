@@ -1484,6 +1484,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`fuchsfeuer`](vorschau/winter/fuchsfeuer_64x16_vorschau.gif) | Winter | Der Schwanz des laufenden Fuchses zaubert grünes Nordlicht an den Himmel, und das Fuchskind malt ein rosa Herz dazu |
 | [`walfaehre`](vorschau/winter/walfaehre_64x16_vorschau.gif) | Winter | Drei Pinguine fahren im Maul des Wals über das Meer, zwei steigen brav aus, der dritte kommt mit der Fontäne heraus |
 | [`rauchzeichen`](vorschau/winter/rauchzeichen_64x16_vorschau.gif) | Winter | Zwei Häuser schicken sich Kringel und Sterne aus dem Schornstein, bis aus zwei Hälften ein großes Herz wird |
+| [`mondseil`](vorschau/silvester/mondseil_64x16_vorschau.gif) | Silvester | Der dicke Mond hüpft über eine Luftschlange, die zwei Sterne schwingen, verheddert sich und landet lachend auf dem Dach |
+| [`himmelspuzzle`](vorschau/silvester/himmelspuzzle_64x16_vorschau.gif) | Silvester | Der Nachthimmel ist ein Puzzle, das letzte Teil liegt unter dem schlafenden Hund, und mit ihm wird das Feuerwerk lebendig |
+| [`zahnklavier`](vorschau/silvester/zahnklavier_64x16_vorschau.gif) | Silvester | Die Maus hüpft über die Zähne des Krokodils wie über Klaviertasten, und jeder Ton wird zum bunten Funkenstern |
+| [`schneckentroete`](vorschau/silvester/schneckentroete_64x16_vorschau.gif) | Silvester | Die Schnecke hat keine Papiertröte, da rollt sich um Mitternacht ihr Schneckenhaus als riesige Tröte aus |
+| [`raketenmama`](vorschau/silvester/raketenmama_64x16_vorschau.gif) | Silvester | Die kleinste Rakete macht nur pft, da nimmt die Mutter sie mit, und zusammen werden sie die größte Blume mit Herz |
+| [`kaeseuhr`](vorschau/silvester/kaeseuhr_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag frisst die Maus ein Stück der Käseuhr, bis sie kugelrund im Rahmen sitzt und selbst die Uhr ist |
+| [`farbwippe`](vorschau/silvester/farbwippe_64x16_vorschau.gif) | Silvester | Der Bär springt auf die Wippe, Farbe klatscht als Feuerwerk an den Himmel, und zuletzt fliegt die Maus kunterbunt hinterher |
+| [`aufziehmaus`](vorschau/silvester/aufziehmaus_64x16_vorschau.gif) | Silvester | Die echte Maus zieht die Blechmaus am Schlüssel auf, und als sie selbst müde wird, dreht die Blechmaus an ihrem Schwanz |
+| [`dinotanz`](vorschau/silvester/dinotanz_64x16_vorschau.gif) | Silvester | Um Mitternacht tanzt das Dinosaurierskelett im Museum, und als die Maus nachschaut, verrät es nur das Partyhütchen |
+| [`waschtrommel`](vorschau/silvester/waschtrommel_64x16_vorschau.gif) | Silvester | Die bunten Socken kreisen immer schneller, bis hinter dem Fenster der Waschmaschine ein Feuerwerk sprüht und der Kater Socken auf den Ohren hat |
 
 ## Protokoll der Matrix
 

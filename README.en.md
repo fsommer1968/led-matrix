@@ -1481,6 +1481,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`fuchsfeuer`](vorschau/winter/fuchsfeuer_64x16_vorschau.gif) | Winter | The running fox's tail conjures green northern lights, and the fox cub adds a pink heart |
 | [`walfaehre`](vorschau/winter/walfaehre_64x16_vorschau.gif) | Winter | Three penguins cross the sea in the whale's mouth, two get off politely, the third comes out with the spout |
 | [`rauchzeichen`](vorschau/winter/rauchzeichen_64x16_vorschau.gif) | Winter | Two houses send each other smoke rings and stars until two halves become one big heart |
+| [`mondseil`](vorschau/silvester/mondseil_64x16_vorschau.gif) | New Year's Eve | The chubby moon skips over a streamer swung by two stars, gets tangled and lands laughing on a roof |
+| [`himmelspuzzle`](vorschau/silvester/himmelspuzzle_64x16_vorschau.gif) | New Year's Eve | The night sky is a puzzle, the last piece lies under the sleeping dog, and with it the fireworks come alive |
+| [`zahnklavier`](vorschau/silvester/zahnklavier_64x16_vorschau.gif) | New Year's Eve | The mouse hops across the crocodile's teeth like piano keys, and every note bursts into a colourful spark |
+| [`schneckentroete`](vorschau/silvester/schneckentroete_64x16_vorschau.gif) | New Year's Eve | The snail has no party blower, so at midnight her shell unrolls into a giant one |
+| [`raketenmama`](vorschau/silvester/raketenmama_64x16_vorschau.gif) | New Year's Eve | The smallest rocket only fizzles, so its mother takes it along, and together they become the biggest flower with a heart |
+| [`kaeseuhr`](vorschau/silvester/kaeseuhr_64x16_vorschau.gif) | New Year's Eve | With every chime the mouse eats a slice of the cheese clock until she sits round in the frame and is the clock herself |
+| [`farbwippe`](vorschau/silvester/farbwippe_64x16_vorschau.gif) | New Year's Eve | The bear jumps on the seesaw, paint splashes onto the sky as fireworks, and finally the mouse flies after it and returns multicoloured |
+| [`aufziehmaus`](vorschau/silvester/aufziehmaus_64x16_vorschau.gif) | New Year's Eve | The real mouse winds up the tin mouse, and when she gets tired herself, the tin mouse cranks her tail |
+| [`dinotanz`](vorschau/silvester/dinotanz_64x16_vorschau.gif) | New Year's Eve | At midnight the dinosaur skeleton dances in the museum, and when the mouse checks, only the party hat gives it away |
+| [`waschtrommel`](vorschau/silvester/waschtrommel_64x16_vorschau.gif) | New Year's Eve | The colourful socks spin faster until fireworks burst behind the washing machine window and the cat wears socks on his ears |
 
 ## Matrix protocol
 
