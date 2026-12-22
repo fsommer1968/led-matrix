@@ -1611,6 +1611,36 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`pfuetzenfeuerwerk`](vorschau/silvester/pfuetzenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | in the rain mouse, child and bear jump into the puddles, and every splash becomes a bigger firework |
 | [`wegweiser`](vorschau/silvester/wegweiser_64x16_vorschau.gif) | New Year's Eve | the signpost argues with itself about the way to the party and in the end simply hops along |
 | [`zittergong`](vorschau/silvester/zittergong_64x16_vorschau.gif) | New Year's Eve | the bear strikes the gong and trembles, the mouse trembles, the moon trembles, and the stars tumble from the sky |
+| [`memoryspiel`](vorschau/advent/memoryspiel_64x16_vorschau.gif) | Advent | The mouse plays a memory game, and behind the last card with a tomcat's face the real tomcat looks out |
+| [`lebkuchenlabyrinth`](vorschau/advent/lebkuchenlabyrinth_64x16_vorschau.gif) | Advent | The mouse gets lost in a gingerbread maze, eats straight through every wall and needs the cheese at the end only as a pillow |
+| [`briefmarkenhund`](vorschau/advent/briefmarkenhund_64x16_vorschau.gif) | Advent | The dog licks stamps for the elf, sneezes and finally peeks out of the letterbox himself, covered in stamps |
+| [`eingelaufen`](vorschau/advent/eingelaufen_64x16_vorschau.gif) | Advent | Santa's coat has shrunk to a tiny size in the washing machine, but it fits the mouse perfectly |
+| [`igelwald`](vorschau/advent/igelwald_64x16_vorschau.gif) | Advent | The mouse decorates bare little trees on a hill, then the hill opens an eye and turns out to be a giant hedgehog |
+| [`fahrstuhl`](vorschau/weihnachten/fahrstuhl_64x16_vorschau.gif) | Christmas | Santa takes the lift, and behind the door there is first a beach, then the sea and finally the parlour with the Christmas tree |
+| [`sonnenbrillen`](vorschau/weihnachten/sonnenbrillen_64x16_vorschau.gif) | Christmas | The star above the stable is so bright that ox, donkey and sheep put on sunglasses, until it pulls on a nightcap |
+| [`weihnachtsgurke`](vorschau/weihnachten/weihnachtsgurke_64x16_vorschau.gif) | Christmas | The child searches the tree for the Christmas pickle and is the only one not to notice that it is sitting on their hat |
+| [`rolltreppe`](vorschau/weihnachten/rolltreppe_64x16_vorschau.gif) | Christmas | Santa runs up the down escalator until the mouse presses the button and he shoots out at the top |
+| [`nasentausch`](vorschau/weihnachten/nasentausch_64x16_vorschau.gif) | Christmas | Reindeer and snowman collide and swap noses, so now the snowman pulls the sleigh |
+| [`eiswuerfelhenne`](vorschau/winter/eiswuerfelhenne_64x16_vorschau.gif) | Winter | It is so cold that the hen lays ice cubes instead of eggs, and the chicks build an igloo from them |
+| [`ohrenberge`](vorschau/winter/ohrenberge_64x16_vorschau.gif) | Winter | The mouse skis on two pointed mountains that turn out to be the ears of a giant cat |
+| [`pandaflecken`](vorschau/winter/pandaflecken_64x16_vorschau.gif) | Winter | The mouse hops from one black spot in the snow to the next, until a chubby panda rises from them |
+| [`krakenball`](vorschau/winter/krakenball_64x16_vorschau.gif) | Winter | The child throws a snowball into the ice hole, and the octopus throws back with all its arms at once |
+| [`handschuhvogel`](vorschau/winter/handschuhvogel_64x16_vorschau.gif) | Winter | The lost red mittens flutter over the fir trees like a bird, following the freezing child |
+| [`turmzelt`](vorschau/winter/turmzelt_64x16_vorschau.gif) | Winter | The mouse camps on the deep snow, and after the thaw her tent stands on the church roof |
+| [`seeflug`](vorschau/winter/seeflug_64x16_vorschau.gif) | Winter | Four ducks frozen to the lake fly off with the whole sheet of ice, while the hare keeps skating on it |
+| [`gugelhupfmann`](vorschau/winter/gugelhupfmann_64x16_vorschau.gif) | Winter | The snowman melts into a cake tin, freezes again overnight and is now a ring cake |
+| [`schlafsackraupe`](vorschau/winter/schlafsackraupe_64x16_vorschau.gif) | Winter | The little caterpillar takes the child in the green sleeping bag for a big caterpillar and is allowed to slip in too |
+| [`angelduell`](vorschau/winter/angelduell_64x16_vorschau.gif) | Winter | Two penguins fish back to back and pull with all their might, but only their hooks have caught each other |
+| [`billardfeuerwerk`](vorschau/silvester/billardfeuerwerk_64x16_vorschau.gif) | New Year's Eve | On the billiard table every pocket sets off a firework in the colour of its ball, and the white one becomes the moon |
+| [`wunderlampe`](vorschau/silvester/wunderlampe_64x16_vorschau.gif) | New Year's Eve | The mouse gives her third wish to the genie of the lamp, and he gets legs with red boots to dance with |
+| [`pantomime`](vorschau/silvester/pantomime_64x16_vorschau.gif) | New Year's Eve | The mouse mimes an invisible wall, the tomcat laughs and runs into it nose first |
+| [`marionetten`](vorschau/silvester/marionetten_64x16_vorschau.gif) | New Year's Eve | The mouse holds a puppet on strings, the tomcat holds the mouse and the moon holds the tomcat, until it lets go in fright |
+| [`zauberbowle`](vorschau/silvester/zauberbowle_64x16_vorschau.gif) | New Year's Eve | With every sip the mouse grows and the tomcat shrinks, and after midnight only her party hat stays huge |
+| [`geisterbahn`](vorschau/silvester/geisterbahn_64x16_vorschau.gif) | New Year's Eve | Mouse and tomcat come out of the ghost train with their hair standing on end, and the little ghost sits behind them |
+| [`erdfeuerwerk`](vorschau/silvester/erdfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The rocket launches upside down into the ground, mole and earthworm celebrate, and flowers sprout above |
+| [`brillenfeuerwerk`](vorschau/silvester/brillenfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The fireworks are reflected in the tomcat's huge glasses, and behind them he has stars in his own eyes |
+| [`kartenhaus`](vorschau/silvester/kartenhaus_64x16_vorschau.gif) | New Year's Eve | Twice a bang knocks down the mouse's house of cards, and the third time the cards land as a castle all by themselves |
+| [`tischdecke`](vorschau/silvester/tischdecke_64x16_vorschau.gif) | New Year's Eve | The mouse pulls the cloth from under the dishes, the tomcat copies her and ends up wearing the cake on his head |
 
 ## Matrix protocol
 
