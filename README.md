@@ -1584,6 +1584,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wischmopp`](vorschau/silvester/wischmopp_64x16_vorschau.gif) | Silvester | Der Wichtel wischt das Konfetti mit einem Mopp auf, der sich als Zottelhund entpuppt und alles wieder verteilt |
 | [`tanzschuhe`](vorschau/silvester/tanzschuhe_64x16_vorschau.gif) | Silvester | Zwei rote Schuhe tanzen allein, dann mit dem Hund und zuletzt mit zwei kleinen Mäusen |
 | [`jahrestor`](vorschau/silvester/jahrestor_64x16_vorschau.gif) | Silvester | Kein Schlüssel passt ins Tor zum neuen Jahr, nur der geringelte Schwanz der Maus öffnet es |
+| [`hampelmann`](vorschau/advent/hampelmann_64x16_vorschau.gif) | Advent | Die Maus zieht am Hampelmann, bis er sie am Schwanz packt und nun selbst hüpfen lässt |
+| [`baummantel`](vorschau/advent/baummantel_64x16_vorschau.gif) | Advent | Dem Christbaum ist zu warm, er zieht sein grünes Kleid aus und schlüpft vor Schreck verkehrt herum wieder hinein |
+| [`einsame_socke`](vorschau/advent/einsame_socke_64x16_vorschau.gif) | Advent | Eine einzelne Ringelsocke sucht ihr Gegenstück und findet es am Fuß des schlafenden Bären |
+| [`tapetenhirsche`](vorschau/advent/tapetenhirsche_64x16_vorschau.gif) | Advent | Im Dunkeln laufen die Hirsche von der Tapete zum Keksteller, danach steht einer kopf, und einer ist kugelrund |
+| [`goldfischglas`](vorschau/advent/goldfischglas_64x16_vorschau.gif) | Advent | Der Goldfisch wächst mit jedem größeren Glas, bis er sich das Maul leckt und der Kater davonschleicht |
+| [`krippenmobile`](vorschau/weihnachten/krippenmobile_64x16_vorschau.gif) | Weihnachten | Der Stern hängt Mond, Engel, Schaf und Herz an Fäden und wiegt das Kind in der Krippe als Mobile in den Schlaf |
+| [`delfinschlitten`](vorschau/weihnachten/delfinschlitten_64x16_vorschau.gif) | Weihnachten | Ein Delfin zieht den Weihnachtsmann im Schlitten übers Meer zur Maus auf ihrer einsamen Insel |
+| [`schachfrieden`](vorschau/weihnachten/schachfrieden_64x16_vorschau.gif) | Weihnachten | Das weiße Schachpferd schenkt dem violetten eine Möhre, und alle Figuren tanzen bunt gemischt |
+| [`mondsocken`](vorschau/weihnachten/mondsocken_64x16_vorschau.gif) | Weihnachten | Der Mond bekommt Ringelsocken geschenkt, zieht sie über seine Spitzen und spaziert über den Himmel |
+| [`teppichbaer`](vorschau/weihnachten/teppichbaer_64x16_vorschau.gif) | Weihnachten | Das Bärenfell am Kamin nascht heimlich Kekse, gähnt, steht auf und ist ein echter Eisbär |
 
 ## Protokoll der Matrix
 

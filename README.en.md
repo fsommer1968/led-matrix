@@ -1581,6 +1581,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wischmopp`](vorschau/silvester/wischmopp_64x16_vorschau.gif) | New Year's Eve | the elf mops up the confetti, but the mop turns out to be a shaggy dog that shakes it all out again |
 | [`tanzschuhe`](vorschau/silvester/tanzschuhe_64x16_vorschau.gif) | New Year's Eve | two red shoes dance on their own, then with the dog and finally with two little mice |
 | [`jahrestor`](vorschau/silvester/jahrestor_64x16_vorschau.gif) | New Year's Eve | no key fits the gate to the new year, only the mouse's curly tail opens it |
+| [`hampelmann`](vorschau/advent/hampelmann_64x16_vorschau.gif) | Advent | the mouse keeps pulling the jumping jack's string until he grabs her tail and makes her jump instead |
+| [`baummantel`](vorschau/advent/baummantel_64x16_vorschau.gif) | Advent | the Christmas tree is too hot, takes off its green dress and, startled, slips back into it upside down |
+| [`einsame_socke`](vorschau/advent/einsame_socke_64x16_vorschau.gif) | Advent | a lonely striped sock looks for its partner and finds it on the foot of the sleeping bear |
+| [`tapetenhirsche`](vorschau/advent/tapetenhirsche_64x16_vorschau.gif) | Advent | in the dark the wallpaper deer run to the biscuits, and afterwards one is upside down and one is as round as a ball |
+| [`goldfischglas`](vorschau/advent/goldfischglas_64x16_vorschau.gif) | Advent | the goldfish grows with every bigger bowl until it licks its lips and the tomcat sneaks away |
+| [`krippenmobile`](vorschau/weihnachten/krippenmobile_64x16_vorschau.gif) | Christmas | the star hangs moon, angel, sheep and heart on threads and rocks the child in the manger to sleep as a mobile |
+| [`delfinschlitten`](vorschau/weihnachten/delfinschlitten_64x16_vorschau.gif) | Christmas | a dolphin pulls Santa's sleigh across the sea to the mouse on her lonely island |
+| [`schachfrieden`](vorschau/weihnachten/schachfrieden_64x16_vorschau.gif) | Christmas | the white chess knight gives the purple one a carrot, and all the pieces dance together |
+| [`mondsocken`](vorschau/weihnachten/mondsocken_64x16_vorschau.gif) | Christmas | the moon is given striped socks, pulls them over its tips and goes for a walk across the sky |
+| [`teppichbaer`](vorschau/weihnachten/teppichbaer_64x16_vorschau.gif) | Christmas | the bearskin rug by the fire secretly nibbles biscuits, yawns, gets up and is a real polar bear |
 
 ## Matrix protocol
 
