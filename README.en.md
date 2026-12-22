@@ -1371,6 +1371,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`funkenigel`](vorschau/silvester/funkenigel_64x16_vorschau.gif) | New Year's Eve | a spark settles on every spine of the hedgehog until it glitters like one giant sparkler |
 | [`karussellpferd`](vorschau/silvester/karussellpferd_64x16_vorschau.gif) | New Year's Eve | at midnight the white carousel horse jumps off its pole and gallops right through the fireworks |
 | [`stelzenmaus`](vorschau/silvester/stelzenmaus_64x16_vorschau.gif) | New Year's Eve | behind the big bears the mouse cannot see the fireworks, so it fetches stilts and lands in the best seat of all |
+| [`zahnwehnuss`](vorschau/advent/zahnwehnuss_64x16_vorschau.gif) | Advent | the nutcracker has a toothache until the mouse pulls a giant nut out of his mouth |
+| [`wanderkugel`](vorschau/advent/wanderkugel_64x16_vorschau.gif) | Advent | the prettiest bauble keeps creeping up the tree, because it is a snail |
+| [`raupenakkordeon`](vorschau/advent/raupenakkordeon_64x16_vorschau.gif) | Advent | two mice tug at a fat caterpillar, and it sounds just like an accordion |
+| [`zuckerzaehne`](vorschau/advent/zuckerzaehne_64x16_vorschau.gif) | Advent | the little walrus has no tusks, gets two candy canes instead and licks them away |
+| [`elefantenversteck`](vorschau/advent/elefantenversteck_64x16_vorschau.gif) | Advent | the big elephant hides behind the tiny Christmas tree, and the mouse cannot find him |
+| [`krebsgirlande`](vorschau/advent/krebsgirlande_64x16_vorschau.gif) | Advent | the crab snips a piece of paper and unfolds it into a garland of dancing crabs |
+| [`matroschka`](vorschau/advent/matroschka_64x16_vorschau.gif) | Advent | inside the doll is a smaller one and a smaller one still, and out of the tiniest jumps a huge bear |
+| [`dampferschornstein`](vorschau/weihnachten/dampferschornstein_64x16_vorschau.gif) | Christmas | in the fog Santa climbs into the wrong chimney, it belongs to a steamship at sea |
+| [`glockenkleid`](vorschau/weihnachten/glockenkleid_64x16_vorschau.gif) | Christmas | the mouse has no dress for the dance, so she slips into a little golden bell |
+| [`heuperuecke`](vorschau/weihnachten/heuperuecke_64x16_vorschau.gif) | Christmas | the baby in the manger cries until the donkey sneezes and the hay lands on the ox as a hairdo |
 
 ## Matrix protocol
 

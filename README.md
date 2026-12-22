@@ -1374,6 +1374,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`funkenigel`](vorschau/silvester/funkenigel_64x16_vorschau.gif) | Silvester | Auf jedem Stachel des Igels bleibt ein Funke sitzen, bis er selbst wie eine riesige Wunderkerze glitzert |
 | [`karussellpferd`](vorschau/silvester/karussellpferd_64x16_vorschau.gif) | Silvester | Um Mitternacht springt das weiße Karussellpferd von seiner Stange und galoppiert mitten durch das Feuerwerk |
 | [`stelzenmaus`](vorschau/silvester/stelzenmaus_64x16_vorschau.gif) | Silvester | Hinter den großen Bären sieht die Maus nichts vom Feuerwerk, da holt sie Stelzen und landet auf dem besten Platz |
+| [`zahnwehnuss`](vorschau/advent/zahnwehnuss_64x16_vorschau.gif) | Advent | Dem Nussknacker tut ein Zahn weh, da holt ihm die Maus eine riesige Nuss aus dem Mund |
+| [`wanderkugel`](vorschau/advent/wanderkugel_64x16_vorschau.gif) | Advent | Die schönste Kugel am Christbaum wandert heimlich immer höher, denn sie ist eine Schnecke |
+| [`raupenakkordeon`](vorschau/advent/raupenakkordeon_64x16_vorschau.gif) | Advent | Zwei Mäuse zerren an einer dicken Raupe, da klingt sie wie eine Ziehharmonika |
+| [`zuckerzaehne`](vorschau/advent/zuckerzaehne_64x16_vorschau.gif) | Advent | Dem kleinen Walross fehlen die Zähne, da bekommt es zwei Zuckerstangen und schleckt sie auf |
+| [`elefantenversteck`](vorschau/advent/elefantenversteck_64x16_vorschau.gif) | Advent | Der große Elefant versteckt sich hinter dem winzigen Christbaum, und die Maus findet ihn nicht |
+| [`krebsgirlande`](vorschau/advent/krebsgirlande_64x16_vorschau.gif) | Advent | Der Krebs schnippelt ein Papier krumm und zieht es zu einer Girlande aus tanzenden Krebsen auseinander |
+| [`matroschka`](vorschau/advent/matroschka_64x16_vorschau.gif) | Advent | In der Puppe steckt eine kleinere und noch eine kleinere, und aus der winzigsten springt ein riesiger Bär |
+| [`dampferschornstein`](vorschau/weihnachten/dampferschornstein_64x16_vorschau.gif) | Weihnachten | Im Nebel steigt der Weihnachtsmann in den falschen Schornstein, er gehört einem Dampfer auf hoher See |
+| [`glockenkleid`](vorschau/weihnachten/glockenkleid_64x16_vorschau.gif) | Weihnachten | Die Maus hat kein Kleid für den Tanz, da schlüpft sie in ein goldenes Glöckchen |
+| [`heuperuecke`](vorschau/weihnachten/heuperuecke_64x16_vorschau.gif) | Weihnachten | Das Kind in der Krippe weint, bis der Esel niest und das Heu als Frisur auf dem Ochsen landet |
 
 ## Protokoll der Matrix
 
