@@ -1272,6 +1272,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`drachenofen`](vorschau/winter/drachenofen_64x16_vorschau.gif) | Winter | two frozen children come indoors, the little dragon lies down, they hang their mittens on its spikes and lean against its warm belly |
 | [`riesenspur`](vorschau/winter/riesenspur_64x16_vorschau.gif) | Winter | a hiker follows giant footprints around the rock with trembling knees and finds a tiny mouse in far too big snowshoes |
 | [`zebrastreifen`](vorschau/winter/zebrastreifen_64x16_vorschau.gif) | Winter | no car lets the hedgehogs cross, so a zebra lies down across the road and they walk over the zebra crossing |
+| [`kopfueberfest`](vorschau/silvester/kopfueberfest_64x16_vorschau.gif) | New Year's Eve | houses hang from the top and rockets fall down, then the whole picture turns and we see it is the bat that hangs upside down |
+| [`leuchtkaefer`](vorschau/silvester/leuchtkaefer_64x16_vorschau.gif) | New Year's Eve | the rocket just goes pfft and topples over, so fireflies rise from the lantern and draw a flower, a heart and a star for the child |
+| [`giraffenhals`](vorschau/silvester/giraffenhals_64x16_vorschau.gif) | New Year's Eve | fireworks burst behind the wall; the giraffe lowers its long neck, the little animals climb up to look over and then slide back down |
+| [`erdkugel_feiert`](vorschau/silvester/erdkugel_feiert_64x16_vorschau.gif) | New Year's Eve | tiny fireworks burst all around the little globe, and the moon puts a party hat on it |
+| [`bauchtrommel`](vorschau/silvester/bauchtrommel_64x16_vorschau.gif) | New Year's Eve | a chubby bear drums on its belly, every boom sends up a rocket, and with the last one a little star hops out of its mouth |
+| [`laternentanz`](vorschau/silvester/laternentanz_64x16_vorschau.gif) | New Year's Eve | at midnight two street lamps bow and dance until the dog wakes up; they stand still again, but have swapped their hats |
+| [`popcornfeuerwerk`](vorschau/silvester/popcornfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the pot rumbles, the mouse puts a sieve on its head, and popcorn jumps out and bursts in the air like little fireworks |
+| [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | New Year's Eve | a long colourful dragon dances through New Year's night until the wind tears off the cloth and five little mice wave shyly |
+| [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | New Year's Eve | a hamster wheel drives the big clock, but the hamster dozes off just before midnight; a mouse holds out a carrot, it sprints and the clock strikes twelve |
+| [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the skunk lifts its tail and all the animals run away, but out come colourful fireworks and one by one they return amazed |
 
 ## Matrix protocol
 

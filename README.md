@@ -1275,6 +1275,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`drachenofen`](vorschau/winter/drachenofen_64x16_vorschau.gif) | Winter | zwei durchgefrorene Kinder kommen in die Stube, der kleine Drache legt sich hin, sie hängen ihre Handschuhe an seine Zacken und lehnen sich an seinen warmen Bauch |
 | [`riesenspur`](vorschau/winter/riesenspur_64x16_vorschau.gif) | Winter | der Wanderer folgt mit schlotternden Knien riesigen Fußspuren um den Felsen, dort stapft eine winzige Maus in viel zu großen Schneeschuhen |
 | [`zebrastreifen`](vorschau/winter/zebrastreifen_64x16_vorschau.gif) | Winter | kein Auto lässt die Igel über die Straße, da legt sich das Zebra quer über die Fahrbahn, und sie spazieren über den Zebrastreifen |
+| [`kopfueberfest`](vorschau/silvester/kopfueberfest_64x16_vorschau.gif) | Silvester | die Häuser hängen von oben herunter, und die Raketen fallen nach unten, da dreht sich das ganze Bild, und man sieht: Die Fledermaus hängt kopfüber am Ast |
+| [`leuchtkaefer`](vorschau/silvester/leuchtkaefer_64x16_vorschau.gif) | Silvester | die Rakete macht nur pft und fällt um, da steigen aus der Laterne lauter Leuchtkäfer auf und fliegen dem Kind eine Blume, ein Herz und einen Stern |
+| [`giraffenhals`](vorschau/silvester/giraffenhals_64x16_vorschau.gif) | Silvester | hinter der Mauer platzt das Feuerwerk, die Giraffe beugt ihren langen Hals herunter, die kleinen Tiere klettern hinauf, schauen hinüber und rutschen danach wieder herunter |
+| [`erdkugel_feiert`](vorschau/silvester/erdkugel_feiert_64x16_vorschau.gif) | Silvester | an der kleinen Erdkugel platzt rundherum ein winziges Feuerwerk nach dem anderen, und der Mond setzt ihr ein Partyhütchen auf |
+| [`bauchtrommel`](vorschau/silvester/bauchtrommel_64x16_vorschau.gif) | Silvester | der dicke Bär trommelt sich auf den Bauch, bei jedem Bumm steigt eine Rakete auf, und beim letzten hüpft ihm ein Sternchen aus dem Mund |
+| [`laternentanz`](vorschau/silvester/laternentanz_64x16_vorschau.gif) | Silvester | um Mitternacht verneigen sich zwei Straßenlaternen und tanzen, bis der Hund aufwacht, da stehen sie wieder still, nur ihre Mützen haben sie vertauscht |
+| [`popcornfeuerwerk`](vorschau/silvester/popcornfeuerwerk_64x16_vorschau.gif) | Silvester | der Topf rumpelt, die Maus setzt sich ein Sieb auf den Kopf, da springt das Popcorn heraus und platzt in der Luft wie ein kleines Feuerwerk |
+| [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | Silvester | ein langer bunter Drache tanzt durch die Neujahrsnacht, da reißt ihm der Wind das Tuch vom Leib, und darunter stehen fünf kleine Mäuse und winken verlegen |
+| [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | Silvester | ein Hamster treibt im Rad die große Uhr an und schläft kurz vor Mitternacht ein, da hält ihm die Maus eine Möhre hin, er spurtet los, und die Uhr schlägt zwölf |
+| [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | Silvester | das Stinktier hebt den Schwanz, und alle Tiere rennen davon, doch heraus sprüht ein buntes Feuerwerk, und einer nach dem anderen kommt staunend zurück |
 
 ## Protokoll der Matrix
 
