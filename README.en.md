@@ -1302,6 +1302,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`rosa_baer`](vorschau/winter/rosa_baer_64x16_vorschau.gif) | Winter | the polar bear bathes in his red hat, comes out pink all over and shakes himself until the penguin is pink as well |
 | [`waeschetanz`](vorschau/winter/waeschetanz_64x16_vorschau.gif) | Winter | pyjamas and nightgown freeze stiff on the line, hop down and dance until the sun turns them soft again |
 | [`eisblumenbiene`](vorschau/winter/eisblumenbiene_64x16_vorschau.gif) | Winter | the bee mistakes the frost flowers on the window for real ones and freezes until the child puts a red flower on the sill |
+| [`baumrakete`](vorschau/silvester/baumrakete_64x16_vorschau.gif) | New Year's Eve | the old Christmas tree lifts off like a rocket and bursts into a giant tree of lights, and a new little tree sprouts where it stood |
+| [`loewenmaehne`](vorschau/silvester/loewenmaehne_64x16_vorschau.gif) | New Year's Eve | the little lion has no mane yet, until the biggest rocket bursts right behind his head |
+| [`schwarzweiss`](vorschau/silvester/schwarzweiss_64x16_vorschau.gif) | New Year's Eve | the black chimney sweep and the white snowman hug, and afterwards one is white in front and the other black |
+| [`kraftprobe`](vorschau/silvester/kraftprobe_64x16_vorschau.gif) | New Year's Eve | the hare and the bear fail at the high striker, but one jump by the tiny mouse rings the bell and sets off the fireworks |
+| [`punktekaefer`](vorschau/silvester/punktekaefer_64x16_vorschau.gif) | New Year's Eve | at midnight the sparks land on the back of a ladybird without spots, and each one turns into a spot |
+| [`feuerwerk_rueckwaerts`](vorschau/silvester/feuerwerk_rueckwaerts_64x16_vorschau.gif) | New Year's Eve | the mouse pushes the clock hand back, all the fireworks run in reverse and then go off again, only bigger |
+| [`walfeuerwerk`](vorschau/silvester/walfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the whale swallows a rocket, its belly glows in more and more colours, and fireworks spout from its blowhole |
+| [`vulkanfest`](vorschau/silvester/vulkanfest_64x16_vorschau.gif) | New Year's Eve | the rockets wake the little volcano with its cap of snow, and it erupts in colourful stars |
+| [`tortenmaus`](vorschau/silvester/tortenmaus_64x16_vorschau.gif) | New Year's Eve | one candle after another vanishes into the New Year's cake, then the lid pops off and three mice are partying inside |
+| [`staubsaugerknall`](vorschau/silvester/staubsaugerknall_64x16_vorschau.gif) | New Year's Eve | the gnome vacuums up the confetti until the bag grows huge and bursts, and everything is more colourful than before |
 
 ## Matrix protocol
 

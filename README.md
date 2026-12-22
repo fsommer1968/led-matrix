@@ -1305,6 +1305,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`rosa_baer`](vorschau/winter/rosa_baer_64x16_vorschau.gif) | Winter | der Eisbär badet mit seiner roten Mütze, kommt rosarot wieder heraus und schüttelt sich, bis auch der Pinguin rosa ist |
 | [`waeschetanz`](vorschau/winter/waeschetanz_64x16_vorschau.gif) | Winter | Schlafanzug und Nachthemd frieren auf der Leine steif, springen herunter und tanzen, bis die Sonne sie wieder weich macht |
 | [`eisblumenbiene`](vorschau/winter/eisblumenbiene_64x16_vorschau.gif) | Winter | die Biene hält die Eisblumen am Fenster für echte Blüten und friert, bis das Kind ihr eine rote Blume auf den Sims stellt |
+| [`baumrakete`](vorschau/silvester/baumrakete_64x16_vorschau.gif) | Silvester | der alte Christbaum hebt wie eine Rakete ab und platzt am Himmel als riesiger Baum aus Lichtern, und wo er stand, wächst ein neues Bäumchen |
+| [`loewenmaehne`](vorschau/silvester/loewenmaehne_64x16_vorschau.gif) | Silvester | der kleine Löwe hat noch keine Mähne, da platzt die größte Rakete genau hinter seinem Kopf |
+| [`schwarzweiss`](vorschau/silvester/schwarzweiss_64x16_vorschau.gif) | Silvester | der schwarze Schornsteinfeger und der weiße Schneemann umarmen sich, danach ist der eine vorne weiß und der andere vorne schwarz |
+| [`kraftprobe`](vorschau/silvester/kraftprobe_64x16_vorschau.gif) | Silvester | am Hammerspiel scheitern Hase und Bär, erst der Sprung der winzigen Maus lässt die Glocke läuten und das Feuerwerk losgehen |
+| [`punktekaefer`](vorschau/silvester/punktekaefer_64x16_vorschau.gif) | Silvester | dem Marienkäfer ohne Punkte fallen um Mitternacht die Funken auf den Rücken, und jeder wird ein Punkt |
+| [`feuerwerk_rueckwaerts`](vorschau/silvester/feuerwerk_rueckwaerts_64x16_vorschau.gif) | Silvester | die Maus schiebt den Uhrzeiger zurück, das ganze Feuerwerk läuft rückwärts und geht dann noch einmal los, nur größer |
+| [`walfeuerwerk`](vorschau/silvester/walfeuerwerk_64x16_vorschau.gif) | Silvester | der Wal verschluckt eine Rakete, sein Bauch leuchtet immer bunter, und aus dem Blasloch sprüht ein Feuerwerk |
+| [`vulkanfest`](vorschau/silvester/vulkanfest_64x16_vorschau.gif) | Silvester | die Raketen wecken den kleinen Vulkan mit der Schneemütze, und er speit lauter bunte Sterne |
+| [`tortenmaus`](vorschau/silvester/tortenmaus_64x16_vorschau.gif) | Silvester | eine Kerze nach der anderen verschwindet in der Silvestertorte, dann klappt der Deckel auf, und drei Mäuse feiern darin |
+| [`staubsaugerknall`](vorschau/silvester/staubsaugerknall_64x16_vorschau.gif) | Silvester | der Wichtel saugt das Konfetti auf, bis der Beutel riesig wird und platzt, und alles ist bunter als vorher |
 
 ## Protokoll der Matrix
 
