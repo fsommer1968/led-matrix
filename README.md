@@ -1554,6 +1554,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`drachenobst`](vorschau/silvester/drachenobst_64x16_vorschau.gif) | Silvester | Drache speit nach Paprika rot, nach Zitrone gelb, nach Blaubeere blau und nach dem ganzen Korb ein Feuerwerk |
 | [`luftschlangenmumie`](vorschau/silvester/luftschlangenmumie_64x16_vorschau.gif) | Silvester | Eine Mumie aus Luftschlangen erschreckt die Mäuse, die kleinste zieht am Ende, und heraus kommt der schwindelige Hund |
 | [`zerrspiegel`](vorschau/silvester/zerrspiegel_64x16_vorschau.gif) | Silvester | Vor den Zerrspiegeln wird der Kater erst dünn, dann dick, und vor der riesigen Spiegelmaus läuft er davon |
+| [`nasenampel`](vorschau/advent/nasenampel_64x16_vorschau.gif) | Advent | Auto, Bus und Schneepflug warten im Dunkeln vor einem roten Licht, bis der Mond zeigt, dass es die Nase eines Rentiers ist |
+| [`sockenreihe`](vorschau/advent/sockenreihe_64x16_vorschau.gif) | Advent | Der Weihnachtsmann füllt Socke um Socke, die Reihe hört nicht auf, und am Ende winkt der Tausendfüßler, dem sie alle gehören |
+| [`papageienbaum`](vorschau/advent/papageienbaum_64x16_vorschau.gif) | Advent | Ein Schwarm grüner Papageien landet auf dem kahlen Baum und macht ihn zum Christbaum, ein goldener Vogel ist der Stern |
+| [`tunnelbaum`](vorschau/advent/tunnelbaum_64x16_vorschau.gif) | Advent | Lok und Kater kommen geschmückt aus dem Tunnel im Christbaum, dann läuft der ganze Baum auf Bärenbeinen davon |
+| [`geweihantenne`](vorschau/advent/geweihantenne_64x16_vorschau.gif) | Advent | Der Fernseher flimmert nur, bis das Rentier sein Geweih danebenhält, für einen Teller Kekse bleibt es da |
+| [`schmalhans`](vorschau/weihnachten/schmalhans_64x16_vorschau.gif) | Weihnachten | Im engen Schornstein wird der Weihnachtsmann dünn wie eine Bohnenstange, mit jedem Keks der Maus wird er wieder runder |
+| [`bartharfe`](vorschau/weihnachten/bartharfe_64x16_vorschau.gif) | Weihnachten | Die Maus spielt auf dem gefrorenen Bart des Weihnachtsmanns wie auf einer Harfe, bis er lachen muss |
+| [`engelsfeder`](vorschau/weihnachten/engelsfeder_64x16_vorschau.gif) | Weihnachten | Was die einsame Maus mit der goldenen Engelsfeder malt, wird echt, zuletzt malt sie eine zweite Maus |
+| [`falscher_stern`](vorschau/weihnachten/falscher_stern_64x16_vorschau.gif) | Weihnachten | Die drei Könige folgen einem Licht, das nur die Laterne der Maus auf dem Weg zum Häuschen ist, da geht hinter ihnen der richtige Stern auf |
+| [`bauchtrampolin`](vorschau/weihnachten/bauchtrampolin_64x16_vorschau.gif) | Weihnachten | Auf dem Bauch des schlafenden Weihnachtsmanns hüpft die Maus immer höher, bis sie den Stern auf den Baum setzt |
 
 ## Protokoll der Matrix
 

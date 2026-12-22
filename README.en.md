@@ -1551,6 +1551,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`drachenobst`](vorschau/silvester/drachenobst_64x16_vorschau.gif) | New Year's Eve | a dragon breathes red after a pepper, yellow after a lemon, blue after a blueberry and fireworks after the whole basket |
 | [`luftschlangenmumie`](vorschau/silvester/luftschlangenmumie_64x16_vorschau.gif) | New Year's Eve | a mummy made of streamers scares the mice; the smallest pulls one end and out comes the dizzy dog |
 | [`zerrspiegel`](vorschau/silvester/zerrspiegel_64x16_vorschau.gif) | New Year's Eve | in the funhouse mirrors the cat turns thin, then fat, and runs from the mouse's giant reflection |
+| [`nasenampel`](vorschau/advent/nasenampel_64x16_vorschau.gif) | Advent | a car, a bus and a snow plough wait at a red light in the dark until the moon reveals it is a reindeer's nose |
+| [`sockenreihe`](vorschau/advent/sockenreihe_64x16_vorschau.gif) | Advent | Santa fills stocking after stocking, the row never ends, and at the end waves the millipede who owns them all |
+| [`papageienbaum`](vorschau/advent/papageienbaum_64x16_vorschau.gif) | Advent | a flock of green parrots lands on the bare tree and turns it into a Christmas tree with a golden bird as its star |
+| [`tunnelbaum`](vorschau/advent/tunnelbaum_64x16_vorschau.gif) | Advent | a train and the cat come out of the tree tunnel decorated, then the whole tree walks off on a bear's legs |
+| [`geweihantenne`](vorschau/advent/geweihantenne_64x16_vorschau.gif) | Advent | the TV only flickers until the reindeer holds its antlers next to it, and for a plate of cookies it stays |
+| [`schmalhans`](vorschau/weihnachten/schmalhans_64x16_vorschau.gif) | Christmas | the narrow chimney squeezes Santa as thin as a beanpole, and each cookie from the mouse makes him rounder again |
+| [`bartharfe`](vorschau/weihnachten/bartharfe_64x16_vorschau.gif) | Christmas | the mouse plays Santa's frozen beard like a harp until he has to laugh |
+| [`engelsfeder`](vorschau/weihnachten/engelsfeder_64x16_vorschau.gif) | Christmas | whatever the lonely mouse draws with the golden angel feather becomes real, and last of all she draws a second mouse |
+| [`falscher_stern`](vorschau/weihnachten/falscher_stern_64x16_vorschau.gif) | Christmas | the three kings follow a light that is only the mouse's lantern on her way to the outhouse, then the real star rises behind them |
+| [`bauchtrampolin`](vorschau/weihnachten/bauchtrampolin_64x16_vorschau.gif) | Christmas | the mouse bounces higher and higher on sleeping Santa's belly until she can put the star on the tree |
 
 ## Matrix protocol
 
