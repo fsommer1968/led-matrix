@@ -1514,6 +1514,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneesumo`](vorschau/winter/schneesumo_64x16_vorschau.gif) | Winter | Zwei dicke Schneemänner ringen Sumo, und aus der Schneewolke kommt ein einziger mit zwei Köpfen heraus |
 | [`pfannkuchenmond`](vorschau/winter/pfannkuchenmond_64x16_vorschau.gif) | Winter | Bär wirft den Pfannkuchen so hoch, dass er am Himmel hängen bleibt und dafür der Mond in der Pfanne liegt |
 | [`nordpolstange`](vorschau/winter/nordpolstange_64x16_vorschau.gif) | Winter | Die Stange am Nordpol ist eine Zuckerstange, der Eisbär schleckt sie auf und ist mit der goldenen Kugel auf dem Kopf selbst der Nordpol |
+| [`papageienlicht`](vorschau/silvester/papageienlicht_64x16_vorschau.gif) | Silvester | Papagei spannt vor der Lampe des Leuchtturms die Flügel auf, und statt des weißen Strahls streicht ein Regenbogen über das Meer |
+| [`wetterfrosch`](vorschau/silvester/wetterfrosch_64x16_vorschau.gif) | Silvester | Frosch im Glas klettert die Leiter hinauf, Sprosse für Sprosse wechselt draußen das Wetter, und ganz oben platzt das Feuerwerk |
+| [`huetchenspiel`](vorschau/silvester/huetchenspiel_64x16_vorschau.gif) | Silvester | Kater sucht die Maus unter drei Partyhüten, dabei sitzt sie längst unter dem Hut auf seinem Kopf |
+| [`kleinwagen`](vorschau/silvester/kleinwagen_64x16_vorschau.gif) | Silvester | Aus einem winzigen Auto steigen Maus, Hase, Bär und zuletzt der Elefant, der das Auto auf dem Rüssel trägt |
+| [`hulasaturn`](vorschau/silvester/hulasaturn_64x16_vorschau.gif) | Silvester | Saturn schwingt seinen Ring als Hula-Hoop-Reifen und schenkt dem kleinen Mond einen passenden |
+| [`schneckenplatte`](vorschau/silvester/schneckenplatte_64x16_vorschau.gif) | Silvester | Die Schallplatte zerbricht, da legt sich die Schnecke mit ihrem runden Haus auf den Plattenspieler, und alle tanzen weiter |
+| [`brummkreisel`](vorschau/silvester/brummkreisel_64x16_vorschau.gif) | Silvester | Maus pumpt den bunten Kreisel an, dem Kater wird schwindelig, und um Mitternacht hebt der Kreisel mit ihr ab |
+| [`besenblume`](vorschau/silvester/besenblume_64x16_vorschau.gif) | Silvester | Schornsteinfeger zieht seinen Besen als Feuerwerksblume aus drei Schornsteinen, aus dem vierten kommt die verschlafene Eule |
+| [`tablettpinguin`](vorschau/silvester/tablettpinguin_64x16_vorschau.gif) | Silvester | Pinguin rutscht als Kellner aus, schlittert den fliegenden Gläsern hinterher und fängt alle auf dem Tablett wieder auf |
+| [`aufklappbuch`](vorschau/silvester/aufklappbuch_64x16_vorschau.gif) | Silvester | Maus blättert im Klappbuch, erst steht ein Haus auf, dann ein Schiff, dann eine Rakete, die aus dem Buch heraus in den Himmel fliegt |
 
 ## Protokoll der Matrix
 

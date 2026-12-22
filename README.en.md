@@ -1511,6 +1511,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneesumo`](vorschau/winter/schneesumo_64x16_vorschau.gif) | Winter | two fat snowmen wrestle sumo and out of the snow cloud comes a single one with two heads |
 | [`pfannkuchenmond`](vorschau/winter/pfannkuchenmond_64x16_vorschau.gif) | Winter | a bear tosses his pancake so high that it sticks to the sky and the moon lands in the pan instead |
 | [`nordpolstange`](vorschau/winter/nordpolstange_64x16_vorschau.gif) | Winter | the pole at the North Pole is a candy cane; the polar bear licks it up, puts the golden ball on his head and becomes the pole himself |
+| [`papageienlicht`](vorschau/silvester/papageienlicht_64x16_vorschau.gif) | New Year's Eve | a parrot spreads its wings in front of the lighthouse lamp and a rainbow sweeps over the sea instead of the white beam |
+| [`wetterfrosch`](vorschau/silvester/wetterfrosch_64x16_vorschau.gif) | New Year's Eve | a frog climbs the ladder in its jar, the weather outside changes with every rung, and at the very top the fireworks go off |
+| [`huetchenspiel`](vorschau/silvester/huetchenspiel_64x16_vorschau.gif) | New Year's Eve | the cat looks for the mouse under three party hats while she is already sitting under the one on his head |
+| [`kleinwagen`](vorschau/silvester/kleinwagen_64x16_vorschau.gif) | New Year's Eve | a mouse, a hare, a bear and finally an elephant climb out of a tiny car, and the elephant carries it on his trunk |
+| [`hulasaturn`](vorschau/silvester/hulasaturn_64x16_vorschau.gif) | New Year's Eve | Saturn swings his ring like a hula hoop and gives the little moon one that fits |
+| [`schneckenplatte`](vorschau/silvester/schneckenplatte_64x16_vorschau.gif) | New Year's Eve | the record breaks, so the snail lies down on the turntable with her round shell and everyone dances on |
+| [`brummkreisel`](vorschau/silvester/brummkreisel_64x16_vorschau.gif) | New Year's Eve | a mouse pumps up the colourful spinning top, the cat gets dizzy and at midnight the top takes off with her |
+| [`besenblume`](vorschau/silvester/besenblume_64x16_vorschau.gif) | New Year's Eve | a chimney sweep pulls his brush out of three chimneys as a firework flower, and out of the fourth comes a sleepy owl |
+| [`tablettpinguin`](vorschau/silvester/tablettpinguin_64x16_vorschau.gif) | New Year's Eve | a penguin waiter slips, slides after the flying glasses and catches every one of them on his tray |
+| [`aufklappbuch`](vorschau/silvester/aufklappbuch_64x16_vorschau.gif) | New Year's Eve | a mouse leafs through a pop-up book: first a house, then a ship, then a rocket that flies right out of the book |
 
 ## Matrix protocol
 
