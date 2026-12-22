@@ -73,8 +73,7 @@ def kerze(bild, f, x, y, n):
 
 
 def pinguin(bild, f, x, y):
-    unten = min(len(PINGUIN), len(PINGUIN))
-    z = list(PINGUIN[:unten])
+    z = list(PINGUIN)
     zu = f % 50 in (30, 31, 32) or f >= SINGT and (f // 20) % 2
     if zu:
         z[2] = ".bwwbwwb."
@@ -89,13 +88,12 @@ def extra(bild, f, leer):
     x, y = wo(f)
     x, y = round(x), round(y)
     traegt = f >= DRIN
-    ky = y - 4 if traegt else 11
+    ky = y - 4 + round(3 * (1 - weich(f, DRIN, DRIN + 9))) if traegt else 11   # er zieht ihn sich hoch um den Bauch
     kx = x if traegt else KRANZX
     if f >= PLATSCH:
-        ky = min(ky, SEE - 1 + (0 if y < 16 else 0) + (y - 15))
-    kranz(bild, f, kx, ky - 0, False)
+        ky = min(ky, SEE - 1 + y - 15)
+    kranz(bild, f, kx, ky, False)
     if f >= PLATSCH:                                    # im Wasser sieht man nur die obere Hälfte
-        z = 11 - (y - (SEE + 1))
         alt = [list(r) for r in bild.px]
         pinguin(bild, f, x, y)
         for yy in range(SEE + 1, 16):
@@ -121,7 +119,7 @@ def extra(bild, f, leer):
             ry = round(16 - 8 * hoch) + (1 if (f // 14 + k) % 2 else 0)
             for dy, r in enumerate(ROBBE):
                 if ry + dy <= SEE + 1:
-                    bild.figur(ziel - 4 + (0 if k == 0 else 0), ry + dy, [r], R, spiegeln=k == 1)
+                    bild.figur(ziel - 4, ry + dy, [r], R, spiegeln=k == 1)
 
 
 bilder = szene("kammer", [], [eff("frage", SIEHT, 18, 13, 2), eff("herz", DRIN + 2, 16, 32, 5), eff("note", SINGT, 24, 54, 3), eff("note", SINGT + 26, 24, 34, 3), eff("note", SINGT + 50, 24, 56, 3)], ende=ENDE, hinten=hinten, extra=extra)

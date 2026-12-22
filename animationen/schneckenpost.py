@@ -18,12 +18,13 @@ S = {"h": HAUS, "g": HAUS_D, "l": LEIB, "d": LEIB_D, "a": AUGE, "k": (225, 100, 
 HASE = [".w...w.", ".wp.pw.", ".wp.pw.", ".wwwww.", "wwkwkww", "wwwpwww", ".wwwww.", ".wwwww.", "wwwwwww"]
 HF = {"w": (255, 255, 255), "p": (255, 150, 170), "k": (20, 16, 40)}
 BODEN = 13
-TAUT, FRUEHLING, DA, OEFFNET, GIBT, HAT, MUETZE, ENDE = 66, 116, 124, 130, 144, 156, 168, 226
+TAUT, FRUEHLING, DA, OEFFNET, GIBT, HAT, MUETZE, ENDE = 66, 116, 124, 130, 144, 156, 168, 232
 FARBEN = [(255, 80, 120), (255, 225, 60), (255, 140, 40), (190, 110, 255)]
 
 
 def fruehling(f):
-    return weich(f, TAUT, FRUEHLING)
+    """0 = Winter, 1 = Frühling; ganz am Ende wird es wieder Winter, damit die Runde schließt."""
+    return weich(f, TAUT, FRUEHLING) - weich(f, ENDE - 22, ENDE - 8)
 
 
 def hintergrund(b, p):
@@ -51,14 +52,14 @@ def hinten(bild, f, leer):
     p = fruehling(f)
     hintergrund(bild, p)
     haus(bild, p, f >= OEFFNET)
-    hintergrund(leer, 0 if f < ENDE // 2 else 1)
-    haus(leer, 0 if f < ENDE // 2 else 1, False)
+    hintergrund(leer, 0)
+    haus(leer, 0, False)
 
 
 def blumen(bild, f):
     for n, x in enumerate((3, 12, 20, 29, 37, 45)):
         t = TAUT + 26 + 9 * n
-        h = min(4, max(0, (f - t) // 5))
+        h = min(4, max(0, (f - t) // 5), max(0, (ENDE - 8 - f) // 3))
         if not h:
             continue
         bild.rechteck(x, BODEN - h + 1, 1, h, WIESE_D)

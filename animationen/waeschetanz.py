@@ -18,11 +18,12 @@ FRIERT, STEIF, SPRINGT, UNTEN, BEUGT, TANZT, SONNE, WEICH, HAUFEN, ENDE = 26, 52
 
 
 def hinten(bild, f, leer):
-    p = round(5 * weich(f, SONNE - 8, WEICH)) / 5
-    for b, q in ((bild, p), (leer, 0 if f < ENDE // 2 else 1)):
+    nacht = weich(f, ENDE - 26, ENDE - 8)               # am Ende geht die Sonne wieder unter, damit die Runde schließt
+    p = round(5 * (weich(f, SONNE - 8, WEICH) - nacht)) / 5
+    for b, q in ((bild, p), (leer, 0)):
         b.rechteck(0, 0, 64, 14, mischen(NACHT, TAG, q))
         if q > 0:
-            scheibe(b, 57, 14 - 10 * (weich(f, SONNE - 4, WEICH) if b is bild else 1), 3.1, (255, 225, 70))
+            scheibe(b, 57, 14 - 10 * (weich(f, SONNE - 4, WEICH) - nacht), 3.1, (255, 225, 70))
         b.rechteck(0, 14, 64, 1, SCHNEE)
         b.rechteck(0, 15, 64, 1, SCHATTEN)
         for x in (3, 61):
