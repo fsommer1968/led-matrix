@@ -1524,6 +1524,36 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`besenblume`](vorschau/silvester/besenblume_64x16_vorschau.gif) | Silvester | Schornsteinfeger zieht seinen Besen als Feuerwerksblume aus drei Schornsteinen, aus dem vierten kommt die verschlafene Eule |
 | [`tablettpinguin`](vorschau/silvester/tablettpinguin_64x16_vorschau.gif) | Silvester | Pinguin rutscht als Kellner aus, schlittert den fliegenden Gläsern hinterher und fängt alle auf dem Tablett wieder auf |
 | [`aufklappbuch`](vorschau/silvester/aufklappbuch_64x16_vorschau.gif) | Silvester | Maus blättert im Klappbuch, erst steht ein Haus auf, dann ein Schiff, dann eine Rakete, die aus dem Buch heraus in den Himmel fliegt |
+| [`briefvoegel`](vorschau/advent/briefvoegel_64x16_vorschau.gif) | Advent | Der volle Briefkasten lässt seine Wunschzettel frei, sie bekommen Flügel und lassen sich beim Weihnachtsmann auf Mütze und Armen nieder |
+| [`kugelschlange`](vorschau/advent/kugelschlange_64x16_vorschau.gif) | Advent | Lange gelbe Schlange verschluckt vier Christbaumkugeln, ringelt sich um den kahlen Baum und leuchtet als Lichterkette |
+| [`greifautomat`](vorschau/advent/greifautomat_64x16_vorschau.gif) | Advent | Die Klaue des Greifautomaten verliert den Teddy zweimal, beim dritten Mal hält er sich selbst fest und kommt zum Kind |
+| [`langer_baum`](vorschau/advent/langer_baum_64x16_vorschau.gif) | Advent | Kleine Lok zieht einen Christbaum, der nicht aufhören will, aufgestellt reicht er bis zum Mond, der sich als Kugel daran hängt |
+| [`faltvogel`](vorschau/advent/faltvogel_64x16_vorschau.gif) | Advent | Maus faltet Goldpapier zu Hut, Schiff und Vogel, der Vogel fliegt los und setzt sich als Spitze auf den Christbaum |
+| [`lamabaum`](vorschau/weihnachten/lamabaum_64x16_vorschau.gif) | Weihnachten | Lama spuckt die bunten Kugeln genau an den Christbaum, der Stern landet dem Wichtel auf der Mütze |
+| [`wuermchenstern`](vorschau/weihnachten/wuermchenstern_64x16_vorschau.gif) | Weihnachten | Eine Wolke verdeckt den Stern, da bilden Glühwürmchen einen neuen und führen die drei Könige zum Stall |
+| [`kreiderentier`](vorschau/weihnachten/kreiderentier_64x16_vorschau.gif) | Weihnachten | Kind malt ein Rentier an die Tafel und vergisst ein Bein, es kippt um, bekommt das vierte und springt aus der Tafel |
+| [`kugelbahn`](vorschau/weihnachten/kugelbahn_64x16_vorschau.gif) | Weihnachten | Goldene Kugel rollt die Girlande am Christbaum hinunter, knipst die Lichter an und fliegt von der Schanze auf die Spitze |
+| [`dosentelefon`](vorschau/weihnachten/dosentelefon_64x16_vorschau.gif) | Weihnachten | Kind spricht seinen Wunsch ins Dosentelefon, an derselben Schnur kommt vom Weihnachtsmann ein Päckchen zurück |
+| [`spechttopf`](vorschau/winter/spechttopf_64x16_vorschau.gif) | Winter | Der Specht klopft dem Hasen dreimal Schnee auf den Kopf, da setzt sich der Hase einen Topf auf, und der Specht trommelt darauf |
+| [`schwarmfisch`](vorschau/winter/schwarmfisch_64x16_vorschau.gif) | Winter | Kleine Fische werden gejagt und bilden zusammen einen riesigen Fisch, vor dem der große flieht |
+| [`postkartenstrand`](vorschau/winter/postkartenstrand_64x16_vorschau.gif) | Winter | Pinguin springt in eine Postkarte mit Palme und Sonne, wird rot und rettet sich dampfend zurück in den Schnee |
+| [`koalabaum`](vorschau/winter/koalabaum_64x16_vorschau.gif) | Winter | Koala sucht etwas zum Umarmen, Tanne, Laterne und Schneemann taugen nicht, da nimmt ihn das Kind auf den Arm |
+| [`bettmonster`](vorschau/winter/bettmonster_64x16_vorschau.gif) | Winter | Unter dem Bett leuchten zwei Augen, doch das Monster friert nur, das Kind hebt die Decke, und beide schlafen ein |
+| [`drachentausch`](vorschau/winter/drachentausch_64x16_vorschau.gif) | Winter | Kind lässt den Papierdrachen steigen, eine Böe dreht alles um, nun hält der Drache die Schnur und das Kind fliegt |
+| [`schneewaffel`](vorschau/winter/schneewaffel_64x16_vorschau.gif) | Winter | Kind fängt Schnee in der Eiswaffel, das Nordlicht färbt die Kugeln bunt, und der Hund schleckt als Erster |
+| [`maulwurfjagd`](vorschau/winter/maulwurfjagd_64x16_vorschau.gif) | Winter | Der Maulwurf schaut immer aus dem falschen Schneehügel, bis er den schwindeligen Hund auf dem Kopf trägt |
+| [`eisbogen`](vorschau/winter/eisbogen_64x16_vorschau.gif) | Winter | Der Wasserstrahl des Elefanten gefriert in der Luft zum Bogen, und die Mäuse rutschen darauf hinunter |
+| [`drahtnoten`](vorschau/winter/drahtnoten_64x16_vorschau.gif) | Winter | Vögel sitzen wie Noten auf fünf Drähten, die Maus spielt sie auf der Flöte, bis die dicke Eule landet |
+| [`hochrad`](vorschau/silvester/hochrad_64x16_vorschau.gif) | Silvester | Maus fährt Hochrad, das große Rad löst sich, rollt in den Himmel und platzt als riesiges Feuerrad |
+| [`hahnensonne`](vorschau/silvester/hahnensonne_64x16_vorschau.gif) | Silvester | Der Hahn kräht zu früh und weckt mitten in der Nacht die Sonne, verlegen schiebt er sie wieder hinunter |
+| [`kartenpaar`](vorschau/silvester/kartenpaar_64x16_vorschau.gif) | Silvester | Herzkönig und Herzdame springen aus ihren Karten und tanzen, dann landen beide in derselben Karte |
+| [`mondpumpe`](vorschau/silvester/mondpumpe_64x16_vorschau.gif) | Silvester | Maus pumpt die Mondsichel zum Vollmond auf, ein Stoß zu viel, und er saust pfeifend über den Himmel |
+| [`roter_knopf`](vorschau/silvester/roter_knopf_64x16_vorschau.gif) | Silvester | Bei jedem Druck auf den roten Knopf ändert sich die Welt, grüner Mond, rosa Schnee, Dunkelheit, zuletzt das ganze Feuerwerk |
+| [`siebsterne`](vorschau/silvester/siebsterne_64x16_vorschau.gif) | Silvester | Im Keller ohne Fenster stülpt die große Maus ein Nudelsieb über die Lampe, und bunte Sterne wandern über die Wand |
+| [`haeusertanz`](vorschau/silvester/haeusertanz_64x16_vorschau.gif) | Silvester | Um Mitternacht tanzen die Häuser, am Morgen steht das kleinste auf dem Dach |
+| [`drachenobst`](vorschau/silvester/drachenobst_64x16_vorschau.gif) | Silvester | Drache speit nach Paprika rot, nach Zitrone gelb, nach Blaubeere blau und nach dem ganzen Korb ein Feuerwerk |
+| [`luftschlangenmumie`](vorschau/silvester/luftschlangenmumie_64x16_vorschau.gif) | Silvester | Eine Mumie aus Luftschlangen erschreckt die Mäuse, die kleinste zieht am Ende, und heraus kommt der schwindelige Hund |
+| [`zerrspiegel`](vorschau/silvester/zerrspiegel_64x16_vorschau.gif) | Silvester | Vor den Zerrspiegeln wird der Kater erst dünn, dann dick, und vor der riesigen Spiegelmaus läuft er davon |
 
 ## Protokoll der Matrix
 

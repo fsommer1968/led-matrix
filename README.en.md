@@ -1521,6 +1521,36 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`besenblume`](vorschau/silvester/besenblume_64x16_vorschau.gif) | New Year's Eve | a chimney sweep pulls his brush out of three chimneys as a firework flower, and out of the fourth comes a sleepy owl |
 | [`tablettpinguin`](vorschau/silvester/tablettpinguin_64x16_vorschau.gif) | New Year's Eve | a penguin waiter slips, slides after the flying glasses and catches every one of them on his tray |
 | [`aufklappbuch`](vorschau/silvester/aufklappbuch_64x16_vorschau.gif) | New Year's Eve | a mouse leafs through a pop-up book: first a house, then a ship, then a rocket that flies right out of the book |
+| [`briefvoegel`](vorschau/advent/briefvoegel_64x16_vorschau.gif) | Advent | the crammed letterbox sets its wish lists free: they grow wings and settle on Santa's cap and arms like birds |
+| [`kugelschlange`](vorschau/advent/kugelschlange_64x16_vorschau.gif) | Advent | a long yellow snake swallows four baubles, winds around the bare tree and glows like a string of lights |
+| [`greifautomat`](vorschau/advent/greifautomat_64x16_vorschau.gif) | Advent | the claw machine drops the teddy twice; the third time he holds on himself and gets to the child |
+| [`langer_baum`](vorschau/advent/langer_baum_64x16_vorschau.gif) | Advent | a little engine hauls a tree that never seems to end; once upright it reaches the moon, which hangs itself on as a bauble |
+| [`faltvogel`](vorschau/advent/faltvogel_64x16_vorschau.gif) | Advent | a mouse folds gold paper into a hat, a boat and a bird, which flies off and perches as the tree topper |
+| [`lamabaum`](vorschau/weihnachten/lamabaum_64x16_vorschau.gif) | Christmas | a llama spits the baubles right onto the tree, and the star lands on the elf's cap |
+| [`wuermchenstern`](vorschau/weihnachten/wuermchenstern_64x16_vorschau.gif) | Christmas | a cloud hides the star, so fireflies form a new one and lead the three kings to the stable |
+| [`kreiderentier`](vorschau/weihnachten/kreiderentier_64x16_vorschau.gif) | Christmas | a child draws a reindeer on the blackboard but forgets a leg; it topples, gets its fourth and leaps out of the board |
+| [`kugelbahn`](vorschau/weihnachten/kugelbahn_64x16_vorschau.gif) | Christmas | a golden ball rolls down the garland, switches on the lights and flies off the ramp to the top of the tree |
+| [`dosentelefon`](vorschau/weihnachten/dosentelefon_64x16_vorschau.gif) | Christmas | a child speaks a wish into a tin-can phone, and a parcel from Santa slides back along the same string |
+| [`spechttopf`](vorschau/winter/spechttopf_64x16_vorschau.gif) | Winter | a woodpecker knocks snow onto the hare three times, so the hare puts on a pot, and the woodpecker drums on it |
+| [`schwarmfisch`](vorschau/winter/schwarmfisch_64x16_vorschau.gif) | Winter | hunted little fish form one giant fish together, and the big one flees |
+| [`postkartenstrand`](vorschau/winter/postkartenstrand_64x16_vorschau.gif) | Winter | a penguin hops into a postcard with palm and sun, turns red and escapes steaming back into the snow |
+| [`koalabaum`](vorschau/winter/koalabaum_64x16_vorschau.gif) | Winter | a koala looks for something to hug; fir, lamp post and snowman won't do, then a child picks him up |
+| [`bettmonster`](vorschau/winter/bettmonster_64x16_vorschau.gif) | Winter | two eyes glow under the bed, but the monster is only cold; the child lifts the blanket and both fall asleep |
+| [`drachentausch`](vorschau/winter/drachentausch_64x16_vorschau.gif) | Winter | a child flies a kite, a gust turns everything around, and now the kite holds the string while the child flies |
+| [`schneewaffel`](vorschau/winter/schneewaffel_64x16_vorschau.gif) | Winter | a child catches snow in an ice-cream cone, the northern lights colour the scoops, and the dog gets the first lick |
+| [`maulwurfjagd`](vorschau/winter/maulwurfjagd_64x16_vorschau.gif) | Winter | the mole always pops out of the wrong snow heap, until it carries the dizzy dog on its head |
+| [`eisbogen`](vorschau/winter/eisbogen_64x16_vorschau.gif) | Winter | the elephant's jet of water freezes into an arch in mid-air, and the mice slide down it |
+| [`drahtnoten`](vorschau/winter/drahtnoten_64x16_vorschau.gif) | Winter | birds sit on five wires like notes, and a mouse plays them on the flute until the fat owl lands |
+| [`hochrad`](vorschau/silvester/hochrad_64x16_vorschau.gif) | New Year's Eve | a mouse rides a penny-farthing; the big wheel comes loose, rolls into the sky and bursts into a giant Catherine wheel |
+| [`hahnensonne`](vorschau/silvester/hahnensonne_64x16_vorschau.gif) | New Year's Eve | the rooster crows too early and wakes the sun in the middle of the night, then sheepishly pushes it back down |
+| [`kartenpaar`](vorschau/silvester/kartenpaar_64x16_vorschau.gif) | New Year's Eve | the king and queen of hearts jump out of their cards and dance, then both end up in the same card |
+| [`mondpumpe`](vorschau/silvester/mondpumpe_64x16_vorschau.gif) | New Year's Eve | a mouse pumps the crescent up to a full moon; one stroke too many and it whizzes across the sky |
+| [`roter_knopf`](vorschau/silvester/roter_knopf_64x16_vorschau.gif) | New Year's Eve | every press of the red button changes the world: green moon, pink snow, darkness and finally all the fireworks at once |
+| [`siebsterne`](vorschau/silvester/siebsterne_64x16_vorschau.gif) | New Year's Eve | in a cellar without windows the big mouse puts a colander over the lamp, and coloured stars wander across the wall |
+| [`haeusertanz`](vorschau/silvester/haeusertanz_64x16_vorschau.gif) | New Year's Eve | the houses dance at midnight, and in the morning the smallest one is standing on its roof |
+| [`drachenobst`](vorschau/silvester/drachenobst_64x16_vorschau.gif) | New Year's Eve | a dragon breathes red after a pepper, yellow after a lemon, blue after a blueberry and fireworks after the whole basket |
+| [`luftschlangenmumie`](vorschau/silvester/luftschlangenmumie_64x16_vorschau.gif) | New Year's Eve | a mummy made of streamers scares the mice; the smallest pulls one end and out comes the dizzy dog |
+| [`zerrspiegel`](vorschau/silvester/zerrspiegel_64x16_vorschau.gif) | New Year's Eve | in the funhouse mirrors the cat turns thin, then fat, and runs from the mouse's giant reflection |
 
 ## Matrix protocol
 
