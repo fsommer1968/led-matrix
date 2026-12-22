@@ -1494,6 +1494,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`aufziehmaus`](vorschau/silvester/aufziehmaus_64x16_vorschau.gif) | Silvester | Die echte Maus zieht die Blechmaus am Schlüssel auf, und als sie selbst müde wird, dreht die Blechmaus an ihrem Schwanz |
 | [`dinotanz`](vorschau/silvester/dinotanz_64x16_vorschau.gif) | Silvester | Um Mitternacht tanzt das Dinosaurierskelett im Museum, und als die Maus nachschaut, verrät es nur das Partyhütchen |
 | [`waschtrommel`](vorschau/silvester/waschtrommel_64x16_vorschau.gif) | Silvester | Die bunten Socken kreisen immer schneller, bis hinter dem Fenster der Waschmaschine ein Feuerwerk sprüht und der Kater Socken auf den Ohren hat |
+| [`zuckerzebra`](vorschau/advent/zuckerzebra_64x16_vorschau.gif) | Advent | Zebra schleckt an der großen Zuckerstange, bei jedem Schleck wandert ein roter Streifen auf sein Fell, am Ende schleckt die Maus am Zebra |
+| [`geweihgirlande`](vorschau/advent/geweihgirlande_64x16_vorschau.gif) | Advent | Rentier hat nur zwei winzige Stummel, die Maus hängt Kugeln daran, und das Geweih wächst vor Freude voller Kugeln über das ganze Bild |
+| [`mondbaum`](vorschau/advent/mondbaum_64x16_vorschau.gif) | Advent | Astronaut stellt auf dem Mond einen Christbaum auf, und die aufgehende Erde setzt sich als Kugel auf die Spitze |
+| [`sternbergwerk`](vorschau/advent/sternbergwerk_64x16_vorschau.gif) | Advent | Wichtel hackt goldene Sterne aus dem Berg in seinen Wagen, draußen kippt der Wagen um, und die Sterne fliegen an den leeren Himmel |
+| [`wandrentier`](vorschau/advent/wandrentier_64x16_vorschau.gif) | Advent | Rentierkopf an der Stubenwand stibitzt Kekse, und draußen im Schnee steht das ganze Rentier, das nur den Kopf durch die Wand gesteckt hat |
+| [`kehrseite`](vorschau/weihnachten/kehrseite_64x16_vorschau.gif) | Weihnachten | Stolzer Christbaum dreht sich um und ist hinten ganz kahl, da schmückt ihm die Maus auch die Rückseite |
+| [`katzenkopie`](vorschau/weihnachten/katzenkopie_64x16_vorschau.gif) | Weihnachten | Wichtel kopiert sein einziges Geschenk, da springt der Kater auf den Kopierer, und lauter Kater laufen heraus |
+| [`schleifenwichtel`](vorschau/weihnachten/schleifenwichtel_64x16_vorschau.gif) | Weihnachten | Der letzte Karton bekommt Arme und Beine, wickelt den Wichtel in rotes Papier und stellt ihn mit Schleife unter den Christbaum |
+| [`kranzkarussell`](vorschau/weihnachten/kranzkarussell_64x16_vorschau.gif) | Weihnachten | Drei Mäuse hängen am Adventskranz, der Kater stupst ihn an, und sie fliegen im Kreis wie im Kettenkarussell, bis dem Kater schwindelig ist |
+| [`schattenbaum`](vorschau/weihnachten/schattenbaum_64x16_vorschau.gif) | Weihnachten | Maus mit winzigem Zweiglein holt die Laterne, und an der Wand wächst sein Schatten zu einem riesigen Christbaum voller Glühwürmchen |
 
 ## Protokoll der Matrix
 

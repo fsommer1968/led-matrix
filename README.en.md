@@ -1491,6 +1491,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`aufziehmaus`](vorschau/silvester/aufziehmaus_64x16_vorschau.gif) | New Year's Eve | The real mouse winds up the tin mouse, and when she gets tired herself, the tin mouse cranks her tail |
 | [`dinotanz`](vorschau/silvester/dinotanz_64x16_vorschau.gif) | New Year's Eve | At midnight the dinosaur skeleton dances in the museum, and when the mouse checks, only the party hat gives it away |
 | [`waschtrommel`](vorschau/silvester/waschtrommel_64x16_vorschau.gif) | New Year's Eve | The colourful socks spin faster until fireworks burst behind the washing machine window and the cat wears socks on his ears |
+| [`zuckerzebra`](vorschau/advent/zuckerzebra_64x16_vorschau.gif) | Advent | a zebra licks the big candy cane and with every lick a red stripe moves onto its coat, until the mouse licks the zebra |
+| [`geweihgirlande`](vorschau/advent/geweihgirlande_64x16_vorschau.gif) | Advent | a reindeer with two tiny stubs gets a bauble on each and is so happy that its antlers grow across the whole picture, full of baubles |
+| [`mondbaum`](vorschau/advent/mondbaum_64x16_vorschau.gif) | Advent | an astronaut puts up a Christmas tree on the moon and the rising Earth settles on its tip |
+| [`sternbergwerk`](vorschau/advent/sternbergwerk_64x16_vorschau.gif) | Advent | an elf mines golden stars into his cart; outside it tips over and the stars fly up into the empty sky |
+| [`wandrentier`](vorschau/advent/wandrentier_64x16_vorschau.gif) | Advent | the reindeer head on the wall steals cookies, and outside stands the whole reindeer that simply stuck its head through |
+| [`kehrseite`](vorschau/weihnachten/kehrseite_64x16_vorschau.gif) | Christmas | a proud Christmas tree turns around and its back is bare, so the mouse decorates that side too |
+| [`katzenkopie`](vorschau/weihnachten/katzenkopie_64x16_vorschau.gif) | Christmas | an elf photocopies his only present, then the cat jumps on the glass and one cat after another walks out |
+| [`schleifenwichtel`](vorschau/weihnachten/schleifenwichtel_64x16_vorschau.gif) | Christmas | the last box grows arms and legs, wraps the elf in red paper and puts him under the tree with a bow |
+| [`kranzkarussell`](vorschau/weihnachten/kranzkarussell_64x16_vorschau.gif) | Christmas | three mice hang from the Advent wreath, the cat gives it a push and they fly round like on a chairoplane until the cat is dizzy |
+| [`schattenbaum`](vorschau/weihnachten/schattenbaum_64x16_vorschau.gif) | Christmas | a mouse with a tiny twig fetches her lantern and its shadow grows into a huge Christmas tree full of fireflies |
 
 ## Matrix protocol
 
