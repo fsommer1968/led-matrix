@@ -1411,6 +1411,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`deckenbeine`](vorschau/weihnachten/deckenbeine_64x16_vorschau.gif) | Christmas | four reindeer legs break through the ceiling, the child puts colourful socks on them, and four presents drop down in return |
 | [`sternstoeckchen`](vorschau/weihnachten/sternstoeckchen_64x16_vorschau.gif) | Christmas | instead of the stick the dog brings the shepherd a glowing star, which finds its place above the stable |
 | [`elefantenpaket`](vorschau/weihnachten/elefantenpaket_64x16_vorschau.gif) | Christmas | the parcel with ears and a trunk really holds an elephant, but he is only the messenger with a tiny present |
+| [`mammutpony`](vorschau/winter/mammutpony_64x16_vorschau.gif) | Winter | the mammoth keeps bumping into things until the mouse ties the hair out of its eyes with a red bow |
+| [`schalnudel`](vorschau/winter/schalnudel_64x16_vorschau.gif) | Winter | the goat slurps up the snowman's scarf like a noodle until the two touch noses |
+| [`reissverschluss`](vorschau/winter/reissverschluss_64x16_vorschau.gif) | Winter | the mouse opens a zip in the snow, and underneath the bear is already asleep in green spring |
+| [`gefrorene_noten`](vorschau/winter/gefrorene_noten_64x16_vorschau.gif) | Winter | the bird's notes freeze into blocks of ice in mid-air until the sun comes out and they all sound at once |
+| [`eiswagen`](vorschau/winter/eiswagen_64x16_vorschau.gif) | Winter | the melting snowman climbs into the ice cream van and rides happily through the flowers |
+| [`wanderloch`](vorschau/winter/wanderloch_64x16_vorschau.gif) | Winter | the penguin tucks his ice hole under his wing, puts it down elsewhere and pulls it shut behind him |
+| [`ameisenbett`](vorschau/winter/ameisenbett_64x16_vorschau.gif) | Winter | tiny ants carry the snoring bear out of the snow into his warm cave and tuck him in |
+| [`kugelschnecke`](vorschau/winter/kugelschnecke_64x16_vorschau.gif) | Winter | the snail rolls over the sleeping hare as a snowball and wins the race |
+| [`windhose`](vorschau/winter/windhose_64x16_vorschau.gif) | Winter | a little whirlwind borrows trousers and a hat from the washing line and dances through the snow |
+| [`hausmuetze`](vorschau/winter/hausmuetze_64x16_vorschau.gif) | Winter | the little house shivers in the snowstorm until a child and a dog give it a giant bobble hat |
 
 ## Matrix protocol
 

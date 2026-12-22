@@ -1414,6 +1414,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`deckenbeine`](vorschau/weihnachten/deckenbeine_64x16_vorschau.gif) | Weihnachten | Vier Rentierbeine brechen durch die Stubendecke, das Kind zieht ihnen bunte Socken an, und zum Dank fallen vier Päckchen herunter |
 | [`sternstoeckchen`](vorschau/weihnachten/sternstoeckchen_64x16_vorschau.gif) | Weihnachten | Der Hund bringt dem Hirten statt des Stöckchens einen leuchtenden Stern, und der findet seinen Platz über dem Stall |
 | [`elefantenpaket`](vorschau/weihnachten/elefantenpaket_64x16_vorschau.gif) | Weihnachten | Im Paket mit Ohren und Rüssel steckt wirklich ein Elefant, doch er ist nur der Bote für ein winziges Päckchen |
+| [`mammutpony`](vorschau/winter/mammutpony_64x16_vorschau.gif) | Winter | Das Mammut läuft überall dagegen, bis ihm die Maus die Haare mit einer roten Schleife aus den Augen bindet |
+| [`schalnudel`](vorschau/winter/schalnudel_64x16_vorschau.gif) | Winter | Die Ziege schlürft den Schal des Schneemanns auf wie eine Nudel, bis sich beide an der Nase berühren |
+| [`reissverschluss`](vorschau/winter/reissverschluss_64x16_vorschau.gif) | Winter | Die Maus zieht einen Reißverschluss im Schnee auf, und darunter schläft der Bär schon im grünen Frühling |
+| [`gefrorene_noten`](vorschau/winter/gefrorene_noten_64x16_vorschau.gif) | Winter | Die Noten des Vogels gefrieren in der Luft zu Eisklötzen, bis die Sonne kommt und alle auf einmal klingen |
+| [`eiswagen`](vorschau/winter/eiswagen_64x16_vorschau.gif) | Winter | Der schmelzende Schneemann steigt in den Eiswagen und fährt vergnügt durch die Blumenwiese |
+| [`wanderloch`](vorschau/winter/wanderloch_64x16_vorschau.gif) | Winter | Der Pinguin klemmt sich sein Eisloch unter den Flügel, legt es woanders hin und zieht es hinter sich zu |
+| [`ameisenbett`](vorschau/winter/ameisenbett_64x16_vorschau.gif) | Winter | Winzige Ameisen tragen den schnarchenden Bären aus dem Schnee in seine warme Höhle und decken ihn zu |
+| [`kugelschnecke`](vorschau/winter/kugelschnecke_64x16_vorschau.gif) | Winter | Die Schnecke rollt als Schneeball über den schlafenden Hasen hinweg und gewinnt das Rennen |
+| [`windhose`](vorschau/winter/windhose_64x16_vorschau.gif) | Winter | Ein kleiner Wirbelwind leiht sich Hose und Hut von der Wäscheleine und tanzt damit durch den Schnee |
+| [`hausmuetze`](vorschau/winter/hausmuetze_64x16_vorschau.gif) | Winter | Das kleine Haus bibbert im Schneesturm, bis Kind und Hund ihm eine riesige Bommelmütze aufsetzen |
 
 ## Protokoll der Matrix
 
