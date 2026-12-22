@@ -1222,6 +1222,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`drachenballon`](vorschau/silvester/drachenballon_64x16_vorschau.gif) | New Year's Eve | the little dragon's hot breath makes the balloon grow and grow, it lifts him over the village into the fireworks, then he whizzes back in zigzags |
 | [`glaeserklang`](vorschau/silvester/glaeserklang_64x16_vorschau.gif) | New Year's Eve | the mouse taps five glasses with a spoon, a coloured bubble rises from each, and in the end they all burst at once as fireworks |
 | [`mondtroete`](vorschau/silvester/mondtroete_64x16_vorschau.gif) | New Year's Eve | the child greets the moon with a party blower, and the moon unrolls his own right across the sky and tickles the child's nose with it |
+| [`kaugummi_nuss`](vorschau/advent/kaugummi_nuss_64x16_vorschau.gif) | Advent | the nutcracker cracks nut after nut until the mouse tosses him a pink ball and a huge bubble-gum bubble bursts all over his face |
+| [`kerzenhocker`](vorschau/advent/kerzenhocker_64x16_vorschau.gif) | Advent | the first Advent candle has burned right down, so the elf slides a parcel under it and all four shine at the same height |
+| [`kugelschirm`](vorschau/advent/kugelschirm_64x16_vorschau.gif) | Advent | the cat keeps shaking the snow globe until the little snowman inside opens an umbrella in time and sticks out his tongue |
+| [`bartleine`](vorschau/advent/bartleine_64x16_vorschau.gif) | Advent | the mouse stretches sleeping Santa's long beard across the room as a washing line, and when he laughs all the socks dance |
+| [`ersatzstern`](vorschau/advent/ersatzstern_64x16_vorschau.gif) | Advent | one bulb on the string of lights stays dark, so a little star climbs down from the sky and settles beaming into the gap |
+| [`baumschal`](vorschau/advent/baumschal_64x16_vorschau.gif) | Advent | the child winds a long red scarf around the shivering fir until it looks like a decorated Christmas tree and waves its branches |
 
 ## Matrix protocol
 

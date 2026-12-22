@@ -1225,6 +1225,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`drachenballon`](vorschau/silvester/drachenballon_64x16_vorschau.gif) | Silvester | der heiße Atem des kleinen Drachen macht den Luftballon immer größer, der hebt ihn über das Dorf bis ins Feuerwerk, dann zischt er im Zickzack zurück |
 | [`glaeserklang`](vorschau/silvester/glaeserklang_64x16_vorschau.gif) | Silvester | die Maus tippt fünf Gläser mit dem Löffel an, aus jedem steigt eine bunte Blase, und zuletzt zerplatzen alle zugleich als Feuerwerk |
 | [`mondtroete`](vorschau/silvester/mondtroete_64x16_vorschau.gif) | Silvester | das Kind grüßt den Mond mit der Papiertröte, da rollt der Mond seine eigene quer über den Himmel aus und kitzelt es damit an der Nase |
+| [`kaugummi_nuss`](vorschau/advent/kaugummi_nuss_64x16_vorschau.gif) | Advent | der Nussknacker knackt Nuss um Nuss, bis ihm die Maus eine rosa Kugel zuwirft und eine riesige Kaugummiblase in seinem Gesicht zerplatzt |
+| [`kerzenhocker`](vorschau/advent/kerzenhocker_64x16_vorschau.gif) | Advent | die erste Adventskerze ist schon ganz heruntergebrannt, da schiebt ihr der Wichtel ein Päckchen unter, und alle vier strahlen auf gleicher Höhe |
+| [`kugelschirm`](vorschau/advent/kugelschirm_64x16_vorschau.gif) | Advent | der Kater schüttelt die Schneekugel, bis der kleine Schneemann darin rechtzeitig einen Schirm aufspannt und ihm die Zunge herausstreckt |
+| [`bartleine`](vorschau/advent/bartleine_64x16_vorschau.gif) | Advent | die Maus spannt den langen Bart des schlafenden Weihnachtsmanns als Wäscheleine quer durch die Stube, und als er lacht, tanzen alle Socken mit |
+| [`ersatzstern`](vorschau/advent/ersatzstern_64x16_vorschau.gif) | Advent | ein Lämpchen der Lichterkette bleibt dunkel, da klettert ein kleiner Stern vom Himmel und setzt sich strahlend in die Lücke |
+| [`baumschal`](vorschau/advent/baumschal_64x16_vorschau.gif) | Advent | das Kind wickelt die frierende Tanne in einen langen roten Schal, bis sie wie ein geschmückter Christbaum aussieht und mit den Zweigen winkt |
 
 ## Protokoll der Matrix
 
