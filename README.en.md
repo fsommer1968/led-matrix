@@ -1361,6 +1361,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`froschkuss`](vorschau/winter/froschkuss_64x16_vorschau.gif) | Winter | the princess kisses the frozen frog free, he kisses her back, and suddenly she is a frog with a crown |
 | [`vogelkoffer`](vorschau/winter/vogelkoffer_64x16_vorschau.gif) | Winter | the suitcase is far too heavy for the little bird, because the mouse with the sunglasses is hiding inside |
 | [`spurenbild`](vorschau/winter/spurenbild_64x16_vorschau.gif) | Winter | mouse, hare and dog draw a huge smiling face in the snow with their tracks |
+| [`fledermausglocke`](vorschau/silvester/fledermausglocke_64x16_vorschau.gif) | New Year's Eve | the bat sleeps inside the big bell and becomes its clapper at midnight, after that it wears ear muffs |
+| [`kugelfisch`](vorschau/silvester/kugelfisch_64x16_vorschau.gif) | New Year's Eve | at the first bang the tiny pufferfish swells into a spiky ball, and the big shark flees in horror |
+| [`feuerwehrfontaene`](vorschau/silvester/feuerwehrfontaene_64x16_vorschau.gif) | New Year's Eve | the little fire engine puts out the fireworks by mistake and makes up for it with a rainbow fountain |
+| [`wuerfelkaefer`](vorschau/silvester/wuerfelkaefer_64x16_vorschau.gif) | New Year's Eve | the mouse only ever rolls a one, until ladybirds settle on the die and turn it into a six |
+| [`himmelswischer`](vorschau/silvester/himmelswischer_64x16_vorschau.gif) | New Year's Eve | after the fireworks the gnome wipes the smoky sky clean with a squeegee until moon and stars shine again |
+| [`kettenreaktion`](vorschau/silvester/kettenreaktion_64x16_vorschau.gif) | New Year's Eve | dominoes, a ball and a seesaw make the bell ring, and with its sound the fireworks go off |
+| [`klapperschlange`](vorschau/silvester/klapperschlange_64x16_vorschau.gif) | New Year's Eve | all the mice hide from the rattlesnake, but she only wants to shake the best beat of New Year's Eve |
+| [`funkenigel`](vorschau/silvester/funkenigel_64x16_vorschau.gif) | New Year's Eve | a spark settles on every spine of the hedgehog until it glitters like one giant sparkler |
+| [`karussellpferd`](vorschau/silvester/karussellpferd_64x16_vorschau.gif) | New Year's Eve | at midnight the white carousel horse jumps off its pole and gallops right through the fireworks |
+| [`stelzenmaus`](vorschau/silvester/stelzenmaus_64x16_vorschau.gif) | New Year's Eve | behind the big bears the mouse cannot see the fireworks, so it fetches stilts and lands in the best seat of all |
 
 ## Matrix protocol
 

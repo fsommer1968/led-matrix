@@ -1364,6 +1364,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`froschkuss`](vorschau/winter/froschkuss_64x16_vorschau.gif) | Winter | Die Prinzessin küsst den eingefrorenen Frosch frei, er küsst sie zurück, und schon ist sie selbst ein Frosch mit Krone |
 | [`vogelkoffer`](vorschau/winter/vogelkoffer_64x16_vorschau.gif) | Winter | Der Koffer ist dem kleinen Vogel viel zu schwer, denn darin sitzt die Maus mit der Sonnenbrille |
 | [`spurenbild`](vorschau/winter/spurenbild_64x16_vorschau.gif) | Winter | Maus, Hase und Hund malen mit ihren Spuren ein riesiges lachendes Gesicht in den Schnee |
+| [`fledermausglocke`](vorschau/silvester/fledermausglocke_64x16_vorschau.gif) | Silvester | Die Fledermaus schläft in der großen Glocke und wird um Mitternacht zum Klöppel, danach trägt sie Ohrenschützer |
+| [`kugelfisch`](vorschau/silvester/kugelfisch_64x16_vorschau.gif) | Silvester | Beim ersten Knall bläst sich der winzige Kugelfisch zur Stachelkugel auf, und der große Hai flieht entsetzt |
+| [`feuerwehrfontaene`](vorschau/silvester/feuerwehrfontaene_64x16_vorschau.gif) | Silvester | Die kleine Feuerwehr löscht versehentlich das Feuerwerk und spritzt zur Wiedergutmachung einen Regenbogen |
+| [`wuerfelkaefer`](vorschau/silvester/wuerfelkaefer_64x16_vorschau.gif) | Silvester | Die Maus würfelt immer nur eine Eins, da setzen sich Marienkäfer auf den Würfel und machen eine Sechs daraus |
+| [`himmelswischer`](vorschau/silvester/himmelswischer_64x16_vorschau.gif) | Silvester | Nach dem Feuerwerk wischt der Wichtel den verrauchten Himmel mit dem Fensterwischer blank, bis Mond und Sterne strahlen |
+| [`kettenreaktion`](vorschau/silvester/kettenreaktion_64x16_vorschau.gif) | Silvester | Dominosteine, Kugel und Wippe bringen die Glocke zum Klingen, und mit dem Ton platzt das Feuerwerk |
+| [`klapperschlange`](vorschau/silvester/klapperschlange_64x16_vorschau.gif) | Silvester | Vor der Klapperschlange verstecken sich alle Mäuse, doch sie rasselt nur den besten Takt der Silvesternacht |
+| [`funkenigel`](vorschau/silvester/funkenigel_64x16_vorschau.gif) | Silvester | Auf jedem Stachel des Igels bleibt ein Funke sitzen, bis er selbst wie eine riesige Wunderkerze glitzert |
+| [`karussellpferd`](vorschau/silvester/karussellpferd_64x16_vorschau.gif) | Silvester | Um Mitternacht springt das weiße Karussellpferd von seiner Stange und galoppiert mitten durch das Feuerwerk |
+| [`stelzenmaus`](vorschau/silvester/stelzenmaus_64x16_vorschau.gif) | Silvester | Hinter den großen Bären sieht die Maus nichts vom Feuerwerk, da holt sie Stelzen und landet auf dem besten Platz |
 
 ## Protokoll der Matrix
 
