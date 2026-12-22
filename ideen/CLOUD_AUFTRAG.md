@@ -19,7 +19,7 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
    gegen IDEEN.md, `animationen/` und `pi/plan_erzeugen.py` prüfen. Jede Idee ist eine kleine Geschichte mit Wendung,
    die ohne Text verständlich ist und mit den vorhandenen Figuren (`szene.bk.FIGUREN`) baubar ist. Keine Orte,
    keine echten Personen. Committen und pushen, dann weiter mit Schritt 5.
-5. Höchstens **sechs** offene Motive nehmen (bis einschließlich 30.12.2026 auf Wunsch **keine Höchstzahl**: alle offenen; von oben nach unten), dabei die Wochengrenze nicht überschreiten,
+5. Höchstens **sechs** offene Motive nehmen (bis einschließlich 30.12.2026 auf Wunsch höchstens **15**; von oben nach unten), dabei die Wochengrenze nicht überschreiten,
    und je ein Modul `animationen/NAME.py` schreiben.
 6. Bauen, messen, ansehen, nachbessern (siehe unten). Was nach zwei Nachbesserungen nicht gut aussieht: Modul,
    GIF und Vorschau löschen und in der IDEEN-Zeile `offen` durch `verworfen` ersetzen (Modellspalte bleibt).
@@ -111,3 +111,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 22.12.2026 04:57: abgelegt 12 (berg_niest, schwanzschal, robbe_am_haken, mondkonzert, eisschwan, kopftausch, eisgesicht, schafpulli, funkenstrauss, sanduhrwende, viertes_blatt, geweihballon), verworfen 0; zweiundzwanzigste Welle: noch 6 offen (867–872) (Woche jetzt 148, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 05:49: abgelegt 6 (kopfkreisel, mitternachtskueken, falsche_luftschlange, drachenballon, glaeserklang, mondtroete), verworfen 0; zweiundzwanzigste Welle damit abgeschlossen (30 abgelegt, 0 verworfen) (Woche jetzt 154, Grenze auf Wunsch aufgehoben)
 - 22.12.2026 06:05: auf ausdrücklichen Wunsch bis einschließlich 30.12.2026 keine Wochengrenze und keine Höchstzahl pro Lauf (bisher zwölf); die Laufsperre von 150 Minuten gilt ebenso lange. Stand: 154.
+- 22.12.2026 06:07: auf ausdrücklichen Wunsch bis einschließlich 30.12.2026 höchstens 15 Motive pro Lauf (statt keiner Höchstzahl); Wochengrenze bleibt so lange aufgehoben.
