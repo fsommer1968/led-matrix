@@ -113,3 +113,4 @@ nichts, was Kinder gefährlich nachmachen könnten (Eiszapfen, heißes Wasser, F
 - 22.12.2026 06:05: auf ausdrücklichen Wunsch bis einschließlich 30.12.2026 keine Wochengrenze und keine Höchstzahl pro Lauf (bisher zwölf); die Laufsperre von 150 Minuten gilt ebenso lange. Stand: 154.
 - 22.12.2026 06:07: auf ausdrücklichen Wunsch bis einschließlich 30.12.2026 höchstens 15 Motive pro Lauf (statt keiner Höchstzahl); Wochengrenze bleibt so lange aufgehoben.
 - 22.12.2026 06:08: Höchstzahl von 15 auf ausdrücklichen Wunsch zurückgenommen: bis einschließlich 30.12.2026 wieder keine Höchstzahl pro Lauf.
+- läuft seit 22.12.2026 06:09
