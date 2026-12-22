@@ -1591,6 +1591,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schachfrieden`](vorschau/weihnachten/schachfrieden_64x16_vorschau.gif) | Christmas | the white chess knight gives the purple one a carrot, and all the pieces dance together |
 | [`mondsocken`](vorschau/weihnachten/mondsocken_64x16_vorschau.gif) | Christmas | the moon is given striped socks, pulls them over its tips and goes for a walk across the sky |
 | [`teppichbaer`](vorschau/weihnachten/teppichbaer_64x16_vorschau.gif) | Christmas | the bearskin rug by the fire secretly nibbles biscuits, yawns, gets up and is a real polar bear |
+| [`huehnerfuchs`](vorschau/winter/huehnerfuchs_64x16_vorschau.gif) | Winter | the fox sneaks into the henhouse, but the freezing hens snuggle up to his warm fur |
+| [`schaufelelch`](vorschau/winter/schaufelelch_64x16_vorschau.gif) | Winter | the elk clears all the snow with his antlers and ends up buried in it to the antlers himself |
+| [`gefrorener_sprung`](vorschau/winter/gefrorener_sprung_64x16_vorschau.gif) | Winter | the salmon freezes in mid-leap in front of the bear's open mouth and, once thawed, flies right over him |
+| [`froschflug`](vorschau/winter/froschflug_64x16_vorschau.gif) | Winter | two wild geese carry the frog on a stick until he opens his mouth to say hello and lands on the hare's sledge |
+| [`schneeballfresser`](vorschau/winter/schneeballfresser_64x16_vorschau.gif) | Winter | the snowman swallows every snowball and gets fatter and fatter until they all come out again at once |
+| [`brueckenziegen`](vorschau/winter/brueckenziegen_64x16_vorschau.gif) | Winter | two goats push each other to and fro on the narrow bridge until the small one lies down and the big one climbs over |
+| [`schneeballeulen`](vorschau/winter/schneeballeulen_64x16_vorschau.gif) | Winter | the thrown snowball opens its eyes, and the whole pile flies off as a flock of little snowy owls |
+| [`schneekraehe`](vorschau/winter/schneekraehe_64x16_vorschau.gif) | Winter | three crows steal hat, carrot and scarf, build themselves a snow crow and bring the snowman a feather in return |
+| [`maehnennest`](vorschau/winter/maehnennest_64x16_vorschau.gif) | Winter | three freezing birds slip into the lion's mane, he roars them away and then lets them back in |
+| [`waschbaerball`](vorschau/winter/waschbaerball_64x16_vorschau.gif) | Winter | the raccoon washes snowballs until nothing is left, and then washes the snowman's carrot sparkling clean |
 
 ## Matrix protocol
 

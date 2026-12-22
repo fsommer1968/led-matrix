@@ -1594,6 +1594,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schachfrieden`](vorschau/weihnachten/schachfrieden_64x16_vorschau.gif) | Weihnachten | Das weiße Schachpferd schenkt dem violetten eine Möhre, und alle Figuren tanzen bunt gemischt |
 | [`mondsocken`](vorschau/weihnachten/mondsocken_64x16_vorschau.gif) | Weihnachten | Der Mond bekommt Ringelsocken geschenkt, zieht sie über seine Spitzen und spaziert über den Himmel |
 | [`teppichbaer`](vorschau/weihnachten/teppichbaer_64x16_vorschau.gif) | Weihnachten | Das Bärenfell am Kamin nascht heimlich Kekse, gähnt, steht auf und ist ein echter Eisbär |
+| [`huehnerfuchs`](vorschau/winter/huehnerfuchs_64x16_vorschau.gif) | Winter | Der Fuchs schleicht in den Hühnerstall, doch die frierenden Hennen kuscheln sich an seinen warmen Pelz |
+| [`schaufelelch`](vorschau/winter/schaufelelch_64x16_vorschau.gif) | Winter | Der Elch schiebt mit seinem Geweih den ganzen Schnee weg und steckt am Ende selbst bis zum Geweih darin |
+| [`gefrorener_sprung`](vorschau/winter/gefrorener_sprung_64x16_vorschau.gif) | Winter | Der Lachs gefriert mitten im Sprung vor dem offenen Bärenmaul und fliegt nach dem Tauen über den Bären hinweg |
+| [`froschflug`](vorschau/winter/froschflug_64x16_vorschau.gif) | Winter | Zwei Wildgänse tragen den Frosch am Stock, bis er zum Gruß das Maul aufmacht und auf dem Schlitten des Hasen landet |
+| [`schneeballfresser`](vorschau/winter/schneeballfresser_64x16_vorschau.gif) | Winter | Der Schneemann schluckt jeden Schneeball und wird immer dicker, bis alles auf einmal wieder herauskommt |
+| [`brueckenziegen`](vorschau/winter/brueckenziegen_64x16_vorschau.gif) | Winter | Zwei Ziegen schieben sich auf der schmalen Brücke hin und her, bis sich die kleine hinlegt und die große über sie steigt |
+| [`schneeballeulen`](vorschau/winter/schneeballeulen_64x16_vorschau.gif) | Winter | Der geworfene Schneeball schlägt die Augen auf, und der ganze Haufen fliegt als Schar kleiner Schneeeulen davon |
+| [`schneekraehe`](vorschau/winter/schneekraehe_64x16_vorschau.gif) | Winter | Drei Krähen stibitzen Hut, Möhre und Schal, bauen sich eine Schneekrähe und bringen dem Schneemann zum Dank eine Feder |
+| [`maehnennest`](vorschau/winter/maehnennest_64x16_vorschau.gif) | Winter | Drei frierende Vögel schlüpfen in die Mähne des Löwen, er brüllt sie erst fort und holt sie dann wieder herein |
+| [`waschbaerball`](vorschau/winter/waschbaerball_64x16_vorschau.gif) | Winter | Der Waschbär wäscht Schneebälle, bis nichts mehr da ist, und dann dem Schneemann die Möhre blitzblank |
 
 ## Protokoll der Matrix
 
