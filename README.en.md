@@ -1391,6 +1391,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wolfspelz`](vorschau/winter/wolfspelz_64x16_vorschau.gif) | Winter | the wolf sneaks into the flock in sheep's clothing, but they are all wolves underneath |
 | [`kuhflecken`](vorschau/winter/kuhflecken_64x16_vorschau.gif) | Winter | the cow sneezes her spots onto the snowman and gets nothing but hearts back |
 | [`tukannase`](vorschau/winter/tukannase_64x16_vorschau.gif) | Winter | the hare eats the carrot nose, so the toucan lends the snowman its colourful beak |
+| [`ampelmaennchen`](vorschau/silvester/ampelmaennchen_64x16_vorschau.gif) | New Year's Eve | at midnight the red and the green traffic light men light up together, climb out and dance |
+| [`kokonmitternacht`](vorschau/silvester/kokonmitternacht_64x16_vorschau.gif) | New Year's Eve | the caterpillar wraps itself up, and at midnight a butterfly as colourful as the fireworks hatches |
+| [`sternbildbaer`](vorschau/silvester/sternbildbaer_64x16_vorschau.gif) | New Year's Eve | the great star bear climbs down from the sky and dances through the snow with the little bear |
+| [`froschklee`](vorschau/silvester/froschklee_64x16_vorschau.gif) | New Year's Eve | the giant four-leaf clover is really four frogs who celebrate with the lucky pig |
+| [`hasenzauber`](vorschau/silvester/hasenzauber_64x16_vorschau.gif) | New Year's Eve | the hare makes the magician vanish and pulls him out of the top hat by his beard |
+| [`turmgorilla`](vorschau/silvester/turmgorilla_64x16_vorschau.gif) | New Year's Eve | the giant gorilla climbs the tower just to see the fireworks, and it rains bananas |
+| [`schattenfest`](vorschau/silvester/schattenfest_64x16_vorschau.gif) | New Year's Eve | cat, dog and mouse are asleep while their shadows throw a party on the wall |
+| [`kaleidoskop`](vorschau/silvester/kaleidoskop_64x16_vorschau.gif) | New Year's Eve | fog hides the fireworks, but grandpa's colourful tube shows the child something even better |
+| [`kuhsprung`](vorschau/silvester/kuhsprung_64x16_vorschau.gif) | New Year's Eve | the cow fails twice, so the moon sinks a little lower, and she leaps right over it |
+| [`sehrohr`](vorschau/silvester/sehrohr_64x16_vorschau.gif) | New Year's Eve | the mouse's periscope teases the penguin and then lifts him to the best seat for the fireworks |
 
 ## Matrix protocol
 

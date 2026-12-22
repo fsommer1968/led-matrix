@@ -1394,6 +1394,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wolfspelz`](vorschau/winter/wolfspelz_64x16_vorschau.gif) | Winter | Der Wolf schleicht sich im Schafspelz in die Herde, doch darunter stecken lauter Wölfe |
 | [`kuhflecken`](vorschau/winter/kuhflecken_64x16_vorschau.gif) | Winter | Die Kuh niest dem Schneemann ihre Flecken an den Bauch und bekommt lauter Herzen zurück |
 | [`tukannase`](vorschau/winter/tukannase_64x16_vorschau.gif) | Winter | Der Hase frisst die Möhrennase, da leiht der Tukan dem Schneemann seinen bunten Schnabel |
+| [`ampelmaennchen`](vorschau/silvester/ampelmaennchen_64x16_vorschau.gif) | Silvester | Um Mitternacht leuchten das rote und das grüne Ampelmännchen zugleich, steigen heraus und tanzen |
+| [`kokonmitternacht`](vorschau/silvester/kokonmitternacht_64x16_vorschau.gif) | Silvester | Die Raupe wickelt sich ein, und um Mitternacht schlüpft ein Schmetterling so bunt wie das Feuerwerk |
+| [`sternbildbaer`](vorschau/silvester/sternbildbaer_64x16_vorschau.gif) | Silvester | Der große Sternenbär steigt vom Himmel und tanzt mit dem kleinen Bären durch den Schnee |
+| [`froschklee`](vorschau/silvester/froschklee_64x16_vorschau.gif) | Silvester | Das riesige vierblättrige Kleeblatt sind in Wahrheit vier Frösche, die mit dem Glücksschwein feiern |
+| [`hasenzauber`](vorschau/silvester/hasenzauber_64x16_vorschau.gif) | Silvester | Der Hase zaubert den Zauberer weg und zieht ihn am Bart wieder aus dem Zylinder |
+| [`turmgorilla`](vorschau/silvester/turmgorilla_64x16_vorschau.gif) | Silvester | Der riesige Gorilla klettert am Turm hinauf, will nur das Feuerwerk sehen, und es regnet Bananen |
+| [`schattenfest`](vorschau/silvester/schattenfest_64x16_vorschau.gif) | Silvester | Kater, Hund und Maus schlafen, da feiern ihre Schatten an der Wand ein eigenes Fest |
+| [`kaleidoskop`](vorschau/silvester/kaleidoskop_64x16_vorschau.gif) | Silvester | Der Nebel verdeckt das Feuerwerk, da zeigt Opas buntes Rohr dem Kind ein viel schöneres |
+| [`kuhsprung`](vorschau/silvester/kuhsprung_64x16_vorschau.gif) | Silvester | Zweimal scheitert die Kuh, da macht sich der Mond klein, und sie springt über ihn hinweg |
+| [`sehrohr`](vorschau/silvester/sehrohr_64x16_vorschau.gif) | Silvester | Das Sehrohr der Maus neckt den Pinguin und hebt ihn dann zum besten Platz für das Feuerwerk hinauf |
 
 ## Protokoll der Matrix
 
