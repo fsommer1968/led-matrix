@@ -1282,6 +1282,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | New Year's Eve | a long colourful dragon dances through New Year's night until the wind tears off the cloth and five little mice wave shyly |
 | [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | New Year's Eve | a hamster wheel drives the big clock, but the hamster dozes off just before midnight; a mouse holds out a carrot, it sprints and the clock strikes twelve |
 | [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | New Year's Eve | the skunk lifts its tail and all the animals run away, but out come colourful fireworks and one by one they return amazed |
+| [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | The big candle relights the little one that was blown out, and where their flames touch, a heart appears |
+| [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | The penguin takes the Advent wreath for a swim ring and floats along with four candles around his belly |
+| [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | The gnome trims the shaggy Christmas tree until only a tiny one with a giant bauble is left |
+| [`kalendergesicht`](vorschau/advent/kalendergesicht_64x16_vorschau.gif) | Advent | Behind every door there is just a puzzling piece, until the whole Santa winks out of the Advent calendar |
+| [`marshmallowmann`](vorschau/advent/marshmallowmann_64x16_vorschau.gif) | Advent | A marshmallow snowman bathes in the cocoa and melts blissfully until only his smile floats in the foam |
+| [`schneckenpost`](vorschau/advent/schneckenpost_64x16_vorschau.gif) | Advent | The snail delivers the Christmas parcel, but by the time she reaches the hare, the flowers are in bloom |
+| [`heiligenschein`](vorschau/weihnachten/heiligenschein_64x16_vorschau.gif) | Christmas | The angel's halo rolls away and lands on the dog, who promptly sprouts wings |
+| [`chef_vergessen`](vorschau/weihnachten/chef_vergessen_64x16_vorschau.gif) | Christmas | The sleigh passes the full moon without Santa and has to come back in reverse |
+| [`eselsohren`](vorschau/weihnachten/eselsohren_64x16_vorschau.gif) | Christmas | The star dazzles the child in the manger, so the donkey uses his long ear as a curtain |
+| [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Christmas | The star runs out of light, plugs itself into the socket, recharges and hops back onto the tree |
 
 ## Matrix protocol
 

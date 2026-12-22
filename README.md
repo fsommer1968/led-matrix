@@ -1285,6 +1285,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | Silvester | ein langer bunter Drache tanzt durch die Neujahrsnacht, da reißt ihm der Wind das Tuch vom Leib, und darunter stehen fünf kleine Mäuse und winken verlegen |
 | [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | Silvester | ein Hamster treibt im Rad die große Uhr an und schläft kurz vor Mitternacht ein, da hält ihm die Maus eine Möhre hin, er spurtet los, und die Uhr schlägt zwölf |
 | [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | Silvester | das Stinktier hebt den Schwanz, und alle Tiere rennen davon, doch heraus sprüht ein buntes Feuerwerk, und einer nach dem anderen kommt staunend zurück |
+| [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | Die große Kerze zündet die ausgeblasene kleine wieder an, und wo sich die Flammen berühren, entsteht ein Herz |
+| [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | Der Pinguin hält den Adventskranz für einen Schwimmreifen und treibt mit vier Kerzen um den Bauch übers Wasser |
+| [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | Der Wichtel stutzt den struppigen Christbaum so lange zurecht, bis nur ein winziges Bäumchen mit einer riesigen Kugel übrig ist |
+| [`kalendergesicht`](vorschau/advent/kalendergesicht_64x16_vorschau.gif) | Advent | Hinter jedem Türchen steckt nur ein rätselhaftes Stück, bis der ganze Weihnachtsmann aus dem Adventskalender zwinkert |
+| [`marshmallowmann`](vorschau/advent/marshmallowmann_64x16_vorschau.gif) | Advent | Ein Schneemann aus Marshmallows badet im Kakao und schmilzt selig, bis nur sein Lächeln im Schaum schwimmt |
+| [`schneckenpost`](vorschau/advent/schneckenpost_64x16_vorschau.gif) | Advent | Die Schnecke bringt das Weihnachtspäckchen, doch bis sie beim Hasen ankommt, blühen schon die Blumen |
+| [`heiligenschein`](vorschau/weihnachten/heiligenschein_64x16_vorschau.gif) | Weihnachten | Der Heiligenschein des Engels rollt davon und landet auf dem Hund, dem prompt Flügel wachsen |
+| [`chef_vergessen`](vorschau/weihnachten/chef_vergessen_64x16_vorschau.gif) | Weihnachten | Der Schlitten zieht ohne den Weihnachtsmann am Vollmond vorbei und muss im Rückwärtsgang zurück |
+| [`eselsohren`](vorschau/weihnachten/eselsohren_64x16_vorschau.gif) | Weihnachten | Der Stern blendet das Kind in der Krippe, da legt der Esel sein langes Ohr als Vorhang davor |
+| [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Weihnachten | Dem Stern geht das Licht aus, er steckt sein Kabel in die Steckdose, lädt sich auf und hüpft zurück auf den Baum |
 
 ## Protokoll der Matrix
 
