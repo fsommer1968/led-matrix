@@ -1255,6 +1255,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schildkroete_spaet`](vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif) | Silvester | alle überholen die Schildkröte, sie kommt zu spät zum Feuerwerk, doch der Hase hat ihr die allerschönste Rakete aufgehoben |
 | [`discomond`](vorschau/silvester/discomond_64x16_vorschau.gif) | Silvester | um Mitternacht wird der Mond zur glitzernden Discokugel, bunte Lichter wandern über den Schnee, und zwei Schneemänner tanzen |
 | [`konfettihaufen`](vorschau/silvester/konfettihaufen_64x16_vorschau.gif) | Silvester | der Wichtel fegt das Konfetti zusammen, zweimal springt ihm der Welpe in den Haufen, beim dritten Mal springt er selbst |
+| [`aquariumbaum`](vorschau/advent/aquariumbaum_64x16_vorschau.gif) | Advent | der Goldfisch pustet bunte Blasen als Kugeln an seine Wasserpflanze, und der Seestern klettert als Spitze ganz nach oben |
+| [`zuckerfrisur`](vorschau/advent/zuckerfrisur_64x16_vorschau.gif) | Advent | der Wichtel spritzt dem kahlen Lebkuchenmann eine Zuckerfrisur nach der anderen, bis der Turm umkippt und ihm seine Glatze am besten gefällt |
+| [`sternschluckauf`](vorschau/advent/sternschluckauf_64x16_vorschau.gif) | Advent | der Stern auf dem Christbaum hat Schluckauf, die Maus erschreckt ihn mit einem lauten Buh, und nun hat sie ihn selbst |
+| [`schaumbart`](vorschau/advent/schaumbart_64x16_vorschau.gif) | Advent | das Rentier putzt sich so gründlich die Zähne, dass ihm der Schaum als weißer Bart herunterhängt wie beim Weihnachtsmann |
+| [`kloeppelmuetze`](vorschau/advent/kloeppelmuetze_64x16_vorschau.gif) | Advent | die laute Glocke wirft den Welpen aus dem Körbchen, bis der Wichtel dem Klöppel eine Wollmütze überzieht und es nur noch leise plopp macht |
+| [`baum_klopft`](vorschau/advent/baum_klopft_64x16_vorschau.gif) | Advent | das Kind träumt von einem Christbaum, da klopft es, und eine kleine Tanne hüpft herein und knipst ihre Lichter selbst an |
+| [`fluegelwaesche`](vorschau/weihnachten/fluegelwaesche_64x16_vorschau.gif) | Weihnachten | dem kleinen Engel sind beim Waschen die Flügel eingelaufen, nun flattert er wie eine Hummel und ist schneller als der große |
+| [`kamelrutsche`](vorschau/weihnachten/kamelrutsche_64x16_vorschau.gif) | Weihnachten | das Lamm rutscht jauchzend über die Höcker des liegenden Kamels, und das macht sich extra lang, damit die Rutsche noch schöner wird |
+| [`bumerangpaket`](vorschau/weihnachten/bumerangpaket_64x16_vorschau.gif) | Weihnachten | das krumme Päckchen des Wichtels fliegt immer wieder zurück, bis das Papier abreißt und ein Bumerang zum Vorschein kommt |
+| [`kranzufo`](vorschau/weihnachten/kranzufo_64x16_vorschau.gif) | Weihnachten | ein kleiner grüner Außerirdischer hält den Adventskranz für ein Raumschiff, grüßt höflich und fliegt mit vier eigenen Kerzen davon |
 
 ## Protokoll der Matrix
 

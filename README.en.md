@@ -1252,6 +1252,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schildkroete_spaet`](vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif) | New Year's Eve | everyone overtakes the tortoise and she misses the fireworks, but the hare has saved the most beautiful rocket for her |
 | [`discomond`](vorschau/silvester/discomond_64x16_vorschau.gif) | New Year's Eve | at midnight the moon turns into a glittering disco ball, coloured lights wander across the snow and two snowmen dance |
 | [`konfettihaufen`](vorschau/silvester/konfettihaufen_64x16_vorschau.gif) | New Year's Eve | the elf sweeps up the confetti, twice the puppy jumps into the pile, and the third time he jumps in himself |
+| [`aquariumbaum`](vorschau/advent/aquariumbaum_64x16_vorschau.gif) | Advent | the goldfish blows colourful bubbles onto his water plant as baubles, and the starfish climbs right to the top as the tree star |
+| [`zuckerfrisur`](vorschau/advent/zuckerfrisur_64x16_vorschau.gif) | Advent | the elf pipes one icing hairdo after another onto the bald gingerbread man until the tower topples and he likes his bald head best |
+| [`sternschluckauf`](vorschau/advent/sternschluckauf_64x16_vorschau.gif) | Advent | the star on the Christmas tree has hiccups, the mouse scares him with a loud boo, and now she has them herself |
+| [`schaumbart`](vorschau/advent/schaumbart_64x16_vorschau.gif) | Advent | the reindeer brushes his teeth so thoroughly that the foam hangs down as a white beard just like Santa's |
+| [`kloeppelmuetze`](vorschau/advent/kloeppelmuetze_64x16_vorschau.gif) | Advent | the loud bell knocks the puppy out of his basket until the elf pulls a woolly hat over the clapper and it only goes plop |
+| [`baum_klopft`](vorschau/advent/baum_klopft_64x16_vorschau.gif) | Advent | the child dreams of a Christmas tree when there is a knock, and a little fir hops in and switches on her own lights |
+| [`fluegelwaesche`](vorschau/weihnachten/fluegelwaesche_64x16_vorschau.gif) | Christmas | the little angel's wings shrank in the wash, now he buzzes like a bumblebee and is faster than the big one |
+| [`kamelrutsche`](vorschau/weihnachten/kamelrutsche_64x16_vorschau.gif) | Christmas | the lamb slides over the humps of the resting camel, who stretches out extra long to make the slide even better |
+| [`bumerangpaket`](vorschau/weihnachten/bumerangpaket_64x16_vorschau.gif) | Christmas | the elf's crooked parcel keeps flying back to him until the paper tears off and reveals a boomerang |
+| [`kranzufo`](vorschau/weihnachten/kranzufo_64x16_vorschau.gif) | Christmas | a little green alien takes the Advent wreath for a spaceship, greets it politely and flies off with four candles of his own |
 
 ## Matrix protocol
 
