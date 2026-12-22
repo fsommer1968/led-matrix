@@ -1207,6 +1207,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`muetzenfaden`](vorschau/weihnachten/muetzenfaden_64x16_vorschau.gif) | Weihnachten | der Kater zieht am Faden und ribbelt dem Weihnachtsmann die Mütze auf, dann legt er sich selbst als neue Mütze auf den kalten Kopf |
 | [`ohrensocken`](vorschau/winter/ohrensocken_64x16_vorschau.gif) | Winter | das Kind zieht dem frierenden Hasen bunte Socken über die Ohren, und sofort kommen zwei weitere Hasen und halten ihm die Ohren hin |
 | [`nase_zu`](vorschau/winter/nase_zu_64x16_vorschau.gif) | Winter | beim Versteckspiel hält sich der Eisbär im Schnee die schwarze Nase zu und ist verschwunden, bis ihn der Bommel des Pinguins zum Niesen bringt |
+| [`berg_niest`](vorschau/winter/berg_niest_64x16_vorschau.gif) | Winter | eine Schneeflocke kitzelt den großen Berg an der Nase, er niest, und sein ganzer Schnee landet als viel zu hohe Mütze auf dem kleinen Berg gegenüber |
+| [`schwanzschal`](vorschau/winter/schwanzschal_64x16_vorschau.gif) | Winter | das Eichhörnchen rutscht zum frierenden Rotkehlchen, legt ihm den buschigen Schwanz um wie einen Schal, und beide schlafen im Schneefall ein |
+| [`robbe_am_haken`](vorschau/winter/robbe_am_haken_64x16_vorschau.gif) | Winter | unter dem Eis hängt die Robbe dem angelnden Pinguin erst einen Gummistiefel, dann einen Seestern an den Haken, und zuletzt zieht sie ihn selbst zu sich ins Wasser |
+| [`mondkonzert`](vorschau/winter/mondkonzert_64x16_vorschau.gif) | Winter | der Hund heult so schief, dass der Mond sich Ohrenschützer aufsetzt, doch beim zweiten, ganz leisen Lied nimmt er sie ab und wiegt sich im Takt |
+| [`eisschwan`](vorschau/winter/eisschwan_64x16_vorschau.gif) | Winter | das Kind klopft aus einem Eisblock einen Schwan, da landet ein echter daneben, verneigt sich, und die beiden Hälse bilden ein leuchtendes Herz |
+| [`kopftausch`](vorschau/winter/kopftausch_64x16_vorschau.gif) | Winter | zwei Schneemänner verbeugen sich so tief, dass die Köpfe herunterkullern, und hastig setzt sich jeder den falschen auf |
+| [`eisgesicht`](vorschau/winter/eisgesicht_64x16_vorschau.gif) | Winter | von oben sieht man, wie das Kind mit den Schlittschuhen ein Gesicht aufs Eis malt, das ihm plötzlich zuzwinkert, da plumpst es vor Staunen auf den Po |
+| [`schafpulli`](vorschau/winter/schafpulli_64x16_vorschau.gif) | Winter | Oma strickt mit dem Faden geradewegs vom Schaf, das mit jeder Reihe dünner wird, bis es nackt bibbert und den Ringelpullover angezogen bekommt |
+| [`funkenstrauss`](vorschau/silvester/funkenstrauss_64x16_vorschau.gif) | Silvester | der Wichtel pflückt von der Leiter aus die Feuerwerksblüten vom Himmel und schenkt Oma den Strauß, der in der Vase weiterfunkelt |
+| [`sanduhrwende`](vorschau/silvester/sanduhrwende_64x16_vorschau.gif) | Silvester | nach dem letzten Sandkorn des Jahres drehen Kater und Maus gemeinsam die große Sanduhr um, und nun rieseln bunte Funken |
+| [`viertes_blatt`](vorschau/silvester/viertes_blatt_64x16_vorschau.gif) | Silvester | das Glücksschwein findet nur ein dreiblättriges Kleeblatt und lässt die Ohren hängen, bis um Mitternacht ein grüner Funke als viertes Blatt daran landet |
+| [`geweihballon`](vorschau/silvester/geweihballon_64x16_vorschau.gif) | Silvester | jeder Luftballon platzt dem Rentier am Geweih, bis die Freunde um Mitternacht ihre Ballons bringen und es bei jedem Peng buntes Konfetti regnet |
 
 ## Protokoll der Matrix
 

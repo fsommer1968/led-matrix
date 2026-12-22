@@ -1204,6 +1204,18 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`muetzenfaden`](vorschau/weihnachten/muetzenfaden_64x16_vorschau.gif) | Christmas | the tomcat pulls a thread and unravels Santa's hat, then curls up on the cold head as a new hat himself |
 | [`ohrensocken`](vorschau/winter/ohrensocken_64x16_vorschau.gif) | Winter | the child pulls colourful socks over the freezing hare's ears, and at once two more hares turn up and hold out theirs |
 | [`nase_zu`](vorschau/winter/nase_zu_64x16_vorschau.gif) | Winter | playing hide-and-seek, the polar bear covers his black nose and vanishes in the snow until the penguin's bobble makes him sneeze |
+| [`berg_niest`](vorschau/winter/berg_niest_64x16_vorschau.gif) | Winter | a snowflake tickles the big mountain's nose, he sneezes, and all his snow lands as a far too tall hat on the little mountain opposite |
+| [`schwanzschal`](vorschau/winter/schwanzschal_64x16_vorschau.gif) | Winter | the squirrel slides over to the shivering robin, wraps its bushy tail around it like a scarf, and both fall asleep in the falling snow |
+| [`robbe_am_haken`](vorschau/winter/robbe_am_haken_64x16_vorschau.gif) | Winter | under the ice the seal hangs first a rubber boot, then a starfish on the fishing penguin's hook, and finally pulls him into the water to join her |
+| [`mondkonzert`](vorschau/winter/mondkonzert_64x16_vorschau.gif) | Winter | the dog howls so badly that the moon puts on earmuffs, but for the second, very soft song he takes them off and sways to the beat |
+| [`eisschwan`](vorschau/winter/eisschwan_64x16_vorschau.gif) | Winter | a child chips a swan out of an ice block, then a real one lands beside it, bows, and the two necks form a glowing heart |
+| [`kopftausch`](vorschau/winter/kopftausch_64x16_vorschau.gif) | Winter | two snowmen bow so deeply that their heads roll off, and in their hurry each puts on the wrong one |
+| [`eisgesicht`](vorschau/winter/eisgesicht_64x16_vorschau.gif) | Winter | seen from above, a child skates a face onto the ice, which suddenly winks, and the child plops down in amazement |
+| [`schafpulli`](vorschau/winter/schafpulli_64x16_vorschau.gif) | Winter | Grandma knits with yarn straight from the sheep, which gets thinner with every row until it shivers naked and is given the striped sweater |
+| [`funkenstrauss`](vorschau/silvester/funkenstrauss_64x16_vorschau.gif) | New Year's Eve | the gnome picks firework blossoms from the sky on his ladder and gives Grandma the bouquet, which keeps sparkling in its vase |
+| [`sanduhrwende`](vorschau/silvester/sanduhrwende_64x16_vorschau.gif) | New Year's Eve | after the last grain of the year the tomcat and the mouse turn the big hourglass over together, and now colourful sparks trickle down |
+| [`viertes_blatt`](vorschau/silvester/viertes_blatt_64x16_vorschau.gif) | New Year's Eve | the lucky pig finds only a three-leaf clover and droops its ears until at midnight a green spark lands on it as the fourth leaf |
+| [`geweihballon`](vorschau/silvester/geweihballon_64x16_vorschau.gif) | New Year's Eve | every balloon pops on the reindeer's antlers until at midnight his friends bring theirs and each bang rains colourful confetti |
 
 ## Matrix protocol
 
