@@ -1322,6 +1322,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kronentausch`](vorschau/weihnachten/kronentausch_64x16_vorschau.gif) | Christmas | the three kings bow so low that their crowns land on the donkey, the ox and the sheep |
 | [`posaunenmaus`](vorschau/weihnachten/posaunenmaus_64x16_vorschau.gif) | Christmas | a sock, a cookie and a sleepy mouse tumble out of the little angel's silent trombone |
 | [`schluesselloch`](vorschau/weihnachten/schluesselloch_64x16_vorschau.gif) | Christmas | through the keyhole you see the Christmas tree and a red hat, until a huge eye looks back |
+| [`schneehai`](vorschau/winter/schneehai_64x16_vorschau.gif) | Winter | a shark fin circles through the deep snow, but underneath is only the little dog |
+| [`nilpferdhoehle`](vorschau/winter/nilpferdhoehle_64x16_vorschau.gif) | Winter | three penguins shelter from the snowstorm in a pink cave that turns out to be a yawning hippo's mouth |
+| [`panzerkarussell`](vorschau/winter/panzerkarussell_64x16_vorschau.gif) | Winter | a tortoise spins on her back on the ice and her shell becomes a merry-go-round for the mice |
+| [`schnarchwind`](vorschau/winter/schnarchwind_64x16_vorschau.gif) | Winter | a snoring bear pulls and blows the hare across the ice until he clips a clothes peg on the bear's nose |
+| [`kuehlschrankparty`](vorschau/winter/kuehlschrankparty_64x16_vorschau.gif) | Winter | penguins and a polar bear are partying in the fridge, and the child simply climbs in with them |
+| [`entenparade`](vorschau/winter/entenparade_64x16_vorschau.gif) | Winter | mother duck slips on the ice, and all five ducklings copy every mishap one after another |
+| [`yetifoehn`](vorschau/winter/yetifoehn_64x16_vorschau.gif) | Winter | the wet yeti gets blow-dried and puffs up into a giant ball of fur that swallows the elf |
+| [`schneepunkte`](vorschau/winter/schneepunkte_64x16_vorschau.gif) | Winter | black dots in the snow start to wander, and suddenly a big Dalmatian stands there |
+| [`schneewand`](vorschau/winter/schneewand_64x16_vorschau.gif) | Winter | dog, child, hare and bear jump through the wall of snow, each leaving a hole in their own shape |
+| [`pantoffelrodeln`](vorschau/winter/pantoffelrodeln_64x16_vorschau.gif) | Winter | two mice sled away in the bear's slippers, and he races after them in his bathtub |
 
 ## Matrix protocol
 

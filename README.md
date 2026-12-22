@@ -1325,6 +1325,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kronentausch`](vorschau/weihnachten/kronentausch_64x16_vorschau.gif) | Weihnachten | Die drei Könige verneigen sich so tief, dass ihre Kronen auf Esel, Ochse und Schaf landen |
 | [`posaunenmaus`](vorschau/weihnachten/posaunenmaus_64x16_vorschau.gif) | Weihnachten | Aus der stummen Posaune des kleinen Engels purzeln eine Socke, ein Keks und eine verschlafene Maus |
 | [`schluesselloch`](vorschau/weihnachten/schluesselloch_64x16_vorschau.gif) | Weihnachten | Durch das Schlüsselloch sieht man den Christbaum und eine rote Mütze, bis ein riesiges Auge zurückschaut |
+| [`schneehai`](vorschau/winter/schneehai_64x16_vorschau.gif) | Winter | Eine Haifischflosse zieht Kreise im tiefen Schnee, doch darunter steckt nur der kleine Hund |
+| [`nilpferdhoehle`](vorschau/winter/nilpferdhoehle_64x16_vorschau.gif) | Winter | Drei Pinguine kuscheln sich im Schneesturm in eine rosa Höhle, die sich als Maul eines gähnenden Nilpferds entpuppt |
+| [`panzerkarussell`](vorschau/winter/panzerkarussell_64x16_vorschau.gif) | Winter | Die Schildkröte liegt auf dem Rücken und dreht sich, da wird ihr Panzer zum Karussell für die Mäuse |
+| [`schnarchwind`](vorschau/winter/schnarchwind_64x16_vorschau.gif) | Winter | Der schnarchende Bär zieht den Hasen übers Eis hin und her, bis er ihm eine Wäscheklammer auf die Nase setzt |
+| [`kuehlschrankparty`](vorschau/winter/kuehlschrankparty_64x16_vorschau.gif) | Winter | Im Kühlschrank feiern Pinguine und ein Eisbär, und das Kind steigt einfach zu ihnen hinein |
+| [`entenparade`](vorschau/winter/entenparade_64x16_vorschau.gif) | Winter | Die Entenmutter rutscht aus, und alle fünf Küken machen ihr jedes Missgeschick der Reihe nach nach |
+| [`yetifoehn`](vorschau/winter/yetifoehn_64x16_vorschau.gif) | Winter | Der nasse Yeti wird geföhnt und bauscht sich zu einer riesigen Fellkugel auf, in der der Wichtel verschwindet |
+| [`schneepunkte`](vorschau/winter/schneepunkte_64x16_vorschau.gif) | Winter | Schwarze Punkte im Schnee fangen an zu wandern, und auf einmal steht ein großer Dalmatiner da |
+| [`schneewand`](vorschau/winter/schneewand_64x16_vorschau.gif) | Winter | Hund, Kind, Hase und Bär springen durch die Schneewand und hinterlassen Löcher in ihrer eigenen Form |
+| [`pantoffelrodeln`](vorschau/winter/pantoffelrodeln_64x16_vorschau.gif) | Winter | Zwei Mäuse rodeln in den Pantoffeln des Bären davon, und er saust ihnen in der Badewanne nach |
 
 ## Protokoll der Matrix
 
