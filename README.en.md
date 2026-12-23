@@ -1970,6 +1970,27 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`katzenaugen`](vorschau/silvester/katzenaugen_64x16_vorschau.gif) | New Year's Eve | the lamp breaks in the middle of the dance, so the cat's eyes light up the dance floor like two headlights |
 | [`computermaus`](vorschau/silvester/computermaus_64x16_vorschau.gif) | New Year's Eve | the mouse falls in love with a computer mouse that never moves, but with every hop fireworks burst on the screen |
 | [`mondschnuller`](vorschau/silvester/mondschnuller_64x16_vorschau.gif) | New Year's Eve | the little moon cries because of the rockets until the mouse floats up on a balloon and brings him a pacifier |
+| [`zaunpfahl`](vorschau/weihnachten/zaunpfahl_64x16_vorschau.gif) | Christmas | A broad hint: the mouse wants a kiss under the mistletoe and waves a fence post, but the little bear just waves back until she waves half the fence |
+| [`schneekoenig`](vorschau/weihnachten/schneekoenig_64x16_vorschau.gif) | Christmas | The snowman is so happy about his crown that he jumps right out of the picture, three snowballs drop back down, and each becomes a little king |
+| [`baumkrone`](vorschau/weihnachten/baumkrone_64x16_vorschau.gif) | Christmas | The wind blows the king's crown onto the smallest fir tree, the big ones bow to it, and when it bows too, the crown slides back onto his head |
+| [`gaensehaut`](vorschau/weihnachten/gaensehaut_64x16_vorschau.gif) | Christmas | The mouse plays the violin so beautifully that the cat and the bear get goosebumps and turn into two honking geese with cat and bear ears |
+| [`schleifenfalter`](vorschau/weihnachten/schleifenfalter_64x16_vorschau.gif) | Christmas | The ribbons flutter off the presents like butterflies and settle on the Christmas tree, and the third one carries the mouse up to the top |
+| [`birnenlicht`](vorschau/advent/birnenlicht_64x16_vorschau.gif) | Advent | The mouse tosses a yellow pear into the broken lamp and it glows, the cat eats it, and now his belly glows and he gets the lampshade as a hat |
+| [`wackeldackel`](vorschau/advent/wackeldackel_64x16_vorschau.gif) | Advent | The nodding dachshund says yes to everything, to the cat asking for cookies and, sadly, also to Santa asking whether it was the cat who ate them |
+| [`beine_im_bauch`](vorschau/winter/beine_im_bauch_64x16_vorschau.gif) | Winter | The stork waits so long for the bus that his legs sink into his belly, and when the bus drives past they pop out again and he runs after it |
+| [`gras_wachsen`](vorschau/winter/gras_wachsen_64x16_vorschau.gif) | Winter | The hare puts his ear to the snow and hears the grass grow until the green shoot tickles his ear and opens into a blue flower |
+| [`hinter_den_ohren`](vorschau/winter/hinter_den_ohren_64x16_vorschau.gif) | Winter | The elephant is still green behind the ears: behind one the freezing mouse finds a flower meadow, behind the other sits the hare in sunglasses |
+| [`loch_in_den_bauch`](vorschau/winter/loch_in_den_bauch_64x16_vorschau.gif) | Winter | The mouse asks so many questions that they bore a hole in the big bear's belly, his cookie falls right through, and in the end she curls up in it to sleep |
+| [`blaues_vom_himmel`](vorschau/winter/blaues_vom_himmel_64x16_vorschau.gif) | Winter | The cat pulls the blue down from the sky and wraps the freezing mouse in it, and behind it the starry night appears |
+| [`ast_lachen`](vorschau/winter/ast_lachen_64x16_vorschau.gif) | Winter | The bear laughs so hard at the mouse's antics that a branch grows from his shoulder, then another, two birds settle on them, and now he has to keep still |
+| [`am_eigenen_schopf`](vorschau/winter/am_eigenen_schopf_64x16_vorschau.gif) | Winter | The little bear pulls himself out of the deep snow by his own ears and floats away, until he waves to the mouse and lets go |
+| [`konzertfluegel`](vorschau/silvester/konzertfluegel_64x16_vorschau.gif) | New Year's Eve | The mouse plays the big white grand piano, whose lid starts to flap like a wing and carries her up among the fireworks |
+| [`zwei_feste`](vorschau/silvester/zwei_feste_64x16_vorschau.gif) | New Year's Eve | The little bear runs back and forth between two New Year's parties until the wall falls over and they become one big party |
+| [`muskelkater`](vorschau/silvester/muskelkater_64x16_vorschau.gif) | New Year's Eve | The bear lifts weights into the night, and in the morning a tomcat with huge muscles clings to his arm (German for sore muscles) until the mouse strokes him to sleep |
+| [`zwei_linke_fuesse`](vorschau/silvester/zwei_linke_fuesse_64x16_vorschau.gif) | New Year's Eve | The bear with two left feet dances away from the mouse and out of the picture on the left, then comes back in behind her on the right |
+| [`boxenstopp`](vorschau/silvester/boxenstopp_64x16_vorschau.gif) | New Year's Eve | Just before midnight the tired clock makes a pit stop, two mice change its wheels, and it races into the new year on colorful pinwheels |
+| [`huetchen_eis`](vorschau/silvester/huetchen_eis_64x16_vorschau.gif) | New Year's Eve | Penguin, bear and mouse turn their party hats upside down, a snowball drops in, the confetti becomes sprinkles, and the ice cream is ready |
+| [`dicke_luft`](vorschau/silvester/dicke_luft_64x16_vorschau.gif) | New Year's Eve | The air between bear and cat is so thick that a purple block stands in the room, the mouse cuts it into cubes that burst into stars, and the two make up |
 
 ## Matrix protocol
 
