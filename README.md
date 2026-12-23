@@ -2018,6 +2018,20 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`raketenbeet`](vorschau/silvester/raketenbeet_64x16_vorschau.gif) | Silvester | Der Hase sät und gießt, da wachsen kleine Raketen auf den Stängeln, sie blühen am Himmel als riesige Blumen auf, und aus ihren Funken werden echte |
 | [`elefantenhaus`](vorschau/silvester/elefantenhaus_64x16_vorschau.gif) | Silvester | Der Elefant zwängt sich ins kleine Haus der Maus, da wachsen dem Haus vier dicke Füße und ein Rüssel, und es spaziert dem Feuerwerk entgegen |
 | [`strohhalm`](vorschau/silvester/strohhalm_64x16_vorschau.gif) | Silvester | Der Elefant trinkt so kräftig am Strohhalm, dass er die Maus durch ihren Halm ins leere Glas saugt, dann pustet er alles zurück, und sie schwimmt auf der Zitronenscheibe |
+| [`hirschkaefer`](vorschau/advent/hirschkaefer_64x16_vorschau.gif) | Advent | Das Rentier ist krank, da spannt sich ein winziger Hirschkäfer mit prächtigem Geweih vor den Schlitten und fliegt mit dem Weihnachtsmann zwischen die Sterne |
+| [`an_die_decke`](vorschau/weihnachten/an_die_decke_64x16_vorschau.gif) | Weihnachten | Die Maus schnappt dem Kater den Keks weg, er geht vor Wut an die Decke, und da dreht sich einfach das ganze Zimmer, bis er wieder unten sitzt |
+| [`klangtreppe`](vorschau/weihnachten/klangtreppe_64x16_vorschau.gif) | Weihnachten | Jede Stufe zum Keksteller klingt wie ein Glöckchen, und weil der Kater davon aufwacht, hüpft die Maus ihm auf der Treppe ein Schlaflied |
+| [`bienenkerze`](vorschau/advent/bienenkerze_64x16_vorschau.gif) | Advent | Drei Bienen bauen aus Wachs eine dicke Kerze, und weil ihnen das Licht fehlt, setzt sich ein Glühwürmchen als Flamme auf den Docht |
+| [`vor_dem_loch`](vorschau/weihnachten/vor_dem_loch_64x16_vorschau.gif) | Weihnachten | Der Kater starrt Tag und Nacht ins Mauseloch, da setzt sich die Maus neben ihn und starrt mit, und erst nach dem geschenkten Keks merkt er es |
+| [`zwei_schornsteine`](vorschau/advent/zwei_schornsteine_64x16_vorschau.gif) | Advent | Der Weihnachtsmann springt in den einen Schornstein und kommt aus dem anderen wieder heraus, bis die Maus einen Topfdeckel darauflegt |
+| [`schaefchen_trocken`](vorschau/winter/schaefchen_trocken_64x16_vorschau.gif) | Winter | Die Maus bringt ihre nassen Schäfchen ins Trockene, dort plustern sie sich so auf, dass sie selbst im Regen steht, da zieht das letzte sie in seine Wolle |
+| [`sonnenblume`](vorschau/winter/sonnenblume_64x16_vorschau.gif) | Winter | Mitten im dunklen Winter wächst eine Sonnenblume, die wirklich eine kleine Sonne ist, und der Bär legt sich mit der Sonnenbrille darunter |
+| [`seifenrennen`](vorschau/winter/seifenrennen_64x16_vorschau.gif) | Winter | Der Kater braust im Rennwagen davon, doch die Maus holt ihn auf ihrem Stück Seife ein, er dreht sich auf der Schaumspur, und sie gewinnt |
+| [`lichtschalter`](vorschau/winter/lichtschalter_64x16_vorschau.gif) | Winter | Der Hase schaltet den Tag an und der Bär wieder aus, da schiebt die Maus den großen Schalter genau in die Mitte, und es wird Sonnenuntergang |
+| [`tapetenwechsel`](vorschau/silvester/tapetenwechsel_64x16_vorschau.gif) | Silvester | Unter der alten Tapete sind lauter Fische, an denen sich der Kater die Nase stößt, und unter der nächsten ein Nachthimmel mit echtem Feuerwerk |
+| [`jahresring`](vorschau/silvester/jahresring_64x16_vorschau.gif) | Silvester | Um Mitternacht wirft der Mond dem alten Baum seinen neuen Jahresring zu, und der lässt ihn wie einen Hula-Reifen um den Stamm kreisen |
+| [`spiegelei`](vorschau/silvester/spiegelei_64x16_vorschau.gif) | Silvester | Das kleine Ei schaut in den Spiegel, und ein Spiegelei streckt ihm die Zunge heraus, da flüchtet es unter die Henne und kommt als Küken wieder |
+| [`floetenzauber`](vorschau/silvester/floetenzauber_64x16_vorschau.gif) | Silvester | Zur Flöte der Maus tanzen erst die Schlange im Korb, dann der Schwanz des Katers und der Schal des Bären, und zuletzt schlängeln sich sogar die Raketen |
 
 ## Protokoll der Matrix
 

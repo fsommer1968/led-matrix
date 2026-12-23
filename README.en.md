@@ -2015,6 +2015,20 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`raketenbeet`](vorschau/silvester/raketenbeet_64x16_vorschau.gif) | New Year's Eve | The rabbit sows and waters, little rockets grow on the stems, they bloom in the sky as giant flowers, and their sparks turn into real ones |
 | [`elefantenhaus`](vorschau/silvester/elefantenhaus_64x16_vorschau.gif) | New Year's Eve | The elephant squeezes into the mouse's little house, the house grows four thick feet and a trunk and strolls off towards the fireworks |
 | [`strohhalm`](vorschau/silvester/strohhalm_64x16_vorschau.gif) | New Year's Eve | The elephant sips so hard that the mouse is sucked through her straw into the empty glass, then he blows it all back and she floats on the slice of lemon |
+| [`hirschkaefer`](vorschau/advent/hirschkaefer_64x16_vorschau.gif) | Advent | The reindeer is ill, so a tiny stag beetle with splendid antlers harnesses itself to the sleigh and flies Santa up among the stars |
+| [`an_die_decke`](vorschau/weihnachten/an_die_decke_64x16_vorschau.gif) | Christmas | The mouse snatches the cat's cookie, he hits the ceiling with rage and sits there upside down, so the whole room simply turns until he is back on the floor |
+| [`klangtreppe`](vorschau/weihnachten/klangtreppe_64x16_vorschau.gif) | Christmas | Every step up to the cookie plate rings like a little bell, and since that wakes the cat, the mouse hops him a lullaby on the stairs |
+| [`bienenkerze`](vorschau/advent/bienenkerze_64x16_vorschau.gif) | Advent | Three bees build a thick wax candle, and as they have no light for it, a firefly sits down on the wick as the flame |
+| [`vor_dem_loch`](vorschau/weihnachten/vor_dem_loch_64x16_vorschau.gif) | Christmas | The cat stares into the mouse hole day and night, so the mouse sits down beside him and stares too, and only after eating her cookie does he notice |
+| [`zwei_schornsteine`](vorschau/advent/zwei_schornsteine_64x16_vorschau.gif) | Advent | Santa jumps into one chimney and pops out of the other again and again, until the mouse puts a pan lid on it |
+| [`schaefchen_trocken`](vorschau/winter/schaefchen_trocken_64x16_vorschau.gif) | Winter | The mouse brings her wet sheep in from the rain, where they fluff up so much that she is pushed out herself, until the last one pulls her into its wool |
+| [`sonnenblume`](vorschau/winter/sonnenblume_64x16_vorschau.gif) | Winter | In the middle of dark winter a sunflower grows that really is a little sun, and the bear lies down beneath it in his sunglasses |
+| [`seifenrennen`](vorschau/winter/seifenrennen_64x16_vorschau.gif) | Winter | The cat roars off in his racing car, but the mouse catches up on her bar of soap, he spins on the trail of suds, and she wins |
+| [`lichtschalter`](vorschau/winter/lichtschalter_64x16_vorschau.gif) | Winter | The hare switches the day on and the bear switches it off again, so the mouse pushes the big switch to the middle, and it becomes sunset |
+| [`tapetenwechsel`](vorschau/silvester/tapetenwechsel_64x16_vorschau.gif) | New Year's Eve | Under the old wallpaper there are fish on which the cat bumps his nose, and under the next one a night sky with real fireworks |
+| [`jahresring`](vorschau/silvester/jahresring_64x16_vorschau.gif) | New Year's Eve | At midnight the moon throws the old tree its new annual ring, and the tree spins it around its trunk like a hula hoop |
+| [`spiegelei`](vorschau/silvester/spiegelei_64x16_vorschau.gif) | New Year's Eve | The little egg looks into the mirror and a fried egg sticks its tongue out, so it flees under the hen and comes back as a chick |
+| [`floetenzauber`](vorschau/silvester/floetenzauber_64x16_vorschau.gif) | New Year's Eve | To the mouse's flute first the snake in the basket dances, then the cat's tail and the bear's scarf, and finally even the rockets wriggle along |
 
 ## Matrix protocol
 
