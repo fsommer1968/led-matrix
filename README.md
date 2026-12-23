@@ -1840,6 +1840,30 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schnarchballon`](vorschau/silvester/schnarchballon_64x16_vorschau.gif) | Silvester | Der schlafende Bär bläst mit jedem Schnarcher einen Luftballon auf, die Maus schwebt damit zum Feuerwerk und landet weich auf seinem Bauch |
 | [`konfettiwolke`](vorschau/silvester/konfettiwolke_64x16_vorschau.gif) | Silvester | Alle laufen vor der traurigen Regenwolke davon, bis ihr die Maus Konfetti in den Bauch schießt, da wird sie rosa und lässt es bunt regnen |
 | [`bauchredner`](vorschau/silvester/bauchredner_64x16_vorschau.gif) | Silvester | Der Bär führt auf der Bühne eine Mauspuppe vor, doch am Schluss verbeugt sich die Maus allein, packt den Bären in den Koffer und trägt ihn davon |
+| [`papiermaeuse`](vorschau/weihnachten/papiermaeuse_64x16_vorschau.gif) | Weihnachten | die einsame Maus schneidet aus gefaltetem Papier vier weiße Mäuse, die lebendig werden und mit ihr tanzen |
+| [`porzellanelefant`](vorschau/advent/porzellanelefant_64x16_vorschau.gif) | Advent | der Elefant schleicht auf Zehenspitzen durch den Laden voller Glaskugeln, da niest die Maus, und nur eine Kugel rettet er mit dem Rüssel |
+| [`krakenleuchter`](vorschau/weihnachten/krakenleuchter_64x16_vorschau.gif) | Weihnachten | bei Stromausfall hängt der Krake als Kerzenleuchter an der Decke, doch als das Licht wieder angeht, sind alle Teller leer |
+| [`nasenpunkt`](vorschau/advent/nasenpunkt_64x16_vorschau.gif) | Advent | der Kater jagt einen roten Lichtpunkt, bis das Rentier mit der leuchtenden Nase zum Fenster hereinschaut |
+| [`bartvogel`](vorschau/advent/bartvogel_64x16_vorschau.gif) | Advent | der Schnurrbart des Nussknackers flattert wie ein Vogel von Gesicht zu Gesicht, und in seinem Nest warten drei kleine Bärtchen |
+| [`steckenpferd`](vorschau/advent/steckenpferd_64x16_vorschau.gif) | Advent | das Rentier hat Schnupfen, da fliegt der Weihnachtsmann auf dem Steckenpferd über die Dächer, und die Maus hängt am Stiel |
+| [`karpfenwanne`](vorschau/weihnachten/karpfenwanne_64x16_vorschau.gif) | Weihnachten | der Karpfen in der Badewanne spritzt den Kater nass, bis ihn alle liebhaben und am Teich freilassen |
+| [`augenzimmer`](vorschau/weihnachten/augenzimmer_64x16_vorschau.gif) | Weihnachten | im dunklen Zimmer leuchten immer mehr Augen, und beim letzten Lichtanmachen steht ertappt der Weihnachtsmann da |
+| [`schiefes_bild`](vorschau/weihnachten/schiefes_bild_64x16_vorschau.gif) | Weihnachten | der Bär rückt das schiefe Bild gerade, da kippt das ganze Zimmer schief, und alle rutschen in die Ecke |
+| [`kirchturmesel`](vorschau/winter/kirchturmesel_64x16_vorschau.gif) | Winter | der Wichtel bindet den Esel im tiefen Schnee an einen Pfosten, und als es taut, hängt er an der Kirchturmspitze |
+| [`laufgondel`](vorschau/winter/laufgondel_64x16_vorschau.gif) | Winter | der Bär ist so schwer, dass seine Gondel aufsitzt, da streckt er die Beine unten heraus und läuft mit ihr los |
+| [`springtannen`](vorschau/winter/springtannen_64x16_vorschau.gif) | Winter | dem Kind rutscht beim Skifahren die Mütze über die Augen, und alle Tannen springen rechtzeitig über es hinweg |
+| [`siebenbetten`](vorschau/winter/siebenbetten_64x16_vorschau.gif) | Winter | der müde Bär legt sich quer über sieben kleine Betten, und die Wichtel schlafen einfach auf seinem Bauch |
+| [`kalenderziege`](vorschau/winter/kalenderziege_64x16_vorschau.gif) | Winter | die Ziege frisst die Kalenderblätter, und mit jedem Blatt springt draußen die Jahreszeit weiter |
+| [`loewennetz`](vorschau/winter/loewennetz_64x16_vorschau.gif) | Winter | der Löwe lässt die Maus laufen, fährt auf Skiern ins Fangnetz, und sie nagt ihn wieder frei |
+| [`korkenigel`](vorschau/silvester/korkenigel_64x16_vorschau.gif) | Silvester | dem Igel platzt jeder Luftballon, bis ihm die Maus Korken auf die Stacheln steckt und er davonschwebt |
+| [`tellerdreher`](vorschau/silvester/tellerdreher_64x16_vorschau.gif) | Silvester | die Maus dreht bunte Teller auf Stäben, bis sie als kleine Untertassen mit grünen Gästen abheben |
+| [`ringdrache`](vorschau/silvester/ringdrache_64x16_vorschau.gif) | Silvester | die Maus springt durch die Rauchringe des Drachen, dann bekommt er Schluckauf und pustet ein Herz |
+| [`gluckstausch`](vorschau/silvester/gluckstausch_64x16_vorschau.gif) | Silvester | der Hase tauscht Gold gegen Schwein, Gans und Luftballon und schwebt glücklich ins Feuerwerk |
+| [`zeitstopp`](vorschau/silvester/zeitstopp_64x16_vorschau.gif) | Silvester | die Maus bindet den Uhrzeiger fest, die Welt steht still, und sie malt dem Kater einen Schnurrbart |
+| [`schirmfledermaus`](vorschau/silvester/schirmfledermaus_64x16_vorschau.gif) | Silvester | der lila Schirm der Maus reißt zwei Augen auf, denn er ist eine schlafende Fledermaus, und fliegt mit ihr davon |
+| [`sprungtuch`](vorschau/silvester/sprungtuch_64x16_vorschau.gif) | Silvester | Bär und Hase fangen den gefallenen Stern mit dem Sprungtuch auf und federn ihn zurück an den Himmel |
+| [`mitternachtslauf`](vorschau/silvester/mitternachtslauf_64x16_vorschau.gif) | Silvester | die Maus rennt auf der Erdkugel immer der Mitternacht nach, bis die Erde niest und sie auf dem Mond landet |
+| [`nebelmaschine`](vorschau/silvester/nebelmaschine_64x16_vorschau.gif) | Silvester | nach jeder Nebelwolke sind auf der Bühne Hüte und Köpfe vertauscht, und zuletzt sitzen alle drei im Publikum |
 
 ## Protokoll der Matrix
 

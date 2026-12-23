@@ -1837,6 +1837,30 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schnarchballon`](vorschau/silvester/schnarchballon_64x16_vorschau.gif) | New Year's Eve | With every snore the sleeping bear inflates a balloon, the mouse floats up to the fireworks on it and lands softly on his belly |
 | [`konfettiwolke`](vorschau/silvester/konfettiwolke_64x16_vorschau.gif) | New Year's Eve | Everyone runs from the sad rain cloud until the mouse shoots confetti into its belly, then it turns pink and rains in colour |
 | [`bauchredner`](vorschau/silvester/bauchredner_64x16_vorschau.gif) | New Year's Eve | On stage the bear performs with a mouse puppet, but in the end the mouse takes a bow, packs the bear into a suitcase and carries him off |
+| [`papiermaeuse`](vorschau/weihnachten/papiermaeuse_64x16_vorschau.gif) | Christmas | a lonely mouse cuts four white mice from folded paper, and they come alive and dance with her |
+| [`porzellanelefant`](vorschau/advent/porzellanelefant_64x16_vorschau.gif) | Advent | the elephant tiptoes through a shop full of glass baubles, then the mouse sneezes, and he saves just one with his trunk |
+| [`krakenleuchter`](vorschau/weihnachten/krakenleuchter_64x16_vorschau.gif) | Christmas | in a power cut the octopus hangs from the ceiling as a chandelier, but when the light returns all the plates are empty |
+| [`nasenpunkt`](vorschau/advent/nasenpunkt_64x16_vorschau.gif) | Advent | the cat chases a red dot of light until the reindeer with the glowing nose looks in through the window |
+| [`bartvogel`](vorschau/advent/bartvogel_64x16_vorschau.gif) | Advent | the nutcracker's moustache flutters from face to face like a bird, and three little moustaches wait in its nest |
+| [`steckenpferd`](vorschau/advent/steckenpferd_64x16_vorschau.gif) | Advent | the reindeer has a cold, so Santa flies over the roofs on a hobby horse with the mouse hanging on to the stick |
+| [`karpfenwanne`](vorschau/weihnachten/karpfenwanne_64x16_vorschau.gif) | Christmas | the carp in the bathtub squirts the cat until everyone loves it and sets it free in the pond |
+| [`augenzimmer`](vorschau/weihnachten/augenzimmer_64x16_vorschau.gif) | Christmas | more and more eyes glow in the dark room, and when the light goes on one last time Santa stands there, caught in the act |
+| [`schiefes_bild`](vorschau/weihnachten/schiefes_bild_64x16_vorschau.gif) | Christmas | the bear straightens the crooked picture, and the whole room tilts so that everyone slides into the corner |
+| [`kirchturmesel`](vorschau/winter/kirchturmesel_64x16_vorschau.gif) | Winter | the gnome ties his donkey to a post in deep snow, and when it thaws the donkey dangles from the church steeple |
+| [`laufgondel`](vorschau/winter/laufgondel_64x16_vorschau.gif) | Winter | the bear is so heavy that his cable car sinks to the ground, so he sticks his legs out and runs off with it |
+| [`springtannen`](vorschau/winter/springtannen_64x16_vorschau.gif) | Winter | the skiing child's hat slips over its eyes, and every fir tree leaps over it just in time |
+| [`siebenbetten`](vorschau/winter/siebenbetten_64x16_vorschau.gif) | Winter | the tired bear lies down across seven little beds, and the gnomes simply sleep on his belly |
+| [`kalenderziege`](vorschau/winter/kalenderziege_64x16_vorschau.gif) | Winter | the goat eats the calendar pages, and with every page the season outside jumps ahead |
+| [`loewennetz`](vorschau/winter/loewennetz_64x16_vorschau.gif) | Winter | the lion lets the mouse go, skis into a safety net, and she gnaws him free again |
+| [`korkenigel`](vorschau/silvester/korkenigel_64x16_vorschau.gif) | New Year's Eve | every balloon bursts on the hedgehog until the mouse puts corks on his spines and he floats away |
+| [`tellerdreher`](vorschau/silvester/tellerdreher_64x16_vorschau.gif) | New Year's Eve | the mouse spins colourful plates on sticks until they take off as little saucers with green guests |
+| [`ringdrache`](vorschau/silvester/ringdrache_64x16_vorschau.gif) | New Year's Eve | the mouse jumps through the dragon's smoke rings, then he gets the hiccups and blows a heart |
+| [`gluckstausch`](vorschau/silvester/gluckstausch_64x16_vorschau.gif) | New Year's Eve | the hare swaps gold for a pig, a goose and a balloon and floats happily into the fireworks |
+| [`zeitstopp`](vorschau/silvester/zeitstopp_64x16_vorschau.gif) | New Year's Eve | the mouse ties down the clock hand, the world stands still, and she paints a moustache on the cat |
+| [`schirmfledermaus`](vorschau/silvester/schirmfledermaus_64x16_vorschau.gif) | New Year's Eve | the mouse's purple umbrella opens two eyes, for it is a sleeping bat, and flies away with her |
+| [`sprungtuch`](vorschau/silvester/sprungtuch_64x16_vorschau.gif) | New Year's Eve | bear and hare catch the fallen star in a jumping sheet and bounce it back up into the sky |
+| [`mitternachtslauf`](vorschau/silvester/mitternachtslauf_64x16_vorschau.gif) | New Year's Eve | the mouse keeps running after midnight around the globe until the Earth sneezes and she lands on the moon |
+| [`nebelmaschine`](vorschau/silvester/nebelmaschine_64x16_vorschau.gif) | New Year's Eve | after every puff of fog the hats and heads on stage are swapped, and in the end all three sit in the audience |
 
 ## Matrix protocol
 
