@@ -2130,6 +2130,29 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`bommelraketen`](vorschau/silvester/bommelraketen_64x16_vorschau.gif) | New Year's Eve | Threads whizz up from three balls of wool and quietly burst into fluffy pompoms that float down onto the hats of the mouse, the penguin and the bear |
 | [`bonbonlicht`](vorschau/silvester/bonbonlicht_64x16_vorschau.gif) | New Year's Eve | The mouse holds coloured sweet wrappers in front of the lamp until the wall glows red, green and blue, and the bear and the hare dance as if at a disco |
 | [`raketenpaar`](vorschau/silvester/raketenpaar_64x16_vorschau.gif) | New Year's Eve | Two rockets in love take off together, dance around each other and paint one single big heart across the sky |
+| [`zuckergleis`](vorschau/weihnachten/zuckergleis_64x16_vorschau.gif) | Christmas | The rails end in front of the little engine, so the mouse lays one candy cane after another under its wheels at the very last moment, all the way to the Christmas tree |
+| [`karton_im_karton`](vorschau/weihnachten/karton_im_karton_64x16_vorschau.gif) | Christmas | Inside the big parcel is a smaller one and in that a smaller one still, and out of the tiniest jumps the mouse with a bow on her head, right to the bear |
+| [`lichterlasso`](vorschau/advent/lichterlasso_64x16_vorschau.gif) | Advent | The mouse swings the string of lights like a lasso around the treetop and runs round and round the fir until it glows from top to bottom |
+| [`tuerchenpaket`](vorschau/weihnachten/tuerchenpaket_64x16_vorschau.gif) | Christmas | The cat pulls a parcel out of the tiny door, it stretches like rubber, and pop, it is bigger than he is |
+| [`abgeschleppt`](vorschau/advent/abgeschleppt_64x16_vorschau.gif) | Advent | The tow truck wants to pull the sleigh out of the no-stopping zone, but the reindeer wakes up and flies off with the truck dangling behind |
+| [`rutschstange`](vorschau/advent/rutschstange_64x16_vorschau.gif) | Advent | The red light flashes, three mice slide down the pole into the fire engine and bring the Christmas tree its star |
+| [`dachbaum`](vorschau/advent/dachbaum_64x16_vorschau.gif) | Advent | The little tree in the mouse's house grows and grows until it wears the whole roof on its top like a hat |
+| [`mehlgespenst`](vorschau/weihnachten/mehlgespenst_64x16_vorschau.gif) | Christmas | The bag of flour falls on the mouse's head and the cat takes her for a ghost, then she sneezes, and now he is the white one |
+| [`garderobenhirsch`](vorschau/advent/garderobenhirsch_64x16_vorschau.gif) | Advent | The guests take the reindeer in the hall for a coat rack and toss it their hat, cap and scarf, and it strolls off with the lot |
+| [`atembilder`](vorschau/winter/atembilder_64x16_vorschau.gif) | Winter | In the cold the mouse breathes a cheese, the hare a carrot and the cat a mouse, so he quickly breathes a heart as well |
+| [`kippberg`](vorschau/winter/kippberg_64x16_vorschau.gif) | Winter | The sledging hill opens its eyes and kindly tips to the other side, so the mouse never has to climb up again |
+| [`heizpilz`](vorschau/winter/heizpilz_64x16_vorschau.gif) | Winter | The mouse knocks on the big red mushroom, it starts to glow and thaws the meadow, and everyone warms up at their patio heater |
+| [`hosenschlitten`](vorschau/winter/hosenschlitten_64x16_vorschau.gif) | Winter | The trousers on the line are frozen stiff, so the mouse uses them as a sledge |
+| [`glockenbluemchen`](vorschau/winter/glockenbluemchen_64x16_vorschau.gif) | Winter | The snowdrop really rings, and bear, hedgehog and hare peep out from under their lids of snow, for spring is coming |
+| [`zeltschatten`](vorschau/winter/zeltschatten_64x16_vorschau.gif) | Winter | The shadow of a monster grows on the tent wall, but only the mouse comes out, with two twigs |
+| [`eisblume_verschenkt`](vorschau/winter/eisblume_verschenkt_64x16_vorschau.gif) | Winter | The mouse gives the bear an ice flower, it melts in his paws, and from the drop in the flowerpot grows a real one |
+| [`fruehes_winterfell`](vorschau/winter/fruehes_winterfell_64x16_vorschau.gif) | Winter | The hare has his white winter coat too early and hides from the fox as a ball among the sheep until it finally snows |
+| [`abrissball`](vorschau/silvester/abrissball_64x16_vorschau.gif) | New Year's Eve | Everyone ducks from the big grey ball on the crane, then the lights go on and it is a disco ball |
+| [`sardinenfest`](vorschau/silvester/sardinenfest_64x16_vorschau.gif) | New Year's Eve | The hungry cat rolls open the tin of fish, but inside four fish are celebrating New Year's Eve and give him a party hat |
+| [`zettfeuerwerk`](vorschau/silvester/zettfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The bear sleeps through New Year's Eve, but every Z he snores bursts into fireworks at midnight |
+| [`mondschnur`](vorschau/silvester/mondschnur_64x16_vorschau.gif) | New Year's Eve | The moon is too bright for the fireworks, so the mouse pulls its cord, click, and it is off |
+| [`waschstrasse`](vorschau/silvester/waschstrasse_64x16_vorschau.gif) | New Year's Eve | The elephant comes sparkling clean out of the car wash, then sneezes one more load of confetti from his trunk |
+| [`sternenschirm`](vorschau/silvester/sternenschirm_64x16_vorschau.gif) | New Year's Eve | In the shower of stars the mouse turns her umbrella upside down and catches them, and it glows like a big lamp |
 
 ## Matrix protocol
 

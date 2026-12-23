@@ -2133,6 +2133,29 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`bommelraketen`](vorschau/silvester/bommelraketen_64x16_vorschau.gif) | Silvester | Aus drei Wollknäueln zischen Fäden in den Himmel und platzen leise als dicke Bommel, die auf die Mützen von Maus, Pinguin und Bär schweben |
 | [`bonbonlicht`](vorschau/silvester/bonbonlicht_64x16_vorschau.gif) | Silvester | Die Maus hält buntes Bonbonpapier vor die Lampe, bis die Wand rot, grün und blau leuchtet, und Bär und Hase tanzen dazu wie in der Disco |
 | [`raketenpaar`](vorschau/silvester/raketenpaar_64x16_vorschau.gif) | Silvester | Zwei verliebte Raketen steigen gemeinsam auf, tanzen umeinander und malen zusammen ein einziges großes Herz an den Himmel |
+| [`zuckergleis`](vorschau/weihnachten/zuckergleis_64x16_vorschau.gif) | Weihnachten | Vor der kleinen Lok hören die Schienen auf, da legt ihr die Maus im letzten Augenblick eine Zuckerstange nach der anderen vor die Räder, bis zum Christbaum |
+| [`karton_im_karton`](vorschau/weihnachten/karton_im_karton_64x16_vorschau.gif) | Weihnachten | Im großen Paket steckt ein kleineres und darin noch ein kleineres, und aus dem winzigsten springt die Maus mit einer Schleife auf dem Kopf dem Bären entgegen |
+| [`lichterlasso`](vorschau/advent/lichterlasso_64x16_vorschau.gif) | Advent | Die Maus schwingt die Lichterkette wie ein Lasso um die Baumspitze und rennt so lange um die Tanne, bis sie von oben bis unten leuchtet |
+| [`tuerchenpaket`](vorschau/weihnachten/tuerchenpaket_64x16_vorschau.gif) | Weihnachten | Der Kater zieht ein Päckchen aus dem winzigen Türchen, es wird lang wie Gummi, und plopp, ist es größer als er selbst |
+| [`abgeschleppt`](vorschau/advent/abgeschleppt_64x16_vorschau.gif) | Advent | Der Abschleppwagen will den Schlitten aus dem Halteverbot ziehen, da wacht das Rentier auf und fliegt davon, und der Wagen baumelt hinten mit |
+| [`rutschstange`](vorschau/advent/rutschstange_64x16_vorschau.gif) | Advent | Das rote Licht blinkt, drei Mäuse sausen an der Stange hinunter ins Feuerwehrauto und bringen dem Christbaum seinen Stern |
+| [`dachbaum`](vorschau/advent/dachbaum_64x16_vorschau.gif) | Advent | Das Bäumchen im Haus der Maus wächst und wächst, bis es das ganze Dach wie einen Hut auf der Spitze trägt |
+| [`mehlgespenst`](vorschau/weihnachten/mehlgespenst_64x16_vorschau.gif) | Weihnachten | Der Maus fällt die Mehltüte auf den Kopf, der Kater hält sie für ein Gespenst, da niest sie, und nun ist er weiß |
+| [`garderobenhirsch`](vorschau/advent/garderobenhirsch_64x16_vorschau.gif) | Advent | Die Gäste halten das Rentier im Flur für den Kleiderständer und werfen ihm Hut, Mütze und Schal zu, da spaziert es mit allem davon |
+| [`atembilder`](vorschau/winter/atembilder_64x16_vorschau.gif) | Winter | In der Kälte haucht die Maus einen Käse, der Hase eine Möhre und der Kater eine Maus, da haucht er schnell noch ein Herz hinterher |
+| [`kippberg`](vorschau/winter/kippberg_64x16_vorschau.gif) | Winter | Der Rodelberg macht die Augen auf und kippt freundlich zur anderen Seite, so muss die Maus nie wieder hinauflaufen |
+| [`heizpilz`](vorschau/winter/heizpilz_64x16_vorschau.gif) | Winter | Die Maus klopft an den großen roten Pilz, da glüht er und taut die Wiese auf, und alle wärmen sich an ihrem Heizpilz |
+| [`hosenschlitten`](vorschau/winter/hosenschlitten_64x16_vorschau.gif) | Winter | Die Hose auf der Leine ist steif gefroren, da nimmt die Maus sie als Schlitten |
+| [`glockenbluemchen`](vorschau/winter/glockenbluemchen_64x16_vorschau.gif) | Winter | Das Schneeglöckchen läutet wirklich, und Bär, Igel und Hase schauen unter ihren Schneedeckeln hervor, denn es wird Frühling |
+| [`zeltschatten`](vorschau/winter/zeltschatten_64x16_vorschau.gif) | Winter | Auf der Zeltwand wächst der Schatten eines Ungeheuers, doch heraus kommt nur die Maus mit zwei Zweigen |
+| [`eisblume_verschenkt`](vorschau/winter/eisblume_verschenkt_64x16_vorschau.gif) | Winter | Die Maus schenkt dem Bären eine Eisblume, sie schmilzt in seinen Tatzen, und aus dem Tropfen im Blumentopf wächst eine echte |
+| [`fruehes_winterfell`](vorschau/winter/fruehes_winterfell_64x16_vorschau.gif) | Winter | Der Hase hat sein weißes Winterfell zu früh und versteckt sich vor dem Fuchs als Kugel zwischen den Schafen, bis es endlich schneit |
+| [`abrissball`](vorschau/silvester/abrissball_64x16_vorschau.gif) | Silvester | Alle ducken sich vor der großen grauen Kugel am Kran, da geht das Licht an, und es ist eine Discokugel |
+| [`sardinenfest`](vorschau/silvester/sardinenfest_64x16_vorschau.gif) | Silvester | Der Kater rollt hungrig die Fischdose auf, da feiern darin vier Fische Silvester und schenken ihm ein Hütchen |
+| [`zettfeuerwerk`](vorschau/silvester/zettfeuerwerk_64x16_vorschau.gif) | Silvester | Der Bär verschläft Silvester, doch jedes Z, das er schnarcht, platzt um Mitternacht als Feuerwerk |
+| [`mondschnur`](vorschau/silvester/mondschnur_64x16_vorschau.gif) | Silvester | Der Mond ist zu hell für das Feuerwerk, da zieht die Maus an seiner Schnur, klick, und er ist aus |
+| [`waschstrasse`](vorschau/silvester/waschstrasse_64x16_vorschau.gif) | Silvester | Der Elefant kommt blitzblank aus der Waschstraße, da niest er noch eine Ladung Konfetti aus dem Rüssel |
+| [`sternenschirm`](vorschau/silvester/sternenschirm_64x16_vorschau.gif) | Silvester | Die Maus dreht im Sternenregen den Schirm um, fängt die Sterne auf, und er leuchtet wie eine große Lampe |
 
 ## Protokoll der Matrix
 
