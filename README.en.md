@@ -1817,6 +1817,26 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`taktstock`](vorschau/silvester/taktstock_64x16_vorschau.gif) | New Year's Eve | The mouse conducts the fireworks with her baton, then a bee pesters her, she swats wildly about, and the whole sky goes off at once |
 | [`fuchstrauben`](vorschau/silvester/fuchstrauben_64x16_vorschau.gif) | New Year's Eve | The fox cannot reach the grapes and turns away in a huff, then the snow weighs the branch down until they hang right in front of his nose |
 | [`trommelbein`](vorschau/silvester/trommelbein_64x16_vorschau.gif) | New Year's Eve | The mouse scratches the dog behind the ear, his hind leg starts to thump the big drum, and a rocket bursts with every beat |
+| [`flaschenzug`](vorschau/advent/flaschenzug_64x16_vorschau.gif) | Advent | A heavy parcel on a rope shoots down and pulls the elf up, two teddies drop out, and in the end the empty box falls over his head |
+| [`briefhunger`](vorschau/advent/briefhunger_64x16_vorschau.gif) | Advent | The hungry letterbox swallows the wish list and the child's cap, turns green, burps the cap back, and the letter flies straight into Santa's hand |
+| [`riesenschleife`](vorschau/advent/riesenschleife_64x16_vorschau.gif) | Advent | Tiny mice tie down a huge sleeping bear with red ribbon, he simply gets up, looks like a present and proudly stands under the Christmas tree |
+| [`schokosanta`](vorschau/weihnachten/schokosanta_64x16_vorschau.gif) | Christmas | A chocolate Santa goes soft and lopsided by the warm stove, the mouse pushes him to the open window, and he sets hard in the middle of a dance step |
+| [`kitzelbaum`](vorschau/weihnachten/kitzelbaum_64x16_vorschau.gif) | Christmas | The ticklish Christmas tree laughs off every bauble until the mouse strokes it to sleep, then it wakes up beautifully decorated and beams |
+| [`marzipanschwein`](vorschau/weihnachten/marzipanschwein_64x16_vorschau.gif) | Christmas | The cat and the bear want to eat the marzipan pig, but it gazes at them with big eyes, and in the end they tuck it in on its plate and sing it to sleep |
+| [`walbauch`](vorschau/weihnachten/walbauch_64x16_vorschau.gif) | Christmas | A whale swallows the mouse with her boat and tiny Christmas tree, but when she lights it, a penguin, a crab and a fish are already partying in his belly |
+| [`laterne_friert`](vorschau/winter/laterne_friert_64x16_vorschau.gif) | Winter | The mouse wraps a long striped scarf around the freezing street lamp, and in return the lamp bends down and warms her with its light |
+| [`zweispurig`](vorschau/winter/zweispurig_64x16_vorschau.gif) | Winter | A ski track mysteriously passes a tree on both sides, and the bear is puzzled until the long coat catches on the next branch and reveals two mice on one ski each |
+| [`rabenkrug`](vorschau/winter/rabenkrug_64x16_vorschau.gif) | Winter | The thirsty raven drops stones into the jug until the water reaches the top, then a frog in a swim ring jumps in and drinks it all through a straw |
+| [`thermolift`](vorschau/winter/thermolift_64x16_vorschau.gif) | Winter | The mouse rides the red column of a thermometer like a lift, and when the bear hugs the cold bulb she shoots out and lands on a cloud in the sun |
+| [`schollenriss`](vorschau/winter/schollenriss_64x16_vorschau.gif) | Winter | The ice cracks right between two penguins in love and they drift apart, until a whale makes himself a bridge and they kiss on his back |
+| [`discoei`](vorschau/silvester/discoei_64x16_vorschau.gif) | New Year's Eve | A hen broods on a glittering disco egg, at midnight a chick in sunglasses hatches and dances until the hen joins in |
+| [`zauberschluckauf`](vorschau/silvester/zauberschluckauf_64x16_vorschau.gif) | New Year's Eve | The wizard mouse has hiccups and every hic changes the bear, into a frog, a cactus and a pig, and the last spark hits her too |
+| [`tickkrokodil`](vorschau/silvester/tickkrokodil_64x16_vorschau.gif) | New Year's Eve | The mouse is looking for her alarm clock when she hears ticking inside the crocodile, at midnight it rings mightily and the clock jumps out |
+| [`clownsblume`](vorschau/silvester/clownsblume_64x16_vorschau.gif) | New Year's Eve | The clown squirts the cat and the dog with his flower, but the elephant sucks out the water and sprays it right back |
+| [`mondei`](vorschau/silvester/mondei_64x16_vorschau.gif) | New Year's Eve | A little bird takes the moon in its nest for an egg, at midnight a brood of stars hatches and flies along behind it in a row |
+| [`schnarchballon`](vorschau/silvester/schnarchballon_64x16_vorschau.gif) | New Year's Eve | With every snore the sleeping bear inflates a balloon, the mouse floats up to the fireworks on it and lands softly on his belly |
+| [`konfettiwolke`](vorschau/silvester/konfettiwolke_64x16_vorschau.gif) | New Year's Eve | Everyone runs from the sad rain cloud until the mouse shoots confetti into its belly, then it turns pink and rains in colour |
+| [`bauchredner`](vorschau/silvester/bauchredner_64x16_vorschau.gif) | New Year's Eve | On stage the bear performs with a mouse puppet, but in the end the mouse takes a bow, packs the bear into a suitcase and carries him off |
 
 ## Matrix protocol
 
