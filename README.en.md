@@ -1885,6 +1885,26 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wurmtanz`](vorschau/silvester/wurmtanz_64x16_vorschau.gif) | New Year's Eve | the worm accidentally dances with his own tail until a real lady worm turns up |
 | [`tresormaus`](vorschau/silvester/tresormaus_64x16_vorschau.gif) | New Year's Eve | the masked mouse cracks the safe, and inside her friends are waiting with a cake |
 | [`froschimhals`](vorschau/silvester/froschimhals_64x16_vorschau.gif) | New Year's Eve | the bear cannot sing because he has a frog in his throat, and the mouse lures it out with a fly |
+| [`baumschule`](vorschau/advent/baumschule_64x16_vorschau.gif) | Advent | at tree school one little fir after another grows a star, except the smallest, until the star drawn on the blackboard hops onto her tip |
+| [`spitzbuben`](vorschau/weihnachten/spitzbuben_64x16_vorschau.gif) | Christmas | two cookies in burglar masks steal the jam jar, slip in front of the police mouse and end up stuck together as a jam sandwich cookie |
+| [`rosinenmine`](vorschau/weihnachten/rosinenmine_64x16_vorschau.gif) | Christmas | two mice mine a giant stollen for raisins and strike a vein of marzipan, whereupon the hollow cake collapses |
+| [`kugelplanet`](vorschau/weihnachten/kugelplanet_64x16_vorschau.gif) | Christmas | the mouse lands her rocket on a red planet, then two green moons blink on the horizon, for it is a bauble and the cat is sitting right in front of it |
+| [`katzenfaenger`](vorschau/weihnachten/katzenfaenger_64x16_vorschau.gif) | Christmas | with her flute the mouse lures three lurking cats into the big gift box, ties a bow around it, and the mice celebrate |
+| [`wuenschelrute`](vorschau/weihnachten/wuenschelrute_64x16_vorschau.gif) | Christmas | the mouse's dowsing rod first finds only an old sock, then drags her to the sleeping cat, who is lying on all the presents |
+| [`knusperhaus`](vorschau/weihnachten/knusperhaus_64x16_vorschau.gif) | Christmas | two children nibble the gingerbread house from both sides while the baker elf keeps putting up new walls, until he takes a bite himself |
+| [`katzenbuckel`](vorschau/winter/katzenbuckel_64x16_vorschau.gif) | Winter | no sledging hill far and wide, so the cat arches his back into a huge hump and the mice race down it |
+| [`schneebesen`](vorschau/winter/schneebesen_64x16_vorschau.gif) | Winter | the mouse sweeps with a whisk, the snow turns into a mountain of whipped cream, and the bear swaps his broom for a spoon |
+| [`haare_zu_berge`](vorschau/winter/haare_zu_berge_64x16_vorschau.gif) | Winter | a fright makes the old man's white hair stand up like mountains, and tiny skiers are soon racing down the peaks |
+| [`skiwachs`](vorschau/winter/skiwachs_64x16_vorschau.gif) | Winter | the ski wax makes the hare's skis grow right across the gorge, and everyone walks over them to the warm hut |
+| [`wintermantel`](vorschau/winter/wintermantel_64x16_vorschau.gif) | Winter | the old man unbuttons his coat and the whole winter whirls out, and when he buttons it up again even the snowman flies back in |
+| [`schneckenschloss`](vorschau/winter/schneckenschloss_64x16_vorschau.gif) | Winter | the freezing mouse slips into the tiny snail shell, and inside there is a huge banqueting hall with a chandelier and a fireplace |
+| [`haubentaucher`](vorschau/winter/haubentaucher_64x16_vorschau.gif) | Winter | the grebe surfaces from the ice hole with a different hat each time, for under the ice the fish are swapping with him |
+| [`hinterm_mond`](vorschau/silvester/hinterm_mond_64x16_vorschau.gif) | New Year's Eve | behind the moon a little bear sits in his armchair, unaware of anything, until a rocket taps him and he marvels at the fireworks from the top of the moon |
+| [`mueckenelefant`](vorschau/silvester/mueckenelefant_64x16_vorschau.gif) | New Year's Eve | the mouse pumps a mosquito up into a bird, then a pig, then an elephant that hovers through the ring on mosquito wings |
+| [`wolke_sieben`](vorschau/silvester/wolke_sieben_64x16_vorschau.gif) | New Year's Eve | two mice hop from cloud to cloud towards each other and land on pink cloud nine, which turns into a heart |
+| [`feuerwerkskoerper`](vorschau/silvester/feuerwerkskoerper_64x16_vorschau.gif) | New Year's Eve | the chubby little rocket cannot take off, trains with a barbell and a skipping rope and bursts into the biggest firework of all |
+| [`grosser_wagen`](vorschau/silvester/grosser_wagen_64x16_vorschau.gif) | New Year's Eve | seven stars join up into the Big Dipper as a real wagon that rolls down from the sky and carries mouse and hare up to the fireworks |
+| [`katzenmusik`](vorschau/silvester/katzenmusik_64x16_vorschau.gif) | New Year's Eve | the cat sings so dreadfully that the neighbour throws a slipper at him, so he keeps singing until he has the second one too |
 
 ## Matrix protocol
 

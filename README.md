@@ -1888,6 +1888,26 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wurmtanz`](vorschau/silvester/wurmtanz_64x16_vorschau.gif) | Silvester | der Wurm tanzt versehentlich mit seinem eigenen Schwanz, bis eine echte Wurmdame auftaucht |
 | [`tresormaus`](vorschau/silvester/tresormaus_64x16_vorschau.gif) | Silvester | die Maus mit der Augenmaske knackt den Tresor, und drinnen warten ihre Freunde mit einer Torte |
 | [`froschimhals`](vorschau/silvester/froschimhals_64x16_vorschau.gif) | Silvester | der Bär kann nicht singen, weil er einen Frosch im Hals hat, den die Maus mit einer Fliege herauslockt |
+| [`baumschule`](vorschau/advent/baumschule_64x16_vorschau.gif) | Advent | in der Baumschule bekommt eine kleine Tanne nach der anderen ihren Stern, nur die kleinste nicht, da hüpft ihr der gemalte Stern von der Tafel auf die Spitze |
+| [`spitzbuben`](vorschau/weihnachten/spitzbuben_64x16_vorschau.gif) | Weihnachten | zwei Kekse mit Räubermasken stehlen das Marmeladenglas, rutschen vor der Polizeimaus aus und kleben als echter Spitzbub aufeinander |
+| [`rosinenmine`](vorschau/weihnachten/rosinenmine_64x16_vorschau.gif) | Weihnachten | zwei Mäuse graben im riesigen Christstollen nach Rosinen und stoßen auf eine Ader aus Marzipan, da sackt der hohle Stollen zusammen |
+| [`kugelplanet`](vorschau/weihnachten/kugelplanet_64x16_vorschau.gif) | Weihnachten | die Maus landet mit ihrer Rakete auf einem roten Planeten, da blinzeln am Horizont zwei grüne Monde, denn es ist eine Christbaumkugel, und davor sitzt der Kater |
+| [`katzenfaenger`](vorschau/weihnachten/katzenfaenger_64x16_vorschau.gif) | Weihnachten | die Maus lockt mit ihrer Flöte drei lauernde Kater in den großen Geschenkkarton, Schleife darum, und die Mäuse feiern |
+| [`wuenschelrute`](vorschau/weihnachten/wuenschelrute_64x16_vorschau.gif) | Weihnachten | die Wünschelrute der Maus findet erst nur eine alte Socke, dann zerrt sie sie zum schlafenden Kater, der auf allen Geschenken liegt |
+| [`knusperhaus`](vorschau/weihnachten/knusperhaus_64x16_vorschau.gif) | Weihnachten | zwei Kinder knabbern das Lebkuchenhaus von beiden Seiten auf, der Bäckerwichtel stellt drinnen immer neue Wände auf und beißt am Ende selbst hinein |
+| [`katzenbuckel`](vorschau/winter/katzenbuckel_64x16_vorschau.gif) | Winter | weit und breit kein Rodelhügel, da macht der Kater einen riesigen Katzenbuckel, und die Mäuse sausen darüber |
+| [`schneebesen`](vorschau/winter/schneebesen_64x16_vorschau.gif) | Winter | die Maus fegt mit dem Schneebesen, da wird der Schnee zu einem Berg aus Schlagsahne, und der Bär holt statt des Besens einen Löffel |
+| [`haare_zu_berge`](vorschau/winter/haare_zu_berge_64x16_vorschau.gif) | Winter | vor Schreck stehen dem alten Mann die weißen Haare zu Berge, und schon sausen winzige Skifahrer die Gipfel hinunter |
+| [`skiwachs`](vorschau/winter/skiwachs_64x16_vorschau.gif) | Winter | mit dem Skiwachs wachsen dem Hasen die Skier bis über die Schlucht, und alle spazieren darauf zur warmen Hütte |
+| [`wintermantel`](vorschau/winter/wintermantel_64x16_vorschau.gif) | Winter | der alte Mann knöpft seinen Mantel auf, und heraus wirbelt der ganze Winter, und als er ihn wieder zuknöpft, fliegt sogar der Schneemann hinein |
+| [`schneckenschloss`](vorschau/winter/schneckenschloss_64x16_vorschau.gif) | Winter | die frierende Maus schlüpft in das winzige Schneckenhaus, und drinnen ist ein riesiger Festsaal mit Kronleuchter und Kamin |
+| [`haubentaucher`](vorschau/winter/haubentaucher_64x16_vorschau.gif) | Winter | der Haubentaucher kommt jedes Mal mit einer anderen Kopfbedeckung aus dem Eisloch, denn unter dem Eis tauschen die Fische mit ihm |
+| [`hinterm_mond`](vorschau/silvester/hinterm_mond_64x16_vorschau.gif) | Silvester | hinterm Mond sitzt ein kleiner Bär im Sessel und weiß von nichts, bis ihn eine Rakete antippt und er auf dem Mond das Feuerwerk bestaunt |
+| [`mueckenelefant`](vorschau/silvester/mueckenelefant_64x16_vorschau.gif) | Silvester | die Maus pumpt aus einer Mücke erst einen Vogel, dann ein Schwein und dann einen Elefanten auf, der mit Mückenflügeln durch die Manege schwebt |
+| [`wolke_sieben`](vorschau/silvester/wolke_sieben_64x16_vorschau.gif) | Silvester | zwei Mäuse hüpfen von Wolke zu Wolke aufeinander zu und landen auf der rosa Wolke sieben, die zum Herzen wird |
+| [`feuerwerkskoerper`](vorschau/silvester/feuerwerkskoerper_64x16_vorschau.gif) | Silvester | die dicke kleine Rakete kommt nicht hoch, trainiert mit Hantel und Springseil und platzt zum größten Feuerwerk von allen |
+| [`grosser_wagen`](vorschau/silvester/grosser_wagen_64x16_vorschau.gif) | Silvester | sieben Sterne verbinden sich zum großen Wagen, der vom Himmel rollt und Maus und Hase zum Feuerwerk hinaufzieht |
+| [`katzenmusik`](vorschau/silvester/katzenmusik_64x16_vorschau.gif) | Silvester | der Kater singt so schauerlich, dass ihm der Nachbar einen Pantoffel zuwirft, da singt er weiter, bis er auch den zweiten hat |
 
 ## Protokoll der Matrix
 
