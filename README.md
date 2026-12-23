@@ -2032,6 +2032,30 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`jahresring`](vorschau/silvester/jahresring_64x16_vorschau.gif) | Silvester | Um Mitternacht wirft der Mond dem alten Baum seinen neuen Jahresring zu, und der lässt ihn wie einen Hula-Reifen um den Stamm kreisen |
 | [`spiegelei`](vorschau/silvester/spiegelei_64x16_vorschau.gif) | Silvester | Das kleine Ei schaut in den Spiegel, und ein Spiegelei streckt ihm die Zunge heraus, da flüchtet es unter die Henne und kommt als Küken wieder |
 | [`floetenzauber`](vorschau/silvester/floetenzauber_64x16_vorschau.gif) | Silvester | Zur Flöte der Maus tanzen erst die Schlange im Korb, dann der Schwanz des Katers und der Schal des Bären, und zuletzt schlängeln sich sogar die Raketen |
+| [`anspitzer`](vorschau/advent/anspitzer_64x16_vorschau.gif) | Advent | Die Tanne ist oben ganz stumpf, da steckt der kleine Bär sie in einen riesigen Bleistiftspitzer, bis der Stern genau obendrauf sitzt |
+| [`unter_dem_teppich`](vorschau/weihnachten/unter_dem_teppich_64x16_vorschau.gif) | Weihnachten | Die Maus fegt Nadeln und Kugeln einfach unter den Teppich, bis sich die Beule bewegt und darunter der Kater sitzt, geschmückt wie ein Christbaum |
+| [`wunschzettelrutsche`](vorschau/advent/wunschzettelrutsche_64x16_vorschau.gif) | Advent | Der längste Wunschzettel der Welt rollt den Hang hinunter bis zum Weihnachtsmann, und die Maus saust darauf hinterher, mitten in seinen Sack |
+| [`hase_im_pfeffer`](vorschau/advent/hase_im_pfeffer_64x16_vorschau.gif) | Advent | Die Maus mahlt Pfeffer für die Pfefferkuchen, da schaut der Hase aus dem Berg, einer niest nach dem anderen, und der Bär niest alles davon |
+| [`pralinenmaus`](vorschau/weihnachten/pralinenmaus_64x16_vorschau.gif) | Weihnachten | Der Kater nascht eine Praline nach der anderen aus der Schachtel, die letzte blinzelt und gibt ihm einen Kuss |
+| [`zuckerseilbahn`](vorschau/weihnachten/zuckerseilbahn_64x16_vorschau.gif) | Weihnachten | Die Maus saust an ihrer Zuckerstange die Lichterkette entlang zum Keksteller, unter dem Kater aber sackt sie bis auf den Boden durch |
+| [`baumkuchen`](vorschau/advent/baumkuchen_64x16_vorschau.gif) | Advent | Die riesige Tanne hat einen Stamm aus Baumkuchen, Maus und Bär futtern Ring um Ring, bis ein kleines Bäumchen zum Schmücken übrig bleibt |
+| [`kartonreise`](vorschau/weihnachten/kartonreise_64x16_vorschau.gif) | Weihnachten | Maus und Bär sitzen im leeren Karton und reisen über das Meer und durch das Weltall, bis der dicke Kater auch mitfahren will |
+| [`aus_allen_wolken`](vorschau/winter/aus_allen_wolken_64x16_vorschau.gif) | Winter | Der kleine Bär fällt von einer Wolke auf die nächste, und die allerletzte ist ein Schaf, das ihn davonträgt |
+| [`buegeleisen`](vorschau/winter/buegeleisen_64x16_vorschau.gif) | Winter | Die Maus bügelt die buckelige Schneewiese glatt und dem Maulwurf gleich noch seinen zerknitterten Schal |
+| [`von_allein`](vorschau/winter/von_allein_64x16_vorschau.gif) | Winter | Zwei Schneekugeln rollen ins Tal und hüpfen übereinander, der Rabe lässt seine Möhre fliegen, und da steht ein Schneemann, den niemand gebaut hat |
+| [`sonne_im_sack`](vorschau/winter/sonne_im_sack_64x16_vorschau.gif) | Winter | Die Maus füllt einen Sack mit Sonnenschein und trägt ihn in die stockdunkle Höhle zum kleinen Bären |
+| [`regenbogenschal`](vorschau/winter/regenbogenschal_64x16_vorschau.gif) | Winter | Die Maus wirft dem frierenden Bären das Ende des Regenbogens zu, und der wickelt sich ihm als bunter Schal um den Hals |
+| [`nebelsuppe`](vorschau/winter/nebelsuppe_64x16_vorschau.gif) | Winter | Der Nebel ist dick wie Suppe, da löffelt der Bär ihn einfach auf, bis Tannen, Haus und Maus wieder da sind |
+| [`flockenspinne`](vorschau/winter/flockenspinne_64x16_vorschau.gif) | Winter | Es will nicht schneien, da webt die Spinne große Schneeflocken, bis die Wiese weiß ist, und die letzte wird das Häubchen der Maus |
+| [`katzensprung`](vorschau/winter/katzensprung_64x16_vorschau.gif) | Winter | Die Maus stapft mit ihrem Kuchen mühsam über die Berge, für den Kater ist es nur ein Katzensprung |
+| [`holzweg`](vorschau/winter/holzweg_64x16_vorschau.gif) | Winter | Der Bär will über das Wasser und hat nur drei Bretter, der Otter legt ihm immer das hinterste wieder vorn an, und das Päckchen war für ihn |
+| [`nadelfeuerwerk`](vorschau/silvester/nadelfeuerwerk_64x16_vorschau.gif) | Silvester | Die Maus stickt drei bunte Blumen auf den Nachthimmel, zupft einmal am Faden, und sie sprühen wie ein richtiges Feuerwerk |
+| [`spechtschlag`](vorschau/silvester/spechtschlag_64x16_vorschau.gif) | Silvester | Der Glocke fällt um Mitternacht der Klöppel heraus, da hämmert der Specht die zwölf Schläge mit dem Schnabel |
+| [`kalenderflieger`](vorschau/silvester/kalenderflieger_64x16_vorschau.gif) | Silvester | Aus dem letzten Kalenderblatt faltet die Maus einen Flieger, segelt durch das Feuerwerk, und daheim hängt schon der neue Kalender |
+| [`lichterschiffe`](vorschau/silvester/lichterschiffe_64x16_vorschau.gif) | Silvester | Drei Papierschiffchen mit Lichtern treiben auf dem dunklen Fluss, das der Maus sinkt, und der Frosch trägt es auf dem Kopf weiter |
+| [`himmelswatte`](vorschau/silvester/himmelswatte_64x16_vorschau.gif) | Silvester | Aus dem bunten Rauch des Feuerwerks dreht die Maus eine Zuckerwatte, und nun funkelt es in den Bäuchen |
+| [`sternenstreuer`](vorschau/silvester/sternenstreuer_64x16_vorschau.gif) | Silvester | Dem kleinen Bären fällt der Deckel vom Sternenstreuer, die Maus pustet den Haufen auseinander, und es wird die Milchstraße daraus |
+| [`zwoelf_kueken`](vorschau/silvester/zwoelf_kueken_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag schlüpft ein Küken, nur das zwölfte lässt auf sich warten und kommt mit Partyhütchen |
 
 ## Protokoll der Matrix
 

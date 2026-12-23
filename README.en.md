@@ -2029,6 +2029,30 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`jahresring`](vorschau/silvester/jahresring_64x16_vorschau.gif) | New Year's Eve | At midnight the moon throws the old tree its new annual ring, and the tree spins it around its trunk like a hula hoop |
 | [`spiegelei`](vorschau/silvester/spiegelei_64x16_vorschau.gif) | New Year's Eve | The little egg looks into the mirror and a fried egg sticks its tongue out, so it flees under the hen and comes back as a chick |
 | [`floetenzauber`](vorschau/silvester/floetenzauber_64x16_vorschau.gif) | New Year's Eve | To the mouse's flute first the snake in the basket dances, then the cat's tail and the bear's scarf, and finally even the rockets wriggle along |
+| [`anspitzer`](vorschau/advent/anspitzer_64x16_vorschau.gif) | Advent | The fir is quite blunt at the top, so the little bear puts it into a giant pencil sharpener until the star sits right on its tip |
+| [`unter_dem_teppich`](vorschau/weihnachten/unter_dem_teppich_64x16_vorschau.gif) | Christmas | The mouse simply sweeps needles and baubles under the rug until the bump moves and the tomcat sits up, decorated like a Christmas tree |
+| [`wunschzettelrutsche`](vorschau/advent/wunschzettelrutsche_64x16_vorschau.gif) | Advent | The longest wish list in the world rolls down the slope to Santa, and the mouse whizzes down on it, right into his sack |
+| [`hase_im_pfeffer`](vorschau/advent/hase_im_pfeffer_64x16_vorschau.gif) | Advent | The mouse grinds pepper for the gingerbread, the hare pops out of the heap, one after another they sneeze, and the bear sneezes it all away |
+| [`pralinenmaus`](vorschau/weihnachten/pralinenmaus_64x16_vorschau.gif) | Christmas | The tomcat snacks his way through a box of chocolates, and the last one blinks and gives him a kiss |
+| [`zuckerseilbahn`](vorschau/weihnachten/zuckerseilbahn_64x16_vorschau.gif) | Christmas | The mouse zips along the fairy lights on her candy cane to the plate of cookies, but under the tomcat they sag right down to the floor |
+| [`baumkuchen`](vorschau/advent/baumkuchen_64x16_vorschau.gif) | Advent | The giant fir has a trunk of tree cake, mouse and bear munch ring after ring until a small tree is left to decorate |
+| [`kartonreise`](vorschau/weihnachten/kartonreise_64x16_vorschau.gif) | Christmas | Mouse and bear sit in an empty box and travel across the sea and through space until the fat tomcat wants to come along too |
+| [`aus_allen_wolken`](vorschau/winter/aus_allen_wolken_64x16_vorschau.gif) | Winter | The little bear falls from one cloud onto the next, and the very last one is a sheep that carries him away |
+| [`buegeleisen`](vorschau/winter/buegeleisen_64x16_vorschau.gif) | Winter | The mouse irons the bumpy snowy meadow flat, and the mole's crumpled scarf as well |
+| [`von_allein`](vorschau/winter/von_allein_64x16_vorschau.gif) | Winter | Two snowballs roll into the valley and hop on top of each other, the raven lets go of his carrot, and there stands a snowman nobody built |
+| [`sonne_im_sack`](vorschau/winter/sonne_im_sack_64x16_vorschau.gif) | Winter | The mouse fills a sack with sunshine and carries it into the pitch-dark cave to the little bear |
+| [`regenbogenschal`](vorschau/winter/regenbogenschal_64x16_vorschau.gif) | Winter | The mouse throws the end of the rainbow to the freezing bear, and it winds itself around his neck as a colourful scarf |
+| [`nebelsuppe`](vorschau/winter/nebelsuppe_64x16_vorschau.gif) | Winter | The fog is as thick as soup, so the bear simply spoons it up until firs, house and mouse are back |
+| [`flockenspinne`](vorschau/winter/flockenspinne_64x16_vorschau.gif) | Winter | It will not snow, so the spider weaves big snowflakes until the meadow is white, and the last one becomes the mouse's bonnet |
+| [`katzensprung`](vorschau/winter/katzensprung_64x16_vorschau.gif) | Winter | The mouse trudges over the mountains with her cake, but for the tomcat it is just one leap |
+| [`holzweg`](vorschau/winter/holzweg_64x16_vorschau.gif) | Winter | The bear wants to cross the water with only three planks, the otter keeps moving the last one to the front, and the parcel was for him all along |
+| [`nadelfeuerwerk`](vorschau/silvester/nadelfeuerwerk_64x16_vorschau.gif) | New Year's Eve | The mouse embroiders three colourful flowers onto the night sky, tugs the thread once, and they sparkle like real fireworks |
+| [`spechtschlag`](vorschau/silvester/spechtschlag_64x16_vorschau.gif) | New Year's Eve | At midnight the bell loses its clapper, so the woodpecker hammers out the twelve strokes with his beak |
+| [`kalenderflieger`](vorschau/silvester/kalenderflieger_64x16_vorschau.gif) | New Year's Eve | The mouse folds the last calendar sheet into a paper plane, sails through the fireworks, and back home the new calendar is already on the wall |
+| [`lichterschiffe`](vorschau/silvester/lichterschiffe_64x16_vorschau.gif) | New Year's Eve | Three paper boats with lights drift down the dark river, the mouse's boat sinks, and the frog carries it on on his head |
+| [`himmelswatte`](vorschau/silvester/himmelswatte_64x16_vorschau.gif) | New Year's Eve | The mouse spins the coloured smoke of the fireworks into candyfloss, and now their tummies sparkle |
+| [`sternenstreuer`](vorschau/silvester/sternenstreuer_64x16_vorschau.gif) | New Year's Eve | The lid falls off the little bear's star shaker, the mouse blows the heap apart, and it becomes the Milky Way |
+| [`zwoelf_kueken`](vorschau/silvester/zwoelf_kueken_64x16_vorschau.gif) | New Year's Eve | With every stroke of the bell a chick hatches, only the twelfth keeps everyone waiting and turns up in a party hat |
 
 ## Matrix protocol
 
