@@ -1926,6 +1926,30 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`blitzwolke`](vorschau/silvester/blitzwolke_64x16_vorschau.gif) | New Year's Eve | the sad storm cloud puts out the only rocket with a tear and makes up for it with colourful lightning fireworks |
 | [`loewenanteil`](vorschau/silvester/loewenanteil_64x16_vorschau.gif) | New Year's Eve | the lion eats four slices of the cake, but the fireworks are hidden in the smallest one, which is left for the mice |
 | [`halber_dackel`](vorschau/silvester/halber_dackel_64x16_vorschau.gif) | New Year's Eve | the magician mouse splits the long dachshund into two halves, and her second spell turns them into two short ones |
+| [`katze_im_sack`](vorschau/weihnachten/katze_im_sack_64x16_vorschau.gif) | Christmas | the mouse buys a wobbling sack at the market, under the Christmas tree the tomcat looks out of it and gives her a cheese |
+| [`bart_in_der_suppe`](vorschau/weihnachten/bart_in_der_suppe_64x16_vorschau.gif) | Christmas | the bear finds a long hair in the soup and pulls until Santa is stuck to the pot by his beard |
+| [`lampenfieber`](vorschau/advent/lampenfieber_64x16_vorschau.gif) | Advent | the little floor lamp trembles before her show and turns bright red, the mouse holds on to her, and she lights up the whole stage |
+| [`laufband`](vorschau/advent/laufband_64x16_vorschau.gif) | Advent | chubby Santa runs on the treadmill after a cookie on a fishing rod and gets quite slim, until he catches it |
+| [`wandteufel`](vorschau/weihnachten/wandteufel_64x16_vorschau.gif) | Christmas | the tomcat paints a little devil on the wall that steals the cookies, so the mouse paints an angel, and the two of them dance |
+| [`nur_bahnhof`](vorschau/weihnachten/nur_bahnhof_64x16_vorschau.gif) | Christmas | the mouse talks about the tree and the cake, the bear only thinks of trains, and then one really drives through the room |
+| [`kurze_beine`](vorschau/weihnachten/kurze_beine_64x16_vorschau.gif) | Christmas | the fox has pinched the cake and shakes his head, and with every lie his legs get shorter |
+| [`mikadostern`](vorschau/weihnachten/mikadostern_64x16_vorschau.gif) | Christmas | the bear sneezes during pick-up sticks, all the sticks whirl up and stay in the air as a colourful star |
+| [`stehendes_ei`](vorschau/winter/stehendes_ei_64x16_vorschau.gif) | Winter | bear and hare cannot get the egg to stand, then the mouse knocks and it grows two little feet |
+| [`eis_brechen`](vorschau/winter/eis_brechen_64x16_vorschau.gif) | Winter | a wall of ice grows between two shy bears until the mouse breaks it with her little hammer |
+| [`wenn_zwei_streiten`](vorschau/winter/wenn_zwei_streiten_64x16_vorschau.gif) | Winter | two dogs quarrel over a sausage, and meanwhile the mouse pulls it down into her hole |
+| [`grosses_gebell`](vorschau/winter/grosses_gebell_64x16_vorschau.gif) | Winter | there is a mighty barking behind the fence, but it is only a tiny puppy with a big funnel |
+| [`stille_wasser`](vorschau/winter/stille_wasser_64x16_vorschau.gif) | Winter | the elephant jumps into a small puddle and is gone, for there is a deep lake underneath |
+| [`teebeutel`](vorschau/winter/teebeutel_64x16_vorschau.gif) | Winter | the little bear hangs a giant tea bag into the hot spring, and everybody sips through straws |
+| [`knetkugel`](vorschau/winter/knetkugel_64x16_vorschau.gif) | Winter | the green ball of clay turns into a cat and a fir tree to find a friend, until the mouse makes two balls out of it |
+| [`seilschlange`](vorschau/winter/seilschlange_64x16_vorschau.gif) | Winter | the hare skips over the rope until the rope gets dizzy, for it is a snake |
+| [`steinloewe`](vorschau/winter/steinloewe_64x16_vorschau.gif) | Winter | the stone lion steals the mouse's cookies whenever she looks away, until she catches him with one in his mouth |
+| [`aus_dem_haeuschen`](vorschau/silvester/aus_dem_haeuschen_64x16_vorschau.gif) | New Year's Eve | the snail jumps out of her shell with joy at the fireworks, and when she comes back the mouse has moved in |
+| [`nasentanz`](vorschau/silvester/nasentanz_64x16_vorschau.gif) | New Year's Eve | the mice dance on the sleeping polar bear's nose until he has to sneeze |
+| [`geisterwaesche`](vorschau/silvester/geisterwaesche_64x16_vorschau.gif) | New Year's Eve | the little ghost ends up in the washing machine with a red sock and comes out pink, and now the others want colours too |
+| [`fensterputzer`](vorschau/silvester/fensterputzer_64x16_vorschau.gif) | New Year's Eve | the mouse wipes the grey window clean, behind it the fireworks shine, and the tomcat presses his nose against the pane |
+| [`lange_bank`](vorschau/silvester/lange_bank_64x16_vorschau.gif) | New Year's Eve | the bear pushes all his parcels along the bench until it tips like a seesaw and throws him right onto the pile |
+| [`zwei_stuehle`](vorschau/silvester/zwei_stuehle_64x16_vorschau.gif) | New Year's Eve | the bear cannot choose between two chairs and plumps to the floor, so the mice push them together |
+| [`dampf_ablassen`](vorschau/silvester/dampf_ablassen_64x16_vorschau.gif) | New Year's Eve | the angry bull blows up balloons with his steam and gets calmer with every one |
 
 ## Matrix protocol
 

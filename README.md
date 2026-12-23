@@ -1929,6 +1929,30 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`blitzwolke`](vorschau/silvester/blitzwolke_64x16_vorschau.gif) | Silvester | die traurige Gewitterwolke löscht mit einer Träne die einzige Rakete und schenkt dafür allen ein buntes Blitzfeuerwerk |
 | [`loewenanteil`](vorschau/silvester/loewenanteil_64x16_vorschau.gif) | Silvester | der Löwe frisst vier Stücke der Torte, doch das Feuerwerk steckt im kleinsten, das für die Mäuse übrig bleibt |
 | [`halber_dackel`](vorschau/silvester/halber_dackel_64x16_vorschau.gif) | Silvester | die Zaubermaus teilt den langen Dackel in zwei Hälften, und beim zweiten Zauber werden zwei kurze Dackel daraus |
+| [`katze_im_sack`](vorschau/weihnachten/katze_im_sack_64x16_vorschau.gif) | Weihnachten | die Maus kauft auf dem Markt einen wackelnden Sack, unter dem Christbaum schaut der Kater heraus und schenkt ihr einen Käse |
+| [`bart_in_der_suppe`](vorschau/weihnachten/bart_in_der_suppe_64x16_vorschau.gif) | Weihnachten | der Bär findet ein langes Haar in der Suppe und zieht daran, bis der Weihnachtsmann mit seinem Bart am Topf hängt |
+| [`lampenfieber`](vorschau/advent/lampenfieber_64x16_vorschau.gif) | Advent | die kleine Stehlampe zittert vor ihrem Auftritt und wird ganz rot, die Maus hält sie fest, und sie strahlt über die ganze Bühne |
+| [`laufband`](vorschau/advent/laufband_64x16_vorschau.gif) | Advent | der dicke Weihnachtsmann rennt auf dem Laufband einem Keks an der Angel hinterher und wird ganz schlank, bis er ihn erwischt |
+| [`wandteufel`](vorschau/weihnachten/wandteufel_64x16_vorschau.gif) | Weihnachten | der Kater malt einen kleinen Teufel an die Wand, der die Kekse stibitzt, da malt die Maus einen Engel dazu, und beide tanzen |
+| [`nur_bahnhof`](vorschau/weihnachten/nur_bahnhof_64x16_vorschau.gif) | Weihnachten | die Maus erzählt vom Christbaum und von der Torte, der Bär denkt nur an die Eisenbahn, und die kommt wirklich mitten durch die Stube |
+| [`kurze_beine`](vorschau/weihnachten/kurze_beine_64x16_vorschau.gif) | Weihnachten | der Fuchs hat den Kuchen stibitzt und schüttelt den Kopf, und mit jeder Lüge werden seine Beine kürzer |
+| [`mikadostern`](vorschau/weihnachten/mikadostern_64x16_vorschau.gif) | Weihnachten | beim Mikado muss der Bär niesen, alle Stäbe wirbeln hoch und bleiben als bunter Stern in der Luft hängen |
+| [`stehendes_ei`](vorschau/winter/stehendes_ei_64x16_vorschau.gif) | Winter | Bär und Hase bekommen das Ei nicht zum Stehen, da klopft die Maus an, und es wachsen ihm zwei Füßchen |
+| [`eis_brechen`](vorschau/winter/eis_brechen_64x16_vorschau.gif) | Winter | zwischen zwei schüchternen Bären wächst eine Wand aus Eis, bis die Maus sie mit dem Hämmerchen zerklopft |
+| [`wenn_zwei_streiten`](vorschau/winter/wenn_zwei_streiten_64x16_vorschau.gif) | Winter | zwei Hunde streiten um eine Wurst, und währenddessen zieht die Maus sie in ihr Loch |
+| [`grosses_gebell`](vorschau/winter/grosses_gebell_64x16_vorschau.gif) | Winter | hinter dem Zaun bellt es gewaltig, doch dort sitzt nur ein winziges Hündchen vor einem großen Trichter |
+| [`stille_wasser`](vorschau/winter/stille_wasser_64x16_vorschau.gif) | Winter | der Elefant springt in eine kleine Pfütze und ist verschwunden, denn darunter liegt ein tiefer See |
+| [`teebeutel`](vorschau/winter/teebeutel_64x16_vorschau.gif) | Winter | der kleine Bär hängt einen riesigen Teebeutel in die heiße Quelle, und alle schlürfen mit Strohhalmen |
+| [`knetkugel`](vorschau/winter/knetkugel_64x16_vorschau.gif) | Winter | die grüne Knetkugel verwandelt sich in Kater und Tanne, um einen Freund zu finden, bis die Maus zwei Kugeln aus ihr macht |
+| [`seilschlange`](vorschau/winter/seilschlange_64x16_vorschau.gif) | Winter | der Hase hüpft über das Springseil, bis dem Seil schwindelig wird, denn es ist eine Schlange |
+| [`steinloewe`](vorschau/winter/steinloewe_64x16_vorschau.gif) | Winter | der steinerne Löwe stibitzt der Maus die Kekse, sobald sie wegschaut, bis sie ihn mit dem Keks im Maul ertappt |
+| [`aus_dem_haeuschen`](vorschau/silvester/aus_dem_haeuschen_64x16_vorschau.gif) | Silvester | die Schnecke springt vor Freude über das Feuerwerk aus ihrem Häuschen, und als sie zurückkommt, wohnt die Maus darin |
+| [`nasentanz`](vorschau/silvester/nasentanz_64x16_vorschau.gif) | Silvester | die Mäuse tanzen dem schlafenden Eisbären auf der Nase herum, bis er niesen muss |
+| [`geisterwaesche`](vorschau/silvester/geisterwaesche_64x16_vorschau.gif) | Silvester | das kleine Gespenst gerät mit einer roten Socke in die Waschmaschine und kommt rosa heraus, da wollen die anderen auch bunt werden |
+| [`fensterputzer`](vorschau/silvester/fensterputzer_64x16_vorschau.gif) | Silvester | die Maus putzt das graue Fenster blank, und dahinter strahlt das Feuerwerk, und der Kater drückt sich die Nase platt |
+| [`lange_bank`](vorschau/silvester/lange_bank_64x16_vorschau.gif) | Silvester | der Bär schiebt alle Päckchen auf die lange Bank, bis sie wie eine Wippe kippt und ihn mitten in den Haufen wirft |
+| [`zwei_stuehle`](vorschau/silvester/zwei_stuehle_64x16_vorschau.gif) | Silvester | der Bär kann sich zwischen zwei Stühlen nicht entscheiden und plumpst auf den Boden, da schieben die Mäuse sie zusammen |
+| [`dampf_ablassen`](vorschau/silvester/dampf_ablassen_64x16_vorschau.gif) | Silvester | der wütende Stier bläst mit seinem Dampf Luftballons auf und wird mit jedem friedlicher |
 
 ## Protokoll der Matrix
 
