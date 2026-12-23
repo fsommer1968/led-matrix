@@ -2075,6 +2075,35 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kaugummimond`](vorschau/silvester/kaugummimond_64x16_vorschau.gif) | New Year's Eve | The mouse floats up to the moon on her bubble gum, it pops, and now the moon blows a much bigger one |
 | [`elefantensprung`](vorschau/silvester/elefantensprung_64x16_vorschau.gif) | New Year's Eve | At midnight the elephant jumps too, and when he lands the others fly up among the rockets |
 | [`sternentaxi`](vorschau/silvester/sternentaxi_64x16_vorschau.gif) | New Year's Eve | A shooting star gives mouse, hare and bear a lift to the party on its tail |
+| [`haus_vom_nikolaus`](vorschau/advent/haus_vom_nikolaus_64x16_vorschau.gif) | Advent | A little star draws the house of Saint Nicholas in eight strokes for the mouse, the light goes on, and out he comes with a present |
+| [`tangram`](vorschau/weihnachten/tangram_64x16_vorschau.gif) | Christmas | From four tiles the mouse lays a fish for the bear, then a sailing boat, and at last the Christmas tree he wished for |
+| [`klecksbild`](vorschau/weihnachten/klecksbild_64x16_vorschau.gif) | Christmas | The bear spills paint on his Christmas card, the mouse folds it, stamps on it, and the blot becomes a Christmas tree |
+| [`rechenrahmen`](vorschau/weihnachten/rechenrahmen_64x16_vorschau.gif) | Christmas | The bear struggles with the abacus, the mouse pushes the beads to the middle, and they make a Christmas tree |
+| [`paternoster`](vorschau/weihnachten/paternoster_64x16_vorschau.gif) | Christmas | Mouse, bare fir and an old man in pyjamas ride up on the left and come down on the right with a hat, with decorations and as Santa |
+| [`naehmaschine`](vorschau/advent/naehmaschine_64x16_vorschau.gif) | Advent | The mouse sews stars onto a blue cloth, the bear throws it over the empty sky, and a golden button becomes the moon |
+| [`lichterranke`](vorschau/weihnachten/lichterranke_64x16_vorschau.gif) | Christmas | The mouse plants and waters a little bulb, and a vine full of lights grows around the bare tree up to the star |
+| [`rollo`](vorschau/weihnachten/rollo_64x16_vorschau.gif) | Christmas | The bear raises the blind and is startled by a squashed red nose, the second time the reindeer is already behind him with a present |
+| [`zauberstrumpf`](vorschau/weihnachten/zauberstrumpf_64x16_vorschau.gif) | Christmas | The bear reaches into the left stocking, his paw comes out of the right one and steals the mouse's cookie, the second time she gives it a present |
+| [`haferflocken`](vorschau/advent/haferflocken_64x16_vorschau.gif) | Advent | The reindeer likes the snow so much that it grows perfectly round, because up on the cloud the mouse is pouring out oat flakes |
+| [`windsack`](vorschau/winter/windsack_64x16_vorschau.gif) | Winter | The mouse sleeps in the windsock, the wind blows her right through into a snowdrift, and she climbs straight back in |
+| [`fischpendel`](vorschau/winter/fischpendel_64x16_vorschau.gif) | Winter | The penguin swings through the snow gully on his belly, catches the seal's fish on the far side and swings back to his child |
+| [`spatzenpulli`](vorschau/winter/spatzenpulli_64x16_vorschau.gif) | Winter | The freezing bear gets a jumper made of colourful birds that tickles so much he has to laugh |
+| [`huepfkaestchen`](vorschau/winter/huepfkaestchen_64x16_vorschau.gif) | Winter | The mouse hops over coloured squares up onto a cloud, and when the little bear lands there too it sinks into the snow as a sofa |
+| [`bauchklatscher`](vorschau/winter/bauchklatscher_64x16_vorschau.gif) | Winter | Two penguins dive neatly into the ice hole, then comes the elephant, and afterwards the hole is empty and a fish wriggles on his head |
+| [`quietscheente`](vorschau/winter/quietscheente_64x16_vorschau.gif) | Winter | A lonely duckling cuddles up to a big squeaky duck, bounces on it and takes it along on a string when its mother comes |
+| [`flockenwaage`](vorschau/winter/flockenwaage_64x16_vorschau.gif) | Winter | The little elephant waits on the seesaw until so many snowflakes lie on the other side that they lift him up |
+| [`wattepusten`](vorschau/winter/wattepusten_64x16_vorschau.gif) | Winter | In the cotton-blowing game the bear breathes in too deeply, the cotton sticks to his chin, the red hat lands on his head, and he looks like Santa |
+| [`stiefelauto`](vorschau/winter/stiefelauto_64x16_vorschau.gif) | Winter | The little car is stuck in the snow, the mouse puts red boots on it, and off it stomps and hops |
+| [`mondwechsel`](vorschau/silvester/mondwechsel_64x16_vorschau.gif) | New Year's Eve | The elephant lifts the mouse up, she unscrews the old flickering moon and screws in a brand-new one |
+| [`schreibmaschine`](vorschau/silvester/schreibmaschine_64x16_vorschau.gif) | New Year's Eve | The mouse hops across the keys and types coloured stars onto the paper, after the last jump they burst in the sky as fireworks |
+| [`kaffeemuehle`](vorschau/silvester/kaffeemuehle_64x16_vorschau.gif) | New Year's Eve | Three old stars go into the coffee mill, the bear turns the crank, and the mouse blows the coloured dust into the sky as fireworks |
+| [`leuchtboden`](vorschau/silvester/leuchtboden_64x16_vorschau.gif) | New Year's Eve | Under mouse and hare the tiles only flash, but behind the slow snail the whole dance floor stays lit |
+| [`maisharmonika`](vorschau/silvester/maisharmonika_64x16_vorschau.gif) | New Year's Eve | The mouse nibbles along a corn cob as if it were a mouth organ, bear and hare dance, and popcorn blossoms in the sky |
+| [`erste_seite`](vorschau/silvester/erste_seite_64x16_vorschau.gif) | New Year's Eve | The old book is full, in the new one all pages are blank until the mouse walks across with coloured paws and they turn into fireworks |
+| [`pinselschwanz`](vorschau/silvester/pinselschwanz_64x16_vorschau.gif) | New Year's Eve | The cat waits for the fireworks and does not notice that he is painting them onto the sky behind him with his tail |
+| [`kaugummiautomat`](vorschau/silvester/kaugummiautomat_64x16_vorschau.gif) | New Year's Eve | Two balls from the gumball machine burst as fireworks, the third rises, opens its eyes and is the moon |
+| [`eimerkette`](vorschau/silvester/eimerkette_64x16_vorschau.gif) | New Year's Eve | The stars have fallen from the sky, and a bucket chain passes them to the elephant, who flings them back up |
+| [`lavalampe`](vorschau/silvester/lavalampe_64x16_vorschau.gif) | New Year's Eve | The cat sleepily watches the bubbles in the lamp, then the mouse jumps on the button, and they float out and turn into fireworks |
 
 ## Matrix protocol
 

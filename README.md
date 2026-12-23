@@ -2078,6 +2078,35 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kaugummimond`](vorschau/silvester/kaugummimond_64x16_vorschau.gif) | Silvester | Die Maus schwebt an ihrer Kaugummiblase zum Mond, sie platzt, und nun macht der Mond eine viel größere |
 | [`elefantensprung`](vorschau/silvester/elefantensprung_64x16_vorschau.gif) | Silvester | Um Mitternacht springt auch der Elefant, und als er landet, fliegen die anderen bis zwischen die Raketen |
 | [`sternentaxi`](vorschau/silvester/sternentaxi_64x16_vorschau.gif) | Silvester | Eine Sternschnuppe nimmt Maus, Hase und Bär auf ihrem Schweif mit zum Fest |
+| [`haus_vom_nikolaus`](vorschau/advent/haus_vom_nikolaus_64x16_vorschau.gif) | Advent | Ein Sternchen zeichnet der Maus mit acht Strichen das Haus vom Nikolaus, da geht das Licht an, und er kommt mit einem Päckchen heraus |
+| [`tangram`](vorschau/weihnachten/tangram_64x16_vorschau.gif) | Weihnachten | Die Maus legt dem Bären aus vier Steinen erst einen Fisch, dann ein Segelschiff und endlich den gewünschten Christbaum |
+| [`klecksbild`](vorschau/weihnachten/klecksbild_64x16_vorschau.gif) | Weihnachten | Dem Bären kippt der Farbtopf auf die Weihnachtskarte, die Maus klappt sie zu, stampft darauf, und aus dem Klecks wird ein Christbaum |
+| [`rechenrahmen`](vorschau/weihnachten/rechenrahmen_64x16_vorschau.gif) | Weihnachten | Der Bär rechnet am Rechenrahmen und kommt zu keinem Ergebnis, die Maus schiebt die Perlen in die Mitte, und es ist ein Christbaum |
+| [`paternoster`](vorschau/weihnachten/paternoster_64x16_vorschau.gif) | Weihnachten | Links fahren Maus, kahle Tanne und ein alter Mann im Schlafanzug hinauf, rechts kommen sie mit Mütze, geschmückt und als Weihnachtsmann herunter |
+| [`naehmaschine`](vorschau/advent/naehmaschine_64x16_vorschau.gif) | Advent | Die Maus näht Sterne auf ein blaues Tuch, der Bär wirft es über den leeren Himmel, und ein goldener Knopf wird zum Mond |
+| [`lichterranke`](vorschau/weihnachten/lichterranke_64x16_vorschau.gif) | Weihnachten | Die Maus pflanzt und gießt ein Lämpchen, und eine Ranke voller Lichter wächst um den kahlen Baum bis hinauf zum Stern |
+| [`rollo`](vorschau/weihnachten/rollo_64x16_vorschau.gif) | Weihnachten | Der Bär zieht das Rollo hoch und erschrickt vor einer platten roten Nase, beim zweiten Mal steht das Rentier längst mit einem Geschenk hinter ihm |
+| [`zauberstrumpf`](vorschau/weihnachten/zauberstrumpf_64x16_vorschau.gif) | Weihnachten | Der Bär greift in den linken Strumpf, und seine Tatze kommt aus dem rechten heraus und stibitzt der Maus den Keks, beim zweiten Mal bekommt er ein Päckchen |
+| [`haferflocken`](vorschau/advent/haferflocken_64x16_vorschau.gif) | Advent | Dem Rentier schmeckt der Schnee so gut, dass es kugelrund wird, denn auf der Wolke schüttet die Maus Haferflocken aus |
+| [`windsack`](vorschau/winter/windsack_64x16_vorschau.gif) | Winter | Die Maus schläft im Windsack, da bläst der Wind sie hindurch bis in den Schneehaufen, und sie klettert gleich noch einmal hinein |
+| [`fischpendel`](vorschau/winter/fischpendel_64x16_vorschau.gif) | Winter | Der Pinguin pendelt auf dem Bauch durch die Schneerinne, schnappt drüben den Fisch der Robbe und schwingt damit zu seinem Kind zurück |
+| [`spatzenpulli`](vorschau/winter/spatzenpulli_64x16_vorschau.gif) | Winter | Der frierende Bär bekommt einen Pullover aus bunten Vögeln, der so kitzelt, dass er lachen muss |
+| [`huepfkaestchen`](vorschau/winter/huepfkaestchen_64x16_vorschau.gif) | Winter | Die Maus hüpft über bunte Kästchen bis auf eine Wolke, und als der kleine Bär auch dort landet, sinkt sie als Sofa in den Schnee |
+| [`bauchklatscher`](vorschau/winter/bauchklatscher_64x16_vorschau.gif) | Winter | Zwei Pinguine springen elegant ins Wasserloch, dann kommt der Elefant, und danach ist das Loch leer und ein Fisch zappelt auf seinem Kopf |
+| [`quietscheente`](vorschau/winter/quietscheente_64x16_vorschau.gif) | Winter | Ein einsames Küken kuschelt sich an eine große Quietscheente, hüpft auf ihr herum und nimmt sie an der Schnur mit, als die Mama kommt |
+| [`flockenwaage`](vorschau/winter/flockenwaage_64x16_vorschau.gif) | Winter | Der kleine Elefant wartet auf der Wippe, bis so viele Schneeflocken auf der anderen Seite liegen, dass sie ihn hochheben |
+| [`wattepusten`](vorschau/winter/wattepusten_64x16_vorschau.gif) | Winter | Beim Wattepusten holt der Bär zu tief Luft, die Watte klebt ihm am Kinn, die rote Mütze fliegt ihm auf den Kopf, und er sieht aus wie der Weihnachtsmann |
+| [`stiefelauto`](vorschau/winter/stiefelauto_64x16_vorschau.gif) | Winter | Das kleine Auto steckt im Schnee fest, die Maus zieht ihm rote Stiefel an, und es stapft und hüpft davon |
+| [`mondwechsel`](vorschau/silvester/mondwechsel_64x16_vorschau.gif) | Silvester | Der Elefant hebt die Maus hinauf, sie schraubt den alten flackernden Mond heraus und einen nagelneuen hinein |
+| [`schreibmaschine`](vorschau/silvester/schreibmaschine_64x16_vorschau.gif) | Silvester | Die Maus hüpft über die Tasten und tippt bunte Sterne aufs Papier, nach dem letzten Sprung platzen sie am Himmel als Feuerwerk auf |
+| [`kaffeemuehle`](vorschau/silvester/kaffeemuehle_64x16_vorschau.gif) | Silvester | Drei alte Sterne wandern in die Kaffeemühle, der Bär kurbelt, und die Maus pustet den bunten Staub als Feuerwerk in den Himmel |
+| [`leuchtboden`](vorschau/silvester/leuchtboden_64x16_vorschau.gif) | Silvester | Unter Maus und Hase leuchten die Platten nur kurz auf, erst hinter der langsamen Schnecke bleibt die ganze Tanzfläche hell |
+| [`maisharmonika`](vorschau/silvester/maisharmonika_64x16_vorschau.gif) | Silvester | Die Maus knabbert am Maiskolben hin und her wie auf einer Mundharmonika, Bär und Hase tanzen, und das Popcorn blüht am Himmel |
+| [`erste_seite`](vorschau/silvester/erste_seite_64x16_vorschau.gif) | Silvester | Das alte Buch ist voll, im neuen sind alle Seiten leer, bis die Maus mit bunten Pfoten darüberläuft und ein Feuerwerk daraus wird |
+| [`pinselschwanz`](vorschau/silvester/pinselschwanz_64x16_vorschau.gif) | Silvester | Der Kater wartet auf das Feuerwerk und merkt nicht, dass er es hinter sich mit dem Schwanz selbst an den Himmel malt |
+| [`kaugummiautomat`](vorschau/silvester/kaugummiautomat_64x16_vorschau.gif) | Silvester | Zwei Kugeln aus dem Kaugummiautomaten zerplatzen als Feuerwerk, die dritte steigt auf, macht die Augen auf und ist der Mond |
+| [`eimerkette`](vorschau/silvester/eimerkette_64x16_vorschau.gif) | Silvester | Die Sterne sind vom Himmel gefallen, und in einer Eimerkette wandern sie zum Elefanten, der sie wieder hinaufschleudert |
+| [`lavalampe`](vorschau/silvester/lavalampe_64x16_vorschau.gif) | Silvester | Der Kater schaut müde den Blasen in der Lampe zu, da springt die Maus auf den Knopf, und sie schweben hinaus und werden zu Feuerwerk |
 
 ## Protokoll der Matrix
 
