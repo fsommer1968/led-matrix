@@ -1950,6 +1950,26 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`lange_bank`](vorschau/silvester/lange_bank_64x16_vorschau.gif) | New Year's Eve | the bear pushes all his parcels along the bench until it tips like a seesaw and throws him right onto the pile |
 | [`zwei_stuehle`](vorschau/silvester/zwei_stuehle_64x16_vorschau.gif) | New Year's Eve | the bear cannot choose between two chairs and plumps to the floor, so the mice push them together |
 | [`dampf_ablassen`](vorschau/silvester/dampf_ablassen_64x16_vorschau.gif) | New Year's Eve | the angry bull blows up balloons with his steam and gets calmer with every one |
+| [`honigglocke`](vorschau/weihnachten/honigglocke_64x16_vorschau.gif) | Christmas | the bear gets his head stuck in the honey pot, the mouse taps it like a bell, and the mice dance until it breaks in two |
+| [`aufblasmann`](vorschau/advent/aufblasmann_64x16_vorschau.gif) | Advent | the mouse pumps up an inflatable Santa, the real one hugs him too hard, and off he whizzes across the sky |
+| [`glasschuh`](vorschau/weihnachten/glasschuh_64x16_vorschau.gif) | Christmas | the glass slipper fits neither elephant nor duck nor stork, so the mouse jumps in and rides it like a sledge |
+| [`wollmaus`](vorschau/advent/wollmaus_64x16_vorschau.gif) | Advent | a dust bunny rolls out from under the sofa, sneezes itself into three and becomes the softest bed in the world |
+| [`strickleiter`](vorschau/weihnachten/strickleiter_64x16_vorschau.gif) | Christmas | the mouse knits a ladder up to the star, the cat pulls the yarn, and she plumps down onto his soft belly |
+| [`nadeloehr`](vorschau/weihnachten/nadeloehr_64x16_vorschau.gif) | Christmas | the camel makes itself as thin as a thread and slips through the eye of the needle, but its two humps have to be thrown after it |
+| [`brummbaer`](vorschau/winter/brummbaer_64x16_vorschau.gif) | Winter | the grumpy bear growls and growls, so the mouse puts him into a box on wheels, and the growling becomes the engine |
+| [`waermflasche`](vorschau/winter/waermflasche_64x16_vorschau.gif) | Winter | the red hot-water bottle warms mouse, cat and bear until it is all blue itself, and then the three of them warm it up |
+| [`loch_im_eimer`](vorschau/winter/loch_im_eimer_64x16_vorschau.gif) | Winter | the bear's bucket drips all the way, the trail freezes overnight, and in the morning he slides along it on his belly |
+| [`eiertanz`](vorschau/winter/eiertanz_64x16_vorschau.gif) | Winter | the little bear dances over the eggs to the honey pot without breaking one, then three chicks hatch and copy his dance |
+| [`magnetliebe`](vorschau/winter/magnetliebe_64x16_vorschau.gif) | Winter | two magnets in love keep pushing each other apart until the mouse turns one around, and click, they stick together |
+| [`schichtwechsel`](vorschau/silvester/schichtwechsel_64x16_vorschau.gif) | New Year's Eve | owl and rooster share a bed and never meet, until the New Year's Eve fireworks wake the rooster |
+| [`flaschendrehen`](vorschau/silvester/flaschendrehen_64x16_vorschau.gif) | New Year's Eve | the bottle points at the bear, who does a headstand, then at the mouse, who turns a cartwheel, and finally straight up at the sky |
+| [`kaltes_buffet`](vorschau/silvester/kaltes_buffet_64x16_vorschau.gif) | New Year's Eve | cheese, cupcake, sausage and pudding shiver on the cold buffet until the mouse gives them hats and everybody dances |
+| [`brezelbrille`](vorschau/silvester/brezelbrille_64x16_vorschau.gif) | New Year's Eve | the owl sees the fireworks only as a blur, a pretzel on her nose makes them sharp, until she eats one half of it |
+| [`bauklotz_staunen`](vorschau/silvester/bauklotz_staunen_64x16_vorschau.gif) | New Year's Eve | with every rocket the amazed bear drops a building block from his mouth, and the mouse builds a castle out of them |
+| [`mauerbluemchen`](vorschau/silvester/mauerbluemchen_64x16_vorschau.gif) | New Year's Eve | nobody dances with the wallflower, so the frog takes off his flowerpot hat, pots it and whirls away with it |
+| [`katzenaugen`](vorschau/silvester/katzenaugen_64x16_vorschau.gif) | New Year's Eve | the lamp breaks in the middle of the dance, so the cat's eyes light up the dance floor like two headlights |
+| [`computermaus`](vorschau/silvester/computermaus_64x16_vorschau.gif) | New Year's Eve | the mouse falls in love with a computer mouse that never moves, but with every hop fireworks burst on the screen |
+| [`mondschnuller`](vorschau/silvester/mondschnuller_64x16_vorschau.gif) | New Year's Eve | the little moon cries because of the rockets until the mouse floats up on a balloon and brings him a pacifier |
 
 ## Matrix protocol
 

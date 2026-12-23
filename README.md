@@ -1953,6 +1953,26 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`lange_bank`](vorschau/silvester/lange_bank_64x16_vorschau.gif) | Silvester | der Bär schiebt alle Päckchen auf die lange Bank, bis sie wie eine Wippe kippt und ihn mitten in den Haufen wirft |
 | [`zwei_stuehle`](vorschau/silvester/zwei_stuehle_64x16_vorschau.gif) | Silvester | der Bär kann sich zwischen zwei Stühlen nicht entscheiden und plumpst auf den Boden, da schieben die Mäuse sie zusammen |
 | [`dampf_ablassen`](vorschau/silvester/dampf_ablassen_64x16_vorschau.gif) | Silvester | der wütende Stier bläst mit seinem Dampf Luftballons auf und wird mit jedem friedlicher |
+| [`honigglocke`](vorschau/weihnachten/honigglocke_64x16_vorschau.gif) | Weihnachten | der Bär steckt mit dem Kopf im Honigtopf fest, die Maus klopft darauf wie auf eine Glocke, und die Mäuse tanzen, bis er zerspringt |
+| [`aufblasmann`](vorschau/advent/aufblasmann_64x16_vorschau.gif) | Advent | die Maus pumpt einen Weihnachtsmann zum Aufblasen auf, der echte drückt ihn zu fest, und pfff, saust er über den Himmel davon |
+| [`glasschuh`](vorschau/weihnachten/glasschuh_64x16_vorschau.gif) | Weihnachten | der gläserne Schuh passt weder Elefant noch Ente noch Storch, da springt die Maus hinein und fährt damit Schlitten |
+| [`wollmaus`](vorschau/advent/wollmaus_64x16_vorschau.gif) | Advent | unter dem Sofa rollt eine Wollmaus aus Staub hervor, niest sich in drei Teile und wird zum weichsten Bett der Welt |
+| [`strickleiter`](vorschau/weihnachten/strickleiter_64x16_vorschau.gif) | Weihnachten | die Maus strickt eine Leiter bis zum Stern, der Kater zieht am Wollfaden, und sie plumpst auf seinen weichen Bauch |
+| [`nadeloehr`](vorschau/weihnachten/nadeloehr_64x16_vorschau.gif) | Weihnachten | das Kamel macht sich dünn wie ein Faden und schlüpft durch das Nadelöhr, nur die beiden Höcker bleiben zurück und fliegen hinterher |
+| [`brummbaer`](vorschau/winter/brummbaer_64x16_vorschau.gif) | Winter | der schlecht gelaunte Bär brummt und brummt, da setzt ihn die Maus in einen Karton mit Rädern, und das Brummen wird zum Motor |
+| [`waermflasche`](vorschau/winter/waermflasche_64x16_vorschau.gif) | Winter | die rote Wärmflasche wärmt Maus, Kater und Bär, bis sie selbst ganz blau ist, und dann wärmen die drei sie |
+| [`loch_im_eimer`](vorschau/winter/loch_im_eimer_64x16_vorschau.gif) | Winter | der Eimer des Bären tropft den ganzen Weg entlang, über Nacht wird die Spur zu Eis, und am Morgen saust er auf dem Bauch darüber |
+| [`eiertanz`](vorschau/winter/eiertanz_64x16_vorschau.gif) | Winter | der kleine Bär tanzt über die Eier zum Honigtopf, keines geht kaputt, dann schlüpfen drei Küken und tanzen es ihm nach |
+| [`magnetliebe`](vorschau/winter/magnetliebe_64x16_vorschau.gif) | Winter | zwei verliebte Magnete schieben sich immer wieder auseinander, bis die Maus den einen umdreht, und klack, kleben sie zusammen |
+| [`schichtwechsel`](vorschau/silvester/schichtwechsel_64x16_vorschau.gif) | Silvester | Eule und Hahn teilen sich ein Bett und begegnen sich nie, bis das Feuerwerk in der Silvesternacht den Hahn weckt |
+| [`flaschendrehen`](vorschau/silvester/flaschendrehen_64x16_vorschau.gif) | Silvester | die Flasche zeigt auf den Bären, der macht Kopfstand, dann auf die Maus, die schlägt ein Rad, und zuletzt senkrecht in den Himmel |
+| [`kaltes_buffet`](vorschau/silvester/kaltes_buffet_64x16_vorschau.gif) | Silvester | Käse, Törtchen, Würstchen und Pudding bibbern auf dem kalten Buffet, bis die Maus ihnen Mützen aufsetzt und alle tanzen |
+| [`brezelbrille`](vorschau/silvester/brezelbrille_64x16_vorschau.gif) | Silvester | die Eule sieht das Feuerwerk nur verschwommen, eine Brezel auf der Nase macht es scharf, bis sie die eine Hälfte aufisst |
+| [`bauklotz_staunen`](vorschau/silvester/bauklotz_staunen_64x16_vorschau.gif) | Silvester | der Bär staunt bei jeder Rakete einen Bauklotz aus dem Mund, und die Maus baut ein Schloss daraus |
+| [`mauerbluemchen`](vorschau/silvester/mauerbluemchen_64x16_vorschau.gif) | Silvester | niemand tanzt mit dem Mauerblümchen, da nimmt der Frosch seinen Blumentopf-Hut ab, topft es ein und wirbelt mit ihm los |
+| [`katzenaugen`](vorschau/silvester/katzenaugen_64x16_vorschau.gif) | Silvester | mitten im Tanz geht die Lampe kaputt, da leuchten die Augen des Katers wie zwei Scheinwerfer über die Tanzfläche |
+| [`computermaus`](vorschau/silvester/computermaus_64x16_vorschau.gif) | Silvester | die Maus verliebt sich in eine Computermaus, die rührt sich nicht, doch bei jedem Hüpfer platzt ein Feuerwerk auf dem Bildschirm |
+| [`mondschnuller`](vorschau/silvester/mondschnuller_64x16_vorschau.gif) | Silvester | der kleine Mond weint wegen der Raketen, bis die Maus am Luftballon hinaufschwebt und ihm den Schnuller bringt |
 
 ## Protokoll der Matrix
 
