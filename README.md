@@ -2156,6 +2156,23 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`mondschnur`](vorschau/silvester/mondschnur_64x16_vorschau.gif) | Silvester | Der Mond ist zu hell für das Feuerwerk, da zieht die Maus an seiner Schnur, klick, und er ist aus |
 | [`waschstrasse`](vorschau/silvester/waschstrasse_64x16_vorschau.gif) | Silvester | Der Elefant kommt blitzblank aus der Waschstraße, da niest er noch eine Ladung Konfetti aus dem Rüssel |
 | [`sternenschirm`](vorschau/silvester/sternenschirm_64x16_vorschau.gif) | Silvester | Die Maus dreht im Sternenregen den Schirm um, fängt die Sterne auf, und er leuchtet wie eine große Lampe |
+| [`vierundzwanzig`](vorschau/advent/vierundzwanzig_64x16_vorschau.gif) | Advent | Die Maus klopft an das Türchen mit der 24, da wird die 2 ein Schwan und die 4 ein Segelboot, und beide fahren mit ihr über den nächtlichen See |
+| [`faltschlitten`](vorschau/advent/faltschlitten_64x16_vorschau.gif) | Advent | Die Parklücke ist zu klein, also faltet der Weihnachtsmann seinen Schlitten immer kleiner zusammen und steckt ihn in die Tasche |
+| [`kreuz_und_kringel`](vorschau/weihnachten/kreuz_und_kringel_64x16_vorschau.gif) | Weihnachten | Kater und Maus spielen drei in einer Reihe, und weil der Kater fast gewonnen hat, isst die Maus einfach einen seiner Kringel auf |
+| [`leuchtkirsche`](vorschau/weihnachten/leuchtkirsche_64x16_vorschau.gif) | Weihnachten | Die Maus nascht eine Kirsche nach der anderen von der Festtorte, nur die letzte sitzt fest, denn sie ist die Nase vom Rentier |
+| [`fragehaken`](vorschau/winter/fragehaken_64x16_vorschau.gif) | Winter | Der Pinguin macht aus einem großen Fragezeichen einen Hockeyschläger, der Punkt ist der Puck, und Tor |
+| [`wasserski`](vorschau/winter/wasserski_64x16_vorschau.gif) | Winter | Der Wal zieht den Pinguin auf Wasserskiern durch die Wellen, springt hoch hinaus, und der Pinguin landet auf seinem Rücken |
+| [`handtuchscholle`](vorschau/winter/handtuchscholle_64x16_vorschau.gif) | Winter | Drei Pinguine besetzen die Eisscholle mit Handtüchern, da legt sich das Walross darauf, und nun liegen die Handtücher eben auf dem Walross |
+| [`ohrenwaermer`](vorschau/winter/ohrenwaermer_64x16_vorschau.gif) | Winter | Zwei Mäuse knabbern dem Bären die Ohrenschützer aus Krapfen weg und wärmen ihm danach selbst die kalten Ohren |
+| [`sturmfahne`](vorschau/winter/sturmfahne_64x16_vorschau.gif) | Winter | Im Sturm flattern Bär, Hase und Maus waagerecht am Laternenpfahl, und unten kriecht die Schnecke in aller Ruhe gegen den Wind |
+| [`baerentausch`](vorschau/winter/baerentausch_64x16_vorschau.gif) | Winter | Der Braunbär wälzt sich weiß, der Eisbär badet sich im Kakao braun, dann schütteln sich beide, und nun haben beide Flecken |
+| [`muetzenberge`](vorschau/winter/muetzenberge_64x16_vorschau.gif) | Winter | Die Maus klettert auf rote Berge mit weißem Gipfel, da heben sie sich, und es sind die Mützen von drei riesigen Wichteln |
+| [`wachskater`](vorschau/silvester/wachskater_64x16_vorschau.gif) | Silvester | Die Maus gießt Wachs ins Wasser, es wird ein Fisch, dann ein Herz und dann ein Kater, und der macht die Augen auf |
+| [`mauszeiger`](vorschau/silvester/mauszeiger_64x16_vorschau.gif) | Silvester | Der großen Uhr fällt kurz vor Mitternacht der Zeiger herunter, da macht sich die Maus lang und zeigt selbst auf die Zwölf |
+| [`eckiges_feuerwerk`](vorschau/silvester/eckiges_feuerwerk_64x16_vorschau.gif) | Silvester | Die Maus schießt ein rundes Feuerwerk, der kleine Außerirdische ein viereckiges, und zusammen wird es das schönste von allen |
+| [`dachschuettler`](vorschau/silvester/dachschuettler_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag rutscht einem Haus der Schnee vom bunten Dach, und unter dem letzten weißen Haufen sitzt der Bär |
+| [`nullenauto`](vorschau/silvester/nullenauto_64x16_vorschau.gif) | Silvester | Um Mitternacht rollen die vier Nullen aus der Leuchtuhr davon, die Maus pfeift sie zurück und macht Räder für ihr Auto daraus |
+| [`malbuch`](vorschau/silvester/malbuch_64x16_vorschau.gif) | Silvester | Im Malbuch ist Silvester noch farblos, die Maus malt das Feuerwerk und den Bären aus, und der malt ihr dafür ein großes rotes Herz |
 
 ## Protokoll der Matrix
 

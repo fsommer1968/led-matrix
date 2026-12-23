@@ -2153,6 +2153,23 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`mondschnur`](vorschau/silvester/mondschnur_64x16_vorschau.gif) | New Year's Eve | The moon is too bright for the fireworks, so the mouse pulls its cord, click, and it is off |
 | [`waschstrasse`](vorschau/silvester/waschstrasse_64x16_vorschau.gif) | New Year's Eve | The elephant comes sparkling clean out of the car wash, then sneezes one more load of confetti from his trunk |
 | [`sternenschirm`](vorschau/silvester/sternenschirm_64x16_vorschau.gif) | New Year's Eve | In the shower of stars the mouse turns her umbrella upside down and catches them, and it glows like a big lamp |
+| [`vierundzwanzig`](vorschau/advent/vierundzwanzig_64x16_vorschau.gif) | Advent | The mouse knocks on the door with the number 24, and the 2 turns into a swan and the 4 into a sailing boat that carry her across the lake at night |
+| [`faltschlitten`](vorschau/advent/faltschlitten_64x16_vorschau.gif) | Advent | The parking space is too small, so Santa folds his sleigh smaller and smaller and puts it in his pocket |
+| [`kreuz_und_kringel`](vorschau/weihnachten/kreuz_und_kringel_64x16_vorschau.gif) | Christmas | Cat and mouse play noughts and crosses, and because the cat has almost won, the mouse simply eats one of his noughts |
+| [`leuchtkirsche`](vorschau/weihnachten/leuchtkirsche_64x16_vorschau.gif) | Christmas | The mouse nibbles one cherry after another off the festive cake, but the last one is stuck, because it is the reindeer's nose |
+| [`fragehaken`](vorschau/winter/fragehaken_64x16_vorschau.gif) | Winter | The penguin turns a big question mark into a hockey stick, the dot is the puck, and it is a goal |
+| [`wasserski`](vorschau/winter/wasserski_64x16_vorschau.gif) | Winter | The whale pulls the penguin on water skis through the waves, leaps high into the air, and the penguin lands on his back |
+| [`handtuchscholle`](vorschau/winter/handtuchscholle_64x16_vorschau.gif) | Winter | Three penguins reserve the ice floe with towels, then the walrus lies down on it, so now the towels simply go on top of the walrus |
+| [`ohrenwaermer`](vorschau/winter/ohrenwaermer_64x16_vorschau.gif) | Winter | Two mice nibble away the bear's doughnut earmuffs and then warm his cold ears themselves |
+| [`sturmfahne`](vorschau/winter/sturmfahne_64x16_vorschau.gif) | Winter | In the storm bear, hare and mouse flutter sideways from the lamp post, while the snail calmly crawls against the wind below |
+| [`baerentausch`](vorschau/winter/baerentausch_64x16_vorschau.gif) | Winter | The brown bear rolls himself white, the polar bear bathes himself brown in cocoa, then both shake themselves, and now both have patches |
+| [`muetzenberge`](vorschau/winter/muetzenberge_64x16_vorschau.gif) | Winter | The mouse climbs red mountains with white peaks, then they rise, and they are the hats of three giant gnomes |
+| [`wachskater`](vorschau/silvester/wachskater_64x16_vorschau.gif) | New Year's Eve | The mouse pours wax into the water, it becomes a fish, then a heart and then a cat, and the cat opens its eyes |
+| [`mauszeiger`](vorschau/silvester/mauszeiger_64x16_vorschau.gif) | New Year's Eve | Just before midnight the hand falls off the big clock, so the mouse stretches out and points to twelve herself |
+| [`eckiges_feuerwerk`](vorschau/silvester/eckiges_feuerwerk_64x16_vorschau.gif) | New Year's Eve | The mouse launches a round firework, the little alien a square one, and together they make the most beautiful of all |
+| [`dachschuettler`](vorschau/silvester/dachschuettler_64x16_vorschau.gif) | New Year's Eve | With each stroke of the bell the snow slides off a colourful roof, and under the last white heap sits the bear |
+| [`nullenauto`](vorschau/silvester/nullenauto_64x16_vorschau.gif) | New Year's Eve | At midnight the four zeros roll out of the digital clock, the mouse whistles them back and turns them into wheels for her car |
+| [`malbuch`](vorschau/silvester/malbuch_64x16_vorschau.gif) | New Year's Eve | In the colouring book New Year's Eve is still colourless, the mouse colours in the fireworks and the bear, and he paints her a big red heart in return |
 
 ## Matrix protocol
 
