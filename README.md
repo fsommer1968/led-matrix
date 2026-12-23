@@ -1864,6 +1864,30 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sprungtuch`](vorschau/silvester/sprungtuch_64x16_vorschau.gif) | Silvester | Bär und Hase fangen den gefallenen Stern mit dem Sprungtuch auf und federn ihn zurück an den Himmel |
 | [`mitternachtslauf`](vorschau/silvester/mitternachtslauf_64x16_vorschau.gif) | Silvester | die Maus rennt auf der Erdkugel immer der Mitternacht nach, bis die Erde niest und sie auf dem Mond landet |
 | [`nebelmaschine`](vorschau/silvester/nebelmaschine_64x16_vorschau.gif) | Silvester | nach jeder Nebelwolke sind auf der Bühne Hüte und Köpfe vertauscht, und zuletzt sitzen alle drei im Publikum |
+| [`herzwaage`](vorschau/weihnachten/herzwaage_64x16_vorschau.gif) | Weihnachten | auf der großen Waage wiegt ein winziges Herz mehr als das dicke Paket, das hochfliegt, aufspringt und lauter Herzen regnen lässt |
+| [`fadenspiel`](vorschau/weihnachten/fadenspiel_64x16_vorschau.gif) | Weihnachten | Maus und Kater ziehen aus einem Wollfaden Stern, Christbaum und Haus, bis der Kater selbst eingewickelt dasitzt |
+| [`kesselliebe`](vorschau/weihnachten/kesselliebe_64x16_vorschau.gif) | Weihnachten | die Spielzeuglok pfeift, der rote Teekessel pfeift verliebt zurück, und beide dampfen zusammen davon |
+| [`kranzreifen`](vorschau/advent/kranzreifen_64x16_vorschau.gif) | Advent | dem Weihnachtsmann platzt der Reifen, und der Wichtel steckt seinen Türkranz als neues Rad an das Auto |
+| [`tuerloewe`](vorschau/advent/tuerloewe_64x16_vorschau.gif) | Advent | dem Türklopfer-Löwen brummt bei jedem Klopfen der Schädel, bis ihm die Maus ein weiches Kissen unter den Ring bindet |
+| [`keksrad`](vorschau/weihnachten/keksrad_64x16_vorschau.gif) | Weihnachten | die Maus flickt die Spieluhr mit einem Zackenkeks als Zahnrad und isst ihn im Drehen auf |
+| [`rohrpost`](vorschau/advent/rohrpost_64x16_vorschau.gif) | Advent | das Paket steckt im Glasrohr fest, da saust der Weihnachtsmann selbst als rote Beule hindurch und purzelt vor die Maus |
+| [`glockenkater`](vorschau/weihnachten/glockenkater_64x16_vorschau.gif) | Weihnachten | das Glöckchen verrät den Kater bei jedem Schleichen, bis die Mäuse dazu tanzen |
+| [`baumdurst`](vorschau/weihnachten/baumdurst_64x16_vorschau.gif) | Weihnachten | der Christbaum trinkt heimlich Milchnapf und Goldfischglas leer, bekommt Schluckauf und sprudelt alles zurück |
+| [`windkleid`](vorschau/winter/windkleid_64x16_vorschau.gif) | Winter | der unsichtbare Wind zieht Hut, Schal und Handschuhe an, weil er friert, und erst der Schnee macht ihn sichtbar |
+| [`schneckenbahn`](vorschau/winter/schneckenbahn_64x16_vorschau.gif) | Winter | die Spur der Schnecke gefriert zur Rutschbahn für alle, und am Ende saust sie selbst am schnellsten hinunter |
+| [`paarlauf`](vorschau/winter/paarlauf_64x16_vorschau.gif) | Winter | beim Paarlauf auf dem Eis stemmt auf einmal die Maus den Elefanten, und die Preisrichter fallen um |
+| [`eisberg_taucht`](vorschau/winter/eisberg_taucht_64x16_vorschau.gif) | Winter | der kleine Eisberg hält unter dem endlos langen Schiff die Luft an und taucht mit einem Pinguin im Gummiboot auf dem Kopf wieder auf |
+| [`dackeltunnel`](vorschau/winter/dackeltunnel_64x16_vorschau.gif) | Winter | aus dem Schneehügel kommt ein endlos langer Dackel im Ringelpulli, und darunter stecken vier kleine |
+| [`schneemannliebe`](vorschau/winter/schneemannliebe_64x16_vorschau.gif) | Winter | zwei verliebte Schneemänner hüpfen Nacht für Nacht aufeinander zu, bis das Kind ihnen einen gemeinsamen Schal umlegt |
+| [`schlangenslalom`](vorschau/winter/schlangenslalom_64x16_vorschau.gif) | Winter | Hase und Bär reißen alle Slalomstangen mit, nur die Schlange schlängelt sich fehlerfrei hindurch und gewinnt Gold |
+| [`curlingkroete`](vorschau/winter/curlingkroete_64x16_vorschau.gif) | Winter | der Curlingstein bleibt kurz vor dem Ziel liegen, bekommt Beine und geht als Schildkröte den Rest zu Fuß |
+| [`gute_nacht`](vorschau/winter/gute_nacht_64x16_vorschau.gif) | Winter | Fuchs und Hase winken sich abwechselnd gute Nacht, bis sie in der Mitte zusammen unter einer Decke einschlafen |
+| [`purzelbaum`](vorschau/winter/purzelbaum_64x16_vorschau.gif) | Winter | die kleine Tanne macht den Kindern einen Purzelbaum nach und bleibt kopfüber im Schnee stecken |
+| [`altersuhr`](vorschau/silvester/altersuhr_64x16_vorschau.gif) | Silvester | die Maus dreht am Uhrzeiger, und der Bär wird zum Baby und dann zum Greis, bis es genau Mitternacht ist |
+| [`ruesselknoten`](vorschau/silvester/ruesselknoten_64x16_vorschau.gif) | Silvester | der Elefant hat einen Knoten im Rüssel, und als die Maus ihn löst, trompetet er das ganze Feuerwerk heraus |
+| [`wurmtanz`](vorschau/silvester/wurmtanz_64x16_vorschau.gif) | Silvester | der Wurm tanzt versehentlich mit seinem eigenen Schwanz, bis eine echte Wurmdame auftaucht |
+| [`tresormaus`](vorschau/silvester/tresormaus_64x16_vorschau.gif) | Silvester | die Maus mit der Augenmaske knackt den Tresor, und drinnen warten ihre Freunde mit einer Torte |
+| [`froschimhals`](vorschau/silvester/froschimhals_64x16_vorschau.gif) | Silvester | der Bär kann nicht singen, weil er einen Frosch im Hals hat, den die Maus mit einer Fliege herauslockt |
 
 ## Protokoll der Matrix
 

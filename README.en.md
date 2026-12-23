@@ -1861,6 +1861,30 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`sprungtuch`](vorschau/silvester/sprungtuch_64x16_vorschau.gif) | New Year's Eve | bear and hare catch the fallen star in a jumping sheet and bounce it back up into the sky |
 | [`mitternachtslauf`](vorschau/silvester/mitternachtslauf_64x16_vorschau.gif) | New Year's Eve | the mouse keeps running after midnight around the globe until the Earth sneezes and she lands on the moon |
 | [`nebelmaschine`](vorschau/silvester/nebelmaschine_64x16_vorschau.gif) | New Year's Eve | after every puff of fog the hats and heads on stage are swapped, and in the end all three sit in the audience |
+| [`herzwaage`](vorschau/weihnachten/herzwaage_64x16_vorschau.gif) | Christmas | on the big scales one tiny heart outweighs the fat present, which flies up, pops open and rains hearts |
+| [`fadenspiel`](vorschau/weihnachten/fadenspiel_64x16_vorschau.gif) | Christmas | mouse and cat pull a star, a Christmas tree and a house out of a loop of wool until the cat ends up wrapped himself |
+| [`kesselliebe`](vorschau/weihnachten/kesselliebe_64x16_vorschau.gif) | Christmas | the toy engine whistles, the red kettle whistles back in love, and the two steam away together |
+| [`kranzreifen`](vorschau/advent/kranzreifen_64x16_vorschau.gif) | Advent | Santa's tyre bursts, and the elf fits the wreath from his front door as the new wheel |
+| [`tuerloewe`](vorschau/advent/tuerloewe_64x16_vorschau.gif) | Advent | every knock gives the lion door knocker a headache until the mouse ties a soft cushion under his ring |
+| [`keksrad`](vorschau/weihnachten/keksrad_64x16_vorschau.gif) | Christmas | the mouse repairs the music box with a jagged cookie as a gear wheel and nibbles it away while it turns |
+| [`rohrpost`](vorschau/advent/rohrpost_64x16_vorschau.gif) | Advent | the present gets stuck in the glass tube, so Santa himself whizzes through as a red bulge and tumbles out in front of the mouse |
+| [`glockenkater`](vorschau/weihnachten/glockenkater_64x16_vorschau.gif) | Christmas | the little bell gives the cat away every time he sneaks up, until the mice start dancing to it |
+| [`baumdurst`](vorschau/weihnachten/baumdurst_64x16_vorschau.gif) | Christmas | the Christmas tree secretly drinks the milk bowl and the goldfish bowl dry, gets the hiccups and spouts it all back |
+| [`windkleid`](vorschau/winter/windkleid_64x16_vorschau.gif) | Winter | the invisible wind puts on hat, scarf and gloves because it is freezing, and only the snow makes it visible |
+| [`schneckenbahn`](vorschau/winter/schneckenbahn_64x16_vorschau.gif) | Winter | the snail's trail freezes into a slide for everyone, and in the end she whizzes down fastest of all |
+| [`paarlauf`](vorschau/winter/paarlauf_64x16_vorschau.gif) | Winter | in the pair skating the mouse suddenly lifts the elephant, and the judges fall over |
+| [`eisberg_taucht`](vorschau/winter/eisberg_taucht_64x16_vorschau.gif) | Winter | the little iceberg holds its breath under an endlessly long ship and pops up with a penguin in a dinghy on its head |
+| [`dackeltunnel`](vorschau/winter/dackeltunnel_64x16_vorschau.gif) | Winter | an endlessly long dachshund in a striped jumper comes out of the snow hill, and underneath there are four little ones |
+| [`schneemannliebe`](vorschau/winter/schneemannliebe_64x16_vorschau.gif) | Winter | two snowmen in love hop closer night after night until the child wraps one scarf around both |
+| [`schlangenslalom`](vorschau/winter/schlangenslalom_64x16_vorschau.gif) | Winter | hare and bear knock down every slalom pole, only the snake winds through without a fault and wins gold |
+| [`curlingkroete`](vorschau/winter/curlingkroete_64x16_vorschau.gif) | Winter | the curling stone stops just short of the target, grows legs and walks the rest of the way as a turtle |
+| [`gute_nacht`](vorschau/winter/gute_nacht_64x16_vorschau.gif) | Winter | fox and hare keep waving good night in turn until they fall asleep together under one blanket in the middle |
+| [`purzelbaum`](vorschau/winter/purzelbaum_64x16_vorschau.gif) | Winter | the little fir tree copies the children's somersaults and gets stuck upside down in the snow |
+| [`altersuhr`](vorschau/silvester/altersuhr_64x16_vorschau.gif) | New Year's Eve | the mouse turns the clock hand, and the bear becomes a baby and then an old man until it is exactly midnight |
+| [`ruesselknoten`](vorschau/silvester/ruesselknoten_64x16_vorschau.gif) | New Year's Eve | the elephant has a knot in his trunk, and when the mouse undoes it he trumpets out all the fireworks |
+| [`wurmtanz`](vorschau/silvester/wurmtanz_64x16_vorschau.gif) | New Year's Eve | the worm accidentally dances with his own tail until a real lady worm turns up |
+| [`tresormaus`](vorschau/silvester/tresormaus_64x16_vorschau.gif) | New Year's Eve | the masked mouse cracks the safe, and inside her friends are waiting with a cake |
+| [`froschimhals`](vorschau/silvester/froschimhals_64x16_vorschau.gif) | New Year's Eve | the bear cannot sing because he has a frog in his throat, and the mouse lures it out with a fly |
 
 ## Matrix protocol
 
