@@ -1908,6 +1908,27 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`feuerwerkskoerper`](vorschau/silvester/feuerwerkskoerper_64x16_vorschau.gif) | Silvester | die dicke kleine Rakete kommt nicht hoch, trainiert mit Hantel und Springseil und platzt zum größten Feuerwerk von allen |
 | [`grosser_wagen`](vorschau/silvester/grosser_wagen_64x16_vorschau.gif) | Silvester | sieben Sterne verbinden sich zum großen Wagen, der vom Himmel rollt und Maus und Hase zum Feuerwerk hinaufzieht |
 | [`katzenmusik`](vorschau/silvester/katzenmusik_64x16_vorschau.gif) | Silvester | der Kater singt so schauerlich, dass ihm der Nachbar einen Pantoffel zuwirft, da singt er weiter, bis er auch den zweiten hat |
+| [`umkleide`](vorschau/advent/umkleide_64x16_vorschau.gif) | Advent | die kahle Tanne probiert in der Umkleidekabine Badesachen und Zylinder an, bis sie im Lichterkleid herauskommt |
+| [`topfstern`](vorschau/weihnachten/topfstern_64x16_vorschau.gif) | Weihnachten | der rote Weihnachtsstern hebt mit seinen Blättern wie mit einem Propeller aus dem Topf ab und hängt nun zwischen den goldenen Sternen |
+| [`fuenftes_rad`](vorschau/advent/fuenftes_rad_64x16_vorschau.gif) | Advent | ein kleines rotes Rad rollt überflüssig hinter dem Wagen her, bis ein Rad zerbricht und es einspringen darf |
+| [`breiflut`](vorschau/weihnachten/breiflut_64x16_vorschau.gif) | Weihnachten | der Zaubertopf hört nicht auf zu kochen, die Mäuse rudern durch den süßen Brei, bis der Bär alles aufschlürft |
+| [`unter_einer_decke`](vorschau/weihnachten/unter_einer_decke_64x16_vorschau.gif) | Weihnachten | aus der Decke mit den drei Buckeln holt sich eine Pfote nach der anderen einen Keks, und am Ende sind es vier Buckel |
+| [`krokodilstraenen`](vorschau/winter/krokodilstraenen_64x16_vorschau.gif) | Winter | das Krokodil weint dicke Tränen, die zu Eisperlen gefrieren, dabei schält es hinter dem Schneehügel nur Zwiebeln |
+| [`schlauchsteher`](vorschau/winter/schlauchsteher_64x16_vorschau.gif) | Winter | der Wichtel wartet vergeblich auf Wasser für die Eisbahn, denn der Elefant steht auf dem Schlauch |
+| [`kopf_durch_wand`](vorschau/winter/kopf_durch_wand_64x16_vorschau.gif) | Winter | der Widder will mit dem Kopf durch die Wand, bis die Maus einfach die Tür aufmacht und er im Schneehaufen landet |
+| [`brillenschlange`](vorschau/winter/brillenschlange_64x16_vorschau.gif) | Winter | die kurzsichtige Schlange verliebt sich in den Ringelschal des Schneemanns, bis ihr die Maus eine Brille aufsetzt |
+| [`frueher_vogel`](vorschau/winter/frueher_vogel_64x16_vorschau.gif) | Winter | der frühe Vogel wartet vor dem Wurmloch, doch der Wurm dreht sich im Bett einfach noch einmal um |
+| [`heisser_brei`](vorschau/winter/heisser_brei_64x16_vorschau.gif) | Winter | der Kater schleicht um den heißen Brei herum, und währenddessen löffelt die Maus die Schüssel leer |
+| [`buecherwurm`](vorschau/winter/buecherwurm_64x16_vorschau.gif) | Winter | der Bücherwurm frisst sich durch drei Bücher und kommt als Pirat, als König und als Raumfahrer wieder heraus |
+| [`birkenzebra`](vorschau/winter/birkenzebra_64x16_vorschau.gif) | Winter | beim Versteckspiel im Birkenwald findet die Maus alle, nur das Zebra zwischen den schwarz-weißen Stämmen nicht |
+| [`katzenklappe`](vorschau/winter/katzenklappe_64x16_vorschau.gif) | Winter | der Bär will auch durch die Katzenklappe und trägt danach die ganze Tür um den Hals |
+| [`korbballon`](vorschau/silvester/korbballon_64x16_vorschau.gif) | Silvester | der Mäuserich bekommt einen Korb, doch mit einem roten Ballon daran wird daraus eine Fahrt durch das Feuerwerk zu zweit |
+| [`morgenstund`](vorschau/silvester/morgenstund_64x16_vorschau.gif) | Silvester | am Neujahrsmorgen kräht der Hahn lauter Goldstücke, und darin steckt Schokolade |
+| [`palmenbaer`](vorschau/silvester/palmenbaer_64x16_vorschau.gif) | Silvester | die Maus trötet den müden Bären auf die Palme, und von dort oben sieht er das ganze Feuerwerk |
+| [`zeigerschere`](vorschau/silvester/zeigerschere_64x16_vorschau.gif) | Silvester | keiner hat eine Schere für das rote Band, da springen um Mitternacht die Zeiger aus der Uhr und schneiden es durch |
+| [`blitzwolke`](vorschau/silvester/blitzwolke_64x16_vorschau.gif) | Silvester | die traurige Gewitterwolke löscht mit einer Träne die einzige Rakete und schenkt dafür allen ein buntes Blitzfeuerwerk |
+| [`loewenanteil`](vorschau/silvester/loewenanteil_64x16_vorschau.gif) | Silvester | der Löwe frisst vier Stücke der Torte, doch das Feuerwerk steckt im kleinsten, das für die Mäuse übrig bleibt |
+| [`halber_dackel`](vorschau/silvester/halber_dackel_64x16_vorschau.gif) | Silvester | die Zaubermaus teilt den langen Dackel in zwei Hälften, und beim zweiten Zauber werden zwei kurze Dackel daraus |
 
 ## Protokoll der Matrix
 

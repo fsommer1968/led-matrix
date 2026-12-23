@@ -1905,6 +1905,27 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`feuerwerkskoerper`](vorschau/silvester/feuerwerkskoerper_64x16_vorschau.gif) | New Year's Eve | the chubby little rocket cannot take off, trains with a barbell and a skipping rope and bursts into the biggest firework of all |
 | [`grosser_wagen`](vorschau/silvester/grosser_wagen_64x16_vorschau.gif) | New Year's Eve | seven stars join up into the Big Dipper as a real wagon that rolls down from the sky and carries mouse and hare up to the fireworks |
 | [`katzenmusik`](vorschau/silvester/katzenmusik_64x16_vorschau.gif) | New Year's Eve | the cat sings so dreadfully that the neighbour throws a slipper at him, so he keeps singing until he has the second one too |
+| [`umkleide`](vorschau/advent/umkleide_64x16_vorschau.gif) | Advent | the bare fir tries on beach things and a top hat in the changing room until she steps out dressed in lights |
+| [`topfstern`](vorschau/weihnachten/topfstern_64x16_vorschau.gif) | Christmas | the red poinsettia lifts out of its pot, spinning its leaves like a propeller, and now hangs among the golden stars |
+| [`fuenftes_rad`](vorschau/advent/fuenftes_rad_64x16_vorschau.gif) | Advent | a little red wheel trails uselessly behind the cart until one of the others breaks and it gets to step in |
+| [`breiflut`](vorschau/weihnachten/breiflut_64x16_vorschau.gif) | Christmas | the magic pot will not stop cooking, the mice row through the sweet porridge until the bear slurps it all up |
+| [`unter_einer_decke`](vorschau/weihnachten/unter_einer_decke_64x16_vorschau.gif) | Christmas | one paw after another reaches out from the blanket with three humps to grab a cookie, and in the end there are four humps |
+| [`krokodilstraenen`](vorschau/winter/krokodilstraenen_64x16_vorschau.gif) | Winter | the crocodile weeps big tears that freeze into pearls, but behind the snow hill it is only peeling onions |
+| [`schlauchsteher`](vorschau/winter/schlauchsteher_64x16_vorschau.gif) | Winter | the elf waits in vain for water for the ice rink, because the elephant is standing on the hose |
+| [`kopf_durch_wand`](vorschau/winter/kopf_durch_wand_64x16_vorschau.gif) | Winter | the ram wants to go headfirst through the wall until the mouse simply opens the door and he ends up in the snow pile |
+| [`brillenschlange`](vorschau/winter/brillenschlange_64x16_vorschau.gif) | Winter | the short-sighted snake falls in love with the snowman's striped scarf until the mouse gives her a pair of glasses |
+| [`frueher_vogel`](vorschau/winter/frueher_vogel_64x16_vorschau.gif) | Winter | the early bird waits outside the wormhole, but the worm simply turns over in bed once more |
+| [`heisser_brei`](vorschau/winter/heisser_brei_64x16_vorschau.gif) | Winter | the cat keeps circling the hot porridge, and meanwhile the mouse spoons the bowl empty |
+| [`buecherwurm`](vorschau/winter/buecherwurm_64x16_vorschau.gif) | Winter | the bookworm eats its way through three books and comes out as a pirate, a king and an astronaut |
+| [`birkenzebra`](vorschau/winter/birkenzebra_64x16_vorschau.gif) | Winter | playing hide-and-seek in the birch wood, the mouse finds everyone except the zebra among the black and white trunks |
+| [`katzenklappe`](vorschau/winter/katzenklappe_64x16_vorschau.gif) | Winter | the bear wants to come in through the cat flap too and ends up wearing the whole door around his neck |
+| [`korbballon`](vorschau/silvester/korbballon_64x16_vorschau.gif) | New Year's Eve | all the mouse gets for his flower is an empty basket, but with a red balloon it becomes a ride for two through the fireworks |
+| [`morgenstund`](vorschau/silvester/morgenstund_64x16_vorschau.gif) | New Year's Eve | on New Year's morning the rooster crows gold coins, and there is chocolate inside |
+| [`palmenbaer`](vorschau/silvester/palmenbaer_64x16_vorschau.gif) | New Year's Eve | the mouse's horn drives the sleepy bear up a palm tree, and from up there he sees all the fireworks |
+| [`zeigerschere`](vorschau/silvester/zeigerschere_64x16_vorschau.gif) | New Year's Eve | nobody has scissors for the red ribbon, so at midnight the hands jump out of the clock and cut it |
+| [`blitzwolke`](vorschau/silvester/blitzwolke_64x16_vorschau.gif) | New Year's Eve | the sad storm cloud puts out the only rocket with a tear and makes up for it with colourful lightning fireworks |
+| [`loewenanteil`](vorschau/silvester/loewenanteil_64x16_vorschau.gif) | New Year's Eve | the lion eats four slices of the cake, but the fireworks are hidden in the smallest one, which is left for the mice |
+| [`halber_dackel`](vorschau/silvester/halber_dackel_64x16_vorschau.gif) | New Year's Eve | the magician mouse splits the long dachshund into two halves, and her second spell turns them into two short ones |
 
 ## Matrix protocol
 
