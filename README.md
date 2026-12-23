@@ -2056,6 +2056,28 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`himmelswatte`](vorschau/silvester/himmelswatte_64x16_vorschau.gif) | Silvester | Aus dem bunten Rauch des Feuerwerks dreht die Maus eine Zuckerwatte, und nun funkelt es in den Bäuchen |
 | [`sternenstreuer`](vorschau/silvester/sternenstreuer_64x16_vorschau.gif) | Silvester | Dem kleinen Bären fällt der Deckel vom Sternenstreuer, die Maus pustet den Haufen auseinander, und es wird die Milchstraße daraus |
 | [`zwoelf_kueken`](vorschau/silvester/zwoelf_kueken_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag schlüpft ein Küken, nur das zwölfte lässt auf sich warten und kommt mit Partyhütchen |
+| [`gurkenglas`](vorschau/weihnachten/gurkenglas_64x16_vorschau.gif) | Weihnachten | Bär und Elefant bekommen das Gurkenglas nicht auf, die Maus tippt einmal dagegen, und der Deckel landet dem Bären auf dem Kopf |
+| [`tannenruecken`](vorschau/advent/tannenruecken_64x16_vorschau.gif) | Advent | Die Maus schmückt fünf Tannen auf einem Schneehügel, da wacht er auf, denn er ist ein Drache, und die Tannen sind seine Zacken |
+| [`nudelkuss`](vorschau/weihnachten/nudelkuss_64x16_vorschau.gif) | Weihnachten | Zwei Mäuse schlürfen am selben Nudelberg, bis nur noch eine Nudel übrig ist und sie sich küssen |
+| [`himmelsleiter`](vorschau/advent/himmelsleiter_64x16_vorschau.gif) | Advent | Die Maus trägt den gefallenen Stern auf dem Strahl einer großen Lampe zurück an den Himmel, und auf seinem goldenen Licht rutscht sie wieder herunter |
+| [`schubkarre`](vorschau/advent/schubkarre_64x16_vorschau.gif) | Advent | Der Wichtel schiebt das Geschenk, bis er umfällt, da steigt ein Bär daraus und schiebt nun ihn |
+| [`geheimpost`](vorschau/advent/geheimpost_64x16_vorschau.gif) | Advent | Die Karte ist ganz leer, erst als die Maus ihre Laterne dahinterhält, erscheint das geheime Bild mit dem Herzen |
+| [`lamettadusche`](vorschau/weihnachten/lamettadusche_64x16_vorschau.gif) | Weihnachten | Die Maus kippt Lametta in das Duschrohr, und unter der Brause wird aus dem Bären ein glitzernder Christbär |
+| [`rueckenkratzer`](vorschau/weihnachten/rueckenkratzer_64x16_vorschau.gif) | Weihnachten | Der Bär kratzt sich den Rücken am Christbaum, und danach hängen alle Kugeln an ihm |
+| [`engelsgeduld`](vorschau/weihnachten/engelsgeduld_64x16_vorschau.gif) | Weihnachten | Dreimal hängt der Engel die Kugel wieder auf, dann bindet er sie dem Kater an den eigenen Schwanz |
+| [`eigenfang`](vorschau/winter/eigenfang_64x16_vorschau.gif) | Winter | Der Fisch hängt den Haken von hinten an den Schal des Pinguins, und der angelt sich selbst |
+| [`starke_maus`](vorschau/winter/starke_maus_64x16_vorschau.gif) | Winter | Die Maus zieht den Schlitten mit dem Elefanten und merkt nicht, dass er heimlich mit dem Rüssel anschiebt |
+| [`eiskugelmann`](vorschau/winter/eiskugelmann_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt, da bauen Maus und Bär aus drei Eiskugeln und einer Waffeltüte einen neuen |
+| [`huerdenlauf`](vorschau/winter/huerdenlauf_64x16_vorschau.gif) | Winter | Der Hase springt über jede Hürde, bis er an der letzten hängen bleibt, die Maus läuft einfach unten durch und gewinnt |
+| [`letzte_flocke`](vorschau/winter/letzte_flocke_64x16_vorschau.gif) | Winter | Die Bank hält Schwein, Bär und Elefant aus, doch eine einzige Schneeflocke ist zu viel |
+| [`gassi_gehen`](vorschau/winter/gassi_gehen_64x16_vorschau.gif) | Winter | Die Maus führt den Kater, der Kater den Hund, der Hund den Elefanten, und der muss auf seine Schnecke warten |
+| [`kopf_im_wind`](vorschau/winter/kopf_im_wind_64x16_vorschau.gif) | Winter | Der Hund hält im Auto den Kopf aus dem Dach, bis er eine Schneekugel ist, und schüttelt alles auf den Kater |
+| [`halber_schlitten`](vorschau/winter/halber_schlitten_64x16_vorschau.gif) | Winter | Maus und Bär haben jeder nur einen halben Schlitten, zusammen sausen sie den Hang hinunter |
+| [`nachtkoenigin`](vorschau/silvester/nachtkoenigin_64x16_vorschau.gif) | Silvester | Alle warten auf die Kaktusblüte und schlafen ein, um Mitternacht geht sie auf und sprüht goldene Funken |
+| [`schwein_gehabt`](vorschau/silvester/schwein_gehabt_64x16_vorschau.gif) | Silvester | Schnee und Schneebälle verfehlen das Schwein ganz knapp, und am Ende regnet es genau dort Gold |
+| [`kaugummimond`](vorschau/silvester/kaugummimond_64x16_vorschau.gif) | Silvester | Die Maus schwebt an ihrer Kaugummiblase zum Mond, sie platzt, und nun macht der Mond eine viel größere |
+| [`elefantensprung`](vorschau/silvester/elefantensprung_64x16_vorschau.gif) | Silvester | Um Mitternacht springt auch der Elefant, und als er landet, fliegen die anderen bis zwischen die Raketen |
+| [`sternentaxi`](vorschau/silvester/sternentaxi_64x16_vorschau.gif) | Silvester | Eine Sternschnuppe nimmt Maus, Hase und Bär auf ihrem Schweif mit zum Fest |
 
 ## Protokoll der Matrix
 

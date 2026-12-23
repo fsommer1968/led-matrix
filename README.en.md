@@ -2053,6 +2053,28 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`himmelswatte`](vorschau/silvester/himmelswatte_64x16_vorschau.gif) | New Year's Eve | The mouse spins the coloured smoke of the fireworks into candyfloss, and now their tummies sparkle |
 | [`sternenstreuer`](vorschau/silvester/sternenstreuer_64x16_vorschau.gif) | New Year's Eve | The lid falls off the little bear's star shaker, the mouse blows the heap apart, and it becomes the Milky Way |
 | [`zwoelf_kueken`](vorschau/silvester/zwoelf_kueken_64x16_vorschau.gif) | New Year's Eve | With every stroke of the bell a chick hatches, only the twelfth keeps everyone waiting and turns up in a party hat |
+| [`gurkenglas`](vorschau/weihnachten/gurkenglas_64x16_vorschau.gif) | Christmas | Bear and elephant cannot open the pickle jar, the mouse taps it once, and the lid lands on the bear's head |
+| [`tannenruecken`](vorschau/advent/tannenruecken_64x16_vorschau.gif) | Advent | The mouse decorates five firs on a snowy hill until it wakes up, for it is a dragon and the firs are its spikes |
+| [`nudelkuss`](vorschau/weihnachten/nudelkuss_64x16_vorschau.gif) | Christmas | Two mice slurp away at the same mountain of spaghetti until a single noodle is left and they kiss |
+| [`himmelsleiter`](vorschau/advent/himmelsleiter_64x16_vorschau.gif) | Advent | The mouse carries the fallen star back to the sky along the beam of a big lamp and slides down again on its golden light |
+| [`schubkarre`](vorschau/advent/schubkarre_64x16_vorschau.gif) | Advent | The gnome pushes the present until he drops, then a bear climbs out of it and pushes him instead |
+| [`geheimpost`](vorschau/advent/geheimpost_64x16_vorschau.gif) | Advent | The card is completely blank until the mouse holds her lantern behind it and the secret picture with the heart appears |
+| [`lamettadusche`](vorschau/weihnachten/lamettadusche_64x16_vorschau.gif) | Christmas | The mouse tips tinsel into the shower pipe, and the bear under the shower turns into a glittering Christmas bear |
+| [`rueckenkratzer`](vorschau/weihnachten/rueckenkratzer_64x16_vorschau.gif) | Christmas | The bear scratches his back on the Christmas tree, and afterwards all the baubles hang on him |
+| [`engelsgeduld`](vorschau/weihnachten/engelsgeduld_64x16_vorschau.gif) | Christmas | Three times the angel hangs the bauble back up, then ties it to the tomcat's own tail |
+| [`eigenfang`](vorschau/winter/eigenfang_64x16_vorschau.gif) | Winter | The fish hooks the penguin's own scarf from behind, and the penguin catches himself |
+| [`starke_maus`](vorschau/winter/starke_maus_64x16_vorschau.gif) | Winter | The mouse pulls the elephant's sledge and never notices that he is secretly pushing with his trunk |
+| [`eiskugelmann`](vorschau/winter/eiskugelmann_64x16_vorschau.gif) | Winter | The snowman melts, so mouse and bear build a new one from three scoops of ice cream and a cone |
+| [`huerdenlauf`](vorschau/winter/huerdenlauf_64x16_vorschau.gif) | Winter | The hare jumps every hurdle until he gets stuck on the last one, the mouse simply runs underneath and wins |
+| [`letzte_flocke`](vorschau/winter/letzte_flocke_64x16_vorschau.gif) | Winter | The bench holds pig, bear and elephant, but one single snowflake is too much |
+| [`gassi_gehen`](vorschau/winter/gassi_gehen_64x16_vorschau.gif) | Winter | The mouse walks the cat, the cat walks the dog, the dog walks the elephant, and he has to wait for his snail |
+| [`kopf_im_wind`](vorschau/winter/kopf_im_wind_64x16_vorschau.gif) | Winter | The dog sticks his head out of the car roof until it is one big snowball, then shakes it all onto the tomcat |
+| [`halber_schlitten`](vorschau/winter/halber_schlitten_64x16_vorschau.gif) | Winter | Mouse and bear each have only half a sledge, together they whizz down the slope |
+| [`nachtkoenigin`](vorschau/silvester/nachtkoenigin_64x16_vorschau.gif) | New Year's Eve | Everyone waits for the cactus to bloom and falls asleep, at midnight it opens and sprays golden sparks |
+| [`schwein_gehabt`](vorschau/silvester/schwein_gehabt_64x16_vorschau.gif) | New Year's Eve | Snow and snowballs only just miss the pig, and in the end it rains gold exactly where it stands |
+| [`kaugummimond`](vorschau/silvester/kaugummimond_64x16_vorschau.gif) | New Year's Eve | The mouse floats up to the moon on her bubble gum, it pops, and now the moon blows a much bigger one |
+| [`elefantensprung`](vorschau/silvester/elefantensprung_64x16_vorschau.gif) | New Year's Eve | At midnight the elephant jumps too, and when he lands the others fly up among the rockets |
+| [`sternentaxi`](vorschau/silvester/sternentaxi_64x16_vorschau.gif) | New Year's Eve | A shooting star gives mouse, hare and bear a lift to the party on its tail |
 
 ## Matrix protocol
 
