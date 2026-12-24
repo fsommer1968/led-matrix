@@ -2196,6 +2196,20 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`punktpunktkomma`](vorschau/silvester/punktpunktkomma_64x16_vorschau.gif) | New Year's Eve | Rockets draw on the sky: dot, dot, comma, dash, and the last one races round in a circle, and there is the smiling moon face |
 | [`huetchenstart`](vorschau/silvester/huetchenstart_64x16_vorschau.gif) | New Year's Eve | At midnight the party hats lift off like rockets, two burst into colour, and the third one lands on the moon's head |
 | [`troetenhaus`](vorschau/silvester/troetenhaus_64x16_vorschau.gif) | New Year's Eve | The quiet house opens its window eyes, a long striped party blower unrolls from its door, the chimney spits confetti, and the mouse toots back with a tiny one |
+| [`vierstuhl`](vorschau/advent/vierstuhl_64x16_vorschau.gif) | Advent | The big 4 from the calendar door lands upside down and becomes a chair for the freezing bear |
+| [`zehnerkranz`](vorschau/advent/zehnerkranz_64x16_vorschau.gif) | Advent | The 0 turns into an Advent wreath and the 1 into the candle inside it |
+| [`nasensonne`](vorschau/advent/nasensonne_64x16_vorschau.gif) | Advent | Something red rises behind the hill, but it is the reindeer's nose and not the sun |
+| [`dreikamel`](vorschau/weihnachten/dreikamel_64x16_vorschau.gif) | Christmas | The 3 tips off the door, becomes a camel, and the mouse rides it to the manger |
+| [`linienbaum`](vorschau/weihnachten/linienbaum_64x16_vorschau.gif) | Christmas | The mouse follows a pencil line until it becomes a Christmas tree |
+| [`viererbob`](vorschau/winter/viererbob_64x16_vorschau.gif) | Winter | The fourth penguin misses the bobsleigh and overtakes it on its belly |
+| [`blinzelduell`](vorschau/winter/blinzelduell_64x16_vorschau.gif) | Winter | Owl and cat hold a staring contest, but the owl has been asleep all along |
+| [`aneinander_vorbei`](vorschau/winter/aneinander_vorbei_64x16_vorschau.gif) | Winter | Two mice set out to visit each other, one over the hill and one through the tunnel below |
+| [`mond_am_haken`](vorschau/winter/mond_am_haken_64x16_vorschau.gif) | Winter | The penguin hooks the reflection and pulls the real moon onto the ice |
+| [`dackelkloetze`](vorschau/winter/dackelkloetze_64x16_vorschau.gif) | Winter | Three mixed-up blocks form a dachshund that jumps out of the picture |
+| [`sprechblasen`](vorschau/winter/sprechblasen_64x16_vorschau.gif) | Winter | Mouse and bear talk at once until their bubbles burst and each has half a heart left |
+| [`noch_einer`](vorschau/winter/noch_einer_64x16_vorschau.gif) | Winter | Three fit on the ice floe, but the tiny mouse sinks it |
+| [`minus_geklaut`](vorschau/winter/minus_geklaut_64x16_vorschau.gif) | Winter | The mouse borrows the minus sign as a sledge, and minus 8 degrees turns into spring |
+| [`mondohren`](vorschau/silvester/mondohren_64x16_vorschau.gif) | New Year's Eve | Fireworks give the moon mouse ears, cat ears and rabbit ears |
 
 ## Matrix protocol
 

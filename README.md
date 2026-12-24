@@ -2199,6 +2199,20 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`punktpunktkomma`](vorschau/silvester/punktpunktkomma_64x16_vorschau.gif) | Silvester | Raketen malen an den Himmel: Punkt, Punkt, Komma, Strich, und die letzte saust im Kreis, fertig ist das Mondgesicht |
 | [`huetchenstart`](vorschau/silvester/huetchenstart_64x16_vorschau.gif) | Silvester | Um Mitternacht heben die Partyhütchen ab wie Raketen, zwei platzen bunt, und das dritte setzt sich dem Mond auf den Kopf |
 | [`troetenhaus`](vorschau/silvester/troetenhaus_64x16_vorschau.gif) | Silvester | Das stille Haus macht die Fensteraugen auf, aus der Tür rollt sich eine lange gestreifte Tröte, der Schornstein spuckt Konfetti, und die Maus tutet winzig zurück |
+| [`vierstuhl`](vorschau/advent/vierstuhl_64x16_vorschau.gif) | Advent | Die große 4 vom Türchen steht auf dem Kopf und ist ein Stuhl für den frierenden Bären |
+| [`zehnerkranz`](vorschau/advent/zehnerkranz_64x16_vorschau.gif) | Advent | Aus der 0 wird ein Adventskranz und aus der 1 die Kerze darin |
+| [`nasensonne`](vorschau/advent/nasensonne_64x16_vorschau.gif) | Advent | Hinter dem Hügel geht etwas Rotes auf, doch es ist nicht die Sonne, sondern die Nase vom Rentier |
+| [`dreikamel`](vorschau/weihnachten/dreikamel_64x16_vorschau.gif) | Weihnachten | Die 3 kippt vom Türchen und ist ein Kamel, und die Maus reitet darauf zur Krippe |
+| [`linienbaum`](vorschau/weihnachten/linienbaum_64x16_vorschau.gif) | Weihnachten | Die Maus läuft einer gezeichneten Linie nach, bis daraus ein Christbaum wird |
+| [`viererbob`](vorschau/winter/viererbob_64x16_vorschau.gif) | Winter | Der vierte Pinguin verpasst den Bob und überholt ihn auf dem Bauch |
+| [`blinzelduell`](vorschau/winter/blinzelduell_64x16_vorschau.gif) | Winter | Eule und Kater starren sich an, bis herauskommt, dass die Eule längst schläft |
+| [`aneinander_vorbei`](vorschau/winter/aneinander_vorbei_64x16_vorschau.gif) | Winter | Zwei Mäuse wollen sich besuchen, die eine läuft über den Berg, die andere durch den Tunnel darunter |
+| [`mond_am_haken`](vorschau/winter/mond_am_haken_64x16_vorschau.gif) | Winter | Der Pinguin angelt das Spiegelbild und zieht den echten Mond aufs Eis |
+| [`dackelkloetze`](vorschau/winter/dackelkloetze_64x16_vorschau.gif) | Winter | Drei verkehrte Bauklötze ergeben einen Dackel, und der springt aus dem Bild |
+| [`sprechblasen`](vorschau/winter/sprechblasen_64x16_vorschau.gif) | Winter | Maus und Bär reden zugleich, bis die Blasen platzen und jeder ein halbes Herz übrig hat |
+| [`noch_einer`](vorschau/winter/noch_einer_64x16_vorschau.gif) | Winter | Drei passen auf die Eisscholle, doch mit der winzigen Maus geht sie unter |
+| [`minus_geklaut`](vorschau/winter/minus_geklaut_64x16_vorschau.gif) | Winter | Die Maus nimmt das Minus von der Anzeige als Schlitten, und aus minus 8 Grad wird Frühling |
+| [`mondohren`](vorschau/silvester/mondohren_64x16_vorschau.gif) | Silvester | Das Feuerwerk setzt dem Mond Mausohren, Katzenohren und Hasenohren auf |
 
 ## Protokoll der Matrix
 
