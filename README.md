@@ -2298,6 +2298,22 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`raketenuhr`](vorschau/silvester/raketenuhr_64x16_vorschau.gif) | Silvester | Bei jedem Schlag saust eine der zwölf Raketen von der Uhr, bis sie leer und weiß ist und so rund wie der Mond |
 | [`beckenschlag`](vorschau/silvester/beckenschlag_64x16_vorschau.gif) | Silvester | Beim Neujahrskonzert schläft die Maus mit ihren Becken ein und gibt dann mit einem einzigen Schlag das Feuerwerk frei |
 | [`mond_zaehlt`](vorschau/silvester/mond_zaehlt_64x16_vorschau.gif) | Silvester | Der Mond zählt 3, 2, 1, 0 und wird dabei immer schmaler, bis es stockdunkel ist, und springt dann mit Partyhut wieder hervor |
+| [`elferohren`](vorschau/advent/elferohren_64x16_vorschau.gif) | Advent | Die Maus kitzelt die große 11 auf dem Türchen, da rutscht es hinunter, und die beiden Einsen sind die Ohren eines riesigen Hasen |
+| [`ausrufkerze`](vorschau/advent/ausrufkerze_64x16_vorschau.gif) | Advent | Die Maus erschrickt im Dunkeln, ihr Ausrufezeichen fällt herunter, und auf den Kopf gestellt ist es eine Kerze, geraschelt hat nur der Bär mit ihrem Geschenk |
+| [`achterschleife`](vorschau/advent/achterschleife_64x16_vorschau.gif) | Advent | Die 8 hüpft vom Türchen, legt sich quer auf das Paket und ist eine rote Schleife, und dann trägt der Kater im Karton sie auf dem Kopf |
+| [`rote_nasen`](vorschau/advent/rote_nasen_64x16_vorschau.gif) | Advent | Alle kichern über die rote Nase vom Rentier, da plumpst auch der Maus, dem Hasen und dem Bären eine rote Beere auf die Nase, und es strahlt |
+| [`halber_baum`](vorschau/weihnachten/halber_baum_64x16_vorschau.gif) | Weihnachten | Die Maus ist allein mit einem halben Christbaum, da schiebt sie einen Spiegel daneben, und die Maus im Spiegel hüpft heraus und bringt ihr ein Geschenk |
+| [`ofengesicht`](vorschau/weihnachten/ofengesicht_64x16_vorschau.gif) | Weihnachten | In der dunklen Küche glüht ein unheimliches Gesicht, doch als die Maus Licht macht, ist es nur der Herd, in dem die Kekse backen |
+| [`taubenfluegel`](vorschau/weihnachten/taubenfluegel_64x16_vorschau.gif) | Weihnachten | Der kleine Bär kommt mit dem Stern nicht hinauf zur Spitze vom riesigen Christbaum, da setzen sich zwei weiße Tauben auf seine Schultern und sind seine Flügel |
+| [`brille_beschlaegt`](vorschau/winter/brille_beschlaegt_64x16_vorschau.gif) | Winter | Dem großen Bären beschlägt im Warmen die Brille, da malt ihm die Maus zwei lustige Augen auf die Gläser |
+| [`horizontseil`](vorschau/winter/horizontseil_64x16_vorschau.gif) | Winter | Bär und Kater heben die weiße Linie am Boden auf und schwingen sie als Springseil, und Maus, Tanne und Mond hüpfen darüber |
+| [`feuerwerk_im_auge`](vorschau/silvester/feuerwerk_im_auge_64x16_vorschau.gif) | Silvester | In zwei grünen Kreisen platzen winzige Raketen, da blinzeln die Kreise, und es sind die Augen vom riesigen Kater, in denen sich das Feuerwerk spiegelt |
+| [`null_per_schnecke`](vorschau/silvester/null_per_schnecke_64x16_vorschau.gif) | Silvester | Die 3, die 2 und die 1 sind schon da, doch die Null kommt ganz langsam, denn sie ist das Haus einer Schnecke |
+| [`huetchenboot`](vorschau/silvester/huetchenboot_64x16_vorschau.gif) | Silvester | Die Maus dreht ihren Papierhut um und segelt darin zum Fest auf der Insel, und dort setzt sie ihn zum Feuerwerk wieder auf |
+| [`haus_duckt_sich`](vorschau/silvester/haus_duckt_sich_64x16_vorschau.gif) | Silvester | Das hohe Haus versperrt der kleinen Maus die Sicht auf das Feuerwerk, da duckt es sich ganz tief, und beide schauen zu |
+| [`stern_bleibt`](vorschau/silvester/stern_bleibt_64x16_vorschau.gif) | Silvester | Neben den bunten Raketen schaut niemand den kleinen Stern an, doch als der Himmel dunkel wird, ist er als Einziger noch da |
+| [`kruemel_weckt`](vorschau/silvester/kruemel_weckt_64x16_vorschau.gif) | Silvester | Trommel, Trompete und Feuerwerk wecken den riesigen Hund nicht auf, erst als die Maus ganz leise am Keks knabbert, ist er hellwach |
+| [`haus_zaehlt`](vorschau/silvester/haus_zaehlt_64x16_vorschau.gif) | Silvester | Die Fenster im riesigen Haus leuchten als 3, 2, 1 und 0, und dann werden sie zu einem lachenden Gesicht |
 
 ## Protokoll der Matrix
 

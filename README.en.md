@@ -2295,6 +2295,22 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`raketenuhr`](vorschau/silvester/raketenuhr_64x16_vorschau.gif) | New Year's Eve | At every stroke one of the twelve rockets shoots off the clock, until it is blank and white and as round as the moon |
 | [`beckenschlag`](vorschau/silvester/beckenschlag_64x16_vorschau.gif) | New Year's Eve | At the New Year's concert the mouse dozes off with her cymbals and then sets off the fireworks with a single clash |
 | [`mond_zaehlt`](vorschau/silvester/mond_zaehlt_64x16_vorschau.gif) | New Year's Eve | The moon counts 3, 2, 1, 0, getting thinner each time until it is pitch dark, then pops back out wearing a party hat |
+| [`elferohren`](vorschau/advent/elferohren_64x16_vorschau.gif) | Advent | The mouse tickles the big 11 on the little door, it slides down, and the two ones turn out to be the ears of a giant rabbit |
+| [`ausrufkerze`](vorschau/advent/ausrufkerze_64x16_vorschau.gif) | Advent | The mouse gets a fright in the dark, her exclamation mark falls down, and turned upside down it is a candle, and the rustling was only the bear with her present |
+| [`achterschleife`](vorschau/advent/achterschleife_64x16_vorschau.gif) | Advent | The 8 hops off its little door, lies down on the parcel and becomes a red bow, and then the cat inside the box wears it on his head |
+| [`rote_nasen`](vorschau/advent/rote_nasen_64x16_vorschau.gif) | Advent | Everyone giggles at the reindeer's red nose, until red berries plop onto the noses of the mouse, the rabbit and the bear too, and the reindeer beams |
+| [`halber_baum`](vorschau/weihnachten/halber_baum_64x16_vorschau.gif) | Christmas | The mouse is alone with half a Christmas tree, she puts a mirror next to it, and the mouse in the mirror hops out and brings her a present |
+| [`ofengesicht`](vorschau/weihnachten/ofengesicht_64x16_vorschau.gif) | Christmas | A spooky face glows in the dark kitchen, but when the mouse switches on the light it is only the stove with biscuits baking inside |
+| [`taubenfluegel`](vorschau/weihnachten/taubenfluegel_64x16_vorschau.gif) | Christmas | The little bear cannot reach the top of the giant Christmas tree with the star, so two white doves settle on his shoulders and become his wings |
+| [`brille_beschlaegt`](vorschau/winter/brille_beschlaegt_64x16_vorschau.gif) | Winter | The big bear's glasses fog up in the warm room, so the mouse paints two funny eyes on the lenses |
+| [`horizontseil`](vorschau/winter/horizontseil_64x16_vorschau.gif) | Winter | Bear and cat pick up the white line on the ground and swing it as a skipping rope, and mouse, fir tree and moon jump over it |
+| [`feuerwerk_im_auge`](vorschau/silvester/feuerwerk_im_auge_64x16_vorschau.gif) | New Year's Eve | Tiny rockets burst inside two green circles, then the circles blink, and they are the eyes of the giant cat reflecting the fireworks |
+| [`null_per_schnecke`](vorschau/silvester/null_per_schnecke_64x16_vorschau.gif) | New Year's Eve | The 3, the 2 and the 1 are already there, but the zero is coming very slowly, because it is a snail's shell |
+| [`huetchenboot`](vorschau/silvester/huetchenboot_64x16_vorschau.gif) | New Year's Eve | The mouse turns her paper hat upside down and sails in it to the party on the island, where she puts it back on for the fireworks |
+| [`haus_duckt_sich`](vorschau/silvester/haus_duckt_sich_64x16_vorschau.gif) | New Year's Eve | The tall house blocks the little mouse's view of the fireworks, so it ducks right down and they both watch |
+| [`stern_bleibt`](vorschau/silvester/stern_bleibt_64x16_vorschau.gif) | New Year's Eve | Next to the colourful rockets nobody looks at the little star, but when the sky goes dark he is the only one still there |
+| [`kruemel_weckt`](vorschau/silvester/kruemel_weckt_64x16_vorschau.gif) | New Year's Eve | Drum, trumpet and fireworks do not wake the giant dog, only when the mouse quietly nibbles a biscuit is he wide awake |
+| [`haus_zaehlt`](vorschau/silvester/haus_zaehlt_64x16_vorschau.gif) | New Year's Eve | The windows of the giant house light up as 3, 2, 1 and 0, and then they turn into a laughing face |
 
 ## Matrix protocol
 
