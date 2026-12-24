@@ -2213,6 +2213,27 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`noch_einer`](vorschau/winter/noch_einer_64x16_vorschau.gif) | Winter | Drei passen auf die Eisscholle, doch mit der winzigen Maus geht sie unter |
 | [`minus_geklaut`](vorschau/winter/minus_geklaut_64x16_vorschau.gif) | Winter | Die Maus nimmt das Minus von der Anzeige als Schlitten, und aus minus 8 Grad wird Frühling |
 | [`mondohren`](vorschau/silvester/mondohren_64x16_vorschau.gif) | Silvester | Das Feuerwerk setzt dem Mond Mausohren, Katzenohren und Hasenohren auf |
+| [`zwei_schwaene`](vorschau/advent/zwei_schwaene_64x16_vorschau.gif) | Advent | Die 22 springt vom Türchen ins Wasser, aus den Zweien werden zwei Schwäne, und zwischen ihren Hälsen steht ein Herz |
+| [`siebenrutsche`](vorschau/advent/siebenrutsche_64x16_vorschau.gif) | Advent | Die 7 kippt vom Türchen und ist eine Rutsche, und nach dem kleinen Bären ist sie eine 1 |
+| [`achterbahn`](vorschau/advent/achterbahn_64x16_vorschau.gif) | Advent | Die 8 legt sich hin und ist eine Rennbahn mit zwei Schleifen, und in der Mitte lässt ein Auto das andere vor |
+| [`tuer_in_tuer`](vorschau/advent/tuer_in_tuer_64x16_vorschau.gif) | Advent | Hinter jedem Türchen ist noch ein kleineres, und aus dem letzten schaut ein großes grünes Auge |
+| [`ausgelaufen`](vorschau/advent/ausgelaufen_64x16_vorschau.gif) | Advent | Stern, Tanne und Kugel laufen voll Farbe, doch die Kugel hat unten ein Loch |
+| [`tonbalken`](vorschau/weihnachten/tonbalken_64x16_vorschau.gif) | Weihnachten | Die bunten Balken der Musik hüpfen im Takt und werden zuletzt ein Christbaum |
+| [`plus_und_mal`](vorschau/weihnachten/plus_und_mal_64x16_vorschau.gif) | Weihnachten | Plus und Malzeichen streiten sich um die Baumspitze und werden zusammen ein Stern |
+| [`farbkuss`](vorschau/weihnachten/farbkuss_64x16_vorschau.gif) | Weihnachten | Ein blauer und ein gelber Klecks umarmen sich und werden ein grüner Christbaum, der rote zerspringt zu Kugeln |
+| [`klammergesicht`](vorschau/winter/klammergesicht_64x16_vorschau.gif) | Winter | Zwei Punkte, ein Strich und eine Klammer sind ein trauriges Gesicht, bis die Maus die Klammer umdreht |
+| [`alleskoenner`](vorschau/winter/alleskoenner_64x16_vorschau.gif) | Winter | Eine rote Schüssel ist erst ein Dach, dann ein Regenschirm und zuletzt ein Boot |
+| [`comicstreifen`](vorschau/winter/comicstreifen_64x16_vorschau.gif) | Winter | Ein Schneeball fliegt durch alle vier Felder eines Bilderstreifens, und ein riesiger kommt zurück |
+| [`eiswuerfel`](vorschau/winter/eiswuerfel_64x16_vorschau.gif) | Winter | Der Bär macht aus einem riesigen Eisblock ein Kunstwerk, bis nur noch ein Würfel für das Glas der Maus übrig ist |
+| [`grosse_kloetze`](vorschau/winter/grosse_kloetze_64x16_vorschau.gif) | Winter | Ein Bild aus riesigen Klötzen wird mit jedem Hüpfer der Maus schärfer, bis der Kater herausschaut |
+| [`eckiger_schneemann`](vorschau/winter/eckiger_schneemann_64x16_vorschau.gif) | Winter | Die runden Schneemänner lachen über den eckigen, bis der Boden kippt und nur er stehen bleibt |
+| [`kleiner_planet`](vorschau/winter/kleiner_planet_64x16_vorschau.gif) | Winter | Die Maus wandert einmal um die kleine Erde und steht wieder vor ihrem Schneemann |
+| [`mondrutsche`](vorschau/winter/mondrutsche_64x16_vorschau.gif) | Winter | Die Maus klettert bis über den Mond und saust auf der längsten Rutsche der Welt in einen Pudding |
+| [`treffer`](vorschau/winter/treffer_64x16_vorschau.gif) | Winter | Ein Schneeball klatscht uns genau auf die Scheibe, und die Maus wischt sich ein Guckloch frei |
+| [`das_dreieck`](vorschau/silvester/das_dreieck_64x16_vorschau.gif) | Silvester | Ein rotes Dreieck ist erst ein Dach, dann ein Hut und zuletzt die Spitze einer Rakete |
+| [`drei_geht`](vorschau/silvester/drei_geht_64x16_vorschau.gif) | Silvester | Um Mitternacht setzt die 3 der 31 ihren Hut auf und geht, und übrig bleibt der 1. Januar |
+| [`zwei_uhren`](vorschau/silvester/zwei_uhren_64x16_vorschau.gif) | Silvester | Eine Uhr feiert viel zu früh, dreht verlegen zurück und wartet auf die andere |
+| [`zwei_lichter`](vorschau/silvester/zwei_lichter_64x16_vorschau.gif) | Silvester | Zwei Lichter kommen wie riesige Augen aus der Dunkelheit, und es sind zwei Mäuse mit Laternen |
 
 ## Protokoll der Matrix
 

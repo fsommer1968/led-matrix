@@ -2210,6 +2210,27 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`noch_einer`](vorschau/winter/noch_einer_64x16_vorschau.gif) | Winter | Three fit on the ice floe, but the tiny mouse sinks it |
 | [`minus_geklaut`](vorschau/winter/minus_geklaut_64x16_vorschau.gif) | Winter | The mouse borrows the minus sign as a sledge, and minus 8 degrees turns into spring |
 | [`mondohren`](vorschau/silvester/mondohren_64x16_vorschau.gif) | New Year's Eve | Fireworks give the moon mouse ears, cat ears and rabbit ears |
+| [`zwei_schwaene`](vorschau/advent/zwei_schwaene_64x16_vorschau.gif) | Advent | The 22 hops off the calendar door into the water, the twos become two swans, and their necks frame a heart |
+| [`siebenrutsche`](vorschau/advent/siebenrutsche_64x16_vorschau.gif) | Advent | The 7 tips off its door and becomes a slide, and after the little bear has had his turn it is a 1 |
+| [`achterbahn`](vorschau/advent/achterbahn_64x16_vorschau.gif) | Advent | The 8 lies down and becomes a race track with two loops, and one car lets the other go first at the crossing |
+| [`tuer_in_tuer`](vorschau/advent/tuer_in_tuer_64x16_vorschau.gif) | Advent | Behind every little door there is a smaller one, and a big green eye looks out of the last |
+| [`ausgelaufen`](vorschau/advent/ausgelaufen_64x16_vorschau.gif) | Advent | A star, a fir and a bauble fill up with colour, but the bauble has a hole in it |
+| [`tonbalken`](vorschau/weihnachten/tonbalken_64x16_vorschau.gif) | Christmas | The coloured bars of the music bounce to the beat and end up as a Christmas tree |
+| [`plus_und_mal`](vorschau/weihnachten/plus_und_mal_64x16_vorschau.gif) | Christmas | The plus and the times sign quarrel over the treetop and together become a star |
+| [`farbkuss`](vorschau/weihnachten/farbkuss_64x16_vorschau.gif) | Christmas | A blue and a yellow blob hug and become a green Christmas tree, and the red one bursts into baubles |
+| [`klammergesicht`](vorschau/winter/klammergesicht_64x16_vorschau.gif) | Winter | Two dots, a dash and a bracket make a sad face until the mouse turns the bracket around |
+| [`alleskoenner`](vorschau/winter/alleskoenner_64x16_vorschau.gif) | Winter | One red bowl is first a roof, then an umbrella and finally a boat |
+| [`comicstreifen`](vorschau/winter/comicstreifen_64x16_vorschau.gif) | Winter | A snowball flies through all four panels of a comic strip, and a giant one comes back |
+| [`eiswuerfel`](vorschau/winter/eiswuerfel_64x16_vorschau.gif) | Winter | The bear carves a huge block of ice until only one cube is left for the mouse's drink |
+| [`grosse_kloetze`](vorschau/winter/grosse_kloetze_64x16_vorschau.gif) | Winter | A picture of huge blocks gets sharper with every hop of the mouse until the cat looks out |
+| [`eckiger_schneemann`](vorschau/winter/eckiger_schneemann_64x16_vorschau.gif) | Winter | The round snowmen laugh at the square one until the ground tilts and only he stays put |
+| [`kleiner_planet`](vorschau/winter/kleiner_planet_64x16_vorschau.gif) | Winter | The mouse walks once around the little planet and meets her own snowman again |
+| [`mondrutsche`](vorschau/winter/mondrutsche_64x16_vorschau.gif) | Winter | The mouse climbs higher than the moon and whizzes down the longest slide in the world into a pudding |
+| [`treffer`](vorschau/winter/treffer_64x16_vorschau.gif) | Winter | A snowball splats right onto our screen, and the mouse wipes herself a peephole |
+| [`das_dreieck`](vorschau/silvester/das_dreieck_64x16_vorschau.gif) | New Year's Eve | A red triangle is first a roof, then a hat and finally the tip of a rocket |
+| [`drei_geht`](vorschau/silvester/drei_geht_64x16_vorschau.gif) | New Year's Eve | At midnight the 3 of the 31 puts on its hat and leaves, and what remains is 1 January |
+| [`zwei_uhren`](vorschau/silvester/zwei_uhren_64x16_vorschau.gif) | New Year's Eve | One clock celebrates far too early, shyly turns back and waits for the other |
+| [`zwei_lichter`](vorschau/silvester/zwei_lichter_64x16_vorschau.gif) | New Year's Eve | Two lights come out of the dark like giant eyes, and they are two mice with lanterns |
 
 ## Matrix protocol
 
