@@ -2275,6 +2275,29 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`raketenmosaik`](vorschau/silvester/raketenmosaik_64x16_vorschau.gif) | Silvester | Jede Rakete setzt ein Bildstück an den Himmel, bis dort ein riesiges Glücksschwein zwinkert |
 | [`farblichtbaer`](vorschau/silvester/farblichtbaer_64x16_vorschau.gif) | Silvester | Bei jeder Rakete leuchtet der Eisbär in ihrer Farbe, und am Ende bleiben ihm die bunten Streifen |
 | [`hulazehn`](vorschau/silvester/hulazehn_64x16_vorschau.gif) | Silvester | Die 0 der Zehn wird zum Hula-Reifen der 1, und danach stehen die beiden erst einmal verkehrt herum |
+| [`neunlutscher`](vorschau/advent/neunlutscher_64x16_vorschau.gif) | Advent | Die große 9 hüpft vom Türchen und ist auf einmal ein Lutscher, der Kater schleckt ihn weg, und der Stiel ist eine 1 |
+| [`neun_kopfstand`](vorschau/advent/neun_kopfstand_64x16_vorschau.gif) | Advent | Die Maus hat den Nikolaus verschlafen und stellt die 9 auf den Kopf, da ist wieder der sechste, und er füllt den leeren Stiefel |
+| [`mundsuche`](vorschau/advent/mundsuche_64x16_vorschau.gif) | Advent | Der Kater hat keinen Mund und probiert die Ziffern vom Türchen an, erst die umgekippte 3 passt genau unter seine Nase |
+| [`gerecht_geteilt`](vorschau/advent/gerecht_geteilt_64x16_vorschau.gif) | Advent | Ein hungriges Maul schnappt immer dort, wo mehr Kekse liegen, bis die Maus ihren eigenen dazulegt und es ein Gleichheitszeichen ist |
+| [`knabberbaum`](vorschau/weihnachten/knabberbaum_64x16_vorschau.gif) | Weihnachten | Die Maus knabbert ein Loch in das weiße Blatt, der Bär schiebt ein grünes dahinter, und das Loch ist ein Christbaum |
+| [`rollentausch`](vorschau/weihnachten/rollentausch_64x16_vorschau.gif) | Weihnachten | Der kleine Christbaum wirft dem Bären seine Kugeln ans Fell und den Stern auf den Kopf und ist nun selbst ganz leer |
+| [`tag_gegen_nacht`](vorschau/winter/tag_gegen_nacht_64x16_vorschau.gif) | Winter | Sonne und Mond schieben die Grenze zwischen Tag und Nacht hin und her, bis sie sich vertragen und der Himmel rosa wird |
+| [`freigeleckt`](vorschau/winter/freigeleckt_64x16_vorschau.gif) | Winter | Draußen leckt eine Hundeschnauze das zugefrorene Fenster Streifen für Streifen frei, und dann lacht ein riesiger Hund die Maus an |
+| [`falsches_vogelhaus`](vorschau/winter/falsches_vogelhaus_64x16_vorschau.gif) | Winter | Zwei Spatzen setzen sich auf das neue Vogelhaus, da blinzeln seine runden Fenster, denn es ist der Kater |
+| [`tropfenreise`](vorschau/winter/tropfenreise_64x16_vorschau.gif) | Winter | Ein Tropfen steigt aus dem Meer als Wolke auf, fällt als Flocke auf den Berg und rutscht geschmolzen ins Meer zurück |
+| [`wer_wirft_da`](vorschau/winter/wer_wirft_da_64x16_vorschau.gif) | Winter | Dreimal bekommt der kleine Bär einen Schneeball auf den Kopf, und hinter der Wolke kichert der Mond |
+| [`tuer_in_den_sommer`](vorschau/winter/tuer_in_den_sommer_64x16_vorschau.gif) | Winter | Hinter der blauen Tür im Schnee ist Sommer, die Maus holt den durchgefrorenen Bären, und um sie herum gehen Blumen auf |
+| [`zieh_mal`](vorschau/winter/zieh_mal_64x16_vorschau.gif) | Winter | Maus und Kater ziehen links und rechts am Schneehügel, da schüttelt er sich, und es ist ein Elefant |
+| [`zwei_winde`](vorschau/winter/zwei_winde_64x16_vorschau.gif) | Winter | Zwei Wolken pusten die Maus hin und her, bis sie beide zugleich blasen und sie bis hinauf zum Mond saust |
+| [`nasenkelch`](vorschau/silvester/nasenkelch_64x16_vorschau.gif) | Silvester | Ein goldener Kelch im Dunkeln, daneben gehen Augen auf, und es sind Bär und Kater, die sich die Nasen reiben |
+| [`wuerfel_schaut`](vorschau/silvester/wuerfel_schaut_64x16_vorschau.gif) | Silvester | Die Punkte auf dem riesigen Würfel sind Augen und Mund, und bei der Sechs fliegen sie als Feuerwerk davon |
+| [`mond_spielt_mit`](vorschau/silvester/mond_spielt_mit_64x16_vorschau.gif) | Silvester | Der Maus fehlt die vierte gelbe Scheibe in der Reihe, da hüpft der Mond vom Himmel in die Lücke |
+| [`null_trampolin`](vorschau/silvester/null_trampolin_64x16_vorschau.gif) | Silvester | Die Maus hüpft über 3, 2 und 1 hinunter, und die 0 legt sich hin und ist ein Trampolin bis zum Mond |
+| [`mond_hinter_steinen`](vorschau/silvester/mond_hinter_steinen_64x16_vorschau.gif) | Silvester | Mit jedem Ballwurf nimmt die Maus Steine aus der bunten Mauer, und dahinter wohnt der Mond |
+| [`knall_fuer_knall`](vorschau/silvester/knall_fuer_knall_64x16_vorschau.gif) | Silvester | Zwei grüne Augen kommen im Dunkeln näher, bei jedem Knall schaut der Kater unschuldig, und dann bringt er nur ein Hütchen |
+| [`raketenuhr`](vorschau/silvester/raketenuhr_64x16_vorschau.gif) | Silvester | Bei jedem Schlag saust eine der zwölf Raketen von der Uhr, bis sie leer und weiß ist und so rund wie der Mond |
+| [`beckenschlag`](vorschau/silvester/beckenschlag_64x16_vorschau.gif) | Silvester | Beim Neujahrskonzert schläft die Maus mit ihren Becken ein und gibt dann mit einem einzigen Schlag das Feuerwerk frei |
+| [`mond_zaehlt`](vorschau/silvester/mond_zaehlt_64x16_vorschau.gif) | Silvester | Der Mond zählt 3, 2, 1, 0 und wird dabei immer schmaler, bis es stockdunkel ist, und springt dann mit Partyhut wieder hervor |
 
 ## Protokoll der Matrix
 

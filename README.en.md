@@ -2272,6 +2272,29 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`raketenmosaik`](vorschau/silvester/raketenmosaik_64x16_vorschau.gif) | New Year's Eve | Each rocket sets one piece of a picture in the sky until a huge lucky pig winks down |
 | [`farblichtbaer`](vorschau/silvester/farblichtbaer_64x16_vorschau.gif) | New Year's Eve | With every rocket the polar bear glows in its colour, and in the end the bright stripes stay on him |
 | [`hulazehn`](vorschau/silvester/hulazehn_64x16_vorschau.gif) | New Year's Eve | The 0 of the ten becomes the 1's hula hoop, and afterwards the two first line up the wrong way round |
+| [`neunlutscher`](vorschau/advent/neunlutscher_64x16_vorschau.gif) | Advent | The big 9 hops off its little door and turns into a lollipop, the cat licks it away, and the leftover stick is a 1 |
+| [`neun_kopfstand`](vorschau/advent/neun_kopfstand_64x16_vorschau.gif) | Advent | The mouse slept through Saint Nicholas Day and turns the 9 upside down, so it is the sixth again and he fills the empty boot |
+| [`mundsuche`](vorschau/advent/mundsuche_64x16_vorschau.gif) | Advent | The cat has no mouth and tries on the digits from the little door, and only the tipped-over 3 fits right under its nose |
+| [`gerecht_geteilt`](vorschau/advent/gerecht_geteilt_64x16_vorschau.gif) | Advent | A hungry mouth always snaps where there are more cookies, until the mouse adds her own and it becomes an equals sign |
+| [`knabberbaum`](vorschau/weihnachten/knabberbaum_64x16_vorschau.gif) | Christmas | The mouse nibbles a hole in the white sheet, the bear slides a green one behind it, and the hole is a Christmas tree |
+| [`rollentausch`](vorschau/weihnachten/rollentausch_64x16_vorschau.gif) | Christmas | The little Christmas tree throws its baubles onto the bear's fur and the star onto his head and is now quite bare itself |
+| [`tag_gegen_nacht`](vorschau/winter/tag_gegen_nacht_64x16_vorschau.gif) | Winter | Sun and moon push the border between day and night back and forth, until they make up and the sky turns pink |
+| [`freigeleckt`](vorschau/winter/freigeleckt_64x16_vorschau.gif) | Winter | Outside a dog's muzzle licks the frozen window clear strip by strip, and then a huge dog smiles at the mouse |
+| [`falsches_vogelhaus`](vorschau/winter/falsches_vogelhaus_64x16_vorschau.gif) | Winter | Two sparrows land on the new birdhouse, then its round windows blink, because it is the cat |
+| [`tropfenreise`](vorschau/winter/tropfenreise_64x16_vorschau.gif) | Winter | A drop rises from the sea as a cloud, falls on the mountain as a snowflake and, melted, slides back into the sea |
+| [`wer_wirft_da`](vorschau/winter/wer_wirft_da_64x16_vorschau.gif) | Winter | Three times the little bear gets a snowball on the head, and behind the cloud the moon is giggling |
+| [`tuer_in_den_sommer`](vorschau/winter/tuer_in_den_sommer_64x16_vorschau.gif) | Winter | Behind the blue door in the snow it is summer, the mouse fetches the frozen bear, and flowers open all around them |
+| [`zieh_mal`](vorschau/winter/zieh_mal_64x16_vorschau.gif) | Winter | Mouse and cat pull at either side of the snow mound, then it shakes itself, and it is an elephant |
+| [`zwei_winde`](vorschau/winter/zwei_winde_64x16_vorschau.gif) | Winter | Two clouds blow the mouse back and forth, until both puff at once and she shoots all the way up to the moon |
+| [`nasenkelch`](vorschau/silvester/nasenkelch_64x16_vorschau.gif) | New Year's Eve | A golden goblet in the dark, eyes open on either side, and it is a bear and a cat rubbing noses |
+| [`wuerfel_schaut`](vorschau/silvester/wuerfel_schaut_64x16_vorschau.gif) | New Year's Eve | The dots on the giant die are eyes and a mouth, and on the six they fly off as fireworks |
+| [`mond_spielt_mit`](vorschau/silvester/mond_spielt_mit_64x16_vorschau.gif) | New Year's Eve | The mouse is missing the fourth yellow disc in the row, so the moon hops from the sky into the gap |
+| [`null_trampolin`](vorschau/silvester/null_trampolin_64x16_vorschau.gif) | New Year's Eve | The mouse hops down across 3, 2 and 1, and the 0 lies down and is a trampoline all the way to the moon |
+| [`mond_hinter_steinen`](vorschau/silvester/mond_hinter_steinen_64x16_vorschau.gif) | New Year's Eve | With every throw the mouse knocks bricks out of the colourful wall, and behind it lives the moon |
+| [`knall_fuer_knall`](vorschau/silvester/knall_fuer_knall_64x16_vorschau.gif) | New Year's Eve | Two green eyes come closer in the dark, at every bang the cat looks innocent, and then he only brings a party hat |
+| [`raketenuhr`](vorschau/silvester/raketenuhr_64x16_vorschau.gif) | New Year's Eve | At every stroke one of the twelve rockets shoots off the clock, until it is blank and white and as round as the moon |
+| [`beckenschlag`](vorschau/silvester/beckenschlag_64x16_vorschau.gif) | New Year's Eve | At the New Year's concert the mouse dozes off with her cymbals and then sets off the fireworks with a single clash |
+| [`mond_zaehlt`](vorschau/silvester/mond_zaehlt_64x16_vorschau.gif) | New Year's Eve | The moon counts 3, 2, 1, 0, getting thinner each time until it is pitch dark, then pops back out wearing a party hat |
 
 ## Matrix protocol
 
