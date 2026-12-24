@@ -2254,6 +2254,27 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`fuenf_spatzen`](vorschau/silvester/fuenf_spatzen_64x16_vorschau.gif) | Silvester | Fünf Spatzen zählen den Countdown, und zur Null kommen sie mit Hütchen zum kleinsten zurück |
 | [`rakete_in_rakete`](vorschau/silvester/rakete_in_rakete_64x16_vorschau.gif) | Silvester | In der dicken Rakete steckt eine kleinere und darin noch eine, und aus dem letzten Pünktchen wird die größte Blume |
 | [`licht_aus`](vorschau/silvester/licht_aus_64x16_vorschau.gif) | Silvester | Die Maus macht Haus für Haus das Licht aus, bis der ganze Himmel voller Sterne ist und die Häuser staunen |
+| [`achterbrille`](vorschau/advent/achterbrille_64x16_vorschau.gif) | Advent | Der Bär sieht alles verschwommen, da kippt die 8 vom Türchen und wird seine Brille, und drüben stehen gestochen scharf Maus und Christbaum |
+| [`fuenf_wird_sechs`](vorschau/advent/fuenf_wird_sechs_64x16_vorschau.gif) | Advent | Die Maus füttert die 5 auf dem Türchen mit drei Keksen, ihr Bauch geht zu, und als runde 6 begrüßt sie den Nikolaus |
+| [`herz_aus_drei`](vorschau/advent/herz_aus_drei_64x16_vorschau.gif) | Advent | Ein rotes Eck und die 3 vom Türchen rücken zusammen, kippen um und sind ein großes Herz für den Bären |
+| [`zuckerbrauen`](vorschau/advent/zuckerbrauen_64x16_vorschau.gif) | Advent | Zwei Striche Zuckerguss machen das Lebkuchengesicht erst böse, dann traurig und zuletzt mit Schnurrbart fröhlich |
+| [`siebenbumerang`](vorschau/advent/siebenbumerang_64x16_vorschau.gif) | Advent | Die Maus wirft die 7 vom Türchen wie einen Bumerang, und beim zweiten Mal stupst sie den Stern auf die Baumspitze |
+| [`drei_gaeste`](vorschau/weihnachten/drei_gaeste_64x16_vorschau.gif) | Weihnachten | Hasenohren, Mütze und Geweih schauen hinter dem Geschenk hervor, doch dahinter sitzt nur der kleine Bär und isst alle drei Kekse |
+| [`kugel_ohne_ende`](vorschau/weihnachten/kugel_ohne_ende_64x16_vorschau.gif) | Weihnachten | Der Blick fliegt in die Christbaumkugel, darin steht wieder ein Baum mit einer Kugel, und so geht es endlos weiter |
+| [`strich_lacht`](vorschau/winter/strich_lacht_64x16_vorschau.gif) | Winter | Ein weißer Strich ist erst eine Rutsche, dann eine Hängematte und zuletzt der lachende Mund eines großen Gesichts |
+| [`zwei_halbe`](vorschau/winter/zwei_halbe_64x16_vorschau.gif) | Winter | Die Maus spielt mit einem gelben Halbrund im Schnee, bis sie merkt, dass dem Mond genau diese Hälfte fehlt |
+| [`weiss_auf_weiss`](vorschau/winter/weiss_auf_weiss_64x16_vorschau.gif) | Winter | Drei schwarze Punkte im Weiß blinzeln, und als es Nacht wird, gehören sie dem riesigen Eisbären |
+| [`mutige_maus`](vorschau/winter/mutige_maus_64x16_vorschau.gif) | Winter | Die kleine Maus piepst den Kater in die Flucht und merkt nicht, dass hinter ihr der riesige Bär brüllt |
+| [`zelttausch`](vorschau/winter/zelttausch_64x16_vorschau.gif) | Winter | Hinter dem Zauberzelt wird der jagende Kater winzig und die Maus riesig, und danach sind sie Freunde |
+| [`schreck_im_fernglas`](vorschau/winter/schreck_im_fernglas_64x16_vorschau.gif) | Winter | Durchs Fernglas sieht die Maus Mond, Stern und plötzlich ein riesiges grünes Auge |
+| [`zusammengerutscht`](vorschau/winter/zusammengerutscht_64x16_vorschau.gif) | Winter | Vier frierende Spatzen rutschen auf dem Draht zur dicken Eule in die Mitte und kuscheln sich warm |
+| [`unterwasserflug`](vorschau/winter/unterwasserflug_64x16_vorschau.gif) | Winter | Der Pinguin kann nicht fliegen wie die Möwe, doch unter Wasser fliegt er schöner als jeder Vogel |
+| [`nullen_schauen`](vorschau/silvester/nullen_schauen_64x16_vorschau.gif) | Silvester | Um Mitternacht werden die vier Nullen der Uhr zu Augen und der Doppelpunkt zu zwei Nasen, und zwei Gesichter lachen sich an |
+| [`null_fehlt`](vorschau/silvester/null_fehlt_64x16_vorschau.gif) | Silvester | Drei, zwei, eins, doch die Null schläft unter dem Schnee, bis die Maus sie an ihren Platz rollt und das Feuerwerk losgeht |
+| [`leuchtkater`](vorschau/silvester/leuchtkater_64x16_vorschau.gif) | Silvester | Ein Funke zeichnet einen Kater aus Licht an den Himmel, hüpft ihm ins Herz und lässt ihn von innen leuchten |
+| [`raketenmosaik`](vorschau/silvester/raketenmosaik_64x16_vorschau.gif) | Silvester | Jede Rakete setzt ein Bildstück an den Himmel, bis dort ein riesiges Glücksschwein zwinkert |
+| [`farblichtbaer`](vorschau/silvester/farblichtbaer_64x16_vorschau.gif) | Silvester | Bei jeder Rakete leuchtet der Eisbär in ihrer Farbe, und am Ende bleiben ihm die bunten Streifen |
+| [`hulazehn`](vorschau/silvester/hulazehn_64x16_vorschau.gif) | Silvester | Die 0 der Zehn wird zum Hula-Reifen der 1, und danach stehen die beiden erst einmal verkehrt herum |
 
 ## Protokoll der Matrix
 

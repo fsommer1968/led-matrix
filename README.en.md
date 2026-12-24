@@ -2251,6 +2251,27 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`fuenf_spatzen`](vorschau/silvester/fuenf_spatzen_64x16_vorschau.gif) | New Year's Eve | Five sparrows count down, and at zero they come back to the smallest one with party hats |
 | [`rakete_in_rakete`](vorschau/silvester/rakete_in_rakete_64x16_vorschau.gif) | New Year's Eve | Inside the fat rocket there is a smaller one and inside that another, and the last tiny dot becomes the biggest blossom |
 | [`licht_aus`](vorschau/silvester/licht_aus_64x16_vorschau.gif) | New Year's Eve | House by house the mouse turns off the lights until the whole sky is full of stars and the houses gaze up in wonder |
+| [`achterbrille`](vorschau/advent/achterbrille_64x16_vorschau.gif) | Advent | The bear sees everything blurred until the 8 from the calendar door tips over and becomes his glasses, and there stand the mouse and the Christmas tree in perfect focus |
+| [`fuenf_wird_sechs`](vorschau/advent/fuenf_wird_sechs_64x16_vorschau.gif) | Advent | The mouse feeds the 5 on the calendar door three cookies until its belly closes, and as a round 6 it welcomes Saint Nicholas |
+| [`herz_aus_drei`](vorschau/advent/herz_aus_drei_64x16_vorschau.gif) | Advent | A red corner and the 3 from the calendar door move together, tip over and become a big heart for the bear |
+| [`zuckerbrauen`](vorschau/advent/zuckerbrauen_64x16_vorschau.gif) | Advent | Two strokes of icing make the gingerbread face angry, then sad and finally cheerful with a moustache |
+| [`siebenbumerang`](vorschau/advent/siebenbumerang_64x16_vorschau.gif) | Advent | The mouse throws the 7 from the calendar door like a boomerang, and the second time it nudges the star onto the treetop |
+| [`drei_gaeste`](vorschau/weihnachten/drei_gaeste_64x16_vorschau.gif) | Christmas | Bunny ears, a hat and antlers peek out from behind the present, but it is only the little bear, and he eats all three cookies |
+| [`kugel_ohne_ende`](vorschau/weihnachten/kugel_ohne_ende_64x16_vorschau.gif) | Christmas | The view flies into the bauble, inside is another tree with another bauble, and so it goes on forever |
+| [`strich_lacht`](vorschau/winter/strich_lacht_64x16_vorschau.gif) | Winter | A white line is first a slide, then a hammock and finally the laughing mouth of a big face |
+| [`zwei_halbe`](vorschau/winter/zwei_halbe_64x16_vorschau.gif) | Winter | The mouse plays with a yellow half-disc in the snow until she notices it is the very half the moon is missing |
+| [`weiss_auf_weiss`](vorschau/winter/weiss_auf_weiss_64x16_vorschau.gif) | Winter | Three black dots in all the white start to blink, and when night falls they belong to the huge polar bear |
+| [`mutige_maus`](vorschau/winter/mutige_maus_64x16_vorschau.gif) | Winter | The little mouse squeaks the cat into flight and does not notice the huge bear roaring behind her |
+| [`zelttausch`](vorschau/winter/zelttausch_64x16_vorschau.gif) | Winter | Behind the magic tent the chasing cat turns tiny and the mouse huge, and afterwards they are friends |
+| [`schreck_im_fernglas`](vorschau/winter/schreck_im_fernglas_64x16_vorschau.gif) | Winter | Through her binoculars the mouse sees the moon, a star and suddenly a gigantic green eye |
+| [`zusammengerutscht`](vorschau/winter/zusammengerutscht_64x16_vorschau.gif) | Winter | Four freezing sparrows slide along the wire to the fat owl in the middle and cuddle up warm |
+| [`unterwasserflug`](vorschau/winter/unterwasserflug_64x16_vorschau.gif) | Winter | The penguin cannot fly like the seagull, but under water he flies more beautifully than any bird |
+| [`nullen_schauen`](vorschau/silvester/nullen_schauen_64x16_vorschau.gif) | New Year's Eve | At midnight the clock's four zeros become eyes and the colon two noses, and two faces laugh at each other |
+| [`null_fehlt`](vorschau/silvester/null_fehlt_64x16_vorschau.gif) | New Year's Eve | Three, two, one, but the zero is asleep under the snow until the mouse rolls it into place and the fireworks begin |
+| [`leuchtkater`](vorschau/silvester/leuchtkater_64x16_vorschau.gif) | New Year's Eve | A spark draws a cat of light, hops into its heart and makes it glow from within |
+| [`raketenmosaik`](vorschau/silvester/raketenmosaik_64x16_vorschau.gif) | New Year's Eve | Each rocket sets one piece of a picture in the sky until a huge lucky pig winks down |
+| [`farblichtbaer`](vorschau/silvester/farblichtbaer_64x16_vorschau.gif) | New Year's Eve | With every rocket the polar bear glows in its colour, and in the end the bright stripes stay on him |
+| [`hulazehn`](vorschau/silvester/hulazehn_64x16_vorschau.gif) | New Year's Eve | The 0 of the ten becomes the 1's hula hoop, and afterwards the two first line up the wrong way round |
 
 ## Matrix protocol
 
