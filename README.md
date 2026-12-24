@@ -2320,6 +2320,21 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wand_dazwischen`](vorschau/weihnachten/wand_dazwischen_64x16_vorschau.gif) | Weihnachten | Der Bär hat einen Baum ohne Stern und die Maus nebenan einen Stern ohne Baum, da knabbert sie ein Loch in die Wand |
 | [`wer_baut_wen`](vorschau/winter/wer_baut_wen_64x16_vorschau.gif) | Winter | Der Bär baut einen Schneemann, und in der Nacht baut der Schneemann den Bären aus Schnee |
 | [`zwei_bleiben_an`](vorschau/advent/zwei_bleiben_an_64x16_vorschau.gif) | Advent | Die Maus macht die Lampen am Christbaum aus, doch zwei grüne leuchten weiter, denn es sind die Augen vom großen Kater |
+| [`bommel_huegel`](vorschau/weihnachten/bommel_huegel_64x16_vorschau.gif) | Weihnachten | Die Maus macht es sich auf dem weißen Ball oben auf dem roten Hügel gemütlich, da hebt sich der Hügel, und darunter schaut der Weihnachtsmann heraus, denn es ist seine Mütze |
+| [`fest_nach_draussen`](vorschau/weihnachten/fest_nach_draussen_64x16_vorschau.gif) | Weihnachten | Der Schneemann steht traurig allein draußen und kann nicht in die warme Stube, da schieben Bär und Maus den ganzen Christbaum zu ihm hinaus |
+| [`licht_von_haus_zu_haus`](vorschau/advent/licht_von_haus_zu_haus_64x16_vorschau.gif) | Advent | Der Bär wirft der Maus im Haus gegenüber eine Lichterkette hinüber, ein Licht nach dem anderen geht an, und darunter treffen sich die beiden |
+| [`baum_zieht_baer`](vorschau/advent/baum_zieht_baer_64x16_vorschau.gif) | Advent | Der müde Bär schläft auf dem Weg nach Hause ein, da hüpft der Christbaum vom Schlitten und zieht nun ihn heim |
+| [`baum_mit_zwei_spitzen`](vorschau/weihnachten/baum_mit_zwei_spitzen_64x16_vorschau.gif) | Weihnachten | Stern und Engel schubsen sich gegenseitig von der Baumspitze, da lässt sich der Baum einfach eine zweite Spitze wachsen |
+| [`haende_werden_geweih`](vorschau/advent/haende_werden_geweih_64x16_vorschau.gif) | Advent | Zwei braune Handabdrücke auf weißem Papier, dazu malt der Pinsel Kopf, Augen und eine dicke rote Nase, und schon lacht ein Rentier |
+| [`frei_gewischt`](vorschau/weihnachten/frei_gewischt_64x16_vorschau.gif) | Weihnachten | Die Maus wischt das zugefrorene Fenster frei, erst schauen zwei Augen herein, dann Nase, Bart und Mütze, und es ist der Weihnachtsmann |
+| [`fenster_fuehren_heim`](vorschau/winter/fenster_fuehren_heim_64x16_vorschau.gif) | Winter | Die verlaufene Maus weint im Dunkeln, da geht in einem Haus nach dem anderen das Licht an und führt sie zu ihrer Mama |
+| [`zwei_nasen`](vorschau/winter/zwei_nasen_64x16_vorschau.gif) | Winter | Bär und Maus stecken dem Schneemann zugleich eine Möhre ins Gesicht, nun hat er zwei Nasen und schenkt eine dem hungrigen Hasen |
+| [`zug_kommt_zurueck`](vorschau/winter/zug_kommt_zurueck_64x16_vorschau.gif) | Winter | Der kleine Pinguin hat den Zug verpasst, da fährt der Zug rückwärts wieder herein und holt ihn ab |
+| [`schlange_zaehlt`](vorschau/silvester/schlange_zaehlt_64x16_vorschau.gif) | Silvester | Die lange grüne Schlange ringelt sich zur 3, zur 2 und zur 1, und in ihrer großen runden 0 platzt das Feuerwerk |
+| [`augen_ueberall`](vorschau/silvester/augen_ueberall_64x16_vorschau.gif) | Silvester | Im dunklen Zimmer schauen die Maus lauter Augen an, und als das Licht angeht, sind es ihre Freunde, die mit ihr feiern |
+| [`sterne_zaehlen_mit`](vorschau/silvester/sterne_zaehlen_mit_64x16_vorschau.gif) | Silvester | Die Sterne fliegen zusammen und zählen am Himmel 3, 2, 1, 0, sausen auseinander und werden zuletzt ein Herz |
+| [`zwei_tuerme_laeuten`](vorschau/silvester/zwei_tuerme_laeuten_64x16_vorschau.gif) | Silvester | Zwei Türme läuten sich Noten zu, und um Mitternacht treffen sie sich in der Mitte und werden ein Herz aus Feuerwerk |
+| [`eine_geht_nach_unten`](vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif) | Silvester | Zwei Raketen fliegen hinauf, die dritte verschwindet nach unten im Schnee, denn sie war eine Möhre, und der Hase hat sie geholt |
 
 ## Protokoll der Matrix
 

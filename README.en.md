@@ -2317,6 +2317,21 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wand_dazwischen`](vorschau/weihnachten/wand_dazwischen_64x16_vorschau.gif) | Christmas | The bear has a tree without a star, the mouse next door a star without a tree, so she nibbles a hole in the wall |
 | [`wer_baut_wen`](vorschau/winter/wer_baut_wen_64x16_vorschau.gif) | Winter | The bear builds a snowman, and at night the snowman builds the bear out of snow |
 | [`zwei_bleiben_an`](vorschau/advent/zwei_bleiben_an_64x16_vorschau.gif) | Advent | The mouse switches off the tree lights, but two green ones stay on, because they are the big cat's eyes |
+| [`bommel_huegel`](vorschau/weihnachten/bommel_huegel_64x16_vorschau.gif) | Christmas | The mouse settles on the white ball on top of a red hill, then the hill rises and Santa looks out from under it, because it is his hat |
+| [`fest_nach_draussen`](vorschau/weihnachten/fest_nach_draussen_64x16_vorschau.gif) | Christmas | The snowman stands sad and alone outside and cannot come into the warm room, so bear and mouse push the whole Christmas tree out to him |
+| [`licht_von_haus_zu_haus`](vorschau/advent/licht_von_haus_zu_haus_64x16_vorschau.gif) | Advent | The bear throws a string of lights to the mouse in the house across the way, one light after another comes on, and the two meet beneath it |
+| [`baum_zieht_baer`](vorschau/advent/baum_zieht_baer_64x16_vorschau.gif) | Advent | The tired bear falls asleep on the way home, so the Christmas tree hops off the sled and pulls him home instead |
+| [`baum_mit_zwei_spitzen`](vorschau/weihnachten/baum_mit_zwei_spitzen_64x16_vorschau.gif) | Christmas | Star and angel keep pushing each other off the treetop, so the tree simply grows a second one |
+| [`haende_werden_geweih`](vorschau/advent/haende_werden_geweih_64x16_vorschau.gif) | Advent | Two brown handprints on white paper, then the brush adds a head, eyes and a big red nose, and a reindeer is laughing |
+| [`frei_gewischt`](vorschau/weihnachten/frei_gewischt_64x16_vorschau.gif) | Christmas | The mouse wipes the frozen window clear, first two eyes look in, then nose, beard and hat, and it is Santa |
+| [`fenster_fuehren_heim`](vorschau/winter/fenster_fuehren_heim_64x16_vorschau.gif) | Winter | The lost mouse cries in the dark, then the lights go on in one house after another and lead her to her mum |
+| [`zwei_nasen`](vorschau/winter/zwei_nasen_64x16_vorschau.gif) | Winter | Bear and mouse both give the snowman a carrot at the same moment, now he has two noses and gives one to the hungry hare |
+| [`zug_kommt_zurueck`](vorschau/winter/zug_kommt_zurueck_64x16_vorschau.gif) | Winter | The little penguin has missed the train, so the train backs into the station again and picks him up |
+| [`schlange_zaehlt`](vorschau/silvester/schlange_zaehlt_64x16_vorschau.gif) | New Year's Eve | The long green snake curls into a 3, a 2 and a 1, and inside her big round 0 the fireworks burst |
+| [`augen_ueberall`](vorschau/silvester/augen_ueberall_64x16_vorschau.gif) | New Year's Eve | In the dark room lots of eyes stare at the mouse, and when the light comes on they are her friends, come to celebrate with her |
+| [`sterne_zaehlen_mit`](vorschau/silvester/sterne_zaehlen_mit_64x16_vorschau.gif) | New Year's Eve | The stars fly together and count 3, 2, 1, 0 in the sky, burst apart and finally form a heart |
+| [`zwei_tuerme_laeuten`](vorschau/silvester/zwei_tuerme_laeuten_64x16_vorschau.gif) | New Year's Eve | Two towers ring notes to each other, and at midnight they meet in the middle and become a heart of fireworks |
+| [`eine_geht_nach_unten`](vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif) | New Year's Eve | Two rockets fly up, the third sinks down into the snow, because it was a carrot and the hare has fetched it |
 
 ## Matrix protocol
 
