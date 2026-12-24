@@ -2173,6 +2173,32 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`dachschuettler`](vorschau/silvester/dachschuettler_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag rutscht einem Haus der Schnee vom bunten Dach, und unter dem letzten weißen Haufen sitzt der Bär |
 | [`nullenauto`](vorschau/silvester/nullenauto_64x16_vorschau.gif) | Silvester | Um Mitternacht rollen die vier Nullen aus der Leuchtuhr davon, die Maus pfeift sie zurück und macht Räder für ihr Auto daraus |
 | [`malbuch`](vorschau/silvester/malbuch_64x16_vorschau.gif) | Silvester | Im Malbuch ist Silvester noch farblos, die Maus malt das Feuerwerk und den Bären aus, und der malt ihr dafür ein großes rotes Herz |
+| [`achtmann`](vorschau/advent/achtmann_64x16_vorschau.gif) | Advent | Die große 8 hüpft vom Türchen in den Schnee, wird zugeschneit, und die Maus wirft ihr Möhre und Hut zu: aus der Acht ist ein Schneemann geworden |
+| [`pfeilbaum`](vorschau/advent/pfeilbaum_64x16_vorschau.gif) | Advent | Die Maus folgt drei grünen Pfeilen, und am Ende ist gar nichts da, da drehen sich die Pfeile nach oben, setzen sich übereinander und sind der Christbaum |
+| [`neunballon`](vorschau/advent/neunballon_64x16_vorschau.gif) | Advent | Dem riesigen Christbaum fehlt der Stern, da zieht die Maus an der großen 9, die wird ein blauer Luftballon und trägt sie bis zur Spitze hinauf |
+| [`kranzlenkrad`](vorschau/advent/kranzlenkrad_64x16_vorschau.gif) | Advent | Die Maus dreht am Türkranz wie an einem Lenkrad, da fährt ihr ganzes Haus los, bis es neben dem Haus des Bären steht |
+| [`bartpiste`](vorschau/weihnachten/bartpiste_64x16_vorschau.gif) | Weihnachten | Die Maus rodelt einen steilen weißen Berg hinunter, und von weitem ist er der lange Bart des schlafenden Weihnachtsmanns |
+| [`apfelstern`](vorschau/weihnachten/apfelstern_64x16_vorschau.gif) | Weihnachten | Die Maus hüpft auf den Apfel, er springt in zwei Hälften, in jeder steckt ein Stern, und einer davon fliegt auf die Spitze des Christbaums |
+| [`stangenherz`](vorschau/weihnachten/stangenherz_64x16_vorschau.gif) | Weihnachten | Kater und Maus schieben ihre Zuckerstangen aufeinander zu, da neigen sie sich zueinander und sind ein großes rot-weißes Herz |
+| [`sternenkiste`](vorschau/weihnachten/sternenkiste_64x16_vorschau.gif) | Weihnachten | Vor lauter Wolken ist kein Stern zu sehen, da sticht der Kater Löcher in einen Karton, und drinnen haben Maus und kleiner Bär ihren eigenen Sternenhimmel |
+| [`moehrensteg`](vorschau/winter/moehrensteg_64x16_vorschau.gif) | Winter | Die Maus spaziert über einen langen orangefarbenen Steg, und von weitem ist er die Möhre im Gesicht eines riesigen Schneemanns, der niesen muss |
+| [`zackenwald`](vorschau/winter/zackenwald_64x16_vorschau.gif) | Winter | Die Maus spaziert durch einen kleinen Tannenwald, da rutscht der Schnee herunter, und die Tannen sind die Zacken auf dem Rücken eines schlafenden Drachen |
+| [`schneerechnung`](vorschau/winter/schneerechnung_64x16_vorschau.gif) | Winter | Große Kugel plus kleine Kugel plus Möhre ist gleich Schneemann, und Schneemann plus Schneefrau ist gleich ein großes Herz |
+| [`hosensegel`](vorschau/winter/hosensegel_64x16_vorschau.gif) | Winter | Der Wind reißt das Segel ab, da zieht der Bär seine riesige gepunktete Unterhose aus und hängt sie an den Mast, und der Eisschlitten saust schneller davon als je zuvor |
+| [`sonnenball`](vorschau/winter/sonnenball_64x16_vorschau.gif) | Winter | Der Seehund fängt die sinkende Sonne mit der Nase auf und stupst sie wieder in den Himmel, bis sie müde ist und ihm der Mond auf die Nase plumpst |
+| [`alle_gleich_gross`](vorschau/winter/alle_gleich_gross_64x16_vorschau.gif) | Winter | Vier Köpfe schauen gleich hoch aus dem Schnee, doch als er schmilzt, steht der Pinguin auf einem Hocker und die Maus auf einem wackligen Turm aus Päckchen |
+| [`schneemannsaat`](vorschau/winter/schneemannsaat_64x16_vorschau.gif) | Winter | Die Maus steckt eine Möhre in den Schnee und gießt sie, da wächst ein ganzer Schneemann aus dem Boden, und aus der winzigen Möhre daneben ein ganz kleiner |
+| [`pinguinstoss`](vorschau/winter/pinguinstoss_64x16_vorschau.gif) | Winter | Die Pinguine stoßen sich auf dem Eis immer hin und her an, bis der dicke Bär angerutscht kommt und alle auf einmal davonfliegen |
+| [`wolkenwaesche`](vorschau/winter/wolkenwaesche_64x16_vorschau.gif) | Winter | Die schmutzige graue Wolke kommt in die Waschmaschine, schwebt blitzweiß wieder heraus, und nun schneit es, bis alles weiß ist |
+| [`eins_hebt_ab`](vorschau/silvester/eins_hebt_ab_64x16_vorschau.gif) | Silvester | Die Ziffern hüpfen herein, 3, 2 und 1, die Eins hebt ab wie eine Rakete und platzt am Himmel zur riesigen bunten Null |
+| [`nachtloecher`](vorschau/silvester/nachtloecher_64x16_vorschau.gif) | Silvester | Jede Rakete macht ein rundes Loch in die Nacht, dahinter ist schon Tag, bis die ganze Nacht weggeplatzt ist und die Neujahrssonne scheint |
+| [`ladebalken`](vorschau/silvester/ladebalken_64x16_vorschau.gif) | Silvester | Das neue Jahr wird geladen, doch das letzte Feld bleibt leer, da legt sich die Maus selbst in die Lücke, und der volle Balken steigt als Feuerwerk auf |
+| [`herzklee`](vorschau/silvester/herzklee_64x16_vorschau.gif) | Silvester | Vier Freunde haben jeder ein grünes Herz, und zusammen werden sie ein riesiges vierblättriges Kleeblatt |
+| [`ziffernwalzer`](vorschau/silvester/ziffernwalzer_64x16_vorschau.gif) | Silvester | Um Mitternacht springen die 1 und die 2 von der Uhr und tanzen Walzer, und danach stehen sie verkehrt herum, und die Uhr zeigt 21 |
+| [`zischballon`](vorschau/silvester/zischballon_64x16_vorschau.gif) | Silvester | Der Luftballon der Maus zischt in Kringeln davon, der Bär pustet einen riesigen auf, vergisst loszulassen und zischt selbst durch die Nacht |
+| [`punktpunktkomma`](vorschau/silvester/punktpunktkomma_64x16_vorschau.gif) | Silvester | Raketen malen an den Himmel: Punkt, Punkt, Komma, Strich, und die letzte saust im Kreis, fertig ist das Mondgesicht |
+| [`huetchenstart`](vorschau/silvester/huetchenstart_64x16_vorschau.gif) | Silvester | Um Mitternacht heben die Partyhütchen ab wie Raketen, zwei platzen bunt, und das dritte setzt sich dem Mond auf den Kopf |
+| [`troetenhaus`](vorschau/silvester/troetenhaus_64x16_vorschau.gif) | Silvester | Das stille Haus macht die Fensteraugen auf, aus der Tür rollt sich eine lange gestreifte Tröte, der Schornstein spuckt Konfetti, und die Maus tutet winzig zurück |
 
 ## Protokoll der Matrix
 

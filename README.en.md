@@ -2170,6 +2170,32 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`dachschuettler`](vorschau/silvester/dachschuettler_64x16_vorschau.gif) | New Year's Eve | With each stroke of the bell the snow slides off a colourful roof, and under the last white heap sits the bear |
 | [`nullenauto`](vorschau/silvester/nullenauto_64x16_vorschau.gif) | New Year's Eve | At midnight the four zeros roll out of the digital clock, the mouse whistles them back and turns them into wheels for her car |
 | [`malbuch`](vorschau/silvester/malbuch_64x16_vorschau.gif) | New Year's Eve | In the colouring book New Year's Eve is still colourless, the mouse colours in the fireworks and the bear, and he paints her a big red heart in return |
+| [`achtmann`](vorschau/advent/achtmann_64x16_vorschau.gif) | Advent | The big 8 hops off its calendar door into the snow and gets snowed in, the mouse throws it a carrot and a hat, and the eight has become a snowman |
+| [`pfeilbaum`](vorschau/advent/pfeilbaum_64x16_vorschau.gif) | Advent | The mouse follows three green arrows and finds nothing at the end, then the arrows turn upwards, stack up and are the Christmas tree |
+| [`neunballon`](vorschau/advent/neunballon_64x16_vorschau.gif) | Advent | The giant Christmas tree has no star, so the mouse pulls at the big 9, which turns into a blue balloon and carries her up to the very top |
+| [`kranzlenkrad`](vorschau/advent/kranzlenkrad_64x16_vorschau.gif) | Advent | The mouse turns the door wreath like a steering wheel and the whole house drives off until it stands next to the bear's house |
+| [`bartpiste`](vorschau/weihnachten/bartpiste_64x16_vorschau.gif) | Christmas | The mouse sledges down a steep white mountain, which from afar turns out to be the long beard of the sleeping Santa |
+| [`apfelstern`](vorschau/weihnachten/apfelstern_64x16_vorschau.gif) | Christmas | The mouse jumps on the apple, it splits in two, there is a star in each half, and one of them flies to the top of the Christmas tree |
+| [`stangenherz`](vorschau/weihnachten/stangenherz_64x16_vorschau.gif) | Christmas | Tomcat and mouse push their candy canes together, the canes lean towards each other and become a big red and white heart |
+| [`sternenkiste`](vorschau/weihnachten/sternenkiste_64x16_vorschau.gif) | Christmas | Too many clouds to see a single star, so the tomcat pokes holes into a cardboard box, and inside mouse and little bear have a starry sky of their own |
+| [`moehrensteg`](vorschau/winter/moehrensteg_64x16_vorschau.gif) | Winter | The mouse strolls along a long orange walkway, which from afar is the carrot in the face of a giant snowman who has to sneeze |
+| [`zackenwald`](vorschau/winter/zackenwald_64x16_vorschau.gif) | Winter | The mouse strolls through a little fir wood, then the snow slides off and the firs are the spikes on the back of a sleeping dragon |
+| [`schneerechnung`](vorschau/winter/schneerechnung_64x16_vorschau.gif) | Winter | Big ball plus small ball plus carrot equals snowman, and snowman plus snow-woman equals one big heart |
+| [`hosensegel`](vorschau/winter/hosensegel_64x16_vorschau.gif) | Winter | The wind tears off the sail, so the bear takes off his giant polka-dot underpants and hoists them, and the ice yacht shoots away faster than ever |
+| [`sonnenball`](vorschau/winter/sonnenball_64x16_vorschau.gif) | Winter | The seal catches the setting sun on its nose and nudges it back into the sky, until the sun is tired and the moon plops onto its nose |
+| [`alle_gleich_gross`](vorschau/winter/alle_gleich_gross_64x16_vorschau.gif) | Winter | Four heads look out of the snow at the same height, but when it melts, the penguin is standing on a stool and the mouse on a wobbly tower of parcels |
+| [`schneemannsaat`](vorschau/winter/schneemannsaat_64x16_vorschau.gif) | Winter | The mouse plants a carrot in the snow and waters it, a whole snowman grows out of the ground, and a tiny one from the tiny carrot next to it |
+| [`pinguinstoss`](vorschau/winter/pinguinstoss_64x16_vorschau.gif) | Winter | The penguins keep bumping each other to and fro on the ice until the fat bear comes sliding in and sends them all flying at once |
+| [`wolkenwaesche`](vorschau/winter/wolkenwaesche_64x16_vorschau.gif) | Winter | The dirty grey cloud goes into the washing machine, floats out sparkling white, and now it snows until everything is white |
+| [`eins_hebt_ab`](vorschau/silvester/eins_hebt_ab_64x16_vorschau.gif) | New Year's Eve | The digits hop in, 3, 2 and 1, the one lifts off like a rocket and bursts into a giant colourful zero in the sky |
+| [`nachtloecher`](vorschau/silvester/nachtloecher_64x16_vorschau.gif) | New Year's Eve | Every rocket punches a round hole into the night with bright day behind it, until the whole night has burst away and the New Year's sun is shining |
+| [`ladebalken`](vorschau/silvester/ladebalken_64x16_vorschau.gif) | New Year's Eve | The new year is loading but the last block stays empty, so the mouse squeezes into the gap herself, and the full bar goes up as fireworks |
+| [`herzklee`](vorschau/silvester/herzklee_64x16_vorschau.gif) | New Year's Eve | Four friends each have a green heart, and together the hearts become a giant four-leaf clover |
+| [`ziffernwalzer`](vorschau/silvester/ziffernwalzer_64x16_vorschau.gif) | New Year's Eve | At midnight the 1 and the 2 jump off the clock and waltz, and afterwards they stand the wrong way round and the clock shows 21 |
+| [`zischballon`](vorschau/silvester/zischballon_64x16_vorschau.gif) | New Year's Eve | The mouse's balloon whizzes off in loops, the bear blows up a giant one, forgets to let go and whizzes through the night himself |
+| [`punktpunktkomma`](vorschau/silvester/punktpunktkomma_64x16_vorschau.gif) | New Year's Eve | Rockets draw on the sky: dot, dot, comma, dash, and the last one races round in a circle, and there is the smiling moon face |
+| [`huetchenstart`](vorschau/silvester/huetchenstart_64x16_vorschau.gif) | New Year's Eve | At midnight the party hats lift off like rockets, two burst into colour, and the third one lands on the moon's head |
+| [`troetenhaus`](vorschau/silvester/troetenhaus_64x16_vorschau.gif) | New Year's Eve | The quiet house opens its window eyes, a long striped party blower unrolls from its door, the chimney spits confetti, and the mouse toots back with a tiny one |
 
 ## Matrix protocol
 
