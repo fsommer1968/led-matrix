@@ -2311,6 +2311,12 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`stern_bleibt`](vorschau/silvester/stern_bleibt_64x16_vorschau.gif) | New Year's Eve | Next to the colourful rockets nobody looks at the little star, but when the sky goes dark he is the only one still there |
 | [`kruemel_weckt`](vorschau/silvester/kruemel_weckt_64x16_vorschau.gif) | New Year's Eve | Drum, trumpet and fireworks do not wake the giant dog, only when the mouse quietly nibbles a biscuit is he wide awake |
 | [`haus_zaehlt`](vorschau/silvester/haus_zaehlt_64x16_vorschau.gif) | New Year's Eve | The windows of the giant house light up as 3, 2, 1 and 0, and then they turn into a laughing face |
+| [`freier_stuhl`](vorschau/weihnachten/freier_stuhl_64x16_vorschau.gif) | Christmas | One chair is empty at the Christmas table while a little penguin stands alone in the snow, so the mouse lets him in |
+| [`kekse_im_dunkeln`](vorschau/advent/kekse_im_dunkeln_64x16_vorschau.gif) | Advent | Each time it goes dark a cookie is missing, until the mouse flips the light on and catches the Christmas tree chewing |
+| [`paketroboter`](vorschau/weihnachten/paketroboter_64x16_vorschau.gif) | Christmas | The presents hop on top of each other and become a robot that puts the star on the tree and tumbles apart again |
+| [`wand_dazwischen`](vorschau/weihnachten/wand_dazwischen_64x16_vorschau.gif) | Christmas | The bear has a tree without a star, the mouse next door a star without a tree, so she nibbles a hole in the wall |
+| [`wer_baut_wen`](vorschau/winter/wer_baut_wen_64x16_vorschau.gif) | Winter | The bear builds a snowman, and at night the snowman builds the bear out of snow |
+| [`zwei_bleiben_an`](vorschau/advent/zwei_bleiben_an_64x16_vorschau.gif) | Advent | The mouse switches off the tree lights, but two green ones stay on, because they are the big cat's eyes |
 
 ## Matrix protocol
 

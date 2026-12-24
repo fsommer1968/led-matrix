@@ -2314,6 +2314,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`stern_bleibt`](vorschau/silvester/stern_bleibt_64x16_vorschau.gif) | Silvester | Neben den bunten Raketen schaut niemand den kleinen Stern an, doch als der Himmel dunkel wird, ist er als Einziger noch da |
 | [`kruemel_weckt`](vorschau/silvester/kruemel_weckt_64x16_vorschau.gif) | Silvester | Trommel, Trompete und Feuerwerk wecken den riesigen Hund nicht auf, erst als die Maus ganz leise am Keks knabbert, ist er hellwach |
 | [`haus_zaehlt`](vorschau/silvester/haus_zaehlt_64x16_vorschau.gif) | Silvester | Die Fenster im riesigen Haus leuchten als 3, 2, 1 und 0, und dann werden sie zu einem lachenden Gesicht |
+| [`freier_stuhl`](vorschau/weihnachten/freier_stuhl_64x16_vorschau.gif) | Weihnachten | Am Weihnachtstisch ist ein Stuhl frei, und draußen steht der kleine Pinguin allein im Schnee, da holt ihn die Maus herein |
+| [`kekse_im_dunkeln`](vorschau/advent/kekse_im_dunkeln_64x16_vorschau.gif) | Advent | Immer wenn es dunkel wird, fehlt ein Keks, bis die Maus schnell das Licht anmacht und den Christbaum mit vollem Mund erwischt |
+| [`paketroboter`](vorschau/weihnachten/paketroboter_64x16_vorschau.gif) | Weihnachten | Die Pakete hüpfen übereinander und werden ein Roboter, der den Stern auf den Christbaum setzt und wieder auseinanderpurzelt |
+| [`wand_dazwischen`](vorschau/weihnachten/wand_dazwischen_64x16_vorschau.gif) | Weihnachten | Der Bär hat einen Baum ohne Stern und die Maus nebenan einen Stern ohne Baum, da knabbert sie ein Loch in die Wand |
+| [`wer_baut_wen`](vorschau/winter/wer_baut_wen_64x16_vorschau.gif) | Winter | Der Bär baut einen Schneemann, und in der Nacht baut der Schneemann den Bären aus Schnee |
+| [`zwei_bleiben_an`](vorschau/advent/zwei_bleiben_an_64x16_vorschau.gif) | Advent | Die Maus macht die Lampen am Christbaum aus, doch zwei grüne leuchten weiter, denn es sind die Augen vom großen Kater |
 
 ## Protokoll der Matrix
 
