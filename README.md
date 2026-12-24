@@ -2234,6 +2234,26 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`drei_geht`](vorschau/silvester/drei_geht_64x16_vorschau.gif) | Silvester | Um Mitternacht setzt die 3 der 31 ihren Hut auf und geht, und übrig bleibt der 1. Januar |
 | [`zwei_uhren`](vorschau/silvester/zwei_uhren_64x16_vorschau.gif) | Silvester | Eine Uhr feiert viel zu früh, dreht verlegen zurück und wartet auf die andere |
 | [`zwei_lichter`](vorschau/silvester/zwei_lichter_64x16_vorschau.gif) | Silvester | Zwei Lichter kommen wie riesige Augen aus der Dunkelheit, und es sind zwei Mäuse mit Laternen |
+| [`schwanenei`](vorschau/advent/schwanenei_64x16_vorschau.gif) | Advent | Die 20 vom Türchen wird Schwan und Ei, und heraus schlüpft eine winzige 2, die selbst ein kleiner Schwan wird |
+| [`vierzehn_auf_see`](vorschau/advent/vierzehn_auf_see_64x16_vorschau.gif) | Advent | Aus der 4 wird ein Segelboot, das im Dunkeln den Weg verliert, bis die 1 als Leuchtturm angeht |
+| [`elferleiter`](vorschau/advent/elferleiter_64x16_vorschau.gif) | Advent | Die beiden Einsen der 11 stellen sich als Leiter hin, damit die Maus den Stern auf den Christbaum setzen kann |
+| [`geteiltes_licht`](vorschau/advent/geteiltes_licht_64x16_vorschau.gif) | Advent | Ein einziges Flämmchen hüpft über vier traurige Kerzen, bis sie es sich mit einem Kuss teilen und alle leuchten |
+| [`balkenhaus`](vorschau/advent/balkenhaus_64x16_vorschau.gif) | Advent | Die Maus zieht Stab für Stab aus der 8 und baut sich daraus ein Haus, bis nur noch eine 1 übrig ist |
+| [`dreizehnfalter`](vorschau/advent/dreizehnfalter_64x16_vorschau.gif) | Advent | Aus der 13 wird ein Schmetterling mitten im Winter, und die Maus schenkt ihm ihren Schal |
+| [`fuenf_im_spiegel`](vorschau/weihnachten/fuenf_im_spiegel_64x16_vorschau.gif) | Weihnachten | Die 5 sieht im Spiegel eine 2, die steigt heraus, und zusammen sind sie die 25 |
+| [`sternampel`](vorschau/weihnachten/sternampel_64x16_vorschau.gif) | Weihnachten | Der Stern wird zur Ampel, und die drei Könige warten, bis die Entenfamilie über den Weg ist |
+| [`kuckuck_da`](vorschau/weihnachten/kuckuck_da_64x16_vorschau.gif) | Weihnachten | Der große Bär spielt Verstecken hinter seinen Tatzen, und am Ende sitzt ihm die Maus auf der Nase |
+| [`hochhausbaum`](vorschau/weihnachten/hochhausbaum_64x16_vorschau.gif) | Weihnachten | Die Fenster eines Hochhauses leuchten als Christbaum, nur der Stern fehlt, denn oben schläft der kleine Bär |
+| [`schielkater`](vorschau/winter/schielkater_64x16_vorschau.gif) | Winter | Eine Schneeflocke setzt sich dem Kater auf die Nase, er schielt, niest und bekommt sie genau dorthin zurück |
+| [`falscher_pinguin`](vorschau/winter/falscher_pinguin_64x16_vorschau.gif) | Winter | Der dritte Pinguin wackelt verkehrt herum, denn er ist der Kater, und dann tragen alle Katzenohren |
+| [`baum_geht_heim`](vorschau/winter/baum_geht_heim_64x16_vorschau.gif) | Winter | Der kleine Christbaum gibt seine Kugeln zurück und bringt dem dunklen Wald ein rotes Lämpchen mit |
+| [`notenroller`](vorschau/winter/notenroller_64x16_vorschau.gif) | Winter | Eine Note mit zwei Köpfen wird zum Roller, der nur fährt, solange der Bär Trompete spielt |
+| [`ball_kommt_wieder`](vorschau/winter/ball_kommt_wieder_64x16_vorschau.gif) | Winter | Der Schneeball fliegt rechts hinaus und kommt links wieder herein, bis das Kind ihn endlich fängt |
+| [`pfeil_sagt_wo`](vorschau/silvester/pfeil_sagt_wo_64x16_vorschau.gif) | Silvester | Alle rennen dem großen Pfeil nach, bis er nach oben zeigt und selbst als Rakete davonfliegt |
+| [`farblichter`](vorschau/silvester/farblichter_64x16_vorschau.gif) | Silvester | Rotes, grünes und blaues Licht mischen sich und werden zusammen der weiße Mond im Feuerwerk |
+| [`fuenf_spatzen`](vorschau/silvester/fuenf_spatzen_64x16_vorschau.gif) | Silvester | Fünf Spatzen zählen den Countdown, und zur Null kommen sie mit Hütchen zum kleinsten zurück |
+| [`rakete_in_rakete`](vorschau/silvester/rakete_in_rakete_64x16_vorschau.gif) | Silvester | In der dicken Rakete steckt eine kleinere und darin noch eine, und aus dem letzten Pünktchen wird die größte Blume |
+| [`licht_aus`](vorschau/silvester/licht_aus_64x16_vorschau.gif) | Silvester | Die Maus macht Haus für Haus das Licht aus, bis der ganze Himmel voller Sterne ist und die Häuser staunen |
 
 ## Protokoll der Matrix
 

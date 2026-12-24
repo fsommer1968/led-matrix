@@ -2231,6 +2231,26 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`drei_geht`](vorschau/silvester/drei_geht_64x16_vorschau.gif) | New Year's Eve | At midnight the 3 of the 31 puts on its hat and leaves, and what remains is 1 January |
 | [`zwei_uhren`](vorschau/silvester/zwei_uhren_64x16_vorschau.gif) | New Year's Eve | One clock celebrates far too early, shyly turns back and waits for the other |
 | [`zwei_lichter`](vorschau/silvester/zwei_lichter_64x16_vorschau.gif) | New Year's Eve | Two lights come out of the dark like giant eyes, and they are two mice with lanterns |
+| [`schwanenei`](vorschau/advent/schwanenei_64x16_vorschau.gif) | Advent | The 20 on the calendar door becomes a swan and an egg, and out hatches a tiny 2 that turns into a little swan |
+| [`vierzehn_auf_see`](vorschau/advent/vierzehn_auf_see_64x16_vorschau.gif) | Advent | The 4 becomes a sailing boat that loses its way in the dark until the 1 lights up as a lighthouse |
+| [`elferleiter`](vorschau/advent/elferleiter_64x16_vorschau.gif) | Advent | The two ones of the 11 form a ladder so that the mouse can put the star on the Christmas tree |
+| [`geteiltes_licht`](vorschau/advent/geteiltes_licht_64x16_vorschau.gif) | Advent | A single little flame hops across four sad candles until they share it with a kiss and all of them shine |
+| [`balkenhaus`](vorschau/advent/balkenhaus_64x16_vorschau.gif) | Advent | The mouse pulls bar after bar out of the 8 and builds a house with them until only a 1 is left |
+| [`dreizehnfalter`](vorschau/advent/dreizehnfalter_64x16_vorschau.gif) | Advent | The 13 turns into a butterfly in the middle of winter, and the mouse gives it her scarf |
+| [`fuenf_im_spiegel`](vorschau/weihnachten/fuenf_im_spiegel_64x16_vorschau.gif) | Christmas | The 5 sees a 2 in the mirror, it steps out, and together they make 25 |
+| [`sternampel`](vorschau/weihnachten/sternampel_64x16_vorschau.gif) | Christmas | The star turns into a traffic light, and the three kings wait until the duck family has crossed the path |
+| [`kuckuck_da`](vorschau/weihnachten/kuckuck_da_64x16_vorschau.gif) | Christmas | The big bear plays peekaboo behind his paws, and in the end the mouse sits on his nose |
+| [`hochhausbaum`](vorschau/weihnachten/hochhausbaum_64x16_vorschau.gif) | Christmas | The windows of a tower block light up as a Christmas tree, only the star is missing because the little bear is asleep at the top |
+| [`schielkater`](vorschau/winter/schielkater_64x16_vorschau.gif) | Winter | A snowflake lands on the cat's nose, he squints, sneezes and gets it back in exactly the same spot |
+| [`falscher_pinguin`](vorschau/winter/falscher_pinguin_64x16_vorschau.gif) | Winter | The third penguin waddles the wrong way round because he is the cat, and then everybody wears cat ears |
+| [`baum_geht_heim`](vorschau/winter/baum_geht_heim_64x16_vorschau.gif) | Winter | The little Christmas tree gives back its baubles and brings a small red light home to the dark forest |
+| [`notenroller`](vorschau/winter/notenroller_64x16_vorschau.gif) | Winter | A note with two heads becomes a scooter that only rolls as long as the bear plays his trumpet |
+| [`ball_kommt_wieder`](vorschau/winter/ball_kommt_wieder_64x16_vorschau.gif) | Winter | The snowball flies out on the right and comes back in on the left until the child finally catches it |
+| [`pfeil_sagt_wo`](vorschau/silvester/pfeil_sagt_wo_64x16_vorschau.gif) | New Year's Eve | Everybody runs after the big arrow until it points upwards and takes off as a rocket itself |
+| [`farblichter`](vorschau/silvester/farblichter_64x16_vorschau.gif) | New Year's Eve | Red, green and blue light mix and together become the white moon amid the fireworks |
+| [`fuenf_spatzen`](vorschau/silvester/fuenf_spatzen_64x16_vorschau.gif) | New Year's Eve | Five sparrows count down, and at zero they come back to the smallest one with party hats |
+| [`rakete_in_rakete`](vorschau/silvester/rakete_in_rakete_64x16_vorschau.gif) | New Year's Eve | Inside the fat rocket there is a smaller one and inside that another, and the last tiny dot becomes the biggest blossom |
+| [`licht_aus`](vorschau/silvester/licht_aus_64x16_vorschau.gif) | New Year's Eve | House by house the mouse turns off the lights until the whole sky is full of stars and the houses gaze up in wonder |
 
 ## Matrix protocol
 
