@@ -1,4 +1,4 @@
-"""Figuren und Kniffe der achtundsechzigsten Welle in hellen Farben: heller Wintertag, zwei Hälften eines Lebkuchenherzens, verschneite Maus, großes Auto mit Fahrgast, Zauberhut, Badewanne und fallende Schneebrocken."""
+"""Figuren und Kniffe der achtundsechzigsten Welle in hellen Farben: heller Wintertag, zwei Hälften eines Herzens, verschneite Maus, fliegende Schneebrocken, Zylinder zum Umdrehen, großes Auto mit Fahrgast, blinkende Lämpchen und Stern für die Baumspitze."""
 import math
 
 from _form import mal
