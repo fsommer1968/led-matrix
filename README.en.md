@@ -2348,6 +2348,31 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`jede_rakete_ein_gesicht`](vorschau/silvester/jede_rakete_ein_gesicht_64x16_vorschau.gif) | New Year's Eve | One rocket becomes a bear's head, one a mouse's, and the tiny chick gets the biggest face in the sky |
 | [`rakete_bringt_farbe`](vorschau/silvester/rakete_bringt_farbe_64x16_vorschau.gif) | New Year's Eve | Everything is grey until a red, a green, a yellow and a blue rocket bring the colours back |
 | [`drei_kekse_bis_null`](vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif) | New Year's Eve | With every cookie the bear eats, the big number drops by one, and with the last it is midnight |
+| [`haus_mit_schleife`](vorschau/weihnachten/haus_mit_schleife_64x16_vorschau.gif) | Christmas | The bear wraps a whole house in a red ribbon and gives it to the homeless mouse |
+| [`grosse_tuer_kleine_tuer`](vorschau/weihnachten/grosse_tuer_kleine_tuer_64x16_vorschau.gif) | Christmas | A tiny chick comes out of the huge door, and the big elephant squeezes out of the tiny one |
+| [`rot_und_blau_tauschen`](vorschau/weihnachten/rot_und_blau_tauschen_64x16_vorschau.gif) | Christmas | Two Christmas trees swap red and blue baubles, and the mouse gets the purple one |
+| [`knopf_wird_stern`](vorschau/weihnachten/knopf_wird_stern_64x16_vorschau.gif) | Christmas | Three cookies burst Santa's belt, and its star buckle lands on top of the tree |
+| [`fragezeichen_schmeckt`](vorschau/weihnachten/fragezeichen_schmeckt_64x16_vorschau.gif) | Christmas | Beneath the snow the giant question mark turns out to be a candy cane |
+| [`kater_mit_schneebart`](vorschau/weihnachten/kater_mit_schneebart_64x16_vorschau.gif) | Christmas | Snow gives the big cat a Santa beard until he sneezes it all over the mouse |
+| [`paket_nur_aus_band`](vorschau/weihnachten/paket_nur_aus_band_64x16_vorschau.gif) | Christmas | The parcel is nothing but ribbon, with a rabbit sitting in the middle |
+| [`dach_wie_ein_deckel`](vorschau/weihnachten/dach_wie_ein_deckel_64x16_vorschau.gif) | Christmas | The parcel won't fit the chimney, so Santa lifts the roof off and wears it as a hat |
+| [`haus_ueber_das_paket`](vorschau/weihnachten/haus_ueber_das_paket_64x16_vorschau.gif) | Christmas | The present is too big for the door, so the bear tips the house over it |
+| [`vergessene_nuss`](vorschau/winter/vergessene_nuss_64x16_vorschau.gif) | Winter | The squirrel forgets where its nut is, and in spring it grows into a tree full of nuts |
+| [`minus_wird_plus`](vorschau/winter/minus_wird_plus_64x16_vorschau.gif) | Winter | Mouse plus bear equals a heart, until a sparrow steals a stroke and a carrot saves the sum |
+| [`schal_wird_bruecke`](vorschau/winter/schal_wird_bruecke_64x16_vorschau.gif) | Winter | The scarf sags across the gap until a cold cloud freezes it into a bridge |
+| [`zwei_ohren_zwei_hasen`](vorschau/winter/zwei_ohren_zwei_hasen_64x16_vorschau.gif) | Winter | Two ears far apart are not one giant rabbit but two tiny ones |
+| [`hals_hoert_nicht_auf`](vorschau/winter/hals_hoert_nicht_auf_64x16_vorschau.gif) | Winter | The little head behind the hill belongs to a giraffe |
+| [`beide_schieben`](vorschau/winter/beide_schieben_64x16_vorschau.gif) | Winter | Bear and penguin push the same snowball from opposite sides |
+| [`hund_schiebt_schlitten`](vorschau/winter/hund_schiebt_schlitten_64x16_vorschau.gif) | Winter | The rope snaps, the dog runs all the way round and pushes the sleigh from behind |
+| [`zweite_sonne`](vorschau/winter/zweite_sonne_64x16_vorschau.gif) | Winter | The second sun of the morning is a yawning lion |
+| [`zahlen_fliegen_davon`](vorschau/silvester/zahlen_fliegen_davon_64x16_vorschau.gif) | New Year's Eve | The 3 turns into a bird, the 2 into a swan, the 1 into a rocket, and it bursts inside the 0 |
+| [`faust_geht_auf`](vorschau/silvester/faust_geht_auf_64x16_vorschau.gif) | New Year's Eve | A giant glove counts down on its fingers, and fireworks burst from the fist |
+| [`feuerwerk_wird_palme`](vorschau/silvester/feuerwerk_wird_palme_64x16_vorschau.gif) | New Year's Eve | The rocket grows into a palm tree, and the snow becomes a beach |
+| [`loewe_piepst`](vorschau/silvester/loewe_piepst_64x16_vorschau.gif) | New Year's Eve | The big lion only squeaks, and the little mouse roars his mane right back |
+| [`himmel_laechelt`](vorschau/silvester/himmel_laechelt_64x16_vorschau.gif) | New Year's Eve | Two stars and a crescent moon form a face and smile at the sad mouse |
+| [`maus_tanzt_mit_elefant`](vorschau/silvester/maus_tanzt_mit_elefant_64x16_vorschau.gif) | New Year's Eve | At the ball the smallest and the biggest are left over and dance together |
+| [`drei_huete_fuer_eine`](vorschau/silvester/drei_huete_fuer_eine_64x16_vorschau.gif) | New Year's Eve | With every bang the party hats hop one head on, until the mouse wears them all |
+| [`raupe_frisst_zahlen`](vorschau/silvester/raupe_frisst_zahlen_64x16_vorschau.gif) | New Year's Eve | The caterpillar eats 3, 2 and 1, curls into a 0 and becomes a giant butterfly |
 
 ## Matrix protocol
 

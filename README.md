@@ -2351,6 +2351,31 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`jede_rakete_ein_gesicht`](vorschau/silvester/jede_rakete_ein_gesicht_64x16_vorschau.gif) | Silvester | Eine Rakete wird ein Bärenkopf, eine ein Mausekopf, und das winzige Küken bekommt das größte Gesicht am Himmel |
 | [`rakete_bringt_farbe`](vorschau/silvester/rakete_bringt_farbe_64x16_vorschau.gif) | Silvester | Alles ist grau, bis eine rote, eine grüne, eine gelbe und eine blaue Rakete die Farben zurückbringen |
 | [`drei_kekse_bis_null`](vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif) | Silvester | Mit jedem Keks, den der Bär isst, springt die große Zahl eins herunter, und beim letzten ist Mitternacht |
+| [`haus_mit_schleife`](vorschau/weihnachten/haus_mit_schleife_64x16_vorschau.gif) | Weihnachten | Der Bär wickelt ein rotes Band um das ganze Häuschen, und die Maus bekommt es geschenkt |
+| [`grosse_tuer_kleine_tuer`](vorschau/weihnachten/grosse_tuer_kleine_tuer_64x16_vorschau.gif) | Weihnachten | Aus dem riesigen Türchen kommt ein winziges Küken, aus dem winzigen der große Elefant |
+| [`rot_und_blau_tauschen`](vorschau/weihnachten/rot_und_blau_tauschen_64x16_vorschau.gif) | Weihnachten | Zwei Christbäume werfen sich rote und blaue Kugeln zu, und die Maus bekommt die lila |
+| [`knopf_wird_stern`](vorschau/weihnachten/knopf_wird_stern_64x16_vorschau.gif) | Weihnachten | Drei Kekse sprengen dem Weihnachtsmann den Gürtel, und die Sternschnalle landet auf dem Christbaum |
+| [`fragezeichen_schmeckt`](vorschau/weihnachten/fragezeichen_schmeckt_64x16_vorschau.gif) | Weihnachten | Unter dem Schnee ist das riesige Fragezeichen eine Zuckerstange |
+| [`kater_mit_schneebart`](vorschau/weihnachten/kater_mit_schneebart_64x16_vorschau.gif) | Weihnachten | Der Schnee macht dem Kater einen weißen Bart, bis er niest und die Maus weiß ist |
+| [`paket_nur_aus_band`](vorschau/weihnachten/paket_nur_aus_band_64x16_vorschau.gif) | Weihnachten | Das Paket ist nur aus Band gewickelt, und mittendrin sitzt ein Hase |
+| [`dach_wie_ein_deckel`](vorschau/weihnachten/dach_wie_ein_deckel_64x16_vorschau.gif) | Weihnachten | Das Päckchen passt nicht in den Schornstein, da setzt sich der Weihnachtsmann das ganze Dach auf den Kopf |
+| [`haus_ueber_das_paket`](vorschau/weihnachten/haus_ueber_das_paket_64x16_vorschau.gif) | Weihnachten | Das Geschenk ist zu groß für die Tür, da klappt der Bär das Haus darüber |
+| [`vergessene_nuss`](vorschau/winter/vergessene_nuss_64x16_vorschau.gif) | Winter | Das Eichhörnchen findet seine Nuss nicht mehr, und im Frühling wächst daraus ein Baum voller Nüsse |
+| [`minus_wird_plus`](vorschau/winter/minus_wird_plus_64x16_vorschau.gif) | Winter | Maus plus Bär ist gleich Herz, bis der Spatz einen Strich stibitzt und eine Möhre hilft |
+| [`schal_wird_bruecke`](vorschau/winter/schal_wird_bruecke_64x16_vorschau.gif) | Winter | Der Schal hängt schlaff über dem Graben, da friert ihn die Wolke zur Brücke |
+| [`zwei_ohren_zwei_hasen`](vorschau/winter/zwei_ohren_zwei_hasen_64x16_vorschau.gif) | Winter | Zwei Ohren weit auseinander sind kein Riesenhase, sondern zwei winzige |
+| [`hals_hoert_nicht_auf`](vorschau/winter/hals_hoert_nicht_auf_64x16_vorschau.gif) | Winter | Der kleine Kopf hinter dem Hügel gehört einer Giraffe |
+| [`beide_schieben`](vorschau/winter/beide_schieben_64x16_vorschau.gif) | Winter | Bär und Pinguin schieben von zwei Seiten an derselben Schneekugel |
+| [`hund_schiebt_schlitten`](vorschau/winter/hund_schiebt_schlitten_64x16_vorschau.gif) | Winter | Das Seil reißt, der Hund rennt einmal herum und schiebt den Schlitten nun von hinten |
+| [`zweite_sonne`](vorschau/winter/zweite_sonne_64x16_vorschau.gif) | Winter | Die zweite Sonne am Morgen ist ein gähnender Löwe |
+| [`zahlen_fliegen_davon`](vorschau/silvester/zahlen_fliegen_davon_64x16_vorschau.gif) | Silvester | Die 3 wird ein Vogel, die 2 ein Schwan, die 1 eine Rakete, und in der 0 knallt es |
+| [`faust_geht_auf`](vorschau/silvester/faust_geht_auf_64x16_vorschau.gif) | Silvester | Ein riesiger Handschuh zählt mit den Fingern herunter, und aus der Faust platzt das Feuerwerk |
+| [`feuerwerk_wird_palme`](vorschau/silvester/feuerwerk_wird_palme_64x16_vorschau.gif) | Silvester | Aus der Rakete wächst eine Palme, und der Schnee wird zum Strand |
+| [`loewe_piepst`](vorschau/silvester/loewe_piepst_64x16_vorschau.gif) | Silvester | Der große Löwe piepst nur, die kleine Maus brüllt ihm die Mähne nach hinten |
+| [`himmel_laechelt`](vorschau/silvester/himmel_laechelt_64x16_vorschau.gif) | Silvester | Zwei Sterne und die Mondsichel werden ein Gesicht und lächeln die traurige Maus an |
+| [`maus_tanzt_mit_elefant`](vorschau/silvester/maus_tanzt_mit_elefant_64x16_vorschau.gif) | Silvester | Beim Ball bleiben die Kleinste und der Größte übrig und tanzen zusammen |
+| [`drei_huete_fuer_eine`](vorschau/silvester/drei_huete_fuer_eine_64x16_vorschau.gif) | Silvester | Bei jedem Knall hüpfen die Hütchen einen Kopf weiter, zuletzt sitzen alle auf der Maus |
+| [`raupe_frisst_zahlen`](vorschau/silvester/raupe_frisst_zahlen_64x16_vorschau.gif) | Silvester | Die Raupe frisst 3, 2 und 1, rollt sich zur 0 und wird ein riesiger Schmetterling |
 
 ## Protokoll der Matrix
 
