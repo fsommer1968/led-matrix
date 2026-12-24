@@ -2332,6 +2332,22 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`sterne_zaehlen_mit`](vorschau/silvester/sterne_zaehlen_mit_64x16_vorschau.gif) | New Year's Eve | The stars fly together and count 3, 2, 1, 0 in the sky, burst apart and finally form a heart |
 | [`zwei_tuerme_laeuten`](vorschau/silvester/zwei_tuerme_laeuten_64x16_vorschau.gif) | New Year's Eve | Two towers ring notes to each other, and at midnight they meet in the middle and become a heart of fireworks |
 | [`eine_geht_nach_unten`](vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif) | New Year's Eve | Two rockets fly up, the third sinks down into the snow, because it was a carrot and the hare has fetched it |
+| [`zwei_halbe_herzen`](vorschau/weihnachten/zwei_halbe_herzen_64x16_vorschau.gif) | Christmas | Mouse and bear each hold only half a heart, and only together does it become the top of the Christmas tree |
+| [`kugel_zuckt_weg`](vorschau/weihnachten/kugel_zuckt_weg_64x16_vorschau.gif) | Christmas | The cat jumps for the red bauble, and the giggling Christmas tree keeps pulling it away |
+| [`drei_tuerchen_weiter`](vorschau/advent/drei_tuerchen_weiter_64x16_vorschau.gif) | Advent | Behind the first door the bear is taking a bath, behind the second lurk two eyes, and only the third hides the Christmas tree |
+| [`jeder_zieht_woanders`](vorschau/weihnachten/jeder_zieht_woanders_64x16_vorschau.gif) | Christmas | Two reindeer pull the sleigh left and right until they notice why it does not move |
+| [`baum_aus_dem_hut`](vorschau/advent/baum_aus_dem_hut_64x16_vorschau.gif) | Advent | From her hat the mouse conjures a bauble, a star and finally a whole Christmas tree |
+| [`baum_schuettelt_sich`](vorschau/advent/baum_schuettelt_sich_64x16_vorschau.gif) | Advent | The snowy tree shakes itself like a wet dog, and now mouse and bear are white |
+| [`pakete_auf_fuessen`](vorschau/weihnachten/pakete_auf_fuessen_64x16_vorschau.gif) | Christmas | A swaying stack of parcels walks through the snow all by itself, and underneath is the tiny mouse |
+| [`wolke_lernt_schneien`](vorschau/winter/wolke_lernt_schneien_64x16_vorschau.gif) | Winter | The sad cloud can only rain until the winter storm blows on it and fat flakes fall |
+| [`pinguin_wohnt_im_eis`](vorschau/winter/pinguin_wohnt_im_eis_64x16_vorschau.gif) | Winter | The mouse frees the penguin from a block of ice, but he was only sleeping there and fetches a new one |
+| [`pfuetzen_finden_sich`](vorschau/winter/pfuetzen_finden_sich_64x16_vorschau.gif) | Winter | Two snowmen cannot reach each other, so they melt, flow together and stand arm in arm in the morning |
+| [`drei_punkte_im_schnee`](vorschau/winter/drei_punkte_im_schnee_64x16_vorschau.gif) | Winter | The mouse taps one of three black dots in the snow, and it is the polar bear's nose |
+| [`ohrenschuetzer_fuer_den_mond`](vorschau/silvester/ohrenschuetzer_fuer_den_mond_64x16_vorschau.gif) | New Year's Eve | The fireworks are too loud for the moon, so the mouse fetches a big pair of pink earmuffs and throws them up |
+| [`igel_zaehlt_herunter`](vorschau/silvester/igel_zaehlt_herunter_64x16_vorschau.gif) | New Year's Eve | The hedgehog pops the balloons 3, 2 and 1, and then it is midnight |
+| [`jede_rakete_ein_gesicht`](vorschau/silvester/jede_rakete_ein_gesicht_64x16_vorschau.gif) | New Year's Eve | One rocket becomes a bear's head, one a mouse's, and the tiny chick gets the biggest face in the sky |
+| [`rakete_bringt_farbe`](vorschau/silvester/rakete_bringt_farbe_64x16_vorschau.gif) | New Year's Eve | Everything is grey until a red, a green, a yellow and a blue rocket bring the colours back |
+| [`drei_kekse_bis_null`](vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif) | New Year's Eve | With every cookie the bear eats, the big number drops by one, and with the last it is midnight |
 
 ## Matrix protocol
 

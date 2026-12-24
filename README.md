@@ -2335,6 +2335,22 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sterne_zaehlen_mit`](vorschau/silvester/sterne_zaehlen_mit_64x16_vorschau.gif) | Silvester | Die Sterne fliegen zusammen und zählen am Himmel 3, 2, 1, 0, sausen auseinander und werden zuletzt ein Herz |
 | [`zwei_tuerme_laeuten`](vorschau/silvester/zwei_tuerme_laeuten_64x16_vorschau.gif) | Silvester | Zwei Türme läuten sich Noten zu, und um Mitternacht treffen sie sich in der Mitte und werden ein Herz aus Feuerwerk |
 | [`eine_geht_nach_unten`](vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif) | Silvester | Zwei Raketen fliegen hinauf, die dritte verschwindet nach unten im Schnee, denn sie war eine Möhre, und der Hase hat sie geholt |
+| [`zwei_halbe_herzen`](vorschau/weihnachten/zwei_halbe_herzen_64x16_vorschau.gif) | Weihnachten | Maus und Bär haben jeder nur ein halbes Herz, und erst zusammen wird es die Spitze für den Christbaum |
+| [`kugel_zuckt_weg`](vorschau/weihnachten/kugel_zuckt_weg_64x16_vorschau.gif) | Weihnachten | Der Kater springt nach der roten Kugel, und der Christbaum zieht sie kichernd immer wieder weg |
+| [`drei_tuerchen_weiter`](vorschau/advent/drei_tuerchen_weiter_64x16_vorschau.gif) | Advent | Hinter dem ersten Türchen badet der Bär, hinter dem zweiten lauern Augen, und erst hinter dem dritten steht der Christbaum |
+| [`jeder_zieht_woanders`](vorschau/weihnachten/jeder_zieht_woanders_64x16_vorschau.gif) | Weihnachten | Zwei Rentiere ziehen den Schlitten nach links und nach rechts, bis sie merken, warum er sich nicht rührt |
+| [`baum_aus_dem_hut`](vorschau/advent/baum_aus_dem_hut_64x16_vorschau.gif) | Advent | Die Maus zaubert aus ihrem Hut eine Kugel, einen Stern und zuletzt einen ganzen Christbaum |
+| [`baum_schuettelt_sich`](vorschau/advent/baum_schuettelt_sich_64x16_vorschau.gif) | Advent | Der verschneite Baum schüttelt sich wie ein nasser Hund, und nun sind Maus und Bär weiß |
+| [`pakete_auf_fuessen`](vorschau/weihnachten/pakete_auf_fuessen_64x16_vorschau.gif) | Weihnachten | Ein schwankender Paketstapel läuft von allein durch den Schnee, und darunter steckt die winzige Maus |
+| [`wolke_lernt_schneien`](vorschau/winter/wolke_lernt_schneien_64x16_vorschau.gif) | Winter | Die traurige Wolke kann nur regnen, bis der Wintersturm sie anbläst und dicke Flocken fallen |
+| [`pinguin_wohnt_im_eis`](vorschau/winter/pinguin_wohnt_im_eis_64x16_vorschau.gif) | Winter | Die Maus befreit den Pinguin aus dem Eisblock, doch der wollte dort nur schlafen und holt sich einen neuen |
+| [`pfuetzen_finden_sich`](vorschau/winter/pfuetzen_finden_sich_64x16_vorschau.gif) | Winter | Zwei Schneemänner können nicht zueinander, da schmelzen sie, fließen zusammen und stehen am Morgen Arm in Arm |
+| [`drei_punkte_im_schnee`](vorschau/winter/drei_punkte_im_schnee_64x16_vorschau.gif) | Winter | Die Maus tippt auf einen von drei schwarzen Punkten im Schnee, und es ist die Nase vom Eisbären |
+| [`ohrenschuetzer_fuer_den_mond`](vorschau/silvester/ohrenschuetzer_fuer_den_mond_64x16_vorschau.gif) | Silvester | Dem Mond ist das Feuerwerk zu laut, da holt ihm die Maus dicke rosa Ohrenschützer und wirft sie hinauf |
+| [`igel_zaehlt_herunter`](vorschau/silvester/igel_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Der Igel lässt die Luftballons 3, 2 und 1 platzen, und dann ist Mitternacht |
+| [`jede_rakete_ein_gesicht`](vorschau/silvester/jede_rakete_ein_gesicht_64x16_vorschau.gif) | Silvester | Eine Rakete wird ein Bärenkopf, eine ein Mausekopf, und das winzige Küken bekommt das größte Gesicht am Himmel |
+| [`rakete_bringt_farbe`](vorschau/silvester/rakete_bringt_farbe_64x16_vorschau.gif) | Silvester | Alles ist grau, bis eine rote, eine grüne, eine gelbe und eine blaue Rakete die Farben zurückbringen |
+| [`drei_kekse_bis_null`](vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif) | Silvester | Mit jedem Keks, den der Bär isst, springt die große Zahl eins herunter, und beim letzten ist Mitternacht |
 
 ## Protokoll der Matrix
 
