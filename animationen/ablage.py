@@ -35,7 +35,7 @@ LISTE_THEMA = {"FEST_NEU": "advent", "ADVENT_EXTRA": "advent", "WEIHNACHT_NEU": 
 FEST = {  # nicht in den Wechsellisten
     "advent1": "advent", "advent2": "advent", "advent3": "advent", "advent4": "advent",
     "adventskalender": "advent", "nikolaus": "advent",
-    "neujahr_2027": "silvester", "glueckskarpfen": "silvester", "mitternachtskuss": "silvester",
+    "neujahr_2027": "silvester", "mitternachtskuss": "silvester",
     "baer_winterschlaf": "winter", "raureif": "winter", "schindelmacher": "winter", "schneemann_urlaub": "winter",
     "smarthome_licht": "advent", "fragezeichen": "sonstiges", "test_app": "sonstiges",
 }
