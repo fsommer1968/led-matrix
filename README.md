@@ -2429,6 +2429,19 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`torte_zaehlt_mit`](vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif) | Silvester | Der Bär pustet auf der Torte zwei Kerzen aus, die letzte schafft erst die Maus mit einem winzigen Pff |
 | [`schafe_zaehlen_rueckwaerts`](vorschau/silvester/schafe_zaehlen_rueckwaerts_64x16_vorschau.gif) | Silvester | Drei Schafe springen mit 3, 2 und 1 über den Zaun, und mit jedem gehen dem schlafenden Bären die Augen weiter auf |
 | [`baer_ist_zu_nah`](vorschau/silvester/baer_ist_zu_nah_64x16_vorschau.gif) | Silvester | Der Bär drückt auf den Selbstauslöser und rennt los, doch auf dem Silvesterfoto ist nur sein riesiges Gesicht zu sehen |
+| [`sterne_statt_blaetter`](vorschau/winter/sterne_statt_blaetter_64x16_vorschau.gif) | Winter | Der Baum blüht, wird grün und rot und steht im Winter kahl da, bis sich die Sterne vom Himmel auf seine Zweige setzen |
+| [`schornstein_schenkt_zurueck`](vorschau/weihnachten/schornstein_schenkt_zurueck_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann wirft zwei Päckchen in den Schornstein, da fliegt ein großes blaues zurück, mit einem Schal für ihn |
+| [`durch_die_null_hindurch`](vorschau/silvester/durch_die_null_hindurch_64x16_vorschau.gif) | Silvester | Nach 3, 2 und 1 wird die Null zu einem Tor, die Maus hüpft hindurch und ist mitten im Fest bei ihren Freunden |
+| [`tasten_haben_augen`](vorschau/winter/tasten_haben_augen_64x16_vorschau.gif) | Winter | Die Maus spielt auf einem großen Klavier, da geht der Deckel hoch, und die Tasten sind lauter singende Pinguine |
+| [`schirm_wird_schlitten`](vorschau/winter/schirm_wird_schlitten_64x16_vorschau.gif) | Winter | Der Wind klappt Bär und Maus den Schirm um, da stellen sie ihn in den Schnee, steigen hinein und sausen den Hang hinunter |
+| [`igel_ist_der_besen`](vorschau/silvester/igel_ist_der_besen_64x16_vorschau.gif) | Silvester | Der Bär wird mit dem Fegen vom Konfetti nicht fertig, da kugelt der Igel einmal quer durch, und alles bleibt an seinen Stacheln stecken |
+| [`schornstein_pustet_zahlen`](vorschau/silvester/schornstein_pustet_zahlen_64x16_vorschau.gif) | Silvester | Das kleine Haus pustet aus seinem Schornstein 3, 2, 1 und einen runden Ring als Null, und darin platzt das Feuerwerk |
+| [`mond_wird_weihnachtsmann`](vorschau/weihnachten/mond_wird_weihnachtsmann_64x16_vorschau.gif) | Weihnachten | Der Wind trägt die Mütze der Maus auf den Mond, eine Wolke wird sein Bart, und schon ist er der Weihnachtsmann |
+| [`eine_geht_nicht_aus`](vorschau/silvester/eine_geht_nicht_aus_64x16_vorschau.gif) | Silvester | Alle Raketen verglühen, nur die letzte goldene nicht, sie sinkt zum Schnee hinunter und wird die erste Sonne im neuen Jahr |
+| [`baum_huepft_seil`](vorschau/weihnachten/baum_huepft_seil_64x16_vorschau.gif) | Weihnachten | Das kahle Bäumchen hüpft über das bunte Band von Bär und Hase, bleibt hängen und wird so zum schönsten Christbaum |
+| [`schnecke_nimmt_sie_mit`](vorschau/winter/schnecke_nimmt_sie_mit_64x16_vorschau.gif) | Winter | Die Maus friert auf einem Schneehügel, da kommt die Schnecke, hat im Haus ein Fenster mit Licht und nimmt sie mit |
+| [`schnecke_rutscht_nicht`](vorschau/winter/schnecke_rutscht_nicht_64x16_vorschau.gif) | Winter | Der Hase rennt den Eisberg hinauf und rutscht jedes Mal herunter, die Schnecke klebt fest und ist zuerst bei der Fahne |
+| [`maulwurf_macht_den_berg`](vorschau/winter/maulwurf_macht_den_berg_64x16_vorschau.gif) | Winter | Der Schlitten der Maus bleibt auf der flachen Wiese stehen, da schiebt der Maulwurf unter ihr einen Berg in die Höhe |
 
 ## Protokoll der Matrix
 

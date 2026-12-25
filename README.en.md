@@ -2426,6 +2426,19 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`torte_zaehlt_mit`](vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif) | New Year's Eve | The bear blows out two candles on the cake, but only the mouse manages the last one with a tiny puff |
 | [`schafe_zaehlen_rueckwaerts`](vorschau/silvester/schafe_zaehlen_rueckwaerts_64x16_vorschau.gif) | New Year's Eve | Three sheep jump the fence with 3, 2 and 1, and with each one the sleeping bear's eyes open a little more |
 | [`baer_ist_zu_nah`](vorschau/silvester/baer_ist_zu_nah_64x16_vorschau.gif) | New Year's Eve | The bear presses the self-timer and runs, but the New Year's photo shows only his giant face |
+| [`sterne_statt_blaetter`](vorschau/winter/sterne_statt_blaetter_64x16_vorschau.gif) | Winter | The tree blossoms, turns green and red and stands bare in winter, until the stars come down from the sky and settle on its branches |
+| [`schornstein_schenkt_zurueck`](vorschau/weihnachten/schornstein_schenkt_zurueck_64x16_vorschau.gif) | Christmas | Santa drops two presents down the chimney, and a big blue one flies back out with a scarf for him |
+| [`durch_die_null_hindurch`](vorschau/silvester/durch_die_null_hindurch_64x16_vorschau.gif) | New Year's Eve | After 3, 2 and 1 the zero becomes a gate, the mouse hops through and lands right in the party with her friends |
+| [`tasten_haben_augen`](vorschau/winter/tasten_haben_augen_64x16_vorschau.gif) | Winter | The mouse plays a big piano, then the lid goes up and the keys turn out to be a row of singing penguins |
+| [`schirm_wird_schlitten`](vorschau/winter/schirm_wird_schlitten_64x16_vorschau.gif) | Winter | The wind turns the bear's and mouse's umbrella inside out, so they set it in the snow, climb in and whizz down the slope |
+| [`igel_ist_der_besen`](vorschau/silvester/igel_ist_der_besen_64x16_vorschau.gif) | New Year's Eve | The bear sweeps and sweeps the confetti, then the hedgehog rolls right through it and every scrap sticks to his spines |
+| [`schornstein_pustet_zahlen`](vorschau/silvester/schornstein_pustet_zahlen_64x16_vorschau.gif) | New Year's Eve | The little house puffs 3, 2, 1 and a round smoke ring for the zero out of its chimney, and the fireworks burst inside it |
+| [`mond_wird_weihnachtsmann`](vorschau/weihnachten/mond_wird_weihnachtsmann_64x16_vorschau.gif) | Christmas | The wind carries the mouse's hat up to the moon, a cloud becomes his beard, and there he is as Santa |
+| [`eine_geht_nicht_aus`](vorschau/silvester/eine_geht_nicht_aus_64x16_vorschau.gif) | New Year's Eve | All the rockets fade except the last golden one, which sinks down to the snow and becomes the first sun of the new year |
+| [`baum_huepft_seil`](vorschau/weihnachten/baum_huepft_seil_64x16_vorschau.gif) | Christmas | The bare little tree skips over the bear's and hare's colourful ribbon, gets tangled and so becomes the loveliest Christmas tree |
+| [`schnecke_nimmt_sie_mit`](vorschau/winter/schnecke_nimmt_sie_mit_64x16_vorschau.gif) | Winter | The mouse is freezing on a snowy hill when the snail comes by with a lit window in its shell and takes her along |
+| [`schnecke_rutscht_nicht`](vorschau/winter/schnecke_rutscht_nicht_64x16_vorschau.gif) | Winter | The hare dashes up the ice hill and slides back down every time, while the snail sticks tight and reaches the flag first |
+| [`maulwurf_macht_den_berg`](vorschau/winter/maulwurf_macht_den_berg_64x16_vorschau.gif) | Winter | The mouse's sled gets stuck on the flat meadow, so the mole pushes up a hill right underneath her |
 
 ## Matrix protocol
 
