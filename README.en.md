@@ -2383,6 +2383,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`bank_ist_die_eins`](vorschau/silvester/bank_ist_die_eins_64x16_vorschau.gif) | New Year's Eve | the countdown is missing its 1, but the mouse is already sitting on it, because the yellow bench is the fallen 1 |
 | [`mond_als_zifferblatt`](vorschau/silvester/mond_als_zifferblatt_64x16_vorschau.gif) | New Year's Eve | the tower clock has lost its face, so the moon slides behind it and the hands jump to twelve |
 | [`wolke_schluckt_feuerwerk`](vorschau/silvester/wolke_schluckt_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a cloud slides in front of the fireworks, the rockets burst in its belly, and it snows in every colour |
+| [`pakete_werden_treppe`](vorschau/weihnachten/pakete_werden_treppe_64x16_vorschau.gif) | Christmas | The mouse is too small for the treetop, so it pushes three parcels together as stairs and puts the star on the tree |
+| [`baum_packt_aus`](vorschau/weihnachten/baum_packt_aus_64x16_vorschau.gif) | Christmas | Everyone got a new hat except the Christmas tree, so they push a parcel over to it, and inside is a tiny little tree |
+| [`himmel_ist_eine_decke`](vorschau/weihnachten/himmel_ist_eine_decke_64x16_vorschau.gif) | Christmas | The starry sky rises and falls, for it is the blanket of a sleeping bear, and the mouse slips underneath |
+| [`niemand_vor_der_tuer`](vorschau/weihnachten/niemand_vor_der_tuer_64x16_vorschau.gif) | Christmas | A tiny chick knocks at the bear's door, but he looks right over it until it climbs onto its little parcel |
+| [`noch_immer_winter`](vorschau/winter/noch_immer_winter_64x16_vorschau.gif) | Winter | The bear sleeps through spring, summer and autumn, and when he wakes up it is snowing again |
+| [`kugel_nimmt_alles_mit`](vorschau/winter/kugel_nimmt_alles_mit_64x16_vorschau.gif) | Winter | A rolling snowball picks up stones, a carrot and a hat, and in the end everything sits in just the right place |
+| [`schneemann_schaut_falsch`](vorschau/silvester/schneemann_schaut_falsch_64x16_vorschau.gif) | New Year's Eve | The fireworks burst on the right and the snowman looks to the left, until the mouse pushes his carrot nose around |
+| [`eins_wird_null`](vorschau/silvester/eins_wird_null_64x16_vorschau.gif) | New Year's Eve | After the 3, the 2 and the 1 the zero is missing, then the mouse nudges the 1, and it was the zero seen from the side |
+| [`ohren_zaehlen_herunter`](vorschau/silvester/ohren_zaehlen_herunter_64x16_vorschau.gif) | New Year's Eve | Behind the hill three rabbit ears count down the last seconds, then the fireworks burst and two rabbits pop up |
+| [`kleinste_rakete`](vorschau/silvester/kleinste_rakete_64x16_vorschau.gif) | New Year's Eve | The huge rocket makes just a tiny dot, but the smallest one fills the whole sky |
 
 ## Matrix protocol
 

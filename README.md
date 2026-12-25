@@ -2386,6 +2386,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`bank_ist_die_eins`](vorschau/silvester/bank_ist_die_eins_64x16_vorschau.gif) | Silvester | zum Herunterzählen fehlt die 1, dabei sitzt die Maus längst darauf, denn die gelbe Bank ist die umgefallene 1 |
 | [`mond_als_zifferblatt`](vorschau/silvester/mond_als_zifferblatt_64x16_vorschau.gif) | Silvester | der Turmuhr fehlt das Zifferblatt, da schiebt sich der Mond dahinter, und die Zeiger springen auf zwölf |
 | [`wolke_schluckt_feuerwerk`](vorschau/silvester/wolke_schluckt_feuerwerk_64x16_vorschau.gif) | Silvester | eine Wolke schiebt sich vor das Feuerwerk, die Raketen platzen in ihrem Bauch, und sie schneit lauter bunten Schnee |
+| [`pakete_werden_treppe`](vorschau/weihnachten/pakete_werden_treppe_64x16_vorschau.gif) | Weihnachten | Die Maus ist zu klein für die Baumspitze, da schiebt sie drei Pakete zu einer Treppe zusammen und setzt den Stern auf den Christbaum |
+| [`baum_packt_aus`](vorschau/weihnachten/baum_packt_aus_64x16_vorschau.gif) | Weihnachten | Alle haben neue Mützen bekommen, nur der Christbaum nicht, da schieben sie ihm ein Paket hin, und darin steckt ein winziges Bäumchen |
+| [`himmel_ist_eine_decke`](vorschau/weihnachten/himmel_ist_eine_decke_64x16_vorschau.gif) | Weihnachten | Der Sternenhimmel hebt und senkt sich, denn er ist die Decke vom schlafenden Bären, und die Maus schlüpft mit darunter |
+| [`niemand_vor_der_tuer`](vorschau/weihnachten/niemand_vor_der_tuer_64x16_vorschau.gif) | Weihnachten | Das winzige Küken klopft beim Bären, doch er schaut über es hinweg, bis es auf sein Päckchen klettert |
+| [`noch_immer_winter`](vorschau/winter/noch_immer_winter_64x16_vorschau.gif) | Winter | Der Bär verschläft Frühling, Sommer und Herbst, und als er aufwacht, schneit es schon wieder |
+| [`kugel_nimmt_alles_mit`](vorschau/winter/kugel_nimmt_alles_mit_64x16_vorschau.gif) | Winter | Eine rollende Schneekugel sammelt Steine, Möhre und Hut auf, und am Ende sitzt alles genau am richtigen Platz |
+| [`schneemann_schaut_falsch`](vorschau/silvester/schneemann_schaut_falsch_64x16_vorschau.gif) | Silvester | Rechts platzt das Feuerwerk, und der Schneemann schaut nach links, bis ihm die Maus die Möhrennase herumschiebt |
+| [`eins_wird_null`](vorschau/silvester/eins_wird_null_64x16_vorschau.gif) | Silvester | Nach der 3, der 2 und der 1 fehlt die Null, da stupst die Maus die 1 an, und es war die Null von der Seite |
+| [`ohren_zaehlen_herunter`](vorschau/silvester/ohren_zaehlen_herunter_64x16_vorschau.gif) | Silvester | Hinter dem Hügel zählen drei Hasenohren die letzten Sekunden herunter, dann platzt das Feuerwerk, und zwei Hasen springen hervor |
+| [`kleinste_rakete`](vorschau/silvester/kleinste_rakete_64x16_vorschau.gif) | Silvester | Die riesige Rakete macht nur ein Pünktchen, doch die winzigste füllt den ganzen Himmel |
 
 ## Protokoll der Matrix
 
