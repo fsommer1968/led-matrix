@@ -2408,6 +2408,27 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`pinguine_springen_herunter`](vorschau/silvester/pinguine_springen_herunter_64x16_vorschau.gif) | Silvester | Mit jedem Pinguin, der ins Wasser springt, zählt die Zahl am Himmel herunter, nur der letzte traut sich nicht, da hüpfen und rufen die anderen, und mit seinem Platsch platzt das Feuerwerk |
 | [`maus_troestet_den_hund`](vorschau/silvester/maus_troestet_den_hund_64x16_vorschau.gif) | Silvester | Bei jedem Knall zittert der große Hund, da klettert die winzige Maus auf seinen Kopf, klappt ihm die Ohren herunter und hält sie fest, und nun schauen sie zusammen das Feuerwerk an |
 | [`kueken_im_knallbonbon`](vorschau/silvester/kueken_im_knallbonbon_64x16_vorschau.gif) | Silvester | Bär und Maus ziehen vergeblich an einem riesigen Knallbonbon, erst mit dem Hasen zusammen macht es peng, es regnet Konfetti, und mittendrin steht ein winziges Küken mit einer goldenen Krone |
+| [`roter_punkt_im_nebel`](vorschau/weihnachten/roter_punkt_im_nebel_64x16_vorschau.gif) | Weihnachten | Die Maus hat sich im Nebel verlaufen und folgt einem roten Punkt, und als der Nebel fortzieht, ist es die Nase vom Rentier, das sie heimgebracht hat |
+| [`wer_wohnt_im_kalender`](vorschau/weihnachten/wer_wohnt_im_kalender_64x16_vorschau.gif) | Weihnachten | Aus den Türchen vom großen Kalender kommen ein Rüssel, ein Auge und ein Schwänzchen, bis er ganz aufschwingt und der Elefant dahintersteht |
+| [`kugel_wird_kloeppel`](vorschau/weihnachten/kugel_wird_kloeppel_64x16_vorschau.gif) | Weihnachten | Der goldenen Glocke fehlt der Klöppel, da hängt die Maus die rote Kugel vom Christbaum hinein, und sie läutet |
+| [`schlitten_angebunden`](vorschau/weihnachten/schlitten_angebunden_64x16_vorschau.gif) | Weihnachten | Das Rentier zieht vergeblich, denn der Schlitten ist am Baum festgebunden, bis die Maus das Seil durchknabbert |
+| [`hut_mit_weihnachtsmann`](vorschau/weihnachten/hut_mit_weihnachtsmann_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann klettert auf dem weißen Dach in den Schornstein, doch der ist der Hut vom riesigen Schneemann |
+| [`bart_rutscht_herunter`](vorschau/weihnachten/bart_rutscht_herunter_64x16_vorschau.gif) | Weihnachten | Dem Weihnachtsmann mit den braunen Ohren rutscht der Bart herunter, und es ist der Bär, da setzt die Maus sich den Bart auf, und beide lachen |
+| [`teig_schaut_zurueck`](vorschau/weihnachten/teig_schaut_zurueck_64x16_vorschau.gif) | Weihnachten | Die Maus sticht zwei Plätzchen und einen Mond aus, da haben die Löcher Augen und Mund, und der Teig lacht sie an |
+| [`stern_ist_zu_schwer`](vorschau/weihnachten/stern_ist_zu_schwer_64x16_vorschau.gif) | Weihnachten | Der riesige Stern drückt das Bäumchen platt und der mittlere auch, erst mit dem winzigen steht es kerzengerade und strahlt |
+| [`gezeichnete_katze`](vorschau/winter/gezeichnete_katze_64x16_vorschau.gif) | Winter | Die Maus zieht mit den Schlittschuhen eine lange Linie ins Eis, und auf einmal ist es eine Katze, die die Augen aufmacht |
+| [`schneemann_als_wolke`](vorschau/winter/schneemann_als_wolke_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt, steigt mit Hut und Möhre als Wolke auf, schneit sich einen neuen Bauch und setzt sich darauf |
+| [`eule_schaut_hinterher`](vorschau/winter/eule_schaut_hinterher_64x16_vorschau.gif) | Winter | Die riesige Eule schaut der Maus nach, hin und her und immer schneller, bis ihre Augen Kreise drehen |
+| [`eisbaer_als_floss`](vorschau/winter/eisbaer_als_floss_64x16_vorschau.gif) | Winter | Die Eisscholle schmilzt, da legt sich der Eisbär auf den Rücken, und Pinguin und Maus fahren auf seinem Bauch weiter |
+| [`schornstein_wird_haustuer`](vorschau/winter/schornstein_wird_haustuer_64x16_vorschau.gif) | Winter | Es schneit, bis nur noch die Schornsteine herausschauen, da klettert die Maus oben heraus und besucht den Bären |
+| [`schwanz_als_schirm`](vorschau/winter/schwanz_als_schirm_64x16_vorschau.gif) | Winter | Die Maus wird ganz eingeschneit, da hält das Eichhörnchen seinen buschigen Schwanz als Schirm über sie beide |
+| [`schnee_bis_zum_hals`](vorschau/winter/schnee_bis_zum_hals_64x16_vorschau.gif) | Winter | Die winzige Maus steigt mit dem Schnee immer höher, bis sie der Giraffe in die Augen schauen kann |
+| [`null_ist_ein_ei`](vorschau/silvester/null_ist_ein_ei_64x16_vorschau.gif) | Silvester | 3, 2, 1, und die Null ist ein Ei, aus dem um Mitternacht das Küken mit dem Hütchen schlüpft |
+| [`null_ist_eine_blase`](vorschau/silvester/null_ist_eine_blase_64x16_vorschau.gif) | Silvester | Der Fisch bläst Blasen mit 3, 2 und 1, und die leere ist die Null, die oben zum Feuerwerk zerplatzt |
+| [`null_bekommt_ein_gesicht`](vorschau/silvester/null_bekommt_ein_gesicht_64x16_vorschau.gif) | Silvester | Die Maus malt 3, 2, 1 und 0 in die Luft und gibt der Null ein Gesicht, da wird sie zum lachenden Mond |
+| [`torte_zaehlt_mit`](vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif) | Silvester | Der Bär pustet auf der Torte zwei Kerzen aus, die letzte schafft erst die Maus mit einem winzigen Pff |
+| [`schafe_zaehlen_rueckwaerts`](vorschau/silvester/schafe_zaehlen_rueckwaerts_64x16_vorschau.gif) | Silvester | Drei Schafe springen mit 3, 2 und 1 über den Zaun, und mit jedem gehen dem schlafenden Bären die Augen weiter auf |
+| [`baer_ist_zu_nah`](vorschau/silvester/baer_ist_zu_nah_64x16_vorschau.gif) | Silvester | Der Bär drückt auf den Selbstauslöser und rennt los, doch auf dem Silvesterfoto ist nur sein riesiges Gesicht zu sehen |
 
 ## Protokoll der Matrix
 

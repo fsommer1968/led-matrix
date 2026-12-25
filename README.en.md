@@ -2405,6 +2405,27 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`pinguine_springen_herunter`](vorschau/silvester/pinguine_springen_herunter_64x16_vorschau.gif) | New Year's Eve | With every penguin that jumps into the water the number in the sky counts down, only the last one does not dare, then the others hop and call him, and his splash sets off the fireworks |
 | [`maus_troestet_den_hund`](vorschau/silvester/maus_troestet_den_hund_64x16_vorschau.gif) | New Year's Eve | The big dog trembles at every bang, so the tiny mouse climbs onto his head, folds his ears down and holds them tight, and now they watch the fireworks together |
 | [`kueken_im_knallbonbon`](vorschau/silvester/kueken_im_knallbonbon_64x16_vorschau.gif) | New Year's Eve | Bear and mouse tug at a giant Christmas cracker in vain, only with the hare's help does it go bang, confetti rains down, and in the middle stands a tiny chick with a golden crown |
+| [`roter_punkt_im_nebel`](vorschau/weihnachten/roter_punkt_im_nebel_64x16_vorschau.gif) | Christmas | The mouse is lost in the fog and follows a red dot, and when the fog lifts it is the nose of the reindeer that has led her home |
+| [`wer_wohnt_im_kalender`](vorschau/weihnachten/wer_wohnt_im_kalender_64x16_vorschau.gif) | Christmas | A trunk, an eye and a little tail appear behind the doors of the big Advent calendar, until it swings open and the elephant stands there |
+| [`kugel_wird_kloeppel`](vorschau/weihnachten/kugel_wird_kloeppel_64x16_vorschau.gif) | Christmas | The golden bell has no clapper, so the mouse hangs the red bauble from the tree inside, and it rings |
+| [`schlitten_angebunden`](vorschau/weihnachten/schlitten_angebunden_64x16_vorschau.gif) | Christmas | The reindeer pulls in vain because the sleigh is tied to a tree, until the mouse nibbles through the rope |
+| [`hut_mit_weihnachtsmann`](vorschau/weihnachten/hut_mit_weihnachtsmann_64x16_vorschau.gif) | Christmas | Santa climbs into the chimney on the white roof, but it is the hat of a giant snowman |
+| [`bart_rutscht_herunter`](vorschau/weihnachten/bart_rutscht_herunter_64x16_vorschau.gif) | Christmas | The beard of the Santa with brown ears slips down, and it is the bear, so the mouse puts the beard on herself |
+| [`teig_schaut_zurueck`](vorschau/weihnachten/teig_schaut_zurueck_64x16_vorschau.gif) | Christmas | The mouse cuts out two cookies and a moon, and the holes turn into eyes and a mouth, and the dough smiles at her |
+| [`stern_ist_zu_schwer`](vorschau/weihnachten/stern_ist_zu_schwer_64x16_vorschau.gif) | Christmas | The giant star squashes the little tree and so does the medium one, only with the tiny one it stands up straight and shines |
+| [`gezeichnete_katze`](vorschau/winter/gezeichnete_katze_64x16_vorschau.gif) | Winter | The mouse skates one long line into the ice, and suddenly it is a cat that opens its eyes |
+| [`schneemann_als_wolke`](vorschau/winter/schneemann_als_wolke_64x16_vorschau.gif) | Winter | The snowman melts, rises as a cloud with his hat and carrot, snows himself a new belly and sits down on it |
+| [`eule_schaut_hinterher`](vorschau/winter/eule_schaut_hinterher_64x16_vorschau.gif) | Winter | The giant owl watches the mouse run back and forth, faster and faster, until her eyes go round in circles |
+| [`eisbaer_als_floss`](vorschau/winter/eisbaer_als_floss_64x16_vorschau.gif) | Winter | The ice floe melts, so the polar bear lies on his back, and penguin and mouse travel on on his belly |
+| [`schornstein_wird_haustuer`](vorschau/winter/schornstein_wird_haustuer_64x16_vorschau.gif) | Winter | It snows until only the chimneys are showing, so the mouse climbs out at the top and visits the bear |
+| [`schwanz_als_schirm`](vorschau/winter/schwanz_als_schirm_64x16_vorschau.gif) | Winter | The mouse gets covered in snow, so the squirrel holds its bushy tail over both of them like an umbrella |
+| [`schnee_bis_zum_hals`](vorschau/winter/schnee_bis_zum_hals_64x16_vorschau.gif) | Winter | The tiny mouse rises higher and higher with the snow, until she can look the giraffe in the eye |
+| [`null_ist_ein_ei`](vorschau/silvester/null_ist_ein_ei_64x16_vorschau.gif) | New Year's Eve | 3, 2, 1, and the zero is an egg from which a chick with a party hat hatches at midnight |
+| [`null_ist_eine_blase`](vorschau/silvester/null_ist_eine_blase_64x16_vorschau.gif) | New Year's Eve | The fish blows bubbles with 3, 2 and 1, and the empty one is the zero that bursts into fireworks above the sea |
+| [`null_bekommt_ein_gesicht`](vorschau/silvester/null_bekommt_ein_gesicht_64x16_vorschau.gif) | New Year's Eve | The mouse draws 3, 2, 1 and 0 in the air and gives the zero a face, and it becomes the laughing moon |
+| [`torte_zaehlt_mit`](vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif) | New Year's Eve | The bear blows out two candles on the cake, but only the mouse manages the last one with a tiny puff |
+| [`schafe_zaehlen_rueckwaerts`](vorschau/silvester/schafe_zaehlen_rueckwaerts_64x16_vorschau.gif) | New Year's Eve | Three sheep jump the fence with 3, 2 and 1, and with each one the sleeping bear's eyes open a little more |
+| [`baer_ist_zu_nah`](vorschau/silvester/baer_ist_zu_nah_64x16_vorschau.gif) | New Year's Eve | The bear presses the self-timer and runs, but the New Year's photo shows only his giant face |
 
 ## Matrix protocol
 
