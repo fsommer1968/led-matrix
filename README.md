@@ -2477,6 +2477,29 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`streifen_zaehlen_herunter`](vorschau/silvester/streifen_zaehlen_herunter_64x16_vorschau.gif) | Silvester | Die Streifen des Zebras rutschen zu einer 3, einer 2 und einer 1 zusammen, und um Mitternacht leuchten sie in allen Farben |
 | [`vier_zahlen_vier_tiere`](vorschau/silvester/vier_zahlen_vier_tiere_64x16_vorschau.gif) | Silvester | Die 3 ist eine Schlange, die 2 ein Flamingo, die 1 eine Giraffe und die 0 ein eingerollter Kater, und zusammen tanzen sie ins neue Jahr |
 | [`wuerfel_zaehlt_herunter`](vorschau/silvester/wuerfel_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Die Maus schubst den großen Würfel, und er zeigt drei Punkte, dann zwei, dann einen, und bei null macht er die Augen auf und lacht |
+| [`geweih_haengt_voller_socken`](vorschau/weihnachten/geweih_haengt_voller_socken_64x16_vorschau.gif) | Weihnachten | Die Mäuse hängen Socken ans Geweih vom schlafenden Rentier, und der Weihnachtsmann füllt sie |
+| [`zweige_sind_ein_geweih`](vorschau/weihnachten/zweige_sind_ein_geweih_64x16_vorschau.gif) | Weihnachten | Die Maus schmückt zwei kahle Sträucher, doch sie sind das Geweih von einem Rentier unter dem Schnee |
+| [`eine_muetze_fuer_drei`](vorschau/weihnachten/eine_muetze_fuer_drei_64x16_vorschau.gif) | Weihnachten | Der Zipfel vom Bären ist so lang, dass Hase und Maus auch noch darunter passen |
+| [`drei_muetzen_hinter_der_mauer`](vorschau/weihnachten/drei_muetzen_hinter_der_mauer_64x16_vorschau.gif) | Weihnachten | Hinter der Mauer wandern drei Zipfelmützen vorbei, doch heraus kommt ein einziger langer Dackel |
+| [`kleiner_stern_sucht_platz`](vorschau/weihnachten/kleiner_stern_sucht_platz_64x16_vorschau.gif) | Weihnachten | Der kleine Stern findet erst auf dem winzigsten Bäumchen Platz, und da wächst es vor Freude |
+| [`spatzen_wohnen_im_bart`](vorschau/weihnachten/spatzen_wohnen_im_bart_64x16_vorschau.gif) | Weihnachten | Vier frierende Vögel ziehen in den dicken Bart vom Weihnachtsmann ein |
+| [`nase_ist_das_nachtlicht`](vorschau/weihnachten/nase_ist_das_nachtlicht_64x16_vorschau.gif) | Weihnachten | Die Maus fürchtet sich im Dunkeln, da leuchtet ihr das Rentier vor dem Fenster mit der Nase |
+| [`muetze_voller_sterne`](vorschau/weihnachten/muetze_voller_sterne_64x16_vorschau.gif) | Weihnachten | Die Maus fängt fallende Sterne mit der Mütze auf und wirft sie auf den dunklen Christbaum |
+| [`bild_hat_kruemel_am_mund`](vorschau/weihnachten/bild_hat_kruemel_am_mund_64x16_vorschau.gif) | Weihnachten | Ein Keks nach dem anderen verschwindet, denn der Kater auf dem Bild beugt sich aus dem Rahmen |
+| [`kleiner_kopf_grosser_hals`](vorschau/winter/kleiner_kopf_grosser_hals_64x16_vorschau.gif) | Winter | Hinter dem Hügel schaut ein kleiner Kopf hervor, doch darunter kommt eine ganze Giraffe zum Vorschein |
+| [`bank_hat_vier_beine`](vorschau/winter/bank_hat_vier_beine_64x16_vorschau.gif) | Winter | Maus, Küken und Hase setzen sich auf eine verschneite Bank, die ein sehr langer Dackel ist |
+| [`hut_fuer_die_blume`](vorschau/winter/hut_fuer_die_blume_64x16_vorschau.gif) | Winter | Der Schneemann schützt eine frierende Blume mit seinem Hut, und sie wächst mit ihm in die Höhe |
+| [`vier_berge_ein_dino`](vorschau/winter/vier_berge_ein_dino_64x16_vorschau.gif) | Winter | Vier verschneite Berge laufen davon, denn sie sind die Zacken auf dem Rücken von einem Dino |
+| [`schneemann_schmilzt_nicht`](vorschau/winter/schneemann_schmilzt_nicht_64x16_vorschau.gif) | Winter | In der Sonne schmilzt der Schneemann nicht, denn er besteht aus drei Schafen |
+| [`ball_und_mond_vertauscht`](vorschau/winter/ball_und_mond_vertauscht_64x16_vorschau.gif) | Winter | Der Seehund wirft den Ball zu hoch, da landet der Mond auf seiner Nase und der Ball am Himmel |
+| [`wolke_bringt_die_piste`](vorschau/winter/wolke_bringt_die_piste_64x16_vorschau.gif) | Winter | Die kleine Schneewolke der Maus macht die grüne Wiese weiß, und nun kann der Bär rodeln |
+| [`schneemann_laeuft_davon`](vorschau/winter/schneemann_laeuft_davon_64x16_vorschau.gif) | Winter | Der Schneemann steht jedes Mal woanders, denn der Stein unter ihm ist eine Schildkröte |
+| [`feuerwerk_zum_anbeissen`](vorschau/silvester/feuerwerk_zum_anbeissen_64x16_vorschau.gif) | Silvester | Am Himmel leuchten eine Möhre für den Hasen, ein Fisch für den Kater und ein riesiger Käse für die Maus |
+| [`schneegesicht_zaehlt_herunter`](vorschau/silvester/schneegesicht_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Ein Schneemann bekommt beim Herunterzählen drei Haare, zwei Augen, eine Nase und die Null als Mund |
+| [`ballons_werden_feuerwerk`](vorschau/silvester/ballons_werden_feuerwerk_64x16_vorschau.gif) | Silvester | Die Maus lässt drei Luftballons los, und sie werden Blume, Stern und Herz |
+| [`null_fliegt_von_der_schanze`](vorschau/silvester/null_fliegt_von_der_schanze_64x16_vorschau.gif) | Silvester | 3, 2 und 1 rodeln über die Schanze, und die Null fliegt so hoch, dass sie zum Feuerwerk wird |
+| [`pinguin_faehrt_zahlen`](vorschau/silvester/pinguin_faehrt_zahlen_64x16_vorschau.gif) | Silvester | Der Pinguin fährt auf Schlittschuhen 3, 2, 1 und 0 ins Eis, und die Null lacht |
+| [`spatz_frisst_konfetti`](vorschau/silvester/spatz_frisst_konfetti_64x16_vorschau.gif) | Silvester | Der graue Spatz pickt bunten Streusel und wird dabei bunt wie ein Papagei, und die kleinen Spatzen machen es ihm nach |
 
 ## Protokoll der Matrix
 

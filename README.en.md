@@ -2474,6 +2474,29 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`streifen_zaehlen_herunter`](vorschau/silvester/streifen_zaehlen_herunter_64x16_vorschau.gif) | New Year's Eve | The zebra's stripes slide together into a 3, a 2 and a 1, and at midnight they glow in every colour |
 | [`vier_zahlen_vier_tiere`](vorschau/silvester/vier_zahlen_vier_tiere_64x16_vorschau.gif) | New Year's Eve | The 3 is a snake, the 2 a flamingo, the 1 a giraffe and the 0 a curled-up cat, and together they dance into the new year |
 | [`wuerfel_zaehlt_herunter`](vorschau/silvester/wuerfel_zaehlt_herunter_64x16_vorschau.gif) | New Year's Eve | The mouse nudges the big dice, and it shows three dots, then two, then one, and at zero it opens its eyes and laughs |
+| [`geweih_haengt_voller_socken`](vorschau/weihnachten/geweih_haengt_voller_socken_64x16_vorschau.gif) | Christmas | The mice hang stockings on the sleeping reindeer's antlers, and Santa fills them |
+| [`zweige_sind_ein_geweih`](vorschau/weihnachten/zweige_sind_ein_geweih_64x16_vorschau.gif) | Christmas | The mouse decorates two bare bushes, but they are the antlers of a reindeer under the snow |
+| [`eine_muetze_fuer_drei`](vorschau/weihnachten/eine_muetze_fuer_drei_64x16_vorschau.gif) | Christmas | The tip of the bear's hat is so long that hare and mouse fit under it too |
+| [`drei_muetzen_hinter_der_mauer`](vorschau/weihnachten/drei_muetzen_hinter_der_mauer_64x16_vorschau.gif) | Christmas | Three Santa hats pass behind the wall, but out comes one single long dachshund |
+| [`kleiner_stern_sucht_platz`](vorschau/weihnachten/kleiner_stern_sucht_platz_64x16_vorschau.gif) | Christmas | The little star only finds room on the tiniest tree, which grows with joy |
+| [`spatzen_wohnen_im_bart`](vorschau/weihnachten/spatzen_wohnen_im_bart_64x16_vorschau.gif) | Christmas | Four freezing birds move into Santa's big beard |
+| [`nase_ist_das_nachtlicht`](vorschau/weihnachten/nase_ist_das_nachtlicht_64x16_vorschau.gif) | Christmas | The mouse is afraid of the dark, so the reindeer at the window lights the room with its nose |
+| [`muetze_voller_sterne`](vorschau/weihnachten/muetze_voller_sterne_64x16_vorschau.gif) | Christmas | The mouse catches falling stars in its hat and throws them onto the dark Christmas tree |
+| [`bild_hat_kruemel_am_mund`](vorschau/weihnachten/bild_hat_kruemel_am_mund_64x16_vorschau.gif) | Christmas | One cookie after another disappears because the cat in the picture leans out of its frame |
+| [`kleiner_kopf_grosser_hals`](vorschau/winter/kleiner_kopf_grosser_hals_64x16_vorschau.gif) | Winter | A small head peeks over the hill, but underneath a whole giraffe appears |
+| [`bank_hat_vier_beine`](vorschau/winter/bank_hat_vier_beine_64x16_vorschau.gif) | Winter | Mouse, chick and hare sit down on a snowy bench that turns out to be a very long dachshund |
+| [`hut_fuer_die_blume`](vorschau/winter/hut_fuer_die_blume_64x16_vorschau.gif) | Winter | The snowman protects a freezing flower with his hat, and it lifts the hat as it grows |
+| [`vier_berge_ein_dino`](vorschau/winter/vier_berge_ein_dino_64x16_vorschau.gif) | Winter | Four snowy mountains walk away because they are the spikes on a dinosaur's back |
+| [`schneemann_schmilzt_nicht`](vorschau/winter/schneemann_schmilzt_nicht_64x16_vorschau.gif) | Winter | The snowman does not melt in the sun because he is made of three sheep |
+| [`ball_und_mond_vertauscht`](vorschau/winter/ball_und_mond_vertauscht_64x16_vorschau.gif) | Winter | The seal throws its ball too high, so the moon lands on its nose and the ball stays in the sky |
+| [`wolke_bringt_die_piste`](vorschau/winter/wolke_bringt_die_piste_64x16_vorschau.gif) | Winter | The mouse's little snow cloud turns the green meadow white, and now the bear can go sledging |
+| [`schneemann_laeuft_davon`](vorschau/winter/schneemann_laeuft_davon_64x16_vorschau.gif) | Winter | The snowman is in a different place each time because the stone beneath him is a turtle |
+| [`feuerwerk_zum_anbeissen`](vorschau/silvester/feuerwerk_zum_anbeissen_64x16_vorschau.gif) | New Year's Eve | The sky shows a carrot for the hare, a fish for the cat and a giant cheese for the mouse |
+| [`schneegesicht_zaehlt_herunter`](vorschau/silvester/schneegesicht_zaehlt_herunter_64x16_vorschau.gif) | New Year's Eve | A snowman gets three hairs, two eyes, one nose and the zero as its mouth during the countdown |
+| [`ballons_werden_feuerwerk`](vorschau/silvester/ballons_werden_feuerwerk_64x16_vorschau.gif) | New Year's Eve | The mouse lets go of three balloons, and they become a flower, a star and a heart |
+| [`null_fliegt_von_der_schanze`](vorschau/silvester/null_fliegt_von_der_schanze_64x16_vorschau.gif) | New Year's Eve | 3, 2 and 1 sledge over the ski jump, and the zero flies so high that it turns into fireworks |
+| [`pinguin_faehrt_zahlen`](vorschau/silvester/pinguin_faehrt_zahlen_64x16_vorschau.gif) | New Year's Eve | The penguin skates 3, 2, 1 and 0 into the ice, and the zero smiles |
+| [`spatz_frisst_konfetti`](vorschau/silvester/spatz_frisst_konfetti_64x16_vorschau.gif) | New Year's Eve | The grey sparrow pecks at colourful sprinkles and turns as colourful as a parrot, and the little sparrows do the same |
 
 ## Matrix protocol
 
