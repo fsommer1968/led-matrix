@@ -2376,6 +2376,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`maus_tanzt_mit_elefant`](vorschau/silvester/maus_tanzt_mit_elefant_64x16_vorschau.gif) | Silvester | Beim Ball bleiben die Kleinste und der Größte übrig und tanzen zusammen |
 | [`drei_huete_fuer_eine`](vorschau/silvester/drei_huete_fuer_eine_64x16_vorschau.gif) | Silvester | Bei jedem Knall hüpfen die Hütchen einen Kopf weiter, zuletzt sitzen alle auf der Maus |
 | [`raupe_frisst_zahlen`](vorschau/silvester/raupe_frisst_zahlen_64x16_vorschau.gif) | Silvester | Die Raupe frisst 3, 2 und 1, rollt sich zur 0 und wird ein riesiger Schmetterling |
+| [`gar_nicht_allein`](vorschau/weihnachten/gar_nicht_allein_64x16_vorschau.gif) | Weihnachten | die Maus glaubt sich im Dunkeln allein, doch mit jeder Kerze am Adventskranz wird einer mehr sichtbar, zuletzt der Christbaum |
+| [`was_frisst_das_paket`](vorschau/weihnachten/was_frisst_das_paket_64x16_vorschau.gif) | Weihnachten | das Paket mit den zwei Augen wirft Möhre und Käse wieder heraus, erst der Knochen bleibt drin, denn darin sitzt ein Hund |
+| [`koenige_folgen_dem_baum`](vorschau/weihnachten/koenige_folgen_dem_baum_64x16_vorschau.gif) | Weihnachten | die drei Könige laufen dem Stern hinter dem Hügel nach, und der steckt auf dem Christbaum, den der Bär nach Hause trägt |
+| [`zwei_baeume_ein_dach`](vorschau/weihnachten/zwei_baeume_ein_dach_64x16_vorschau.gif) | Weihnachten | zwei Christbäume beugen sich zueinander und machen ein Dach über der eingeschneiten Maus, und oben geht ein Stern an |
+| [`zwei_muetzen_vertauscht`](vorschau/weihnachten/zwei_muetzen_vertauscht_64x16_vorschau.gif) | Weihnachten | die Maus verschwindet unter einer riesigen Mütze, der Elefant hat einen Punkt auf dem Kopf, bis sie tauschen |
+| [`nur_ein_spatz`](vorschau/winter/nur_ein_spatz_64x16_vorschau.gif) | Winter | der verschneite Ast hält alles aus, nur den einen Spatz nicht, und der ganze Schnee rutscht auf den schlafenden Bären |
+| [`zwei_monde_am_fenster`](vorschau/silvester/zwei_monde_am_fenster_64x16_vorschau.gif) | Silvester | zwei Monde blinzeln durchs Fenster, und im Licht des Feuerwerks sind es die Augen einer riesigen Eule |
+| [`bank_ist_die_eins`](vorschau/silvester/bank_ist_die_eins_64x16_vorschau.gif) | Silvester | zum Herunterzählen fehlt die 1, dabei sitzt die Maus längst darauf, denn die gelbe Bank ist die umgefallene 1 |
+| [`mond_als_zifferblatt`](vorschau/silvester/mond_als_zifferblatt_64x16_vorschau.gif) | Silvester | der Turmuhr fehlt das Zifferblatt, da schiebt sich der Mond dahinter, und die Zeiger springen auf zwölf |
+| [`wolke_schluckt_feuerwerk`](vorschau/silvester/wolke_schluckt_feuerwerk_64x16_vorschau.gif) | Silvester | eine Wolke schiebt sich vor das Feuerwerk, die Raketen platzen in ihrem Bauch, und sie schneit lauter bunten Schnee |
 
 ## Protokoll der Matrix
 

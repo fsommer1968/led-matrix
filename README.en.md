@@ -2373,6 +2373,16 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`maus_tanzt_mit_elefant`](vorschau/silvester/maus_tanzt_mit_elefant_64x16_vorschau.gif) | New Year's Eve | At the ball the smallest and the biggest are left over and dance together |
 | [`drei_huete_fuer_eine`](vorschau/silvester/drei_huete_fuer_eine_64x16_vorschau.gif) | New Year's Eve | With every bang the party hats hop one head on, until the mouse wears them all |
 | [`raupe_frisst_zahlen`](vorschau/silvester/raupe_frisst_zahlen_64x16_vorschau.gif) | New Year's Eve | The caterpillar eats 3, 2 and 1, curls into a 0 and becomes a giant butterfly |
+| [`gar_nicht_allein`](vorschau/weihnachten/gar_nicht_allein_64x16_vorschau.gif) | Christmas | the mouse thinks she is alone in the dark, but with every candle on the Advent wreath one more friend appears, and finally the Christmas tree |
+| [`was_frisst_das_paket`](vorschau/weihnachten/was_frisst_das_paket_64x16_vorschau.gif) | Christmas | the parcel with two eyes throws out the carrot and the cheese, only the bone stays in, because there is a dog inside |
+| [`koenige_folgen_dem_baum`](vorschau/weihnachten/koenige_folgen_dem_baum_64x16_vorschau.gif) | Christmas | the three kings follow the star behind the hill, and it sits on the Christmas tree the bear is carrying home |
+| [`zwei_baeume_ein_dach`](vorschau/weihnachten/zwei_baeume_ein_dach_64x16_vorschau.gif) | Christmas | two Christmas trees lean together to make a roof over the snowed-in mouse, and a star lights up at the top |
+| [`zwei_muetzen_vertauscht`](vorschau/weihnachten/zwei_muetzen_vertauscht_64x16_vorschau.gif) | Christmas | the mouse vanishes under a giant hat while the elephant wears a dot, until they swap |
+| [`nur_ein_spatz`](vorschau/winter/nur_ein_spatz_64x16_vorschau.gif) | Winter | the snowy branch can bear everything except one little sparrow, and all the snow slides onto the sleeping bear |
+| [`zwei_monde_am_fenster`](vorschau/silvester/zwei_monde_am_fenster_64x16_vorschau.gif) | New Year's Eve | two moons blink through the window, and in the light of the fireworks they turn out to be the eyes of a giant owl |
+| [`bank_ist_die_eins`](vorschau/silvester/bank_ist_die_eins_64x16_vorschau.gif) | New Year's Eve | the countdown is missing its 1, but the mouse is already sitting on it, because the yellow bench is the fallen 1 |
+| [`mond_als_zifferblatt`](vorschau/silvester/mond_als_zifferblatt_64x16_vorschau.gif) | New Year's Eve | the tower clock has lost its face, so the moon slides behind it and the hands jump to twelve |
+| [`wolke_schluckt_feuerwerk`](vorschau/silvester/wolke_schluckt_feuerwerk_64x16_vorschau.gif) | New Year's Eve | a cloud slides in front of the fireworks, the rockets burst in its belly, and it snows in every colour |
 
 ## Matrix protocol
 
