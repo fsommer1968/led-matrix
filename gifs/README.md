@@ -2402,6 +2402,570 @@ Ein Weihnachtszug mit Dampflok und drei bunt beleuchteten Wagen fährt durch die
 Ob die Laterne nach Eis schmeckt? Die Zunge klebt fest, Opa hilft mit warmem Wasser – und probiert es dann selbst.  
 *Does the lamp post taste of ice? The tongue sticks fast, grandpa helps with warm water – and then tries it himself.*
 
+**[`schulterwurf`](winter/schulterwurf_64x16.gif)** · 194.3 KB · [Vorschau / preview](../vorschau/winter/schulterwurf_64x16_vorschau.gif)  
+Das Kind schippt Schnee über die Schulter, hinter ihm wächst ein riesiger Schneemann, beim Umdrehen plumpst es vor Schreck in den Schnee.  
+*The child shovels snow over its shoulder, a giant snowman grows behind it, and when it turns round it plops into the snow in fright.*
+
+**[`nordlichtrutsche`](winter/nordlichtrutsche_64x16.gif)** · 203.2 KB · [Vorschau / preview](../vorschau/winter/nordlichtrutsche_64x16_vorschau.gif)  
+Ein Pinguin lässt sich vom Nordlicht hinauftragen und rutscht auf dem Bauch den Lichtbogen hinunter.  
+*A penguin rides the northern lights up and belly-slides down the glowing arc.*
+
+**[`abgehaengt`](winter/abgehaengt_64x16.gif)** · 205.1 KB · [Vorschau / preview](../vorschau/winter/abgehaengt_64x16_vorschau.gif)  
+Der Schlitten löst sich, das Pferd trabt allein weiter, merkt es und holt Opa wieder ab.  
+*The sleigh comes loose, the horse trots on alone, notices and comes back for Grandpa.*
+
+**[`mausesprung`](winter/mausesprung_64x16.gif)** · 195.8 KB · [Vorschau / preview](../vorschau/winter/mausesprung_64x16_vorschau.gif)  
+Der Fuchs springt kopfüber in den Schnee, die Maus schaut aus einem anderen Loch.  
+*The fox dives head-first into the snow while the mouse peeks out of another hole.*
+
+**[`futterraufe`](winter/futterraufe_64x16.gif)** · 198.9 KB · [Vorschau / preview](../vorschau/winter/futterraufe_64x16_vorschau.gif)  
+Reh, Hase und Eichhörnchen fressen an der Futterraufe und erstarren, als Opa zurückschaut.  
+*Deer, hare and squirrel feed at the hay rack and freeze when Grandpa looks back.*
+
+**[`ohren_im_schnee`](winter/ohren_im_schnee_64x16.gif)** · 198.8 KB · [Vorschau / preview](../vorschau/winter/ohren_im_schnee_64x16_vorschau.gif)  
+Der Fuchs schleicht sich an zwei weiße Öhrchen im Schnee an, da erhebt sich darunter ein riesiger Eisbär.  
+*The fox sneaks up on two little white ears in the snow when a huge polar bear rises beneath them.*
+
+**[`sternball`](winter/sternball_64x16.gif)** · 200.2 KB · [Vorschau / preview](../vorschau/winter/sternball_64x16_vorschau.gif)  
+Ein Stern fällt vom Himmel, die Robbe balanciert ihn auf der Nase und wirft ihn zurück an seinen Platz.  
+*A star falls from the sky, the seal balances it on its nose and tosses it back to its place.*
+
+**[`schneekatze`](winter/schneekatze_64x16.gif)** · 199.3 KB · [Vorschau / preview](../vorschau/winter/schneekatze_64x16_vorschau.gif)  
+Die Kinder bauen eine Katze aus Schnee, der Kater erschrickt erst und schmiegt sich dann an seine neue Freundin.  
+*The children build a cat out of snow, the tomcat is startled at first and then snuggles up to his new friend.*
+
+**[`wanderhuegel`](winter/wanderhuegel_64x16.gif)** · 199.0 KB · [Vorschau / preview](../vorschau/winter/wanderhuegel_64x16_vorschau.gif)  
+Der Hund verfolgt einen wandernden Schneehügel, darin steckt ein Maulwurf und setzt ihm ein Schneehäubchen auf die Nase.  
+*The dog chases a wandering mound of snow, inside is a mole who puts a little snow cap on its nose.*
+
+**[`hasenherz`](winter/hasenherz_64x16.gif)** · 201.3 KB · [Vorschau / preview](../vorschau/winter/hasenherz_64x16_vorschau.gif)  
+Zwei Hasen hoppeln beleidigt in weiten Bögen auseinander, unten treffen sie sich Nase an Nase, und ihre Spuren ergeben ein großes Herz.  
+*Two sulking hares hop apart in wide arcs, meet nose to nose at the bottom, and their tracks form one big heart.*
+
+**[`ochs_am_berg`](winter/ochs_am_berg_64x16.gif)** · 192.5 KB · [Vorschau / preview](../vorschau/winter/ochs_am_berg_64x16_vorschau.gif)  
+Das Kind zählt an der Tanne, der Hase schleicht heran und erstarrt bei jedem Umdrehen, doch der Schneemann tippt es als Erster an.  
+*A child counts facing the fir tree, the hare sneaks up and freezes at every turn, but it is the snowman who tags the child first.*
+
+**[`eiswippe`](winter/eiswippe_64x16.gif)** · 191.4 KB · [Vorschau / preview](../vorschau/winter/eiswippe_64x16_vorschau.gif)  
+Links sitzt der dicke Eisbär auf der Wippe, drei Mäuse richten nichts aus, erst ein winziges Rotkehlchen hebt ihn in die Höhe.  
+*The big polar bear sits on one end of the seesaw, three mice cannot budge him, but one tiny robin lifts him into the air.*
+
+**[`berg_niest`](winter/berg_niest_64x16.gif)** · 204.3 KB · [Vorschau / preview](../vorschau/winter/berg_niest_64x16_vorschau.gif)  
+Eine Schneeflocke kitzelt den großen Berg an der Nase, er niest, und sein ganzer Schnee landet als viel zu hohe Mütze auf dem kleinen Berg gegenüber.  
+*A snowflake tickles the big mountain's nose, he sneezes, and all his snow lands as a far too tall hat on the little mountain opposite.*
+
+**[`eisschwan`](winter/eisschwan_64x16.gif)** · 210.2 KB · [Vorschau / preview](../vorschau/winter/eisschwan_64x16_vorschau.gif)  
+Das Kind klopft aus einem Eisblock einen Schwan, da landet ein echter daneben, verneigt sich, und die beiden Hälse bilden ein leuchtendes Herz.  
+*A child chips a swan out of an ice block, then a real one lands beside it, bows, and the two necks form a glowing heart.*
+
+**[`schafpulli`](winter/schafpulli_64x16.gif)** · 193.8 KB · [Vorschau / preview](../vorschau/winter/schafpulli_64x16_vorschau.gif)  
+Oma strickt mit dem Faden geradewegs vom Schaf, das mit jeder Reihe dünner wird, bis es nackt bibbert und den Ringelpullover angezogen bekommt.  
+*Grandma knits with yarn straight from the sheep, which gets thinner with every row until it shivers naked and is given the striped sweater.*
+
+**[`hauchherz`](winter/hauchherz_64x16.gif)** · 201.7 KB · [Vorschau / preview](../vorschau/winter/hauchherz_64x16_vorschau.gif)  
+Das Kind malt ein halbes Herz in den Hauch auf der Fensterscheibe, und der Schneemann draußen malt mit seinem Zweigarm die andere Hälfte dazu.  
+*The child draws half a heart in the breath on the window pane, and the snowman outside adds the other half with his twig arm.*
+
+**[`igelbommel`](winter/igelbommel_64x16.gif)** · 216.3 KB · [Vorschau / preview](../vorschau/winter/igelbommel_64x16_vorschau.gif)  
+An den Stacheln des Igels zerreißt jede Mütze, da steckt ihm das Kind auf jeden Stachel einen bunten Bommel, und er kugelt davon.  
+*Every hat tears on the hedgehog's spines, so the child puts a colourful pompom on each spine and he rolls off happily.*
+
+**[`kissenschlacht`](winter/kissenschlacht_64x16.gif)** · 203.6 KB · [Vorschau / preview](../vorschau/winter/kissenschlacht_64x16_vorschau.gif)  
+Zwei Wolken machen eine Kissenschlacht, die Federn fallen als dicker Schnee aufs Dorf, bis beide auf ihren Kissen einschlafen.  
+*Two clouds have a pillow fight, the feathers fall on the village as thick snow, until both fall asleep on their pillows.*
+
+**[`pirouettenbohrer`](winter/pirouettenbohrer_64x16.gif)** · 204.1 KB · [Vorschau / preview](../vorschau/winter/pirouettenbohrer_64x16_vorschau.gif)  
+Der Pinguin dreht eine Pirouette, schneller und schneller, bis er sich durch das Eis bohrt, und taucht daneben ganz schwindelig mit einem Fisch im Schnabel wieder auf.  
+*A penguin spins a pirouette faster and faster until it drills through the ice, then pops up dizzy next door with a fish in its beak.*
+
+**[`affenbad`](winter/affenbad_64x16.gif)** · 216.1 KB · [Vorschau / preview](../vorschau/winter/affenbad_64x16_vorschau.gif)  
+Der Affe sitzt im dampfenden Bad, der Schnee auf seinem Kopf wächst zu einem Turm, und als sich noch ein Vogel daraufsetzt, geht er unter.  
+*A monkey sits in a steaming bath while snow piles up on its head, and when a bird lands on top it goes under.*
+
+**[`riesenspur`](winter/riesenspur_64x16.gif)** · 195.6 KB · [Vorschau / preview](../vorschau/winter/riesenspur_64x16_vorschau.gif)  
+Der Wanderer folgt mit schlotternden Knien riesigen Fußspuren um den Felsen, dort stapft eine winzige Maus in viel zu großen Schneeschuhen.  
+*A hiker follows giant footprints around the rock with trembling knees and finds a tiny mouse in far too big snowshoes.*
+
+**[`eulenschal`](winter/eulenschal_64x16.gif)** · 209.4 KB · [Vorschau / preview](../vorschau/winter/eulenschal_64x16_vorschau.gif)  
+Die Eule dreht einfach den Kopf rundherum und wickelt sich so den langen Schal um, bis auch die Maus mit drinsteckt.  
+*The owl simply spins its head and winds the long scarf around itself until the mouse is wrapped up too.*
+
+**[`schollenklavier`](winter/schollenklavier_64x16.gif)** · 211.6 KB · [Vorschau / preview](../vorschau/winter/schollenklavier_64x16_vorschau.gif)  
+Der Pinguin spielt auf fünf Eisschollen Klavier, und den tiefsten Ton bläst der Wal.  
+*The penguin plays the piano on five ice floes, and the whale blows the deepest note.*
+
+**[`schneehai`](winter/schneehai_64x16.gif)** · 202.9 KB · [Vorschau / preview](../vorschau/winter/schneehai_64x16_vorschau.gif)  
+Eine Haifischflosse zieht Kreise im tiefen Schnee, doch darunter steckt nur der kleine Hund.  
+*A shark fin circles through the deep snow, but underneath is only the little dog.*
+
+**[`kuehlschrankparty`](winter/kuehlschrankparty_64x16.gif)** · 200.5 KB · [Vorschau / preview](../vorschau/winter/kuehlschrankparty_64x16_vorschau.gif)  
+Im Kühlschrank feiern Pinguine und ein Eisbär, und das Kind steigt einfach zu ihnen hinein.  
+*Penguins and a polar bear are partying in the fridge, and the child simply climbs in with them.*
+
+**[`schneewand`](winter/schneewand_64x16.gif)** · 200.5 KB · [Vorschau / preview](../vorschau/winter/schneewand_64x16_vorschau.gif)  
+Hund, Kind, Hase und Bär springen durch die Schneewand und hinterlassen Löcher in ihrer eigenen Form.  
+*Dog, child, hare and bear jump through the wall of snow, each leaving a hole in their own shape.*
+
+**[`schalwurm`](winter/schalwurm_64x16.gif)** · 206.6 KB · [Vorschau / preview](../vorschau/winter/schalwurm_64x16_vorschau.gif)  
+Das Rotkehlchen zieht und zieht an einem roten Wurm, doch der ist der Schal des verschlafenen Bären.  
+*The robin pulls and pulls at a red worm, but it is the scarf of a very sleepy bear.*
+
+**[`sonnenschnur`](winter/sonnenschnur_64x16.gif)** · 213.5 KB · [Vorschau / preview](../vorschau/winter/sonnenschnur_64x16_vorschau.gif)  
+Der müde Eisbär knipst die Sonne an ihrer Schnur aus, der Pinguin knipst sie wieder an, bis sie selbst einschläft.  
+*The tired polar bear switches the sun off by its cord, the penguin switches it on again, until the sun falls asleep itself.*
+
+**[`spurenbild`](winter/spurenbild_64x16.gif)** · 206.2 KB · [Vorschau / preview](../vorschau/winter/spurenbild_64x16_vorschau.gif)  
+Maus, Hase und Hund malen mit ihren Spuren ein riesiges lachendes Gesicht in den Schnee.  
+*Mouse, hare and dog draw a huge smiling face in the snow with their tracks.*
+
+**[`faultierschaukel`](winter/faultierschaukel_64x16.gif)** · 211.9 KB · [Vorschau / preview](../vorschau/winter/faultierschaukel_64x16_vorschau.gif)  
+Das Faultier wird zur Hängematte für zwei Mäuse und deckt sie mit seinen langen Armen zu.  
+*The sloth becomes a hammock for two mice and tucks them in with its long arms.*
+
+**[`regenbogenrutsche`](winter/regenbogenrutsche_64x16.gif)** · 195.9 KB · [Vorschau / preview](../vorschau/winter/regenbogenrutsche_64x16_vorschau.gif)  
+Weiße Schafe rutschen den Regenbogen hinunter und werden bunt, das schwarze wird geringelt.  
+*White sheep slide down the rainbow and turn colourful, the black one ends up striped.*
+
+**[`tukannase`](winter/tukannase_64x16.gif)** · 205.4 KB · [Vorschau / preview](../vorschau/winter/tukannase_64x16_vorschau.gif)  
+Der Hase frisst die Möhrennase, da leiht der Tukan dem Schneemann seinen bunten Schnabel.  
+*The hare eats the carrot nose, so the toucan lends the snowman its colourful beak.*
+
+**[`reissverschluss`](winter/reissverschluss_64x16.gif)** · 209.1 KB · [Vorschau / preview](../vorschau/winter/reissverschluss_64x16_vorschau.gif)  
+Die Maus zieht einen Reißverschluss im Schnee auf, und darunter schläft der Bär schon im grünen Frühling.  
+*The mouse opens a zip in the snow, and underneath the bear is already asleep in green spring.*
+
+**[`wanderloch`](winter/wanderloch_64x16.gif)** · 211.5 KB · [Vorschau / preview](../vorschau/winter/wanderloch_64x16_vorschau.gif)  
+Der Pinguin klemmt sich sein Eisloch unter den Flügel, legt es woanders hin und zieht es hinter sich zu.  
+*The penguin tucks his ice hole under his wing, puts it down elsewhere and pulls it shut behind him.*
+
+**[`windhose`](winter/windhose_64x16.gif)** · 223.3 KB · [Vorschau / preview](../vorschau/winter/windhose_64x16_vorschau.gif)  
+Ein kleiner Wirbelwind leiht sich Hose und Hut von der Wäscheleine und tanzt damit durch den Schnee.  
+*A little whirlwind borrows trousers and a hat from the washing line and dances through the snow.*
+
+**[`gaensepfeil`](winter/gaensepfeil_64x16.gif)** · 207.6 KB · [Vorschau / preview](../vorschau/winter/gaensepfeil_64x16_vorschau.gif)  
+Die Wildgänse bilden am Himmel einen Pfeil, der auf die verlorene Kleine zeigt, und mit ihr zusammen ein Herz.  
+*The wild geese form an arrow in the sky pointing at the lost little one, and together with her a heart.*
+
+**[`sonnenangler`](winter/sonnenangler_64x16.gif)** · 210.7 KB · [Vorschau / preview](../vorschau/winter/sonnenangler_64x16_vorschau.gif)  
+Der Pinguin wirft in der Polarnacht seine Angel hinter den Horizont und zieht die verdutzte Sonne herauf.  
+*In the polar night the penguin casts his line beyond the horizon and pulls up the astonished sun.*
+
+**[`igelkuschel`](winter/igelkuschel_64x16.gif)** · 220.9 KB · [Vorschau / preview](../vorschau/winter/igelkuschel_64x16_vorschau.gif)  
+Zwei frierende Igel piksen sich beim Kuscheln, bis ihnen die Maus dicke Bommelmützen über die Stacheln wirft.  
+*Two freezing hedgehogs prick each other until the mouse tosses thick bobble hats over their spines.*
+
+**[`schneeraupe`](winter/schneeraupe_64x16.gif)** · 211.6 KB · [Vorschau / preview](../vorschau/winter/schneeraupe_64x16_vorschau.gif)  
+Die Schneekugeln sind zu schwer zum Stapeln, also legt das Kind sie in eine Reihe und reitet auf der Schneeraupe davon.  
+*The snowballs are too heavy to stack, so the child lines them up and rides away on a snow caterpillar.*
+
+**[`wolkenleine`](winter/wolkenleine_64x16.gif)** · 216.2 KB · [Vorschau / preview](../vorschau/winter/wolkenleine_64x16_vorschau.gif)  
+Eine kleine Schneewolke an der Leine hält wie ein Hund an jedem Pfosten und schneit am Ende den echten Hund ein.  
+*A little snow cloud on a leash stops at every post like a dog and finally snows the real dog white.*
+
+**[`rauchzeichen`](winter/rauchzeichen_64x16.gif)** · 210.2 KB · [Vorschau / preview](../vorschau/winter/rauchzeichen_64x16_vorschau.gif)  
+Zwei Häuser schicken sich Kringel und Sterne aus dem Schornstein, bis aus zwei Hälften ein großes Herz wird.  
+*Two houses send each other smoke rings and stars until two halves become one big heart.*
+
+**[`roentgenbild`](winter/roentgenbild_64x16.gif)** · 215.0 KB · [Vorschau / preview](../vorschau/winter/roentgenbild_64x16_vorschau.gif)  
+Dem Schneemann rumpelt der Bauch, der Röntgenschirm der Eule zeigt darin ein schlafendes Mäuschen im Bett.  
+*The snowman's tummy rumbles and the owl's X-ray screen shows a little mouse asleep in bed inside.*
+
+**[`zweigarme`](winter/zweigarme_64x16.gif)** · 212.2 KB · [Vorschau / preview](../vorschau/winter/zweigarme_64x16_vorschau.gif)  
+Die Zweigarme des Schneemanns treiben Blätter und Blüten, er schmilzt lächelnd, und zwei blühende Bäumchen bleiben zurück.  
+*The snowman's twig arms sprout leaves and blossoms; he melts with a smile and leaves two flowering trees.*
+
+**[`pfannkuchenmond`](winter/pfannkuchenmond_64x16.gif)** · 210.5 KB · [Vorschau / preview](../vorschau/winter/pfannkuchenmond_64x16_vorschau.gif)  
+Bär wirft den Pfannkuchen so hoch, dass er am Himmel hängen bleibt und dafür der Mond in der Pfanne liegt.  
+*A bear tosses his pancake so high that it sticks to the sky and the moon lands in the pan instead.*
+
+**[`schwarmfisch`](winter/schwarmfisch_64x16.gif)** · 186.9 KB · [Vorschau / preview](../vorschau/winter/schwarmfisch_64x16_vorschau.gif)  
+Kleine Fische werden gejagt und bilden zusammen einen riesigen Fisch, vor dem der große flieht.  
+*Hunted little fish form one giant fish together, and the big one flees.*
+
+**[`bettmonster`](winter/bettmonster_64x16.gif)** · 193.3 KB · [Vorschau / preview](../vorschau/winter/bettmonster_64x16_vorschau.gif)  
+Unter dem Bett leuchten zwei Augen, doch das Monster friert nur, das Kind hebt die Decke, und beide schlafen ein.  
+*Two eyes glow under the bed, but the monster is only cold; the child lifts the blanket and both fall asleep.*
+
+**[`eisbogen`](winter/eisbogen_64x16.gif)** · 188.7 KB · [Vorschau / preview](../vorschau/winter/eisbogen_64x16_vorschau.gif)  
+Der Wasserstrahl des Elefanten gefriert in der Luft zum Bogen, und die Mäuse rutschen darauf hinunter.  
+*The elephant's jet of water freezes into an arch in mid-air, and the mice slide down it.*
+
+**[`baumrunde`](winter/baumrunde_64x16.gif)** · 218.9 KB · [Vorschau / preview](../vorschau/winter/baumrunde_64x16_vorschau.gif)  
+Der Fuchs jagt den Hasen um den Baum, der Hase setzt sich hin, und der Fuchs beißt in den eigenen Schwanz.  
+*The fox chases the hare round the tree, the hare sits down, and the fox bites his own tail.*
+
+**[`fiebermond`](winter/fiebermond_64x16.gif)** · 161.9 KB · [Vorschau / preview](../vorschau/winter/fiebermond_64x16_vorschau.gif)  
+Der Mond hat Fieber, das Kind legt ihm einen Schneeball auf die Stirn, und er strahlt wieder.  
+*The moon has a fever, the child puts a snowball on its forehead, and it shines again.*
+
+**[`ruesselkanne`](winter/ruesselkanne_64x16.gif)** · 164.4 KB · [Vorschau / preview](../vorschau/winter/ruesselkanne_64x16_vorschau.gif)  
+Im Dampf schenkt eine riesige Teekanne den Mäusen ein, dann zeigt sich, dass sie ein Elefant ist.  
+*A giant teapot pours for the mice in the steam, then it turns out to be an elephant.*
+
+**[`huehnerfuchs`](winter/huehnerfuchs_64x16.gif)** · 201.0 KB · [Vorschau / preview](../vorschau/winter/huehnerfuchs_64x16_vorschau.gif)  
+Der Fuchs schleicht in den Hühnerstall, doch die frierenden Hennen kuscheln sich an seinen warmen Pelz.  
+*The fox sneaks into the henhouse, but the freezing hens snuggle up to his warm fur.*
+
+**[`schneeballfresser`](winter/schneeballfresser_64x16.gif)** · 196.4 KB · [Vorschau / preview](../vorschau/winter/schneeballfresser_64x16_vorschau.gif)  
+Der Schneemann schluckt jeden Schneeball und wird immer dicker, bis alles auf einmal wieder herauskommt.  
+*The snowman swallows every snowball and gets fatter and fatter until they all come out again at once.*
+
+**[`schneekraehe`](winter/schneekraehe_64x16.gif)** · 185.9 KB · [Vorschau / preview](../vorschau/winter/schneekraehe_64x16_vorschau.gif)  
+Drei Krähen stibitzen Hut, Möhre und Schal, bauen sich eine Schneekrähe und bringen dem Schneemann zum Dank eine Feder.  
+*Three crows steal hat, carrot and scarf, build themselves a snow crow and bring the snowman a feather in return.*
+
+**[`eiswuerfelhenne`](winter/eiswuerfelhenne_64x16.gif)** · 202.1 KB · [Vorschau / preview](../vorschau/winter/eiswuerfelhenne_64x16_vorschau.gif)  
+Vor lauter Kälte legt die Henne Eiswürfel statt Eier, und die Küken bauen daraus ein Iglu.  
+*It is so cold that the hen lays ice cubes instead of eggs, and the chicks build an igloo from them.*
+
+**[`handschuhvogel`](winter/handschuhvogel_64x16.gif)** · 200.6 KB · [Vorschau / preview](../vorschau/winter/handschuhvogel_64x16_vorschau.gif)  
+Die verlorenen roten Handschuhe flattern wie ein Vogel über die Tannen dem frierenden Kind nach.  
+*The lost red mittens flutter over the fir trees like a bird, following the freezing child.*
+
+**[`gugelhupfmann`](winter/gugelhupfmann_64x16.gif)** · 196.5 KB · [Vorschau / preview](../vorschau/winter/gugelhupfmann_64x16_vorschau.gif)  
+Der Schneemann schmilzt in eine Kuchenform, friert über Nacht wieder fest und ist nun ein Gugelhupf.  
+*The snowman melts into a cake tin, freezes again overnight and is now a ring cake.*
+
+**[`wolfspuste`](winter/wolfspuste_64x16.gif)** · 187.7 KB · [Vorschau / preview](../vorschau/winter/wolfspuste_64x16_vorschau.gif)  
+Der Wolf pustet zwei Häuser weg, doch vor dem Iglu friert er selbst fest.  
+*The wolf blows two houses away but freezes solid in front of the igloo.*
+
+**[`schrankenmaus`](winter/schrankenmaus_64x16.gif)** · 178.0 KB · [Vorschau / preview](../vorschau/winter/schrankenmaus_64x16_vorschau.gif)  
+Alle warten an der Bahnschranke auf den großen Zug, und es kommt die Maus mit ihrer Spielzeuglok.  
+*Everyone waits at the level crossing for the big train, and along comes the mouse on her toy engine.*
+
+**[`blindekuh`](winter/blindekuh_64x16.gif)** · 193.8 KB · [Vorschau / preview](../vorschau/winter/blindekuh_64x16_vorschau.gif)  
+Die Kuh sucht mit verbundenen Augen die drei Mäuse, die längst auf ihrem Rücken sitzen.  
+*The blindfolded cow looks for three mice who have been sitting on her back all along.*
+
+**[`zauberfass`](winter/zauberfass_64x16.gif)** · 191.2 KB · [Vorschau / preview](../vorschau/winter/zauberfass_64x16_vorschau.gif)  
+Der Bernhardiner zieht aus seinem Fässchen Tasse, Lehnstuhl, Lampe und einen ganzen Kaminofen.  
+*The St Bernard pulls a cup, an armchair, a lamp and a whole stove out of his little barrel.*
+
+**[`puderzuckerberg`](winter/puderzuckerberg_64x16.gif)** · 183.8 KB · [Vorschau / preview](../vorschau/winter/puderzuckerberg_64x16_vorschau.gif)  
+Der Schnee schmeckt süß, denn die Maus sitzt auf einem Kuchen unter einem riesigen Sieb.  
+*The snow tastes sweet, because the mouse is sitting on a cake under a giant sieve.*
+
+**[`fernbedienung`](winter/fernbedienung_64x16.gif)** · 194.9 KB · [Vorschau / preview](../vorschau/winter/fernbedienung_64x16_vorschau.gif)  
+Mit der Fernbedienung hält das Kind den Winter an und spult ihn zurück, bis der Hund sie sich schnappt.  
+*With a remote control the child pauses and rewinds winter, until the dog grabs it.*
+
+**[`igluofen`](winter/igluofen_64x16.gif)** · 186.9 KB · [Vorschau / preview](../vorschau/winter/igluofen_64x16_vorschau.gif)  
+Der Ofen im Iglu ist so warm, dass das Iglu schmilzt, und die Pinguine sitzen mit der Robbe im warmen Schmelzwasser wie in der Badewanne.  
+*The stove makes the igloo so warm that it melts, and the penguins and the seal sit in the warm water as if in a bathtub.*
+
+**[`zaubertafel`](winter/zaubertafel_64x16.gif)** · 185.2 KB · [Vorschau / preview](../vorschau/winter/zaubertafel_64x16_vorschau.gif)  
+Auf der Zaubertafel schmilzt der gezeichnete Schneemann unter der gezeichneten Sonne, nach dem Schütteln bekommt er einen Sonnenschirm.  
+*On the magic drawing board the drawn snowman melts under the drawn sun, and after a good shake he gets a parasol.*
+
+**[`himmelswippe`](winter/himmelswippe_64x16.gif)** · 188.4 KB · [Vorschau / preview](../vorschau/winter/himmelswippe_64x16_vorschau.gif)  
+Sonne und Mond wippen Tag und Nacht herbei, immer schneller, bis die Maus sich in die Mitte stellt und der Himmel rosa leuchtet.  
+*The sun and the moon seesaw between day and night, faster and faster, until the mouse stands in the middle and the sky glows pink.*
+
+**[`haengematte`](winter/haengematte_64x16.gif)** · 156.9 KB · [Vorschau / preview](../vorschau/winter/haengematte_64x16_vorschau.gif)  
+Hase, Bär und Elefant liegen in der Hängematte, und sie hält, bis sich eine einzige winzige Schneeflocke dazusetzt.  
+*Hare, bear and elephant lie in the hammock and it holds, until a single tiny snowflake joins them.*
+
+**[`radiergummi`](winter/radiergummi_64x16.gif)** · 178.1 KB · [Vorschau / preview](../vorschau/winter/radiergummi_64x16_vorschau.gif)  
+Der Bleistift malt, der Radiergummi rubbelt alles weg, bis aus der wütend dunkel gekritzelten Seite eine weiße Winternacht wird.  
+*The pencil draws and the eraser rubs it all out, until the angrily scribbled page turns into a white winter night.*
+
+**[`kajakrolle`](winter/kajakrolle_64x16.gif)** · 177.8 KB · [Vorschau / preview](../vorschau/winter/kajakrolle_64x16_vorschau.gif)  
+Der Pinguin kentert dreimal mit dem Kajak, erst kommt er mit einem Fisch wieder hoch, dann mit einem Krebs auf dem Kopf, und beim dritten Mal sitzt die Robbe darin.  
+*The penguin capsizes his kayak three times, first he comes up with a fish, then with a crab on his head, and the third time the seal is sitting in it.*
+
+**[`eulenschraube`](winter/eulenschraube_64x16.gif)** · 177.5 KB · [Vorschau / preview](../vorschau/winter/eulenschraube_64x16_vorschau.gif)  
+Die Maus läuft rund um die Eule, bis deren Hals verdreht ist wie eine Schraube, da wirbelt der Kopf zurück, und die Eule hebt ab wie ein Hubschrauber.  
+*The mouse runs round the owl until its neck is twisted like a screw, then the head whirls back and the owl takes off like a helicopter.*
+
+**[`flacher_teller`](winter/flacher_teller_64x16.gif)** · 174.1 KB · [Vorschau / preview](../vorschau/winter/flacher_teller_64x16_vorschau.gif)  
+Aus dem flachen Teller kann der Storch nicht trinken und aus der hohen Vase nicht der Fuchs, da bringt die Maus zwei Strohhalme.  
+*The stork cannot drink from the flat plate nor the fox from the tall vase, so the mouse brings two straws.*
+
+**[`plattkater`](winter/plattkater_64x16.gif)** · 176.9 KB · [Vorschau / preview](../vorschau/winter/plattkater_64x16_vorschau.gif)  
+Ein riesiger Schneeball rollt den Kater platt wie Papier, die Maus pumpt ihn wieder auf, aber zu weit, und er saust wie ein Luftballon durch die Gegend.  
+*A giant snowball rolls the cat flat as paper, the mouse pumps him up again, but too far, and he whizzes around like a balloon.*
+
+**[`chilinase`](winter/chilinase_64x16.gif)** · 175.7 KB · [Vorschau / preview](../vorschau/winter/chilinase_64x16_vorschau.gif)  
+Der Hase klaut dem Schneemann immer wieder die Möhrennase, da steckt der sich eine Chilischote ins Gesicht, und der Hase springt feuerrot kopfüber in den Schnee.  
+*The hare keeps stealing the snowman's carrot nose, so the snowman puts on a chilli pepper, and the hare dives bright red head first into the snow.*
+
+**[`zitronengesicht`](winter/zitronengesicht_64x16.gif)** · 174.7 KB · [Vorschau / preview](../vorschau/winter/zitronengesicht_64x16_vorschau.gif)  
+Der Kater beißt in die Zitrone, und sein ganzer Kopf schrumpft zusammen, die Maus isst sie seelenruhig auf, und vom Zuschauen zieht es ihm das Gesicht noch einmal zusammen.  
+*The cat bites into a lemon and his whole head shrivels up, the mouse calmly eats the rest, and just watching makes his face pucker all over again.*
+
+**[`rabenkrug`](winter/rabenkrug_64x16.gif)** · 172.3 KB · [Vorschau / preview](../vorschau/winter/rabenkrug_64x16_vorschau.gif)  
+Der durstige Rabe wirft Steine in den Krug, bis das Wasser oben steht, da springt ein Frosch im Schwimmring hinein und trinkt ihm alles mit dem Strohhalm weg.  
+*The thirsty raven drops stones into the jug until the water reaches the top, then a frog in a swim ring jumps in and drinks it all through a straw.*
+
+**[`laufgondel`](winter/laufgondel_64x16.gif)** · 179.8 KB · [Vorschau / preview](../vorschau/winter/laufgondel_64x16_vorschau.gif)  
+Der Bär ist so schwer, dass seine Gondel aufsitzt, da streckt er die Beine unten heraus und läuft mit ihr los.  
+*The bear is so heavy that his cable car sinks to the ground, so he sticks his legs out and runs off with it.*
+
+**[`loewennetz`](winter/loewennetz_64x16.gif)** · 177.9 KB · [Vorschau / preview](../vorschau/winter/loewennetz_64x16_vorschau.gif)  
+Der Löwe lässt die Maus laufen, fährt auf Skiern ins Fangnetz, und sie nagt ihn wieder frei.  
+*The lion lets the mouse go, skis into a safety net, and she gnaws him free again.*
+
+**[`paarlauf`](winter/paarlauf_64x16.gif)** · 181.7 KB · [Vorschau / preview](../vorschau/winter/paarlauf_64x16_vorschau.gif)  
+Beim Paarlauf auf dem Eis stemmt auf einmal die Maus den Elefanten, und die Preisrichter fallen um.  
+*In the pair skating the mouse suddenly lifts the elephant, and the judges fall over.*
+
+**[`schneemannliebe`](winter/schneemannliebe_64x16.gif)** · 178.9 KB · [Vorschau / preview](../vorschau/winter/schneemannliebe_64x16_vorschau.gif)  
+Zwei verliebte Schneemänner hüpfen Nacht für Nacht aufeinander zu, bis das Kind ihnen einen gemeinsamen Schal umlegt.  
+*Two snowmen in love hop closer night after night until the child wraps one scarf around both.*
+
+**[`gute_nacht`](winter/gute_nacht_64x16.gif)** · 174.3 KB · [Vorschau / preview](../vorschau/winter/gute_nacht_64x16_vorschau.gif)  
+Fuchs und Hase winken sich abwechselnd gute Nacht, bis sie in der Mitte zusammen unter einer Decke einschlafen.  
+*Fox and hare keep waving good night in turn until they fall asleep together under one blanket in the middle.*
+
+**[`haare_zu_berge`](winter/haare_zu_berge_64x16.gif)** · 173.5 KB · [Vorschau / preview](../vorschau/winter/haare_zu_berge_64x16_vorschau.gif)  
+Vor Schreck stehen dem alten Mann die weißen Haare zu Berge, und schon sausen winzige Skifahrer die Gipfel hinunter.  
+*A fright makes the old man's white hair stand up like mountains, and tiny skiers are soon racing down the peaks.*
+
+**[`haubentaucher`](winter/haubentaucher_64x16.gif)** · 180.0 KB · [Vorschau / preview](../vorschau/winter/haubentaucher_64x16_vorschau.gif)  
+Der Haubentaucher kommt jedes Mal mit einer anderen Kopfbedeckung aus dem Eisloch, denn unter dem Eis tauschen die Fische mit ihm.  
+*The grebe surfaces from the ice hole with a different hat each time, for under the ice the fish are swapping with him.*
+
+**[`frueher_vogel`](winter/frueher_vogel_64x16.gif)** · 175.4 KB · [Vorschau / preview](../vorschau/winter/frueher_vogel_64x16_vorschau.gif)  
+Der frühe Vogel wartet vor dem Wurmloch, doch der Wurm dreht sich im Bett einfach noch einmal um.  
+*The early bird waits outside the wormhole, but the worm simply turns over in bed once more.*
+
+**[`birkenzebra`](winter/birkenzebra_64x16.gif)** · 178.0 KB · [Vorschau / preview](../vorschau/winter/birkenzebra_64x16_vorschau.gif)  
+Beim Versteckspiel im Birkenwald findet die Maus alle, nur das Zebra zwischen den schwarz-weißen Stämmen nicht.  
+*Playing hide-and-seek in the birch wood, the mouse finds everyone except the zebra among the black and white trunks.*
+
+**[`eis_brechen`](winter/eis_brechen_64x16.gif)** · 166.1 KB · [Vorschau / preview](../vorschau/winter/eis_brechen_64x16_vorschau.gif)  
+Zwischen zwei schüchternen Bären wächst eine Wand aus Eis, bis die Maus sie mit dem Hämmerchen zerklopft.  
+*A wall of ice grows between two shy bears until the mouse breaks it with her little hammer.*
+
+**[`stille_wasser`](winter/stille_wasser_64x16.gif)** · 171.8 KB · [Vorschau / preview](../vorschau/winter/stille_wasser_64x16_vorschau.gif)  
+Der Elefant springt in eine kleine Pfütze und ist verschwunden, denn darunter liegt ein tiefer See.  
+*The elephant jumps into a small puddle and is gone, for there is a deep lake underneath.*
+
+**[`seilschlange`](winter/seilschlange_64x16.gif)** · 179.0 KB · [Vorschau / preview](../vorschau/winter/seilschlange_64x16_vorschau.gif)  
+Der Hase hüpft über das Springseil, bis dem Seil schwindelig wird, denn es ist eine Schlange.  
+*The hare skips over the rope until the rope gets dizzy, for it is a snake.*
+
+**[`loch_im_eimer`](winter/loch_im_eimer_64x16.gif)** · 177.6 KB · [Vorschau / preview](../vorschau/winter/loch_im_eimer_64x16_vorschau.gif)  
+Der Eimer des Bären tropft den ganzen Weg entlang, über Nacht wird die Spur zu Eis, und am Morgen saust er auf dem Bauch darüber.  
+*The bear's bucket drips all the way, the trail freezes overnight, and in the morning he slides along it on his belly.*
+
+**[`gras_wachsen`](winter/gras_wachsen_64x16.gif)** · 170.3 KB · [Vorschau / preview](../vorschau/winter/gras_wachsen_64x16_vorschau.gif)  
+Der Hase legt das Ohr in den Schnee und hört das Gras wachsen, bis ihn der grüne Halm im Ohr kitzelt und als blaue Blume aufgeht.  
+*The hare puts his ear to the snow and hears the grass grow until the green shoot tickles his ear and opens into a blue flower.*
+
+**[`blaues_vom_himmel`](winter/blaues_vom_himmel_64x16.gif)** · 179.1 KB · [Vorschau / preview](../vorschau/winter/blaues_vom_himmel_64x16_vorschau.gif)  
+Der Kater holt der frierenden Maus das Blaue vom Himmel herunter und wickelt sie darin ein, dahinter kommt die Sternennacht zum Vorschein.  
+*The cat pulls the blue down from the sky and wraps the freezing mouse in it, and behind it the starry night appears.*
+
+**[`schneetoepfer`](winter/schneetoepfer_64x16.gif)** · 212.6 KB · [Vorschau / preview](../vorschau/winter/schneetoepfer_64x16_vorschau.gif)  
+Die Maus töpfert eine Vase aus Schnee, der Bär stupst sie zweimal kaputt, da setzt sie ihn auf die Scheibe und dreht ihn lang und schmal, mit einer Blume obendrauf.  
+*The mouse throws a vase of snow on the potter's wheel, the bear nudges it to bits twice, so she spins him tall and slim instead and puts a flower on top.*
+
+**[`jahreskurbel`](winter/jahreskurbel_64x16.gif)** · 197.4 KB · [Vorschau / preview](../vorschau/winter/jahreskurbel_64x16_vorschau.gif)  
+Die Maus dreht an der Kurbel der Jahreszeiten, und kaum schläft der Bär, ist schon wieder Frühling, bis er die Kurbel herauszieht und mit ins Bett nimmt.  
+*The mouse turns the crank of the seasons, and whenever the bear falls asleep it is spring again, until he pulls the crank out and takes it to bed.*
+
+**[`hamsterbacken`](winter/hamsterbacken_64x16.gif)** · 206.3 KB · [Vorschau / preview](../vorschau/winter/hamsterbacken_64x16_vorschau.gif)  
+Der Hamster stopft sich die Backen so voll, dass er nicht mehr durch seine Tür passt, zwei Mäuse drücken, und es regnet Nüsse.  
+*The hamster stuffs his cheeks so full that he no longer fits through his door, two mice squeeze, and it rains nuts.*
+
+**[`sonnenblume`](winter/sonnenblume_64x16.gif)** · 168.9 KB · [Vorschau / preview](../vorschau/winter/sonnenblume_64x16_vorschau.gif)  
+Mitten im dunklen Winter wächst eine Sonnenblume, die wirklich eine kleine Sonne ist, und der Bär legt sich mit der Sonnenbrille darunter.  
+*In the middle of dark winter a sunflower grows that really is a little sun, and the bear lies down beneath it in his sunglasses.*
+
+**[`aus_allen_wolken`](winter/aus_allen_wolken_64x16.gif)** · 176.5 KB · [Vorschau / preview](../vorschau/winter/aus_allen_wolken_64x16_vorschau.gif)  
+Der kleine Bär fällt von einer Wolke auf die nächste, und die allerletzte ist ein Schaf, das ihn davonträgt.  
+*The little bear falls from one cloud onto the next, and the very last one is a sheep that carries him away.*
+
+**[`regenbogenschal`](winter/regenbogenschal_64x16.gif)** · 167.6 KB · [Vorschau / preview](../vorschau/winter/regenbogenschal_64x16_vorschau.gif)  
+Die Maus wirft dem frierenden Bären das Ende des Regenbogens zu, und der wickelt sich ihm als bunter Schal um den Hals.  
+*The mouse throws the end of the rainbow to the freezing bear, and it winds itself around his neck as a colourful scarf.*
+
+**[`holzweg`](winter/holzweg_64x16.gif)** · 173.5 KB · [Vorschau / preview](../vorschau/winter/holzweg_64x16_vorschau.gif)  
+Der Bär will über das Wasser und hat nur drei Bretter, der Otter legt ihm immer das hinterste wieder vorn an, und das Päckchen war für ihn.  
+*The bear wants to cross the water with only three planks, the otter keeps moving the last one to the front, and the parcel was for him all along.*
+
+**[`eiskugelmann`](winter/eiskugelmann_64x16.gif)** · 170.0 KB · [Vorschau / preview](../vorschau/winter/eiskugelmann_64x16_vorschau.gif)  
+Der Schneemann schmilzt, da bauen Maus und Bär aus drei Eiskugeln und einer Waffeltüte einen neuen.  
+*The snowman melts, so mouse and bear build a new one from three scoops of ice cream and a cone.*
+
+**[`gassi_gehen`](winter/gassi_gehen_64x16.gif)** · 184.1 KB · [Vorschau / preview](../vorschau/winter/gassi_gehen_64x16_vorschau.gif)  
+Die Maus führt den Kater, der Kater den Hund, der Hund den Elefanten, und der muss auf seine Schnecke warten.  
+*The mouse walks the cat, the cat walks the dog, the dog walks the elephant, and he has to wait for his snail.*
+
+**[`fischpendel`](winter/fischpendel_64x16.gif)** · 166.6 KB · [Vorschau / preview](../vorschau/winter/fischpendel_64x16_vorschau.gif)  
+Der Pinguin pendelt auf dem Bauch durch die Schneerinne, schnappt drüben den Fisch der Robbe und schwingt damit zu seinem Kind zurück.  
+*The penguin swings through the snow gully on his belly, catches the seal's fish on the far side and swings back to his child.*
+
+**[`quietscheente`](winter/quietscheente_64x16.gif)** · 170.7 KB · [Vorschau / preview](../vorschau/winter/quietscheente_64x16_vorschau.gif)  
+Ein einsames Küken kuschelt sich an eine große Quietscheente, hüpft auf ihr herum und nimmt sie an der Schnur mit, als die Mama kommt.  
+*A lonely duckling cuddles up to a big squeaky duck, bounces on it and takes it along on a string when its mother comes.*
+
+**[`scheibenwischer`](winter/scheibenwischer_64x16.gif)** · 152.8 KB · [Vorschau / preview](../vorschau/winter/scheibenwischer_64x16_vorschau.gif)  
+Die Windschutzscheibe schneit ganz zu, da wedelt ein Katzenschwanz vom Dach herunter sie wieder blank, und der Kater springt auf die Haube und lacht herein.  
+*The windscreen snows over completely until a cat's tail hanging from the roof wipes it clean, and the tomcat jumps onto the bonnet and grins in.*
+
+**[`pinguinladung`](winter/pinguinladung_64x16.gif)** · 177.2 KB · [Vorschau / preview](../vorschau/winter/pinguinladung_64x16_vorschau.gif)  
+Der Bär hat eine Ladung Schnee bestellt, doch der weiße Haufen vom Kipplaster besteht aus Pinguinen, und er rutscht jubelnd über ihre Rücken.  
+*The bear has ordered a load of snow, but the white heap from the tipper truck turns out to be penguins, and he happily slides across their backs.*
+
+**[`eisbaerfell`](winter/eisbaerfell_64x16.gif)** · 180.0 KB · [Vorschau / preview](../vorschau/winter/eisbaerfell_64x16_vorschau.gif)  
+Dem Eisbären ist zu warm, er zieht sein Fell am Reißverschluss aus und geht baden, und als er zurückkommt, schlafen drei kleine Pinguine darin.  
+*The polar bear is too warm, unzips his fur coat and goes for a swim, and when he returns three little penguins are asleep in it.*
+
+**[`kippberg`](winter/kippberg_64x16.gif)** · 158.1 KB · [Vorschau / preview](../vorschau/winter/kippberg_64x16_vorschau.gif)  
+Der Rodelberg macht die Augen auf und kippt freundlich zur anderen Seite, so muss die Maus nie wieder hinauflaufen.  
+*The sledging hill opens its eyes and kindly tips to the other side, so the mouse never has to climb up again.*
+
+**[`zeltschatten`](winter/zeltschatten_64x16.gif)** · 152.5 KB · [Vorschau / preview](../vorschau/winter/zeltschatten_64x16_vorschau.gif)  
+Auf der Zeltwand wächst der Schatten eines Ungeheuers, doch heraus kommt nur die Maus mit zwei Zweigen.  
+*The shadow of a monster grows on the tent wall, but only the mouse comes out, with two twigs.*
+
+**[`fragehaken`](winter/fragehaken_64x16.gif)** · 157.8 KB · [Vorschau / preview](../vorschau/winter/fragehaken_64x16_vorschau.gif)  
+Der Pinguin macht aus einem großen Fragezeichen einen Hockeyschläger, der Punkt ist der Puck, und Tor.  
+*The penguin turns a big question mark into a hockey stick, the dot is the puck, and it is a goal.*
+
+**[`ohrenwaermer`](winter/ohrenwaermer_64x16.gif)** · 165.2 KB · [Vorschau / preview](../vorschau/winter/ohrenwaermer_64x16_vorschau.gif)  
+Zwei Mäuse knabbern dem Bären die Ohrenschützer aus Krapfen weg und wärmen ihm danach selbst die kalten Ohren.  
+*Two mice nibble away the bear's doughnut earmuffs and then warm his cold ears themselves.*
+
+**[`moehrensteg`](winter/moehrensteg_64x16.gif)** · 151.0 KB · [Vorschau / preview](../vorschau/winter/moehrensteg_64x16_vorschau.gif)  
+Die Maus spaziert über einen langen orangefarbenen Steg, und von weitem ist er die Möhre im Gesicht eines riesigen Schneemanns, der niesen muss.  
+*The mouse strolls along a long orange walkway, which from afar is the carrot in the face of a giant snowman who has to sneeze.*
+
+**[`hosensegel`](winter/hosensegel_64x16.gif)** · 155.5 KB · [Vorschau / preview](../vorschau/winter/hosensegel_64x16_vorschau.gif)  
+Der Wind reißt das Segel ab, da zieht der Bär seine riesige gepunktete Unterhose aus und hängt sie an den Mast, und der Eisschlitten saust schneller davon als je zuvor.  
+*The wind tears off the sail, so the bear takes off his giant polka-dot underpants and hoists them, and the ice yacht shoots away faster than ever.*
+
+**[`schneemannsaat`](winter/schneemannsaat_64x16.gif)** · 149.1 KB · [Vorschau / preview](../vorschau/winter/schneemannsaat_64x16_vorschau.gif)  
+Die Maus steckt eine Möhre in den Schnee und gießt sie, da wächst ein ganzer Schneemann aus dem Boden, und aus der winzigen Möhre daneben ein ganz kleiner.  
+*The mouse plants a carrot in the snow and waters it, a whole snowman grows out of the ground, and a tiny one from the tiny carrot next to it.*
+
+**[`viererbob`](winter/viererbob_64x16.gif)** · 179.8 KB · [Vorschau / preview](../vorschau/winter/viererbob_64x16_vorschau.gif)  
+Der vierte Pinguin verpasst den Bob und überholt ihn auf dem Bauch.  
+*The fourth penguin misses the bobsleigh and overtakes it on its belly.*
+
+**[`mond_am_haken`](winter/mond_am_haken_64x16.gif)** · 163.1 KB · [Vorschau / preview](../vorschau/winter/mond_am_haken_64x16_vorschau.gif)  
+Der Pinguin angelt das Spiegelbild und zieht den echten Mond aufs Eis.  
+*The penguin hooks the reflection and pulls the real moon onto the ice.*
+
+**[`minus_geklaut`](winter/minus_geklaut_64x16.gif)** · 162.4 KB · [Vorschau / preview](../vorschau/winter/minus_geklaut_64x16_vorschau.gif)  
+Die Maus nimmt das Minus von der Anzeige als Schlitten, und aus minus 8 Grad wird Frühling.  
+*The mouse borrows the minus sign as a sledge, and minus 8 degrees turns into spring.*
+
+**[`comicstreifen`](winter/comicstreifen_64x16.gif)** · 177.1 KB · [Vorschau / preview](../vorschau/winter/comicstreifen_64x16_vorschau.gif)  
+Ein Schneeball fliegt durch alle vier Felder eines Bilderstreifens, und ein riesiger kommt zurück.  
+*A snowball flies through all four panels of a comic strip, and a giant one comes back.*
+
+**[`kleiner_planet`](winter/kleiner_planet_64x16.gif)** · 187.9 KB · [Vorschau / preview](../vorschau/winter/kleiner_planet_64x16_vorschau.gif)  
+Die Maus wandert einmal um die kleine Erde und steht wieder vor ihrem Schneemann.  
+*The mouse walks once around the little planet and meets her own snowman again.*
+
+**[`schielkater`](winter/schielkater_64x16.gif)** · 171.2 KB · [Vorschau / preview](../vorschau/winter/schielkater_64x16_vorschau.gif)  
+Eine Schneeflocke setzt sich dem Kater auf die Nase, er schielt, niest und bekommt sie genau dorthin zurück.  
+*A snowflake lands on the cat's nose, he squints, sneezes and gets it back in exactly the same spot.*
+
+**[`ball_kommt_wieder`](winter/ball_kommt_wieder_64x16.gif)** · 168.4 KB · [Vorschau / preview](../vorschau/winter/ball_kommt_wieder_64x16_vorschau.gif)  
+Der Schneeball fliegt rechts hinaus und kommt links wieder herein, bis das Kind ihn endlich fängt.  
+*The snowball flies out on the right and comes back in on the left until the child finally catches it.*
+
+**[`weiss_auf_weiss`](winter/weiss_auf_weiss_64x16.gif)** · 170.2 KB · [Vorschau / preview](../vorschau/winter/weiss_auf_weiss_64x16_vorschau.gif)  
+Drei schwarze Punkte im Weiß blinzeln, und als es Nacht wird, gehören sie dem riesigen Eisbären.  
+*Three black dots in all the white start to blink, and when night falls they belong to the huge polar bear.*
+
+**[`schreck_im_fernglas`](winter/schreck_im_fernglas_64x16.gif)** · 173.4 KB · [Vorschau / preview](../vorschau/winter/schreck_im_fernglas_64x16_vorschau.gif)  
+Durchs Fernglas sieht die Maus Mond, Stern und plötzlich ein riesiges grünes Auge.  
+*Through her binoculars the mouse sees the moon, a star and suddenly a gigantic green eye.*
+
+**[`tag_gegen_nacht`](winter/tag_gegen_nacht_64x16.gif)** · 176.5 KB · [Vorschau / preview](../vorschau/winter/tag_gegen_nacht_64x16_vorschau.gif)  
+Sonne und Mond schieben die Grenze zwischen Tag und Nacht hin und her, bis sie sich vertragen und der Himmel rosa wird.  
+*Sun and moon push the border between day and night back and forth, until they make up and the sky turns pink.*
+
+**[`wer_wirft_da`](winter/wer_wirft_da_64x16.gif)** · 171.2 KB · [Vorschau / preview](../vorschau/winter/wer_wirft_da_64x16_vorschau.gif)  
+Dreimal bekommt der kleine Bär einen Schneeball auf den Kopf, und hinter der Wolke kichert der Mond.  
+*Three times the little bear gets a snowball on the head, and behind the cloud the moon is giggling.*
+
+**[`zwei_winde`](winter/zwei_winde_64x16.gif)** · 179.4 KB · [Vorschau / preview](../vorschau/winter/zwei_winde_64x16_vorschau.gif)  
+Zwei Wolken pusten die Maus hin und her, bis sie beide zugleich blasen und sie bis hinauf zum Mond saust.  
+*Two clouds blow the mouse back and forth, until both puff at once and she shoots all the way up to the moon.*
+
+**[`wer_baut_wen`](winter/wer_baut_wen_64x16.gif)** · 173.3 KB · [Vorschau / preview](../vorschau/winter/wer_baut_wen_64x16_vorschau.gif)  
+Der Bär baut einen Schneemann, und in der Nacht baut der Schneemann den Bären aus Schnee.  
+*The bear builds a snowman, and at night the snowman builds the bear out of snow.*
+
+**[`zug_kommt_zurueck`](winter/zug_kommt_zurueck_64x16.gif)** · 182.3 KB · [Vorschau / preview](../vorschau/winter/zug_kommt_zurueck_64x16_vorschau.gif)  
+Der kleine Pinguin hat den Zug verpasst, da fährt der Zug rückwärts wieder herein und holt ihn ab.  
+*The little penguin has missed the train, so the train backs into the station again and picks him up.*
+
+**[`pfuetzen_finden_sich`](winter/pfuetzen_finden_sich_64x16.gif)** · 176.6 KB · [Vorschau / preview](../vorschau/winter/pfuetzen_finden_sich_64x16_vorschau.gif)  
+Zwei Schneemänner können nicht zueinander, da schmelzen sie, fließen zusammen und stehen am Morgen Arm in Arm.  
+*Two snowmen cannot reach each other, so they melt, flow together and stand arm in arm in the morning.*
+
+**[`minus_wird_plus`](winter/minus_wird_plus_64x16.gif)** · 171.3 KB · [Vorschau / preview](../vorschau/winter/minus_wird_plus_64x16_vorschau.gif)  
+Maus plus Bär ist gleich Herz, bis der Spatz einen Strich stibitzt und eine Möhre hilft.  
+*Mouse plus bear equals a heart, until a sparrow steals a stroke and a carrot saves the sum.*
+
+**[`hals_hoert_nicht_auf`](winter/hals_hoert_nicht_auf_64x16.gif)** · 170.0 KB · [Vorschau / preview](../vorschau/winter/hals_hoert_nicht_auf_64x16_vorschau.gif)  
+Der kleine Kopf hinter dem Hügel gehört einer Giraffe.  
+*The little head behind the hill belongs to a giraffe.*
+
+**[`zweite_sonne`](winter/zweite_sonne_64x16.gif)** · 168.1 KB · [Vorschau / preview](../vorschau/winter/zweite_sonne_64x16_vorschau.gif)  
+Die zweite Sonne am Morgen ist ein gähnender Löwe.  
+*The second sun of the morning is a yawning lion.*
+
+**[`kugel_nimmt_alles_mit`](winter/kugel_nimmt_alles_mit_64x16.gif)** · 178.1 KB · [Vorschau / preview](../vorschau/winter/kugel_nimmt_alles_mit_64x16_vorschau.gif)  
+Eine rollende Schneekugel sammelt Steine, Möhre und Hut auf, und am Ende sitzt alles genau am richtigen Platz.  
+*A rolling snowball picks up stones, a carrot and a hat, and in the end everything sits in just the right place.*
+
+**[`schafe_decken_zu`](winter/schafe_decken_zu_64x16.gif)** · 173.8 KB · [Vorschau / preview](../vorschau/winter/schafe_decken_zu_64x16_vorschau.gif)  
+Der kleine Bär zittert in der Winternacht, da kuscheln sich zwei Schafe an ihn, und ein ganz kleines springt ihm als Pelzmütze auf den Kopf, und er schläft selig ein.  
+*The little bear is shivering in the winter night, then two sheep cuddle up to him, a tiny one jumps onto his head as a fur hat, and he falls blissfully asleep.*
+
+**[`schneemann_als_wolke`](winter/schneemann_als_wolke_64x16.gif)** · 178.0 KB · [Vorschau / preview](../vorschau/winter/schneemann_als_wolke_64x16_vorschau.gif)  
+Der Schneemann schmilzt, steigt mit Hut und Möhre als Wolke auf, schneit sich einen neuen Bauch und setzt sich darauf.  
+*The snowman melts, rises as a cloud with his hat and carrot, snows himself a new belly and sits down on it.*
+
+**[`schornstein_wird_haustuer`](winter/schornstein_wird_haustuer_64x16.gif)** · 181.3 KB · [Vorschau / preview](../vorschau/winter/schornstein_wird_haustuer_64x16_vorschau.gif)  
+Es schneit, bis nur noch die Schornsteine herausschauen, da klettert die Maus oben heraus und besucht den Bären.  
+*It snows until only the chimneys are showing, so the mouse climbs out at the top and visits the bear.*
+
+**[`schnecke_nimmt_sie_mit`](winter/schnecke_nimmt_sie_mit_64x16.gif)** · 179.7 KB · [Vorschau / preview](../vorschau/winter/schnecke_nimmt_sie_mit_64x16_vorschau.gif)  
+Die Maus friert auf einem Schneehügel, da kommt die Schnecke, hat im Haus ein Fenster mit Licht und nimmt sie mit.  
+*The mouse is freezing on a snowy hill when the snail comes by with a lit window in its shell and takes her along.*
+
+**[`schirm_wird_schlitten`](winter/schirm_wird_schlitten_64x16.gif)** · 201.8 KB · [Vorschau / preview](../vorschau/winter/schirm_wird_schlitten_64x16_vorschau.gif)  
+Der Wind klappt Bär und Maus den Schirm um, da stellen sie ihn in den Schnee, steigen hinein und sausen den Hang hinunter.  
+*The wind turns the bear's and mouse's umbrella inside out, so they set it in the snow, climb in and whizz down the slope.*
+
+**[`flamingo_wird_wieder_rosa`](winter/flamingo_wird_wieder_rosa_64x16.gif)** · 182.6 KB · [Vorschau / preview](../vorschau/winter/flamingo_wird_wieder_rosa_64x16_vorschau.gif)  
+Der Flamingo wird im Schnee vor Kälte ganz weiß, da bringt ihm die Maus Himbeersaft, und mit jedem Schluck wird er wieder rosa.  
+*The flamingo turns all white from the cold, so the mouse brings him raspberry juice, and with every sip he turns pink again.*
+
+**[`pinguin_vertritt_den_kuckuck`](winter/pinguin_vertritt_den_kuckuck_64x16.gif)** · 183.5 KB · [Vorschau / preview](../vorschau/winter/pinguin_vertritt_den_kuckuck_64x16_vorschau.gif)  
+Dem Kuckuck in der Uhr ist es zu kalt, er fliegt mit seinem Koffer zur Sonne, und beim nächsten Ruf steht ein Pinguin im Türchen.  
+*It is too cold for the cuckoo in the clock, so he flies off to the sun with his suitcase, and at the next call a penguin stands in the little door.*
+
+**[`schnee_wandert_weiter`](winter/schnee_wandert_weiter_64x16.gif)** · 177.8 KB · [Vorschau / preview](../vorschau/winter/schnee_wandert_weiter_64x16_vorschau.gif)  
+Eine Tanne schüttelt ihren Schnee auf die nächste, die auf die dritte und die auf den Bären, und der schüttelt ihn allen dreien zurück.  
+*One fir tree shakes its snow onto the next, that one onto the third and that one onto the bear, who shakes it right back onto all three.*
+
+**[`huegel_sind_ein_kamel`](winter/huegel_sind_ein_kamel_64x16.gif)** · 172.9 KB · [Vorschau / preview](../vorschau/winter/huegel_sind_ein_kamel_64x16_vorschau.gif)  
+Die Maus rodelt über zwei verschneite Hügel, da heben sie sich in die Höhe, und sie sitzt zwischen den Höckern eines Kamels.  
+*The mouse sledges over two snowy hills, which rise up, and it finds itself sitting between the humps of a camel.*
+
+**[`kleiner_kopf_grosser_hals`](winter/kleiner_kopf_grosser_hals_64x16.gif)** · 169.6 KB · [Vorschau / preview](../vorschau/winter/kleiner_kopf_grosser_hals_64x16_vorschau.gif)  
+Hinter dem Hügel schaut ein kleiner Kopf hervor, doch darunter kommt eine ganze Giraffe zum Vorschein.  
+*A small head peeks over the hill, but underneath a whole giraffe appears.*
+
+**[`vier_berge_ein_dino`](winter/vier_berge_ein_dino_64x16.gif)** · 173.8 KB · [Vorschau / preview](../vorschau/winter/vier_berge_ein_dino_64x16_vorschau.gif)  
+Vier verschneite Berge laufen davon, denn sie sind die Zacken auf dem Rücken von einem Dino.  
+*Four snowy mountains walk away because they are the spikes on a dinosaur's back.*
+
+**[`wolke_bringt_die_piste`](winter/wolke_bringt_die_piste_64x16.gif)** · 177.1 KB · [Vorschau / preview](../vorschau/winter/wolke_bringt_die_piste_64x16_vorschau.gif)  
+Die kleine Schneewolke der Maus macht die grüne Wiese weiß, und nun kann der Bär rodeln.  
+*The mouse's little snow cloud turns the green meadow white, and now the bear can go sledging.*
+
 ## Silvester / New Year's Eve
 
 **[`abreisskalender`](silvester/abreisskalender_64x16.gif)** · 39.8 KB · [Vorschau / preview](../vorschau/silvester/abreisskalender_64x16_vorschau.gif)  
@@ -3003,6 +3567,258 @@ Zu jedem Glockenschlag eine Traube, so will es der Brauch. Beim zwölften sind d
 **[`zylinderzauber`](silvester/zylinderzauber_64x16.gif)** · 59.6 KB · [Vorschau / preview](../vorschau/silvester/zylinderzauber_64x16_vorschau.gif)  
 Um Mitternacht will der Zauberer einen Hasen aus seinem Zylinder zaubern, doch stattdessen zischt eine Rakete heraus und platzt hoch oben am Himmel. Erst danach hüpft der Hase aus dem Hut, setzt sich neben ihn und schaut mit ihm zusammen dem Feuerwerk zu.  
 *At midnight the magician tries to conjure a rabbit out of his top hat, but instead a rocket whooshes out and bursts high up in the sky. Only then does the rabbit hop out of the hat, sit down beside him and watch the fireworks together with him.*
+
+**[`knallerbse`](silvester/knallerbse_64x16.gif)** · 194.8 KB · [Vorschau / preview](../vorschau/silvester/knallerbse_64x16_vorschau.gif)  
+Der Eisbär verschläft das Feuerwerk, erst die winzige Knallerbse der Maus weckt ihn.  
+*The polar bear sleeps through the fireworks until the mouse's tiny snapper wakes him.*
+
+**[`lichtgruss`](silvester/lichtgruss_64x16.gif)** · 188.2 KB · [Vorschau / preview](../vorschau/silvester/lichtgruss_64x16_vorschau.gif)  
+Ein Kind blinkt mit der Lampe über das Tal, immer mehr Fenster antworten, bis die Lichter am Hang ein großes Herz bilden.  
+*A child flashes a lamp across the valley, more and more windows answer until the lights on the slope form a big heart.*
+
+**[`mondtroete`](silvester/mondtroete_64x16.gif)** · 207.4 KB · [Vorschau / preview](../vorschau/silvester/mondtroete_64x16_vorschau.gif)  
+Das Kind grüßt den Mond mit der Papiertröte, da rollt der Mond seine eigene quer über den Himmel aus und kitzelt es damit an der Nase.  
+*The child greets the moon with a party blower, and the moon unrolls his own right across the sky and tickles the child's nose with it.*
+
+**[`schildkroete_spaet`](silvester/schildkroete_spaet_64x16.gif)** · 217.8 KB · [Vorschau / preview](../vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif)  
+Alle überholen die Schildkröte, sie kommt zu spät zum Feuerwerk, doch der Hase hat ihr die allerschönste Rakete aufgehoben.  
+*Everyone overtakes the tortoise and she misses the fireworks, but the hare has saved the most beautiful rocket for her.*
+
+**[`stinktierfeuerwerk`](silvester/stinktierfeuerwerk_64x16.gif)** · 200.8 KB · [Vorschau / preview](../vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif)  
+Das Stinktier hebt den Schwanz, und alle Tiere rennen davon, doch heraus sprüht ein buntes Feuerwerk, und einer nach dem anderen kommt staunend zurück.  
+*The skunk lifts its tail and all the animals run away, but out come colourful fireworks and one by one they return amazed.*
+
+**[`maulwurfbrille`](silvester/maulwurfbrille_64x16.gif)** · 175.0 KB · [Vorschau / preview](../vorschau/silvester/maulwurfbrille_64x16_vorschau.gif)  
+Der Maulwurf sieht vom Feuerwerk nur bunte Kleckse, bis ihm die Maus eine Brille aufsetzt.  
+*The mole sees only blurry blobs of the fireworks until the mouse puts glasses on him.*
+
+**[`wuerfelkaefer`](silvester/wuerfelkaefer_64x16.gif)** · 207.6 KB · [Vorschau / preview](../vorschau/silvester/wuerfelkaefer_64x16_vorschau.gif)  
+Die Maus würfelt immer nur eine Eins, da setzen sich Marienkäfer auf den Würfel und machen eine Sechs daraus.  
+*The mouse only ever rolls a one, until ladybirds settle on the die and turn it into a six.*
+
+**[`kaleidoskop`](silvester/kaleidoskop_64x16.gif)** · 215.2 KB · [Vorschau / preview](../vorschau/silvester/kaleidoskop_64x16_vorschau.gif)  
+Der Nebel verdeckt das Feuerwerk, da zeigt Opas buntes Rohr dem Kind ein viel schöneres.  
+*Fog hides the fireworks, but grandpa's colourful tube shows the child something even better.*
+
+**[`riesenhut`](silvester/riesenhut_64x16.gif)** · 177.4 KB · [Vorschau / preview](../vorschau/silvester/riesenhut_64x16_vorschau.gif)  
+Der Riese hinter den Bergen setzt sich den Berg mit dem Schneegipfel als Partyhut auf.  
+*The giant behind the mountains puts on the snow-capped peak as his party hat.*
+
+**[`zahnklavier`](silvester/zahnklavier_64x16.gif)** · 208.7 KB · [Vorschau / preview](../vorschau/silvester/zahnklavier_64x16_vorschau.gif)  
+Die Maus hüpft über die Zähne des Krokodils wie über Klaviertasten, und jeder Ton wird zum bunten Funkenstern.  
+*The mouse hops across the crocodile's teeth like piano keys, and every note bursts into a colourful spark.*
+
+**[`tablettpinguin`](silvester/tablettpinguin_64x16.gif)** · 209.6 KB · [Vorschau / preview](../vorschau/silvester/tablettpinguin_64x16_vorschau.gif)  
+Pinguin rutscht als Kellner aus, schlittert den fliegenden Gläsern hinterher und fängt alle auf dem Tablett wieder auf.  
+*A penguin waiter slips, slides after the flying glasses and catches every one of them on his tray.*
+
+**[`drachenobst`](silvester/drachenobst_64x16.gif)** · 191.2 KB · [Vorschau / preview](../vorschau/silvester/drachenobst_64x16_vorschau.gif)  
+Drache speit nach Paprika rot, nach Zitrone gelb, nach Blaubeere blau und nach dem ganzen Korb ein Feuerwerk.  
+*A dragon breathes red after a pepper, yellow after a lemon, blue after a blueberry and fireworks after the whole basket.*
+
+**[`tanzschuhe`](silvester/tanzschuhe_64x16.gif)** · 195.6 KB · [Vorschau / preview](../vorschau/silvester/tanzschuhe_64x16_vorschau.gif)  
+Zwei rote Schuhe tanzen allein, dann mit dem Hund und zuletzt mit zwei kleinen Mäusen.  
+*Two red shoes dance on their own, then with the dog and finally with two little mice.*
+
+**[`wegweiser`](silvester/wegweiser_64x16.gif)** · 192.4 KB · [Vorschau / preview](../vorschau/silvester/wegweiser_64x16_vorschau.gif)  
+Der Wegweiser streitet mit sich selbst, wo es zum Fest geht, und hüpft am Ende einfach mit.  
+*The signpost argues with itself about the way to the party and in the end simply hops along.*
+
+**[`vampirpunsch`](silvester/vampirpunsch_64x16.gif)** · 196.4 KB · [Vorschau / preview](../vorschau/silvester/vampirpunsch_64x16_vorschau.gif)  
+Alle Mäuse fürchten sich vor dem kleinen Vampir, doch er will nur Kirschsaft trinken.  
+*All the mice are afraid of the little vampire, but he only wants cherry juice.*
+
+**[`ufokuh`](silvester/ufokuh_64x16.gif)** · 186.0 KB · [Vorschau / preview](../vorschau/silvester/ufokuh_64x16_vorschau.gif)  
+Das Ufo holt Maus und Huhn, doch die dicke Kuh zieht es zu sich herunter.  
+*The UFO beams up mouse and hen, but the heavy cow pulls it down instead.*
+
+**[`hoehenangst`](silvester/hoehenangst_64x16.gif)** · 182.7 KB · [Vorschau / preview](../vorschau/silvester/hoehenangst_64x16_vorschau.gif)  
+Die kleine Rakete hat Höhenangst, die Maus lässt sie an einem Luftballon hinaufschweben, und oben platzt sie als größtes Herz von allen.  
+*The little rocket is afraid of heights, the mouse lets her float up on a balloon, and at the top she bursts into the biggest heart of all.*
+
+**[`kleine_stimme`](silvester/kleine_stimme_64x16.gif)** · 179.9 KB · [Vorschau / preview](../vorschau/silvester/kleine_stimme_64x16_vorschau.gif)  
+Aus dem riesigen Nilpferd kommt nur ein winziges Nötchen, aus der kleinen Maus aber eine Note, die es umwirft und alle Raketen zündet.  
+*The huge hippo produces only a tiny little note, but the small mouse sings one that knocks him over and sets off all the rockets.*
+
+**[`tuecherzauber`](silvester/tuecherzauber_64x16.gif)** · 178.8 KB · [Vorschau / preview](../vorschau/silvester/tuecherzauber_64x16_vorschau.gif)  
+Die Maus zieht eine endlose Kette bunter Tücher aus dem Zylinder, während der Mond am Himmel versinkt, denn er hängt am anderen Ende.  
+*The mouse pulls an endless chain of colourful scarves from the top hat while the moon sinks from the sky, because it is hanging on the other end.*
+
+**[`schnarchballon`](silvester/schnarchballon_64x16.gif)** · 179.8 KB · [Vorschau / preview](../vorschau/silvester/schnarchballon_64x16_vorschau.gif)  
+Der schlafende Bär bläst mit jedem Schnarcher einen Luftballon auf, die Maus schwebt damit zum Feuerwerk und landet weich auf seinem Bauch.  
+*With every snore the sleeping bear inflates a balloon, the mouse floats up to the fireworks on it and lands softly on his belly.*
+
+**[`gluckstausch`](silvester/gluckstausch_64x16.gif)** · 177.2 KB · [Vorschau / preview](../vorschau/silvester/gluckstausch_64x16_vorschau.gif)  
+Der Hase tauscht Gold gegen Schwein, Gans und Luftballon und schwebt glücklich ins Feuerwerk.  
+*The hare swaps gold for a pig, a goose and a balloon and floats happily into the fireworks.*
+
+**[`hinterm_mond`](silvester/hinterm_mond_64x16.gif)** · 181.6 KB · [Vorschau / preview](../vorschau/silvester/hinterm_mond_64x16_vorschau.gif)  
+Hinterm Mond sitzt ein kleiner Bär im Sessel und weiß von nichts, bis ihn eine Rakete antippt und er auf dem Mond das Feuerwerk bestaunt.  
+*Behind the moon a little bear sits in his armchair, unaware of anything, until a rocket taps him and he marvels at the fireworks from the top of the moon.*
+
+**[`blitzwolke`](silvester/blitzwolke_64x16.gif)** · 182.8 KB · [Vorschau / preview](../vorschau/silvester/blitzwolke_64x16_vorschau.gif)  
+Die traurige Gewitterwolke löscht mit einer Träne die einzige Rakete und schenkt dafür allen ein buntes Blitzfeuerwerk.  
+*The sad storm cloud puts out the only rocket with a tear and makes up for it with colourful lightning fireworks.*
+
+**[`schichtwechsel`](silvester/schichtwechsel_64x16.gif)** · 177.3 KB · [Vorschau / preview](../vorschau/silvester/schichtwechsel_64x16_vorschau.gif)  
+Eule und Hahn teilen sich ein Bett und begegnen sich nie, bis das Feuerwerk in der Silvesternacht den Hahn weckt.  
+*Owl and rooster share a bed and never meet, until the New Year's Eve fireworks wake the rooster.*
+
+**[`computermaus`](silvester/computermaus_64x16.gif)** · 174.5 KB · [Vorschau / preview](../vorschau/silvester/computermaus_64x16_vorschau.gif)  
+Die Maus verliebt sich in eine Computermaus, die rührt sich nicht, doch bei jedem Hüpfer platzt ein Feuerwerk auf dem Bildschirm.  
+*The mouse falls in love with a computer mouse that never moves, but with every hop fireworks burst on the screen.*
+
+**[`tapetenwechsel`](silvester/tapetenwechsel_64x16.gif)** · 162.2 KB · [Vorschau / preview](../vorschau/silvester/tapetenwechsel_64x16_vorschau.gif)  
+Unter der alten Tapete sind lauter Fische, an denen sich der Kater die Nase stößt, und unter der nächsten ein Nachthimmel mit echtem Feuerwerk.  
+*Under the old wallpaper there are fish on which the cat bumps his nose, and under the next one a night sky with real fireworks.*
+
+**[`leuchtboden`](silvester/leuchtboden_64x16.gif)** · 183.9 KB · [Vorschau / preview](../vorschau/silvester/leuchtboden_64x16_vorschau.gif)  
+Unter Maus und Hase leuchten die Platten nur kurz auf, erst hinter der langsamen Schnecke bleibt die ganze Tanzfläche hell.  
+*Under mouse and hare the tiles only flash, but behind the slow snail the whole dance floor stays lit.*
+
+**[`kuchenberg`](silvester/kuchenberg_64x16.gif)** · 178.1 KB · [Vorschau / preview](../vorschau/silvester/kuchenberg_64x16_vorschau.gif)  
+Die Maus rodelt den weißen Berg hinunter, da fallen bunte Streusel, denn der Berg ist ein großer Kuchen, und der Bär trägt ihn mitsamt der Maus zum Fest.  
+*The mouse sledges down the white hill when coloured sprinkles start to fall, for the hill is a big cake, and the bear carries it to the party with the mouse on top.*
+
+**[`wachskater`](silvester/wachskater_64x16.gif)** · 156.3 KB · [Vorschau / preview](../vorschau/silvester/wachskater_64x16_vorschau.gif)  
+Die Maus gießt Wachs ins Wasser, es wird ein Fisch, dann ein Herz und dann ein Kater, und der macht die Augen auf.  
+*The mouse pours wax into the water, it becomes a fish, then a heart and then a cat, and the cat opens its eyes.*
+
+**[`das_dreieck`](silvester/das_dreieck_64x16.gif)** · 170.9 KB · [Vorschau / preview](../vorschau/silvester/das_dreieck_64x16_vorschau.gif)  
+Ein rotes Dreieck ist erst ein Dach, dann ein Hut und zuletzt die Spitze einer Rakete.  
+*A red triangle is first a roof, then a hat and finally the tip of a rocket.*
+
+**[`farblichtbaer`](silvester/farblichtbaer_64x16.gif)** · 170.8 KB · [Vorschau / preview](../vorschau/silvester/farblichtbaer_64x16_vorschau.gif)  
+Bei jeder Rakete leuchtet der Eisbär in ihrer Farbe, und am Ende bleiben ihm die bunten Streifen.  
+*With every rocket the polar bear glows in its colour, and in the end the bright stripes stay on him.*
+
+**[`feuerwerk_im_auge`](silvester/feuerwerk_im_auge_64x16.gif)** · 177.8 KB · [Vorschau / preview](../vorschau/silvester/feuerwerk_im_auge_64x16_vorschau.gif)  
+In zwei grünen Kreisen platzen winzige Raketen, da blinzeln die Kreise, und es sind die Augen vom riesigen Kater, in denen sich das Feuerwerk spiegelt.  
+*Tiny rockets burst inside two green circles, then the circles blink, and they are the eyes of the giant cat reflecting the fireworks.*
+
+**[`eine_geht_nach_unten`](silvester/eine_geht_nach_unten_64x16.gif)** · 171.9 KB · [Vorschau / preview](../vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif)  
+Zwei Raketen fliegen hinauf, die dritte verschwindet nach unten im Schnee, denn sie war eine Möhre, und der Hase hat sie geholt.  
+*Two rockets fly up, the third sinks down into the snow, because it was a carrot and the hare has fetched it.*
+
+**[`zwei_monde_am_fenster`](silvester/zwei_monde_am_fenster_64x16.gif)** · 170.4 KB · [Vorschau / preview](../vorschau/silvester/zwei_monde_am_fenster_64x16_vorschau.gif)  
+Zwei Monde blinzeln durchs Fenster, und im Licht des Feuerwerks sind es die Augen einer riesigen Eule.  
+*Two moons blink through the window, and in the light of the fireworks they turn out to be the eyes of a giant owl.*
+
+**[`igel_ist_der_besen`](silvester/igel_ist_der_besen_64x16.gif)** · 181.0 KB · [Vorschau / preview](../vorschau/silvester/igel_ist_der_besen_64x16_vorschau.gif)  
+Der Bär wird mit dem Fegen vom Konfetti nicht fertig, da kugelt der Igel einmal quer durch, und alles bleibt an seinen Stacheln stecken.  
+*The bear sweeps and sweeps the confetti, then the hedgehog rolls right through it and every scrap sticks to his spines.*
+
+**[`baer_wacht_auf`](silvester/baer_wacht_auf_64x16.gif)** · 196.2 KB · [Vorschau / preview](../vorschau/silvester/baer_wacht_auf_64x16_vorschau.gif)  
+Der Bär tappt beim ersten Knall aus der Höhle, staunt, gähnt und schläft auf der Schwelle wieder ein.  
+*The bear shuffles out at the first bang, gapes at the fireworks, yawns and falls asleep on the doorstep.*
+
+**[`blasenfeuerwerk`](silvester/blasenfeuerwerk_64x16.gif)** · 198.6 KB · [Vorschau / preview](../vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif)  
+Das Kind pustet Seifenblasen, die als kleines Feuerwerk zerplatzen, und die letzte schnappt sich der Hund.  
+*The child blows soap bubbles that burst as little fireworks, and the dog snaps up the last one.*
+
+**[`sparschwein`](silvester/sparschwein_64x16.gif)** · 215.4 KB · [Vorschau / preview](../vorschau/silvester/sparschwein_64x16_vorschau.gif)  
+Um Mitternacht hüpft das Sparschwein vor Freude, bei jedem Satz springt ein goldener Taler heraus und platzt oben als Feuerwerk, dann sammelt es hastig alle Taler wieder ein.  
+*At midnight the piggy bank jumps for joy, with every leap a gold coin pops out and bursts into fireworks, then it hastily gathers all its coins again.*
+
+**[`funkenglas`](silvester/funkenglas_64x16.gif)** · 216.5 KB · [Vorschau / preview](../vorschau/silvester/funkenglas_64x16_vorschau.gif)  
+Das Kind fängt die letzten Funken des Feuerwerks in einem Einmachglas, das zu Hause die ganze Nacht neben seinem Bett leuchtet.  
+*The child catches the last sparks of the fireworks in a jam jar that glows beside the bed all night long.*
+
+**[`schwarzweiss`](silvester/schwarzweiss_64x16.gif)** · 208.3 KB · [Vorschau / preview](../vorschau/silvester/schwarzweiss_64x16_vorschau.gif)  
+Der schwarze Schornsteinfeger und der weiße Schneemann umarmen sich, danach ist der eine vorne weiß und der andere vorne schwarz.  
+*The black chimney sweep and the white snowman hug, and afterwards one is white in front and the other black.*
+
+**[`kettenreaktion`](silvester/kettenreaktion_64x16.gif)** · 167.8 KB · [Vorschau / preview](../vorschau/silvester/kettenreaktion_64x16_vorschau.gif)  
+Dominosteine, Kugel und Wippe bringen die Glocke zum Klingen, und mit dem Ton platzt das Feuerwerk.  
+*Dominoes, a ball and a seesaw make the bell ring, and with its sound the fireworks go off.*
+
+**[`himmelsvorhang`](silvester/himmelsvorhang_64x16.gif)** · 222.0 KB · [Vorschau / preview](../vorschau/silvester/himmelsvorhang_64x16_vorschau.gif)  
+Die Maus zieht an der goldenen Kordel, der Nachthimmel öffnet sich wie ein Vorhang, und dahinter tanzen die Raketen.  
+*The mouse pulls the golden cord, the night sky opens like a curtain, and behind it the rockets are dancing.*
+
+**[`wahrsagekugel`](silvester/wahrsagekugel_64x16.gif)** · 211.9 KB · [Vorschau / preview](../vorschau/silvester/wahrsagekugel_64x16_vorschau.gif)  
+In der Kristallkugel sieht die Maus einen Käse und der Kater einen Fisch, und zusammen sehen sie ein Herz.  
+*In the crystal ball the mouse sees a cheese and the cat a fish, and together they see a heart.*
+
+**[`aufziehmaus`](silvester/aufziehmaus_64x16.gif)** · 225.7 KB · [Vorschau / preview](../vorschau/silvester/aufziehmaus_64x16_vorschau.gif)  
+Die echte Maus zieht die Blechmaus am Schlüssel auf, und als sie selbst müde wird, dreht die Blechmaus an ihrem Schwanz.  
+*The real mouse winds up the tin mouse, and when she gets tired herself, the tin mouse cranks her tail.*
+
+**[`hochrad`](silvester/hochrad_64x16.gif)** · 198.9 KB · [Vorschau / preview](../vorschau/silvester/hochrad_64x16_vorschau.gif)  
+Maus fährt Hochrad, das große Rad löst sich, rollt in den Himmel und platzt als riesiges Feuerrad.  
+*A mouse rides a penny-farthing; the big wheel comes loose, rolls into the sky and bursts into a giant Catherine wheel.*
+
+**[`stuhltanz`](silvester/stuhltanz_64x16.gif)** · 196.1 KB · [Vorschau / preview](../vorschau/silvester/stuhltanz_64x16_vorschau.gif)  
+Beim Stuhltanz kracht der letzte Stuhl unter dem Bären zusammen, und die Maus gewinnt auf seinem Bauch.  
+*At musical chairs the last chair collapses under the bear, and the mouse wins sitting on his belly.*
+
+**[`partyeinhorn`](silvester/partyeinhorn_64x16.gif)** · 190.3 KB · [Vorschau / preview](../vorschau/silvester/partyeinhorn_64x16_vorschau.gif)  
+Das weiße Pony wird mit einem Partyhütchen zum Einhorn, und ein Regenbogen sprüht daraus hervor.  
+*A party hat turns the white pony into a unicorn, and a rainbow bursts out of it.*
+
+**[`schnickschnack`](silvester/schnickschnack_64x16.gif)** · 183.2 KB · [Vorschau / preview](../vorschau/silvester/schnickschnack_64x16_vorschau.gif)  
+Maus und Kater spielen Schere, Stein, Papier um den letzten Krapfen, da zeigt der Krake alles zugleich.  
+*Mouse and cat play rock, paper, scissors for the last doughnut, then the octopus shows all three at once.*
+
+**[`trapezmaus`](silvester/trapezmaus_64x16.gif)** · 183.0 KB · [Vorschau / preview](../vorschau/silvester/trapezmaus_64x16_vorschau.gif)  
+Die Trapezmaus fliegt mit einem Salto genau auf das offene Maul des Katers zu, doch er fängt sie mit den Pfoten auf.  
+*The trapeze mouse somersaults straight towards the tomcat's open mouth, but he catches her with his paws.*
+
+**[`tickkrokodil`](silvester/tickkrokodil_64x16.gif)** · 174.1 KB · [Vorschau / preview](../vorschau/silvester/tickkrokodil_64x16_vorschau.gif)  
+Die Maus sucht ihren Wecker, da tickt es im Bauch des Krokodils, um Mitternacht klingelt es gewaltig, und der Wecker springt heraus.  
+*The mouse is looking for her alarm clock when she hears ticking inside the crocodile, at midnight it rings mightily and the clock jumps out.*
+
+**[`aus_dem_haeuschen`](silvester/aus_dem_haeuschen_64x16.gif)** · 167.3 KB · [Vorschau / preview](../vorschau/silvester/aus_dem_haeuschen_64x16_vorschau.gif)  
+Die Schnecke springt vor Freude über das Feuerwerk aus ihrem Häuschen, und als sie zurückkommt, wohnt die Maus darin.  
+*The snail jumps out of her shell with joy at the fireworks, and when she comes back the mouse has moved in.*
+
+**[`huetchen_eis`](silvester/huetchen_eis_64x16.gif)** · 186.1 KB · [Vorschau / preview](../vorschau/silvester/huetchen_eis_64x16_vorschau.gif)  
+Pinguin, Bär und Maus drehen ihre Partyhütchen um, ein Schneeball plumpst hinein, das Konfetti wird zu Streuseln, und fertig ist das Eis.  
+*Penguin, bear and mouse turn their party hats upside down, a snowball drops in, the confetti becomes sprinkles, and the ice cream is ready.*
+
+**[`kalenderflieger`](silvester/kalenderflieger_64x16.gif)** · 172.8 KB · [Vorschau / preview](../vorschau/silvester/kalenderflieger_64x16_vorschau.gif)  
+Aus dem letzten Kalenderblatt faltet die Maus einen Flieger, segelt durch das Feuerwerk, und daheim hängt schon der neue Kalender.  
+*The mouse folds the last calendar sheet into a paper plane, sails through the fireworks, and back home the new calendar is already on the wall.*
+
+**[`schreibmaschine`](silvester/schreibmaschine_64x16.gif)** · 170.7 KB · [Vorschau / preview](../vorschau/silvester/schreibmaschine_64x16_vorschau.gif)  
+Die Maus hüpft über die Tasten und tippt bunte Sterne aufs Papier, nach dem letzten Sprung platzen sie am Himmel als Feuerwerk auf.  
+*The mouse hops across the keys and types coloured stars onto the paper, after the last jump they burst in the sky as fireworks.*
+
+**[`sternenschirm`](silvester/sternenschirm_64x16.gif)** · 163.9 KB · [Vorschau / preview](../vorschau/silvester/sternenschirm_64x16_vorschau.gif)  
+Die Maus dreht im Sternenregen den Schirm um, fängt die Sterne auf, und er leuchtet wie eine große Lampe.  
+*In the shower of stars the mouse turns her umbrella upside down and catches them, and it glows like a big lamp.*
+
+**[`punktpunktkomma`](silvester/punktpunktkomma_64x16.gif)** · 153.4 KB · [Vorschau / preview](../vorschau/silvester/punktpunktkomma_64x16_vorschau.gif)  
+Raketen malen an den Himmel: Punkt, Punkt, Komma, Strich, und die letzte saust im Kreis, fertig ist das Mondgesicht.  
+*Rockets draw on the sky: dot, dot, comma, dash, and the last one races round in a circle, and there is the smiling moon face.*
+
+**[`nullen_schauen`](silvester/nullen_schauen_64x16.gif)** · 173.6 KB · [Vorschau / preview](../vorschau/silvester/nullen_schauen_64x16_vorschau.gif)  
+Um Mitternacht werden die vier Nullen der Uhr zu Augen und der Doppelpunkt zu zwei Nasen, und zwei Gesichter lachen sich an.  
+*At midnight the clock's four zeros become eyes and the colon two noses, and two faces laugh at each other.*
+
+**[`null_per_schnecke`](silvester/null_per_schnecke_64x16.gif)** · 175.9 KB · [Vorschau / preview](../vorschau/silvester/null_per_schnecke_64x16_vorschau.gif)  
+Die 3, die 2 und die 1 sind schon da, doch die Null kommt ganz langsam, denn sie ist das Haus einer Schnecke.  
+*The 3, the 2 and the 1 are already there, but the zero is coming very slowly, because it is a snail's shell.*
+
+**[`drei_kekse_bis_null`](silvester/drei_kekse_bis_null_64x16.gif)** · 166.8 KB · [Vorschau / preview](../vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif)  
+Mit jedem Keks, den der Bär isst, springt die große Zahl eins herunter, und beim letzten ist Mitternacht.  
+*With every cookie the bear eats, the big number drops by one, and with the last it is midnight.*
+
+**[`eins_wird_null`](silvester/eins_wird_null_64x16.gif)** · 176.0 KB · [Vorschau / preview](../vorschau/silvester/eins_wird_null_64x16_vorschau.gif)  
+Nach der 3, der 2 und der 1 fehlt die Null, da stupst die Maus die 1 an, und es war die Null von der Seite.  
+*After the 3, the 2 and the 1 the zero is missing, then the mouse nudges the 1, and it was the zero seen from the side.*
+
+**[`torte_zaehlt_mit`](silvester/torte_zaehlt_mit_64x16.gif)** · 177.8 KB · [Vorschau / preview](../vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif)  
+Der Bär pustet auf der Torte zwei Kerzen aus, die letzte schafft erst die Maus mit einem winzigen Pff.  
+*The bear blows out two candles on the cake, but only the mouse manages the last one with a tiny puff.*
+
+**[`ruessel_zaehlt_herunter`](silvester/ruessel_zaehlt_herunter_64x16.gif)** · 175.0 KB · [Vorschau / preview](../vorschau/silvester/ruessel_zaehlt_herunter_64x16_vorschau.gif)  
+Der Elefant biegt seinen Rüssel zur 3, zur 2 und zur 1, und durch die große Null platzt das Feuerwerk.  
+*The elephant bends its trunk into a 3, a 2 and a 1, and the fireworks burst through the big zero.*
+
+**[`schneegesicht_zaehlt_herunter`](silvester/schneegesicht_zaehlt_herunter_64x16.gif)** · 172.7 KB · [Vorschau / preview](../vorschau/silvester/schneegesicht_zaehlt_herunter_64x16_vorschau.gif)  
+Ein Schneemann bekommt beim Herunterzählen drei Haare, zwei Augen, eine Nase und die Null als Mund.  
+*A snowman gets three hairs, two eyes, one nose and the zero as its mouth during the countdown.*
 
 ## Test
 
