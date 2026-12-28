@@ -2,7 +2,6 @@
 import math
 
 from szene import szene
-from _buehne import scheibe
 from _form import oval, strich, zeichen
 from _gestalten import huepft
 from _krimskrams import wegpunkt

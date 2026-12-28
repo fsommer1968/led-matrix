@@ -99,7 +99,10 @@ def extra(bild, f, leer):
         froh = f >= SPRUEHT + 6
         maus(bild, mx, 13 - (huepft(f, 1, 8) if froh else 0), f, links=True, arm="vor" if f < SPRUEHT else "", froh=froh)
         zeichen(bild, f, "ausruf", ZUPFT - 4, 12, 46, 1, (255, 236, 90))
-        if f >= SPRUEHT:
+        if f >= SPRUEHT:                                # jede Blume steht noch, bis genau an ihrer Stelle das Feuerwerk platzt
+            for j, (bx, farbe) in enumerate(BLUMEN):
+                if f < SPRUEHT + 4 * j + 3:
+                    blume(bild, bx, farbe, alle)
             himmelsfeuer(bild, f, [(SPRUEHT + 4 * j + 20 * r, bx + (4 if j == 2 else 1 if j == 0 else 3), 7, 6, BLUMEN[(j + r) % 3][1]) for r in range(3) for j, (bx, _) in enumerate(BLUMEN)], STOFF)
 
 

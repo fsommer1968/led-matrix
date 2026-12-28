@@ -4,8 +4,7 @@ import math
 from szene import szene
 from _form import mal, zeichen
 from _gestalten import huepft
-from _krimskrams import wegpunkt
-from _neubau import WEISS, wichtel
+from _neubau import wichtel
 from _raffen import gerafft
 from _rappelkiste import stube
 from _setzkasten import herzchen

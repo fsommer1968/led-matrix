@@ -2,8 +2,7 @@
 import math
 
 from szene import szene
-from _form import mal, zeichen
-from _gestalten import huepft
+from _form import zeichen
 from _krabbelkiste import dach, hauswand
 from _krimskrams import wegpunkt
 from _neubau import DUNKEL, HAUT, KIND, WEISS, tag, windstriche

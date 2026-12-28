@@ -4,7 +4,7 @@ import math
 from szene import szene
 from _form import mal, zeichen
 from _gestalten import huepft
-from _krimskrams import schneestaub, wegpunkt
+from _krimskrams import schneestaub
 from _neubau import WEISS, kind, tag
 from _raffen import gerafft
 from _setzkasten import herzchen
@@ -15,7 +15,7 @@ TITEL = "Das bellende Geschenk"
 MODELL = "Opus 5.6"
 
 HIMMEL = (70, 124, 214)
-ROT, ROT_D, GOLD, GOLD_D = (230, 40, 66), (170, 24, 54), (255, 214, 60), (214, 150, 40)
+ROT, ROT_D, GOLD = (230, 40, 66), (170, 24, 54), (255, 214, 60)
 HUSKY = [".......g..g...", ".......gg.gg..", "gg.....ggggg..", "wgg....gwbwww.", ".gg....wwwwwwn", ".ggggggrrrrz..", "..gggggwwwz...", "..ggwwwwww....", "..ww.w..ww.w..", "..ww.w..ww.w.."]
 VORN = ["g.......g", "gg.....gg", "ggggggggg", "gbwgggwbg", "gwwwnwwwg", ".wwwwwww.", "..wwzww..", "...zz...."]
 HF = {"g": (96, 112, 160), "w": WEISS, "b": (30, 120, 255), "n": (30, 18, 40), "r": (255, 90, 70), "z": (255, 110, 140), "d": (60, 70, 110)}

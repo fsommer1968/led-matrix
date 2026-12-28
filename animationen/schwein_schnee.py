@@ -1,6 +1,5 @@
 """Das Schwein suhlt sich glücklich in seiner braunen Schlammpfütze, da fängt es an zu schneien, und der ganze Schlamm verschwindet unter dem Schnee. Erst schaut es traurig, dann wirft es sich einfach in den Schnee und suhlt sich darin genauso, bis es weiß ist wie ein Schaf, und ein echtes Schaf verliebt sich sofort."""
 from szene import szene
-from _brotdose import lamm
 from _form import mal, oval, zeichen
 from _gestalten import huepft
 from _krimskrams import wegpunkt

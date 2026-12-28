@@ -2,10 +2,10 @@
 import math
 
 from szene import szene
-from _form import mal, strich, zeichen
-from _gestalten import huepft
+from _form import mal, zeichen
+from _gestalten import maus
 from _krimskrams import wegpunkt
-from _neubau import DUNKEL, WEISS, maus
+from _neubau import DUNKEL
 from _raffen import gerafft
 from _rappelkiste import splitter
 from _setzkasten import herzchen
@@ -90,25 +90,23 @@ def extra(bild, f, leer):
         if not rot:
             zeichen(bild, f, "ausruf", PENG + 4, 24, CX + 18, 1, (255, 236, 90))
         bx = wegpunkt(f, ((KIPPT, CX - 18), (KIPPT + 10, 25)))
-        by = 4
-        # an der Schnur schwebt die Maus
-        schwebt = wegpunkt(f, ((HAENGT, 0), (STEIGT, 0), (STEIGT + 14, 4)))
-        pendel = round(1.4 * math.sin(f * 0.18)) if f >= STEIGT else 0
-        if f < HAENGT:
-            mx = wegpunkt(f, ((MAUS_, 0), (HAENGT, 14)))
-            if f >= MAUS_:
-                maus(bild, mx, 13, f, geht=f < HAENGT - 2)
-            for q in range(5):
-                bild.setze(bx, by + 6 + q, (180, 200, 255))
-        else:
-            my = 13 - round(schwebt)
-            if schwebt > 0.5:                           # der Schatten bleibt unten zurück
-                bild.rechteck(11 + pendel, 14, 8, 1, BUEHNE_D)
-            maus(bild, 14 + pendel, my, f, froh=True, arm="vor")
-            strich(bild, [(bx + pendel, by + 5), (20 + pendel, my - 3)], (180, 200, 255))
+        # die kleine Maus greift nach der Schnur und schwebt mit hinauf
+        hebt = round(wegpunkt(f, ((STEIGT, 0), (STEIGT + 16, 3))))
+        pendel = round(1.4 * math.sin(f * 0.18)) if f >= STEIGT + 10 else 0
+        by = 4 - hebt
+        mx = wegpunkt(f, ((MAUS_, -5), (HAENGT, 25)))
+        my = 13 - max(0, hebt - 1)
+        if my < 13:                                        # ihr Schatten bleibt unten zurück
+            bild.rechteck(22 + pendel, 14, 6, 1, BUEHNE_D)
+        for y in range(by + 6, (my - 4) if f >= HAENGT else 13):
+            bild.setze(bx + pendel, y, (180, 200, 255))
+        if f >= MAUS_:
+            maus(bild, mx + pendel, my - ((f // 3) % 2 if f < HAENGT else 0), f)
+        if f >= HAENGT:                                 # beide Pfoten an der Schnur
+            bild.rechteck(bx + pendel, my - 5, 1, 2, (255, 130, 170))
         kugel(bild, bx + pendel, by, knoten=True)
         if f >= STEIGT + 16:
-            herzchen(bild, 32, 0 + (f // 10) % 2)
+            herzchen(bild, 53, 1 + (f // 10) % 2)
     # das Vögelchen
     if VOGEL <= f:
         if f < SITZT:

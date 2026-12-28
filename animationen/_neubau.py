@@ -1,11 +1,11 @@
-"""Große Figuren für den Neubau nach dem Blindtest, in hellen Farben: Kind (auch auf Skiern), Pferd, Reh, Gämse, Ente, Opa und Oma am Tisch, Hund, Fuchs, Robbe, Pinguin zum Drehen, Weihnachtsmann, dazu Windstriche, Schneewurf und Luftballon."""
+"""Große Figuren für den Neubau nach dem Blindtest, in hellen Farben: Kind (auch auf Skiern), Pferd, Reh, Gämse, Ente, Opa und Oma am Tisch, Hund, Fuchs, Robbe, Pinguin zum Drehen, Maus, Wichtel und Kater, dazu Windstriche, Schneewurf und Boden, der langsam weiß wird."""
 import math
 import random
 
 from _form import mal
 from _stell import zu
 
-DUNKEL, WEISS, GOLD = (24, 14, 36), (255, 255, 255), (255, 206, 50)
+DUNKEL, WEISS = (24, 14, 36), (255, 255, 255)
 SCHNEE, SCHATTEN = (238, 242, 255), (160, 180, 236)
 HAUT = (250, 206, 170)
 TAG = (92, 164, 240)
@@ -60,13 +60,6 @@ def skier(b, x, y, lang, farbe, links=False):
     b.rechteck(x - lang // 2, y, lang, 1, farbe)
     b.setze(x + s * (lang // 2 + 1), y - 1, farbe)
     b.setze(x + s * (lang // 2 + 2), y - 2, farbe)
-
-
-def skistoecke(b, x, y, u=0.0, links=False):
-    """Zwei Skistöcke mit Teller, schräg nach hinten; (x, y) = die Hand."""
-    s = -1 if links else 1
-    for k in range(6):
-        b.setze(round(x - s * k * (0.5 + 0.4 * u)), y + k, (250, 232, 120))
 
 
 PFERD = ["...............b.b....", "..............mbbbb...", ".............mmbbkbb..", ".............mmbbbbbbb", "............mmbbbbbbnn", "............mmbbbb.nnn", ".m.bbbbbbbbbmbbbbb....", "mmbbbbbbbbbbbbbbb.....", "mmbbbbbbbbbbbbbbb.....", "mm.bbbbbbbbbbbbb......", "m..bbb.......bbb......", "...bb.d.....bb.d......", "...bb.d.....bb.d......", "...hh.h.....hh.h......"]
@@ -129,7 +122,7 @@ def ente(b, x, y, f, sicht="rechts", augen="auf", sitzt=False, froh=False):
     if sicht != "hinten" and (augen == "zu" or zu(f, 50, 16) or froh and (f // 9) % 2):
         z[1] = z[1].replace("k", "g")
     if augen == "weit":
-        z[1] = z[1].replace("k", "k").replace("gkg", "wkg" if sicht != "vorn" else "gkg")
+        z[1] = z[1].replace("gkg", "wkg" if sicht != "vorn" else "gkg")
     if sitzt:
         z = z[:-1]
     mal(b, x + 0.5, y, z, ENTEF, sicht == "links")
@@ -156,8 +149,7 @@ def alter_kopf(b, art, x, y, f, blick=0, augen="auf", mund="zu", kaut=False):
         m = x + s * 2 + (0 if s < 0 else 0)
         b.rechteck(m - 1, y - 6, 3, 1, ALTF["y"])
         if augen == "zu" or zu(f, 56, 20):
-            b.rechteck(m - 1, y - 4, 3, 1, HAUT)
-            b.rechteck(m - 1, y - 4 - 0, 3, 1, (170, 110, 100))
+                    b.rechteck(m - 1, y - 4 - 0, 3, 1, (170, 110, 100))
         else:
             b.setze(m + blick, y - 4, DUNKEL)
     b.setze(x, y - 5, ALTF["y"])
@@ -252,10 +244,6 @@ def grosspinguin(b, x, y, f, sicht="vorn", augen="auf", arme="", schuhe=True, fr
             b.rechteck(x + s, y - 1, 3, 1, fb["o"])
 
 
-SANTA = ["....rrrr...", "..rrrrrrww.", ".rrrrrr.ww.", ".wwwwwwww..", "..hhkhkh...", "..hhhnhh...", ".wwwwwwww..", ".wwwmwwww..", "..wwwwww...", ".rrwwwwrr..", "rrrrwwrrrr.", "yyyyyyyyyy."]
-SANTAF = {"r": (236, 36, 56), "w": WEISS, "h": HAUT, "k": DUNKEL, "n": (240, 130, 110), "m": (190, 40, 70), "y": (255, 200, 50)}
-
-
 def windstriche(b, f, x0, x1, zeilen, rechts=True, farbe=(214, 236, 255), tempo=2.2, lang=7):
     """Lange helle Windstriche sausen zwischen den Spalten x0 und x1 durchs Bild."""
     weite = x1 - x0 + lang
@@ -295,23 +283,6 @@ def zuschneien(b, y, hoch, teil, farbe=SCHNEE):
     for x in range(64):
         if min(abs(x - m) for m in (3, 15, 25, 38, 47, 60)) < 7.5 * teil:
             b.rechteck(x, y, 1, hoch, farbe)
-
-
-def ballon(b, x, y, farbe, r=3, schnur=4, seil=(200, 220, 255)):
-    """Luftballon mit Glanz und Knoten, 7 breit und 8 hoch, Mitte (x, y); darunter hängt die Schnur."""
-    x, y = round(x), round(y)
-    for dy, w in enumerate((3, 5, 7, 7, 7, 5, 3)):
-        b.rechteck(x - w // 2, y - 3 + dy, w, 1, farbe)
-    hell = tuple(min(255, v + 110) for v in farbe)
-    b.setze(x - 2, y - 1, hell)
-    b.setze(x - 1, y - 2, hell)
-    b.setze(x, y + 4, farbe)
-    for k in range(schnur):
-        b.setze(x + (k // 2) % 2, y + 5 + k, seil)
-
-
-def kreisbahn(x, y, rx, ry, w):
-    return x + rx * math.cos(w), y + ry * math.sin(w)
 
 
 MAUS = ["...aa......", "..aaaa.b...", "..aaaabbb..", "...aabbkbb.", "...bbbbbbba", "..bbbbbbb..", "a.bbbbbb...", "a.bbbbbb...", ".aabb.bb..."]

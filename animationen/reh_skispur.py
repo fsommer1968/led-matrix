@@ -1,9 +1,8 @@
 """Ein Kind gleitet auf Langlaufskiern vorbei und lässt zwei blaue Spuren im Schnee, und das kleine Reh läuft neugierig hinein. Doch da ist es glatt, alle vier Beine rutschen ihm weg, und es liegt auf dem Bauch, also bringt ihm das Kind eigene kleine Skier, und nun gleiten beide zusammen durch den Wald."""
 from szene import szene
 from _form import zeichen
-from _gestalten import huepft
 from _krimskrams import wegpunkt
-from _neubau import SCHATTEN, SCHNEE, TAG, kind, reh, skier, skistoecke
+from _neubau import SCHATTEN, SCHNEE, TAG, kind, reh, skier
 from _setzkasten import herzchen, tanne
 
 NAME = "reh_skispur"

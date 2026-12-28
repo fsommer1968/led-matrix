@@ -1,7 +1,6 @@
 """Das Pferd steht frierend im Schnee, der sich auf seinem Rücken türmt, und der Stallbursche bringt ihm die rote Winterdecke. Da schüttelt es sich kräftig, und aller Schnee landet auf dem Jungen, der nun selbst zittert, also nimmt das Pferd die Decke ins Maul und legt sie ihm um."""
 from szene import szene
 from _form import mal, zeichen
-from _gestalten import huepft
 from _krimskrams import wegpunkt
 from _neubau import PFERD, PFERDF, WEISS, kind, schneewurf, tag
 from _setzkasten import herzchen
@@ -11,19 +10,21 @@ NAME = "pferdedecke"
 TITEL = "Die Pferdedecke"
 MODELL = "Opus 5.6"
 
-ROT, GELB = (230, 40, 70), (255, 214, 70)
+ROT = (230, 40, 70)
 JUNGE = {"m": (40, 160, 90), "s": (255, 206, 50), "j": (150, 80, 210), "p": (60, 90, 170)}
 KOMMT, DA, SCHUETTELT, VOLL, STEHT, BIBBERT, NIMMT, LEGT, WARM, ENDE = 18, 50, 66, 84, 90, 96, 122, 144, 156, 206
 PX, KX = 16, 48
 
 
 def karo(q, r):
-    """Kariertes Muster der Decke."""
-    return GELB if q % 5 == 2 or r % 4 == 2 else ROT if (q // 5 + r // 4) % 2 else (190, 26, 60)
+    """Muster der Decke: breite rote und schmale weiße Streifen, in den Falten etwas dunkler."""
+    if r % 3 == 2:
+        return WEISS if q % 4 else (206, 214, 246)
+    return ROT if q % 4 else (176, 22, 56)
 
 
 def decke_gefaltet(b, x, y):
-    """Die karierte Decke hängt aus den Händen herunter, oben gerafft, unten breit mit gewelltem Saum, bis 11 breit und 7 hoch."""
+    """Die gestreifte Decke hängt aus den Händen herunter, oben gerafft, unten breit mit gewelltem Saum, bis 11 breit und 7 hoch."""
     x, y = round(x), round(y)
     for r, (a, n) in enumerate(((2, 3), (0, 5), (-2, 8), (-3, 9), (-4, 10), (-5, 11), (-5, 11))):
         for q in range(a, a + n):

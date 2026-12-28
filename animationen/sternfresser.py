@@ -1,10 +1,8 @@
 """Der dicke Mond am Silvesterhimmel hat Hunger und saugt einen Stern nach dem anderen in seinen Mund, bis der Himmel leer ist und seine Backen kugelrund sind. Da bekommt er Schluckauf, und bei jedem Hicks fliegt ein Stern wieder heraus und platzt als buntes Feuerwerk, bis alle wieder an ihrem Platz funkeln."""
-import math
 
 from szene import szene
 from _brotdose import himmelsfeuer
 from _buehne import scheibe
-from _krimskrams import wegpunkt
 from _neubau import WEISS
 from _form import mal
 from _stell import zu
@@ -14,7 +12,7 @@ TITEL = "Der hungrige Mond"
 MODELL = "Opus 5.6"
 
 HIMMEL = (20, 30, 104)
-MOND, MOND_D, MOND_H, DUNKEL = (255, 232, 150), (224, 188, 104), (255, 248, 206), (90, 44, 70)
+MOND, MOND_D, DUNKEL = (255, 232, 150), (224, 188, 104), (90, 44, 70)
 STERNE = ((26, 5), (37, 9), (47, 4), (58, 9))
 FRISST = (26, 46, 66, 86)
 SATT, HICKS, ENDE = 104, (122, 140, 158, 176), 224
@@ -90,7 +88,8 @@ def extra(bild, f, leer):
         if f >= ZURUECK:                                # am Schluss funkeln alle wieder an ihrem Platz
             u = f - ZURUECK - 4 * k
             if 0 <= u < 4:
-                bild.rechteck(x - 1, y - 1, 3, 3, (255, 240, 170))
+                for dx, dy in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)):
+                    bild.setze(x + dx, y + dy, (255, 240, 170))
             elif u >= 4:
                 grosser_stern(bild, x, y - ((f + 9 * k) // 14) % 2)
     # der Schluckauf

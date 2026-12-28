@@ -2,10 +2,10 @@
 import math
 
 from szene import szene
-from _form import strich, zeichen
+from _form import strich
 from _gestalten import huepft
 from _krimskrams import puffchen, wegpunkt
-from _neubau import SCHATTEN, SCHNEE, TAG, WEISS, DUNKEL, kind, windstriche
+from _neubau import SCHATTEN, SCHNEE, TAG, WEISS, kind, windstriche
 from _raffen import gerafft
 from _rappelkiste import rodel
 from _setzkasten import herzchen, tanne

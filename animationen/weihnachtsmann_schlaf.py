@@ -6,9 +6,8 @@ from _buehne import scheibe
 from _form import zeichen
 from _kramkiste import schlafz5
 from _krimskrams import wegpunkt
-from _neubau import HAUT, KATERF, WEISS, kater
+from _neubau import HAUT, WEISS, kater
 from _raffen import gerafft
-from _setzkasten import herzchen
 
 NAME = "weihnachtsmann_schlaf"
 TITEL = "Schnarchblasen"

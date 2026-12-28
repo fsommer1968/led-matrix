@@ -4,7 +4,6 @@ import math
 from szene import szene
 from _brotdose import ziffer
 from _gestalten import huepft
-from _krimskrams import wegpunkt
 from _neubau import WEISS
 from _setzkasten import pingu
 

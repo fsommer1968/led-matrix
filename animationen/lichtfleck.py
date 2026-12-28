@@ -5,7 +5,6 @@ from szene import szene
 from _brotdose import himmelsfeuer
 from _form import mal, strich
 from _gestalten import huepft
-from _krimskrams import wegpunkt
 from _neubau import WEISS, maus
 from _raffen import gerafft
 
@@ -13,7 +12,7 @@ NAME = "lichtfleck"
 TITEL = "Das zusammengekehrte Licht"
 MODELL = "Opus 5.6"
 
-FINSTER, BODEN, KEGEL, KEGEL_B = (22, 18, 58), (44, 32, 80), (62, 56, 122), (62, 56, 122)
+FINSTER, BODEN, KEGEL = (22, 18, 58), (44, 32, 80), (62, 56, 122)
 LICHT, LICHT_H = (255, 226, 90), (255, 250, 200)
 HUT, HUT_B, LAMPE = (150, 90, 240), (255, 206, 60), (160, 170, 210)
 KEHRT = (24, 42, 60, 78, 96)                            # fünf Besenstriche

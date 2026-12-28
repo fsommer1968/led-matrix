@@ -1,5 +1,4 @@
 """Die Maus zieht dem kleinen Weihnachtsmann das bunte Glanzpapier ab, und darunter ist er ganz aus brauner Schokolade. Doch er steht zu nah am heißen Ofen, wird weich und tropft und neigt sich, also schiebt sie ihn schnell ans offene Fenster in den Schnee, und dort erstarrt er mitten in einem schwungvollen Tanzschritt."""
-import math
 
 from szene import szene
 from _form import mal, strich, zeichen
@@ -8,7 +7,7 @@ from _krimskrams import wegpunkt
 from _neubau import WEISS, maus
 from _raffen import gerafft
 from _rappelkiste import stube
-from _setzkasten import herzchen, wird
+from _setzkasten import wird
 
 NAME = "schokosanta"
 TITEL = "Der weiche Weihnachtsmann"

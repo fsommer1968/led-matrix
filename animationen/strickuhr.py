@@ -93,7 +93,7 @@ def extra(bild, f, leer):
         oben, tief = ((2, 8), (4, 7), (6, 5), (4, 7))[(f // 3) % 4]      # auf und zu, klipp, klapp
         for y in (oben, tief):
             strich(bild, [(UX, UY), (22, y)], ZEIGER)
-            bild.rechteck(23, y - (y < 5), 2, 2, (236, 40, 80))      # ein Knopf an jeder Nadel
+            bild.rechteck(23, y - (y < 5), 2, 2, BLATT)              # ein Knopf an jeder Nadel
     else:                                               # sonst zeigen sie ganz normal die Zeit
         for w0, w1, l0 in ((-0.35, 1.45, 4), (0.0, 1.62, 5) if f < FERTIG else (0.0, 1.62, 4)):
             if f >= FERTIG:

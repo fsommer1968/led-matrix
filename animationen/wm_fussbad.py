@@ -3,7 +3,7 @@ import math
 
 from szene import szene
 from _form import mal
-from _gestalten import huepft, maus
+from _gestalten import maus
 from _kramkiste import schlafz5
 from _krimskrams import wegpunkt
 from _neubau import HAUT, WEISS
@@ -22,7 +22,7 @@ HOLZ, HOLZ_D, REIF, WASSER, WASSER_H = (226, 150, 90), (180, 106, 66), (255, 210
 KOPF = ["..rrrrr...", ".rrrrrrrr.", "wwwwwwwww.", ".hhkhhkh..", ".hhhhnhh..", ".wwwwwwww.", ".wwwmmwww.", "..wwwwww.."]
 KF = {"r": ROT, "w": WEISS, "h": HAUT, "k": (30, 16, 40), "n": (244, 130, 110), "m": (190, 40, 70)}
 ZIEHT1, ZIEHT2, WACKELT, TAUCHT, SELIG, SCHLAEFT, MAUS_, SPRINGT, PLUMPS, ENDE = 22, 36, 50, 74, 86, 112, 120, 150, 162, 212
-TX, WX = 31, 32                                          # Mitte vom Zuber
+TX = 31                                          # Mitte vom Zuber
 
 
 def stiefel(b, x, y):
@@ -89,7 +89,6 @@ def extra(bild, f, leer):
                 v = hoch if k else -hoch
                 bild.rechteck(25, y - 1 + k, 4, 2, HAUT)
                 bild.rechteck(28, y - 3 + k + v, 2, 4, HAUT)
-                bild.setze(29, y - 4 + k + v, HAUT)     # der große Zeh
                 bild.setze(29, y - 2 + k + v, (226, 160, 130))
     zuber(bild, f)
     bild.rechteck(TX - 7, 8, 15, 1, WASSER)

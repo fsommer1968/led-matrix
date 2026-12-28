@@ -11,7 +11,7 @@ NAME = "gaemse_schanze"
 TITEL = "Wer springt weiter?"
 MODELL = "Opus 5.6"
 
-BERG, GELB, ROT, GOLD = (150, 176, 232), (255, 206, 50), (236, 40, 66), (255, 206, 50)
+GELB, ROT, GOLD = (255, 206, 50), (236, 40, 66), (255, 206, 50)
 KOPF = [".....hh.hh.....", ".......h..h....", ".......h..h....", "......bbcc.....", "......bdkccc...", "......bcddcccn."]
 GAEMSE = [*KOPF, "bbbbbbbbccc....", "bbbbbbbbb......", "bbbbbbbbb......", "bb.....bb......", "b.d....b.d.....", "k.k....k.k....."]
 FLIEGT = [*KOPF, ".bbbbbbbccc....", "bbbbbbbbbb.....", "bbbbbbbb.bbk...", "bb.......bk....", "k.............."]
@@ -42,7 +42,8 @@ def gaemse(b, x, y, f, links=False, geht=False, springt=False, froh=False, gold=
     if gold:                                            # die Medaille am blauen Band
         s = -1 if links else 1
         b.rechteck(round(x) + (1 if s > 0 else -2), round(y) - 5, 2, 1, (60, 110, 240))
-        b.rechteck(round(x) + (2 if s > 0 else -3), round(y) - 4, 2, 2, GOLD)
+        b.rechteck(round(x) + (1 if s > 0 else -4), round(y) - 4, 3, 3, GOLD)
+        b.setze(round(x) + (2 if s > 0 else -3), round(y) - 3, WEISS)
 
 
 def fahne(b, x, farbe, u):

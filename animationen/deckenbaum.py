@@ -2,7 +2,7 @@
 import math
 
 from szene import szene
-from _form import STUFEN, zeichen
+from _form import zeichen
 from _gestalten import huepft
 from _krimskrams import wegpunkt
 from _neubau import kater, kind

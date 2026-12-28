@@ -2,7 +2,7 @@
 import math
 
 from szene import szene
-from _form import mal, zeichen
+from _form import zeichen
 from _gestalten import huepft
 from _krimskrams import wegpunkt
 from _neubau import FUCHSF, WEISS, fuchs, hund

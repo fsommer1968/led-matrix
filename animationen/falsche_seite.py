@@ -35,9 +35,6 @@ def extra(bild, f, leer):
         kind(bild, kx, 13 - huepft(f, 1, 7), f, arme="hoch", froh=f > DREHT + 12, mund="lacht" if f > DREHT + 12 else "o")
     else:
         kind(bild, kx, 13 - tritt, f, links=True, profil=True)
-        if 20 <= f < PACKT:                             # die Hand über den Augen: es sucht den Himmel ab
-            bild.rechteck(kx - 6, 5, 3, 1, (250, 206, 170))
-            bild.rechteck(kx - 5, 6, 1, 3, (40, 110, 240))
         if f < BELLT + 26:
             zeichen(bild, f, "frage", 26, 60, 4, 1, (255, 226, 80))
     # der Hund bellt, packt die Jacke und zieht

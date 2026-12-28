@@ -4,7 +4,6 @@ import math
 from basis import klein_text
 from szene import szene
 from _form import zeichen
-from _gestalten import huepft
 from _krimskrams import wegpunkt
 from _neubau import WEISS, grosspinguin, robbe
 from _raffen import gerafft

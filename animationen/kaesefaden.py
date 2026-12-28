@@ -5,7 +5,7 @@ from szene import szene
 from _form import mal, strich, zeichen
 from _gestalten import huepft
 from _krimskrams import wegpunkt
-from _neubau import KATERF, WEISS, kater, maus
+from _neubau import WEISS, kater, maus
 from _raffen import gerafft
 from _rappelkiste import stube
 from _setzkasten import herzchen
@@ -16,7 +16,7 @@ MODELL = "Opus 5.6"
 
 WAND = (74, 100, 190)
 KAESE, KAESE_D, KAESE_H, TOPF, TOPF_D = (255, 210, 50), (226, 150, 30), (255, 240, 150), (226, 44, 60), (160, 20, 50)
-BROT, KRUSTE = (255, 236, 196), (206, 130, 60)
+BROT = (255, 236, 196)
 GRUEN, GRUEN_H, STAMM = (0, 146, 70), (60, 206, 110), (180, 110, 70)
 WIRFT, DRIN, TUNKT, ZIEHT, BAUM_, RUNDE2, RUNDE3, FERTIG, KATER_, LECKT, SATT, ENDE = 22, 36, 52, 66, 102, 122, 142, 160, 166, 180, 206, 236
 TX, BX = 9, 45

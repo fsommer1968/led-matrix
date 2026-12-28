@@ -5,7 +5,7 @@ from szene import szene
 from _form import mal
 from _gestalten import huepft
 from _krimskrams import dreh, wegpunkt
-from _neubau import DUNKEL, WEISS
+from _neubau import DUNKEL
 from _raffen import gerafft
 from _setzkasten import herzchen
 from _stell import mischen, zu
@@ -16,7 +16,7 @@ MODELL = "Opus 5.6"
 
 NACHT, TAG = (22, 32, 106), (110, 184, 250)
 FARBEN = ((236, 40, 60), (255, 140, 30), (40, 180, 80), (40, 120, 250), (170, 70, 230))
-HOLZ, HOLZ_D, SCHACHTEL, SCHACHTEL_D = (255, 220, 170), (226, 170, 120), (250, 214, 90), (206, 150, 50)
+HOLZ, SCHACHTEL, SCHACHTEL_D = (255, 220, 170), (250, 214, 90), (206, 150, 50)
 STIFT = ["..f..", ".fff.", ".hhh.", "hhhhh", "hfhfh", "fgffd", "fgffd", "fgffd", "fgffd", "fgffd", "fgffd"]
 KURZ = ["..f..", ".fff.", ".hhh.", "hfhfh", "fffff", "fkfkf", "ffmff", "ddddd"]
 ZISCHT, ABSTAND, HOCH, OBEN, MALT, BOGEN, WARTET, STUMMEL, SONNE, TAGT, ENDE = 26, 11, 82, 98, 100, 14, 172, 182, 206, 220, 266
