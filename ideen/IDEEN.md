@@ -1,6 +1,7 @@
 # Warteschlange neuer Animationen
 
-Eine große Liste, die von oben nach unten abgearbeitet wird; jede Zeile ist der Auftrag für eine Animation.
+Eine große Liste, die von oben nach unten abgearbeitet wurde; jede Zeile war der Auftrag für eine Animation.
+**Stand 28.12.2026: abgeschlossen, keine Zeile steht mehr auf „offen“.**
 
 Abgearbeitet von oben nach unten mit Fable-Helfern (xhigh), vier gleichzeitig; Vorgaben in
 `ideen/AUFTRAG.md`. Jede fertige wird geprüft und sofort eingespielt, eine schlechte gelöscht.
@@ -3105,6 +3106,8 @@ Für die nächste Saison gebaut und streng geprüft; die guten werden abgelegt (
 
 ## Blindtest vom 25.12.2026: was neu gebaut wird
 
+**Erledigt am 28.12.2026:** Alle 35 sind neu gebaut und im neuen Blindtest verstanden worden. Damit ist die Liste abgearbeitet, neue Ideen kommen nicht mehr dazu.
+
 Alle Animationen wurden von Prüfern beschrieben, die das Motiv nicht kannten. 70 waren auch im zweiten Durchgang nicht klar zu verstehen (Note unter 3) und wurden gelöscht. Bei 35 trägt die Idee: Sie stehen wieder auf „offen“ und werden neu gebaut, die übrigen 35 auf „verworfen“. Drei davon hatten keine Zeile mit Modellspalte und stehen deshalb hier (geschenk_bellt hieß vorher szene_ueberraschung):
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
@@ -3113,7 +3116,7 @@ Alle Animationen wurden von Prüfern beschrieben, die das Motiv nicht kannten. 7
 | 2524 | weihnachtsmann_schlaf | WEIHNACHT_NEU | Heiligabend zu Hause | Nach getaner Arbeit schläft der Weihnachtsmann im Sessel und schnarcht, und bei jedem Atemzug wächst an seiner Nase eine große Blase und wird wieder klein. Die Katze auf seinem Schoß schaut ganz genau zu, holt aus und patscht sie weg, da rutscht ihm vor Schreck die Mütze ins Gesicht, und er schnarcht einfach darunter weiter | Opus 5.6 | nächste Saison |
 | 2525 | geschenk_bellt | WEIHNACHT_NEU | Weihnachtsstube | Ein großes Geschenk hüpft auf der Stelle und bellt, und das Kind wundert sich. Da fliegt der Deckel in die Höhe, und heraus schauen zwei junge Huskys mit hängender Zunge, springen in den Schnee und zerren vergnügt am selben Knochen, bis sie beide auf den Po plumpsen | Opus 5.6 | nächste Saison |
 
-Das wurde beim Ansehen nicht erkannt und muss beim Neubau deutlich zu sehen sein:
+Das war beim Ansehen nicht erkannt worden und ist seit dem Neubau deutlich zu sehen:
 
 - bumerangpaket: Dass es ein Päckchen ist, aus dem sich erst am Ende ein Bumerang enthüllt
 - buntstiftraketen: Buntstifte für Kerzen oder Farbtuben gehalten
