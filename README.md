@@ -973,6 +973,210 @@ Alle 64×16, je 255 Bilder, komprimiert höchstens 76 KB; 8-fach vergrößerte V
 | [`turm_huepft`](vorschau/silvester/turm_huepft_64x16_vorschau.gif) | Silvester | der kleine Kirchturm hüpft bei jedem Glockenschlag mit, wirft seine Schneemütze in die Luft und fängt sie beim letzten Schlag wieder auf | 37.9 |
 | [`sackhuepfen`](vorschau/advent/sackhuepfen_64x16_vorschau.gif) | Advent | die Wichtel hüpfen in Säcken um die Wette, der Weihnachtsmann überholt mit riesigen Sätzen und plumpst im Ziel kopfüber in den Schnee | 60.6 |
 | [`sternangler`](vorschau/advent/sternangler_64x16_vorschau.gif) | Advent | der kleine Engel angelt vom Mond aus einen Stern, der ihn quer über den Himmel zieht, bis beide auf einer Wolke landen | 52.7 |
+| [`schulterwurf`](vorschau/winter/schulterwurf_64x16_vorschau.gif) | Winter | das Kind schippt Schnee über die Schulter, hinter ihm wächst ein riesiger Schneemann, beim Umdrehen plumpst es vor Schreck in den Schnee | 41.4 |
+| [`nordlichtrutsche`](vorschau/winter/nordlichtrutsche_64x16_vorschau.gif) | Winter | ein Pinguin lässt sich vom Nordlicht hinauftragen und rutscht auf dem Bauch den Lichtbogen hinunter | 75.2 |
+| [`abgehaengt`](vorschau/winter/abgehaengt_64x16_vorschau.gif) | Winter | der Schlitten löst sich, das Pferd trabt allein weiter, merkt es und holt Opa wieder ab | 72.1 |
+| [`baer_wacht_auf`](vorschau/silvester/baer_wacht_auf_64x16_vorschau.gif) | Silvester | der Bär tappt beim ersten Knall aus der Höhle, staunt, gähnt und schläft auf der Schwelle wieder ein | 61.1 |
+| [`mausesprung`](vorschau/winter/mausesprung_64x16_vorschau.gif) | Winter | der Fuchs springt kopfüber in den Schnee, die Maus schaut aus einem anderen Loch | 29.9 |
+| [`futterraufe`](vorschau/winter/futterraufe_64x16_vorschau.gif) | Winter | Reh, Hase und Eichhörnchen fressen an der Futterraufe und erstarren, als Opa zurückschaut | 55.9 |
+| [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | Silvester | der Eisbär verschläft das Feuerwerk, erst die winzige Knallerbse der Maus weckt ihn | 46.9 |
+| [`ohren_im_schnee`](vorschau/winter/ohren_im_schnee_64x16_vorschau.gif) | Winter | Der Fuchs schleicht sich an zwei weiße Öhrchen im Schnee an, da erhebt sich darunter ein riesiger Eisbär | 43.9 |
+| [`sternball`](vorschau/winter/sternball_64x16_vorschau.gif) | Winter | Ein Stern fällt vom Himmel, die Robbe balanciert ihn auf der Nase und wirft ihn zurück an seinen Platz | 61.8 |
+| [`schneekatze`](vorschau/winter/schneekatze_64x16_vorschau.gif) | Winter | Die Kinder bauen eine Katze aus Schnee, der Kater erschrickt erst und schmiegt sich dann an seine neue Freundin | 45.4 |
+| [`wanderhuegel`](vorschau/winter/wanderhuegel_64x16_vorschau.gif) | Winter | Der Hund verfolgt einen wandernden Schneehügel, darin steckt ein Maulwurf und setzt ihm ein Schneehäubchen auf die Nase | 43.4 |
+| [`blasenfeuerwerk`](vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif) | Silvester | Das Kind pustet Seifenblasen, die als kleines Feuerwerk zerplatzen, und die letzte schnappt sich der Hund | 48.6 |
+| [`lichtgruss`](vorschau/silvester/lichtgruss_64x16_vorschau.gif) | Silvester | Ein Kind blinkt mit der Lampe über das Tal, immer mehr Fenster antworten, bis die Lichter am Hang ein großes Herz bilden | 75.0 |
+| [`hasenherz`](vorschau/winter/hasenherz_64x16_vorschau.gif) | Winter | zwei Hasen hoppeln beleidigt in weiten Bögen auseinander, unten treffen sie sich Nase an Nase, und ihre Spuren ergeben ein großes Herz | 70.2 |
+| [`ochs_am_berg`](vorschau/winter/ochs_am_berg_64x16_vorschau.gif) | Winter | das Kind zählt an der Tanne, der Hase schleicht heran und erstarrt bei jedem Umdrehen, doch der Schneemann tippt es als Erster an | 75.6 |
+| [`eiswippe`](vorschau/winter/eiswippe_64x16_vorschau.gif) | Winter | links sitzt der dicke Eisbär auf der Wippe, drei Mäuse richten nichts aus, erst ein winziges Rotkehlchen hebt ihn in die Höhe | 71.3 |
+| [`sparschwein`](vorschau/silvester/sparschwein_64x16_vorschau.gif) | Silvester | um Mitternacht hüpft das Sparschwein vor Freude, bei jedem Satz springt ein goldener Taler heraus und platzt oben als Feuerwerk, dann sammelt es hastig alle Taler wieder ein | 61.1 |
+| [`berg_niest`](vorschau/winter/berg_niest_64x16_vorschau.gif) | Winter | eine Schneeflocke kitzelt den großen Berg an der Nase, er niest, und sein ganzer Schnee landet als viel zu hohe Mütze auf dem kleinen Berg gegenüber | 72.4 |
+| [`eisschwan`](vorschau/winter/eisschwan_64x16_vorschau.gif) | Winter | das Kind klopft aus einem Eisblock einen Schwan, da landet ein echter daneben, verneigt sich, und die beiden Hälse bilden ein leuchtendes Herz | 66.5 |
+| [`schafpulli`](vorschau/winter/schafpulli_64x16_vorschau.gif) | Winter | Oma strickt mit dem Faden geradewegs vom Schaf, das mit jeder Reihe dünner wird, bis es nackt bibbert und den Ringelpullover angezogen bekommt | 74.7 |
+| [`mondtroete`](vorschau/silvester/mondtroete_64x16_vorschau.gif) | Silvester | das Kind grüßt den Mond mit der Papiertröte, da rollt der Mond seine eigene quer über den Himmel aus und kitzelt es damit an der Nase | 75.4 |
+| [`hauchherz`](vorschau/winter/hauchherz_64x16_vorschau.gif) | Winter | das Kind malt ein halbes Herz in den Hauch auf der Fensterscheibe, und der Schneemann draußen malt mit seinem Zweigarm die andere Hälfte dazu | 74.9 |
+| [`igelbommel`](vorschau/winter/igelbommel_64x16_vorschau.gif) | Winter | an den Stacheln des Igels zerreißt jede Mütze, da steckt ihm das Kind auf jeden Stachel einen bunten Bommel, und er kugelt davon | 70.8 |
+| [`kissenschlacht`](vorschau/winter/kissenschlacht_64x16_vorschau.gif) | Winter | zwei Wolken machen eine Kissenschlacht, die Federn fallen als dicker Schnee aufs Dorf, bis beide auf ihren Kissen einschlafen | 75.7 |
+| [`funkenglas`](vorschau/silvester/funkenglas_64x16_vorschau.gif) | Silvester | das Kind fängt die letzten Funken des Feuerwerks in einem Einmachglas, das zu Hause die ganze Nacht neben seinem Bett leuchtet | 51.9 |
+| [`schildkroete_spaet`](vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif) | Silvester | alle überholen die Schildkröte, sie kommt zu spät zum Feuerwerk, doch der Hase hat ihr die allerschönste Rakete aufgehoben | 74.2 |
+| [`pirouettenbohrer`](vorschau/winter/pirouettenbohrer_64x16_vorschau.gif) | Winter | der Pinguin dreht eine Pirouette, schneller und schneller, bis er sich durch das Eis bohrt, und taucht daneben ganz schwindelig mit einem Fisch im Schnabel wieder auf | 28.6 |
+| [`affenbad`](vorschau/winter/affenbad_64x16_vorschau.gif) | Winter | der Affe sitzt im dampfenden Bad, der Schnee auf seinem Kopf wächst zu einem Turm, und als sich noch ein Vogel daraufsetzt, geht er unter | 47.2 |
+| [`riesenspur`](vorschau/winter/riesenspur_64x16_vorschau.gif) | Winter | der Wanderer folgt mit schlotternden Knien riesigen Fußspuren um den Felsen, dort stapft eine winzige Maus in viel zu großen Schneeschuhen | 63.7 |
+| [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | Silvester | das Stinktier hebt den Schwanz, und alle Tiere rennen davon, doch heraus sprüht ein buntes Feuerwerk, und einer nach dem anderen kommt staunend zurück | 74.1 |
+| [`eulenschal`](vorschau/winter/eulenschal_64x16_vorschau.gif) | Winter | die Eule dreht einfach den Kopf rundherum und wickelt sich so den langen Schal um, bis auch die Maus mit drinsteckt | 53.0 |
+| [`schollenklavier`](vorschau/winter/schollenklavier_64x16_vorschau.gif) | Winter | der Pinguin spielt auf fünf Eisschollen Klavier, und den tiefsten Ton bläst der Wal | 55.9 |
+| [`schwarzweiss`](vorschau/silvester/schwarzweiss_64x16_vorschau.gif) | Silvester | der schwarze Schornsteinfeger und der weiße Schneemann umarmen sich, danach ist der eine vorne weiß und der andere vorne schwarz | 70.7 |
+| [`schneehai`](vorschau/winter/schneehai_64x16_vorschau.gif) | Winter | Eine Haifischflosse zieht Kreise im tiefen Schnee, doch darunter steckt nur der kleine Hund | 41.3 |
+| [`kuehlschrankparty`](vorschau/winter/kuehlschrankparty_64x16_vorschau.gif) | Winter | Im Kühlschrank feiern Pinguine und ein Eisbär, und das Kind steigt einfach zu ihnen hinein | 54.9 |
+| [`schneewand`](vorschau/winter/schneewand_64x16_vorschau.gif) | Winter | Hund, Kind, Hase und Bär springen durch die Schneewand und hinterlassen Löcher in ihrer eigenen Form | 48.5 |
+| [`maulwurfbrille`](vorschau/silvester/maulwurfbrille_64x16_vorschau.gif) | Silvester | Der Maulwurf sieht vom Feuerwerk nur bunte Kleckse, bis ihm die Maus eine Brille aufsetzt | 69.6 |
+| [`schalwurm`](vorschau/winter/schalwurm_64x16_vorschau.gif) | Winter | Das Rotkehlchen zieht und zieht an einem roten Wurm, doch der ist der Schal des verschlafenen Bären | 52.2 |
+| [`sonnenschnur`](vorschau/winter/sonnenschnur_64x16_vorschau.gif) | Winter | Der müde Eisbär knipst die Sonne an ihrer Schnur aus, der Pinguin knipst sie wieder an, bis sie selbst einschläft | 71.5 |
+| [`spurenbild`](vorschau/winter/spurenbild_64x16_vorschau.gif) | Winter | Maus, Hase und Hund malen mit ihren Spuren ein riesiges lachendes Gesicht in den Schnee | 37.4 |
+| [`wuerfelkaefer`](vorschau/silvester/wuerfelkaefer_64x16_vorschau.gif) | Silvester | Die Maus würfelt immer nur eine Eins, da setzen sich Marienkäfer auf den Würfel und machen eine Sechs daraus | 45.5 |
+| [`kettenreaktion`](vorschau/silvester/kettenreaktion_64x16_vorschau.gif) | Silvester | Dominosteine, Kugel und Wippe bringen die Glocke zum Klingen, und mit dem Ton platzt das Feuerwerk | 76.0 |
+| [`faultierschaukel`](vorschau/winter/faultierschaukel_64x16_vorschau.gif) | Winter | Das Faultier wird zur Hängematte für zwei Mäuse und deckt sie mit seinen langen Armen zu | 72.5 |
+| [`regenbogenrutsche`](vorschau/winter/regenbogenrutsche_64x16_vorschau.gif) | Winter | Weiße Schafe rutschen den Regenbogen hinunter und werden bunt, das schwarze wird geringelt | 72.2 |
+| [`tukannase`](vorschau/winter/tukannase_64x16_vorschau.gif) | Winter | Der Hase frisst die Möhrennase, da leiht der Tukan dem Schneemann seinen bunten Schnabel | 48.2 |
+| [`kaleidoskop`](vorschau/silvester/kaleidoskop_64x16_vorschau.gif) | Silvester | Der Nebel verdeckt das Feuerwerk, da zeigt Opas buntes Rohr dem Kind ein viel schöneres | 51.6 |
+| [`reissverschluss`](vorschau/winter/reissverschluss_64x16_vorschau.gif) | Winter | Die Maus zieht einen Reißverschluss im Schnee auf, und darunter schläft der Bär schon im grünen Frühling | 66.3 |
+| [`wanderloch`](vorschau/winter/wanderloch_64x16_vorschau.gif) | Winter | Der Pinguin klemmt sich sein Eisloch unter den Flügel, legt es woanders hin und zieht es hinter sich zu | 56.7 |
+| [`windhose`](vorschau/winter/windhose_64x16_vorschau.gif) | Winter | Ein kleiner Wirbelwind leiht sich Hose und Hut von der Wäscheleine und tanzt damit durch den Schnee | 71.8 |
+| [`himmelsvorhang`](vorschau/silvester/himmelsvorhang_64x16_vorschau.gif) | Silvester | Die Maus zieht an der goldenen Kordel, der Nachthimmel öffnet sich wie ein Vorhang, und dahinter tanzen die Raketen | 67.4 |
+| [`riesenhut`](vorschau/silvester/riesenhut_64x16_vorschau.gif) | Silvester | Der Riese hinter den Bergen setzt sich den Berg mit dem Schneegipfel als Partyhut auf | 75.0 |
+| [`gaensepfeil`](vorschau/winter/gaensepfeil_64x16_vorschau.gif) | Winter | Die Wildgänse bilden am Himmel einen Pfeil, der auf die verlorene Kleine zeigt, und mit ihr zusammen ein Herz | 44.3 |
+| [`sonnenangler`](vorschau/winter/sonnenangler_64x16_vorschau.gif) | Winter | Der Pinguin wirft in der Polarnacht seine Angel hinter den Horizont und zieht die verdutzte Sonne herauf | 66.1 |
+| [`wahrsagekugel`](vorschau/silvester/wahrsagekugel_64x16_vorschau.gif) | Silvester | In der Kristallkugel sieht die Maus einen Käse und der Kater einen Fisch, und zusammen sehen sie ein Herz | 69.6 |
+| [`igelkuschel`](vorschau/winter/igelkuschel_64x16_vorschau.gif) | Winter | Zwei frierende Igel piksen sich beim Kuscheln, bis ihnen die Maus dicke Bommelmützen über die Stacheln wirft | 56.3 |
+| [`schneeraupe`](vorschau/winter/schneeraupe_64x16_vorschau.gif) | Winter | Die Schneekugeln sind zu schwer zum Stapeln, also legt das Kind sie in eine Reihe und reitet auf der Schneeraupe davon | 58.6 |
+| [`wolkenleine`](vorschau/winter/wolkenleine_64x16_vorschau.gif) | Winter | Eine kleine Schneewolke an der Leine hält wie ein Hund an jedem Pfosten und schneit am Ende den echten Hund ein | 65.6 |
+| [`rauchzeichen`](vorschau/winter/rauchzeichen_64x16_vorschau.gif) | Winter | Zwei Häuser schicken sich Kringel und Sterne aus dem Schornstein, bis aus zwei Hälften ein großes Herz wird | 65.2 |
+| [`zahnklavier`](vorschau/silvester/zahnklavier_64x16_vorschau.gif) | Silvester | Die Maus hüpft über die Zähne des Krokodils wie über Klaviertasten, und jeder Ton wird zum bunten Funkenstern | 72.3 |
+| [`aufziehmaus`](vorschau/silvester/aufziehmaus_64x16_vorschau.gif) | Silvester | Die echte Maus zieht die Blechmaus am Schlüssel auf, und als sie selbst müde wird, dreht die Blechmaus an ihrem Schwanz | 68.8 |
+| [`roentgenbild`](vorschau/winter/roentgenbild_64x16_vorschau.gif) | Winter | Dem Schneemann rumpelt der Bauch, der Röntgenschirm der Eule zeigt darin ein schlafendes Mäuschen im Bett | 64.6 |
+| [`zweigarme`](vorschau/winter/zweigarme_64x16_vorschau.gif) | Winter | Die Zweigarme des Schneemanns treiben Blätter und Blüten, er schmilzt lächelnd, und zwei blühende Bäumchen bleiben zurück | 74.1 |
+| [`pfannkuchenmond`](vorschau/winter/pfannkuchenmond_64x16_vorschau.gif) | Winter | Bär wirft den Pfannkuchen so hoch, dass er am Himmel hängen bleibt und dafür der Mond in der Pfanne liegt | 74.0 |
+| [`tablettpinguin`](vorschau/silvester/tablettpinguin_64x16_vorschau.gif) | Silvester | Pinguin rutscht als Kellner aus, schlittert den fliegenden Gläsern hinterher und fängt alle auf dem Tablett wieder auf | 74.2 |
+| [`schwarmfisch`](vorschau/winter/schwarmfisch_64x16_vorschau.gif) | Winter | Kleine Fische werden gejagt und bilden zusammen einen riesigen Fisch, vor dem der große flieht | 71.5 |
+| [`bettmonster`](vorschau/winter/bettmonster_64x16_vorschau.gif) | Winter | Unter dem Bett leuchten zwei Augen, doch das Monster friert nur, das Kind hebt die Decke, und beide schlafen ein | 66.6 |
+| [`eisbogen`](vorschau/winter/eisbogen_64x16_vorschau.gif) | Winter | Der Wasserstrahl des Elefanten gefriert in der Luft zum Bogen, und die Mäuse rutschen darauf hinunter | 70.2 |
+| [`hochrad`](vorschau/silvester/hochrad_64x16_vorschau.gif) | Silvester | Maus fährt Hochrad, das große Rad löst sich, rollt in den Himmel und platzt als riesiges Feuerrad | 51.6 |
+| [`drachenobst`](vorschau/silvester/drachenobst_64x16_vorschau.gif) | Silvester | Drache speit nach Paprika rot, nach Zitrone gelb, nach Blaubeere blau und nach dem ganzen Korb ein Feuerwerk | 59.8 |
+| [`baumrunde`](vorschau/winter/baumrunde_64x16_vorschau.gif) | Winter | Der Fuchs jagt den Hasen um den Baum, der Hase setzt sich hin, und der Fuchs beißt in den eigenen Schwanz | 62.3 |
+| [`fiebermond`](vorschau/winter/fiebermond_64x16_vorschau.gif) | Winter | Der Mond hat Fieber, das Kind legt ihm einen Schneeball auf die Stirn, und er strahlt wieder | 56.9 |
+| [`ruesselkanne`](vorschau/winter/ruesselkanne_64x16_vorschau.gif) | Winter | Im Dampf schenkt eine riesige Teekanne den Mäusen ein, dann zeigt sich, dass sie ein Elefant ist | 75.4 |
+| [`tanzschuhe`](vorschau/silvester/tanzschuhe_64x16_vorschau.gif) | Silvester | Zwei rote Schuhe tanzen allein, dann mit dem Hund und zuletzt mit zwei kleinen Mäusen | 44.3 |
+| [`huehnerfuchs`](vorschau/winter/huehnerfuchs_64x16_vorschau.gif) | Winter | Der Fuchs schleicht in den Hühnerstall, doch die frierenden Hennen kuscheln sich an seinen warmen Pelz | 66.7 |
+| [`schneeballfresser`](vorschau/winter/schneeballfresser_64x16_vorschau.gif) | Winter | Der Schneemann schluckt jeden Schneeball und wird immer dicker, bis alles auf einmal wieder herauskommt | 60.1 |
+| [`schneekraehe`](vorschau/winter/schneekraehe_64x16_vorschau.gif) | Winter | Drei Krähen stibitzen Hut, Möhre und Schal, bauen sich eine Schneekrähe und bringen dem Schneemann zum Dank eine Feder | 53.0 |
+| [`stuhltanz`](vorschau/silvester/stuhltanz_64x16_vorschau.gif) | Silvester | Beim Stuhltanz kracht der letzte Stuhl unter dem Bären zusammen, und die Maus gewinnt auf seinem Bauch | 72.5 |
+| [`wegweiser`](vorschau/silvester/wegweiser_64x16_vorschau.gif) | Silvester | Der Wegweiser streitet mit sich selbst, wo es zum Fest geht, und hüpft am Ende einfach mit | 57.9 |
+| [`eiswuerfelhenne`](vorschau/winter/eiswuerfelhenne_64x16_vorschau.gif) | Winter | Vor lauter Kälte legt die Henne Eiswürfel statt Eier, und die Küken bauen daraus ein Iglu | 53.6 |
+| [`handschuhvogel`](vorschau/winter/handschuhvogel_64x16_vorschau.gif) | Winter | Die verlorenen roten Handschuhe flattern wie ein Vogel über die Tannen dem frierenden Kind nach | 37.8 |
+| [`gugelhupfmann`](vorschau/winter/gugelhupfmann_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt in eine Kuchenform, friert über Nacht wieder fest und ist nun ein Gugelhupf | 62.0 |
+| [`wolfspuste`](vorschau/winter/wolfspuste_64x16_vorschau.gif) | Winter | Der Wolf pustet zwei Häuser weg, doch vor dem Iglu friert er selbst fest | 74.4 |
+| [`schrankenmaus`](vorschau/winter/schrankenmaus_64x16_vorschau.gif) | Winter | Alle warten an der Bahnschranke auf den großen Zug, und es kommt die Maus mit ihrer Spielzeuglok | 74.3 |
+| [`blindekuh`](vorschau/winter/blindekuh_64x16_vorschau.gif) | Winter | Die Kuh sucht mit verbundenen Augen die drei Mäuse, die längst auf ihrem Rücken sitzen | 74.9 |
+| [`partyeinhorn`](vorschau/silvester/partyeinhorn_64x16_vorschau.gif) | Silvester | Das weiße Pony wird mit einem Partyhütchen zum Einhorn, und ein Regenbogen sprüht daraus hervor | 57.3 |
+| [`vampirpunsch`](vorschau/silvester/vampirpunsch_64x16_vorschau.gif) | Silvester | Alle Mäuse fürchten sich vor dem kleinen Vampir, doch er will nur Kirschsaft trinken | 65.3 |
+| [`zauberfass`](vorschau/winter/zauberfass_64x16_vorschau.gif) | Winter | Der Bernhardiner zieht aus seinem Fässchen Tasse, Lehnstuhl, Lampe und einen ganzen Kaminofen | 66.6 |
+| [`puderzuckerberg`](vorschau/winter/puderzuckerberg_64x16_vorschau.gif) | Winter | Der Schnee schmeckt süß, denn die Maus sitzt auf einem Kuchen unter einem riesigen Sieb | 35.5 |
+| [`fernbedienung`](vorschau/winter/fernbedienung_64x16_vorschau.gif) | Winter | Mit der Fernbedienung hält das Kind den Winter an und spult ihn zurück, bis der Hund sie sich schnappt | 74.1 |
+| [`schnickschnack`](vorschau/silvester/schnickschnack_64x16_vorschau.gif) | Silvester | Maus und Kater spielen Schere, Stein, Papier um den letzten Krapfen, da zeigt der Krake alles zugleich | 66.9 |
+| [`ufokuh`](vorschau/silvester/ufokuh_64x16_vorschau.gif) | Silvester | Das Ufo holt Maus und Huhn, doch die dicke Kuh zieht es zu sich herunter | 70.4 |
+| [`igluofen`](vorschau/winter/igluofen_64x16_vorschau.gif) | Winter | Der Ofen im Iglu ist so warm, dass das Iglu schmilzt, und die Pinguine sitzen mit der Robbe im warmen Schmelzwasser wie in der Badewanne | 64.8 |
+| [`zaubertafel`](vorschau/winter/zaubertafel_64x16_vorschau.gif) | Winter | Auf der Zaubertafel schmilzt der gezeichnete Schneemann unter der gezeichneten Sonne, nach dem Schütteln bekommt er einen Sonnenschirm | 45.3 |
+| [`hoehenangst`](vorschau/silvester/hoehenangst_64x16_vorschau.gif) | Silvester | Die kleine Rakete hat Höhenangst, die Maus lässt sie an einem Luftballon hinaufschweben, und oben platzt sie als größtes Herz von allen | 40.2 |
+| [`himmelswippe`](vorschau/winter/himmelswippe_64x16_vorschau.gif) | Winter | Sonne und Mond wippen Tag und Nacht herbei, immer schneller, bis die Maus sich in die Mitte stellt und der Himmel rosa leuchtet | 61.5 |
+| [`haengematte`](vorschau/winter/haengematte_64x16_vorschau.gif) | Winter | Hase, Bär und Elefant liegen in der Hängematte, und sie hält, bis sich eine einzige winzige Schneeflocke dazusetzt | 75.6 |
+| [`radiergummi`](vorschau/winter/radiergummi_64x16_vorschau.gif) | Winter | Der Bleistift malt, der Radiergummi rubbelt alles weg, bis aus der wütend dunkel gekritzelten Seite eine weiße Winternacht wird | 37.2 |
+| [`trapezmaus`](vorschau/silvester/trapezmaus_64x16_vorschau.gif) | Silvester | Die Trapezmaus fliegt mit einem Salto genau auf das offene Maul des Katers zu, doch er fängt sie mit den Pfoten auf | 64.7 |
+| [`kajakrolle`](vorschau/winter/kajakrolle_64x16_vorschau.gif) | Winter | Der Pinguin kentert dreimal mit dem Kajak, erst kommt er mit einem Fisch wieder hoch, dann mit einem Krebs auf dem Kopf, und beim dritten Mal sitzt die Robbe darin | 42.7 |
+| [`eulenschraube`](vorschau/winter/eulenschraube_64x16_vorschau.gif) | Winter | Die Maus läuft rund um die Eule, bis deren Hals verdreht ist wie eine Schraube, da wirbelt der Kopf zurück, und die Eule hebt ab wie ein Hubschrauber | 38.2 |
+| [`flacher_teller`](vorschau/winter/flacher_teller_64x16_vorschau.gif) | Winter | Aus dem flachen Teller kann der Storch nicht trinken und aus der hohen Vase nicht der Fuchs, da bringt die Maus zwei Strohhalme | 64.2 |
+| [`kleine_stimme`](vorschau/silvester/kleine_stimme_64x16_vorschau.gif) | Silvester | Aus dem riesigen Nilpferd kommt nur ein winziges Nötchen, aus der kleinen Maus aber eine Note, die es umwirft und alle Raketen zündet | 53.8 |
+| [`tuecherzauber`](vorschau/silvester/tuecherzauber_64x16_vorschau.gif) | Silvester | Die Maus zieht eine endlose Kette bunter Tücher aus dem Zylinder, während der Mond am Himmel versinkt, denn er hängt am anderen Ende | 69.1 |
+| [`plattkater`](vorschau/winter/plattkater_64x16_vorschau.gif) | Winter | Ein riesiger Schneeball rollt den Kater platt wie Papier, die Maus pumpt ihn wieder auf, aber zu weit, und er saust wie ein Luftballon durch die Gegend | 40.2 |
+| [`chilinase`](vorschau/winter/chilinase_64x16_vorschau.gif) | Winter | Der Hase klaut dem Schneemann immer wieder die Möhrennase, da steckt der sich eine Chilischote ins Gesicht, und der Hase springt feuerrot kopfüber in den Schnee | 39.4 |
+| [`zitronengesicht`](vorschau/winter/zitronengesicht_64x16_vorschau.gif) | Winter | Der Kater beißt in die Zitrone, und sein ganzer Kopf schrumpft zusammen, die Maus isst sie seelenruhig auf, und vom Zuschauen zieht es ihm das Gesicht noch einmal zusammen | 47.1 |
+| [`rabenkrug`](vorschau/winter/rabenkrug_64x16_vorschau.gif) | Winter | Der durstige Rabe wirft Steine in den Krug, bis das Wasser oben steht, da springt ein Frosch im Schwimmring hinein und trinkt ihm alles mit dem Strohhalm weg | 49.7 |
+| [`tickkrokodil`](vorschau/silvester/tickkrokodil_64x16_vorschau.gif) | Silvester | Die Maus sucht ihren Wecker, da tickt es im Bauch des Krokodils, um Mitternacht klingelt es gewaltig, und der Wecker springt heraus | 71.2 |
+| [`schnarchballon`](vorschau/silvester/schnarchballon_64x16_vorschau.gif) | Silvester | Der schlafende Bär bläst mit jedem Schnarcher einen Luftballon auf, die Maus schwebt damit zum Feuerwerk und landet weich auf seinem Bauch | 48.5 |
+| [`laufgondel`](vorschau/winter/laufgondel_64x16_vorschau.gif) | Winter | der Bär ist so schwer, dass seine Gondel aufsitzt, da streckt er die Beine unten heraus und läuft mit ihr los | 67.1 |
+| [`loewennetz`](vorschau/winter/loewennetz_64x16_vorschau.gif) | Winter | der Löwe lässt die Maus laufen, fährt auf Skiern ins Fangnetz, und sie nagt ihn wieder frei | 45.9 |
+| [`gluckstausch`](vorschau/silvester/gluckstausch_64x16_vorschau.gif) | Silvester | der Hase tauscht Gold gegen Schwein, Gans und Luftballon und schwebt glücklich ins Feuerwerk | 44.5 |
+| [`paarlauf`](vorschau/winter/paarlauf_64x16_vorschau.gif) | Winter | beim Paarlauf auf dem Eis stemmt auf einmal die Maus den Elefanten, und die Preisrichter fallen um | 55.5 |
+| [`schneemannliebe`](vorschau/winter/schneemannliebe_64x16_vorschau.gif) | Winter | zwei verliebte Schneemänner hüpfen Nacht für Nacht aufeinander zu, bis das Kind ihnen einen gemeinsamen Schal umlegt | 47.8 |
+| [`gute_nacht`](vorschau/winter/gute_nacht_64x16_vorschau.gif) | Winter | Fuchs und Hase winken sich abwechselnd gute Nacht, bis sie in der Mitte zusammen unter einer Decke einschlafen | 60.8 |
+| [`haare_zu_berge`](vorschau/winter/haare_zu_berge_64x16_vorschau.gif) | Winter | vor Schreck stehen dem alten Mann die weißen Haare zu Berge, und schon sausen winzige Skifahrer die Gipfel hinunter | 68.4 |
+| [`haubentaucher`](vorschau/winter/haubentaucher_64x16_vorschau.gif) | Winter | der Haubentaucher kommt jedes Mal mit einer anderen Kopfbedeckung aus dem Eisloch, denn unter dem Eis tauschen die Fische mit ihm | 46.4 |
+| [`hinterm_mond`](vorschau/silvester/hinterm_mond_64x16_vorschau.gif) | Silvester | hinterm Mond sitzt ein kleiner Bär im Sessel und weiß von nichts, bis ihn eine Rakete antippt und er auf dem Mond das Feuerwerk bestaunt | 63.6 |
+| [`frueher_vogel`](vorschau/winter/frueher_vogel_64x16_vorschau.gif) | Winter | der frühe Vogel wartet vor dem Wurmloch, doch der Wurm dreht sich im Bett einfach noch einmal um | 40.7 |
+| [`birkenzebra`](vorschau/winter/birkenzebra_64x16_vorschau.gif) | Winter | beim Versteckspiel im Birkenwald findet die Maus alle, nur das Zebra zwischen den schwarz-weißen Stämmen nicht | 72.8 |
+| [`blitzwolke`](vorschau/silvester/blitzwolke_64x16_vorschau.gif) | Silvester | die traurige Gewitterwolke löscht mit einer Träne die einzige Rakete und schenkt dafür allen ein buntes Blitzfeuerwerk | 58.4 |
+| [`eis_brechen`](vorschau/winter/eis_brechen_64x16_vorschau.gif) | Winter | zwischen zwei schüchternen Bären wächst eine Wand aus Eis, bis die Maus sie mit dem Hämmerchen zerklopft | 54.6 |
+| [`stille_wasser`](vorschau/winter/stille_wasser_64x16_vorschau.gif) | Winter | der Elefant springt in eine kleine Pfütze und ist verschwunden, denn darunter liegt ein tiefer See | 47.8 |
+| [`seilschlange`](vorschau/winter/seilschlange_64x16_vorschau.gif) | Winter | der Hase hüpft über das Springseil, bis dem Seil schwindelig wird, denn es ist eine Schlange | 54.0 |
+| [`aus_dem_haeuschen`](vorschau/silvester/aus_dem_haeuschen_64x16_vorschau.gif) | Silvester | die Schnecke springt vor Freude über das Feuerwerk aus ihrem Häuschen, und als sie zurückkommt, wohnt die Maus darin | 43.5 |
+| [`loch_im_eimer`](vorschau/winter/loch_im_eimer_64x16_vorschau.gif) | Winter | der Eimer des Bären tropft den ganzen Weg entlang, über Nacht wird die Spur zu Eis, und am Morgen saust er auf dem Bauch darüber | 48.6 |
+| [`schichtwechsel`](vorschau/silvester/schichtwechsel_64x16_vorschau.gif) | Silvester | Eule und Hahn teilen sich ein Bett und begegnen sich nie, bis das Feuerwerk in der Silvesternacht den Hahn weckt | 67.9 |
+| [`computermaus`](vorschau/silvester/computermaus_64x16_vorschau.gif) | Silvester | die Maus verliebt sich in eine Computermaus, die rührt sich nicht, doch bei jedem Hüpfer platzt ein Feuerwerk auf dem Bildschirm | 61.5 |
+| [`gras_wachsen`](vorschau/winter/gras_wachsen_64x16_vorschau.gif) | Winter | Der Hase legt das Ohr in den Schnee und hört das Gras wachsen, bis ihn der grüne Halm im Ohr kitzelt und als blaue Blume aufgeht | 46.7 |
+| [`blaues_vom_himmel`](vorschau/winter/blaues_vom_himmel_64x16_vorschau.gif) | Winter | Der Kater holt der frierenden Maus das Blaue vom Himmel herunter und wickelt sie darin ein, dahinter kommt die Sternennacht zum Vorschein | 51.5 |
+| [`huetchen_eis`](vorschau/silvester/huetchen_eis_64x16_vorschau.gif) | Silvester | Pinguin, Bär und Maus drehen ihre Partyhütchen um, ein Schneeball plumpst hinein, das Konfetti wird zu Streuseln, und fertig ist das Eis | 71.5 |
+| [`schneetoepfer`](vorschau/winter/schneetoepfer_64x16_vorschau.gif) | Winter | Die Maus töpfert eine Vase aus Schnee, der Bär stupst sie zweimal kaputt, da setzt sie ihn auf die Scheibe und dreht ihn lang und schmal, mit einer Blume obendrauf | 49.1 |
+| [`jahreskurbel`](vorschau/winter/jahreskurbel_64x16_vorschau.gif) | Winter | Die Maus dreht an der Kurbel der Jahreszeiten, und kaum schläft der Bär, ist schon wieder Frühling, bis er die Kurbel herauszieht und mit ins Bett nimmt | 57.5 |
+| [`hamsterbacken`](vorschau/winter/hamsterbacken_64x16_vorschau.gif) | Winter | Der Hamster stopft sich die Backen so voll, dass er nicht mehr durch seine Tür passt, zwei Mäuse drücken, und es regnet Nüsse | 66.8 |
+| [`sonnenblume`](vorschau/winter/sonnenblume_64x16_vorschau.gif) | Winter | Mitten im dunklen Winter wächst eine Sonnenblume, die wirklich eine kleine Sonne ist, und der Bär legt sich mit der Sonnenbrille darunter | 41.5 |
+| [`tapetenwechsel`](vorschau/silvester/tapetenwechsel_64x16_vorschau.gif) | Silvester | Unter der alten Tapete sind lauter Fische, an denen sich der Kater die Nase stößt, und unter der nächsten ein Nachthimmel mit echtem Feuerwerk | 59.1 |
+| [`aus_allen_wolken`](vorschau/winter/aus_allen_wolken_64x16_vorschau.gif) | Winter | Der kleine Bär fällt von einer Wolke auf die nächste, und die allerletzte ist ein Schaf, das ihn davonträgt | 29.1 |
+| [`regenbogenschal`](vorschau/winter/regenbogenschal_64x16_vorschau.gif) | Winter | Die Maus wirft dem frierenden Bären das Ende des Regenbogens zu, und der wickelt sich ihm als bunter Schal um den Hals | 50.6 |
+| [`holzweg`](vorschau/winter/holzweg_64x16_vorschau.gif) | Winter | Der Bär will über das Wasser und hat nur drei Bretter, der Otter legt ihm immer das hinterste wieder vorn an, und das Päckchen war für ihn | 49.3 |
+| [`kalenderflieger`](vorschau/silvester/kalenderflieger_64x16_vorschau.gif) | Silvester | Aus dem letzten Kalenderblatt faltet die Maus einen Flieger, segelt durch das Feuerwerk, und daheim hängt schon der neue Kalender | 42.2 |
+| [`eiskugelmann`](vorschau/winter/eiskugelmann_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt, da bauen Maus und Bär aus drei Eiskugeln und einer Waffeltüte einen neuen | 53.2 |
+| [`gassi_gehen`](vorschau/winter/gassi_gehen_64x16_vorschau.gif) | Winter | Die Maus führt den Kater, der Kater den Hund, der Hund den Elefanten, und der muss auf seine Schnecke warten | 56.0 |
+| [`fischpendel`](vorschau/winter/fischpendel_64x16_vorschau.gif) | Winter | Der Pinguin pendelt auf dem Bauch durch die Schneerinne, schnappt drüben den Fisch der Robbe und schwingt damit zu seinem Kind zurück | 61.4 |
+| [`quietscheente`](vorschau/winter/quietscheente_64x16_vorschau.gif) | Winter | Ein einsames Küken kuschelt sich an eine große Quietscheente, hüpft auf ihr herum und nimmt sie an der Schnur mit, als die Mama kommt | 49.1 |
+| [`schreibmaschine`](vorschau/silvester/schreibmaschine_64x16_vorschau.gif) | Silvester | Die Maus hüpft über die Tasten und tippt bunte Sterne aufs Papier, nach dem letzten Sprung platzen sie am Himmel als Feuerwerk auf | 65.6 |
+| [`leuchtboden`](vorschau/silvester/leuchtboden_64x16_vorschau.gif) | Silvester | Unter Maus und Hase leuchten die Platten nur kurz auf, erst hinter der langsamen Schnecke bleibt die ganze Tanzfläche hell | 56.2 |
+| [`scheibenwischer`](vorschau/winter/scheibenwischer_64x16_vorschau.gif) | Winter | Die Windschutzscheibe schneit ganz zu, da wedelt ein Katzenschwanz vom Dach herunter sie wieder blank, und der Kater springt auf die Haube und lacht herein | 64.2 |
+| [`pinguinladung`](vorschau/winter/pinguinladung_64x16_vorschau.gif) | Winter | Der Bär hat eine Ladung Schnee bestellt, doch der weiße Haufen vom Kipplaster besteht aus Pinguinen, und er rutscht jubelnd über ihre Rücken | 39.9 |
+| [`eisbaerfell`](vorschau/winter/eisbaerfell_64x16_vorschau.gif) | Winter | Dem Eisbären ist zu warm, er zieht sein Fell am Reißverschluss aus und geht baden, und als er zurückkommt, schlafen drei kleine Pinguine darin | 58.5 |
+| [`kuchenberg`](vorschau/silvester/kuchenberg_64x16_vorschau.gif) | Silvester | Die Maus rodelt den weißen Berg hinunter, da fallen bunte Streusel, denn der Berg ist ein großer Kuchen, und der Bär trägt ihn mitsamt der Maus zum Fest | 64.9 |
+| [`kippberg`](vorschau/winter/kippberg_64x16_vorschau.gif) | Winter | Der Rodelberg macht die Augen auf und kippt freundlich zur anderen Seite, so muss die Maus nie wieder hinauflaufen | 45.7 |
+| [`zeltschatten`](vorschau/winter/zeltschatten_64x16_vorschau.gif) | Winter | Auf der Zeltwand wächst der Schatten eines Ungeheuers, doch heraus kommt nur die Maus mit zwei Zweigen | 72.7 |
+| [`sternenschirm`](vorschau/silvester/sternenschirm_64x16_vorschau.gif) | Silvester | Die Maus dreht im Sternenregen den Schirm um, fängt die Sterne auf, und er leuchtet wie eine große Lampe | 46.1 |
+| [`fragehaken`](vorschau/winter/fragehaken_64x16_vorschau.gif) | Winter | Der Pinguin macht aus einem großen Fragezeichen einen Hockeyschläger, der Punkt ist der Puck, und Tor | 45.3 |
+| [`ohrenwaermer`](vorschau/winter/ohrenwaermer_64x16_vorschau.gif) | Winter | Zwei Mäuse knabbern dem Bären die Ohrenschützer aus Krapfen weg und wärmen ihm danach selbst die kalten Ohren | 51.5 |
+| [`wachskater`](vorschau/silvester/wachskater_64x16_vorschau.gif) | Silvester | Die Maus gießt Wachs ins Wasser, es wird ein Fisch, dann ein Herz und dann ein Kater, und der macht die Augen auf | 43.6 |
+| [`moehrensteg`](vorschau/winter/moehrensteg_64x16_vorschau.gif) | Winter | Die Maus spaziert über einen langen orangefarbenen Steg, und von weitem ist er die Möhre im Gesicht eines riesigen Schneemanns, der niesen muss | 33.7 |
+| [`hosensegel`](vorschau/winter/hosensegel_64x16_vorschau.gif) | Winter | Der Wind reißt das Segel ab, da zieht der Bär seine riesige gepunktete Unterhose aus und hängt sie an den Mast, und der Eisschlitten saust schneller davon als je zuvor | 59.0 |
+| [`schneemannsaat`](vorschau/winter/schneemannsaat_64x16_vorschau.gif) | Winter | Die Maus steckt eine Möhre in den Schnee und gießt sie, da wächst ein ganzer Schneemann aus dem Boden, und aus der winzigen Möhre daneben ein ganz kleiner | 42.6 |
+| [`punktpunktkomma`](vorschau/silvester/punktpunktkomma_64x16_vorschau.gif) | Silvester | Raketen malen an den Himmel: Punkt, Punkt, Komma, Strich, und die letzte saust im Kreis, fertig ist das Mondgesicht | 45.2 |
+| [`viererbob`](vorschau/winter/viererbob_64x16_vorschau.gif) | Winter | Der vierte Pinguin verpasst den Bob und überholt ihn auf dem Bauch | 70.5 |
+| [`mond_am_haken`](vorschau/winter/mond_am_haken_64x16_vorschau.gif) | Winter | Der Pinguin angelt das Spiegelbild und zieht den echten Mond aufs Eis | 55.7 |
+| [`minus_geklaut`](vorschau/winter/minus_geklaut_64x16_vorschau.gif) | Winter | Die Maus nimmt das Minus von der Anzeige als Schlitten, und aus minus 8 Grad wird Frühling | 49.5 |
+| [`comicstreifen`](vorschau/winter/comicstreifen_64x16_vorschau.gif) | Winter | Ein Schneeball fliegt durch alle vier Felder eines Bilderstreifens, und ein riesiger kommt zurück | 66.9 |
+| [`kleiner_planet`](vorschau/winter/kleiner_planet_64x16_vorschau.gif) | Winter | Die Maus wandert einmal um die kleine Erde und steht wieder vor ihrem Schneemann | 61.4 |
+| [`das_dreieck`](vorschau/silvester/das_dreieck_64x16_vorschau.gif) | Silvester | Ein rotes Dreieck ist erst ein Dach, dann ein Hut und zuletzt die Spitze einer Rakete | 46.4 |
+| [`schielkater`](vorschau/winter/schielkater_64x16_vorschau.gif) | Winter | Eine Schneeflocke setzt sich dem Kater auf die Nase, er schielt, niest und bekommt sie genau dorthin zurück | 56.9 |
+| [`ball_kommt_wieder`](vorschau/winter/ball_kommt_wieder_64x16_vorschau.gif) | Winter | Der Schneeball fliegt rechts hinaus und kommt links wieder herein, bis das Kind ihn endlich fängt | 42.8 |
+| [`weiss_auf_weiss`](vorschau/winter/weiss_auf_weiss_64x16_vorschau.gif) | Winter | Drei schwarze Punkte im Weiß blinzeln, und als es Nacht wird, gehören sie dem riesigen Eisbären | 35.0 |
+| [`schreck_im_fernglas`](vorschau/winter/schreck_im_fernglas_64x16_vorschau.gif) | Winter | Durchs Fernglas sieht die Maus Mond, Stern und plötzlich ein riesiges grünes Auge | 46.8 |
+| [`nullen_schauen`](vorschau/silvester/nullen_schauen_64x16_vorschau.gif) | Silvester | Um Mitternacht werden die vier Nullen der Uhr zu Augen und der Doppelpunkt zu zwei Nasen, und zwei Gesichter lachen sich an | 32.1 |
+| [`farblichtbaer`](vorschau/silvester/farblichtbaer_64x16_vorschau.gif) | Silvester | Bei jeder Rakete leuchtet der Eisbär in ihrer Farbe, und am Ende bleiben ihm die bunten Streifen | 38.8 |
+| [`tag_gegen_nacht`](vorschau/winter/tag_gegen_nacht_64x16_vorschau.gif) | Winter | Sonne und Mond schieben die Grenze zwischen Tag und Nacht hin und her, bis sie sich vertragen und der Himmel rosa wird | 42.2 |
+| [`wer_wirft_da`](vorschau/winter/wer_wirft_da_64x16_vorschau.gif) | Winter | Dreimal bekommt der kleine Bär einen Schneeball auf den Kopf, und hinter der Wolke kichert der Mond | 67.2 |
+| [`zwei_winde`](vorschau/winter/zwei_winde_64x16_vorschau.gif) | Winter | Zwei Wolken pusten die Maus hin und her, bis sie beide zugleich blasen und sie bis hinauf zum Mond saust | 51.0 |
+| [`feuerwerk_im_auge`](vorschau/silvester/feuerwerk_im_auge_64x16_vorschau.gif) | Silvester | In zwei grünen Kreisen platzen winzige Raketen, da blinzeln die Kreise, und es sind die Augen vom riesigen Kater, in denen sich das Feuerwerk spiegelt | 44.5 |
+| [`null_per_schnecke`](vorschau/silvester/null_per_schnecke_64x16_vorschau.gif) | Silvester | Die 3, die 2 und die 1 sind schon da, doch die Null kommt ganz langsam, denn sie ist das Haus einer Schnecke | 65.3 |
+| [`wer_baut_wen`](vorschau/winter/wer_baut_wen_64x16_vorschau.gif) | Winter | Der Bär baut einen Schneemann, und in der Nacht baut der Schneemann den Bären aus Schnee | 43.5 |
+| [`zug_kommt_zurueck`](vorschau/winter/zug_kommt_zurueck_64x16_vorschau.gif) | Winter | Der kleine Pinguin hat den Zug verpasst, da fährt der Zug rückwärts wieder herein und holt ihn ab | 73.2 |
+| [`eine_geht_nach_unten`](vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif) | Silvester | Zwei Raketen fliegen hinauf, die dritte verschwindet nach unten im Schnee, denn sie war eine Möhre, und der Hase hat sie geholt | 54.5 |
+| [`pfuetzen_finden_sich`](vorschau/winter/pfuetzen_finden_sich_64x16_vorschau.gif) | Winter | Zwei Schneemänner können nicht zueinander, da schmelzen sie, fließen zusammen und stehen am Morgen Arm in Arm | 38.0 |
+| [`drei_kekse_bis_null`](vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif) | Silvester | Mit jedem Keks, den der Bär isst, springt die große Zahl eins herunter, und beim letzten ist Mitternacht | 53.7 |
+| [`minus_wird_plus`](vorschau/winter/minus_wird_plus_64x16_vorschau.gif) | Winter | Maus plus Bär ist gleich Herz, bis der Spatz einen Strich stibitzt und eine Möhre hilft | 52.2 |
+| [`hals_hoert_nicht_auf`](vorschau/winter/hals_hoert_nicht_auf_64x16_vorschau.gif) | Winter | Der kleine Kopf hinter dem Hügel gehört einer Giraffe | 37.1 |
+| [`zweite_sonne`](vorschau/winter/zweite_sonne_64x16_vorschau.gif) | Winter | Die zweite Sonne am Morgen ist ein gähnender Löwe | 47.3 |
+| [`zwei_monde_am_fenster`](vorschau/silvester/zwei_monde_am_fenster_64x16_vorschau.gif) | Silvester | zwei Monde blinzeln durchs Fenster, und im Licht des Feuerwerks sind es die Augen einer riesigen Eule | 48.7 |
+| [`kugel_nimmt_alles_mit`](vorschau/winter/kugel_nimmt_alles_mit_64x16_vorschau.gif) | Winter | Eine rollende Schneekugel sammelt Steine, Möhre und Hut auf, und am Ende sitzt alles genau am richtigen Platz | 41.6 |
+| [`eins_wird_null`](vorschau/silvester/eins_wird_null_64x16_vorschau.gif) | Silvester | Nach der 3, der 2 und der 1 fehlt die Null, da stupst die Maus die 1 an, und es war die Null von der Seite | 44.8 |
+| [`schafe_decken_zu`](vorschau/winter/schafe_decken_zu_64x16_vorschau.gif) | Winter | Der kleine Bär zittert in der Winternacht, da kuscheln sich zwei Schafe an ihn, und ein ganz kleines springt ihm als Pelzmütze auf den Kopf, und er schläft selig ein | 44.0 |
+| [`schneemann_als_wolke`](vorschau/winter/schneemann_als_wolke_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt, steigt mit Hut und Möhre als Wolke auf, schneit sich einen neuen Bauch und setzt sich darauf | 50.7 |
+| [`schornstein_wird_haustuer`](vorschau/winter/schornstein_wird_haustuer_64x16_vorschau.gif) | Winter | Es schneit, bis nur noch die Schornsteine herausschauen, da klettert die Maus oben heraus und besucht den Bären | 39.0 |
+| [`torte_zaehlt_mit`](vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif) | Silvester | Der Bär pustet auf der Torte zwei Kerzen aus, die letzte schafft erst die Maus mit einem winzigen Pff | 70.5 |
+| [`schirm_wird_schlitten`](vorschau/winter/schirm_wird_schlitten_64x16_vorschau.gif) | Winter | Der Wind klappt Bär und Maus den Schirm um, da stellen sie ihn in den Schnee, steigen hinein und sausen den Hang hinunter | 62.8 |
+| [`igel_ist_der_besen`](vorschau/silvester/igel_ist_der_besen_64x16_vorschau.gif) | Silvester | Der Bär wird mit dem Fegen vom Konfetti nicht fertig, da kugelt der Igel einmal quer durch, und alles bleibt an seinen Stacheln stecken | 65.0 |
+| [`schnecke_nimmt_sie_mit`](vorschau/winter/schnecke_nimmt_sie_mit_64x16_vorschau.gif) | Winter | Die Maus friert auf einem Schneehügel, da kommt die Schnecke, hat im Haus ein Fenster mit Licht und nimmt sie mit | 56.1 |
+| [`flamingo_wird_wieder_rosa`](vorschau/winter/flamingo_wird_wieder_rosa_64x16_vorschau.gif) | Winter | Der Flamingo wird im Schnee vor Kälte ganz weiß, da bringt ihm die Maus Himbeersaft, und mit jedem Schluck wird er wieder rosa | 45.9 |
+| [`pinguin_vertritt_den_kuckuck`](vorschau/winter/pinguin_vertritt_den_kuckuck_64x16_vorschau.gif) | Winter | Dem Kuckuck in der Uhr ist es zu kalt, er fliegt mit seinem Koffer zur Sonne, und beim nächsten Ruf steht ein Pinguin im Türchen | 69.7 |
+| [`schnee_wandert_weiter`](vorschau/winter/schnee_wandert_weiter_64x16_vorschau.gif) | Winter | Eine Tanne schüttelt ihren Schnee auf die nächste, die auf die dritte und die auf den Bären, und der schüttelt ihn allen dreien zurück | 58.0 |
+| [`ruessel_zaehlt_herunter`](vorschau/silvester/ruessel_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Der Elefant biegt seinen Rüssel zur 3, zur 2 und zur 1, und durch die große Null platzt das Feuerwerk | 61.1 |
+| [`huegel_sind_ein_kamel`](vorschau/winter/huegel_sind_ein_kamel_64x16_vorschau.gif) | Winter | Die Maus rodelt über zwei verschneite Hügel, da heben sie sich in die Höhe, und sie sitzt zwischen den Höckern eines Kamels | 49.7 |
+| [`kleiner_kopf_grosser_hals`](vorschau/winter/kleiner_kopf_grosser_hals_64x16_vorschau.gif) | Winter | Hinter dem Hügel schaut ein kleiner Kopf hervor, doch darunter kommt eine ganze Giraffe zum Vorschein | 53.3 |
+| [`vier_berge_ein_dino`](vorschau/winter/vier_berge_ein_dino_64x16_vorschau.gif) | Winter | Vier verschneite Berge laufen davon, denn sie sind die Zacken auf dem Rücken von einem Dino | 63.4 |
+| [`wolke_bringt_die_piste`](vorschau/winter/wolke_bringt_die_piste_64x16_vorschau.gif) | Winter | Die kleine Schneewolke der Maus macht die grüne Wiese weiß, und nun kann der Bär rodeln | 47.5 |
+| [`schneegesicht_zaehlt_herunter`](vorschau/silvester/schneegesicht_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Ein Schneemann bekommt beim Herunterzählen drei Haare, zwei Augen, eine Nase und die Null als Mund | 63.9 |
 | [`test_app`](gifs/sonstiges/test_app_64x16.gif) | Test | Test-GIF aus dem Mitschnitt der App (für die Tests, keine Weihnachtsanimation) | – |
 
 
@@ -1051,20 +1255,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | Animation | Gruppe | Inhalt |
 |---|---|---|
 | [`schaukelschnee`](vorschau/winter/schaukelschnee_64x16_vorschau.gif) | Winter | das Kind schaukelt unter dem verschneiten Ast, bis es ganz weiß ist, springt aus seiner Schneehülle, und ein kleiner Schneemann schaukelt allein weiter |
-| [`schulterwurf`](vorschau/winter/schulterwurf_64x16_vorschau.gif) | Winter | das Kind schippt Schnee über die Schulter, hinter ihm wächst ein riesiger Schneemann, beim Umdrehen plumpst es vor Schreck in den Schnee |
 | [`mitfahrer`](vorschau/winter/mitfahrer_64x16_vorschau.gif) | Winter | das Kind zieht den Schlitten, und bei jedem Umdrehen sitzt jemand anderes darauf: Hund, Katze, zuletzt ein Schneemann |
 | [`hasenwette`](vorschau/winter/hasenwette_64x16_vorschau.gif) | Winter | der Fuchs rennt mit dem Hasen um die Tanne, doch an beiden Enden sitzt schon ein Hase, denn es sind zwei |
-| [`nordlichtrutsche`](vorschau/winter/nordlichtrutsche_64x16_vorschau.gif) | Winter | ein Pinguin lässt sich vom Nordlicht hinauftragen und rutscht auf dem Bauch den Lichtbogen hinunter |
 | [`eisberg_versteck`](vorschau/winter/eisberg_versteck_64x16_vorschau.gif) | Winter | der Pinguin versteckt sich hinter einem Eisberg, der davontreibt, bis die Robbe ihn findet |
 | [`pinguinwaerme`](vorschau/winter/pinguinwaerme_64x16_vorschau.gif) | Winter | drei Pinguine wärmen sich im Schneesturm, der äußerste wechselt immer auf die windstille Seite |
-| [`abgehaengt`](vorschau/winter/abgehaengt_64x16_vorschau.gif) | Winter | der Schlitten löst sich, das Pferd trabt allein weiter, merkt es und holt Opa wieder ab |
 | [`welcher_haufen`](vorschau/winter/welcher_haufen_64x16_vorschau.gif) | Winter | Opa gräbt drei Schneehügel auf: Schneemann, Hund und endlich sein Auto |
 | [`dampfwerk`](vorschau/silvester/dampfwerk_64x16_vorschau.gif) | Silvester | die kleine Lok pfeift um Mitternacht bunte Kringel aus dem Schlot, die als Feuerwerk platzen |
 | [`pinguindirigent`](vorschau/silvester/pinguindirigent_64x16_vorschau.gif) | Silvester | der Pinguin dirigiert das Feuerwerk im Takt und kippt bei der Verbeugung ins Wasser |
 | [`bunter_schwan`](vorschau/silvester/bunter_schwan_64x16_vorschau.gif) | Silvester | der Schwan fliegt durchs Feuerwerk und landet mit schimmernd buntem Gefieder |
 | [`echorakete`](vorschau/silvester/echorakete_64x16_vorschau.gif) | Silvester | über dem Berg gegenüber platzt jede Rakete noch einmal, zuletzt doppelt so groß |
 | [`sternlaterne`](vorschau/silvester/sternlaterne_64x16_vorschau.gif) | Silvester | eine Sternschnuppe fällt in die Laterne des Nachtwächters, die nun bunt Sterne sprüht |
-| [`baer_wacht_auf`](vorschau/silvester/baer_wacht_auf_64x16_vorschau.gif) | Silvester | der Bär tappt beim ersten Knall aus der Höhle, staunt, gähnt und schläft auf der Schwelle wieder ein |
 | [`rentier_verpackt`](vorschau/advent/rentier_verpackt_64x16_vorschau.gif) | Advent | das frisch verpackte Riesengeschenk steht auf und läuft davon, oben schaut das Rentier heraus |
 | [`weihnachtsmann_ski`](vorschau/advent/weihnachtsmann_ski_64x16_vorschau.gif) | Advent | der Weihnachtsmann springt auf Ski genau in den Schornstein, nur der Sack bleibt auf dem Dach |
 | [`keksrueckgabe`](vorschau/weihnachten/keksrueckgabe_64x16_vorschau.gif) | Weihnachten | die Maus legt den Keks schnell zurück, als die Katze blinzelt, und holt sich danach gleich zwei |
@@ -1077,11 +1277,9 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schaf_stern`](vorschau/advent/schaf_stern_64x16_vorschau.gif) | Advent | ein Schaf folgt dem leuchtenden Stern, bis er über dem Stall stehen bleibt |
 | [`baumtraeger`](vorschau/advent/baumtraeger_64x16_vorschau.gif) | Advent | Opa, Kind und Hund tragen den Tannenbaum heim, der Hund hält die Spitze |
 | [`bauchrutsche`](vorschau/winter/bauchrutsche_64x16_vorschau.gif) | Winter | Robbe und Pinguine rutschen auf dem Bauch ins Wasser, der letzte muss angeschubst werden |
-| [`mausesprung`](vorschau/winter/mausesprung_64x16_vorschau.gif) | Winter | der Fuchs springt kopfüber in den Schnee, die Maus schaut aus einem anderen Loch |
 | [`lawinenball`](vorschau/winter/lawinenball_64x16_vorschau.gif) | Winter | ein rollender Schneeball wirft den Schneemann um, neu gebaut ist er doppelt so dick |
 | [`nussversteck`](vorschau/winter/nussversteck_64x16_vorschau.gif) | Winter | das Eichhörnchen gräbt vergeblich nach seiner Nuss, bis der Hase die Stelle zeigt |
 | [`schattenjagd`](vorschau/winter/schattenjagd_64x16_vorschau.gif) | Winter | der Welpe jagt im Mondschein seinen Schatten, bis eine Wolke ihn verschluckt |
-| [`futterraufe`](vorschau/winter/futterraufe_64x16_vorschau.gif) | Winter | Reh, Hase und Eichhörnchen fressen an der Futterraufe und erstarren, als Opa zurückschaut |
 | [`schirm_fuer_schneemann`](vorschau/winter/schirm_fuer_schneemann_64x16_vorschau.gif) | Winter | der Schneemann tropft in der Sonne, bis das Kind ihm einen bunten Schirm aufspannt |
 | [`muetzenflug`](vorschau/winter/muetzenflug_64x16_vorschau.gif) | Winter | beim Rodeln fliegt die Mütze des Kindes genau auf den Kopf des Schneemanns |
 | [`bonbonkrone`](vorschau/silvester/bonbonkrone_64x16_vorschau.gif) | Silvester | zwei Wichtel ziehen am Knallbonbon, beide purzeln um, die Papierkrone landet auf der Katze |
@@ -1090,7 +1288,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`neujahrsbad`](vorschau/silvester/neujahrsbad_64x16_vorschau.gif) | Silvester | die Pinguine springen um Mitternacht ins Eiswasser, den letzten stupst die Robbe an |
 | [`jahreszug`](vorschau/silvester/jahreszug_64x16_vorschau.gif) | Silvester | um Mitternacht fährt die Lok mit winkenden Tieren durchs Bild, hinten steigen Raketen auf |
 | [`kleeregen`](vorschau/silvester/kleeregen_64x16_vorschau.gif) | Silvester | aus der letzten Rakete regnen Kleeblätter, der Hase fängt eines und hüpft im Kreis |
-| [`knallerbse`](vorschau/silvester/knallerbse_64x16_vorschau.gif) | Silvester | der Eisbär verschläft das Feuerwerk, erst die winzige Knallerbse der Maus weckt ihn |
 | [`nordlicht_zugabe`](vorschau/silvester/nordlicht_zugabe_64x16_vorschau.gif) | Silvester | nach dem Feuerwerk wenden sich Fuchs und Hase ab, da tanzt das Nordlicht als Zugabe |
 | [`kalendermaus`](vorschau/advent/kalendermaus_64x16_vorschau.gif) | Advent | Die dünne Maus schlüpft ins erste Türchen des Adventskalenders, futtert sich durch alle durch und kommt aus dem letzten kugelrund wieder heraus |
 | [`muetze_laeuft`](vorschau/advent/muetze_laeuft_64x16_vorschau.gif) | Advent | Der Wind weht dem Weihnachtsmann die Mütze auf eine kleine Maus, und nun läuft die Mütze ganz allein davon |
@@ -1102,26 +1299,20 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`keksangel`](vorschau/weihnachten/keksangel_64x16_vorschau.gif) | Weihnachten | Die Maus angelt mit einer Zuckerstange Kekse vom Teller, direkt an der Nase der schlafenden Katze vorbei |
 | [`mausezug`](vorschau/weihnachten/mausezug_64x16_vorschau.gif) | Weihnachten | Der Kater springt der Maus in die Spielzeugeisenbahn hinterher und fährt dann ganz friedlich im letzten Wagen mit |
 | [`geschenk_schnarcht`](vorschau/weihnachten/geschenk_schnarcht_64x16_vorschau.gif) | Weihnachten | Unter dem Christbaum schnarcht ein Geschenk, das Kind lüpft den Deckel, und darin schläft die Katze |
-| [`ohren_im_schnee`](vorschau/winter/ohren_im_schnee_64x16_vorschau.gif) | Winter | Der Fuchs schleicht sich an zwei weiße Öhrchen im Schnee an, da erhebt sich darunter ein riesiger Eisbär |
 | [`riesenmoehre`](vorschau/winter/riesenmoehre_64x16_vorschau.gif) | Winter | Hase und Fuchs ziehen vergeblich an der Möhre, erst mit der kleinen Maus flutscht eine riesige heraus |
 | [`schneeball_zurueck`](vorschau/winter/schneeball_zurueck_64x16_vorschau.gif) | Winter | Jeder Schneeball kommt größer über den Hügel zurück, bis das Kind zur Mütze im Schnee steckt, und dahinter schaut ein winziges Bärchen hervor |
-| [`sternball`](vorschau/winter/sternball_64x16_vorschau.gif) | Winter | Ein Stern fällt vom Himmel, die Robbe balanciert ihn auf der Nase und wirft ihn zurück an seinen Platz |
 | [`schirmflug`](vorschau/winter/schirmflug_64x16_vorschau.gif) | Winter | Der Schneesturm trägt den Pinguin mit seinem roten Schirm über das Wasser zu den anderen Pinguinen |
 | [`muetze_taucht`](vorschau/winter/muetze_taucht_64x16_vorschau.gif) | Winter | Dem Pinguin fällt die Mütze ins Eisloch, da taucht die Robbe damit auf dem Kopf auf und wirft sie ihm zurück |
-| [`schneekatze`](vorschau/winter/schneekatze_64x16_vorschau.gif) | Winter | Die Kinder bauen eine Katze aus Schnee, der Kater erschrickt erst und schmiegt sich dann an seine neue Freundin |
 | [`opa_schlittert`](vorschau/winter/opa_schlittert_64x16_vorschau.gif) | Winter | Opa schüttelt über die schlitternden Kinder den Kopf, und kaum sind sie weg, schlittert er selbst jubelnd über das Eis |
 | [`kugelhund`](vorschau/winter/kugelhund_64x16_vorschau.gif) | Winter | Das Kind rollt aus Versehen den kleinen Hund in die Schneekugel ein, bis die Kugel plötzlich mit dem Schwanz wedelt |
-| [`wanderhuegel`](vorschau/winter/wanderhuegel_64x16_vorschau.gif) | Winter | Der Hund verfolgt einen wandernden Schneehügel, darin steckt ein Maulwurf und setzt ihm ein Schneehäubchen auf die Nase |
 | [`fischfeuerwerk`](vorschau/silvester/fischfeuerwerk_64x16_vorschau.gif) | Silvester | Die Fische unter dem Eis pusten Blasen, die im gleichen Takt so bunt zerplatzen wie die Raketen darüber |
 | [`huettenplatz`](vorschau/silvester/huettenplatz_64x16_vorschau.gif) | Silvester | Hund und Katze verkriechen sich vor dem Knallen in der Hütte, und zusammen trauen sie sich, dem Feuerwerk zuzuschauen |
 | [`monddecke`](vorschau/silvester/monddecke_64x16_vorschau.gif) | Silvester | Der Mond zieht sich vor jedem Knall die Wolke wie eine Bettdecke über den Kopf und strahlt erst bei der letzten Rakete |
-| [`blasenfeuerwerk`](vorschau/silvester/blasenfeuerwerk_64x16_vorschau.gif) | Silvester | Das Kind pustet Seifenblasen, die als kleines Feuerwerk zerplatzen, und die letzte schnappt sich der Hund |
 | [`schornsteinkonfetti`](vorschau/silvester/schornsteinkonfetti_64x16_vorschau.gif) | Silvester | Der Wichtel schüttet einen Sack Konfetti in den Schornstein, es rumpelt, und um Mitternacht sprüht ein buntes Feuerwerk heraus |
 | [`kleespur`](vorschau/silvester/kleespur_64x16_vorschau.gif) | Silvester | In den Spuren des Glücksschweins wächst Klee, der Hase knabbert alles auf und hebt nur das letzte Blatt für das Schwein auf |
 | [`raketenbrief`](vorschau/silvester/raketenbrief_64x16_vorschau.gif) | Silvester | Der Pinguin schickt der Robbe sein Herz mit einer kleinen Rakete, und die Robbe antwortet mit einem riesigen Herz am Himmel |
 | [`hut_hopst`](vorschau/silvester/hut_hopst_64x16_vorschau.gif) | Silvester | Bei jedem Knall hüpft dem Schneemann der Zylinder vom Kopf, beim größten landet er auf dem Hasen, und nur die Ohren schauen heraus |
 | [`robbe_duckt_sich`](vorschau/silvester/robbe_duckt_sich_64x16_vorschau.gif) | Silvester | Die neugierige Robbe taucht bei jedem Knall blitzschnell ab, erst bei der leisen Herzrakete bleibt sie oben und staunt |
-| [`lichtgruss`](vorschau/silvester/lichtgruss_64x16_vorschau.gif) | Silvester | Ein Kind blinkt mit der Lampe über das Tal, immer mehr Fenster antworten, bis die Lichter am Hang ein großes Herz bilden |
 | [`sternpuster`](vorschau/advent/sternpuster_64x16_vorschau.gif) | Advent | der kleine Engel muss niesen und pustet alle Sterne aus, da holt er sich Licht beim Mond und zündet einen nach dem anderen wieder an |
 | [`kugelwetter`](vorschau/advent/kugelwetter_64x16_vorschau.gif) | Advent | das Kind schüttelt die Schneekugel, und draußen vor dem Fenster schneit es im selben Augenblick mit, bis alles zugeschneit ist und der Hase aus dem Schnee hereinschaut |
 | [`baumgiesser`](vorschau/advent/baumgiesser_64x16_vorschau.gif) | Advent | das Kind gießt ein winziges Bäumchen, das mit jedem Guss höher schießt, bis die Spitze an den Stern stößt und der ganze Baum aufleuchtet |
@@ -1134,13 +1325,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`wackelpudding`](vorschau/weihnachten/wackelpudding_64x16_vorschau.gif) | Weihnachten | der Kater stupst den grünen Wackelpudding an und wackelt mit dem Kopf mit, beim dritten Mal schwingt der Pudding zurück und wirft ihn um |
 | [`sonnenmuetze`](vorschau/winter/sonnenmuetze_64x16_vorschau.gif) | Winter | die Wintersonne bibbert, taucht hinter dem Berg unter und kommt mit Bommelmütze und Schal zurück, um über das ganze Tal zu strahlen |
 | [`gaehnkette`](vorschau/winter/gaehnkette_64x16_vorschau.gif) | Winter | der Eisbär gähnt, davon gähnen Robbe und Pinguin und schlafen ein, und zuletzt gähnt sogar der Mond und macht das Licht aus |
-| [`hasenherz`](vorschau/winter/hasenherz_64x16_vorschau.gif) | Winter | zwei Hasen hoppeln beleidigt in weiten Bögen auseinander, unten treffen sie sich Nase an Nase, und ihre Spuren ergeben ein großes Herz |
 | [`mondkaese`](vorschau/winter/mondkaese_64x16_vorschau.gif) | Winter | die Maus hält den Vollmond für einen Käse, klettert auf das höchste Dach, knabbert ihn bis auf eine Sichel ab und schläft kugelrund darin ein |
 | [`badewelle`](vorschau/winter/badewelle_64x16_vorschau.gif) | Winter | Hase und Fuchs baden gemütlich, da plumpst der dicke Bär dazu, das ganze Wasser schwappt hinaus, und alle drei sitzen verdutzt im Trockenen |
-| [`ochs_am_berg`](vorschau/winter/ochs_am_berg_64x16_vorschau.gif) | Winter | das Kind zählt an der Tanne, der Hase schleicht heran und erstarrt bei jedem Umdrehen, doch der Schneemann tippt es als Erster an |
 | [`muetzentausch`](vorschau/winter/muetzentausch_64x16_vorschau.gif) | Winter | zwei Pinguine rutschen zusammen, ihre Mützen fliegen hoch und landen vertauscht, beide lachen und watscheln mit der fremden Mütze weiter |
 | [`wolkenschaf`](vorschau/winter/wolkenschaf_64x16_vorschau.gif) | Winter | eine kleine Wolke bekommt Kopf und Beine, macht dem Schaf am Himmel alles nach und verabschiedet sich mit ein paar Schneeflocken |
-| [`eiswippe`](vorschau/winter/eiswippe_64x16_vorschau.gif) | Winter | links sitzt der dicke Eisbär auf der Wippe, drei Mäuse richten nichts aus, erst ein winziges Rotkehlchen hebt ihn in die Höhe |
 | [`augen_im_wald`](vorschau/winter/augen_im_wald_64x16_vorschau.gif) | Winter | im dunklen Wald leuchten immer mehr Augen auf, der Hase zittert, da geht der Mond auf, und es sind nur Eule, Fuchs und Eichhörnchen |
 | [`zeigerkuss`](vorschau/silvester/zeigerkuss_64x16_vorschau.gif) | Silvester | der große Zeiger der Uhr läuft dem kleinen hinterher, um Mitternacht küssen sie sich ganz oben, und rundherum platzt das Feuerwerk |
 | [`sonne_feiert_mit`](vorschau/silvester/sonne_feiert_mit_64x16_vorschau.gif) | Silvester | der Mond feiert Silvester ganz allein, da schaut die Sonne mit der Schlafmütze vorbei, stößt mit ihm an und geht gähnend wieder schlafen |
@@ -1150,7 +1338,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kuerbiskutsche`](vorschau/silvester/kuerbiskutsche_64x16_vorschau.gif) | Silvester | eine goldene Kutsche mit einem Schimmel fährt durch die Nacht, beim Glockenschlag um Mitternacht macht es puff, da liegt ein Kürbis im Schnee, und ein Mäuschen zuckt mit den Achseln und rollt ihn nach Hause |
 | [`rakete_verschlaeft`](vorschau/silvester/rakete_verschlaeft_64x16_vorschau.gif) | Silvester | zwei Raketen zischen los, die dritte schnarcht unter ihrer Schlafmütze weiter, erst der letzte Knall weckt sie, sie saust hastig hinterher und platzt am allergrößten |
 | [`netzfeuerwerk`](vorschau/silvester/netzfeuerwerk_64x16_vorschau.gif) | Silvester | die kleine Spinne schaut staunend das Feuerwerk an und spinnt es Faden für Faden nach, bis der Raureif ihr Netz genauso bunt glitzern lässt |
-| [`sparschwein`](vorschau/silvester/sparschwein_64x16_vorschau.gif) | Silvester | um Mitternacht hüpft das Sparschwein vor Freude, bei jedem Satz springt ein goldener Taler heraus und platzt oben als Feuerwerk, dann sammelt es hastig alle Taler wieder ein |
 | [`winkekatze`](vorschau/silvester/winkekatze_64x16_vorschau.gif) | Silvester | der Kater winkt der goldenen Winkekatze zurück, erst zaghaft, dann im gleichen Takt, und um Mitternacht klatschen beide die Pfoten aneinander, dass es Glückstaler regnet |
 | [`stollenrodeln`](vorschau/advent/stollenrodeln_64x16_vorschau.gif) | Advent | Puderzucker rieselt auf den Christstollen, die Maus hält das für Schnee, rodelt in einer Nussschale hinunter und taucht schneeweiß aus dem Zuckerhaufen auf |
 | [`zipfelbaum`](vorschau/advent/zipfelbaum_64x16_vorschau.gif) | Advent | zwei Mäuse halten die grüne Zipfelmütze des schlafenden Wichtels für einen Christbaum und schmücken sie, als er aufwacht, lacht er und lässt sie leuchten |
@@ -1164,14 +1351,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`muetzenfaden`](vorschau/weihnachten/muetzenfaden_64x16_vorschau.gif) | Weihnachten | der Kater zieht am Faden und ribbelt dem Weihnachtsmann die Mütze auf, dann legt er sich selbst als neue Mütze auf den kalten Kopf |
 | [`ohrensocken`](vorschau/winter/ohrensocken_64x16_vorschau.gif) | Winter | das Kind zieht dem frierenden Hasen bunte Socken über die Ohren, und sofort kommen zwei weitere Hasen und halten ihm die Ohren hin |
 | [`nase_zu`](vorschau/winter/nase_zu_64x16_vorschau.gif) | Winter | beim Versteckspiel hält sich der Eisbär im Schnee die schwarze Nase zu und ist verschwunden, bis ihn der Bommel des Pinguins zum Niesen bringt |
-| [`berg_niest`](vorschau/winter/berg_niest_64x16_vorschau.gif) | Winter | eine Schneeflocke kitzelt den großen Berg an der Nase, er niest, und sein ganzer Schnee landet als viel zu hohe Mütze auf dem kleinen Berg gegenüber |
 | [`schwanzschal`](vorschau/winter/schwanzschal_64x16_vorschau.gif) | Winter | das Eichhörnchen rutscht zum frierenden Rotkehlchen, legt ihm den buschigen Schwanz um wie einen Schal, und beide schlafen im Schneefall ein |
 | [`robbe_am_haken`](vorschau/winter/robbe_am_haken_64x16_vorschau.gif) | Winter | unter dem Eis hängt die Robbe dem angelnden Pinguin erst einen Gummistiefel, dann einen Seestern an den Haken, und zuletzt zieht sie ihn selbst zu sich ins Wasser |
 | [`mondkonzert`](vorschau/winter/mondkonzert_64x16_vorschau.gif) | Winter | der Hund heult so schief, dass der Mond sich Ohrenschützer aufsetzt, doch beim zweiten, ganz leisen Lied nimmt er sie ab und wiegt sich im Takt |
-| [`eisschwan`](vorschau/winter/eisschwan_64x16_vorschau.gif) | Winter | das Kind klopft aus einem Eisblock einen Schwan, da landet ein echter daneben, verneigt sich, und die beiden Hälse bilden ein leuchtendes Herz |
 | [`kopftausch`](vorschau/winter/kopftausch_64x16_vorschau.gif) | Winter | zwei Schneemänner verbeugen sich so tief, dass die Köpfe herunterkullern, und hastig setzt sich jeder den falschen auf |
 | [`eisgesicht`](vorschau/winter/eisgesicht_64x16_vorschau.gif) | Winter | von oben sieht man, wie das Kind mit den Schlittschuhen ein Gesicht aufs Eis malt, das ihm plötzlich zuzwinkert, da plumpst es vor Staunen auf den Po |
-| [`schafpulli`](vorschau/winter/schafpulli_64x16_vorschau.gif) | Winter | Oma strickt mit dem Faden geradewegs vom Schaf, das mit jeder Reihe dünner wird, bis es nackt bibbert und den Ringelpullover angezogen bekommt |
 | [`funkenstrauss`](vorschau/silvester/funkenstrauss_64x16_vorschau.gif) | Silvester | der Wichtel pflückt von der Leiter aus die Feuerwerksblüten vom Himmel und schenkt Oma den Strauß, der in der Vase weiterfunkelt |
 | [`sanduhrwende`](vorschau/silvester/sanduhrwende_64x16_vorschau.gif) | Silvester | nach dem letzten Sandkorn des Jahres drehen Kater und Maus gemeinsam die große Sanduhr um, und nun rieseln bunte Funken |
 | [`viertes_blatt`](vorschau/silvester/viertes_blatt_64x16_vorschau.gif) | Silvester | das Glücksschwein findet nur ein dreiblättriges Kleeblatt und lässt die Ohren hängen, bis um Mitternacht ein grüner Funke als viertes Blatt daran landet |
@@ -1181,7 +1365,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`falsche_luftschlange`](vorschau/silvester/falsche_luftschlange_64x16_vorschau.gif) | Silvester | die Maus zieht eine Luftschlange nach der anderen vom Sofa, doch die dritte ist der Schwanz der schlafenden Tigerkatze, und sie deckt ihn ganz leise zu |
 | [`drachenballon`](vorschau/silvester/drachenballon_64x16_vorschau.gif) | Silvester | der heiße Atem des kleinen Drachen macht den Luftballon immer größer, der hebt ihn über das Dorf bis ins Feuerwerk, dann zischt er im Zickzack zurück |
 | [`glaeserklang`](vorschau/silvester/glaeserklang_64x16_vorschau.gif) | Silvester | die Maus tippt fünf Gläser mit dem Löffel an, aus jedem steigt eine bunte Blase, und zuletzt zerplatzen alle zugleich als Feuerwerk |
-| [`mondtroete`](vorschau/silvester/mondtroete_64x16_vorschau.gif) | Silvester | das Kind grüßt den Mond mit der Papiertröte, da rollt der Mond seine eigene quer über den Himmel aus und kitzelt es damit an der Nase |
 | [`kaugummi_nuss`](vorschau/advent/kaugummi_nuss_64x16_vorschau.gif) | Advent | der Nussknacker knackt Nuss um Nuss, bis ihm die Maus eine rosa Kugel zuwirft und eine riesige Kaugummiblase in seinem Gesicht zerplatzt |
 | [`kerzenhocker`](vorschau/advent/kerzenhocker_64x16_vorschau.gif) | Advent | die erste Adventskerze ist schon ganz heruntergebrannt, da schiebt ihr der Wichtel ein Päckchen unter, und alle vier strahlen auf gleicher Höhe |
 | [`kugelschirm`](vorschau/advent/kugelschirm_64x16_vorschau.gif) | Advent | der Kater schüttelt die Schneekugel, bis der kleine Schneemann darin rechtzeitig einen Schirm aufspannt und ihm die Zunge herausstreckt |
@@ -1194,22 +1377,17 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zuckerski`](vorschau/weihnachten/zuckerski_64x16_vorschau.gif) | Weihnachten | die Maus fährt auf zwei Zuckerstangen das Lebkuchendach hinunter bis vor den Hund, und der schleckt ihr die Ski unter den Füßen weg |
 | [`kakao_eis`](vorschau/winter/kakao_eis_64x16_vorschau.gif) | Winter | dem Schneemann ist der Kakao viel zu heiß, da steckt er ein Zweiglein hinein, pustet eiskalt und zieht ein Schokoladeneis am Stiel heraus |
 | [`walinsel`](vorschau/winter/walinsel_64x16_vorschau.gif) | Winter | zwei Pinguine stecken ihre Fahne in eine kleine dunkle Insel, da öffnet sie ein Auge, bläst eine Fontäne und schwimmt mit ihnen davon |
-| [`hauchherz`](vorschau/winter/hauchherz_64x16_vorschau.gif) | Winter | das Kind malt ein halbes Herz in den Hauch auf der Fensterscheibe, und der Schneemann draußen malt mit seinem Zweigarm die andere Hälfte dazu |
 | [`kurze_decke`](vorschau/winter/kurze_decke_64x16_vorschau.gif) | Winter | die Decke des Bären reicht nur bis zur Nase oder bis zu den Füßen, bis ihn der Schnee sanft von oben bis unten zudeckt |
 | [`hundeengel`](vorschau/winter/hundeengel_64x16_vorschau.gif) | Winter | von oben sieht man, wie der Hund neben dem Kind auch einen Schneeengel macht, mit einem großen Fächer vom wedelnden Schwanz |
 | [`dackelpulli`](vorschau/winter/dackelpulli_64x16_vorschau.gif) | Winter | Oma strickt dem frierenden Dackel einen Pullover, doch der ist so lang, dass sie Streifen um Streifen anfügen muss bis zur Schwanzspitze |
-| [`igelbommel`](vorschau/winter/igelbommel_64x16_vorschau.gif) | Winter | an den Stacheln des Igels zerreißt jede Mütze, da steckt ihm das Kind auf jeden Stachel einen bunten Bommel, und er kugelt davon |
 | [`russspatzen`](vorschau/winter/russspatzen_64x16_vorschau.gif) | Winter | drei Spatzen wärmen sich auf dem Schornstein, eine Rußwolke färbt sie rabenschwarz, und der Rabe setzt sich erfreut dazu |
 | [`robbenschneemann`](vorschau/winter/robbenschneemann_64x16_vorschau.gif) | Winter | die Robbe fängt die Schneekugeln des Pinguins mit der Nase, und mit seiner Mütze obenauf ist der Schneemann auf der Nase fertig |
-| [`kissenschlacht`](vorschau/winter/kissenschlacht_64x16_vorschau.gif) | Winter | zwei Wolken machen eine Kissenschlacht, die Federn fallen als dicker Schnee aufs Dorf, bis beide auf ihren Kissen einschlafen |
-| [`funkenglas`](vorschau/silvester/funkenglas_64x16_vorschau.gif) | Silvester | das Kind fängt die letzten Funken des Feuerwerks in einem Einmachglas, das zu Hause die ganze Nacht neben seinem Bett leuchtet |
 | [`fliege_fliegt`](vorschau/silvester/fliege_fliegt_64x16_vorschau.gif) | Silvester | die bunte Fliege des Pinguins schlägt mit den Flügeln und flattert davon, bis sie der Robbe stolz am Hals sitzt |
 | [`gaehnuhr`](vorschau/silvester/gaehnuhr_64x16_vorschau.gif) | Silvester | kurz vor Mitternacht schläft die große Uhr ein, und die Maus schiebt den Zeiger mit aller Kraft wieder hinauf, bis sie funkensprühend läutet |
 | [`krakenfeuerwerk`](vorschau/silvester/krakenfeuerwerk_64x16_vorschau.gif) | Silvester | aus dem Eisloch taucht ein Krake mit einer Wunderkerze in jedem Arm auf und schwingt sie zu einem bunten Feuerrad |
 | [`pusteblume`](vorschau/silvester/pusteblume_64x16_vorschau.gif) | Silvester | das Kind bläst eine riesige Pusteblume an, und die Schirmchen steigen in den Nachthimmel und platzen als kleine bunte Feuerwerke |
 | [`pfauenrad`](vorschau/silvester/pfauenrad_64x16_vorschau.gif) | Silvester | der Pfau ist neidisch auf das Feuerwerk und schlägt sein Rad auf, so bunt, dass sich alle umdrehen und ihm zujubeln |
 | [`chamaeleon`](vorschau/silvester/chamaeleon_64x16_vorschau.gif) | Silvester | das Chamäleon nimmt die Farbe jeder Rakete an, beim großen bunten Knall kommt es durcheinander und ist auf einmal kunterbunt gestreift |
-| [`schildkroete_spaet`](vorschau/silvester/schildkroete_spaet_64x16_vorschau.gif) | Silvester | alle überholen die Schildkröte, sie kommt zu spät zum Feuerwerk, doch der Hase hat ihr die allerschönste Rakete aufgehoben |
 | [`discomond`](vorschau/silvester/discomond_64x16_vorschau.gif) | Silvester | um Mitternacht wird der Mond zur glitzernden Discokugel, bunte Lichter wandern über den Schnee, und zwei Schneemänner tanzen |
 | [`konfettihaufen`](vorschau/silvester/konfettihaufen_64x16_vorschau.gif) | Silvester | der Wichtel fegt das Konfetti zusammen, zweimal springt ihm der Welpe in den Haufen, beim dritten Mal springt er selbst |
 | [`aquariumbaum`](vorschau/advent/aquariumbaum_64x16_vorschau.gif) | Advent | der Goldfisch pustet bunte Blasen als Kugeln an seine Wasserpflanze, und der Seestern klettert als Spitze ganz nach oben |
@@ -1223,13 +1401,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kranzufo`](vorschau/weihnachten/kranzufo_64x16_vorschau.gif) | Weihnachten | ein kleiner grüner Außerirdischer hält den Adventskranz für ein Raumschiff, grüßt höflich und fliegt mit vier eigenen Kerzen davon |
 | [`mondnase`](vorschau/winter/mondnase_64x16_vorschau.gif) | Winter | der Junge wirft einen Schneeball in den Himmel, der Mond bekommt ihn genau auf die Nase und schickt lachend eine ganze Schneehaube zurück |
 | [`maulwurfbesuch`](vorschau/winter/maulwurfbesuch_64x16_vorschau.gif) | Winter | der Hase trinkt gemütlich Tee in seinem Bau, da bricht der Maulwurf mit gelbem Helm durch die Wand, wird rot vor Verlegenheit und bekommt auch eine Tasse |
-| [`pirouettenbohrer`](vorschau/winter/pirouettenbohrer_64x16_vorschau.gif) | Winter | der Pinguin dreht eine Pirouette, schneller und schneller, bis er sich durch das Eis bohrt, und taucht daneben ganz schwindelig mit einem Fisch im Schnabel wieder auf |
 | [`schwindelhahn`](vorschau/winter/schwindelhahn_64x16_vorschau.gif) | Winter | der Wind pustet den goldenen Wetterhahn im Kreis, bis ihm schwindelig ist, da kräht der Hahn so laut, dass der Wind erschrocken davonweht |
 | [`kuhatem`](vorschau/winter/kuhatem_64x16_vorschau.gif) | Winter | auf dem Pfosten sitzt ein Spatz, vor Kälte ganz blau, die Kuh schnauft ihn dreimal mit warmem Atem an, da wird er wieder braun und kuschelt sich zwischen ihre Hörner |
-| [`affenbad`](vorschau/winter/affenbad_64x16_vorschau.gif) | Winter | der Affe sitzt im dampfenden Bad, der Schnee auf seinem Kopf wächst zu einem Turm, und als sich noch ein Vogel daraufsetzt, geht er unter |
 | [`tausendfuessler`](vorschau/winter/tausendfuessler_64x16_vorschau.gif) | Winter | der Tausendfüßler schlüpft in einen Schlittschuh nach dem anderen, bis die Sonne untergegangen ist, und saust dann im Mondschein über das Eis |
 | [`drachenofen`](vorschau/winter/drachenofen_64x16_vorschau.gif) | Winter | zwei durchgefrorene Kinder kommen in die Stube, der kleine Drache legt sich hin, sie hängen ihre Handschuhe an seine Zacken und lehnen sich an seinen warmen Bauch |
-| [`riesenspur`](vorschau/winter/riesenspur_64x16_vorschau.gif) | Winter | der Wanderer folgt mit schlotternden Knien riesigen Fußspuren um den Felsen, dort stapft eine winzige Maus in viel zu großen Schneeschuhen |
 | [`zebrastreifen`](vorschau/winter/zebrastreifen_64x16_vorschau.gif) | Winter | kein Auto lässt die Igel über die Straße, da legt sich das Zebra quer über die Fahrbahn, und sie spazieren über den Zebrastreifen |
 | [`kopfueberfest`](vorschau/silvester/kopfueberfest_64x16_vorschau.gif) | Silvester | die Häuser hängen von oben herunter, und die Raketen fallen nach unten, da dreht sich das ganze Bild, und man sieht: Die Fledermaus hängt kopfüber am Ast |
 | [`leuchtkaefer`](vorschau/silvester/leuchtkaefer_64x16_vorschau.gif) | Silvester | die Rakete macht nur pft und fällt um, da steigen aus der Laterne lauter Leuchtkäfer auf und fliegen dem Kind eine Blume, ein Herz und einen Stern |
@@ -1240,7 +1415,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`popcornfeuerwerk`](vorschau/silvester/popcornfeuerwerk_64x16_vorschau.gif) | Silvester | der Topf rumpelt, die Maus setzt sich ein Sieb auf den Kopf, da springt das Popcorn heraus und platzt in der Luft wie ein kleines Feuerwerk |
 | [`drachentanz`](vorschau/silvester/drachentanz_64x16_vorschau.gif) | Silvester | ein langer bunter Drache tanzt durch die Neujahrsnacht, da reißt ihm der Wind das Tuch vom Leib, und darunter stehen fünf kleine Mäuse und winken verlegen |
 | [`uhrenhamster`](vorschau/silvester/uhrenhamster_64x16_vorschau.gif) | Silvester | ein Hamster treibt im Rad die große Uhr an und schläft kurz vor Mitternacht ein, da hält ihm die Maus eine Möhre hin, er spurtet los, und die Uhr schlägt zwölf |
-| [`stinktierfeuerwerk`](vorschau/silvester/stinktierfeuerwerk_64x16_vorschau.gif) | Silvester | das Stinktier hebt den Schwanz, und alle Tiere rennen davon, doch heraus sprüht ein buntes Feuerwerk, und einer nach dem anderen kommt staunend zurück |
 | [`flammenherz`](vorschau/advent/flammenherz_64x16_vorschau.gif) | Advent | die große Kerze zündet die ausgeblasene kleine wieder an, und wo sich die Flammen berühren, entsteht ein Herz |
 | [`kranzschwimmer`](vorschau/advent/kranzschwimmer_64x16_vorschau.gif) | Advent | der Pinguin hält den Adventskranz für einen Schwimmreifen und treibt mit vier Kerzen um den Bauch übers Wasser |
 | [`baumfriseur`](vorschau/advent/baumfriseur_64x16_vorschau.gif) | Advent | der Wichtel stutzt den struppigen Christbaum so lange zurecht, bis nur ein winziges Bäumchen mit einer riesigen Kugel übrig ist |
@@ -1253,17 +1427,14 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`stern_laedt`](vorschau/weihnachten/stern_laedt_64x16_vorschau.gif) | Weihnachten | dem Stern geht das Licht aus, er steckt sein Kabel in die Steckdose, lädt sich auf und hüpft zurück auf den Baum |
 | [`froschmond`](vorschau/winter/froschmond_64x16_vorschau.gif) | Winter | der Frosch schnappt mit der Zunge erst Schneeflocken, dann den Mond, es wird stockdunkel, und nur sein Bauch leuchtet |
 | [`pinguinfrack`](vorschau/winter/pinguinfrack_64x16_vorschau.gif) | Winter | der Pinguin hängt seinen Frack an den Haken und geht baden, da schlüpft die Robbe hinein und stolziert davon |
-| [`eulenschal`](vorschau/winter/eulenschal_64x16_vorschau.gif) | Winter | die Eule dreht einfach den Kopf rundherum und wickelt sich so den langen Schal um, bis auch die Maus mit drinsteckt |
 | [`storchenstiefel`](vorschau/winter/storchenstiefel_64x16_vorschau.gif) | Winter | dem Storch frieren im Schnee die Beine, das Kind bringt ihm einen einzigen Gummistiefel, denn er steht ja immer nur auf einem Bein |
 | [`kaengurubeutel`](vorschau/winter/kaengurubeutel_64x16_vorschau.gif) | Winter | das Kind wirft dem Känguru einen Schneeball an die Nase, da kommt aus dem Beutel eine ganze Salve zurück |
 | [`strausskopf`](vorschau/winter/strausskopf_64x16_vorschau.gif) | Winter | der Strauß steckt vor Schreck den Kopf in den Schnee und kommt genau hinter der Maus wieder heraus |
-| [`schollenklavier`](vorschau/winter/schollenklavier_64x16_vorschau.gif) | Winter | der Pinguin spielt auf fünf Eisschollen Klavier, und den tiefsten Ton bläst der Wal |
 | [`rosa_baer`](vorschau/winter/rosa_baer_64x16_vorschau.gif) | Winter | der Eisbär badet mit seiner roten Mütze, kommt rosarot wieder heraus und schüttelt sich, bis auch der Pinguin rosa ist |
 | [`waeschetanz`](vorschau/winter/waeschetanz_64x16_vorschau.gif) | Winter | Schlafanzug und Nachthemd frieren auf der Leine steif, springen herunter und tanzen, bis die Sonne sie wieder weich macht |
 | [`eisblumenbiene`](vorschau/winter/eisblumenbiene_64x16_vorschau.gif) | Winter | die Biene hält die Eisblumen am Fenster für echte Blüten und friert, bis das Kind ihr eine rote Blume auf den Sims stellt |
 | [`baumrakete`](vorschau/silvester/baumrakete_64x16_vorschau.gif) | Silvester | der alte Christbaum hebt wie eine Rakete ab und platzt am Himmel als riesiger Baum aus Lichtern, und wo er stand, wächst ein neues Bäumchen |
 | [`loewenmaehne`](vorschau/silvester/loewenmaehne_64x16_vorschau.gif) | Silvester | der kleine Löwe hat noch keine Mähne, da platzt die größte Rakete genau hinter seinem Kopf |
-| [`schwarzweiss`](vorschau/silvester/schwarzweiss_64x16_vorschau.gif) | Silvester | der schwarze Schornsteinfeger und der weiße Schneemann umarmen sich, danach ist der eine vorne weiß und der andere vorne schwarz |
 | [`kraftprobe`](vorschau/silvester/kraftprobe_64x16_vorschau.gif) | Silvester | am Hammerspiel scheitern Hase und Bär, erst der Sprung der winzigen Maus lässt die Glocke läuten und das Feuerwerk losgehen |
 | [`punktekaefer`](vorschau/silvester/punktekaefer_64x16_vorschau.gif) | Silvester | dem Marienkäfer ohne Punkte fallen um Mitternacht die Funken auf den Rücken, und jeder wird ein Punkt |
 | [`feuerwerk_rueckwaerts`](vorschau/silvester/feuerwerk_rueckwaerts_64x16_vorschau.gif) | Silvester | die Maus schiebt den Uhrzeiger zurück, das ganze Feuerwerk läuft rückwärts und geht dann noch einmal los, nur größer |
@@ -1280,20 +1451,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kronentausch`](vorschau/weihnachten/kronentausch_64x16_vorschau.gif) | Weihnachten | Die drei Könige verneigen sich so tief, dass ihre Kronen auf Esel, Ochse und Schaf landen |
 | [`posaunenmaus`](vorschau/weihnachten/posaunenmaus_64x16_vorschau.gif) | Weihnachten | Aus der stummen Posaune des kleinen Engels purzeln eine Socke, ein Keks und eine verschlafene Maus |
 | [`schluesselloch`](vorschau/weihnachten/schluesselloch_64x16_vorschau.gif) | Weihnachten | Durch das Schlüsselloch sieht man den Christbaum und eine rote Mütze, bis ein riesiges Auge zurückschaut |
-| [`schneehai`](vorschau/winter/schneehai_64x16_vorschau.gif) | Winter | Eine Haifischflosse zieht Kreise im tiefen Schnee, doch darunter steckt nur der kleine Hund |
 | [`nilpferdhoehle`](vorschau/winter/nilpferdhoehle_64x16_vorschau.gif) | Winter | Drei Pinguine kuscheln sich im Schneesturm in eine rosa Höhle, die sich als Maul eines gähnenden Nilpferds entpuppt |
 | [`panzerkarussell`](vorschau/winter/panzerkarussell_64x16_vorschau.gif) | Winter | Die Schildkröte liegt auf dem Rücken und dreht sich, da wird ihr Panzer zum Karussell für die Mäuse |
 | [`schnarchwind`](vorschau/winter/schnarchwind_64x16_vorschau.gif) | Winter | Der schnarchende Bär zieht den Hasen übers Eis hin und her, bis er ihm eine Wäscheklammer auf die Nase setzt |
-| [`kuehlschrankparty`](vorschau/winter/kuehlschrankparty_64x16_vorschau.gif) | Winter | Im Kühlschrank feiern Pinguine und ein Eisbär, und das Kind steigt einfach zu ihnen hinein |
 | [`entenparade`](vorschau/winter/entenparade_64x16_vorschau.gif) | Winter | Die Entenmutter rutscht aus, und alle fünf Küken machen ihr jedes Missgeschick der Reihe nach nach |
 | [`yetifoehn`](vorschau/winter/yetifoehn_64x16_vorschau.gif) | Winter | Der nasse Yeti wird geföhnt und bauscht sich zu einer riesigen Fellkugel auf, in der der Wichtel verschwindet |
 | [`schneepunkte`](vorschau/winter/schneepunkte_64x16_vorschau.gif) | Winter | Schwarze Punkte im Schnee fangen an zu wandern, und auf einmal steht ein großer Dalmatiner da |
-| [`schneewand`](vorschau/winter/schneewand_64x16_vorschau.gif) | Winter | Hund, Kind, Hase und Bär springen durch die Schneewand und hinterlassen Löcher in ihrer eigenen Form |
 | [`pantoffelrodeln`](vorschau/winter/pantoffelrodeln_64x16_vorschau.gif) | Winter | Zwei Mäuse rodeln in den Pantoffeln des Bären davon, und er saust ihnen in der Badewanne nach |
 | [`sterntausch`](vorschau/silvester/sterntausch_64x16_vorschau.gif) | Silvester | Ein müder Stern plumpst ins Meer und schläft, und der Seestern leuchtet an seiner Stelle am Himmel |
 | [`flohfest`](vorschau/silvester/flohfest_64x16_vorschau.gif) | Silvester | Unter der Lupe sieht die Maus, wie die Flöhe auf dem schlafenden Hund ihr eigenes Feuerwerk feiern |
 | [`ballonhund`](vorschau/silvester/ballonhund_64x16_vorschau.gif) | Silvester | Der Luftballonhund tollt mit dem Welpen, verliert vor Aufregung seine Luft und wird wieder aufgeblasen |
-| [`maulwurfbrille`](vorschau/silvester/maulwurfbrille_64x16_vorschau.gif) | Silvester | Der Maulwurf sieht vom Feuerwerk nur bunte Kleckse, bis ihm die Maus eine Brille aufsetzt |
 | [`fernsehrakete`](vorschau/silvester/fernsehrakete_64x16_vorschau.gif) | Silvester | Eine Rakete fliegt aus dem Fernseher in die Stube, und der Kater winkt zum Schluss selbst vom Bildschirm |
 | [`schirmfeuerwerk`](vorschau/silvester/schirmfeuerwerk_64x16_vorschau.gif) | Silvester | Im Silvesterregen gehen von oben gesehen lauter bunte Schirme auf wie ein großes Feuerwerk |
 | [`fensterfeuerwerk`](vorschau/silvester/fensterfeuerwerk_64x16_vorschau.gif) | Silvester | Die Nachbarn zaubern mit ihren Fensterlichtern Raketen, Blumen und ein Herz auf die Hauswand |
@@ -1311,20 +1478,15 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`mondschlitten`](vorschau/weihnachten/mondschlitten_64x16_vorschau.gif) | Weihnachten | Dem Weihnachtsmann bricht der Schlitten entzwei, da nimmt ihn die Mondsichel wie ein Boot auf und fährt mit ihm weiter |
 | [`pelikansack`](vorschau/weihnachten/pelikansack_64x16_vorschau.gif) | Weihnachten | Der Sack des Weihnachtsmanns reißt, da trägt der Pelikan alle Geschenke in seinem riesigen Schnabel zum Christbaum |
 | [`flockenrad`](vorschau/winter/flockenrad_64x16_vorschau.gif) | Winter | Eine riesige Schneeflocke bleibt aufrecht im Schnee stehen und dreht sich mit drei Mäusen als Riesenrad |
-| [`schalwurm`](vorschau/winter/schalwurm_64x16_vorschau.gif) | Winter | Das Rotkehlchen zieht und zieht an einem roten Wurm, doch der ist der Schal des verschlafenen Bären |
 | [`wanderiglu`](vorschau/winter/wanderiglu_64x16_vorschau.gif) | Winter | Die Pinguine bauen ihr Iglu auf einem Hügel, der am Morgen als Schildkröte mit ihnen davonspaziert |
 | [`nashornringe`](vorschau/winter/nashornringe_64x16_vorschau.gif) | Winter | Die Mäuse werfen dem schlafenden Nashorn bunte Ringe aufs Horn, und es schleudert jeder genau einen zurück |
-| [`sonnenschnur`](vorschau/winter/sonnenschnur_64x16_vorschau.gif) | Winter | Der müde Eisbär knipst die Sonne an ihrer Schnur aus, der Pinguin knipst sie wieder an, bis sie selbst einschläft |
 | [`keksschuhe`](vorschau/winter/keksschuhe_64x16_vorschau.gif) | Winter | Auf zwei großen Keksen stapft die Maus über den tiefen Schnee, bis sie Hunger bekommt und ihre Schuhe aufisst |
 | [`froschkuss`](vorschau/winter/froschkuss_64x16_vorschau.gif) | Winter | Die Prinzessin küsst den eingefrorenen Frosch frei, er küsst sie zurück, und schon ist sie selbst ein Frosch mit Krone |
 | [`vogelkoffer`](vorschau/winter/vogelkoffer_64x16_vorschau.gif) | Winter | Der Koffer ist dem kleinen Vogel viel zu schwer, denn darin sitzt die Maus mit der Sonnenbrille |
-| [`spurenbild`](vorschau/winter/spurenbild_64x16_vorschau.gif) | Winter | Maus, Hase und Hund malen mit ihren Spuren ein riesiges lachendes Gesicht in den Schnee |
 | [`fledermausglocke`](vorschau/silvester/fledermausglocke_64x16_vorschau.gif) | Silvester | Die Fledermaus schläft in der großen Glocke und wird um Mitternacht zum Klöppel, danach trägt sie Ohrenschützer |
 | [`kugelfisch`](vorschau/silvester/kugelfisch_64x16_vorschau.gif) | Silvester | Beim ersten Knall bläst sich der winzige Kugelfisch zur Stachelkugel auf, und der große Hai flieht entsetzt |
 | [`feuerwehrfontaene`](vorschau/silvester/feuerwehrfontaene_64x16_vorschau.gif) | Silvester | Die kleine Feuerwehr löscht versehentlich das Feuerwerk und spritzt zur Wiedergutmachung einen Regenbogen |
-| [`wuerfelkaefer`](vorschau/silvester/wuerfelkaefer_64x16_vorschau.gif) | Silvester | Die Maus würfelt immer nur eine Eins, da setzen sich Marienkäfer auf den Würfel und machen eine Sechs daraus |
 | [`himmelswischer`](vorschau/silvester/himmelswischer_64x16_vorschau.gif) | Silvester | Nach dem Feuerwerk wischt der Wichtel den verrauchten Himmel mit dem Fensterwischer blank, bis Mond und Sterne strahlen |
-| [`kettenreaktion`](vorschau/silvester/kettenreaktion_64x16_vorschau.gif) | Silvester | Dominosteine, Kugel und Wippe bringen die Glocke zum Klingen, und mit dem Ton platzt das Feuerwerk |
 | [`klapperschlange`](vorschau/silvester/klapperschlange_64x16_vorschau.gif) | Silvester | Vor der Klapperschlange verstecken sich alle Mäuse, doch sie rasselt nur den besten Takt der Silvesternacht |
 | [`funkenigel`](vorschau/silvester/funkenigel_64x16_vorschau.gif) | Silvester | Auf jedem Stachel des Igels bleibt ein Funke sitzen, bis er selbst wie eine riesige Wunderkerze glitzert |
 | [`karussellpferd`](vorschau/silvester/karussellpferd_64x16_vorschau.gif) | Silvester | Um Mitternacht springt das weiße Karussellpferd von seiner Stange und galoppiert mitten durch das Feuerwerk |
@@ -1342,13 +1504,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`giraffeniglu`](vorschau/winter/giraffeniglu_64x16_vorschau.gif) | Winter | Die frierende Giraffe kriecht zu den Pinguinen ins Iglu, da ragt ihr Hals oben aus dem Dach |
 | [`gemalte_tuer`](vorschau/winter/gemalte_tuer_64x16_vorschau.gif) | Winter | Der Hase malt eine Tür auf die Schneewand und schlüpft hindurch, der Fuchs stößt sich die Nase |
 | [`flockenschirme`](vorschau/winter/flockenschirme_64x16_vorschau.gif) | Winter | Drei Mäuse segeln mit Schneeflocken als Fallschirm vom Ast, der dicke Bär plumpst tief in den Schnee |
-| [`faultierschaukel`](vorschau/winter/faultierschaukel_64x16_vorschau.gif) | Winter | Das Faultier wird zur Hängematte für zwei Mäuse und deckt sie mit seinen langen Armen zu |
 | [`netztrampolin`](vorschau/winter/netztrampolin_64x16_vorschau.gif) | Winter | Die Mäuse hüpfen im Spinnennetz Trampolin, und der Bär fliegt bis hinauf auf die Mondsichel |
 | [`zugvoegel`](vorschau/winter/zugvoegel_64x16_vorschau.gif) | Winter | Drei frierende Vögel nehmen einfach den Zug in den Süden und steigen am Strand wieder aus |
-| [`regenbogenrutsche`](vorschau/winter/regenbogenrutsche_64x16_vorschau.gif) | Winter | Weiße Schafe rutschen den Regenbogen hinunter und werden bunt, das schwarze wird geringelt |
 | [`wolfspelz`](vorschau/winter/wolfspelz_64x16_vorschau.gif) | Winter | Der Wolf schleicht sich im Schafspelz in die Herde, doch darunter stecken lauter Wölfe |
 | [`kuhflecken`](vorschau/winter/kuhflecken_64x16_vorschau.gif) | Winter | Die Kuh niest dem Schneemann ihre Flecken an den Bauch und bekommt lauter Herzen zurück |
-| [`tukannase`](vorschau/winter/tukannase_64x16_vorschau.gif) | Winter | Der Hase frisst die Möhrennase, da leiht der Tukan dem Schneemann seinen bunten Schnabel |
 | [`ampelmaennchen`](vorschau/silvester/ampelmaennchen_64x16_vorschau.gif) | Silvester | Um Mitternacht leuchten das rote und das grüne Ampelmännchen zugleich, steigen heraus und tanzen |
 | [`kokonmitternacht`](vorschau/silvester/kokonmitternacht_64x16_vorschau.gif) | Silvester | Die Raupe wickelt sich ein, und um Mitternacht schlüpft ein Schmetterling so bunt wie das Feuerwerk |
 | [`sternbildbaer`](vorschau/silvester/sternbildbaer_64x16_vorschau.gif) | Silvester | Der große Sternenbär steigt vom Himmel und tanzt mit dem kleinen Bären durch den Schnee |
@@ -1356,7 +1515,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`hasenzauber`](vorschau/silvester/hasenzauber_64x16_vorschau.gif) | Silvester | Der Hase zaubert den Zauberer weg und zieht ihn am Bart wieder aus dem Zylinder |
 | [`turmgorilla`](vorschau/silvester/turmgorilla_64x16_vorschau.gif) | Silvester | Der riesige Gorilla klettert am Turm hinauf, will nur das Feuerwerk sehen, und es regnet Bananen |
 | [`schattenfest`](vorschau/silvester/schattenfest_64x16_vorschau.gif) | Silvester | Kater, Hund und Maus schlafen, da feiern ihre Schatten an der Wand ein eigenes Fest |
-| [`kaleidoskop`](vorschau/silvester/kaleidoskop_64x16_vorschau.gif) | Silvester | Der Nebel verdeckt das Feuerwerk, da zeigt Opas buntes Rohr dem Kind ein viel schöneres |
 | [`kuhsprung`](vorschau/silvester/kuhsprung_64x16_vorschau.gif) | Silvester | Zweimal scheitert die Kuh, da macht sich der Mond klein, und sie springt über ihn hinweg |
 | [`sehrohr`](vorschau/silvester/sehrohr_64x16_vorschau.gif) | Silvester | Das Sehrohr der Maus neckt den Pinguin und hebt ihn dann zum besten Platz für das Feuerwerk hinauf |
 | [`golfmaus`](vorschau/advent/golfmaus_64x16_vorschau.gif) | Advent | Die Maus schlägt mit der Zuckerstange drei Christbaumkugeln ins Loch, und der Maulwurf hebt ein fertig geschmücktes Bäumchen heraus |
@@ -1371,23 +1529,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`elefantenpaket`](vorschau/weihnachten/elefantenpaket_64x16_vorschau.gif) | Weihnachten | Im Paket mit Ohren und Rüssel steckt wirklich ein Elefant, doch er ist nur der Bote für ein winziges Päckchen |
 | [`mammutpony`](vorschau/winter/mammutpony_64x16_vorschau.gif) | Winter | Das Mammut läuft überall dagegen, bis ihm die Maus die Haare mit einer roten Schleife aus den Augen bindet |
 | [`schalnudel`](vorschau/winter/schalnudel_64x16_vorschau.gif) | Winter | Die Ziege schlürft den Schal des Schneemanns auf wie eine Nudel, bis sich beide an der Nase berühren |
-| [`reissverschluss`](vorschau/winter/reissverschluss_64x16_vorschau.gif) | Winter | Die Maus zieht einen Reißverschluss im Schnee auf, und darunter schläft der Bär schon im grünen Frühling |
 | [`gefrorene_noten`](vorschau/winter/gefrorene_noten_64x16_vorschau.gif) | Winter | Die Noten des Vogels gefrieren in der Luft zu Eisklötzen, bis die Sonne kommt und alle auf einmal klingen |
 | [`eiswagen`](vorschau/winter/eiswagen_64x16_vorschau.gif) | Winter | Der schmelzende Schneemann steigt in den Eiswagen und fährt vergnügt durch die Blumenwiese |
-| [`wanderloch`](vorschau/winter/wanderloch_64x16_vorschau.gif) | Winter | Der Pinguin klemmt sich sein Eisloch unter den Flügel, legt es woanders hin und zieht es hinter sich zu |
 | [`ameisenbett`](vorschau/winter/ameisenbett_64x16_vorschau.gif) | Winter | Winzige Ameisen tragen den schnarchenden Bären aus dem Schnee in seine warme Höhle und decken ihn zu |
 | [`kugelschnecke`](vorschau/winter/kugelschnecke_64x16_vorschau.gif) | Winter | Die Schnecke rollt als Schneeball über den schlafenden Hasen hinweg und gewinnt das Rennen |
-| [`windhose`](vorschau/winter/windhose_64x16_vorschau.gif) | Winter | Ein kleiner Wirbelwind leiht sich Hose und Hut von der Wäscheleine und tanzt damit durch den Schnee |
 | [`hausmuetze`](vorschau/winter/hausmuetze_64x16_vorschau.gif) | Winter | Das kleine Haus bibbert im Schneesturm, bis Kind und Hund ihm eine riesige Bommelmütze aufsetzen |
 | [`tintennacht`](vorschau/silvester/tintennacht_64x16_vorschau.gif) | Silvester | Die Sonne will nicht untergehen, da spritzt der Tintenfisch den Himmel dunkel, und das Feuerwerk kann beginnen |
 | [`glueckmagnet`](vorschau/silvester/glueckmagnet_64x16_vorschau.gif) | Silvester | Der Magnet der Maus zieht Taler, Kleeblatt und Hufeisen an, und zuletzt kommt das Glücksschwein selbst geflogen |
 | [`pilzpunkte`](vorschau/silvester/pilzpunkte_64x16_vorschau.gif) | Silvester | Die weißen Punkte des Fliegenpilzes steigen als Raketen auf und kehren als bunte Punkte zurück |
-| [`himmelsvorhang`](vorschau/silvester/himmelsvorhang_64x16_vorschau.gif) | Silvester | Die Maus zieht an der goldenen Kordel, der Nachthimmel öffnet sich wie ein Vorhang, und dahinter tanzen die Raketen |
 | [`schatzkiste`](vorschau/silvester/schatzkiste_64x16_vorschau.gif) | Silvester | Die Piratenmaus gräbt eine Truhe aus, in der ein ganzes Feuerwerk und ein Stück Käse stecken |
 | [`flaschenschiff`](vorschau/silvester/flaschenschiff_64x16_vorschau.gif) | Silvester | Um Mitternacht springt der Korken heraus, und das Schiff segelt aus seiner Flasche mitten ins Feuerwerk |
 | [`quallenfeuerwerk`](vorschau/silvester/quallenfeuerwerk_64x16_vorschau.gif) | Silvester | Für das traurige Seepferdchen steigen die Quallen vom Meeresgrund auf und leuchten wie Raketen |
 | [`eulenuhr`](vorschau/silvester/eulenuhr_64x16_vorschau.gif) | Silvester | In den Augen der großen Eule drehen sich Uhrzeiger, und um Mitternacht sprüht darin das Feuerwerk |
-| [`riesenhut`](vorschau/silvester/riesenhut_64x16_vorschau.gif) | Silvester | Der Riese hinter den Bergen setzt sich den Berg mit dem Schneegipfel als Partyhut auf |
 | [`wunschbrunnen`](vorschau/silvester/wunschbrunnen_64x16_vorschau.gif) | Silvester | Nach dem dritten Taler der Maus sprüht der Wunschbrunnen eine goldene Fontäne in den Himmel |
 | [`knabberherz`](vorschau/advent/knabberherz_64x16_vorschau.gif) | Advent | Die Maus knabbert aus drei runden Lebkuchen eine Mondsichel, einen Stern und ein Herz, und das Herz schenkt sie der anderen Maus |
 | [`muetzenzwiebel`](vorschau/advent/muetzenzwiebel_64x16_vorschau.gif) | Advent | Unter der Mütze des Weihnachtsmanns sitzt eine kleinere und darunter noch eine, bis zuletzt ein Mäuschen zurückgrüßt |
@@ -1400,10 +1553,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`atemwiege`](vorschau/weihnachten/atemwiege_64x16_vorschau.gif) | Weihnachten | Ochse und Esel pusten abwechselnd gegen die Krippe, die schaukelt wie eine Wiege, und das Kind schläft ein |
 | [`glaskugelmaus`](vorschau/weihnachten/glaskugelmaus_64x16_vorschau.gif) | Weihnachten | Die Maus rollt in einer Glaskugel durch die Stube und über den Kater hinweg, bis sie winkend am Christbaum hängt |
 | [`ohrenpropeller`](vorschau/winter/ohrenpropeller_64x16_vorschau.gif) | Winter | Der Hase lässt seine langen Ohren kreisen wie einen Propeller und hebt vor der Nase des Fuchses ab |
-| [`gaensepfeil`](vorschau/winter/gaensepfeil_64x16_vorschau.gif) | Winter | Die Wildgänse bilden am Himmel einen Pfeil, der auf die verlorene Kleine zeigt, und mit ihr zusammen ein Herz |
 | [`erdmaennchen`](vorschau/winter/erdmaennchen_64x16_vorschau.gif) | Winter | Fünf Erdmännchen schauen im Takt nach links und rechts, nur das kleinste schaut falsch und sieht als Einziges den Schneeball kommen |
 | [`spatzenhotel`](vorschau/winter/spatzenhotel_64x16_vorschau.gif) | Winter | In das winzige Vogelhaus schlüpfen immer mehr Vögel, und als auch die dicke Eule hineinwill, schießen alle oben heraus |
-| [`sonnenangler`](vorschau/winter/sonnenangler_64x16_vorschau.gif) | Winter | Der Pinguin wirft in der Polarnacht seine Angel hinter den Horizont und zieht die verdutzte Sonne herauf |
 | [`farbrolle`](vorschau/winter/farbrolle_64x16_vorschau.gif) | Winter | Der Wichtel streicht mit der Farbrolle den Herbst weiß und den Hasen gleich mit, da streicht der Hase ihn zum Schneemann |
 | [`dackelbruecke`](vorschau/winter/dackelbruecke_64x16_vorschau.gif) | Winter | Die Eisschollen treiben auseinander, und der Dackel wird länger und länger, bis die Maus über ihn hinüberlaufen kann |
 | [`spiegelfleck`](vorschau/winter/spiegelfleck_64x16_vorschau.gif) | Winter | Der Kater jagt einem Lichtfleck nach, bis ihm der Schneemannkopf auf den Ohren sitzt, und am Zaun kichert die Maus mit dem Spiegel |
@@ -1415,7 +1566,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`froschfontaene`](vorschau/silvester/froschfontaene_64x16_vorschau.gif) | Silvester | Der Springbrunnen ist zugefroren, da spritzen fünf Frösche bunte Wasserbögen und zuletzt einen Regenbogen in die Nacht |
 | [`teppichflug`](vorschau/silvester/teppichflug_64x16_vorschau.gif) | Silvester | Der ausgeklopfte Teppich muss niesen, reißt sich los und fliegt mit der Maus durch das Feuerwerk |
 | [`gluecksrad`](vorschau/silvester/gluecksrad_64x16_vorschau.gif) | Silvester | Dreimal bleibt das Glücksrad auf Schwarz stehen, um Mitternacht sprüht es alle Farben davon und ist ganz aus Gold |
-| [`wahrsagekugel`](vorschau/silvester/wahrsagekugel_64x16_vorschau.gif) | Silvester | In der Kristallkugel sieht die Maus einen Käse und der Kater einen Fisch, und zusammen sehen sie ein Herz |
 | [`nilpferdwalzer`](vorschau/silvester/nilpferdwalzer_64x16_vorschau.gif) | Silvester | Das Nilpferd im rosa Röckchen tanzt federleicht, doch nach dem letzten Sprung hüpfen alle Mäuse, und die Sterne purzeln herunter |
 | [`knallfrisur`](vorschau/silvester/knallfrisur_64x16_vorschau.gif) | Silvester | Bei jedem Knall trägt das Schaf eine neue bunte Frisur, und die letzte landet auf der Maus |
 | [`zuckerlimbo`](vorschau/advent/zuckerlimbo_64x16_vorschau.gif) | Advent | Hase und Kater tanzen Limbo unter der Zuckerstange, bis sie zu tief hängt, da knabbert die Maus ein Stück heraus und spaziert hindurch |
@@ -1428,24 +1578,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`rollkeks`](vorschau/advent/rollkeks_64x16_vorschau.gif) | Advent | Maus, Hase und Kater jagen einem rollenden Keks nach, bis er sich umdreht, grinst und nun sie verfolgt |
 | [`sternbesen`](vorschau/weihnachten/sternbesen_64x16_vorschau.gif) | Weihnachten | Der große Stern fegt mit seinem goldenen Schweif den zugeschneiten Stall frei, und das Schaf findet zur Krippe |
 | [`strohkitzel`](vorschau/weihnachten/strohkitzel_64x16_vorschau.gif) | Weihnachten | Die Gaben der drei Könige trösten das weinende Kind nicht, erst die Maus bringt es mit einem Strohhalm zum Lachen |
-| [`igelkuschel`](vorschau/winter/igelkuschel_64x16_vorschau.gif) | Winter | Zwei frierende Igel piksen sich beim Kuscheln, bis ihnen die Maus dicke Bommelmützen über die Stacheln wirft |
 | [`schneeballei`](vorschau/winter/schneeballei_64x16_vorschau.gif) | Winter | Der Pinguin brütet geduldig auf einem Schneeball, und heraus schlüpft ein winziger Schneemann |
 | [`eisspiegel`](vorschau/winter/eisspiegel_64x16_vorschau.gif) | Winter | Das Spiegelbild des tanzenden Pinguins tanzt einfach allein weiter, denn unter dem Eis schwimmt ein zweiter Pinguin kopfunter |
-| [`schneeraupe`](vorschau/winter/schneeraupe_64x16_vorschau.gif) | Winter | Die Schneekugeln sind zu schwer zum Stapeln, also legt das Kind sie in eine Reihe und reitet auf der Schneeraupe davon |
 | [`ruessellift`](vorschau/winter/ruessellift_64x16_vorschau.gif) | Winter | Der Elefant hebt die Maus mit dem Rüssel immer wieder auf den Rodelhügel, bis er selbst hinuntersaust |
 | [`maulwurfbahn`](vorschau/winter/maulwurfbahn_64x16_vorschau.gif) | Winter | Der Maulwurf holt Hase und Maus aus dem Schneesturm ab und bringt sie mit seiner Untergrundbahn in die Sonne |
-| [`wolkenleine`](vorschau/winter/wolkenleine_64x16_vorschau.gif) | Winter | Eine kleine Schneewolke an der Leine hält wie ein Hund an jedem Pfosten und schneit am Ende den echten Hund ein |
 | [`fuchsfeuer`](vorschau/winter/fuchsfeuer_64x16_vorschau.gif) | Winter | Der Schwanz des laufenden Fuchses zaubert grünes Nordlicht an den Himmel, und das Fuchskind malt ein rosa Herz dazu |
 | [`walfaehre`](vorschau/winter/walfaehre_64x16_vorschau.gif) | Winter | Drei Pinguine fahren im Maul des Wals über das Meer, zwei steigen brav aus, der dritte kommt mit der Fontäne heraus |
-| [`rauchzeichen`](vorschau/winter/rauchzeichen_64x16_vorschau.gif) | Winter | Zwei Häuser schicken sich Kringel und Sterne aus dem Schornstein, bis aus zwei Hälften ein großes Herz wird |
 | [`mondseil`](vorschau/silvester/mondseil_64x16_vorschau.gif) | Silvester | Der dicke Mond hüpft über eine Luftschlange, die zwei Sterne schwingen, verheddert sich und landet lachend auf dem Dach |
 | [`himmelspuzzle`](vorschau/silvester/himmelspuzzle_64x16_vorschau.gif) | Silvester | Der Nachthimmel ist ein Puzzle, das letzte Teil liegt unter dem schlafenden Hund, und mit ihm wird das Feuerwerk lebendig |
-| [`zahnklavier`](vorschau/silvester/zahnklavier_64x16_vorschau.gif) | Silvester | Die Maus hüpft über die Zähne des Krokodils wie über Klaviertasten, und jeder Ton wird zum bunten Funkenstern |
 | [`schneckentroete`](vorschau/silvester/schneckentroete_64x16_vorschau.gif) | Silvester | Die Schnecke hat keine Papiertröte, da rollt sich um Mitternacht ihr Schneckenhaus als riesige Tröte aus |
 | [`raketenmama`](vorschau/silvester/raketenmama_64x16_vorschau.gif) | Silvester | Die kleinste Rakete macht nur pft, da nimmt die Mutter sie mit, und zusammen werden sie die größte Blume mit Herz |
 | [`kaeseuhr`](vorschau/silvester/kaeseuhr_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag frisst die Maus ein Stück der Käseuhr, bis sie kugelrund im Rahmen sitzt und selbst die Uhr ist |
 | [`farbwippe`](vorschau/silvester/farbwippe_64x16_vorschau.gif) | Silvester | Der Bär springt auf die Wippe, Farbe klatscht als Feuerwerk an den Himmel, und zuletzt fliegt die Maus kunterbunt hinterher |
-| [`aufziehmaus`](vorschau/silvester/aufziehmaus_64x16_vorschau.gif) | Silvester | Die echte Maus zieht die Blechmaus am Schlüssel auf, und als sie selbst müde wird, dreht die Blechmaus an ihrem Schwanz |
 | [`dinotanz`](vorschau/silvester/dinotanz_64x16_vorschau.gif) | Silvester | Um Mitternacht tanzt das Dinosaurierskelett im Museum, und als die Maus nachschaut, verrät es nur das Partyhütchen |
 | [`waschtrommel`](vorschau/silvester/waschtrommel_64x16_vorschau.gif) | Silvester | Die bunten Socken kreisen immer schneller, bis hinter dem Fenster der Waschmaschine ein Feuerwerk sprüht und der Kater Socken auf den Ohren hat |
 | [`zuckerzebra`](vorschau/advent/zuckerzebra_64x16_vorschau.gif) | Advent | Zebra schleckt an der großen Zuckerstange, bei jedem Schleck wandert ein roter Streifen auf sein Fell, am Ende schleckt die Maus am Zebra |
@@ -1460,13 +1604,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schattenbaum`](vorschau/weihnachten/schattenbaum_64x16_vorschau.gif) | Weihnachten | Maus mit winzigem Zweiglein holt die Laterne, und an der Wand wächst sein Schatten zu einem riesigen Christbaum voller Glühwürmchen |
 | [`eiswuerfelbaer`](vorschau/winter/eiswuerfelbaer_64x16_vorschau.gif) | Winter | Eisbär treibt auf seiner Scholle, das Meer sinkt und sinkt, denn es ist ein Glas Limonade, aus dem ein Kind trinkt |
 | [`sommerpumpe`](vorschau/winter/sommerpumpe_64x16_vorschau.gif) | Winter | Maus pumpt das Thermometer auf Sommer, der Schneemann schmilzt, sie lässt die Luft wieder heraus und bekommt seinen Schal |
-| [`roentgenbild`](vorschau/winter/roentgenbild_64x16_vorschau.gif) | Winter | Dem Schneemann rumpelt der Bauch, der Röntgenschirm der Eule zeigt darin ein schlafendes Mäuschen im Bett |
 | [`muetzenangel`](vorschau/winter/muetzenangel_64x16_vorschau.gif) | Winter | Pinguin hängt Mützen statt Köder an die Angel und wärmt damit die Fische und zuletzt sogar den Wal |
 | [`schneestorch`](vorschau/winter/schneestorch_64x16_vorschau.gif) | Winter | Storch bringt Schneemann und Schneefrau ein Bündel, und heraus schaut ein winziger Schneemann |
-| [`zweigarme`](vorschau/winter/zweigarme_64x16_vorschau.gif) | Winter | Die Zweigarme des Schneemanns treiben Blätter und Blüten, er schmilzt lächelnd, und zwei blühende Bäumchen bleiben zurück |
 | [`mondjojo`](vorschau/winter/mondjojo_64x16_vorschau.gif) | Winter | Yeti spielt mit dem Mond Jo-Jo, bis dem ganz schwindelig ist und er lachend an den Himmel zurückspringt |
 | [`schneesumo`](vorschau/winter/schneesumo_64x16_vorschau.gif) | Winter | Zwei dicke Schneemänner ringen Sumo, und aus der Schneewolke kommt ein einziger mit zwei Köpfen heraus |
-| [`pfannkuchenmond`](vorschau/winter/pfannkuchenmond_64x16_vorschau.gif) | Winter | Bär wirft den Pfannkuchen so hoch, dass er am Himmel hängen bleibt und dafür der Mond in der Pfanne liegt |
 | [`nordpolstange`](vorschau/winter/nordpolstange_64x16_vorschau.gif) | Winter | Die Stange am Nordpol ist eine Zuckerstange, der Eisbär schleckt sie auf und ist mit der goldenen Kugel auf dem Kopf selbst der Nordpol |
 | [`papageienlicht`](vorschau/silvester/papageienlicht_64x16_vorschau.gif) | Silvester | Papagei spannt vor der Lampe des Leuchtturms die Flügel auf, und statt des weißen Strahls streicht ein Regenbogen über das Meer |
 | [`wetterfrosch`](vorschau/silvester/wetterfrosch_64x16_vorschau.gif) | Silvester | Frosch im Glas klettert die Leiter hinauf, Sprosse für Sprosse wechselt draußen das Wetter, und ganz oben platzt das Feuerwerk |
@@ -1476,7 +1617,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneckenplatte`](vorschau/silvester/schneckenplatte_64x16_vorschau.gif) | Silvester | Die Schallplatte zerbricht, da legt sich die Schnecke mit ihrem runden Haus auf den Plattenspieler, und alle tanzen weiter |
 | [`brummkreisel`](vorschau/silvester/brummkreisel_64x16_vorschau.gif) | Silvester | Maus pumpt den bunten Kreisel an, dem Kater wird schwindelig, und um Mitternacht hebt der Kreisel mit ihr ab |
 | [`besenblume`](vorschau/silvester/besenblume_64x16_vorschau.gif) | Silvester | Schornsteinfeger zieht seinen Besen als Feuerwerksblume aus drei Schornsteinen, aus dem vierten kommt die verschlafene Eule |
-| [`tablettpinguin`](vorschau/silvester/tablettpinguin_64x16_vorschau.gif) | Silvester | Pinguin rutscht als Kellner aus, schlittert den fliegenden Gläsern hinterher und fängt alle auf dem Tablett wieder auf |
 | [`aufklappbuch`](vorschau/silvester/aufklappbuch_64x16_vorschau.gif) | Silvester | Maus blättert im Klappbuch, erst steht ein Haus auf, dann ein Schiff, dann eine Rakete, die aus dem Buch heraus in den Himmel fliegt |
 | [`briefvoegel`](vorschau/advent/briefvoegel_64x16_vorschau.gif) | Advent | Der volle Briefkasten lässt seine Wunschzettel frei, sie bekommen Flügel und lassen sich beim Weihnachtsmann auf Mütze und Armen nieder |
 | [`kugelschlange`](vorschau/advent/kugelschlange_64x16_vorschau.gif) | Advent | Lange gelbe Schlange verschluckt vier Christbaumkugeln, ringelt sich um den kahlen Baum und leuchtet als Lichterkette |
@@ -1489,23 +1629,18 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kugelbahn`](vorschau/weihnachten/kugelbahn_64x16_vorschau.gif) | Weihnachten | Goldene Kugel rollt die Girlande am Christbaum hinunter, knipst die Lichter an und fliegt von der Schanze auf die Spitze |
 | [`dosentelefon`](vorschau/weihnachten/dosentelefon_64x16_vorschau.gif) | Weihnachten | Kind spricht seinen Wunsch ins Dosentelefon, an derselben Schnur kommt vom Weihnachtsmann ein Päckchen zurück |
 | [`spechttopf`](vorschau/winter/spechttopf_64x16_vorschau.gif) | Winter | Der Specht klopft dem Hasen dreimal Schnee auf den Kopf, da setzt sich der Hase einen Topf auf, und der Specht trommelt darauf |
-| [`schwarmfisch`](vorschau/winter/schwarmfisch_64x16_vorschau.gif) | Winter | Kleine Fische werden gejagt und bilden zusammen einen riesigen Fisch, vor dem der große flieht |
 | [`postkartenstrand`](vorschau/winter/postkartenstrand_64x16_vorschau.gif) | Winter | Pinguin springt in eine Postkarte mit Palme und Sonne, wird rot und rettet sich dampfend zurück in den Schnee |
 | [`koalabaum`](vorschau/winter/koalabaum_64x16_vorschau.gif) | Winter | Koala sucht etwas zum Umarmen, Tanne, Laterne und Schneemann taugen nicht, da nimmt ihn das Kind auf den Arm |
-| [`bettmonster`](vorschau/winter/bettmonster_64x16_vorschau.gif) | Winter | Unter dem Bett leuchten zwei Augen, doch das Monster friert nur, das Kind hebt die Decke, und beide schlafen ein |
 | [`drachentausch`](vorschau/winter/drachentausch_64x16_vorschau.gif) | Winter | Kind lässt den Papierdrachen steigen, eine Böe dreht alles um, nun hält der Drache die Schnur und das Kind fliegt |
 | [`schneewaffel`](vorschau/winter/schneewaffel_64x16_vorschau.gif) | Winter | Kind fängt Schnee in der Eiswaffel, das Nordlicht färbt die Kugeln bunt, und der Hund schleckt als Erster |
 | [`maulwurfjagd`](vorschau/winter/maulwurfjagd_64x16_vorschau.gif) | Winter | Der Maulwurf schaut immer aus dem falschen Schneehügel, bis er den schwindeligen Hund auf dem Kopf trägt |
-| [`eisbogen`](vorschau/winter/eisbogen_64x16_vorschau.gif) | Winter | Der Wasserstrahl des Elefanten gefriert in der Luft zum Bogen, und die Mäuse rutschen darauf hinunter |
 | [`drahtnoten`](vorschau/winter/drahtnoten_64x16_vorschau.gif) | Winter | Vögel sitzen wie Noten auf fünf Drähten, die Maus spielt sie auf der Flöte, bis die dicke Eule landet |
-| [`hochrad`](vorschau/silvester/hochrad_64x16_vorschau.gif) | Silvester | Maus fährt Hochrad, das große Rad löst sich, rollt in den Himmel und platzt als riesiges Feuerrad |
 | [`hahnensonne`](vorschau/silvester/hahnensonne_64x16_vorschau.gif) | Silvester | Der Hahn kräht zu früh und weckt mitten in der Nacht die Sonne, verlegen schiebt er sie wieder hinunter |
 | [`kartenpaar`](vorschau/silvester/kartenpaar_64x16_vorschau.gif) | Silvester | Herzkönig und Herzdame springen aus ihren Karten und tanzen, dann landen beide in derselben Karte |
 | [`mondpumpe`](vorschau/silvester/mondpumpe_64x16_vorschau.gif) | Silvester | Maus pumpt die Mondsichel zum Vollmond auf, ein Stoß zu viel, und er saust pfeifend über den Himmel |
 | [`roter_knopf`](vorschau/silvester/roter_knopf_64x16_vorschau.gif) | Silvester | Bei jedem Druck auf den roten Knopf ändert sich die Welt, grüner Mond, rosa Schnee, Dunkelheit, zuletzt das ganze Feuerwerk |
 | [`siebsterne`](vorschau/silvester/siebsterne_64x16_vorschau.gif) | Silvester | Im Keller ohne Fenster stülpt die große Maus ein Nudelsieb über die Lampe, und bunte Sterne wandern über die Wand |
 | [`haeusertanz`](vorschau/silvester/haeusertanz_64x16_vorschau.gif) | Silvester | Um Mitternacht tanzen die Häuser, am Morgen steht das kleinste auf dem Dach |
-| [`drachenobst`](vorschau/silvester/drachenobst_64x16_vorschau.gif) | Silvester | Drache speit nach Paprika rot, nach Zitrone gelb, nach Blaubeere blau und nach dem ganzen Korb ein Feuerwerk |
 | [`luftschlangenmumie`](vorschau/silvester/luftschlangenmumie_64x16_vorschau.gif) | Silvester | Eine Mumie aus Luftschlangen erschreckt die Mäuse, die kleinste zieht am Ende, und heraus kommt der schwindelige Hund |
 | [`zerrspiegel`](vorschau/silvester/zerrspiegel_64x16_vorschau.gif) | Silvester | Vor den Zerrspiegeln wird der Kater erst dünn, dann dick, und vor der riesigen Spiegelmaus läuft er davon |
 | [`nasenampel`](vorschau/advent/nasenampel_64x16_vorschau.gif) | Advent | Auto, Bus und Schneepflug warten im Dunkeln vor einem roten Licht, bis der Mond zeigt, dass es die Nase eines Rentiers ist |
@@ -1519,13 +1654,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`falscher_stern`](vorschau/weihnachten/falscher_stern_64x16_vorschau.gif) | Weihnachten | Die drei Könige folgen einem Licht, das nur die Laterne der Maus auf dem Weg zum Häuschen ist, da geht hinter ihnen der richtige Stern auf |
 | [`bauchtrampolin`](vorschau/weihnachten/bauchtrampolin_64x16_vorschau.gif) | Weihnachten | Auf dem Bauch des schlafenden Weihnachtsmanns hüpft die Maus immer höher, bis sie den Stern auf den Baum setzt |
 | [`rundumball`](vorschau/winter/rundumball_64x16_vorschau.gif) | Winter | Der Schneeball fliegt rechts aus dem Bild und trifft das Kind von links am Hinterkopf, zuletzt schnappt ihn der Hund |
-| [`baumrunde`](vorschau/winter/baumrunde_64x16_vorschau.gif) | Winter | Der Fuchs jagt den Hasen um den Baum, der Hase setzt sich hin, und der Fuchs beißt in den eigenen Schwanz |
 | [`saegefisch`](vorschau/winter/saegefisch_64x16_vorschau.gif) | Winter | Der Sägefisch sägt rund um den schlafenden Pinguin, doch ins Wasser fällt das ganze Eis mit dem Eisbären |
 | [`wolkenschnitt`](vorschau/winter/wolkenschnitt_64x16_vorschau.gif) | Winter | Maus und Kind schneiden der struppigen Wolke die Haare, die Schnipsel werden Schnee und die Wolke ein rosa Herz |
-| [`fiebermond`](vorschau/winter/fiebermond_64x16_vorschau.gif) | Winter | Der Mond hat Fieber, das Kind legt ihm einen Schneeball auf die Stirn, und er strahlt wieder |
 | [`angelfisch`](vorschau/winter/angelfisch_64x16_vorschau.gif) | Winter | Ein Fisch mit Hut angelt den Pinguin ins Wasser, misst ihn und wirft ihn zurück, viel zu klein |
 | [`schwarzes_schaf`](vorschau/winter/schwarzes_schaf_64x16_vorschau.gif) | Winter | Im Schnee wird das schwarze Schaf immer zuerst gefunden, doch in der Nacht sieht man von ihm nur noch die Augen |
-| [`ruesselkanne`](vorschau/winter/ruesselkanne_64x16_vorschau.gif) | Winter | Im Dampf schenkt eine riesige Teekanne den Mäusen ein, dann zeigt sich, dass sie ein Elefant ist |
 | [`kopfroller`](vorschau/winter/kopfroller_64x16_vorschau.gif) | Winter | Ein winziger Käfer rollt dem Schneemann ohne Kopf eine Kugel hinauf, beim dritten Mal hilft die Maus |
 | [`eimermond`](vorschau/winter/eimermond_64x16_vorschau.gif) | Winter | Der Hase will den Mond aus dem Eimer holen, erst als das Wasser gefriert, kann er ihn nach Hause tragen |
 | [`elefantenangst`](vorschau/silvester/elefantenangst_64x16_vorschau.gif) | Silvester | Vor lauter Angst vor den Raketen springt der große Elefant der kleinen Maus auf den Arm |
@@ -1535,7 +1667,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`weisse_flagge`](vorschau/silvester/weisse_flagge_64x16_vorschau.gif) | Silvester | Ein kleiner Außerirdischer hisst im Feuerwerk die weiße Fahne, bis das Kind ihm ein Herz zeigt |
 | [`schlafwandelbaer`](vorschau/silvester/schlafwandelbaer_64x16_vorschau.gif) | Silvester | Der Bär schlafwandelt durch das Silvesterfest und wundert sich beim Aufwachen über sein Hütchen |
 | [`wischmopp`](vorschau/silvester/wischmopp_64x16_vorschau.gif) | Silvester | Der Wichtel wischt das Konfetti mit einem Mopp auf, der sich als Zottelhund entpuppt und alles wieder verteilt |
-| [`tanzschuhe`](vorschau/silvester/tanzschuhe_64x16_vorschau.gif) | Silvester | Zwei rote Schuhe tanzen allein, dann mit dem Hund und zuletzt mit zwei kleinen Mäusen |
 | [`jahrestor`](vorschau/silvester/jahrestor_64x16_vorschau.gif) | Silvester | Kein Schlüssel passt ins Tor zum neuen Jahr, nur der geringelte Schwanz der Maus öffnet es |
 | [`hampelmann`](vorschau/advent/hampelmann_64x16_vorschau.gif) | Advent | Die Maus zieht am Hampelmann, bis er sie am Schwanz packt und nun selbst hüpfen lässt |
 | [`baummantel`](vorschau/advent/baummantel_64x16_vorschau.gif) | Advent | Dem Christbaum ist zu warm, er zieht sein grünes Kleid aus und schlüpft vor Schreck verkehrt herum wieder hinein |
@@ -1547,25 +1678,20 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schachfrieden`](vorschau/weihnachten/schachfrieden_64x16_vorschau.gif) | Weihnachten | Das weiße Schachpferd schenkt dem violetten eine Möhre, und alle Figuren tanzen bunt gemischt |
 | [`mondsocken`](vorschau/weihnachten/mondsocken_64x16_vorschau.gif) | Weihnachten | Der Mond bekommt Ringelsocken geschenkt, zieht sie über seine Spitzen und spaziert über den Himmel |
 | [`teppichbaer`](vorschau/weihnachten/teppichbaer_64x16_vorschau.gif) | Weihnachten | Das Bärenfell am Kamin nascht heimlich Kekse, gähnt, steht auf und ist ein echter Eisbär |
-| [`huehnerfuchs`](vorschau/winter/huehnerfuchs_64x16_vorschau.gif) | Winter | Der Fuchs schleicht in den Hühnerstall, doch die frierenden Hennen kuscheln sich an seinen warmen Pelz |
 | [`schaufelelch`](vorschau/winter/schaufelelch_64x16_vorschau.gif) | Winter | Der Elch schiebt mit seinem Geweih den ganzen Schnee weg und steckt am Ende selbst bis zum Geweih darin |
 | [`gefrorener_sprung`](vorschau/winter/gefrorener_sprung_64x16_vorschau.gif) | Winter | Der Lachs gefriert mitten im Sprung vor dem offenen Bärenmaul und fliegt nach dem Tauen über den Bären hinweg |
 | [`froschflug`](vorschau/winter/froschflug_64x16_vorschau.gif) | Winter | Zwei Wildgänse tragen den Frosch am Stock, bis er zum Gruß das Maul aufmacht und auf dem Schlitten des Hasen landet |
-| [`schneeballfresser`](vorschau/winter/schneeballfresser_64x16_vorschau.gif) | Winter | Der Schneemann schluckt jeden Schneeball und wird immer dicker, bis alles auf einmal wieder herauskommt |
 | [`brueckenziegen`](vorschau/winter/brueckenziegen_64x16_vorschau.gif) | Winter | Zwei Ziegen schieben sich auf der schmalen Brücke hin und her, bis sich die kleine hinlegt und die große über sie steigt |
 | [`schneeballeulen`](vorschau/winter/schneeballeulen_64x16_vorschau.gif) | Winter | Der geworfene Schneeball schlägt die Augen auf, und der ganze Haufen fliegt als Schar kleiner Schneeeulen davon |
-| [`schneekraehe`](vorschau/winter/schneekraehe_64x16_vorschau.gif) | Winter | Drei Krähen stibitzen Hut, Möhre und Schal, bauen sich eine Schneekrähe und bringen dem Schneemann zum Dank eine Feder |
 | [`maehnennest`](vorschau/winter/maehnennest_64x16_vorschau.gif) | Winter | Drei frierende Vögel schlüpfen in die Mähne des Löwen, er brüllt sie erst fort und holt sie dann wieder herein |
 | [`waschbaerball`](vorschau/winter/waschbaerball_64x16_vorschau.gif) | Winter | Der Waschbär wäscht Schneebälle, bis nichts mehr da ist, und dann dem Schneemann die Möhre blitzblank |
 | [`drehtuer`](vorschau/silvester/drehtuer_64x16_vorschau.gif) | Silvester | Durch die Drehtür ins neue Jahr wird Opa zum Jungen, der Hund zum Welpen und die Henne zum Ei |
 | [`knallfrosch`](vorschau/silvester/knallfrosch_64x16_vorschau.gif) | Silvester | Unter dem großen Frosch knallt es bei jedem Satz, beim kleinen macht es nur pff, bis er Schluckauf bekommt |
 | [`maskenball`](vorschau/silvester/maskenball_64x16_vorschau.gif) | Silvester | Der Kater mit Mausmaske flieht vor der Maus mit Katzenmaske, bis beide um Mitternacht die Masken abnehmen |
-| [`stuhltanz`](vorschau/silvester/stuhltanz_64x16_vorschau.gif) | Silvester | Beim Stuhltanz kracht der letzte Stuhl unter dem Bären zusammen, und die Maus gewinnt auf seinem Bauch |
 | [`gedankenblase`](vorschau/silvester/gedankenblase_64x16_vorschau.gif) | Silvester | Die Maus holt die Rakete aus ihrer Gedankenblase, der Kater einen Fisch und der Hund ein großes Herz |
 | [`knallpapagei`](vorschau/silvester/knallpapagei_64x16_vorschau.gif) | Silvester | Der Papagei ahmt das Knallen nach und erschreckt den Hund, bis es wirklich knallt und er selbst unter die Decke flieht |
 | [`himmelsflicken`](vorschau/silvester/himmelsflicken_64x16_vorschau.gif) | Silvester | Eine Rakete reißt ein Loch in den Nachthimmel, und die Maus näht einen karierten Flicken darüber |
 | [`pfuetzenfeuerwerk`](vorschau/silvester/pfuetzenfeuerwerk_64x16_vorschau.gif) | Silvester | Im Regen springen Maus, Kind und Bär in die Pfützen, und jeder Spritzer wird ein größeres Feuerwerk |
-| [`wegweiser`](vorschau/silvester/wegweiser_64x16_vorschau.gif) | Silvester | Der Wegweiser streitet mit sich selbst, wo es zum Fest geht, und hüpft am Ende einfach mit |
 | [`zittergong`](vorschau/silvester/zittergong_64x16_vorschau.gif) | Silvester | Der Bär schlägt auf den Gong und zittert, die Maus zittert, der Mond zittert, und die Sterne purzeln vom Himmel |
 | [`memoryspiel`](vorschau/advent/memoryspiel_64x16_vorschau.gif) | Advent | Die Maus spielt Memory, und hinter der letzten Karte mit dem Katergesicht schaut der echte Kater heraus |
 | [`lebkuchenlabyrinth`](vorschau/advent/lebkuchenlabyrinth_64x16_vorschau.gif) | Advent | Die Maus verläuft sich im Lebkuchenlabyrinth, frisst sich geradewegs durch alle Wände und braucht den Käse am Ziel nur noch als Kopfkissen |
@@ -1577,14 +1703,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`weihnachtsgurke`](vorschau/weihnachten/weihnachtsgurke_64x16_vorschau.gif) | Weihnachten | Das Kind sucht die Gurke im Christbaum und merkt als Einziges nicht, dass sie längst auf seiner Mütze sitzt |
 | [`rolltreppe`](vorschau/weihnachten/rolltreppe_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann rennt die abwärts fahrende Rolltreppe hinauf, bis die Maus den Knopf drückt und er oben hinaussaust |
 | [`nasentausch`](vorschau/weihnachten/nasentausch_64x16_vorschau.gif) | Weihnachten | Rentier und Schneemann prallen zusammen und tauschen dabei die Nasen, nun zieht der Schneemann den Schlitten |
-| [`eiswuerfelhenne`](vorschau/winter/eiswuerfelhenne_64x16_vorschau.gif) | Winter | Vor lauter Kälte legt die Henne Eiswürfel statt Eier, und die Küken bauen daraus ein Iglu |
 | [`ohrenberge`](vorschau/winter/ohrenberge_64x16_vorschau.gif) | Winter | Die Maus fährt Ski auf zwei spitzen Bergen, die sich als Ohren einer riesigen Katze entpuppen |
 | [`pandaflecken`](vorschau/winter/pandaflecken_64x16_vorschau.gif) | Winter | Die Maus hüpft im Schnee von einem schwarzen Fleck zum anderen, da steht daraus ein dicker Panda auf |
 | [`krakenball`](vorschau/winter/krakenball_64x16_vorschau.gif) | Winter | Das Kind wirft einen Schneeball ins Eisloch, und der Krake wirft mit allen Armen zugleich zurück |
-| [`handschuhvogel`](vorschau/winter/handschuhvogel_64x16_vorschau.gif) | Winter | Die verlorenen roten Handschuhe flattern wie ein Vogel über die Tannen dem frierenden Kind nach |
 | [`turmzelt`](vorschau/winter/turmzelt_64x16_vorschau.gif) | Winter | Die Maus zeltet auf der hohen Schneedecke, und nach dem Tauwetter steht ihr Zelt auf dem Kirchendach |
 | [`seeflug`](vorschau/winter/seeflug_64x16_vorschau.gif) | Winter | Vier festgefrorene Enten fliegen mitsamt dem ganzen See davon, und der Hase fährt darauf weiter Schlittschuh |
-| [`gugelhupfmann`](vorschau/winter/gugelhupfmann_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt in eine Kuchenform, friert über Nacht wieder fest und ist nun ein Gugelhupf |
 | [`schlafsackraupe`](vorschau/winter/schlafsackraupe_64x16_vorschau.gif) | Winter | Die kleine Raupe hält das Kind im grünen Schlafsack für eine große Raupe und darf mit hineinschlüpfen |
 | [`angelduell`](vorschau/winter/angelduell_64x16_vorschau.gif) | Winter | Zwei Pinguine angeln Rücken an Rücken und ziehen mit aller Kraft, dabei hängen nur ihre Haken aneinander |
 | [`billardfeuerwerk`](vorschau/silvester/billardfeuerwerk_64x16_vorschau.gif) | Silvester | Auf dem Billardtisch platzt in jedem Loch ein Feuerwerk in der Farbe der Kugel, und die weiße wird der Mond |
@@ -1609,16 +1732,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneetennis`](vorschau/winter/schneetennis_64x16_vorschau.gif) | Winter | Zwei Pinguine spielen Tennis mit einem Schneeball, der bei jedem Schlag dicker wird |
 | [`siebenmeilenstiefel`](vorschau/winter/siebenmeilenstiefel_64x16_vorschau.gif) | Winter | Die Maus springt in riesigen Stiefeln durch Wüste, Meer und Mond, bis der Riese sie zurückhaben will |
 | [`broetchendackel`](vorschau/winter/broetchendackel_64x16_vorschau.gif) | Winter | Der frierende Dackel schläft im Brötchen, und der Kater hält ihn für eine Wurst |
-| [`wolfspuste`](vorschau/winter/wolfspuste_64x16_vorschau.gif) | Winter | Der Wolf pustet zwei Häuser weg, doch vor dem Iglu friert er selbst fest |
 | [`matratzenigel`](vorschau/winter/matratzenigel_64x16_vorschau.gif) | Winter | Den Bären pikst etwas unter seinen vielen Matratzen, und ganz unten schläft ein Igel |
 | [`spurenfreund`](vorschau/winter/spurenfreund_64x16_vorschau.gif) | Winter | Fußspuren entstehen von allein, bis der Schnee einen unsichtbaren Freund sichtbar macht |
-| [`schrankenmaus`](vorschau/winter/schrankenmaus_64x16_vorschau.gif) | Winter | Alle warten an der Bahnschranke auf den großen Zug, und es kommt die Maus mit ihrer Spielzeuglok |
 | [`gummibaeren`](vorschau/winter/gummibaeren_64x16_vorschau.gif) | Winter | Aus der Tüte purzeln fünf bunte Gummibärchen, und der Bär nimmt sie mit wie Küken |
 | [`bilderski`](vorschau/winter/bilderski_64x16_vorschau.gif) | Winter | Der Skifahrer saust durch drei Gemälde und landet auf dem Kopf der feinen Dame |
-| [`blindekuh`](vorschau/winter/blindekuh_64x16_vorschau.gif) | Winter | Die Kuh sucht mit verbundenen Augen die drei Mäuse, die längst auf ihrem Rücken sitzen |
 | [`windmuehle`](vorschau/silvester/windmuehle_64x16_vorschau.gif) | Silvester | Eine dicke Wolke pustet die Windmühle an, bis sie als buntes Feuerrad davonfliegt |
-| [`partyeinhorn`](vorschau/silvester/partyeinhorn_64x16_vorschau.gif) | Silvester | Das weiße Pony wird mit einem Partyhütchen zum Einhorn, und ein Regenbogen sprüht daraus hervor |
-| [`vampirpunsch`](vorschau/silvester/vampirpunsch_64x16_vorschau.gif) | Silvester | Alle Mäuse fürchten sich vor dem kleinen Vampir, doch er will nur Kirschsaft trinken |
 | [`supermaus`](vorschau/silvester/supermaus_64x16_vorschau.gif) | Silvester | Die Maus wird in der Telefonzelle zur Heldin und bringt einen gefallenen Stern zurück an den Himmel |
 | [`besengitarre`](vorschau/silvester/besengitarre_64x16_vorschau.gif) | Silvester | Der Wichtel spielt auf dem Besen Gitarre und merkt erst zum Schluss, wie viele Mäuse zuschauen |
 | [`topfschlagen`](vorschau/silvester/topfschlagen_64x16_vorschau.gif) | Silvester | Der Kater sucht mit verbundenen Augen den Topf, und darunter platzt das Feuerwerk hervor |
@@ -1637,21 +1755,16 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`steinzeitrad`](vorschau/weihnachten/steinzeitrad_64x16_vorschau.gif) | Weihnachten | In der Steinzeit bringt der Weihnachtsmann das Rad, und der Höhlenmann hält es erst für einen Hut |
 | [`stoepsel`](vorschau/winter/stoepsel_64x16_vorschau.gif) | Winter | Der Pinguin zieht den Stöpsel aus dem See, und die Fische sitzen auf dem Trockenen |
 | [`durchhaenger`](vorschau/winter/durchhaenger_64x16_vorschau.gif) | Winter | Der Bär setzt sich in den Sessellift, das Seil hängt durch, und Maus und Hase rutschen zu ihm |
-| [`zauberfass`](vorschau/winter/zauberfass_64x16_vorschau.gif) | Winter | Der Bernhardiner zieht aus seinem Fässchen Tasse, Lehnstuhl, Lampe und einen ganzen Kaminofen |
 | [`elchkostuem`](vorschau/winter/elchkostuem_64x16_vorschau.gif) | Winter | Zwei Elche verlieben sich, doch in dem einen stecken zwei Mäuse und in dem anderen zwei Hasen |
 | [`knochenfreund`](vorschau/winter/knochenfreund_64x16_vorschau.gif) | Winter | Der Hund gräbt Knochen um Knochen aus, hinter ihm wird ein Gerippe daraus, das spielen will |
-| [`puderzuckerberg`](vorschau/winter/puderzuckerberg_64x16_vorschau.gif) | Winter | Der Schnee schmeckt süß, denn die Maus sitzt auf einem Kuchen unter einem riesigen Sieb |
 | [`bettrodeln`](vorschau/winter/bettrodeln_64x16_vorschau.gif) | Winter | Das Bett saust mit dem schlafenden Kind den Hang hinunter, über den Schneemann und zurück in die Stube |
 | [`kopfjongleur`](vorschau/winter/kopfjongleur_64x16_vorschau.gif) | Winter | Der Schneemann jongliert mit Schneebällen, bis der eigene Kopf mitfliegt |
-| [`fernbedienung`](vorschau/winter/fernbedienung_64x16_vorschau.gif) | Winter | Mit der Fernbedienung hält das Kind den Winter an und spult ihn zurück, bis der Hund sie sich schnappt |
 | [`luftspiegelung`](vorschau/winter/luftspiegelung_64x16_vorschau.gif) | Winter | Palme und Badewanne sind nur Luftspiegelungen, doch der Eisbär mit dem Kakao ist echt |
 | [`mauerball`](vorschau/silvester/mauerball_64x16_vorschau.gif) | Silvester | Maus und Bär sitzen allein auf beiden Seiten der Mauer, bis der Ball ein Loch hineinschlägt |
 | [`tandem`](vorschau/silvester/tandem_64x16_vorschau.gif) | Silvester | Die Maus strampelt, der Bär schläft auf dem Tandem, bis ihn eine Rakete weckt und sie abheben |
 | [`zauberkasten`](vorschau/silvester/zauberkasten_64x16_vorschau.gif) | Silvester | Die beiden Hälften des Katers laufen davon und werden falsch herum zusammengeschoben |
 | [`krakenkarussell`](vorschau/silvester/krakenkarussell_64x16_vorschau.gif) | Silvester | Der Krake ersetzt das kaputte Karussell und wirbelt die Mäuse an seinen Armen herum |
 | [`rauchkatze`](vorschau/silvester/rauchkatze_64x16_vorschau.gif) | Silvester | Die Maus malt mit dem Flugzeug eine Katze aus Rauch, und die schnappt nach ihr |
-| [`schnickschnack`](vorschau/silvester/schnickschnack_64x16_vorschau.gif) | Silvester | Maus und Kater spielen Schere, Stein, Papier um den letzten Krapfen, da zeigt der Krake alles zugleich |
-| [`ufokuh`](vorschau/silvester/ufokuh_64x16_vorschau.gif) | Silvester | Das Ufo holt Maus und Huhn, doch die dicke Kuh zieht es zu sich herunter |
 | [`liegestuhl`](vorschau/silvester/liegestuhl_64x16_vorschau.gif) | Silvester | Der Bär kämpft mit dem Liegestuhl, und am Ende liegt die Maus darin |
 | [`baggerballett`](vorschau/silvester/baggerballett_64x16_vorschau.gif) | Silvester | Zwei Bagger verneigen sich, tanzen um Mitternacht Ballett und reichen sich die Arme über einem Herz |
 | [`gabelstapler`](vorschau/advent/gabelstapler_64x16_vorschau.gif) | Advent | Statt des riesigen Pakets hebt sich hinten der Gabelstapler, erst zwei Mäuse als Gegengewicht helfen, und als sie herunterhüpfen, fliegt der Wichtel oben auf das Paket |
@@ -1666,10 +1779,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`huetehund`](vorschau/weihnachten/huetehund_64x16_vorschau.gif) | Weihnachten | Der kleine Hirtenhund treibt erst die Schafe, dann die drei Könige und zuletzt sogar den Stern zum Stall |
 | [`nasenlauf`](vorschau/winter/nasenlauf_64x16_vorschau.gif) | Winter | Beim Niesen fliegt dem Schneemann die Möhrennase davon und läuft auf zwei Beinen weg, bis sie vor dem hungrigen Hasen freiwillig umkehrt |
 | [`weckerjagd`](vorschau/winter/weckerjagd_64x16_vorschau.gif) | Winter | Der Wecker läuft dem Bären mitten im Winterschlaf klingelnd davon, und unter der übergestülpten Schlafmütze schläft er zuletzt selbst ein |
-| [`igluofen`](vorschau/winter/igluofen_64x16_vorschau.gif) | Winter | Der Ofen im Iglu ist so warm, dass das Iglu schmilzt, und die Pinguine sitzen mit der Robbe im warmen Schmelzwasser wie in der Badewanne |
 | [`kuh_vom_eis`](vorschau/winter/kuh_vom_eis_64x16_vorschau.gif) | Winter | Hund und Hase bekommen die Kuh nicht vom Eis, doch mit vier roten Schlittschuhen will sie gar nicht mehr herunter |
 | [`zwillingsflocke`](vorschau/winter/zwillingsflocke_64x16_vorschau.gif) | Winter | Die kleine rosa Schneeflocke sucht eine, die genauso aussieht, findet erst nur ihr Spiegelbild und dann wirklich ihren Zwilling |
-| [`zaubertafel`](vorschau/winter/zaubertafel_64x16_vorschau.gif) | Winter | Auf der Zaubertafel schmilzt der gezeichnete Schneemann unter der gezeichneten Sonne, nach dem Schütteln bekommt er einen Sonnenschirm |
 | [`guertelball`](vorschau/winter/guertelball_64x16_vorschau.gif) | Winter | Der gestreifte Ball rollt sich vor dem Tor auf, ist ein Gürteltier und spaziert am verdutzten Kater vorbei ins Tor |
 | [`kuehlrucksack`](vorschau/winter/kuehlrucksack_64x16_vorschau.gif) | Winter | Der Pinguin trägt einen Kühlschrank durch die Wüste und macht daraus einen Schneesturm, damit das erschöpfte Kamel die weiße Düne hinunterrutschen kann |
 | [`tassenbad`](vorschau/winter/tassenbad_64x16_vorschau.gif) | Winter | Die Maus badet in der Teetasse, der Weihnachtsmann hebt sie beim Zeitunglesen bis vor seinen Mund, und beide erschrecken |
@@ -1680,7 +1791,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`knallfolie`](vorschau/silvester/knallfolie_64x16_vorschau.gif) | Silvester | Bei jedem Hüpfer der Maus auf der Luftpolsterfolie platzt ein kleines Feuerwerk, dann plumpst der Elefant auf alle Blasen zugleich |
 | [`erdpflaster`](vorschau/silvester/erdpflaster_64x16_vorschau.gif) | Silvester | Der kleine Außerirdische hält das Feuerwerk auf der Erde für Schmerzen und klebt ihr Pflaster auf, bis sie lachen muss |
 | [`mondkitzel`](vorschau/silvester/mondkitzel_64x16_vorschau.gif) | Silvester | Der Astronaut kitzelt den Mond bei jedem Schritt, bis der niest und ihn mitten durch das Feuerwerk wirbelt |
-| [`hoehenangst`](vorschau/silvester/hoehenangst_64x16_vorschau.gif) | Silvester | Die kleine Rakete hat Höhenangst, die Maus lässt sie an einem Luftballon hinaufschweben, und oben platzt sie als größtes Herz von allen |
 | [`kuckucksmaus`](vorschau/silvester/kuckucksmaus_64x16_vorschau.gif) | Silvester | Der Kuckuck ist heiser, und so ruft um Mitternacht die Maus mit einem gelben Papierschnabel aus der Uhr |
 | [`gipsbein`](vorschau/silvester/gipsbein_64x16_vorschau.gif) | Silvester | Der Bär kann mit seinem Gipsbein das Feuerwerk nicht sehen, da malen ihm die Mäuse eines auf den Gips, und um Mitternacht sprüht es wirklich |
 | [`schweineflug`](vorschau/silvester/schweineflug_64x16_vorschau.gif) | Silvester | Das Glücksschwein bindet sich Kleeblätter als Flügel um und plumpst zweimal auf den Bauch, doch um Mitternacht fliegt es wirklich durch das Feuerwerk |
@@ -1693,13 +1803,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`tarnkappe`](vorschau/weihnachten/tarnkappe_64x16_vorschau.gif) | Weihnachten | Mit der Sternenmütze wird das Kind unsichtbar, und ein Keks schwebt vom Teller, bis der Hund die Mütze klaut und alle Kekse verschwinden |
 | [`beide_verschlafen`](vorschau/weihnachten/beide_verschlafen_64x16_vorschau.gif) | Weihnachten | Kind und Weihnachtsmann schlafen beide im Sessel ein, decken sich nacheinander gegenseitig zu, und zum Schluss trägt das Kind seine Mütze |
 | [`kamelkuss`](vorschau/weihnachten/kamelkuss_64x16_vorschau.gif) | Weihnachten | Das Kind in der Krippe weint trotz aller Geschenke der drei Könige, bis ihm das Kamel quer übers Gesicht schleckt und es lachen muss |
-| [`himmelswippe`](vorschau/winter/himmelswippe_64x16_vorschau.gif) | Winter | Sonne und Mond wippen Tag und Nacht herbei, immer schneller, bis die Maus sich in die Mitte stellt und der Himmel rosa leuchtet |
 | [`skikreuz`](vorschau/winter/skikreuz_64x16_vorschau.gif) | Winter | Die Piratenmaus gräbt am großen roten Kreuz ihrer Schatzkarte, doch das sind die Skier des Bären, der kopfüber im Schnee steckt |
 | [`blechritter`](vorschau/winter/blechritter_64x16_vorschau.gif) | Winter | Vor dem scheppernden Blechritter verstecken sich die Hasen, da fällt er auseinander, und darin steckt nur eine winzige frierende Maus |
-| [`haengematte`](vorschau/winter/haengematte_64x16_vorschau.gif) | Winter | Hase, Bär und Elefant liegen in der Hängematte, und sie hält, bis sich eine einzige winzige Schneeflocke dazusetzt |
 | [`stoeckchen`](vorschau/winter/stoeckchen_64x16_vorschau.gif) | Winter | Der Hund bringt statt des Stöckchens erst einen Baumstamm, dann eine ganze Tanne und zuletzt ein Mammut, das dem Kind das Stöckchen reicht |
 | [`zauberlehrling`](vorschau/winter/zauberlehrling_64x16_vorschau.gif) | Winter | Die Maus verzaubert den Besen zum Schneefegen und wird ihn nicht mehr los, bald fegen vier Besen sie bis zum Hut ein |
-| [`radiergummi`](vorschau/winter/radiergummi_64x16_vorschau.gif) | Winter | Der Bleistift malt, der Radiergummi rubbelt alles weg, bis aus der wütend dunkel gekritzelten Seite eine weiße Winternacht wird |
 | [`klingelstreich`](vorschau/winter/klingelstreich_64x16_vorschau.gif) | Winter | Drei Mäuse klingeln beim Bären und verstecken sich, doch beim dritten Mal steht er riesengroß mit einem Teller Kekse hinter ihnen |
 | [`schneeportraet`](vorschau/winter/schneeportraet_64x16_vorschau.gif) | Winter | Die winzige Maus baut heimlich einen riesigen Schneebären, der große Bär eine winzige Schneemaus, und beide fallen sich in die Arme |
 | [`schneeteppich`](vorschau/winter/schneeteppich_64x16_vorschau.gif) | Winter | Der Wichtel rollt den Winter wie einen Teppich aus, darunter wandert eine Beule, und heraus kommt der braune Hase ganz weiß |
@@ -1708,7 +1815,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`deckenklopfer`](vorschau/silvester/deckenklopfer_64x16_vorschau.gif) | Silvester | Der müde Bär klopft an die Decke, die Mäuse oben halten es für den Takt und tanzen, bis sie auf seinen weichen Bauch durchbrechen |
 | [`konfettifresser`](vorschau/silvester/konfettifresser_64x16_vorschau.gif) | Silvester | Ein runder Käse frisst das Konfetti auf und jagt nach der goldenen Kugel sogar die Gespenster, doch vor einer winzigen Maus nimmt er Reißaus |
 | [`lampenhuete`](vorschau/silvester/lampenhuete_64x16_vorschau.gif) | Silvester | Damit man das Feuerwerk sieht, setzt die Maus allen hellen Laternen Partyhüte auf und zuletzt sogar dem Mond |
-| [`trapezmaus`](vorschau/silvester/trapezmaus_64x16_vorschau.gif) | Silvester | Die Trapezmaus fliegt mit einem Salto genau auf das offene Maul des Katers zu, doch er fängt sie mit den Pfoten auf |
 | [`roboterherz`](vorschau/silvester/roboterherz_64x16_vorschau.gif) | Silvester | Der graue Roboter kann sich nicht freuen, bis ihm die Maus ein rotes Herz in die leere Brust legt und er bunt wird und tanzt |
 | [`ballonhaus`](vorschau/silvester/ballonhaus_64x16_vorschau.gif) | Silvester | Im dichten Nebel sieht die Maus kein Feuerwerk, da bindet sie Luftballons an ihr Häuschen und schwebt damit hinauf in den klaren Himmel |
 | [`radiomaus`](vorschau/silvester/radiomaus_64x16_vorschau.gif) | Silvester | Das alte Radio verstummt, und als der Bär hineinschaut, sitzen darin drei hungrige Mäuse mit Instrumenten, die für Käse weiterspielen |
@@ -1722,25 +1828,20 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`holzpferd`](vorschau/weihnachten/holzpferd_64x16_vorschau.gif) | Weihnachten | Der Kater freut sich über ein großes Holzpferd mit Schleife und schläft davor ein, da klettern drei Mäuse aus dem Bauch und rollen mit seinem Käse davon |
 | [`rueckwaertsesel`](vorschau/weihnachten/rueckwaertsesel_64x16_vorschau.gif) | Weihnachten | Der Esel geht immer nur rückwärts, da dreht ihn der Hirte einfach um und zieht ihn vom Stall weg, und so kommt er rückwärts genau an der Krippe an |
 | [`tischlein`](vorschau/weihnachten/tischlein_64x16_vorschau.gif) | Weihnachten | Auf Klatschen deckt sich der kleine Tisch von selbst, doch der gierige Kater klatscht zu oft, da rennt der Tisch mitsamt den Leckereien und der schmausenden Maus davon |
-| [`kajakrolle`](vorschau/winter/kajakrolle_64x16_vorschau.gif) | Winter | Der Pinguin kentert dreimal mit dem Kajak, erst kommt er mit einem Fisch wieder hoch, dann mit einem Krebs auf dem Kopf, und beim dritten Mal sitzt die Robbe darin |
 | [`schon_da`](vorschau/winter/schon_da_64x16_vorschau.gif) | Winter | Sooft der Hase am Ziel ankommt, winkt dort schon der Igel, bis er erschöpft umfällt und zwei ganz gleiche Igel ihm eine Möhre bringen |
 | [`ohrenzieher`](vorschau/winter/ohrenzieher_64x16_vorschau.gif) | Winter | Der Hase zieht sich an den eigenen Ohren aus dem tiefen Schnee und schwebt auf einmal in der Luft, da packt sich die Maus am eigenen Schwanz und schwebt mit |
-| [`eulenschraube`](vorschau/winter/eulenschraube_64x16_vorschau.gif) | Winter | Die Maus läuft rund um die Eule, bis deren Hals verdreht ist wie eine Schraube, da wirbelt der Kopf zurück, und die Eule hebt ab wie ein Hubschrauber |
 | [`schafslawine`](vorschau/winter/schafslawine_64x16_vorschau.gif) | Winter | Eine weiße Lawine holt Kind und Hund ein, doch überall schauen schwarze Köpfchen heraus, denn sie ist eine Herde Schafe |
 | [`rabenkaese`](vorschau/winter/rabenkaese_64x16_vorschau.gif) | Winter | Der Fuchs schmeichelt dem Raben, bis der singt und den Käse fallen lässt, doch da saust die Maus auf dem Schlitten vorbei und fängt ihn |
-| [`flacher_teller`](vorschau/winter/flacher_teller_64x16_vorschau.gif) | Winter | Aus dem flachen Teller kann der Storch nicht trinken und aus der hohen Vase nicht der Fuchs, da bringt die Maus zwei Strohhalme |
 | [`eisfernsehen`](vorschau/winter/eisfernsehen_64x16_vorschau.gif) | Winter | Zwei Pinguine schauen durch ein Fenster im Eis den Fischen zu wie im Fernsehen, und auf der anderen Seite sitzen die Fische mit Popcorn und schauen den Pinguinen zu |
 | [`beinballett`](vorschau/winter/beinballett_64x16_vorschau.gif) | Winter | Drei Paar Pinguinfüße tanzen kopfüber Wasserballett, da strampelt ein viertes Paar in Ringelsocken dazwischen, und das gehört dem Bären mit der Badekappe |
 | [`seeungeheuer`](vorschau/winter/seeungeheuer_64x16_vorschau.gif) | Winter | Das Ungeheuer im Nebel ist nur der badende Elefant mit drei Nilpferden, und als alle lachen, schaut hinter ihnen ein echtes heraus und winkt |
 | [`gestiefelt`](vorschau/silvester/gestiefelt_64x16_vorschau.gif) | Silvester | Der Kater singt so schaurig, dass aus den Fenstern Stiefel und ein Hut geflogen kommen, da zieht er alles an und tanzt als gestiefelter Kater unter dem Feuerwerk |
 | [`loewentutu`](vorschau/silvester/loewentutu_64x16_vorschau.gif) | Silvester | Der große Löwe bleibt beim Sprung durch den Reifen mit dem Bauch darin stecken, und weil er aussieht wie eine Ballerina, tanzt er eben Ballett |
-| [`kleine_stimme`](vorschau/silvester/kleine_stimme_64x16_vorschau.gif) | Silvester | Aus dem riesigen Nilpferd kommt nur ein winziges Nötchen, aus der kleinen Maus aber eine Note, die es umwirft und alle Raketen zündet |
 | [`fischhelm`](vorschau/silvester/fischhelm_64x16_vorschau.gif) | Silvester | Der kleine Fisch möchte das Feuerwerk sehen, da bringt ihm die Maus ein Glas voll Wasser, und er spaziert mit dem Taucherhelm aus dem Eisloch |
 | [`drei_affen`](vorschau/silvester/drei_affen_64x16_vorschau.gif) | Silvester | Drei Affen halten sich Augen, Ohren und Mund zu, doch beim größten Feuerwerk vergessen sie ihre Hände und jubeln laut |
 | [`schneckensaal`](vorschau/silvester/schneckensaal_64x16_vorschau.gif) | Silvester | Im winzigen Schneckenhaus findet die Maus einen riesigen Festsaal, in dem alle Tiere tanzen |
 | [`kratzkater`](vorschau/silvester/kratzkater_64x16_vorschau.gif) | Silvester | Der Kater wetzt seine Krallen am Plattenteller, alle erstarren, doch er kratzt genau im Takt, und dann tanzen sie wilder als zuvor |
 | [`kitzelesel`](vorschau/silvester/kitzelesel_64x16_vorschau.gif) | Silvester | Der bunte Papieresel gibt seine Bonbons weder beim Ziehen noch beim Schütteln her, erst als ihn die Feder am Bauch kitzelt, lacht er sie alle heraus |
-| [`tuecherzauber`](vorschau/silvester/tuecherzauber_64x16_vorschau.gif) | Silvester | Die Maus zieht eine endlose Kette bunter Tücher aus dem Zylinder, während der Mond am Himmel versinkt, denn er hängt am anderen Ende |
 | [`zuckerschwert`](vorschau/advent/zuckerschwert_64x16_vorschau.gif) | Advent | In einem Eisblock steckt eine Zuckerstange fest, der Bär und der Weihnachtsmann ziehen vergeblich, die kleine Maus zieht sie mit einer Pfote heraus und bekommt eine goldene Krone |
 | [`kruemelspur`](vorschau/advent/kruemelspur_64x16_vorschau.gif) | Advent | Das Kind streut Kekskrümel für den Heimweg, die Vögel picken alle auf und werden davon so kugelrund, dass sie zu Fuß vor ihm her nach Hause watscheln |
 | [`geblitzt`](vorschau/advent/geblitzt_64x16_vorschau.gif) | Advent | Der Weihnachtsschlitten saust zu schnell am Blitzer vorbei, beim nächsten Mal schleicht er so brav, dass ihn eine Schnecke überholt und stolz auf dem Blitzerfoto strahlt |
@@ -1749,13 +1850,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`acht_handschuhe`](vorschau/weihnachten/acht_handschuhe_64x16_vorschau.gif) | Weihnachten | Die Maus strickt dem frierenden Kraken einen Handschuh nach dem anderen, für den achten Arm reicht die Wolle nicht, da kuschelt sie sich selbst darum |
 | [`falscher_bart`](vorschau/weihnachten/falscher_bart_64x16_vorschau.gif) | Weihnachten | Zwei Weihnachtsmänner sehen genau gleich aus, die Maus zupft beide am Bart, und unter dem falschen steckt verlegen der Fuchs |
 | [`kleinste_kerze`](vorschau/weihnachten/kleinste_kerze_64x16_vorschau.gif) | Weihnachten | Der Wind bläst eine Kerze nach der anderen aus, nur die kleinste brennt im Schutz der Großen weiter und gibt allen das Licht zurück |
-| [`plattkater`](vorschau/winter/plattkater_64x16_vorschau.gif) | Winter | Ein riesiger Schneeball rollt den Kater platt wie Papier, die Maus pumpt ihn wieder auf, aber zu weit, und er saust wie ein Luftballon durch die Gegend |
 | [`graues_entlein`](vorschau/winter/graues_entlein_64x16_vorschau.gif) | Winter | Das graue Entlein bleibt traurig zurück und wird zugeschneit, aus dem Schneehaufen bricht ein Schwan hervor und wärmt die frierenden Küken unter seinen Flügeln |
 | [`lupenmaus`](vorschau/winter/lupenmaus_64x16_vorschau.gif) | Winter | Die Maus hält sich eine Lupe vors Gesicht, der Kater flieht vor dem riesigen Mausgebiss, und danach wird auch der winzige Käse ganz groß |
-| [`chilinase`](vorschau/winter/chilinase_64x16_vorschau.gif) | Winter | Der Hase klaut dem Schneemann immer wieder die Möhrennase, da steckt der sich eine Chilischote ins Gesicht, und der Hase springt feuerrot kopfüber in den Schnee |
 | [`schildhirsch`](vorschau/winter/schildhirsch_64x16_vorschau.gif) | Winter | Der Hirsch springt aus dem Verkehrsschild und galoppiert davon, das Schwein nimmt seinen Platz ein, und am Ende rücken beide zusammen |
 | [`guckpinguine`](vorschau/winter/guckpinguine_64x16_vorschau.gif) | Winter | Vier Pinguine schauen dem Flugzeug so lange nach, bis sie auf den Rücken fallen, beim dritten Mal liegen sie schon in Liegestühlen bereit |
-| [`zitronengesicht`](vorschau/winter/zitronengesicht_64x16_vorschau.gif) | Winter | Der Kater beißt in die Zitrone, und sein ganzer Kopf schrumpft zusammen, die Maus isst sie seelenruhig auf, und vom Zuschauen zieht es ihm das Gesicht noch einmal zusammen |
 | [`anzug_am_haken`](vorschau/winter/anzug_am_haken_64x16_vorschau.gif) | Winter | Der Bär angelt Stiefel, Hut und Schal aus dem Eisloch, bis das Walross im geringelten Badeanzug auftaucht und seine Sachen zurückhaben will |
 | [`dackeltrick`](vorschau/silvester/dackeltrick_64x16_vorschau.gif) | Silvester | Die Maus zaubert den langen Dackel in zwei Hälften, das Hinterteil läuft allein davon, und nach dem zweiten Zauber wedeln zwei kleine Dackel |
 | [`grinsemond`](vorschau/silvester/grinsemond_64x16_vorschau.gif) | Silvester | Der geringelte Kater wird unsichtbar bis auf sein Grinsen, das steigt zum Himmel und bleibt dort als Mondsichel stehen, und um Mitternacht zwinkern darüber zwei grüne Augen |
@@ -1773,15 +1871,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`walbauch`](vorschau/weihnachten/walbauch_64x16_vorschau.gif) | Weihnachten | Der Wal verschluckt die Maus mitsamt Boot und Christbäumchen, doch als sie die Lichter anmacht, feiern in seinem Bauch schon Pinguin, Krebs und Fisch |
 | [`laterne_friert`](vorschau/winter/laterne_friert_64x16_vorschau.gif) | Winter | Die Maus wickelt der frierenden Straßenlaterne einen langen Ringelschal um, und zum Dank beugt sich die Laterne herunter und wärmt sie mit ihrem Licht |
 | [`zweispurig`](vorschau/winter/zweispurig_64x16_vorschau.gif) | Winter | Eine Skispur läuft rätselhaft auf beiden Seiten um den Baum, der Bär staunt, bis der lange Mantel am nächsten Zweig hängen bleibt und zwei Mäuse auf je einem Ski zeigt |
-| [`rabenkrug`](vorschau/winter/rabenkrug_64x16_vorschau.gif) | Winter | Der durstige Rabe wirft Steine in den Krug, bis das Wasser oben steht, da springt ein Frosch im Schwimmring hinein und trinkt ihm alles mit dem Strohhalm weg |
 | [`thermolift`](vorschau/winter/thermolift_64x16_vorschau.gif) | Winter | Die Maus fährt auf der roten Säule im Thermometer wie im Aufzug, und als der Bär die kalte Kugel umarmt, schießt sie hinaus und landet auf der Wolke in der Sonne |
 | [`schollenriss`](vorschau/winter/schollenriss_64x16_vorschau.gif) | Winter | Das Eis reißt genau zwischen zwei verliebten Pinguinen, sie treiben auseinander, da macht sich der Wal zur Brücke, und auf seinem Rücken geben sie sich einen Kuss |
 | [`discoei`](vorschau/silvester/discoei_64x16_vorschau.gif) | Silvester | Die Henne brütet auf einem glitzernden Disco-Ei, um Mitternacht schlüpft ein Küken mit Sonnenbrille und tanzt, bis die Henne mittanzt |
 | [`zauberschluckauf`](vorschau/silvester/zauberschluckauf_64x16_vorschau.gif) | Silvester | Die Zaubermaus hat Schluckauf und verwandelt den Bären mit jedem Hicks, in Frosch, Kaktus und Schwein, und der letzte Funke trifft sie selbst |
-| [`tickkrokodil`](vorschau/silvester/tickkrokodil_64x16_vorschau.gif) | Silvester | Die Maus sucht ihren Wecker, da tickt es im Bauch des Krokodils, um Mitternacht klingelt es gewaltig, und der Wecker springt heraus |
 | [`clownsblume`](vorschau/silvester/clownsblume_64x16_vorschau.gif) | Silvester | Der Clown bespritzt Kater und Hund mit seiner Blume, doch der Elefant saugt das Wasser heraus und spritzt zurück |
 | [`mondei`](vorschau/silvester/mondei_64x16_vorschau.gif) | Silvester | Ein kleiner Vogel hält den Mond im Nest für sein Ei und brütet, um Mitternacht schlüpfen lauter Sterne heraus und fliegen in einer Reihe hinter ihm her |
-| [`schnarchballon`](vorschau/silvester/schnarchballon_64x16_vorschau.gif) | Silvester | Der schlafende Bär bläst mit jedem Schnarcher einen Luftballon auf, die Maus schwebt damit zum Feuerwerk und landet weich auf seinem Bauch |
 | [`konfettiwolke`](vorschau/silvester/konfettiwolke_64x16_vorschau.gif) | Silvester | Alle laufen vor der traurigen Regenwolke davon, bis ihr die Maus Konfetti in den Bauch schießt, da wird sie rosa und lässt es bunt regnen |
 | [`bauchredner`](vorschau/silvester/bauchredner_64x16_vorschau.gif) | Silvester | Der Bär führt auf der Bühne eine Mauspuppe vor, doch am Schluss verbeugt sich die Maus allein, packt den Bären in den Koffer und trägt ihn davon |
 | [`papiermaeuse`](vorschau/weihnachten/papiermaeuse_64x16_vorschau.gif) | Weihnachten | die einsame Maus schneidet aus gefaltetem Papier vier weiße Mäuse, die lebendig werden und mit ihr tanzen |
@@ -1794,15 +1889,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`augenzimmer`](vorschau/weihnachten/augenzimmer_64x16_vorschau.gif) | Weihnachten | im dunklen Zimmer leuchten immer mehr Augen, und beim letzten Lichtanmachen steht ertappt der Weihnachtsmann da |
 | [`schiefes_bild`](vorschau/weihnachten/schiefes_bild_64x16_vorschau.gif) | Weihnachten | der Bär rückt das schiefe Bild gerade, da kippt das ganze Zimmer schief, und alle rutschen in die Ecke |
 | [`kirchturmesel`](vorschau/winter/kirchturmesel_64x16_vorschau.gif) | Winter | der Wichtel bindet den Esel im tiefen Schnee an einen Pfosten, und als es taut, hängt er an der Kirchturmspitze |
-| [`laufgondel`](vorschau/winter/laufgondel_64x16_vorschau.gif) | Winter | der Bär ist so schwer, dass seine Gondel aufsitzt, da streckt er die Beine unten heraus und läuft mit ihr los |
 | [`springtannen`](vorschau/winter/springtannen_64x16_vorschau.gif) | Winter | dem Kind rutscht beim Skifahren die Mütze über die Augen, und alle Tannen springen rechtzeitig über es hinweg |
 | [`siebenbetten`](vorschau/winter/siebenbetten_64x16_vorschau.gif) | Winter | der müde Bär legt sich quer über sieben kleine Betten, und die Wichtel schlafen einfach auf seinem Bauch |
 | [`kalenderziege`](vorschau/winter/kalenderziege_64x16_vorschau.gif) | Winter | die Ziege frisst die Kalenderblätter, und mit jedem Blatt springt draußen die Jahreszeit weiter |
-| [`loewennetz`](vorschau/winter/loewennetz_64x16_vorschau.gif) | Winter | der Löwe lässt die Maus laufen, fährt auf Skiern ins Fangnetz, und sie nagt ihn wieder frei |
 | [`korkenigel`](vorschau/silvester/korkenigel_64x16_vorschau.gif) | Silvester | dem Igel platzt jeder Luftballon, bis ihm die Maus Korken auf die Stacheln steckt und er davonschwebt |
 | [`tellerdreher`](vorschau/silvester/tellerdreher_64x16_vorschau.gif) | Silvester | die Maus dreht bunte Teller auf Stäben, bis sie als kleine Untertassen mit grünen Gästen abheben |
 | [`ringdrache`](vorschau/silvester/ringdrache_64x16_vorschau.gif) | Silvester | die Maus springt durch die Rauchringe des Drachen, dann bekommt er Schluckauf und pustet ein Herz |
-| [`gluckstausch`](vorschau/silvester/gluckstausch_64x16_vorschau.gif) | Silvester | der Hase tauscht Gold gegen Schwein, Gans und Luftballon und schwebt glücklich ins Feuerwerk |
 | [`zeitstopp`](vorschau/silvester/zeitstopp_64x16_vorschau.gif) | Silvester | die Maus bindet den Uhrzeiger fest, die Welt steht still, und sie malt dem Kater einen Schnurrbart |
 | [`schirmfledermaus`](vorschau/silvester/schirmfledermaus_64x16_vorschau.gif) | Silvester | der lila Schirm der Maus reißt zwei Augen auf, denn er ist eine schlafende Fledermaus, und fliegt mit ihr davon |
 | [`sprungtuch`](vorschau/silvester/sprungtuch_64x16_vorschau.gif) | Silvester | Bär und Hase fangen den gefallenen Stern mit dem Sprungtuch auf und federn ihn zurück an den Himmel |
@@ -1819,13 +1911,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`baumdurst`](vorschau/weihnachten/baumdurst_64x16_vorschau.gif) | Weihnachten | der Christbaum trinkt heimlich Milchnapf und Goldfischglas leer, bekommt Schluckauf und sprudelt alles zurück |
 | [`windkleid`](vorschau/winter/windkleid_64x16_vorschau.gif) | Winter | der unsichtbare Wind zieht Hut, Schal und Handschuhe an, weil er friert, und erst der Schnee macht ihn sichtbar |
 | [`schneckenbahn`](vorschau/winter/schneckenbahn_64x16_vorschau.gif) | Winter | die Spur der Schnecke gefriert zur Rutschbahn für alle, und am Ende saust sie selbst am schnellsten hinunter |
-| [`paarlauf`](vorschau/winter/paarlauf_64x16_vorschau.gif) | Winter | beim Paarlauf auf dem Eis stemmt auf einmal die Maus den Elefanten, und die Preisrichter fallen um |
 | [`eisberg_taucht`](vorschau/winter/eisberg_taucht_64x16_vorschau.gif) | Winter | der kleine Eisberg hält unter dem endlos langen Schiff die Luft an und taucht mit einem Pinguin im Gummiboot auf dem Kopf wieder auf |
 | [`dackeltunnel`](vorschau/winter/dackeltunnel_64x16_vorschau.gif) | Winter | aus dem Schneehügel kommt ein endlos langer Dackel im Ringelpulli, und darunter stecken vier kleine |
-| [`schneemannliebe`](vorschau/winter/schneemannliebe_64x16_vorschau.gif) | Winter | zwei verliebte Schneemänner hüpfen Nacht für Nacht aufeinander zu, bis das Kind ihnen einen gemeinsamen Schal umlegt |
 | [`schlangenslalom`](vorschau/winter/schlangenslalom_64x16_vorschau.gif) | Winter | Hase und Bär reißen alle Slalomstangen mit, nur die Schlange schlängelt sich fehlerfrei hindurch und gewinnt Gold |
 | [`curlingkroete`](vorschau/winter/curlingkroete_64x16_vorschau.gif) | Winter | der Curlingstein bleibt kurz vor dem Ziel liegen, bekommt Beine und geht als Schildkröte den Rest zu Fuß |
-| [`gute_nacht`](vorschau/winter/gute_nacht_64x16_vorschau.gif) | Winter | Fuchs und Hase winken sich abwechselnd gute Nacht, bis sie in der Mitte zusammen unter einer Decke einschlafen |
 | [`purzelbaum`](vorschau/winter/purzelbaum_64x16_vorschau.gif) | Winter | die kleine Tanne macht den Kindern einen Purzelbaum nach und bleibt kopfüber im Schnee stecken |
 | [`altersuhr`](vorschau/silvester/altersuhr_64x16_vorschau.gif) | Silvester | die Maus dreht am Uhrzeiger, und der Bär wird zum Baby und dann zum Greis, bis es genau Mitternacht ist |
 | [`ruesselknoten`](vorschau/silvester/ruesselknoten_64x16_vorschau.gif) | Silvester | der Elefant hat einen Knoten im Rüssel, und als die Maus ihn löst, trompetet er das ganze Feuerwerk heraus |
@@ -1840,12 +1929,9 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`knusperhaus`](vorschau/weihnachten/knusperhaus_64x16_vorschau.gif) | Weihnachten | zwei Kinder knabbern das Lebkuchenhaus von beiden Seiten auf, der Bäckerwichtel stellt drinnen immer neue Wände auf und beißt am Ende selbst hinein |
 | [`katzenbuckel`](vorschau/winter/katzenbuckel_64x16_vorschau.gif) | Winter | weit und breit kein Rodelhügel, da macht der Kater einen riesigen Katzenbuckel, und die Mäuse sausen darüber |
 | [`schneebesen`](vorschau/winter/schneebesen_64x16_vorschau.gif) | Winter | die Maus fegt mit dem Schneebesen, da wird der Schnee zu einem Berg aus Schlagsahne, und der Bär holt statt des Besens einen Löffel |
-| [`haare_zu_berge`](vorschau/winter/haare_zu_berge_64x16_vorschau.gif) | Winter | vor Schreck stehen dem alten Mann die weißen Haare zu Berge, und schon sausen winzige Skifahrer die Gipfel hinunter |
 | [`skiwachs`](vorschau/winter/skiwachs_64x16_vorschau.gif) | Winter | mit dem Skiwachs wachsen dem Hasen die Skier bis über die Schlucht, und alle spazieren darauf zur warmen Hütte |
 | [`wintermantel`](vorschau/winter/wintermantel_64x16_vorschau.gif) | Winter | der alte Mann knöpft seinen Mantel auf, und heraus wirbelt der ganze Winter, und als er ihn wieder zuknöpft, fliegt sogar der Schneemann hinein |
 | [`schneckenschloss`](vorschau/winter/schneckenschloss_64x16_vorschau.gif) | Winter | die frierende Maus schlüpft in das winzige Schneckenhaus, und drinnen ist ein riesiger Festsaal mit Kronleuchter und Kamin |
-| [`haubentaucher`](vorschau/winter/haubentaucher_64x16_vorschau.gif) | Winter | der Haubentaucher kommt jedes Mal mit einer anderen Kopfbedeckung aus dem Eisloch, denn unter dem Eis tauschen die Fische mit ihm |
-| [`hinterm_mond`](vorschau/silvester/hinterm_mond_64x16_vorschau.gif) | Silvester | hinterm Mond sitzt ein kleiner Bär im Sessel und weiß von nichts, bis ihn eine Rakete antippt und er auf dem Mond das Feuerwerk bestaunt |
 | [`mueckenelefant`](vorschau/silvester/mueckenelefant_64x16_vorschau.gif) | Silvester | die Maus pumpt aus einer Mücke erst einen Vogel, dann ein Schwein und dann einen Elefanten auf, der mit Mückenflügeln durch die Manege schwebt |
 | [`wolke_sieben`](vorschau/silvester/wolke_sieben_64x16_vorschau.gif) | Silvester | zwei Mäuse hüpfen von Wolke zu Wolke aufeinander zu und landen auf der rosa Wolke sieben, die zum Herzen wird |
 | [`feuerwerkskoerper`](vorschau/silvester/feuerwerkskoerper_64x16_vorschau.gif) | Silvester | die dicke kleine Rakete kommt nicht hoch, trainiert mit Hantel und Springseil und platzt zum größten Feuerwerk von allen |
@@ -1859,16 +1945,13 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schlauchsteher`](vorschau/winter/schlauchsteher_64x16_vorschau.gif) | Winter | der Wichtel wartet vergeblich auf Wasser für die Eisbahn, denn der Elefant steht auf dem Schlauch |
 | [`kopf_durch_wand`](vorschau/winter/kopf_durch_wand_64x16_vorschau.gif) | Winter | der Widder will mit dem Kopf durch die Wand, bis die Maus einfach die Tür aufmacht und er im Schneehaufen landet |
 | [`brillenschlange`](vorschau/winter/brillenschlange_64x16_vorschau.gif) | Winter | die kurzsichtige Schlange verliebt sich in den Ringelschal des Schneemanns, bis ihr die Maus eine Brille aufsetzt |
-| [`frueher_vogel`](vorschau/winter/frueher_vogel_64x16_vorschau.gif) | Winter | der frühe Vogel wartet vor dem Wurmloch, doch der Wurm dreht sich im Bett einfach noch einmal um |
 | [`heisser_brei`](vorschau/winter/heisser_brei_64x16_vorschau.gif) | Winter | der Kater schleicht um den heißen Brei herum, und währenddessen löffelt die Maus die Schüssel leer |
 | [`buecherwurm`](vorschau/winter/buecherwurm_64x16_vorschau.gif) | Winter | der Bücherwurm frisst sich durch drei Bücher und kommt als Pirat, als König und als Raumfahrer wieder heraus |
-| [`birkenzebra`](vorschau/winter/birkenzebra_64x16_vorschau.gif) | Winter | beim Versteckspiel im Birkenwald findet die Maus alle, nur das Zebra zwischen den schwarz-weißen Stämmen nicht |
 | [`katzenklappe`](vorschau/winter/katzenklappe_64x16_vorschau.gif) | Winter | der Bär will auch durch die Katzenklappe und trägt danach die ganze Tür um den Hals |
 | [`korbballon`](vorschau/silvester/korbballon_64x16_vorschau.gif) | Silvester | der Mäuserich bekommt einen Korb, doch mit einem roten Ballon daran wird daraus eine Fahrt durch das Feuerwerk zu zweit |
 | [`morgenstund`](vorschau/silvester/morgenstund_64x16_vorschau.gif) | Silvester | am Neujahrsmorgen kräht der Hahn lauter Goldstücke, und darin steckt Schokolade |
 | [`palmenbaer`](vorschau/silvester/palmenbaer_64x16_vorschau.gif) | Silvester | die Maus trötet den müden Bären auf die Palme, und von dort oben sieht er das ganze Feuerwerk |
 | [`zeigerschere`](vorschau/silvester/zeigerschere_64x16_vorschau.gif) | Silvester | keiner hat eine Schere für das rote Band, da springen um Mitternacht die Zeiger aus der Uhr und schneiden es durch |
-| [`blitzwolke`](vorschau/silvester/blitzwolke_64x16_vorschau.gif) | Silvester | die traurige Gewitterwolke löscht mit einer Träne die einzige Rakete und schenkt dafür allen ein buntes Blitzfeuerwerk |
 | [`loewenanteil`](vorschau/silvester/loewenanteil_64x16_vorschau.gif) | Silvester | der Löwe frisst vier Stücke der Torte, doch das Feuerwerk steckt im kleinsten, das für die Mäuse übrig bleibt |
 | [`halber_dackel`](vorschau/silvester/halber_dackel_64x16_vorschau.gif) | Silvester | die Zaubermaus teilt den langen Dackel in zwei Hälften, und beim zweiten Zauber werden zwei kurze Dackel daraus |
 | [`katze_im_sack`](vorschau/weihnachten/katze_im_sack_64x16_vorschau.gif) | Weihnachten | die Maus kauft auf dem Markt einen wackelnden Sack, unter dem Christbaum schaut der Kater heraus und schenkt ihr einen Käse |
@@ -1879,15 +1962,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`nur_bahnhof`](vorschau/weihnachten/nur_bahnhof_64x16_vorschau.gif) | Weihnachten | die Maus erzählt vom Christbaum und von der Torte, der Bär denkt nur an die Eisenbahn, und die kommt wirklich mitten durch die Stube |
 | [`mikadostern`](vorschau/weihnachten/mikadostern_64x16_vorschau.gif) | Weihnachten | beim Mikado muss der Bär niesen, alle Stäbe wirbeln hoch und bleiben als bunter Stern in der Luft hängen |
 | [`stehendes_ei`](vorschau/winter/stehendes_ei_64x16_vorschau.gif) | Winter | Bär und Hase bekommen das Ei nicht zum Stehen, da klopft die Maus an, und es wachsen ihm zwei Füßchen |
-| [`eis_brechen`](vorschau/winter/eis_brechen_64x16_vorschau.gif) | Winter | zwischen zwei schüchternen Bären wächst eine Wand aus Eis, bis die Maus sie mit dem Hämmerchen zerklopft |
 | [`wenn_zwei_streiten`](vorschau/winter/wenn_zwei_streiten_64x16_vorschau.gif) | Winter | zwei Hunde streiten um eine Wurst, und währenddessen zieht die Maus sie in ihr Loch |
 | [`grosses_gebell`](vorschau/winter/grosses_gebell_64x16_vorschau.gif) | Winter | hinter dem Zaun bellt es gewaltig, doch dort sitzt nur ein winziges Hündchen vor einem großen Trichter |
-| [`stille_wasser`](vorschau/winter/stille_wasser_64x16_vorschau.gif) | Winter | der Elefant springt in eine kleine Pfütze und ist verschwunden, denn darunter liegt ein tiefer See |
 | [`teebeutel`](vorschau/winter/teebeutel_64x16_vorschau.gif) | Winter | der kleine Bär hängt einen riesigen Teebeutel in die heiße Quelle, und alle schlürfen mit Strohhalmen |
 | [`knetkugel`](vorschau/winter/knetkugel_64x16_vorschau.gif) | Winter | die grüne Knetkugel verwandelt sich in Kater und Tanne, um einen Freund zu finden, bis die Maus zwei Kugeln aus ihr macht |
-| [`seilschlange`](vorschau/winter/seilschlange_64x16_vorschau.gif) | Winter | der Hase hüpft über das Springseil, bis dem Seil schwindelig wird, denn es ist eine Schlange |
 | [`steinloewe`](vorschau/winter/steinloewe_64x16_vorschau.gif) | Winter | der steinerne Löwe stibitzt der Maus die Kekse, sobald sie wegschaut, bis sie ihn mit dem Keks im Maul ertappt |
-| [`aus_dem_haeuschen`](vorschau/silvester/aus_dem_haeuschen_64x16_vorschau.gif) | Silvester | die Schnecke springt vor Freude über das Feuerwerk aus ihrem Häuschen, und als sie zurückkommt, wohnt die Maus darin |
 | [`nasentanz`](vorschau/silvester/nasentanz_64x16_vorschau.gif) | Silvester | die Mäuse tanzen dem schlafenden Eisbären auf der Nase herum, bis er niesen muss |
 | [`geisterwaesche`](vorschau/silvester/geisterwaesche_64x16_vorschau.gif) | Silvester | das kleine Gespenst gerät mit einer roten Socke in die Waschmaschine und kommt rosa heraus, da wollen die anderen auch bunt werden |
 | [`fensterputzer`](vorschau/silvester/fensterputzer_64x16_vorschau.gif) | Silvester | die Maus putzt das graue Fenster blank, und dahinter strahlt das Feuerwerk, und der Kater drückt sich die Nase platt |
@@ -1901,17 +1980,14 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`strickleiter`](vorschau/weihnachten/strickleiter_64x16_vorschau.gif) | Weihnachten | die Maus strickt eine Leiter bis zum Stern, der Kater zieht am Wollfaden, und sie plumpst auf seinen weichen Bauch |
 | [`nadeloehr`](vorschau/weihnachten/nadeloehr_64x16_vorschau.gif) | Weihnachten | das Kamel macht sich dünn wie ein Faden und schlüpft durch das Nadelöhr, nur die beiden Höcker bleiben zurück und fliegen hinterher |
 | [`waermflasche`](vorschau/winter/waermflasche_64x16_vorschau.gif) | Winter | die rote Wärmflasche wärmt Maus, Kater und Bär, bis sie selbst ganz blau ist, und dann wärmen die drei sie |
-| [`loch_im_eimer`](vorschau/winter/loch_im_eimer_64x16_vorschau.gif) | Winter | der Eimer des Bären tropft den ganzen Weg entlang, über Nacht wird die Spur zu Eis, und am Morgen saust er auf dem Bauch darüber |
 | [`eiertanz`](vorschau/winter/eiertanz_64x16_vorschau.gif) | Winter | der kleine Bär tanzt über die Eier zum Honigtopf, keines geht kaputt, dann schlüpfen drei Küken und tanzen es ihm nach |
 | [`magnetliebe`](vorschau/winter/magnetliebe_64x16_vorschau.gif) | Winter | zwei verliebte Magnete schieben sich immer wieder auseinander, bis die Maus den einen umdreht, und klack, kleben sie zusammen |
-| [`schichtwechsel`](vorschau/silvester/schichtwechsel_64x16_vorschau.gif) | Silvester | Eule und Hahn teilen sich ein Bett und begegnen sich nie, bis das Feuerwerk in der Silvesternacht den Hahn weckt |
 | [`flaschendrehen`](vorschau/silvester/flaschendrehen_64x16_vorschau.gif) | Silvester | die Flasche zeigt auf den Bären, der macht Kopfstand, dann auf die Maus, die schlägt ein Rad, und zuletzt senkrecht in den Himmel |
 | [`kaltes_buffet`](vorschau/silvester/kaltes_buffet_64x16_vorschau.gif) | Silvester | Käse, Törtchen, Würstchen und Pudding bibbern auf dem kalten Buffet, bis die Maus ihnen Mützen aufsetzt und alle tanzen |
 | [`brezelbrille`](vorschau/silvester/brezelbrille_64x16_vorschau.gif) | Silvester | die Eule sieht das Feuerwerk nur verschwommen, eine Brezel auf der Nase macht es scharf, bis sie die eine Hälfte aufisst |
 | [`bauklotz_staunen`](vorschau/silvester/bauklotz_staunen_64x16_vorschau.gif) | Silvester | der Bär staunt bei jeder Rakete einen Bauklotz aus dem Mund, und die Maus baut ein Schloss daraus |
 | [`mauerbluemchen`](vorschau/silvester/mauerbluemchen_64x16_vorschau.gif) | Silvester | niemand tanzt mit dem Mauerblümchen, da nimmt der Frosch seinen Blumentopf-Hut ab, topft es ein und wirbelt mit ihm los |
 | [`katzenaugen`](vorschau/silvester/katzenaugen_64x16_vorschau.gif) | Silvester | mitten im Tanz geht die Lampe kaputt, da leuchten die Augen des Katers wie zwei Scheinwerfer über die Tanzfläche |
-| [`computermaus`](vorschau/silvester/computermaus_64x16_vorschau.gif) | Silvester | die Maus verliebt sich in eine Computermaus, die rührt sich nicht, doch bei jedem Hüpfer platzt ein Feuerwerk auf dem Bildschirm |
 | [`mondschnuller`](vorschau/silvester/mondschnuller_64x16_vorschau.gif) | Silvester | der kleine Mond weint wegen der Raketen, bis die Maus am Luftballon hinaufschwebt und ihm den Schnuller bringt |
 | [`zaunpfahl`](vorschau/weihnachten/zaunpfahl_64x16_vorschau.gif) | Weihnachten | Der Wink mit dem Zaunpfahl: Die Maus will unter dem Mistelzweig einen Kuss, doch der kleine Bär winkt immer nur freundlich zurück, bis sie mit dem halben Zaun winkt |
 | [`schneekoenig`](vorschau/weihnachten/schneekoenig_64x16_vorschau.gif) | Weihnachten | Der Schneemann freut sich über seine Krone wie ein Schneekönig und hüpft aus dem Bild hinaus, drei Kugeln plumpsen herunter, und jede wird ein kleiner König |
@@ -1920,15 +1996,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schleifenfalter`](vorschau/weihnachten/schleifenfalter_64x16_vorschau.gif) | Weihnachten | Die Schleifen flattern wie Schmetterlinge von den Geschenken auf den Christbaum, und die dritte trägt die Maus bis auf die Spitze |
 | [`birnenlicht`](vorschau/advent/birnenlicht_64x16_vorschau.gif) | Advent | Die Maus wirft eine gelbe Birne in die kaputte Lampe, und sie leuchtet, der Kater frisst sie, und nun leuchtet sein Bauch, und er bekommt den Lampenschirm auf |
 | [`beine_im_bauch`](vorschau/winter/beine_im_bauch_64x16_vorschau.gif) | Winter | Der Storch wartet so lange auf den Bus, dass er sich die Beine in den Bauch steht, und als der Bus vorbeifährt, springen sie wieder heraus, und er rennt hinterher |
-| [`gras_wachsen`](vorschau/winter/gras_wachsen_64x16_vorschau.gif) | Winter | Der Hase legt das Ohr in den Schnee und hört das Gras wachsen, bis ihn der grüne Halm im Ohr kitzelt und als blaue Blume aufgeht |
 | [`hinter_den_ohren`](vorschau/winter/hinter_den_ohren_64x16_vorschau.gif) | Winter | Der Elefant ist noch grün hinter den Ohren: Hinter dem einen findet die frierende Maus eine Blumenwiese, hinter dem anderen sitzt der Hase mit der Sonnenbrille |
 | [`loch_in_den_bauch`](vorschau/winter/loch_in_den_bauch_64x16_vorschau.gif) | Winter | Die Maus fragt dem dicken Bären ein Loch in den Bauch, der Keks fällt hindurch, und am Ende rollt sie sich darin zusammen und schläft |
-| [`blaues_vom_himmel`](vorschau/winter/blaues_vom_himmel_64x16_vorschau.gif) | Winter | Der Kater holt der frierenden Maus das Blaue vom Himmel herunter und wickelt sie darin ein, dahinter kommt die Sternennacht zum Vorschein |
 | [`konzertfluegel`](vorschau/silvester/konzertfluegel_64x16_vorschau.gif) | Silvester | Die Maus spielt auf dem großen weißen Flügel, da schlägt der Deckel wie ein Flügel und trägt sie hinauf zwischen die Raketen |
 | [`zwei_feste`](vorschau/silvester/zwei_feste_64x16_vorschau.gif) | Silvester | Der kleine Bär rennt zwischen zwei Silvesterfesten hin und her, bis die Wand umfällt und daraus ein einziges großes Fest wird |
 | [`zwei_linke_fuesse`](vorschau/silvester/zwei_linke_fuesse_64x16_vorschau.gif) | Silvester | Der Bär mit den zwei linken Füßen tanzt der Maus links zum Bild hinaus davon und kommt rechts hinter ihr wieder herein |
 | [`boxenstopp`](vorschau/silvester/boxenstopp_64x16_vorschau.gif) | Silvester | Kurz vor Mitternacht hält die müde Uhr zum Boxenstopp, zwei Mäuse wechseln ihr die Räder, und auf bunten Feuerrädern saust sie ins neue Jahr |
-| [`huetchen_eis`](vorschau/silvester/huetchen_eis_64x16_vorschau.gif) | Silvester | Pinguin, Bär und Maus drehen ihre Partyhütchen um, ein Schneeball plumpst hinein, das Konfetti wird zu Streuseln, und fertig ist das Eis |
 | [`dicke_luft`](vorschau/silvester/dicke_luft_64x16_vorschau.gif) | Silvester | Zwischen Bär und Kater herrscht dicke Luft, ein lila Klotz mitten im Zimmer, die Maus schneidet ihn in Würfel, die als Sterne zerplatzen, und die beiden vertragen sich |
 | [`stempelkater`](vorschau/weihnachten/stempelkater_64x16_vorschau.gif) | Weihnachten | Der gestempelte Kater: Die Maus stempelt jedem Päckchen auf dem Band einen Stern auf, da fährt der schlafende Kater unter den Stempel und landet mit Stern im Fell auf dem vollen Sack |
 | [`zahnpastatube`](vorschau/advent/zahnpastatube_64x16_vorschau.gif) | Advent | Die Maus hüpft auf die große Tube, und heraus kommt eine Zuckerstange, der Kater schleckt daran, schäumt und strahlt danach mit blitzweißen Zähnen |
@@ -1940,13 +2013,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kugelfaenger`](vorschau/weihnachten/kugelfaenger_64x16_vorschau.gif) | Weihnachten | Der Kater fängt der Maus alle Christbaumkugeln weg, mit Ohren, Schwanz und Pfoten, bekommt den Stern auf den Kopf und ist nun selbst der Christbaum |
 | [`haengebruecke`](vorschau/winter/haengebruecke_64x16_vorschau.gif) | Winter | Unter dem kleinen Bären sackt die Hängebrücke tief durch, da hüpft er immer höher, bis sie ihn genau neben die Maus wirft |
 | [`ufoscheibe`](vorschau/winter/ufoscheibe_64x16_vorschau.gif) | Winter | Der Hund bringt die Wurfscheibe jedes Mal zurück, doch beim dritten Mal ist es ein kleines Ufo, aus dem ein grüner Kerl herausschaut |
-| [`schneetoepfer`](vorschau/winter/schneetoepfer_64x16_vorschau.gif) | Winter | Die Maus töpfert eine Vase aus Schnee, der Bär stupst sie zweimal kaputt, da setzt sie ihn auf die Scheibe und dreht ihn lang und schmal, mit einer Blume obendrauf |
 | [`baerenhunger`](vorschau/winter/baerenhunger_64x16_vorschau.gif) | Winter | Bär und Maus tauschen die Teller, da verdrückt die kleine Maus den ganzen Turm Pfannkuchen, bis sie kugelrund ist, und der Bär ist nach einem Krümel satt |
 | [`flamingotrick`](vorschau/winter/flamingotrick_64x16_vorschau.gif) | Winter | Maus und Bär stehen wie der Flamingo auf einem Bein, da zieht er auch noch das andere hoch und schwebt, und als sie es nachmachen, plumpsen sie in den Schnee |
-| [`jahreskurbel`](vorschau/winter/jahreskurbel_64x16_vorschau.gif) | Winter | Die Maus dreht an der Kurbel der Jahreszeiten, und kaum schläft der Bär, ist schon wieder Frühling, bis er die Kurbel herauszieht und mit ins Bett nimmt |
 | [`schneeschieber_streit`](vorschau/winter/schneeschieber_streit_64x16_vorschau.gif) | Winter | Kater und Hund schaufeln sich den Schnee über den Zaun zu, bis er an der Maus hängen bleibt und sie ein kleiner Schneemann ist, sie niest, und alle lachen |
 | [`igel_im_tor`](vorschau/winter/igel_im_tor_64x16_vorschau.gif) | Winter | Der Igel hält jeden Schneeball mit seinen Stacheln, bis er so weiß und flauschig ist, dass sich ein Schaf in ihn verliebt |
-| [`hamsterbacken`](vorschau/winter/hamsterbacken_64x16_vorschau.gif) | Winter | Der Hamster stopft sich die Backen so voll, dass er nicht mehr durch seine Tür passt, zwei Mäuse drücken, und es regnet Nüsse |
 | [`huepfball`](vorschau/winter/huepfball_64x16_vorschau.gif) | Winter | Unter dem Igel macht der Hüpfball pfft und saust mit ihm durch die Luft, da rollt ihm die Maus einen Schneeball hin, der platzt nicht |
 | [`fotoautomat`](vorschau/silvester/fotoautomat_64x16_vorschau.gif) | Silvester | Erst die Maus, dann der Kater, dann der dicke Bär quetschen sich in den Fotoautomaten, und auf dem letzten Bild sieht man nur noch Bärenbauch |
 | [`lautsprecher`](vorschau/silvester/lautsprecher_64x16_vorschau.gif) | Silvester | Die Maus piepst ins Mikrofon, und die Box bläst den kleinen Bären davon, da dreht er sie heimlich um, und beim nächsten Lied fliegt die Maus selbst |
@@ -1959,10 +2029,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`bienenkerze`](vorschau/advent/bienenkerze_64x16_vorschau.gif) | Advent | Drei Bienen bauen aus Wachs eine dicke Kerze, und weil ihnen das Licht fehlt, setzt sich ein Glühwürmchen als Flamme auf den Docht |
 | [`zwei_schornsteine`](vorschau/advent/zwei_schornsteine_64x16_vorschau.gif) | Advent | Der Weihnachtsmann springt in den einen Schornstein und kommt aus dem anderen wieder heraus, bis die Maus einen Topfdeckel darauflegt |
 | [`schaefchen_trocken`](vorschau/winter/schaefchen_trocken_64x16_vorschau.gif) | Winter | Die Maus bringt ihre nassen Schäfchen ins Trockene, dort plustern sie sich so auf, dass sie selbst im Regen steht, da zieht das letzte sie in seine Wolle |
-| [`sonnenblume`](vorschau/winter/sonnenblume_64x16_vorschau.gif) | Winter | Mitten im dunklen Winter wächst eine Sonnenblume, die wirklich eine kleine Sonne ist, und der Bär legt sich mit der Sonnenbrille darunter |
 | [`seifenrennen`](vorschau/winter/seifenrennen_64x16_vorschau.gif) | Winter | Der Kater braust im Rennwagen davon, doch die Maus holt ihn auf ihrem Stück Seife ein, er dreht sich auf der Schaumspur, und sie gewinnt |
 | [`lichtschalter`](vorschau/winter/lichtschalter_64x16_vorschau.gif) | Winter | Der Hase schaltet den Tag an und der Bär wieder aus, da schiebt die Maus den großen Schalter genau in die Mitte, und es wird Sonnenuntergang |
-| [`tapetenwechsel`](vorschau/silvester/tapetenwechsel_64x16_vorschau.gif) | Silvester | Unter der alten Tapete sind lauter Fische, an denen sich der Kater die Nase stößt, und unter der nächsten ein Nachthimmel mit echtem Feuerwerk |
 | [`jahresring`](vorschau/silvester/jahresring_64x16_vorschau.gif) | Silvester | Um Mitternacht wirft der Mond dem alten Baum seinen neuen Jahresring zu, und der lässt ihn wie einen Hula-Reifen um den Stamm kreisen |
 | [`spiegelei`](vorschau/silvester/spiegelei_64x16_vorschau.gif) | Silvester | Das kleine Ei schaut in den Spiegel, und ein Spiegelei streckt ihm die Zunge heraus, da flüchtet es unter die Henne und kommt als Küken wieder |
 | [`floetenzauber`](vorschau/silvester/floetenzauber_64x16_vorschau.gif) | Silvester | Zur Flöte der Maus tanzen erst die Schlange im Korb, dann der Schwanz des Katers und der Schal des Bären, und zuletzt schlängeln sich sogar die Raketen |
@@ -1973,17 +2041,13 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zuckerseilbahn`](vorschau/weihnachten/zuckerseilbahn_64x16_vorschau.gif) | Weihnachten | Die Maus saust an ihrer Zuckerstange die Lichterkette entlang zum Keksteller, unter dem Kater aber sackt sie bis auf den Boden durch |
 | [`baumkuchen`](vorschau/advent/baumkuchen_64x16_vorschau.gif) | Advent | Die riesige Tanne hat einen Stamm aus Baumkuchen, Maus und Bär futtern Ring um Ring, bis ein kleines Bäumchen zum Schmücken übrig bleibt |
 | [`kartonreise`](vorschau/weihnachten/kartonreise_64x16_vorschau.gif) | Weihnachten | Maus und Bär sitzen im leeren Karton und reisen über das Meer und durch das Weltall, bis der dicke Kater auch mitfahren will |
-| [`aus_allen_wolken`](vorschau/winter/aus_allen_wolken_64x16_vorschau.gif) | Winter | Der kleine Bär fällt von einer Wolke auf die nächste, und die allerletzte ist ein Schaf, das ihn davonträgt |
 | [`buegeleisen`](vorschau/winter/buegeleisen_64x16_vorschau.gif) | Winter | Die Maus bügelt die buckelige Schneewiese glatt und dem Maulwurf gleich noch seinen zerknitterten Schal |
 | [`von_allein`](vorschau/winter/von_allein_64x16_vorschau.gif) | Winter | Zwei Schneekugeln rollen ins Tal und hüpfen übereinander, der Rabe lässt seine Möhre fliegen, und da steht ein Schneemann, den niemand gebaut hat |
 | [`sonne_im_sack`](vorschau/winter/sonne_im_sack_64x16_vorschau.gif) | Winter | Die Maus füllt einen Sack mit Sonnenschein und trägt ihn in die stockdunkle Höhle zum kleinen Bären |
-| [`regenbogenschal`](vorschau/winter/regenbogenschal_64x16_vorschau.gif) | Winter | Die Maus wirft dem frierenden Bären das Ende des Regenbogens zu, und der wickelt sich ihm als bunter Schal um den Hals |
 | [`nebelsuppe`](vorschau/winter/nebelsuppe_64x16_vorschau.gif) | Winter | Der Nebel ist dick wie Suppe, da löffelt der Bär ihn einfach auf, bis Tannen, Haus und Maus wieder da sind |
 | [`flockenspinne`](vorschau/winter/flockenspinne_64x16_vorschau.gif) | Winter | Es will nicht schneien, da webt die Spinne große Schneeflocken, bis die Wiese weiß ist, und die letzte wird das Häubchen der Maus |
 | [`katzensprung`](vorschau/winter/katzensprung_64x16_vorschau.gif) | Winter | Die Maus stapft mit ihrem Kuchen mühsam über die Berge, für den Kater ist es nur ein Katzensprung |
-| [`holzweg`](vorschau/winter/holzweg_64x16_vorschau.gif) | Winter | Der Bär will über das Wasser und hat nur drei Bretter, der Otter legt ihm immer das hinterste wieder vorn an, und das Päckchen war für ihn |
 | [`spechtschlag`](vorschau/silvester/spechtschlag_64x16_vorschau.gif) | Silvester | Der Glocke fällt um Mitternacht der Klöppel heraus, da hämmert der Specht die zwölf Schläge mit dem Schnabel |
-| [`kalenderflieger`](vorschau/silvester/kalenderflieger_64x16_vorschau.gif) | Silvester | Aus dem letzten Kalenderblatt faltet die Maus einen Flieger, segelt durch das Feuerwerk, und daheim hängt schon der neue Kalender |
 | [`lichterschiffe`](vorschau/silvester/lichterschiffe_64x16_vorschau.gif) | Silvester | Drei Papierschiffchen mit Lichtern treiben auf dem dunklen Fluss, das der Maus sinkt, und der Frosch trägt es auf dem Kopf weiter |
 | [`himmelswatte`](vorschau/silvester/himmelswatte_64x16_vorschau.gif) | Silvester | Aus dem bunten Rauch des Feuerwerks dreht die Maus eine Zuckerwatte, und nun funkelt es in den Bäuchen |
 | [`sternenstreuer`](vorschau/silvester/sternenstreuer_64x16_vorschau.gif) | Silvester | Dem kleinen Bären fällt der Deckel vom Sternenstreuer, die Maus pustet den Haufen auseinander, und es wird die Milchstraße daraus |
@@ -1999,10 +2063,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`engelsgeduld`](vorschau/weihnachten/engelsgeduld_64x16_vorschau.gif) | Weihnachten | Dreimal hängt der Engel die Kugel wieder auf, dann bindet er sie dem Kater an den eigenen Schwanz |
 | [`eigenfang`](vorschau/winter/eigenfang_64x16_vorschau.gif) | Winter | Der Fisch hängt den Haken von hinten an den Schal des Pinguins, und der angelt sich selbst |
 | [`starke_maus`](vorschau/winter/starke_maus_64x16_vorschau.gif) | Winter | Die Maus zieht den Schlitten mit dem Elefanten und merkt nicht, dass er heimlich mit dem Rüssel anschiebt |
-| [`eiskugelmann`](vorschau/winter/eiskugelmann_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt, da bauen Maus und Bär aus drei Eiskugeln und einer Waffeltüte einen neuen |
 | [`huerdenlauf`](vorschau/winter/huerdenlauf_64x16_vorschau.gif) | Winter | Der Hase springt über jede Hürde, bis er an der letzten hängen bleibt, die Maus läuft einfach unten durch und gewinnt |
 | [`letzte_flocke`](vorschau/winter/letzte_flocke_64x16_vorschau.gif) | Winter | Die Bank hält Schwein, Bär und Elefant aus, doch eine einzige Schneeflocke ist zu viel |
-| [`gassi_gehen`](vorschau/winter/gassi_gehen_64x16_vorschau.gif) | Winter | Die Maus führt den Kater, der Kater den Hund, der Hund den Elefanten, und der muss auf seine Schnecke warten |
 | [`kopf_im_wind`](vorschau/winter/kopf_im_wind_64x16_vorschau.gif) | Winter | Der Hund hält im Auto den Kopf aus dem Dach, bis er eine Schneekugel ist, und schüttelt alles auf den Kater |
 | [`halber_schlitten`](vorschau/winter/halber_schlitten_64x16_vorschau.gif) | Winter | Maus und Bär haben jeder nur einen halben Schlitten, zusammen sausen sie den Hang hinunter |
 | [`nachtkoenigin`](vorschau/silvester/nachtkoenigin_64x16_vorschau.gif) | Silvester | Alle warten auf die Kaktusblüte und schlafen ein, um Mitternacht geht sie auf und sprüht goldene Funken |
@@ -2021,17 +2083,13 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zauberstrumpf`](vorschau/weihnachten/zauberstrumpf_64x16_vorschau.gif) | Weihnachten | Der Bär greift in den linken Strumpf, und seine Tatze kommt aus dem rechten heraus und stibitzt der Maus den Keks, beim zweiten Mal bekommt er ein Päckchen |
 | [`haferflocken`](vorschau/advent/haferflocken_64x16_vorschau.gif) | Advent | Dem Rentier schmeckt der Schnee so gut, dass es kugelrund wird, denn auf der Wolke schüttet die Maus Haferflocken aus |
 | [`windsack`](vorschau/winter/windsack_64x16_vorschau.gif) | Winter | Die Maus schläft im Windsack, da bläst der Wind sie hindurch bis in den Schneehaufen, und sie klettert gleich noch einmal hinein |
-| [`fischpendel`](vorschau/winter/fischpendel_64x16_vorschau.gif) | Winter | Der Pinguin pendelt auf dem Bauch durch die Schneerinne, schnappt drüben den Fisch der Robbe und schwingt damit zu seinem Kind zurück |
 | [`spatzenpulli`](vorschau/winter/spatzenpulli_64x16_vorschau.gif) | Winter | Der frierende Bär bekommt einen Pullover aus bunten Vögeln, der so kitzelt, dass er lachen muss |
 | [`bauchklatscher`](vorschau/winter/bauchklatscher_64x16_vorschau.gif) | Winter | Zwei Pinguine springen elegant ins Wasserloch, dann kommt der Elefant, und danach ist das Loch leer und ein Fisch zappelt auf seinem Kopf |
-| [`quietscheente`](vorschau/winter/quietscheente_64x16_vorschau.gif) | Winter | Ein einsames Küken kuschelt sich an eine große Quietscheente, hüpft auf ihr herum und nimmt sie an der Schnur mit, als die Mama kommt |
 | [`flockenwaage`](vorschau/winter/flockenwaage_64x16_vorschau.gif) | Winter | Der kleine Elefant wartet auf der Wippe, bis so viele Schneeflocken auf der anderen Seite liegen, dass sie ihn hochheben |
 | [`wattepusten`](vorschau/winter/wattepusten_64x16_vorschau.gif) | Winter | Beim Wattepusten holt der Bär zu tief Luft, die Watte klebt ihm am Kinn, die rote Mütze fliegt ihm auf den Kopf, und er sieht aus wie der Weihnachtsmann |
 | [`stiefelauto`](vorschau/winter/stiefelauto_64x16_vorschau.gif) | Winter | Das kleine Auto steckt im Schnee fest, die Maus zieht ihm rote Stiefel an, und es stapft und hüpft davon |
 | [`mondwechsel`](vorschau/silvester/mondwechsel_64x16_vorschau.gif) | Silvester | Der Elefant hebt die Maus hinauf, sie schraubt den alten flackernden Mond heraus und einen nagelneuen hinein |
-| [`schreibmaschine`](vorschau/silvester/schreibmaschine_64x16_vorschau.gif) | Silvester | Die Maus hüpft über die Tasten und tippt bunte Sterne aufs Papier, nach dem letzten Sprung platzen sie am Himmel als Feuerwerk auf |
 | [`kaffeemuehle`](vorschau/silvester/kaffeemuehle_64x16_vorschau.gif) | Silvester | Drei alte Sterne wandern in die Kaffeemühle, der Bär kurbelt, und die Maus pustet den bunten Staub als Feuerwerk in den Himmel |
-| [`leuchtboden`](vorschau/silvester/leuchtboden_64x16_vorschau.gif) | Silvester | Unter Maus und Hase leuchten die Platten nur kurz auf, erst hinter der langsamen Schnecke bleibt die ganze Tanzfläche hell |
 | [`maisharmonika`](vorschau/silvester/maisharmonika_64x16_vorschau.gif) | Silvester | Die Maus knabbert am Maiskolben hin und her wie auf einer Mundharmonika, Bär und Hase tanzen, und das Popcorn blüht am Himmel |
 | [`erste_seite`](vorschau/silvester/erste_seite_64x16_vorschau.gif) | Silvester | Das alte Buch ist voll, im neuen sind alle Seiten leer, bis die Maus mit bunten Pfoten darüberläuft und ein Feuerwerk daraus wird |
 | [`pinselschwanz`](vorschau/silvester/pinselschwanz_64x16_vorschau.gif) | Silvester | Der Kater wartet auf das Feuerwerk und merkt nicht, dass er es hinter sich mit dem Schwanz selbst an den Himmel malt |
@@ -2049,18 +2107,14 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`fuenfte_zacke`](vorschau/advent/fuenfte_zacke_64x16_vorschau.gif) | Advent | Dem Stern im Schnee fehlt eine Zacke, Möhre und Tannenzweig schüttelt er ab, doch die Käseecke der Maus passt genau, und er steigt wieder an den Himmel |
 | [`mauseloch`](vorschau/weihnachten/mauseloch_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann passt nicht ins Mauseloch, da kommt drinnen eine riesige Hand durch die Tür, stellt der schlafenden Maus ihr Päckchen hin und winkt |
 | [`wettergrenze`](vorschau/winter/wettergrenze_64x16_vorschau.gif) | Winter | Links ist heißer Sommer mit der Maus, rechts tiefer Winter mit dem Pinguin, sie treffen sich an der Grenze, und darüber geht ein Regenbogen auf |
-| [`scheibenwischer`](vorschau/winter/scheibenwischer_64x16_vorschau.gif) | Winter | Die Windschutzscheibe schneit ganz zu, da wedelt ein Katzenschwanz vom Dach herunter sie wieder blank, und der Kater springt auf die Haube und lacht herein |
 | [`eckige_raeder`](vorschau/winter/eckige_raeder_64x16_vorschau.gif) | Winter | Das Wägelchen der Maus rumpelt auf Rädern aus Eiswürfeln, bis alle Ecken abgesplittert sind, und dann saust sie auf runden Rädern davon |
 | [`schlittschuhpaar`](vorschau/winter/schlittschuhpaar_64x16_vorschau.gif) | Winter | Zwei Flamingos streiten um ein einziges Paar Schlittschuhe, bis ihnen einfällt, dass sie ohnehin auf einem Bein stehen, und jeder nimmt sich einen |
-| [`pinguinladung`](vorschau/winter/pinguinladung_64x16_vorschau.gif) | Winter | Der Bär hat eine Ladung Schnee bestellt, doch der weiße Haufen vom Kipplaster besteht aus Pinguinen, und er rutscht jubelnd über ihre Rücken |
 | [`luftmatratze`](vorschau/winter/luftmatratze_64x16_vorschau.gif) | Winter | Die Maus zieht den Stöpsel aus der Luftmatratze, und der Bär mit der Sonnenbrille saust damit über den Himmel, bis er im Schneehaufen landet |
 | [`wolkenhund`](vorschau/winter/wolkenhund_64x16_vorschau.gif) | Winter | Die Maus pfeift, und die kleine Wolke wird ein Hund, holt das Stöckchen aus der Luft, schüttelt Schnee aus dem Fell und schläft als weiße Bergspitze ein |
-| [`eisbaerfell`](vorschau/winter/eisbaerfell_64x16_vorschau.gif) | Winter | Dem Eisbären ist zu warm, er zieht sein Fell am Reißverschluss aus und geht baden, und als er zurückkommt, schlafen drei kleine Pinguine darin |
 | [`falsch_gelandet`](vorschau/winter/falsch_gelandet_64x16_vorschau.gif) | Winter | Der Schneemann springt auf Skiern über die Schanze, fliegt in drei Kugeln auseinander und landet falsch herum, und die Pinguine geben die volle Punktzahl |
 | [`schmales_bild`](vorschau/silvester/schmales_bild_64x16_vorschau.gif) | Silvester | Zwei schüchterne Bären stehen weit auseinander, da wird das Bild immer schmaler und schiebt sie zusammen, und nach dem Kuss geht es mit Feuerwerk wieder auf |
 | [`klangsaeulen`](vorschau/silvester/klangsaeulen_64x16_vorschau.gif) | Silvester | Bunte Säulen hüpfen im Takt der Musik und werfen drei Mäuse in die Luft, und beim letzten großen Ton holt sich jede einen Stern vom Himmel |
 | [`ampelfeuerwerk`](vorschau/silvester/ampelfeuerwerk_64x16_vorschau.gif) | Silvester | Der Bär wartet in der Silvesternacht vor der roten Ampel, da hüpfen die drei Lichter heraus und platzen als Feuerwerk, und drei Vögel ziehen in die Ampel ein |
-| [`kuchenberg`](vorschau/silvester/kuchenberg_64x16_vorschau.gif) | Silvester | Die Maus rodelt den weißen Berg hinunter, da fallen bunte Streusel, denn der Berg ist ein großer Kuchen, und der Bär trägt ihn mitsamt der Maus zum Fest |
 | [`bommelraketen`](vorschau/silvester/bommelraketen_64x16_vorschau.gif) | Silvester | Aus drei Wollknäueln zischen Fäden in den Himmel und platzen leise als dicke Bommel, die auf die Mützen von Maus, Pinguin und Bär schweben |
 | [`bonbonlicht`](vorschau/silvester/bonbonlicht_64x16_vorschau.gif) | Silvester | Die Maus hält buntes Bonbonpapier vor die Lampe, bis die Wand rot, grün und blau leuchtet, und Bär und Hase tanzen dazu wie in der Disco |
 | [`raketenpaar`](vorschau/silvester/raketenpaar_64x16_vorschau.gif) | Silvester | Zwei verliebte Raketen steigen gemeinsam auf, tanzen umeinander und malen zusammen ein einziges großes Herz an den Himmel |
@@ -2074,11 +2128,9 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`mehlgespenst`](vorschau/weihnachten/mehlgespenst_64x16_vorschau.gif) | Weihnachten | Der Maus fällt die Mehltüte auf den Kopf, der Kater hält sie für ein Gespenst, da niest sie, und nun ist er weiß |
 | [`garderobenhirsch`](vorschau/advent/garderobenhirsch_64x16_vorschau.gif) | Advent | Die Gäste halten das Rentier im Flur für den Kleiderständer und werfen ihm Hut, Mütze und Schal zu, da spaziert es mit allem davon |
 | [`atembilder`](vorschau/winter/atembilder_64x16_vorschau.gif) | Winter | In der Kälte haucht die Maus einen Käse, der Hase eine Möhre und der Kater eine Maus, da haucht er schnell noch ein Herz hinterher |
-| [`kippberg`](vorschau/winter/kippberg_64x16_vorschau.gif) | Winter | Der Rodelberg macht die Augen auf und kippt freundlich zur anderen Seite, so muss die Maus nie wieder hinauflaufen |
 | [`heizpilz`](vorschau/winter/heizpilz_64x16_vorschau.gif) | Winter | Die Maus klopft an den großen roten Pilz, da glüht er und taut die Wiese auf, und alle wärmen sich an ihrem Heizpilz |
 | [`hosenschlitten`](vorschau/winter/hosenschlitten_64x16_vorschau.gif) | Winter | Die Hose auf der Leine ist steif gefroren, da nimmt die Maus sie als Schlitten |
 | [`glockenbluemchen`](vorschau/winter/glockenbluemchen_64x16_vorschau.gif) | Winter | Das Schneeglöckchen läutet wirklich, und Bär, Igel und Hase schauen unter ihren Schneedeckeln hervor, denn es wird Frühling |
-| [`zeltschatten`](vorschau/winter/zeltschatten_64x16_vorschau.gif) | Winter | Auf der Zeltwand wächst der Schatten eines Ungeheuers, doch heraus kommt nur die Maus mit zwei Zweigen |
 | [`eisblume_verschenkt`](vorschau/winter/eisblume_verschenkt_64x16_vorschau.gif) | Winter | Die Maus schenkt dem Bären eine Eisblume, sie schmilzt in seinen Tatzen, und aus dem Tropfen im Blumentopf wächst eine echte |
 | [`fruehes_winterfell`](vorschau/winter/fruehes_winterfell_64x16_vorschau.gif) | Winter | Der Hase hat sein weißes Winterfell zu früh und versteckt sich vor dem Fuchs als Kugel zwischen den Schafen, bis es endlich schneit |
 | [`abrissball`](vorschau/silvester/abrissball_64x16_vorschau.gif) | Silvester | Alle ducken sich vor der großen grauen Kugel am Kran, da geht das Licht an, und es ist eine Discokugel |
@@ -2086,19 +2138,15 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zettfeuerwerk`](vorschau/silvester/zettfeuerwerk_64x16_vorschau.gif) | Silvester | Der Bär verschläft Silvester, doch jedes Z, das er schnarcht, platzt um Mitternacht als Feuerwerk |
 | [`mondschnur`](vorschau/silvester/mondschnur_64x16_vorschau.gif) | Silvester | Der Mond ist zu hell für das Feuerwerk, da zieht die Maus an seiner Schnur, klick, und er ist aus |
 | [`waschstrasse`](vorschau/silvester/waschstrasse_64x16_vorschau.gif) | Silvester | Der Elefant kommt blitzblank aus der Waschstraße, da niest er noch eine Ladung Konfetti aus dem Rüssel |
-| [`sternenschirm`](vorschau/silvester/sternenschirm_64x16_vorschau.gif) | Silvester | Die Maus dreht im Sternenregen den Schirm um, fängt die Sterne auf, und er leuchtet wie eine große Lampe |
 | [`vierundzwanzig`](vorschau/advent/vierundzwanzig_64x16_vorschau.gif) | Advent | Die Maus klopft an das Türchen mit der 24, da wird die 2 ein Schwan und die 4 ein Segelboot, und beide fahren mit ihr über den nächtlichen See |
 | [`faltschlitten`](vorschau/advent/faltschlitten_64x16_vorschau.gif) | Advent | Die Parklücke ist zu klein, also faltet der Weihnachtsmann seinen Schlitten immer kleiner zusammen und steckt ihn in die Tasche |
 | [`kreuz_und_kringel`](vorschau/weihnachten/kreuz_und_kringel_64x16_vorschau.gif) | Weihnachten | Kater und Maus spielen drei in einer Reihe, und weil der Kater fast gewonnen hat, isst die Maus einfach einen seiner Kringel auf |
 | [`leuchtkirsche`](vorschau/weihnachten/leuchtkirsche_64x16_vorschau.gif) | Weihnachten | Die Maus nascht eine Kirsche nach der anderen von der Festtorte, nur die letzte sitzt fest, denn sie ist die Nase vom Rentier |
-| [`fragehaken`](vorschau/winter/fragehaken_64x16_vorschau.gif) | Winter | Der Pinguin macht aus einem großen Fragezeichen einen Hockeyschläger, der Punkt ist der Puck, und Tor |
 | [`wasserski`](vorschau/winter/wasserski_64x16_vorschau.gif) | Winter | Der Wal zieht den Pinguin auf Wasserskiern durch die Wellen, springt hoch hinaus, und der Pinguin landet auf seinem Rücken |
 | [`handtuchscholle`](vorschau/winter/handtuchscholle_64x16_vorschau.gif) | Winter | Drei Pinguine besetzen die Eisscholle mit Handtüchern, da legt sich das Walross darauf, und nun liegen die Handtücher eben auf dem Walross |
-| [`ohrenwaermer`](vorschau/winter/ohrenwaermer_64x16_vorschau.gif) | Winter | Zwei Mäuse knabbern dem Bären die Ohrenschützer aus Krapfen weg und wärmen ihm danach selbst die kalten Ohren |
 | [`sturmfahne`](vorschau/winter/sturmfahne_64x16_vorschau.gif) | Winter | Im Sturm flattern Bär, Hase und Maus waagerecht am Laternenpfahl, und unten kriecht die Schnecke in aller Ruhe gegen den Wind |
 | [`baerentausch`](vorschau/winter/baerentausch_64x16_vorschau.gif) | Winter | Der Braunbär wälzt sich weiß, der Eisbär badet sich im Kakao braun, dann schütteln sich beide, und nun haben beide Flecken |
 | [`muetzenberge`](vorschau/winter/muetzenberge_64x16_vorschau.gif) | Winter | Die Maus klettert auf rote Berge mit weißem Gipfel, da heben sie sich, und es sind die Mützen von drei riesigen Wichteln |
-| [`wachskater`](vorschau/silvester/wachskater_64x16_vorschau.gif) | Silvester | Die Maus gießt Wachs ins Wasser, es wird ein Fisch, dann ein Herz und dann ein Kater, und der macht die Augen auf |
 | [`mauszeiger`](vorschau/silvester/mauszeiger_64x16_vorschau.gif) | Silvester | Der großen Uhr fällt kurz vor Mitternacht der Zeiger herunter, da macht sich die Maus lang und zeigt selbst auf die Zwölf |
 | [`eckiges_feuerwerk`](vorschau/silvester/eckiges_feuerwerk_64x16_vorschau.gif) | Silvester | Die Maus schießt ein rundes Feuerwerk, der kleine Außerirdische ein viereckiges, und zusammen wird es das schönste von allen |
 | [`dachschuettler`](vorschau/silvester/dachschuettler_64x16_vorschau.gif) | Silvester | Bei jedem Glockenschlag rutscht einem Haus der Schnee vom bunten Dach, und unter dem letzten weißen Haufen sitzt der Bär |
@@ -2112,13 +2160,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`apfelstern`](vorschau/weihnachten/apfelstern_64x16_vorschau.gif) | Weihnachten | Die Maus hüpft auf den Apfel, er springt in zwei Hälften, in jeder steckt ein Stern, und einer davon fliegt auf die Spitze des Christbaums |
 | [`stangenherz`](vorschau/weihnachten/stangenherz_64x16_vorschau.gif) | Weihnachten | Kater und Maus schieben ihre Zuckerstangen aufeinander zu, da neigen sie sich zueinander und sind ein großes rot-weißes Herz |
 | [`sternenkiste`](vorschau/weihnachten/sternenkiste_64x16_vorschau.gif) | Weihnachten | Vor lauter Wolken ist kein Stern zu sehen, da sticht der Kater Löcher in einen Karton, und drinnen haben Maus und kleiner Bär ihren eigenen Sternenhimmel |
-| [`moehrensteg`](vorschau/winter/moehrensteg_64x16_vorschau.gif) | Winter | Die Maus spaziert über einen langen orangefarbenen Steg, und von weitem ist er die Möhre im Gesicht eines riesigen Schneemanns, der niesen muss |
 | [`zackenwald`](vorschau/winter/zackenwald_64x16_vorschau.gif) | Winter | Die Maus spaziert durch einen kleinen Tannenwald, da rutscht der Schnee herunter, und die Tannen sind die Zacken auf dem Rücken eines schlafenden Drachen |
 | [`schneerechnung`](vorschau/winter/schneerechnung_64x16_vorschau.gif) | Winter | Große Kugel plus kleine Kugel plus Möhre ist gleich Schneemann, und Schneemann plus Schneefrau ist gleich ein großes Herz |
-| [`hosensegel`](vorschau/winter/hosensegel_64x16_vorschau.gif) | Winter | Der Wind reißt das Segel ab, da zieht der Bär seine riesige gepunktete Unterhose aus und hängt sie an den Mast, und der Eisschlitten saust schneller davon als je zuvor |
 | [`sonnenball`](vorschau/winter/sonnenball_64x16_vorschau.gif) | Winter | Der Seehund fängt die sinkende Sonne mit der Nase auf und stupst sie wieder in den Himmel, bis sie müde ist und ihm der Mond auf die Nase plumpst |
 | [`alle_gleich_gross`](vorschau/winter/alle_gleich_gross_64x16_vorschau.gif) | Winter | Vier Köpfe schauen gleich hoch aus dem Schnee, doch als er schmilzt, steht der Pinguin auf einem Hocker und die Maus auf einem wackligen Turm aus Päckchen |
-| [`schneemannsaat`](vorschau/winter/schneemannsaat_64x16_vorschau.gif) | Winter | Die Maus steckt eine Möhre in den Schnee und gießt sie, da wächst ein ganzer Schneemann aus dem Boden, und aus der winzigen Möhre daneben ein ganz kleiner |
 | [`pinguinstoss`](vorschau/winter/pinguinstoss_64x16_vorschau.gif) | Winter | Die Pinguine stoßen sich auf dem Eis immer hin und her an, bis der dicke Bär angerutscht kommt und alle auf einmal davonfliegen |
 | [`wolkenwaesche`](vorschau/winter/wolkenwaesche_64x16_vorschau.gif) | Winter | Die schmutzige graue Wolke kommt in die Waschmaschine, schwebt blitzweiß wieder heraus, und nun schneit es, bis alles weiß ist |
 | [`eins_hebt_ab`](vorschau/silvester/eins_hebt_ab_64x16_vorschau.gif) | Silvester | Die Ziffern hüpfen herein, 3, 2 und 1, die Eins hebt ab wie eine Rakete und platzt am Himmel zur riesigen bunten Null |
@@ -2127,7 +2172,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`herzklee`](vorschau/silvester/herzklee_64x16_vorschau.gif) | Silvester | Vier Freunde haben jeder ein grünes Herz, und zusammen werden sie ein riesiges vierblättriges Kleeblatt |
 | [`ziffernwalzer`](vorschau/silvester/ziffernwalzer_64x16_vorschau.gif) | Silvester | Um Mitternacht springen die 1 und die 2 von der Uhr und tanzen Walzer, und danach stehen sie verkehrt herum, und die Uhr zeigt 21 |
 | [`zischballon`](vorschau/silvester/zischballon_64x16_vorschau.gif) | Silvester | Der Luftballon der Maus zischt in Kringeln davon, der Bär pustet einen riesigen auf, vergisst loszulassen und zischt selbst durch die Nacht |
-| [`punktpunktkomma`](vorschau/silvester/punktpunktkomma_64x16_vorschau.gif) | Silvester | Raketen malen an den Himmel: Punkt, Punkt, Komma, Strich, und die letzte saust im Kreis, fertig ist das Mondgesicht |
 | [`huetchenstart`](vorschau/silvester/huetchenstart_64x16_vorschau.gif) | Silvester | Um Mitternacht heben die Partyhütchen ab wie Raketen, zwei platzen bunt, und das dritte setzt sich dem Mond auf den Kopf |
 | [`troetenhaus`](vorschau/silvester/troetenhaus_64x16_vorschau.gif) | Silvester | Das stille Haus macht die Fensteraugen auf, aus der Tür rollt sich eine lange gestreifte Tröte, der Schornstein spuckt Konfetti, und die Maus tutet winzig zurück |
 | [`vierstuhl`](vorschau/advent/vierstuhl_64x16_vorschau.gif) | Advent | Die große 4 vom Türchen steht auf dem Kopf und ist ein Stuhl für den frierenden Bären |
@@ -2135,14 +2179,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`nasensonne`](vorschau/advent/nasensonne_64x16_vorschau.gif) | Advent | Hinter dem Hügel geht etwas Rotes auf, doch es ist nicht die Sonne, sondern die Nase vom Rentier |
 | [`dreikamel`](vorschau/weihnachten/dreikamel_64x16_vorschau.gif) | Weihnachten | Die 3 kippt vom Türchen und ist ein Kamel, und die Maus reitet darauf zur Krippe |
 | [`linienbaum`](vorschau/weihnachten/linienbaum_64x16_vorschau.gif) | Weihnachten | Die Maus läuft einer gezeichneten Linie nach, bis daraus ein Christbaum wird |
-| [`viererbob`](vorschau/winter/viererbob_64x16_vorschau.gif) | Winter | Der vierte Pinguin verpasst den Bob und überholt ihn auf dem Bauch |
 | [`blinzelduell`](vorschau/winter/blinzelduell_64x16_vorschau.gif) | Winter | Eule und Kater starren sich an, bis herauskommt, dass die Eule längst schläft |
 | [`aneinander_vorbei`](vorschau/winter/aneinander_vorbei_64x16_vorschau.gif) | Winter | Zwei Mäuse wollen sich besuchen, die eine läuft über den Berg, die andere durch den Tunnel darunter |
-| [`mond_am_haken`](vorschau/winter/mond_am_haken_64x16_vorschau.gif) | Winter | Der Pinguin angelt das Spiegelbild und zieht den echten Mond aufs Eis |
 | [`dackelkloetze`](vorschau/winter/dackelkloetze_64x16_vorschau.gif) | Winter | Drei verkehrte Bauklötze ergeben einen Dackel, und der springt aus dem Bild |
 | [`sprechblasen`](vorschau/winter/sprechblasen_64x16_vorschau.gif) | Winter | Maus und Bär reden zugleich, bis die Blasen platzen und jeder ein halbes Herz übrig hat |
 | [`noch_einer`](vorschau/winter/noch_einer_64x16_vorschau.gif) | Winter | Drei passen auf die Eisscholle, doch mit der winzigen Maus geht sie unter |
-| [`minus_geklaut`](vorschau/winter/minus_geklaut_64x16_vorschau.gif) | Winter | Die Maus nimmt das Minus von der Anzeige als Schlitten, und aus minus 8 Grad wird Frühling |
 | [`mondohren`](vorschau/silvester/mondohren_64x16_vorschau.gif) | Silvester | Das Feuerwerk setzt dem Mond Mausohren, Katzenohren und Hasenohren auf |
 | [`zwei_schwaene`](vorschau/advent/zwei_schwaene_64x16_vorschau.gif) | Advent | Die 22 springt vom Türchen ins Wasser, aus den Zweien werden zwei Schwäne, und zwischen ihren Hälsen steht ein Herz |
 | [`siebenrutsche`](vorschau/advent/siebenrutsche_64x16_vorschau.gif) | Advent | Die 7 kippt vom Türchen und ist eine Rutsche, und nach dem kleinen Bären ist sie eine 1 |
@@ -2154,13 +2195,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`farbkuss`](vorschau/weihnachten/farbkuss_64x16_vorschau.gif) | Weihnachten | Ein blauer und ein gelber Klecks umarmen sich und werden ein grüner Christbaum, der rote zerspringt zu Kugeln |
 | [`klammergesicht`](vorschau/winter/klammergesicht_64x16_vorschau.gif) | Winter | Zwei Punkte, ein Strich und eine Klammer sind ein trauriges Gesicht, bis die Maus die Klammer umdreht |
 | [`alleskoenner`](vorschau/winter/alleskoenner_64x16_vorschau.gif) | Winter | Eine rote Schüssel ist erst ein Dach, dann ein Regenschirm und zuletzt ein Boot |
-| [`comicstreifen`](vorschau/winter/comicstreifen_64x16_vorschau.gif) | Winter | Ein Schneeball fliegt durch alle vier Felder eines Bilderstreifens, und ein riesiger kommt zurück |
 | [`eiswuerfel`](vorschau/winter/eiswuerfel_64x16_vorschau.gif) | Winter | Der Bär macht aus einem riesigen Eisblock ein Kunstwerk, bis nur noch ein Würfel für das Glas der Maus übrig ist |
 | [`grosse_kloetze`](vorschau/winter/grosse_kloetze_64x16_vorschau.gif) | Winter | Ein Bild aus riesigen Klötzen wird mit jedem Hüpfer der Maus schärfer, bis der Kater herausschaut |
-| [`kleiner_planet`](vorschau/winter/kleiner_planet_64x16_vorschau.gif) | Winter | Die Maus wandert einmal um die kleine Erde und steht wieder vor ihrem Schneemann |
 | [`mondrutsche`](vorschau/winter/mondrutsche_64x16_vorschau.gif) | Winter | Die Maus klettert bis über den Mond und saust auf der längsten Rutsche der Welt in einen Pudding |
 | [`treffer`](vorschau/winter/treffer_64x16_vorschau.gif) | Winter | Ein Schneeball klatscht uns genau auf die Scheibe, und die Maus wischt sich ein Guckloch frei |
-| [`das_dreieck`](vorschau/silvester/das_dreieck_64x16_vorschau.gif) | Silvester | Ein rotes Dreieck ist erst ein Dach, dann ein Hut und zuletzt die Spitze einer Rakete |
 | [`drei_geht`](vorschau/silvester/drei_geht_64x16_vorschau.gif) | Silvester | Um Mitternacht setzt die 3 der 31 ihren Hut auf und geht, und übrig bleibt der 1. Januar |
 | [`zwei_uhren`](vorschau/silvester/zwei_uhren_64x16_vorschau.gif) | Silvester | Eine Uhr feiert viel zu früh, dreht verlegen zurück und wartet auf die andere |
 | [`zwei_lichter`](vorschau/silvester/zwei_lichter_64x16_vorschau.gif) | Silvester | Zwei Lichter kommen wie riesige Augen aus der Dunkelheit, und es sind zwei Mäuse mit Laternen |
@@ -2174,11 +2212,9 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`sternampel`](vorschau/weihnachten/sternampel_64x16_vorschau.gif) | Weihnachten | Der Stern wird zur Ampel, und die drei Könige warten, bis die Entenfamilie über den Weg ist |
 | [`kuckuck_da`](vorschau/weihnachten/kuckuck_da_64x16_vorschau.gif) | Weihnachten | Der große Bär spielt Verstecken hinter seinen Tatzen, und am Ende sitzt ihm die Maus auf der Nase |
 | [`hochhausbaum`](vorschau/weihnachten/hochhausbaum_64x16_vorschau.gif) | Weihnachten | Die Fenster eines Hochhauses leuchten als Christbaum, nur der Stern fehlt, denn oben schläft der kleine Bär |
-| [`schielkater`](vorschau/winter/schielkater_64x16_vorschau.gif) | Winter | Eine Schneeflocke setzt sich dem Kater auf die Nase, er schielt, niest und bekommt sie genau dorthin zurück |
 | [`falscher_pinguin`](vorschau/winter/falscher_pinguin_64x16_vorschau.gif) | Winter | Der dritte Pinguin wackelt verkehrt herum, denn er ist der Kater, und dann tragen alle Katzenohren |
 | [`baum_geht_heim`](vorschau/winter/baum_geht_heim_64x16_vorschau.gif) | Winter | Der kleine Christbaum gibt seine Kugeln zurück und bringt dem dunklen Wald ein rotes Lämpchen mit |
 | [`notenroller`](vorschau/winter/notenroller_64x16_vorschau.gif) | Winter | Eine Note mit zwei Köpfen wird zum Roller, der nur fährt, solange der Bär Trompete spielt |
-| [`ball_kommt_wieder`](vorschau/winter/ball_kommt_wieder_64x16_vorschau.gif) | Winter | Der Schneeball fliegt rechts hinaus und kommt links wieder herein, bis das Kind ihn endlich fängt |
 | [`pfeil_sagt_wo`](vorschau/silvester/pfeil_sagt_wo_64x16_vorschau.gif) | Silvester | Alle rennen dem großen Pfeil nach, bis er nach oben zeigt und selbst als Rakete davonfliegt |
 | [`farblichter`](vorschau/silvester/farblichter_64x16_vorschau.gif) | Silvester | Rotes, grünes und blaues Licht mischen sich und werden zusammen der weiße Mond im Feuerwerk |
 | [`fuenf_spatzen`](vorschau/silvester/fuenf_spatzen_64x16_vorschau.gif) | Silvester | Fünf Spatzen zählen den Countdown, und zur Null kommen sie mit Hütchen zum kleinsten zurück |
@@ -2193,17 +2229,13 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kugel_ohne_ende`](vorschau/weihnachten/kugel_ohne_ende_64x16_vorschau.gif) | Weihnachten | Der Blick fliegt in die Christbaumkugel, darin steht wieder ein Baum mit einer Kugel, und so geht es endlos weiter |
 | [`strich_lacht`](vorschau/winter/strich_lacht_64x16_vorschau.gif) | Winter | Ein weißer Strich ist erst eine Rutsche, dann eine Hängematte und zuletzt der lachende Mund eines großen Gesichts |
 | [`zwei_halbe`](vorschau/winter/zwei_halbe_64x16_vorschau.gif) | Winter | Die Maus spielt mit einem gelben Halbrund im Schnee, bis sie merkt, dass dem Mond genau diese Hälfte fehlt |
-| [`weiss_auf_weiss`](vorschau/winter/weiss_auf_weiss_64x16_vorschau.gif) | Winter | Drei schwarze Punkte im Weiß blinzeln, und als es Nacht wird, gehören sie dem riesigen Eisbären |
 | [`mutige_maus`](vorschau/winter/mutige_maus_64x16_vorschau.gif) | Winter | Die kleine Maus piepst den Kater in die Flucht und merkt nicht, dass hinter ihr der riesige Bär brüllt |
 | [`zelttausch`](vorschau/winter/zelttausch_64x16_vorschau.gif) | Winter | Hinter dem Zauberzelt wird der jagende Kater winzig und die Maus riesig, und danach sind sie Freunde |
-| [`schreck_im_fernglas`](vorschau/winter/schreck_im_fernglas_64x16_vorschau.gif) | Winter | Durchs Fernglas sieht die Maus Mond, Stern und plötzlich ein riesiges grünes Auge |
 | [`zusammengerutscht`](vorschau/winter/zusammengerutscht_64x16_vorschau.gif) | Winter | Vier frierende Spatzen rutschen auf dem Draht zur dicken Eule in die Mitte und kuscheln sich warm |
 | [`unterwasserflug`](vorschau/winter/unterwasserflug_64x16_vorschau.gif) | Winter | Der Pinguin kann nicht fliegen wie die Möwe, doch unter Wasser fliegt er schöner als jeder Vogel |
-| [`nullen_schauen`](vorschau/silvester/nullen_schauen_64x16_vorschau.gif) | Silvester | Um Mitternacht werden die vier Nullen der Uhr zu Augen und der Doppelpunkt zu zwei Nasen, und zwei Gesichter lachen sich an |
 | [`null_fehlt`](vorschau/silvester/null_fehlt_64x16_vorschau.gif) | Silvester | Drei, zwei, eins, doch die Null schläft unter dem Schnee, bis die Maus sie an ihren Platz rollt und das Feuerwerk losgeht |
 | [`leuchtkater`](vorschau/silvester/leuchtkater_64x16_vorschau.gif) | Silvester | Ein Funke zeichnet einen Kater aus Licht an den Himmel, hüpft ihm ins Herz und lässt ihn von innen leuchten |
 | [`raketenmosaik`](vorschau/silvester/raketenmosaik_64x16_vorschau.gif) | Silvester | Jede Rakete setzt ein Bildstück an den Himmel, bis dort ein riesiges Glücksschwein zwinkert |
-| [`farblichtbaer`](vorschau/silvester/farblichtbaer_64x16_vorschau.gif) | Silvester | Bei jeder Rakete leuchtet der Eisbär in ihrer Farbe, und am Ende bleiben ihm die bunten Streifen |
 | [`hulazehn`](vorschau/silvester/hulazehn_64x16_vorschau.gif) | Silvester | Die 0 der Zehn wird zum Hula-Reifen der 1, und danach stehen die beiden erst einmal verkehrt herum |
 | [`neunlutscher`](vorschau/advent/neunlutscher_64x16_vorschau.gif) | Advent | Die große 9 hüpft vom Türchen und ist auf einmal ein Lutscher, der Kater schleckt ihn weg, und der Stiel ist eine 1 |
 | [`neun_kopfstand`](vorschau/advent/neun_kopfstand_64x16_vorschau.gif) | Advent | Die Maus hat den Nikolaus verschlafen und stellt die 9 auf den Kopf, da ist wieder der sechste, und er füllt den leeren Stiefel |
@@ -2211,14 +2243,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`gerecht_geteilt`](vorschau/advent/gerecht_geteilt_64x16_vorschau.gif) | Advent | Ein hungriges Maul schnappt immer dort, wo mehr Kekse liegen, bis die Maus ihren eigenen dazulegt und es ein Gleichheitszeichen ist |
 | [`knabberbaum`](vorschau/weihnachten/knabberbaum_64x16_vorschau.gif) | Weihnachten | Die Maus knabbert ein Loch in das weiße Blatt, der Bär schiebt ein grünes dahinter, und das Loch ist ein Christbaum |
 | [`rollentausch`](vorschau/weihnachten/rollentausch_64x16_vorschau.gif) | Weihnachten | Der kleine Christbaum wirft dem Bären seine Kugeln ans Fell und den Stern auf den Kopf und ist nun selbst ganz leer |
-| [`tag_gegen_nacht`](vorschau/winter/tag_gegen_nacht_64x16_vorschau.gif) | Winter | Sonne und Mond schieben die Grenze zwischen Tag und Nacht hin und her, bis sie sich vertragen und der Himmel rosa wird |
 | [`freigeleckt`](vorschau/winter/freigeleckt_64x16_vorschau.gif) | Winter | Draußen leckt eine Hundeschnauze das zugefrorene Fenster Streifen für Streifen frei, und dann lacht ein riesiger Hund die Maus an |
 | [`falsches_vogelhaus`](vorschau/winter/falsches_vogelhaus_64x16_vorschau.gif) | Winter | Zwei Spatzen setzen sich auf das neue Vogelhaus, da blinzeln seine runden Fenster, denn es ist der Kater |
 | [`tropfenreise`](vorschau/winter/tropfenreise_64x16_vorschau.gif) | Winter | Ein Tropfen steigt aus dem Meer als Wolke auf, fällt als Flocke auf den Berg und rutscht geschmolzen ins Meer zurück |
-| [`wer_wirft_da`](vorschau/winter/wer_wirft_da_64x16_vorschau.gif) | Winter | Dreimal bekommt der kleine Bär einen Schneeball auf den Kopf, und hinter der Wolke kichert der Mond |
 | [`tuer_in_den_sommer`](vorschau/winter/tuer_in_den_sommer_64x16_vorschau.gif) | Winter | Hinter der blauen Tür im Schnee ist Sommer, die Maus holt den durchgefrorenen Bären, und um sie herum gehen Blumen auf |
 | [`zieh_mal`](vorschau/winter/zieh_mal_64x16_vorschau.gif) | Winter | Maus und Kater ziehen links und rechts am Schneehügel, da schüttelt er sich, und es ist ein Elefant |
-| [`zwei_winde`](vorschau/winter/zwei_winde_64x16_vorschau.gif) | Winter | Zwei Wolken pusten die Maus hin und her, bis sie beide zugleich blasen und sie bis hinauf zum Mond saust |
 | [`nasenkelch`](vorschau/silvester/nasenkelch_64x16_vorschau.gif) | Silvester | Ein goldener Kelch im Dunkeln, daneben gehen Augen auf, und es sind Bär und Kater, die sich die Nasen reiben |
 | [`wuerfel_schaut`](vorschau/silvester/wuerfel_schaut_64x16_vorschau.gif) | Silvester | Die Punkte auf dem riesigen Würfel sind Augen und Mund, und bei der Sechs fliegen sie als Feuerwerk davon |
 | [`mond_spielt_mit`](vorschau/silvester/mond_spielt_mit_64x16_vorschau.gif) | Silvester | Der Maus fehlt die vierte gelbe Scheibe in der Reihe, da hüpft der Mond vom Himmel in die Lücke |
@@ -2237,8 +2266,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`taubenfluegel`](vorschau/weihnachten/taubenfluegel_64x16_vorschau.gif) | Weihnachten | Der kleine Bär kommt mit dem Stern nicht hinauf zur Spitze vom riesigen Christbaum, da setzen sich zwei weiße Tauben auf seine Schultern und sind seine Flügel |
 | [`brille_beschlaegt`](vorschau/winter/brille_beschlaegt_64x16_vorschau.gif) | Winter | Dem großen Bären beschlägt im Warmen die Brille, da malt ihm die Maus zwei lustige Augen auf die Gläser |
 | [`horizontseil`](vorschau/winter/horizontseil_64x16_vorschau.gif) | Winter | Bär und Kater heben die weiße Linie am Boden auf und schwingen sie als Springseil, und Maus, Tanne und Mond hüpfen darüber |
-| [`feuerwerk_im_auge`](vorschau/silvester/feuerwerk_im_auge_64x16_vorschau.gif) | Silvester | In zwei grünen Kreisen platzen winzige Raketen, da blinzeln die Kreise, und es sind die Augen vom riesigen Kater, in denen sich das Feuerwerk spiegelt |
-| [`null_per_schnecke`](vorschau/silvester/null_per_schnecke_64x16_vorschau.gif) | Silvester | Die 3, die 2 und die 1 sind schon da, doch die Null kommt ganz langsam, denn sie ist das Haus einer Schnecke |
 | [`huetchenboot`](vorschau/silvester/huetchenboot_64x16_vorschau.gif) | Silvester | Die Maus dreht ihren Papierhut um und segelt darin zum Fest auf der Insel, und dort setzt sie ihn zum Feuerwerk wieder auf |
 | [`haus_duckt_sich`](vorschau/silvester/haus_duckt_sich_64x16_vorschau.gif) | Silvester | Das hohe Haus versperrt der kleinen Maus die Sicht auf das Feuerwerk, da duckt es sich ganz tief, und beide schauen zu |
 | [`stern_bleibt`](vorschau/silvester/stern_bleibt_64x16_vorschau.gif) | Silvester | Neben den bunten Raketen schaut niemand den kleinen Stern an, doch als der Himmel dunkel wird, ist er als Einziger noch da |
@@ -2248,7 +2275,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kekse_im_dunkeln`](vorschau/advent/kekse_im_dunkeln_64x16_vorschau.gif) | Advent | Immer wenn es dunkel wird, fehlt ein Keks, bis die Maus schnell das Licht anmacht und den Christbaum mit vollem Mund erwischt |
 | [`paketroboter`](vorschau/weihnachten/paketroboter_64x16_vorschau.gif) | Weihnachten | Die Pakete hüpfen übereinander und werden ein Roboter, der den Stern auf den Christbaum setzt und wieder auseinanderpurzelt |
 | [`wand_dazwischen`](vorschau/weihnachten/wand_dazwischen_64x16_vorschau.gif) | Weihnachten | Der Bär hat einen Baum ohne Stern und die Maus nebenan einen Stern ohne Baum, da knabbert sie ein Loch in die Wand |
-| [`wer_baut_wen`](vorschau/winter/wer_baut_wen_64x16_vorschau.gif) | Winter | Der Bär baut einen Schneemann, und in der Nacht baut der Schneemann den Bären aus Schnee |
 | [`zwei_bleiben_an`](vorschau/advent/zwei_bleiben_an_64x16_vorschau.gif) | Advent | Die Maus macht die Lampen am Christbaum aus, doch zwei grüne leuchten weiter, denn es sind die Augen vom großen Kater |
 | [`bommel_huegel`](vorschau/weihnachten/bommel_huegel_64x16_vorschau.gif) | Weihnachten | Die Maus macht es sich auf dem weißen Ball oben auf dem roten Hügel gemütlich, da hebt sich der Hügel, und darunter schaut der Weihnachtsmann heraus, denn es ist seine Mütze |
 | [`fest_nach_draussen`](vorschau/weihnachten/fest_nach_draussen_64x16_vorschau.gif) | Weihnachten | Der Schneemann steht traurig allein draußen und kann nicht in die warme Stube, da schieben Bär und Maus den ganzen Christbaum zu ihm hinaus |
@@ -2259,12 +2285,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`frei_gewischt`](vorschau/weihnachten/frei_gewischt_64x16_vorschau.gif) | Weihnachten | Die Maus wischt das zugefrorene Fenster frei, erst schauen zwei Augen herein, dann Nase, Bart und Mütze, und es ist der Weihnachtsmann |
 | [`fenster_fuehren_heim`](vorschau/winter/fenster_fuehren_heim_64x16_vorschau.gif) | Winter | Die verlaufene Maus weint im Dunkeln, da geht in einem Haus nach dem anderen das Licht an und führt sie zu ihrer Mama |
 | [`zwei_nasen`](vorschau/winter/zwei_nasen_64x16_vorschau.gif) | Winter | Bär und Maus stecken dem Schneemann zugleich eine Möhre ins Gesicht, nun hat er zwei Nasen und schenkt eine dem hungrigen Hasen |
-| [`zug_kommt_zurueck`](vorschau/winter/zug_kommt_zurueck_64x16_vorschau.gif) | Winter | Der kleine Pinguin hat den Zug verpasst, da fährt der Zug rückwärts wieder herein und holt ihn ab |
 | [`schlange_zaehlt`](vorschau/silvester/schlange_zaehlt_64x16_vorschau.gif) | Silvester | Die lange grüne Schlange ringelt sich zur 3, zur 2 und zur 1, und in ihrer großen runden 0 platzt das Feuerwerk |
 | [`augen_ueberall`](vorschau/silvester/augen_ueberall_64x16_vorschau.gif) | Silvester | Im dunklen Zimmer schauen die Maus lauter Augen an, und als das Licht angeht, sind es ihre Freunde, die mit ihr feiern |
 | [`sterne_zaehlen_mit`](vorschau/silvester/sterne_zaehlen_mit_64x16_vorschau.gif) | Silvester | Die Sterne fliegen zusammen und zählen am Himmel 3, 2, 1, 0, sausen auseinander und werden zuletzt ein Herz |
 | [`zwei_tuerme_laeuten`](vorschau/silvester/zwei_tuerme_laeuten_64x16_vorschau.gif) | Silvester | Zwei Türme läuten sich Noten zu, und um Mitternacht treffen sie sich in der Mitte und werden ein Herz aus Feuerwerk |
-| [`eine_geht_nach_unten`](vorschau/silvester/eine_geht_nach_unten_64x16_vorschau.gif) | Silvester | Zwei Raketen fliegen hinauf, die dritte verschwindet nach unten im Schnee, denn sie war eine Möhre, und der Hase hat sie geholt |
 | [`zwei_halbe_herzen`](vorschau/weihnachten/zwei_halbe_herzen_64x16_vorschau.gif) | Weihnachten | Maus und Bär haben jeder nur ein halbes Herz, und erst zusammen wird es die Spitze für den Christbaum |
 | [`kugel_zuckt_weg`](vorschau/weihnachten/kugel_zuckt_weg_64x16_vorschau.gif) | Weihnachten | Der Kater springt nach der roten Kugel, und der Christbaum zieht sie kichernd immer wieder weg |
 | [`drei_tuerchen_weiter`](vorschau/advent/drei_tuerchen_weiter_64x16_vorschau.gif) | Advent | Hinter dem ersten Türchen badet der Bär, hinter dem zweiten lauern Augen, und erst hinter dem dritten steht der Christbaum |
@@ -2274,13 +2298,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`pakete_auf_fuessen`](vorschau/weihnachten/pakete_auf_fuessen_64x16_vorschau.gif) | Weihnachten | Ein schwankender Paketstapel läuft von allein durch den Schnee, und darunter steckt die winzige Maus |
 | [`wolke_lernt_schneien`](vorschau/winter/wolke_lernt_schneien_64x16_vorschau.gif) | Winter | Die traurige Wolke kann nur regnen, bis der Wintersturm sie anbläst und dicke Flocken fallen |
 | [`pinguin_wohnt_im_eis`](vorschau/winter/pinguin_wohnt_im_eis_64x16_vorschau.gif) | Winter | Die Maus befreit den Pinguin aus dem Eisblock, doch der wollte dort nur schlafen und holt sich einen neuen |
-| [`pfuetzen_finden_sich`](vorschau/winter/pfuetzen_finden_sich_64x16_vorschau.gif) | Winter | Zwei Schneemänner können nicht zueinander, da schmelzen sie, fließen zusammen und stehen am Morgen Arm in Arm |
 | [`drei_punkte_im_schnee`](vorschau/winter/drei_punkte_im_schnee_64x16_vorschau.gif) | Winter | Die Maus tippt auf einen von drei schwarzen Punkten im Schnee, und es ist die Nase vom Eisbären |
 | [`ohrenschuetzer_fuer_den_mond`](vorschau/silvester/ohrenschuetzer_fuer_den_mond_64x16_vorschau.gif) | Silvester | Dem Mond ist das Feuerwerk zu laut, da holt ihm die Maus dicke rosa Ohrenschützer und wirft sie hinauf |
 | [`igel_zaehlt_herunter`](vorschau/silvester/igel_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Der Igel lässt die Luftballons 3, 2 und 1 platzen, und dann ist Mitternacht |
 | [`jede_rakete_ein_gesicht`](vorschau/silvester/jede_rakete_ein_gesicht_64x16_vorschau.gif) | Silvester | Eine Rakete wird ein Bärenkopf, eine ein Mausekopf, und das winzige Küken bekommt das größte Gesicht am Himmel |
 | [`rakete_bringt_farbe`](vorschau/silvester/rakete_bringt_farbe_64x16_vorschau.gif) | Silvester | Alles ist grau, bis eine rote, eine grüne, eine gelbe und eine blaue Rakete die Farben zurückbringen |
-| [`drei_kekse_bis_null`](vorschau/silvester/drei_kekse_bis_null_64x16_vorschau.gif) | Silvester | Mit jedem Keks, den der Bär isst, springt die große Zahl eins herunter, und beim letzten ist Mitternacht |
 | [`haus_mit_schleife`](vorschau/weihnachten/haus_mit_schleife_64x16_vorschau.gif) | Weihnachten | Der Bär wickelt ein rotes Band um das ganze Häuschen, und die Maus bekommt es geschenkt |
 | [`grosse_tuer_kleine_tuer`](vorschau/weihnachten/grosse_tuer_kleine_tuer_64x16_vorschau.gif) | Weihnachten | Aus dem riesigen Türchen kommt ein winziges Küken, aus dem winzigen der große Elefant |
 | [`rot_und_blau_tauschen`](vorschau/weihnachten/rot_und_blau_tauschen_64x16_vorschau.gif) | Weihnachten | Zwei Christbäume werfen sich rote und blaue Kugeln zu, und die Maus bekommt die lila |
@@ -2291,13 +2313,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`dach_wie_ein_deckel`](vorschau/weihnachten/dach_wie_ein_deckel_64x16_vorschau.gif) | Weihnachten | Das Päckchen passt nicht in den Schornstein, da setzt sich der Weihnachtsmann das ganze Dach auf den Kopf |
 | [`haus_ueber_das_paket`](vorschau/weihnachten/haus_ueber_das_paket_64x16_vorschau.gif) | Weihnachten | Das Geschenk ist zu groß für die Tür, da klappt der Bär das Haus darüber |
 | [`vergessene_nuss`](vorschau/winter/vergessene_nuss_64x16_vorschau.gif) | Winter | Das Eichhörnchen findet seine Nuss nicht mehr, und im Frühling wächst daraus ein Baum voller Nüsse |
-| [`minus_wird_plus`](vorschau/winter/minus_wird_plus_64x16_vorschau.gif) | Winter | Maus plus Bär ist gleich Herz, bis der Spatz einen Strich stibitzt und eine Möhre hilft |
 | [`schal_wird_bruecke`](vorschau/winter/schal_wird_bruecke_64x16_vorschau.gif) | Winter | Der Schal hängt schlaff über dem Graben, da friert ihn die Wolke zur Brücke |
 | [`zwei_ohren_zwei_hasen`](vorschau/winter/zwei_ohren_zwei_hasen_64x16_vorschau.gif) | Winter | Zwei Ohren weit auseinander sind kein Riesenhase, sondern zwei winzige |
-| [`hals_hoert_nicht_auf`](vorschau/winter/hals_hoert_nicht_auf_64x16_vorschau.gif) | Winter | Der kleine Kopf hinter dem Hügel gehört einer Giraffe |
 | [`beide_schieben`](vorschau/winter/beide_schieben_64x16_vorschau.gif) | Winter | Bär und Pinguin schieben von zwei Seiten an derselben Schneekugel |
 | [`hund_schiebt_schlitten`](vorschau/winter/hund_schiebt_schlitten_64x16_vorschau.gif) | Winter | Das Seil reißt, der Hund rennt einmal herum und schiebt den Schlitten nun von hinten |
-| [`zweite_sonne`](vorschau/winter/zweite_sonne_64x16_vorschau.gif) | Winter | Die zweite Sonne am Morgen ist ein gähnender Löwe |
 | [`zahlen_fliegen_davon`](vorschau/silvester/zahlen_fliegen_davon_64x16_vorschau.gif) | Silvester | Die 3 wird ein Vogel, die 2 ein Schwan, die 1 eine Rakete, und in der 0 knallt es |
 | [`faust_geht_auf`](vorschau/silvester/faust_geht_auf_64x16_vorschau.gif) | Silvester | Ein riesiger Handschuh zählt mit den Fingern herunter, und aus der Faust platzt das Feuerwerk |
 | [`feuerwerk_wird_palme`](vorschau/silvester/feuerwerk_wird_palme_64x16_vorschau.gif) | Silvester | Aus der Rakete wächst eine Palme, und der Schnee wird zum Strand |
@@ -2312,7 +2331,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`zwei_baeume_ein_dach`](vorschau/weihnachten/zwei_baeume_ein_dach_64x16_vorschau.gif) | Weihnachten | zwei Christbäume beugen sich zueinander und machen ein Dach über der eingeschneiten Maus, und oben geht ein Stern an |
 | [`zwei_muetzen_vertauscht`](vorschau/weihnachten/zwei_muetzen_vertauscht_64x16_vorschau.gif) | Weihnachten | die Maus verschwindet unter einer riesigen Mütze, der Elefant hat einen Punkt auf dem Kopf, bis sie tauschen |
 | [`nur_ein_spatz`](vorschau/winter/nur_ein_spatz_64x16_vorschau.gif) | Winter | der verschneite Ast hält alles aus, nur den einen Spatz nicht, und der ganze Schnee rutscht auf den schlafenden Bären |
-| [`zwei_monde_am_fenster`](vorschau/silvester/zwei_monde_am_fenster_64x16_vorschau.gif) | Silvester | zwei Monde blinzeln durchs Fenster, und im Licht des Feuerwerks sind es die Augen einer riesigen Eule |
 | [`bank_ist_die_eins`](vorschau/silvester/bank_ist_die_eins_64x16_vorschau.gif) | Silvester | zum Herunterzählen fehlt die 1, dabei sitzt die Maus längst darauf, denn die gelbe Bank ist die umgefallene 1 |
 | [`mond_als_zifferblatt`](vorschau/silvester/mond_als_zifferblatt_64x16_vorschau.gif) | Silvester | der Turmuhr fehlt das Zifferblatt, da schiebt sich der Mond dahinter, und die Zeiger springen auf zwölf |
 | [`wolke_schluckt_feuerwerk`](vorschau/silvester/wolke_schluckt_feuerwerk_64x16_vorschau.gif) | Silvester | eine Wolke schiebt sich vor das Feuerwerk, die Raketen platzen in ihrem Bauch, und sie schneit lauter bunten Schnee |
@@ -2321,9 +2339,7 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`himmel_ist_eine_decke`](vorschau/weihnachten/himmel_ist_eine_decke_64x16_vorschau.gif) | Weihnachten | Der Sternenhimmel hebt und senkt sich, denn er ist die Decke vom schlafenden Bären, und die Maus schlüpft mit darunter |
 | [`niemand_vor_der_tuer`](vorschau/weihnachten/niemand_vor_der_tuer_64x16_vorschau.gif) | Weihnachten | Das winzige Küken klopft beim Bären, doch er schaut über es hinweg, bis es auf sein Päckchen klettert |
 | [`noch_immer_winter`](vorschau/winter/noch_immer_winter_64x16_vorschau.gif) | Winter | Der Bär verschläft Frühling, Sommer und Herbst, und als er aufwacht, schneit es schon wieder |
-| [`kugel_nimmt_alles_mit`](vorschau/winter/kugel_nimmt_alles_mit_64x16_vorschau.gif) | Winter | Eine rollende Schneekugel sammelt Steine, Möhre und Hut auf, und am Ende sitzt alles genau am richtigen Platz |
 | [`schneemann_schaut_falsch`](vorschau/silvester/schneemann_schaut_falsch_64x16_vorschau.gif) | Silvester | Rechts platzt das Feuerwerk, und der Schneemann schaut nach links, bis ihm die Maus die Möhrennase herumschiebt |
-| [`eins_wird_null`](vorschau/silvester/eins_wird_null_64x16_vorschau.gif) | Silvester | Nach der 3, der 2 und der 1 fehlt die Null, da stupst die Maus die 1 an, und es war die Null von der Seite |
 | [`ohren_zaehlen_herunter`](vorschau/silvester/ohren_zaehlen_herunter_64x16_vorschau.gif) | Silvester | Hinter dem Hügel zählen drei Hasenohren die letzten Sekunden herunter, dann platzt das Feuerwerk, und zwei Hasen springen hervor |
 | [`kleinste_rakete`](vorschau/silvester/kleinste_rakete_64x16_vorschau.gif) | Silvester | Die riesige Rakete macht nur ein Pünktchen, doch die winzigste füllt den ganzen Himmel |
 | [`zwei_kerzen_gleich_gross`](vorschau/weihnachten/zwei_kerzen_gleich_gross_64x16_vorschau.gif) | Weihnachten | Die große Kerze lacht die kleine aus, doch als sie angezündet wird, brennt sie herunter, bis beide gleich groß sind, und nun rückt die kleine zu ihr und sie leuchten zusammen |
@@ -2332,7 +2348,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`berg_fuer_die_maus`](vorschau/winter/berg_fuer_die_maus_64x16_vorschau.gif) | Winter | Der Schlitten der Maus rührt sich auf der flachen Wiese nicht, da wächst unter ihr ein Berg in die Höhe, sie saust hinunter, und oben schaut der Maulwurf heraus, der ihn gemacht hat |
 | [`wolke_nur_fuer_die_maus`](vorschau/winter/wolke_nur_fuer_die_maus_64x16_vorschau.gif) | Winter | Eine kleine Schneewolke läuft der Maus nach und schneit nur auf sie, da bringt sie sie zum traurigen Bären auf die grüne Wiese, alles wird weiß, und er zieht sie auf dem Schlitten davon |
 | [`sturm_in_der_wanne`](vorschau/winter/sturm_in_der_wanne_64x16_vorschau.gif) | Winter | Das Segelboot der Maus tanzt auf hohen Wellen, da geht der Blick zurück: Das Meer ist eine Badewanne, und die Wellen macht der große Bär, der darin planscht |
-| [`schafe_decken_zu`](vorschau/winter/schafe_decken_zu_64x16_vorschau.gif) | Winter | Der kleine Bär zittert in der Winternacht, da kuscheln sich zwei Schafe an ihn, und ein ganz kleines springt ihm als Pelzmütze auf den Kopf, und er schläft selig ein |
 | [`elefant_im_schneeklotz`](vorschau/winter/elefant_im_schneeklotz_64x16_vorschau.gif) | Winter | Die Maus rennt mit der Schaufel um einen riesigen Schneeklotz, Stück für Stück fliegt weg, und heraus kommt ein Elefant aus Schnee, über den der echte staunt |
 | [`null_verpasst_den_zug`](vorschau/silvester/null_verpasst_den_zug_64x16_vorschau.gif) | Silvester | Der Zug bringt die 3, die 2 und die 1, doch der letzte Wagen ist leer, da rollt die Null hinterher, hüpft auf ihren Platz, und das Feuerwerk platzt |
 | [`pinguine_springen_herunter`](vorschau/silvester/pinguine_springen_herunter_64x16_vorschau.gif) | Silvester | Mit jedem Pinguin, der ins Wasser springt, zählt die Zahl am Himmel herunter, nur der letzte traut sich nicht, da hüpfen und rufen die anderen, und mit seinem Platsch platzt das Feuerwerk |
@@ -2347,29 +2362,23 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`teig_schaut_zurueck`](vorschau/weihnachten/teig_schaut_zurueck_64x16_vorschau.gif) | Weihnachten | Die Maus sticht zwei Plätzchen und einen Mond aus, da haben die Löcher Augen und Mund, und der Teig lacht sie an |
 | [`stern_ist_zu_schwer`](vorschau/weihnachten/stern_ist_zu_schwer_64x16_vorschau.gif) | Weihnachten | Der riesige Stern drückt das Bäumchen platt und der mittlere auch, erst mit dem winzigen steht es kerzengerade und strahlt |
 | [`gezeichnete_katze`](vorschau/winter/gezeichnete_katze_64x16_vorschau.gif) | Winter | Die Maus zieht mit den Schlittschuhen eine lange Linie ins Eis, und auf einmal ist es eine Katze, die die Augen aufmacht |
-| [`schneemann_als_wolke`](vorschau/winter/schneemann_als_wolke_64x16_vorschau.gif) | Winter | Der Schneemann schmilzt, steigt mit Hut und Möhre als Wolke auf, schneit sich einen neuen Bauch und setzt sich darauf |
 | [`eule_schaut_hinterher`](vorschau/winter/eule_schaut_hinterher_64x16_vorschau.gif) | Winter | Die riesige Eule schaut der Maus nach, hin und her und immer schneller, bis ihre Augen Kreise drehen |
 | [`eisbaer_als_floss`](vorschau/winter/eisbaer_als_floss_64x16_vorschau.gif) | Winter | Die Eisscholle schmilzt, da legt sich der Eisbär auf den Rücken, und Pinguin und Maus fahren auf seinem Bauch weiter |
-| [`schornstein_wird_haustuer`](vorschau/winter/schornstein_wird_haustuer_64x16_vorschau.gif) | Winter | Es schneit, bis nur noch die Schornsteine herausschauen, da klettert die Maus oben heraus und besucht den Bären |
 | [`schwanz_als_schirm`](vorschau/winter/schwanz_als_schirm_64x16_vorschau.gif) | Winter | Die Maus wird ganz eingeschneit, da hält das Eichhörnchen seinen buschigen Schwanz als Schirm über sie beide |
 | [`schnee_bis_zum_hals`](vorschau/winter/schnee_bis_zum_hals_64x16_vorschau.gif) | Winter | Die winzige Maus steigt mit dem Schnee immer höher, bis sie der Giraffe in die Augen schauen kann |
 | [`null_ist_ein_ei`](vorschau/silvester/null_ist_ein_ei_64x16_vorschau.gif) | Silvester | 3, 2, 1, und die Null ist ein Ei, aus dem um Mitternacht das Küken mit dem Hütchen schlüpft |
 | [`null_ist_eine_blase`](vorschau/silvester/null_ist_eine_blase_64x16_vorschau.gif) | Silvester | Der Fisch bläst Blasen mit 3, 2 und 1, und die leere ist die Null, die oben zum Feuerwerk zerplatzt |
 | [`null_bekommt_ein_gesicht`](vorschau/silvester/null_bekommt_ein_gesicht_64x16_vorschau.gif) | Silvester | Die Maus malt 3, 2, 1 und 0 in die Luft und gibt der Null ein Gesicht, da wird sie zum lachenden Mond |
-| [`torte_zaehlt_mit`](vorschau/silvester/torte_zaehlt_mit_64x16_vorschau.gif) | Silvester | Der Bär pustet auf der Torte zwei Kerzen aus, die letzte schafft erst die Maus mit einem winzigen Pff |
 | [`schafe_zaehlen_rueckwaerts`](vorschau/silvester/schafe_zaehlen_rueckwaerts_64x16_vorschau.gif) | Silvester | Drei Schafe springen mit 3, 2 und 1 über den Zaun, und mit jedem gehen dem schlafenden Bären die Augen weiter auf |
 | [`baer_ist_zu_nah`](vorschau/silvester/baer_ist_zu_nah_64x16_vorschau.gif) | Silvester | Der Bär drückt auf den Selbstauslöser und rennt los, doch auf dem Silvesterfoto ist nur sein riesiges Gesicht zu sehen |
 | [`sterne_statt_blaetter`](vorschau/winter/sterne_statt_blaetter_64x16_vorschau.gif) | Winter | Der Baum blüht, wird grün und rot und steht im Winter kahl da, bis sich die Sterne vom Himmel auf seine Zweige setzen |
 | [`schornstein_schenkt_zurueck`](vorschau/weihnachten/schornstein_schenkt_zurueck_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann wirft zwei Päckchen in den Schornstein, da fliegt ein großes blaues zurück, mit einem Schal für ihn |
 | [`durch_die_null_hindurch`](vorschau/silvester/durch_die_null_hindurch_64x16_vorschau.gif) | Silvester | Nach 3, 2 und 1 wird die Null zu einem Tor, die Maus hüpft hindurch und ist mitten im Fest bei ihren Freunden |
 | [`tasten_haben_augen`](vorschau/winter/tasten_haben_augen_64x16_vorschau.gif) | Winter | Die Maus spielt auf einem großen Klavier, da geht der Deckel hoch, und die Tasten sind lauter singende Pinguine |
-| [`schirm_wird_schlitten`](vorschau/winter/schirm_wird_schlitten_64x16_vorschau.gif) | Winter | Der Wind klappt Bär und Maus den Schirm um, da stellen sie ihn in den Schnee, steigen hinein und sausen den Hang hinunter |
-| [`igel_ist_der_besen`](vorschau/silvester/igel_ist_der_besen_64x16_vorschau.gif) | Silvester | Der Bär wird mit dem Fegen vom Konfetti nicht fertig, da kugelt der Igel einmal quer durch, und alles bleibt an seinen Stacheln stecken |
 | [`schornstein_pustet_zahlen`](vorschau/silvester/schornstein_pustet_zahlen_64x16_vorschau.gif) | Silvester | Das kleine Haus pustet aus seinem Schornstein 3, 2, 1 und einen runden Ring als Null, und darin platzt das Feuerwerk |
 | [`mond_wird_weihnachtsmann`](vorschau/weihnachten/mond_wird_weihnachtsmann_64x16_vorschau.gif) | Weihnachten | Der Wind trägt die Mütze der Maus auf den Mond, eine Wolke wird sein Bart, und schon ist er der Weihnachtsmann |
 | [`eine_geht_nicht_aus`](vorschau/silvester/eine_geht_nicht_aus_64x16_vorschau.gif) | Silvester | Alle Raketen verglühen, nur die letzte goldene nicht, sie sinkt zum Schnee hinunter und wird die erste Sonne im neuen Jahr |
 | [`baum_huepft_seil`](vorschau/weihnachten/baum_huepft_seil_64x16_vorschau.gif) | Weihnachten | Das kahle Bäumchen hüpft über das bunte Band von Bär und Hase, bleibt hängen und wird so zum schönsten Christbaum |
-| [`schnecke_nimmt_sie_mit`](vorschau/winter/schnecke_nimmt_sie_mit_64x16_vorschau.gif) | Winter | Die Maus friert auf einem Schneehügel, da kommt die Schnecke, hat im Haus ein Fenster mit Licht und nimmt sie mit |
 | [`schnecke_rutscht_nicht`](vorschau/winter/schnecke_rutscht_nicht_64x16_vorschau.gif) | Winter | Der Hase rennt den Eisberg hinauf und rutscht jedes Mal herunter, die Schnecke klebt fest und ist zuerst bei der Fahne |
 | [`maulwurf_macht_den_berg`](vorschau/winter/maulwurf_macht_den_berg_64x16_vorschau.gif) | Winter | Der Schlitten der Maus bleibt auf der flachen Wiese stehen, da schiebt der Maulwurf unter ihr einen Berg in die Höhe |
 | [`bild_haengt_verkehrt`](vorschau/weihnachten/bild_haengt_verkehrt_64x16_vorschau.gif) | Weihnachten | Der grimmige bärtige Mann im runden Bild macht der Maus Angst, bis der Bär es umdreht, und nun lacht er, denn es hing falsch herum |
@@ -2379,15 +2388,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`haus_knabbert_zurueck`](vorschau/weihnachten/haus_knabbert_zurueck_64x16_vorschau.gif) | Weihnachten | Die Maus knabbert heimlich am Dach vom Lebkuchenhaus, da wacht es auf und beißt ihr dafür den halben Keks weg |
 | [`dorf_steht_auf_der_torte`](vorschau/weihnachten/dorf_steht_auf_der_torte_64x16_vorschau.gif) | Weihnachten | Die Maus spaziert durch ein verschneites Dorf, da ist der Boden zu Ende, denn es steht auf einer Torte, und der Schnee ist der Puderzucker vom Bären |
 | [`pinguin_leiht_sich_fluegel`](vorschau/weihnachten/pinguin_leiht_sich_fluegel_64x16_vorschau.gif) | Weihnachten | Der kleine Pinguin kommt nicht vom Boden weg, da schenkt ihm der Engel seine großen weißen Flügel, und er saust über den Himmel |
-| [`flamingo_wird_wieder_rosa`](vorschau/winter/flamingo_wird_wieder_rosa_64x16_vorschau.gif) | Winter | Der Flamingo wird im Schnee vor Kälte ganz weiß, da bringt ihm die Maus Himbeersaft, und mit jedem Schluck wird er wieder rosa |
 | [`giraffe_bekommt_keksflecken`](vorschau/winter/giraffe_bekommt_keksflecken_64x16_vorschau.gif) | Winter | Der Wind bläst der Giraffe alle Flecken davon, da wirft ihr die Maus runde Kekse aufs Fell, und die bleiben als neue Flecken kleben |
 | [`zaun_hat_zaehne`](vorschau/winter/zaun_hat_zaehne_64x16_vorschau.gif) | Winter | Der alte Zaun im Schnee ist das Gebiss von einem riesigen Krokodil, und die Maus putzt ihm die Zähne blitzblank |
-| [`pinguin_vertritt_den_kuckuck`](vorschau/winter/pinguin_vertritt_den_kuckuck_64x16_vorschau.gif) | Winter | Dem Kuckuck in der Uhr ist es zu kalt, er fliegt mit seinem Koffer zur Sonne, und beim nächsten Ruf steht ein Pinguin im Türchen |
 | [`sonne_im_eisblock`](vorschau/winter/sonne_im_eisblock_64x16_vorschau.gif) | Winter | Maus und Bär hauchen gegen einen Eisblock, bis die eingefrorene Sonne herausspringt, und aus der Nacht wird ein Frühlingstag |
 | [`wolke_hat_schnupfen`](vorschau/winter/wolke_hat_schnupfen_64x16_vorschau.gif) | Winter | Die verschnupfte Wolke niest die Maus zweimal ganz mit Schnee zu, da bekommt sie von ihr einen roten Schal und lächelt wieder |
-| [`schnee_wandert_weiter`](vorschau/winter/schnee_wandert_weiter_64x16_vorschau.gif) | Winter | Eine Tanne schüttelt ihren Schnee auf die nächste, die auf die dritte und die auf den Bären, und der schüttelt ihn allen dreien zurück |
 | [`schimmel_im_schlafanzug`](vorschau/winter/schimmel_im_schlafanzug_64x16_vorschau.gif) | Winter | Das weiße Pferd holt etwas Gestreiftes von der Leine und zieht es an, und schon ist es ein Zebra, denn die Streifen sind sein Schlafanzug |
-| [`ruessel_zaehlt_herunter`](vorschau/silvester/ruessel_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Der Elefant biegt seinen Rüssel zur 3, zur 2 und zur 1, und durch die große Null platzt das Feuerwerk |
 | [`vier_pinguine_drehen_sich_um`](vorschau/silvester/vier_pinguine_drehen_sich_um_64x16_vorschau.gif) | Silvester | Drei Pinguine drehen sich um und zeigen 3, 2 und 1 auf dem Bauch, nur der letzte schläft im Stehen, bis die Maus ihn kitzelt |
 | [`funken_wachsen_zu_blumen`](vorschau/silvester/funken_wachsen_zu_blumen_64x16_vorschau.gif) | Silvester | Wo die Funken der Raketen in den Schnee fallen, wachsen bunte Blumen, und der Bär kommt aus der Höhle, denn er glaubt, es sei Frühling |
 | [`eins_versteckt_sich`](vorschau/silvester/eins_versteckt_sich_64x16_vorschau.gif) | Silvester | Zwischen der 2 und der 0 fehlt die 1, denn sie steckt hinter dem dünnen Laternenpfahl, bis die Maus sie findet und das Feuerwerk platzt |
@@ -2401,7 +2406,6 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schaf_zaehlt_weihnachtsmaenner`](vorschau/weihnachten/schaf_zaehlt_weihnachtsmaenner_64x16_vorschau.gif) | Weihnachten | Das Schaf kann nicht einschlafen und zählt Weihnachtsmänner, die über den Zaun springen, bis der letzte oben sitzen bleibt und mit ihm schnarcht |
 | [`pflug_macht_schneemaenner`](vorschau/winter/pflug_macht_schneemaenner_64x16_vorschau.gif) | Winter | Der orange Schneepflug schluckt vorne den tiefen Schnee, und hinten plumpst ein fertiger Schneemann nach dem anderen heraus, bis alle zusammen winken |
 | [`elefant_saugt_den_schnee`](vorschau/winter/elefant_saugt_den_schnee_64x16_vorschau.gif) | Winter | Der Elefant saugt der Maus den Schnee vom Weg und wird dicker und dicker, bis es ihn kitzelt und er ihr alles wieder auf den Kopf pustet |
-| [`huegel_sind_ein_kamel`](vorschau/winter/huegel_sind_ein_kamel_64x16_vorschau.gif) | Winter | Die Maus rodelt über zwei verschneite Hügel, da heben sie sich in die Höhe, und sie sitzt zwischen den Höckern eines Kamels |
 | [`baer_rollt_im_schlaf`](vorschau/winter/baer_rollt_im_schlaf_64x16_vorschau.gif) | Winter | Der schlafende Bär kullert den Hang hinunter und wird zur großen Schneekugel, bis sie an der Tanne zerplatzt und er einfach weiterschläft |
 | [`baum_bekommt_handschuhe`](vorschau/winter/baum_bekommt_handschuhe_64x16_vorschau.gif) | Winter | Der kahle Baum zittert im Schnee, da bringt ihm die Maus vier bunte Handschuhe für seine Äste, und er winkt mit allen zugleich |
 | [`streifen_zaehlen_herunter`](vorschau/silvester/streifen_zaehlen_herunter_64x16_vorschau.gif) | Silvester | Die Streifen des Zebras rutschen zu einer 3, einer 2 und einer 1 zusammen, und um Mitternacht leuchten sie in allen Farben |
@@ -2416,16 +2420,12 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`nase_ist_das_nachtlicht`](vorschau/weihnachten/nase_ist_das_nachtlicht_64x16_vorschau.gif) | Weihnachten | Die Maus fürchtet sich im Dunkeln, da leuchtet ihr das Rentier vor dem Fenster mit der Nase |
 | [`muetze_voller_sterne`](vorschau/weihnachten/muetze_voller_sterne_64x16_vorschau.gif) | Weihnachten | Die Maus fängt fallende Sterne mit der Mütze auf und wirft sie auf den dunklen Christbaum |
 | [`bild_hat_kruemel_am_mund`](vorschau/weihnachten/bild_hat_kruemel_am_mund_64x16_vorschau.gif) | Weihnachten | Ein Keks nach dem anderen verschwindet, denn der Kater auf dem Bild beugt sich aus dem Rahmen |
-| [`kleiner_kopf_grosser_hals`](vorschau/winter/kleiner_kopf_grosser_hals_64x16_vorschau.gif) | Winter | Hinter dem Hügel schaut ein kleiner Kopf hervor, doch darunter kommt eine ganze Giraffe zum Vorschein |
 | [`bank_hat_vier_beine`](vorschau/winter/bank_hat_vier_beine_64x16_vorschau.gif) | Winter | Maus, Küken und Hase setzen sich auf eine verschneite Bank, die ein sehr langer Dackel ist |
 | [`hut_fuer_die_blume`](vorschau/winter/hut_fuer_die_blume_64x16_vorschau.gif) | Winter | Der Schneemann schützt eine frierende Blume mit seinem Hut, und sie wächst mit ihm in die Höhe |
-| [`vier_berge_ein_dino`](vorschau/winter/vier_berge_ein_dino_64x16_vorschau.gif) | Winter | Vier verschneite Berge laufen davon, denn sie sind die Zacken auf dem Rücken von einem Dino |
 | [`schneemann_schmilzt_nicht`](vorschau/winter/schneemann_schmilzt_nicht_64x16_vorschau.gif) | Winter | In der Sonne schmilzt der Schneemann nicht, denn er besteht aus drei Schafen |
 | [`ball_und_mond_vertauscht`](vorschau/winter/ball_und_mond_vertauscht_64x16_vorschau.gif) | Winter | Der Seehund wirft den Ball zu hoch, da landet der Mond auf seiner Nase und der Ball am Himmel |
-| [`wolke_bringt_die_piste`](vorschau/winter/wolke_bringt_die_piste_64x16_vorschau.gif) | Winter | Die kleine Schneewolke der Maus macht die grüne Wiese weiß, und nun kann der Bär rodeln |
 | [`schneemann_laeuft_davon`](vorschau/winter/schneemann_laeuft_davon_64x16_vorschau.gif) | Winter | Der Schneemann steht jedes Mal woanders, denn der Stein unter ihm ist eine Schildkröte |
 | [`feuerwerk_zum_anbeissen`](vorschau/silvester/feuerwerk_zum_anbeissen_64x16_vorschau.gif) | Silvester | Am Himmel leuchten eine Möhre für den Hasen, ein Fisch für den Kater und ein riesiger Käse für die Maus |
-| [`schneegesicht_zaehlt_herunter`](vorschau/silvester/schneegesicht_zaehlt_herunter_64x16_vorschau.gif) | Silvester | Ein Schneemann bekommt beim Herunterzählen drei Haare, zwei Augen, eine Nase und die Null als Mund |
 | [`ballons_werden_feuerwerk`](vorschau/silvester/ballons_werden_feuerwerk_64x16_vorschau.gif) | Silvester | Die Maus lässt drei Luftballons los, und sie werden Blume, Stern und Herz |
 | [`null_fliegt_von_der_schanze`](vorschau/silvester/null_fliegt_von_der_schanze_64x16_vorschau.gif) | Silvester | 3, 2 und 1 rodeln über die Schanze, und die Null fliegt so hoch, dass sie zum Feuerwerk wird |
 | [`pinguin_faehrt_zahlen`](vorschau/silvester/pinguin_faehrt_zahlen_64x16_vorschau.gif) | Silvester | Der Pinguin fährt auf Schlittschuhen 3, 2, 1 und 0 ins Eis, und die Null lacht |
