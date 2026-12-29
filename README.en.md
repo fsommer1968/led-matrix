@@ -2468,6 +2468,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`keks_tunken`](vorschau/advent/keks_tunken_64x16_vorschau.gif) | Advent | The mouse's cookie breaks off in the cocoa, the cat fishes out the sunken half with a long spoon, and each of them gets one |
 | [`karton_spiel`](vorschau/weihnachten/karton_spiel_64x16_vorschau.gif) | Christmas | A child unwraps a robot but would rather climb into the empty box, which turns into a rocket, and the robot gets to come along |
 | [`futterdieb`](vorschau/winter/futterdieb_64x16_vorschau.gif) | Winter | The squirrel stuffs all the seeds from the bird feeder into its cheeks, plops into the snow, and the seeds fly out again, so tits and squirrel eat together |
+| [`zylinder_nest`](vorschau/winter/zylinder_nest_64x16_vorschau.gif) | Winter | A little bird carries straw after straw under the snowman's top hat, and when he raises it to greet a child, there is a nest with three chicks on his head |
+| [`pfuetze_gefroren`](vorschau/winter/pfuetze_gefroren_64x16_vorschau.gif) | Winter | A child jumps into the puddle and soaks the cat, overnight it freezes over, and next morning the cat is ready with an umbrella, but the child just slides across the ice on its bottom |
 
 ## Matrix protocol
 

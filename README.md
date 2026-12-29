@@ -2471,6 +2471,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`keks_tunken`](vorschau/advent/keks_tunken_64x16_vorschau.gif) | Advent | Der Maus bricht der Keks im Kakao ab, der Kater fischt die versunkene Hälfte mit dem langen Löffel heraus, und jeder bekommt eine |
 | [`karton_spiel`](vorschau/weihnachten/karton_spiel_64x16_vorschau.gif) | Weihnachten | Das Kind packt einen Roboter aus und klettert lieber in den leeren Karton, der wird zur Rakete, und der Roboter darf mitfliegen |
 | [`futterdieb`](vorschau/winter/futterdieb_64x16_vorschau.gif) | Winter | Das Eichhörnchen stopft sich alle Körner aus dem Futterhaus in die Backen, plumpst in den Schnee, und die Körner fliegen wieder heraus, da essen Meisen und Eichhörnchen zusammen |
+| [`zylinder_nest`](vorschau/winter/zylinder_nest_64x16_vorschau.gif) | Winter | Ein kleiner Vogel trägt Halm um Halm unter den Zylinder des Schneemanns, und als der zum Gruß den Hut lüftet, sitzt auf seinem Kopf ein Nest mit drei Küken |
+| [`pfuetze_gefroren`](vorschau/winter/pfuetze_gefroren_64x16_vorschau.gif) | Winter | Das Kind springt in die Pfütze und spritzt den Kater nass, über Nacht friert sie zu, und am Morgen steht er mit dem Schirm bereit, doch das Kind schlittert auf dem Hosenboden übers Eis |
 
 ## Protokoll der Matrix
 
