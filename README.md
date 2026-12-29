@@ -2473,6 +2473,9 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`futterdieb`](vorschau/winter/futterdieb_64x16_vorschau.gif) | Winter | Das Eichhörnchen stopft sich alle Körner aus dem Futterhaus in die Backen, plumpst in den Schnee, und die Körner fliegen wieder heraus, da essen Meisen und Eichhörnchen zusammen |
 | [`zylinder_nest`](vorschau/winter/zylinder_nest_64x16_vorschau.gif) | Winter | Ein kleiner Vogel trägt Halm um Halm unter den Zylinder des Schneemanns, und als der zum Gruß den Hut lüftet, sitzt auf seinem Kopf ein Nest mit drei Küken |
 | [`pfuetze_gefroren`](vorschau/winter/pfuetze_gefroren_64x16_vorschau.gif) | Winter | Das Kind springt in die Pfütze und spritzt den Kater nass, über Nacht friert sie zu, und am Morgen steht er mit dem Schirm bereit, doch das Kind schlittert auf dem Hosenboden übers Eis |
+| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | Ein Tiger aus dem Dschungel sieht zum ersten Mal Schnee, der Hase zittert schon vor Angst, doch der Tiger springt nur mitten in den Schneehaufen und wälzt sich darin wie ein Kätzchen |
+| [`orgelbauer`](vorschau/heimat/orgelbauer_64x16_vorschau.gif) | Heimat | Beim Probespiel springt die kleinste Orgelpfeife aus der Halterung und fliegt davon, da setzt sich der Hund in die Lücke und heult genau den fehlenden höchsten Ton |
+| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund schnuppert am Christbaum und muss niesen, da hüpft eine Kugel herunter wie ein Ball, und weil das so schön war, niest er gleich noch einmal mit Absicht, bis alle Kugeln unten sind |
 
 ## Protokoll der Matrix
 

@@ -2470,6 +2470,9 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`futterdieb`](vorschau/winter/futterdieb_64x16_vorschau.gif) | Winter | The squirrel stuffs all the seeds from the bird feeder into its cheeks, plops into the snow, and the seeds fly out again, so tits and squirrel eat together |
 | [`zylinder_nest`](vorschau/winter/zylinder_nest_64x16_vorschau.gif) | Winter | A little bird carries straw after straw under the snowman's top hat, and when he raises it to greet a child, there is a nest with three chicks on his head |
 | [`pfuetze_gefroren`](vorschau/winter/pfuetze_gefroren_64x16_vorschau.gif) | Winter | A child jumps into the puddle and soaks the cat, overnight it freezes over, and next morning the cat is ready with an umbrella, but the child just slides across the ice on its bottom |
+| [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | A tiger from the jungle sees snow for the first time, the hare is already trembling, but the tiger only leaps into the big pile of snow and rolls around in it like a kitten |
+| [`orgelbauer`](vorschau/heimat/orgelbauer_64x16_vorschau.gif) | Home region | While the organ builder plays a scale, the smallest pipe pops out and flies away, so the dog sits down in the gap and howls exactly the missing highest note |
+| [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | The dog sniffs at the Christmas tree and has to sneeze, a bauble drops and bounces like a ball, and because that was such fun he sneezes again on purpose until all the baubles are down |
 
 ## Matrix protocol
 
