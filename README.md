@@ -2480,6 +2480,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`eisbaer_kissen`](vorschau/winter/eisbaer_kissen_64x16_vorschau.gif) | Winter | Das Bärchen schläft auf dem Rücken der Eisbärin ein, da weckt es der Pinguin mit seiner Trompete, bis es weint, erschrocken legt er sie weg und kuschelt sich dazu, und der Schnee deckt alle drei zu |
 | [`schneemann_tanzt`](vorschau/silvester/schneemann_tanzt_64x16_vorschau.gif) | Silvester | Der schlafende Schneemann wird vom Feuerwerk geweckt und tanzt mit dem Kind Hand in Hand, dann schläft er wieder, als wäre nichts gewesen, doch der Hut sitzt schief, und hinter dem Rücken des Kindes zwinkert er |
 | [`katerauto`](vorschau/weihnachten/katerauto_64x16_vorschau.gif) | Weihnachten | Der Kater springt auf das ferngesteuerte Auto und fährt Runde um Runde um den Christbaum, bis es in die Geschenke kracht und er in den leeren Karton plumpst, aus dem er strahlend herausschaut |
+| [`staffelfisch`](vorschau/winter/staffelfisch_64x16_vorschau.gif) | Winter | Drei Pinguine laufen Staffel mit einem dicken Fisch, doch jeder beißt unterwegs davon ab, bis der dritte nur noch die Gräte durchs Ziel trägt, und dort wartet als Preis ein Fisch, der größer ist als alle drei |
+| [`nussbauch`](vorschau/winter/nussbauch_64x16_vorschau.gif) | Winter | Das Eichhörnchen wirft dem Schneemann alle Eicheln in den Mund, bis sein Bauch kugelrund ist, und als ihn die Frühlingssonne wegschmilzt, liegt unter seinem Hut der ganze Vorrat |
 
 ## Protokoll der Matrix
 

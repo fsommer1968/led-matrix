@@ -2477,6 +2477,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`eisbaer_kissen`](vorschau/winter/eisbaer_kissen_64x16_vorschau.gif) | Winter | The bear cub falls asleep on the big polar bear's back until the penguin's trumpet wakes it and makes it cry, so he puts the trumpet down and snuggles up to them, and the snow tucks all three in |
 | [`schneemann_tanzt`](vorschau/silvester/schneemann_tanzt_64x16_vorschau.gif) | New Year's Eve | The fireworks wake the sleeping snowman and he dances hand in hand with the child, then he sleeps again as if nothing had happened, but his hat sits crooked and he winks behind the child's back |
 | [`katerauto`](vorschau/weihnachten/katerauto_64x16_vorschau.gif) | Christmas | The cat jumps onto the remote-controlled car and rides lap after lap around the Christmas tree until it crashes into the presents and he tumbles into the empty box, from which he peeks out beaming |
+| [`staffelfisch`](vorschau/winter/staffelfisch_64x16_vorschau.gif) | Winter | Three penguins run a relay with a fat fish as the baton, but each takes a bite on the way until the third carries only the bones across the finish line, where the prize is a fish bigger than all three of them |
+| [`nussbauch`](vorschau/winter/nussbauch_64x16_vorschau.gif) | Winter | The squirrel tosses all its acorns into the snowman's mouth until his belly is perfectly round, and when the spring sun melts him away, the whole store is lying under his hat |
 
 ## Matrix protocol
 
