@@ -2476,6 +2476,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | Ein Tiger aus dem Dschungel sieht zum ersten Mal Schnee, der Hase zittert schon vor Angst, doch der Tiger springt nur mitten in den Schneehaufen und wälzt sich darin wie ein Kätzchen |
 | [`orgelbauer`](vorschau/heimat/orgelbauer_64x16_vorschau.gif) | Heimat | Beim Probespiel springt die kleinste Orgelpfeife aus der Halterung und fliegt davon, da setzt sich der Hund in die Lücke und heult genau den fehlenden höchsten Ton |
 | [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund schnuppert am Christbaum und muss niesen, da hüpft eine Kugel herunter wie ein Ball, und weil das so schön war, niest er gleich noch einmal mit Absicht, bis alle Kugeln unten sind |
+| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | Das Kind schlingert mit dem Fahrrad durch den Schnee und plumpst in den Schneehaufen, da wirbeln die beiden Ski, die darin steckten, durch die Luft und landen genau unter den Rädern, und nun gleitet es schnurgerade davon |
+| [`eisbaer_kissen`](vorschau/winter/eisbaer_kissen_64x16_vorschau.gif) | Winter | Das Bärchen schläft auf dem Rücken der Eisbärin ein, da weckt es der Pinguin mit seiner Trompete, bis es weint, erschrocken legt er sie weg und kuschelt sich dazu, und der Schnee deckt alle drei zu |
 
 ## Protokoll der Matrix
 

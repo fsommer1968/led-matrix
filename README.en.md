@@ -2473,6 +2473,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`tiger_schnee`](vorschau/winter/tiger_schnee_64x16_vorschau.gif) | Winter | A tiger from the jungle sees snow for the first time, the hare is already trembling, but the tiger only leaps into the big pile of snow and rolls around in it like a kitten |
 | [`orgelbauer`](vorschau/heimat/orgelbauer_64x16_vorschau.gif) | Home region | While the organ builder plays a scale, the smallest pipe pops out and flies away, so the dog sits down in the gap and howls exactly the missing highest note |
 | [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | The dog sniffs at the Christmas tree and has to sneeze, a bauble drops and bounces like a ball, and because that was such fun he sneezes again on purpose until all the baubles are down |
+| [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | A child wobbles through the snow on a bicycle and flops into a snow pile, the two skis stuck in it whirl through the air and land right under the wheels, and now the bike glides off in a perfectly straight line |
+| [`eisbaer_kissen`](vorschau/winter/eisbaer_kissen_64x16_vorschau.gif) | Winter | The bear cub falls asleep on the big polar bear's back until the penguin's trumpet wakes it and makes it cry, so he puts the trumpet down and snuggles up to them, and the snow tucks all three in |
 
 ## Matrix protocol
 
