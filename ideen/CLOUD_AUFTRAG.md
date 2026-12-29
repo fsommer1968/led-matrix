@@ -1,16 +1,43 @@
 # Cloud-Auftrag: Motive für die nächste Saison bauen
 
-> **Dieser Auftrag ist abgeschlossen (28.12.2026, auf ausdrücklichen Wunsch).** Alle Ideen in `ideen/IDEEN.md` sind
-> abgearbeitet. Ein Lauf, der trotzdem noch startet, macht nichts: keine Sperre setzen, nichts bauen, keine neuen
-> Ideen anlegen, nichts committen, sofort Ende. Alles Weitere unten bleibt nur als Nachschlagewerk stehen und gilt
-> erst wieder, wenn dieser Absatz auf Wunsch entfernt wird.
+> **Seit 29.12.2026 läuft der Neuversuch (auf ausdrücklichen Wunsch, bis einschließlich 02.01.2027).** Gebaut werden
+> nur die Zeilen im Abschnitt „## Neuversuch (29.12.2026)“ von `ideen/IDEEN.md`, die auf `| Opus 5.6 | offen |` enden.
+> Es gilt der Ablauf unten mit den Abweichungen im Abschnitt „Neuversuch“. Nach dem 02.01.2027 oder wenn dort keine
+> Zeile mehr offen ist, macht ein Lauf nichts: keine Sperre setzen, nichts bauen, keine neuen Ideen anlegen, nichts
+> committen, sofort Ende.
 
 Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `ideen/IDEEN.md` für die
 **nächste** Saison und legt sie auf GitHub ab. Auf die Matrix kommt davon nichts: einspielen ist hier verboten.
 
-## Was ein Lauf tat (stündlich, bis 28.12.2026)
+## Neuversuch (29.12.2026 bis 02.01.2027)
 
-**Seit dem 28.12.2026: nichts mehr, siehe oben.** Bis dahin galt:
+Die Motive im Abschnitt „Neuversuch“ von IDEEN.md wurden schon einmal gebaut und verworfen. Unter „### Woran es
+zuletzt scheiterte“ steht dort, was damals nicht ging. Abweichend vom Ablauf darunter gilt:
+
+1. Keine Wochengrenze bis einschließlich 02.01.2027, Laufsperre 150 Minuten, höchstens **sechs** Motive pro Lauf,
+   von oben nach unten im Abschnitt Neuversuch.
+2. Vor dem Bau prüfen, ob ein vorhandenes Motiv (Module in `animationen/`, IDEEN-Zeilen mit Stand „eingespielt“ oder
+   „nächste Saison“) schon dieselbe Geschichte erzählt. Dann nicht bauen, sondern löschen wie unter Punkt 5.
+3. Jedes Motiv von Grund auf neu zeichnen, nicht die alte Fassung aus der Git-Historie flicken. Der alte Grund des
+   Scheiterns muss sichtbar behoben sein. Große, helle Figuren und eine eindeutige Geste für die Wendung.
+4. Nach der eigenen Prüfung ein **Blindtest**: Ein Helfer (Task-Werkzeug), der Namen, Titel und IDEEN-Text nicht
+   kennt, bekommt den Prüfbogen und drei vergrößerte Einzelbilder (Anfang, Mitte, Ende) und beschreibt, was geschieht.
+   Abgelegt wird nur, wenn er die Geschichte samt Wendung richtig wiedergibt und keinen Mangel nennt (nichts
+   abgeschnitten, nichts verschmolzen, nichts Gruseliges, Unanständiges oder Gefährliches). Nach einer Nachbesserung
+   prüft ein frischer Helfer.
+5. Was nach höchstens zwei Nachbesserungen nicht gut genug ist: Modul, GIF und Vorschau löschen, die Zeile **ganz aus
+   IDEEN.md entfernen** (nicht auf „verworfen“ setzen) und ihren Eintrag unter „Woran es zuletzt scheiterte“ löschen.
+   Im Verlauf heißt es dann „gelöscht M (Name: Grund, …)“. Im Zweifel löschen.
+6. Gelungene mit `werkzeug/naechste_saison.py` ablegen wie unten, danach auch ihren Eintrag unter „Woran es zuletzt
+   scheiterte“ löschen.
+7. Ist im Abschnitt Neuversuch keine Zeile mehr offen: an dessen Überschrift „ – abgeschlossen TT.MM.JJJJ“ anhängen,
+   oben im Kasten den ersten Satz durch „Neuversuch abgeschlossen am TT.MM.JJJJ: abgelegt N, gelöscht M.“ ersetzen,
+   committen, pushen.
+8. Nichts in `pi/` oder `lokal/` ändern, auch nicht die alten Namen in den Wechsellisten. Nie einspielen.
+
+## Was ein Lauf tut
+
+Im Neuversuch mit den Abweichungen oben. Sonst gilt:
 
 1. `pip install pillow` (sonst nichts nachinstallieren). `git pull` auf `main`.
 2. **Wochengrenze prüfen:** Im Verlauf unten die abgelegten Motive der laufenden Woche zählen (Woche = Freitag 06:00
@@ -29,7 +56,8 @@ Dieser Auftrag steuert die geplante Cloud-Aufgabe. Sie baut offene Motive aus `i
 5. Höchstens **sechs** offene Motive nehmen (bis einschließlich 30.12.2026 auf Wunsch **keine Höchstzahl**: alle offenen; von oben nach unten), dabei die Wochengrenze nicht überschreiten,
    und je ein Modul `animationen/NAME.py` schreiben.
 6. Bauen, messen, ansehen, nachbessern (siehe unten). Was nach zwei Nachbesserungen nicht gut aussieht: Modul,
-   GIF und Vorschau löschen und in der IDEEN-Zeile `offen` durch `verworfen` ersetzen (Modellspalte bleibt).
+   GIF und Vorschau löschen und in der IDEEN-Zeile `offen` durch `verworfen` ersetzen (Modellspalte bleibt; im Neuversuch
+   stattdessen die Zeile ganz entfernen, siehe oben).
 7. Die guten mit `python3 werkzeug/naechste_saison.py TEXTE.json` ablegen (setzt den Stand, ergänzt beide READMEs,
    prüft auf private Daten, committet und pusht nach `main`).
 8. Unten im Verlauf die Zeile „läuft seit …“ ersetzen durch: `- TT.MM.JJJJ HH:MM: abgelegt N (Namen), verworfen M (Namen)`.
