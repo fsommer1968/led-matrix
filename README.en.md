@@ -2475,6 +2475,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Christmas | The dog sniffs at the Christmas tree and has to sneeze, a bauble drops and bounces like a ball, and because that was such fun he sneezes again on purpose until all the baubles are down |
 | [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | A child wobbles through the snow on a bicycle and flops into a snow pile, the two skis stuck in it whirl through the air and land right under the wheels, and now the bike glides off in a perfectly straight line |
 | [`eisbaer_kissen`](vorschau/winter/eisbaer_kissen_64x16_vorschau.gif) | Winter | The bear cub falls asleep on the big polar bear's back until the penguin's trumpet wakes it and makes it cry, so he puts the trumpet down and snuggles up to them, and the snow tucks all three in |
+| [`schneemann_tanzt`](vorschau/silvester/schneemann_tanzt_64x16_vorschau.gif) | New Year's Eve | The fireworks wake the sleeping snowman and he dances hand in hand with the child, then he sleeps again as if nothing had happened, but his hat sits crooked and he winks behind the child's back |
+| [`katerauto`](vorschau/weihnachten/katerauto_64x16_vorschau.gif) | Christmas | The cat jumps onto the remote-controlled car and rides lap after lap around the Christmas tree until it crashes into the presents and he tumbles into the empty box, from which he peeks out beaming |
 
 ## Matrix protocol
 

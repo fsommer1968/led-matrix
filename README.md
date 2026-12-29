@@ -2478,6 +2478,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`hund_tanne`](vorschau/weihnachten/hund_tanne_64x16_vorschau.gif) | Weihnachten | Der Hund schnuppert am Christbaum und muss niesen, da hüpft eine Kugel herunter wie ein Ball, und weil das so schön war, niest er gleich noch einmal mit Absicht, bis alle Kugeln unten sind |
 | [`fahrrad_schnee`](vorschau/winter/fahrrad_schnee_64x16_vorschau.gif) | Winter | Das Kind schlingert mit dem Fahrrad durch den Schnee und plumpst in den Schneehaufen, da wirbeln die beiden Ski, die darin steckten, durch die Luft und landen genau unter den Rädern, und nun gleitet es schnurgerade davon |
 | [`eisbaer_kissen`](vorschau/winter/eisbaer_kissen_64x16_vorschau.gif) | Winter | Das Bärchen schläft auf dem Rücken der Eisbärin ein, da weckt es der Pinguin mit seiner Trompete, bis es weint, erschrocken legt er sie weg und kuschelt sich dazu, und der Schnee deckt alle drei zu |
+| [`schneemann_tanzt`](vorschau/silvester/schneemann_tanzt_64x16_vorschau.gif) | Silvester | Der schlafende Schneemann wird vom Feuerwerk geweckt und tanzt mit dem Kind Hand in Hand, dann schläft er wieder, als wäre nichts gewesen, doch der Hut sitzt schief, und hinter dem Rücken des Kindes zwinkert er |
+| [`katerauto`](vorschau/weihnachten/katerauto_64x16_vorschau.gif) | Weihnachten | Der Kater springt auf das ferngesteuerte Auto und fährt Runde um Runde um den Christbaum, bis es in die Geschenke kracht und er in den leeren Karton plumpst, aus dem er strahlend herausschaut |
 
 ## Protokoll der Matrix
 
