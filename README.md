@@ -2467,6 +2467,10 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`geschenk_bellt`](vorschau/weihnachten/geschenk_bellt_64x16_vorschau.gif) | Weihnachten | das Geschenk hüpft und bellt, heraus springen zwei junge Huskys und zerren am selben Knochen |
 | [`amaryllis`](vorschau/advent/amaryllis_64x16_vorschau.gif) | Advent | Die Maus schläft auf der Amarylliszwiebel, der Kater holt mit der Pfote aus, da schießt der Stängel mit ihr in die Höhe, und oben wacht sie in der roten Blüte auf |
 | [`wuerstchen`](vorschau/weihnachten/wuerstchen_64x16_vorschau.gif) | Weihnachten | Zwei Würstchen fliehen vor der Gabel vom Teller und stellen sich hinter den Dackel, sie wedeln und hecheln wie er, und die Gabel zieht ratlos wieder ab |
+| [`plaetzchen_verbrannt`](vorschau/advent/plaetzchen_verbrannt_64x16_vorschau.gif) | Advent | Maus und Wecker schlafen vor dem Backofen ein, die Plätzchen werden kohlschwarz, beim zweiten Blech bleibt der Wecker wach und klingelt genau richtig |
+| [`keks_tunken`](vorschau/advent/keks_tunken_64x16_vorschau.gif) | Advent | Der Maus bricht der Keks im Kakao ab, der Kater fischt die versunkene Hälfte mit dem langen Löffel heraus, und jeder bekommt eine |
+| [`karton_spiel`](vorschau/weihnachten/karton_spiel_64x16_vorschau.gif) | Weihnachten | Das Kind packt einen Roboter aus und klettert lieber in den leeren Karton, der wird zur Rakete, und der Roboter darf mitfliegen |
+| [`futterdieb`](vorschau/winter/futterdieb_64x16_vorschau.gif) | Winter | Das Eichhörnchen stopft sich alle Körner aus dem Futterhaus in die Backen, plumpst in den Schnee, und die Körner fliegen wieder heraus, da essen Meisen und Eichhörnchen zusammen |
 
 ## Protokoll der Matrix
 

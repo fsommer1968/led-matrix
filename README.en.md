@@ -2464,6 +2464,10 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`geschenk_bellt`](vorschau/weihnachten/geschenk_bellt_64x16_vorschau.gif) | Christmas | the present hops and barks, two husky puppies jump out and tug at the same bone |
 | [`amaryllis`](vorschau/advent/amaryllis_64x16_vorschau.gif) | Advent | The mouse sleeps on the amaryllis bulb, the cat reaches out its paw, then the stem shoots up and carries her away, and she wakes up inside the red blossom |
 | [`wuerstchen`](vorschau/weihnachten/wuerstchen_64x16_vorschau.gif) | Christmas | Two sausages flee from the fork, line up behind the dachshund, wag and pant just like him, and the puzzled fork leaves again |
+| [`plaetzchen_verbrannt`](vorschau/advent/plaetzchen_verbrannt_64x16_vorschau.gif) | Advent | Mouse and alarm clock both doze off by the oven and the cookies burn black, but on the second tray the clock stays awake and rings right on time |
+| [`keks_tunken`](vorschau/advent/keks_tunken_64x16_vorschau.gif) | Advent | The mouse's cookie breaks off in the cocoa, the cat fishes out the sunken half with a long spoon, and each of them gets one |
+| [`karton_spiel`](vorschau/weihnachten/karton_spiel_64x16_vorschau.gif) | Christmas | A child unwraps a robot but would rather climb into the empty box, which turns into a rocket, and the robot gets to come along |
+| [`futterdieb`](vorschau/winter/futterdieb_64x16_vorschau.gif) | Winter | The squirrel stuffs all the seeds from the bird feeder into its cheeks, plops into the snow, and the seeds fly out again, so tits and squirrel eat together |
 
 ## Matrix protocol
 
