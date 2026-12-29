@@ -2692,12 +2692,8 @@ aus dieser Tabelle genommen.
 
 | Nr | Name | Liste | Geschichte | Motiv | Modell | Stand |
 |---|---|---|---|---|---|---|
-| 213 | neujahrsjogger | SILVESTER_NEU | Silvesternacht | Guter Vorsatz: am Neujahrsmorgen läuft der Jogger los, wird langsamer und biegt zum Bäcker ab | Opus 5.6 | offen |
-| 240 | amaryllis | FEST_NEU | Weihnachtsstube | Die Zwiebel treibt, der Stängel schießt hoch, die rote Blüte öffnet sich, draußen schneit es | Opus 5.6 | offen |
-| 332 | rentier_niest | FEST_NEU | Beim Weihnachtsmann | Ein Rentier niest im Flug, der Schlitten macht einen Satz, Geschenke purzeln | Opus 5.6 | offen |
-| 335 | wuerstchen | WEIHNACHT_NEU | Heiligabend zu Hause | Kartoffelsalat mit Würstchen: die Würstchen hüpfen aus dem Topf und fliehen | Opus 5.6 | offen |
-| 356 | dackelschlitten | WINTER_NEU | Kinder im Schnee | Ein Dackel zieht tapfer den Schlitten, schneller als ein Husky | Opus 5.6 | offen |
-| 357 | schnee_hin_her | WINTER_NEU | Im verschneiten Dorf | Zwei Nachbarn schieben sich gegenseitig den Schnee auf den Gehweg | Opus 5.6 | offen |
+| 240 | amaryllis | FEST_NEU | Weihnachtsstube | Die Maus sitzt auf der dicken Amarylliszwiebel im Blumentopf und schläft ein, da taucht der Kater auf und holt mit der Pfote aus. Im selben Augenblick schießt unter ihr der Stängel in die Höhe und trägt sie am verschneiten Fenster hinauf, und oben geht die riesige rote Blüte auf, in der die Maus aufwacht und vor Freude hüpft | Opus 5.6 | nächste Saison |
+| 335 | wuerstchen | WEIHNACHT_NEU | Heiligabend zu Hause | Zwei Würstchen mit Senf liegen neben dem Kartoffelsalat, da kommt die große Gabel, und sie reißen die Augen auf, springen vom Teller und rennen am Christbaum vorbei davon. Schnell stellen sie sich hinter den Dackel und wedeln und hecheln genau wie er, die Gabel wundert sich und zieht wieder ab | Opus 5.6 | nächste Saison |
 | 358 | waesche_gefroren | WINTER_NEU | Im verschneiten Dorf | Die Wäsche auf der Leine ist steif gefroren, das Hemd steht von allein | Opus 5.6 | offen |
 | 374 | plaetzchen_verbrannt | FEST_NEU | Weihnachtsbäckerei | Die Eieruhr klingelt zu spät, das erste Blech ist schwarz, das zweite goldbraun | Opus 5.6 | offen |
 | 378 | keks_tunken | FEST_NEU | Weihnachtsstube | Der Keks bricht beim Tunken im Kakao ab, eine Rettungsaktion mit dem Löffel folgt | Opus 5.6 | offen |

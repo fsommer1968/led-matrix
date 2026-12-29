@@ -2462,6 +2462,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`weihnachtsmann_kamin`](vorschau/advent/weihnachtsmann_kamin_64x16_vorschau.gif) | Advent | his big belly is stuck in the chimney, the reindeer pushes, and with a jolt Santa is down and covered in soot |
 | [`weihnachtsmann_schlaf`](vorschau/weihnachten/weihnachtsmann_schlaf_64x16_vorschau.gif) | Christmas | Santa snores big bubbles, the cat swats one away, and his hat slips over his face |
 | [`geschenk_bellt`](vorschau/weihnachten/geschenk_bellt_64x16_vorschau.gif) | Christmas | the present hops and barks, two husky puppies jump out and tug at the same bone |
+| [`amaryllis`](vorschau/advent/amaryllis_64x16_vorschau.gif) | Advent | The mouse sleeps on the amaryllis bulb, the cat reaches out its paw, then the stem shoots up and carries her away, and she wakes up inside the red blossom |
+| [`wuerstchen`](vorschau/weihnachten/wuerstchen_64x16_vorschau.gif) | Christmas | Two sausages flee from the fork, line up behind the dachshund, wag and pant just like him, and the puzzled fork leaves again |
 
 ## Matrix protocol
 

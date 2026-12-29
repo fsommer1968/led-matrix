@@ -2465,6 +2465,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`weihnachtsmann_kamin`](vorschau/advent/weihnachtsmann_kamin_64x16_vorschau.gif) | Advent | der dicke Bauch steckt im Schornstein fest, das Rentier schiebt, und mit einem Ruck ist der Weihnachtsmann unten und voller Ruß |
 | [`weihnachtsmann_schlaf`](vorschau/weihnachten/weihnachtsmann_schlaf_64x16_vorschau.gif) | Weihnachten | der Weihnachtsmann schnarcht große Blasen, die Katze patscht eine weg, und ihm rutscht die Mütze ins Gesicht |
 | [`geschenk_bellt`](vorschau/weihnachten/geschenk_bellt_64x16_vorschau.gif) | Weihnachten | das Geschenk hüpft und bellt, heraus springen zwei junge Huskys und zerren am selben Knochen |
+| [`amaryllis`](vorschau/advent/amaryllis_64x16_vorschau.gif) | Advent | Die Maus schläft auf der Amarylliszwiebel, der Kater holt mit der Pfote aus, da schießt der Stängel mit ihr in die Höhe, und oben wacht sie in der roten Blüte auf |
+| [`wuerstchen`](vorschau/weihnachten/wuerstchen_64x16_vorschau.gif) | Weihnachten | Zwei Würstchen fliehen vor der Gabel vom Teller und stellen sich hinter den Dackel, sie wedeln und hecheln wie er, und die Gabel zieht ratlos wieder ab |
 
 ## Protokoll der Matrix
 
