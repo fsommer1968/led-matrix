@@ -2496,6 +2496,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`fuchsschwanz_decke`](vorschau/winter/fuchsschwanz_decke_64x16_vorschau.gif) | Winter | Maus und Hase kuscheln sich unter den Schwanz des schlafenden Fuchses, doch der Igel pikst, da wirft ihm der Fuchs seine Mütze über die Stacheln, und alle passen darunter |
 | [`kopf_rollt_ins_tal`](vorschau/winter/kopf_rollt_ins_tal_64x16_vorschau.gif) | Winter | Der Schneemann niest so gewaltig, dass sein Kopf den Hang hinunterrollt und dabei riesengroß wird, da rutscht der kleine Bauch mit dem Hut hinterher, und der Riesenkopf hopst wieder obendrauf |
 | [`kueken_zieht_mit`](vorschau/silvester/kueken_zieht_mit_64x16_vorschau.gif) | Silvester | Bär, Hase und Maus ziehen vergeblich am Seil der großen Glocke, erst als das winzige Küken mitzieht, schwingt sie und läutet, und das Feuerwerk platzt |
+| [`immer_einer_zu_viel`](vorschau/winter/immer_einer_zu_viel_64x16_vorschau.gif) | Winter | Auf dem Schlitten ist nur Platz für drei, und immer plumpst einer herunter, sobald der Vierte aufspringt, bis die Maus dem Bären auf den Kopf hüpft und alle vier davonsausen |
+| [`sonne_rodelt_ins_tal`](vorschau/winter/sonne_rodelt_ins_tal_64x16_vorschau.gif) | Winter | Die Wintersonne rodelt jubelnd ins Tal, und hinter ihr wird der Himmel golden und rot, unten geht sie unter, und der Mond setzt sich auf den leeren Schlitten und rodelt weiter |
 
 ## Protokoll der Matrix
 

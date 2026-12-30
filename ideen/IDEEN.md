@@ -2681,7 +2681,7 @@ Das war beim Ansehen nicht erkannt worden und ist seit dem Neubau deutlich zu se
 - wunschballons: Luftballons und Wunschzettel nicht erkannt
 - wunschzettelrutsche: Die Rolle nicht als Wunschzettel erkannt
 
-## Neuversuch (29.12.2026): verworfene Motive mit neuem Ansatz
+## Neuversuch (29.12.2026): verworfene Motive mit neuem Ansatz – abgeschlossen 30.12.2026
 
 Am 29.12.2026 wurden alle 473 bis dahin verworfenen Motive gesichtet. 377 sind ohne Neubau aus dieser Tabelle
 genommen: Wortspiele und Redewendungen, Zahlen- und Formrätsel, Figurentürme, Ideen, die nur von vorn verständlich
@@ -2723,20 +2723,10 @@ aus dieser Tabelle genommen.
 | 2183 | fuchsschwanz_decke | WINTER_NEU | Tiere im Winterwald | Der große Fuchs schläft im Schnee und hat sich mit seinem buschigen Schwanz zugedeckt. Da schlüpft die Maus mit darunter und dann der Hase, und zuletzt kommt auch noch der Igel, und der Fuchs fährt mit einem Satz in die Höhe. Weinend kugelt der Igel davon, da wirft ihm der Fuchs seine dicke Mütze über die Stacheln, und nun passen alle darunter | Opus 5.6 | nächste Saison |
 | 2263 | kopf_rollt_ins_tal | WINTER_NEU | In den Bergen | Eine Schneeflocke kitzelt den Schneemann auf dem Berg an der Nase, und er niest den ganzen Schnee von der Tanne. Da kommt noch eine, und er niest so gewaltig, dass sein Kopf herunterpurzelt und den Hang hinunterrollt, dicker und dicker. Unten im Tal ist er riesengroß und lacht, der kleine Bauch rutscht mit dem Hut hinterher, und der Kopf hopst wieder obendrauf | Opus 5.6 | nächste Saison |
 | 2311 | kueken_zieht_mit | SILVESTER_NEU | Silvesternacht | In der Silvesternacht soll die große Glocke läuten, doch sie rührt sich nicht. Der Bär zieht am Seil, und der Hase hilft ihm, und die Maus hilft auch, und sie ziehen und ziehen, und nichts bewegt sich. Da kommt das winzige Küken und zieht die Maus am Schwanz, und auf einmal schwingt die Glocke hin und her und läutet, und das Feuerwerk platzt | Opus 5.6 | nächste Saison |
-| 2328 | baer_hinter_duennem_baum | WINTER_NEU | Tiere im Winterwald | Der Bär versteckt sich hinter dem allerdünnsten Baum und schaut links und rechts heraus. Die Maus kugelt sich vor Lachen. Da plumpst aller Schnee vom Baum auf ihn herunter, und auf einmal ist der Bär nicht mehr zu sehen. Sie sucht ihn überall, da macht der Schneehaufen die Augen auf, und beide lachen | Opus 5.6 | offen |
-| 2329 | fuchs_unter_dem_schnee | WINTER_NEU | Tiere im Winterwald | Der Fuchs duckt sich in den Schnee und lauert auf den Hasen, doch es schneit und schneit, bis er ganz zugedeckt ist. Der Hase kommt und denkt, das ist ein halber Schneemann, er steckt ihm eine Möhre ins Gesicht und legt ihm einen warmen Schal um. Da macht der Schneemann die Augen auf, und der Fuchs hat den Hasen auf einmal lieb | Opus 5.6 | offen |
-| 2331 | immer_einer_zu_viel | WINTER_NEU | Kinder im Schnee | Auf dem langen Schlitten ist Platz für drei, doch sie sind vier. Springt vorne einer auf, plumpst hinten einer herunter, der rennt außen herum und springt vorne wieder auf, und schon plumpst hinten der nächste herunter. Da hüpft die Maus einfach dem Bären auf den Kopf, und nun passen alle vier | Opus 5.6 | offen |
-| 2341 | igel_raeumt_auf | SILVESTER_NEU | Neujahrsmorgen | Nach dem Fest liegt überall buntes Konfetti im Schnee, und der Bär schiebt es mit dem Besen hin und her und wird nicht fertig. Da rollt sich der Igel zusammen und kugelt einmal quer durch, und jedes Schnipselchen bleibt an seinen Stacheln stecken. Der Schnee ist wieder weiß, und er ist der bunteste Igel der Welt | Opus 5.6 | offen |
-| 2347 | loch_im_sack | WEIHNACHT_NEU | Heiligabend | Der Weihnachtsmann stapft mit seinem Sack an drei dunklen Häuschen vorbei und merkt nicht, dass der Sack ein Loch hat. Vor jedem Haus plumpst ein Päckchen heraus. Am Ende schaut er hinein und erschrickt, denn der Sack ist leer, doch als er sich umdreht, gehen überall die Fenster an, und vor jeder Tür freut sich schon jemand | Opus 5.6 | offen |
-| 2416 | sonne_rodelt_ins_tal | WINTER_NEU | Winterwetter | Die Wintersonne steigt über den Berg und sieht oben einen Schlitten stehen. Sie setzt sich darauf und saust jubelnd den ganzen Hang hinunter, an allen Tannen vorbei. Hinter ihr wird der Himmel erst golden und dann rot, und als sie unten im Tal ist, ist es Nacht. Da kommt der Mond und setzt sich auf den leeren Schlitten | Opus 5.6 | offen |
+| 2331 | immer_einer_zu_viel | WINTER_NEU | Kinder im Schnee | Auf dem langen Schlitten ist Platz für drei, doch sie sind vier. Springt rechts der Pinguin auf, plumpst links der Hase in den Schnee, und springt der Hase links wieder auf, plumpst rechts der Pinguin herunter, hin und her und immer schneller. Da hüpft die Maus einfach dem Bären auf den Kopf, und nun passen alle vier und sausen davon | Opus 5.6 | nächste Saison |
+| 2416 | sonne_rodelt_ins_tal | WINTER_NEU | Winterwetter | Die Wintersonne steigt über den Berg und sieht oben einen Schlitten stehen. Sie setzt sich darauf und saust jubelnd den ganzen Hang hinunter, an allen Tannen vorbei. Hinter ihr wird der Himmel erst golden und dann rot, und unten im Tal gähnt sie und geht unter, und es ist Nacht. Da kommt der Mond herab, setzt sich auf den leeren Schlitten und rodelt weiter | Opus 5.6 | nächste Saison |
 
 ### Woran es zuletzt scheiterte
 
-Beim Neubau muss genau das sichtbar behoben sein. Ohne Eintrag: im Vergleich mit den anderen Motiven der Welle nicht gut genug.
+Alle Einträge sind abgearbeitet, der Neuversuch ist abgeschlossen.
 
-- baer_hinter_duennem_baum: der Stamm lief mitten durchs Gesicht
-- fuchs_unter_dem_schnee: der weiße Kopf mit großen schwarzen Augen erinnerte entfernt an einen Totenkopf
-- immer_einer_zu_viel: wer rechts vom Schlitten fällt, steht im nächsten Bild links, das wirkte wie ein Sprung
-- igel_raeumt_auf: der lange dünne Arm des Bären sah aus wie eine Nase
-- loch_im_sack: der Sack sah aus wie ein braunes Tier mit Zunge und leer wie ein Haufen
-- sonne_rodelt_ins_tal: der Mond sah aus wie ein Glatzkopf

@@ -2493,6 +2493,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`fuchsschwanz_decke`](vorschau/winter/fuchsschwanz_decke_64x16_vorschau.gif) | Winter | Mouse and hare snuggle up under the sleeping fox's tail, but the hedgehog prickles, so the fox throws his woolly hat over the spines, and everyone fits underneath |
 | [`kopf_rollt_ins_tal`](vorschau/winter/kopf_rollt_ins_tal_64x16_vorschau.gif) | Winter | The snowman sneezes so hard that his head rolls down the slope and grows huge on the way, then his little belly slides after it with the hat, and the giant head hops back on top |
 | [`kueken_zieht_mit`](vorschau/silvester/kueken_zieht_mit_64x16_vorschau.gif) | New Year's Eve | Bear, hare and mouse tug in vain at the rope of the big bell, only when the tiny chick joins in does it swing and ring, and the fireworks burst |
+| [`immer_einer_zu_viel`](vorschau/winter/immer_einer_zu_viel_64x16_vorschau.gif) | Winter | There is only room for three on the sledge, and whenever the fourth jumps on, another one tumbles off, until the mouse hops onto the bear's head and all four whizz away |
+| [`sonne_rodelt_ins_tal`](vorschau/winter/sonne_rodelt_ins_tal_64x16_vorschau.gif) | Winter | The winter sun sledges down into the valley with a cheer while the sky behind her turns gold and red, she sets at the bottom, and the moon climbs onto the empty sledge and rides on |
 
 ## Matrix protocol
 
