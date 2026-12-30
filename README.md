@@ -2484,6 +2484,7 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`nussbauch`](vorschau/winter/nussbauch_64x16_vorschau.gif) | Winter | Das Eichhörnchen wirft dem Schneemann alle Eicheln in den Mund, bis sein Bauch kugelrund ist, und als ihn die Frühlingssonne wegschmilzt, liegt unter seinem Hut der ganze Vorrat |
 | [`knopfflug`](vorschau/weihnachten/knopfflug_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann nascht Keks um Keks, bis der goldene Knopf von seinem Mantel springt, im hohen Bogen gegen die Glocke saust und mitten im Gesicht des Schneemanns landet, dem gerade noch die Nase gefehlt hat |
 | [`kaktusfreund`](vorschau/winter/kaktusfreund_64x16_vorschau.gif) | Winter | Der kleine Kaktus möchte so gern umarmt werden, doch Kater und Bär stechen sich an ihm, bis der Igel kommt, der das kennt, und dem Kaktus vor Glück eine rosa Blüte aus dem Kopf springt |
+| [`schneckenumzug`](vorschau/winter/schneckenumzug_64x16_vorschau.gif) | Winter | Die Schnecke zieht um, und die Maus holt aus ihrem winzigen alten Haus Lampe, Bett, Standuhr und zuletzt sogar ein ganzes Klavier und schiebt alles in das neue rote Schneckenhaus, bis sie müde in das leere alte kriecht und einschläft |
 
 ## Protokoll der Matrix
 
