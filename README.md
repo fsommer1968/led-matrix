@@ -2485,6 +2485,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`knopfflug`](vorschau/weihnachten/knopfflug_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann nascht Keks um Keks, bis der goldene Knopf von seinem Mantel springt, im hohen Bogen gegen die Glocke saust und mitten im Gesicht des Schneemanns landet, dem gerade noch die Nase gefehlt hat |
 | [`kaktusfreund`](vorschau/winter/kaktusfreund_64x16_vorschau.gif) | Winter | Der kleine Kaktus möchte so gern umarmt werden, doch Kater und Bär stechen sich an ihm, bis der Igel kommt, der das kennt, und dem Kaktus vor Glück eine rosa Blüte aus dem Kopf springt |
 | [`schneckenumzug`](vorschau/winter/schneckenumzug_64x16_vorschau.gif) | Winter | Die Schnecke zieht um, und die Maus holt aus ihrem winzigen alten Haus Lampe, Bett, Standuhr und zuletzt sogar ein ganzes Klavier und schiebt alles in das neue rote Schneckenhaus, bis sie müde in das leere alte kriecht und einschläft |
+| [`guter_vorsatz`](vorschau/silvester/guter_vorsatz_64x16_vorschau.gif) | Silvester | Der Kater nimmt sich vor, keinen Keks mehr zu naschen, und sitzt mit Heiligenschein brav da, doch sein eigener Schwanz steckt ihm heimlich einen nach dem anderen ins Maul, bis die Maus lacht |
+| [`kurzer_tag`](vorschau/winter/kurzer_tag_64x16_vorschau.gif) | Winter | Am kürzesten Tag will die verschlafene Sonne mit der Schlafmütze nicht aufstehen, obwohl der Hahn kräht, erst der Kakao der Maus macht sie munter, und sie strahlt |
 
 ## Protokoll der Matrix
 

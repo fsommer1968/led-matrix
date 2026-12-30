@@ -2482,6 +2482,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`knopfflug`](vorschau/weihnachten/knopfflug_64x16_vorschau.gif) | Christmas | Santa nibbles cookie after cookie until the golden button pops off his coat, sails in a high arc against the bell and lands right in the face of the snowman who was missing a nose |
 | [`kaktusfreund`](vorschau/winter/kaktusfreund_64x16_vorschau.gif) | Winter | The little cactus would so love a hug, but the cat and the bear only get pricked, until along comes the hedgehog, who knows the problem, and the cactus is so happy that a pink blossom pops out of its head |
 | [`schneckenumzug`](vorschau/winter/schneckenumzug_64x16_vorschau.gif) | Winter | The snail is moving house, and the mouse fetches a lamp, a bed, a grandfather clock and finally even a whole piano out of its tiny old shell and pushes them all into the new red one, until she crawls wearily into the empty old shell and falls asleep |
+| [`guter_vorsatz`](vorschau/silvester/guter_vorsatz_64x16_vorschau.gif) | New Year's Eve | The tomcat vows never to snack on cookies again and sits there with a halo, but his own tail secretly feeds him one after the other until the mouse bursts out laughing |
+| [`kurzer_tag`](vorschau/winter/kurzer_tag_64x16_vorschau.gif) | Winter | On the shortest day the sleepy sun in her nightcap will not get up even though the rooster crows; only the mouse's cocoa wakes her, and she shines |
 
 ## Matrix protocol
 
