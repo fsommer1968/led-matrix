@@ -2484,6 +2484,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`schneckenumzug`](vorschau/winter/schneckenumzug_64x16_vorschau.gif) | Winter | The snail is moving house, and the mouse fetches a lamp, a bed, a grandfather clock and finally even a whole piano out of its tiny old shell and pushes them all into the new red one, until she crawls wearily into the empty old shell and falls asleep |
 | [`guter_vorsatz`](vorschau/silvester/guter_vorsatz_64x16_vorschau.gif) | New Year's Eve | The tomcat vows never to snack on cookies again and sits there with a halo, but his own tail secretly feeds him one after the other until the mouse bursts out laughing |
 | [`kurzer_tag`](vorschau/winter/kurzer_tag_64x16_vorschau.gif) | Winter | On the shortest day the sleepy sun in her nightcap will not get up even though the rooster crows; only the mouse's cocoa wakes her, and she shines |
+| [`himmelskegel`](vorschau/silvester/himmelskegel_64x16_vorschau.gif) | New Year's Eve | The bear goes bowling, and the pins shoot up into the sky and turn into colourful blossoms, the last one stays put until the mouse rolls her tiny ball against it, and it becomes the biggest of all |
+| [`sack_ohne_boden`](vorschau/weihnachten/sack_ohne_boden_64x16_vorschau.gif) | Christmas | Santa searches the very bottom of his sack, vanishes into it head first and pops out of the striped sock across the room, with the parcel for the mouse |
 
 ## Matrix protocol
 

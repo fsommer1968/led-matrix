@@ -2487,6 +2487,8 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`schneckenumzug`](vorschau/winter/schneckenumzug_64x16_vorschau.gif) | Winter | Die Schnecke zieht um, und die Maus holt aus ihrem winzigen alten Haus Lampe, Bett, Standuhr und zuletzt sogar ein ganzes Klavier und schiebt alles in das neue rote Schneckenhaus, bis sie müde in das leere alte kriecht und einschläft |
 | [`guter_vorsatz`](vorschau/silvester/guter_vorsatz_64x16_vorschau.gif) | Silvester | Der Kater nimmt sich vor, keinen Keks mehr zu naschen, und sitzt mit Heiligenschein brav da, doch sein eigener Schwanz steckt ihm heimlich einen nach dem anderen ins Maul, bis die Maus lacht |
 | [`kurzer_tag`](vorschau/winter/kurzer_tag_64x16_vorschau.gif) | Winter | Am kürzesten Tag will die verschlafene Sonne mit der Schlafmütze nicht aufstehen, obwohl der Hahn kräht, erst der Kakao der Maus macht sie munter, und sie strahlt |
+| [`himmelskegel`](vorschau/silvester/himmelskegel_64x16_vorschau.gif) | Silvester | Der Bär kegelt, und die Kegel sausen in den Himmel und werden zu bunten Blumen, der letzte bleibt stehen, bis die Maus ihre winzige Kugel dagegenrollt, und wird der allergrößte |
+| [`sack_ohne_boden`](vorschau/weihnachten/sack_ohne_boden_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht ganz unten im Sack, verschwindet kopfüber darin und schaut drüben aus der Ringelsocke wieder heraus, mit dem Päckchen für die Maus |
 
 ## Protokoll der Matrix
 
