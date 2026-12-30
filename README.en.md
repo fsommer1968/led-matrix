@@ -2486,6 +2486,11 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`kurzer_tag`](vorschau/winter/kurzer_tag_64x16_vorschau.gif) | Winter | On the shortest day the sleepy sun in her nightcap will not get up even though the rooster crows; only the mouse's cocoa wakes her, and she shines |
 | [`himmelskegel`](vorschau/silvester/himmelskegel_64x16_vorschau.gif) | New Year's Eve | The bear goes bowling, and the pins shoot up into the sky and turn into colourful blossoms, the last one stays put until the mouse rolls her tiny ball against it, and it becomes the biggest of all |
 | [`sack_ohne_boden`](vorschau/weihnachten/sack_ohne_boden_64x16_vorschau.gif) | Christmas | Santa searches the very bottom of his sack, vanishes into it head first and pops out of the striped sock across the room, with the parcel for the mouse |
+| [`riesenschneemaus`](vorschau/winter/riesenschneemaus_64x16_vorschau.gif) | Winter | The cat chases the mouse, she turns the snow pile into a giant snow mouse, he runs away from it and brings it a cheese, and up between its ears the little mouse sits and laughs |
+| [`baum_streckt_sich`](vorschau/weihnachten/baum_streckt_sich_64x16_vorschau.gif) | Christmas | The little Christmas tree is the only one without a star, it stretches past the owl and the cloud right up into the sky, grabs one and snaps back like a rubber band |
+| [`wackelturm`](vorschau/winter/wackelturm_64x16_vorschau.gif) | Winter | Mouse and bear pull block after block out of the wobbly tower, it holds to the very end, then the bear jumps for joy so high that the thud brings it all down |
+| [`nur_ein_zweig`](vorschau/weihnachten/nur_ein_zweig_64x16_vorschau.gif) | Christmas | Hare and cat take the big Christmas trees, only a tiny one is left for the bear, but to the mouse it is huge, she hangs a bauble on it, and now he beams too |
+| [`fuchsschwanz_decke`](vorschau/winter/fuchsschwanz_decke_64x16_vorschau.gif) | Winter | Mouse and hare snuggle up under the sleeping fox's tail, but the hedgehog prickles, so the fox throws his woolly hat over the spines, and everyone fits underneath |
 
 ## Matrix protocol
 

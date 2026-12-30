@@ -2489,6 +2489,11 @@ Wechselplan; aufnehmen wie in `ideen/IDEEN.md` beschrieben, mit `werkzeug/eintra
 | [`kurzer_tag`](vorschau/winter/kurzer_tag_64x16_vorschau.gif) | Winter | Am kürzesten Tag will die verschlafene Sonne mit der Schlafmütze nicht aufstehen, obwohl der Hahn kräht, erst der Kakao der Maus macht sie munter, und sie strahlt |
 | [`himmelskegel`](vorschau/silvester/himmelskegel_64x16_vorschau.gif) | Silvester | Der Bär kegelt, und die Kegel sausen in den Himmel und werden zu bunten Blumen, der letzte bleibt stehen, bis die Maus ihre winzige Kugel dagegenrollt, und wird der allergrößte |
 | [`sack_ohne_boden`](vorschau/weihnachten/sack_ohne_boden_64x16_vorschau.gif) | Weihnachten | Der Weihnachtsmann sucht ganz unten im Sack, verschwindet kopfüber darin und schaut drüben aus der Ringelsocke wieder heraus, mit dem Päckchen für die Maus |
+| [`riesenschneemaus`](vorschau/winter/riesenschneemaus_64x16_vorschau.gif) | Winter | Der Kater jagt die Maus, die baut aus dem Schneehaufen eine riesige Schneemaus, vor der er davonläuft und der er einen Käse bringt, und oben zwischen den Ohren sitzt die kleine und lacht |
+| [`baum_streckt_sich`](vorschau/weihnachten/baum_streckt_sich_64x16_vorschau.gif) | Weihnachten | Der kleine Christbaum hat als einziger keinen Stern, er streckt sich an Eule und Wolke vorbei bis in den Himmel, schnappt sich einen und schnellt zurück wie ein Gummiband |
+| [`wackelturm`](vorschau/winter/wackelturm_64x16_vorschau.gif) | Winter | Maus und Bär ziehen Klotz um Klotz aus dem Wackelturm, er hält bis zuletzt, da hüpft der Bär vor Freude so hoch, dass er vom Plumps zusammenfällt |
+| [`nur_ein_zweig`](vorschau/weihnachten/nur_ein_zweig_64x16_vorschau.gif) | Weihnachten | Hase und Kater holen die großen Christbäume, für den Bären bleibt nur ein winziges Bäumchen, doch für die Maus ist es riesig, sie hängt eine Kugel daran, und nun strahlt auch er |
+| [`fuchsschwanz_decke`](vorschau/winter/fuchsschwanz_decke_64x16_vorschau.gif) | Winter | Maus und Hase kuscheln sich unter den Schwanz des schlafenden Fuchses, doch der Igel pikst, da wirft ihm der Fuchs seine Mütze über die Stacheln, und alle passen darunter |
 
 ## Protokoll der Matrix
 
