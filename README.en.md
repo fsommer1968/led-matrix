@@ -2479,6 +2479,8 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`katerauto`](vorschau/weihnachten/katerauto_64x16_vorschau.gif) | Christmas | The cat jumps onto the remote-controlled car and rides lap after lap around the Christmas tree until it crashes into the presents and he tumbles into the empty box, from which he peeks out beaming |
 | [`staffelfisch`](vorschau/winter/staffelfisch_64x16_vorschau.gif) | Winter | Three penguins run a relay with a fat fish as the baton, but each takes a bite on the way until the third carries only the bones across the finish line, where the prize is a fish bigger than all three of them |
 | [`nussbauch`](vorschau/winter/nussbauch_64x16_vorschau.gif) | Winter | The squirrel tosses all its acorns into the snowman's mouth until his belly is perfectly round, and when the spring sun melts him away, the whole store is lying under his hat |
+| [`knopfflug`](vorschau/weihnachten/knopfflug_64x16_vorschau.gif) | Christmas | Santa nibbles cookie after cookie until the golden button pops off his coat, sails in a high arc against the bell and lands right in the face of the snowman who was missing a nose |
+| [`kaktusfreund`](vorschau/winter/kaktusfreund_64x16_vorschau.gif) | Winter | The little cactus would so love a hug, but the cat and the bear only get pricked, until along comes the hedgehog, who knows the problem, and the cactus is so happy that a pink blossom pops out of its head |
 
 ## Matrix protocol
 
