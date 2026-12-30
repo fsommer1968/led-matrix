@@ -2744,12 +2744,7 @@ aus dieser Tabelle genommen.
 
 Beim Neubau muss genau das sichtbar behoben sein. Ohne Eintrag: im Vergleich mit den anderen Motiven der Welle nicht gut genug.
 
-- riesenschneemaus: die Maus hüpfte gut sichtbar vor dem ratlosen Kater und schwebte über dem Haufen
-- baum_streckt_sich: beim Zurückfedern sprang der Boden kurz aus dem Bild und wieder hinein
-- wackelturm: beim Einsturz flogen die Klötze erst nach oben, wie bei einer Explosion
-- nur_ein_zweig: die rote Kugel lag wie ein Klotz am Boden
 - lichter_zeigen_heim: die Mama klebte halb auf der Hauswand
-- fuchsschwanz_decke: beim Hochschrecken war die Mütze des Fuchses oben abgeschnitten
 - schal_ohne_ende: der hingeplumpste Bär sah aus wie im Boden versunken
 - einmal_rundherum: die Arme der Maus waren lose Klötzchen
 - falsch_freigeschaufelt: man sieht den Bären nicht schaufeln, der Schnee fliegt wie von selbst
