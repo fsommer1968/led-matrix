@@ -2491,6 +2491,9 @@ as described in `ideen/IDEEN.md`, with `werkzeug/eintragen.py NAME`):
 | [`wackelturm`](vorschau/winter/wackelturm_64x16_vorschau.gif) | Winter | Mouse and bear pull block after block out of the wobbly tower, it holds to the very end, then the bear jumps for joy so high that the thud brings it all down |
 | [`nur_ein_zweig`](vorschau/weihnachten/nur_ein_zweig_64x16_vorschau.gif) | Christmas | Hare and cat take the big Christmas trees, only a tiny one is left for the bear, but to the mouse it is huge, she hangs a bauble on it, and now he beams too |
 | [`fuchsschwanz_decke`](vorschau/winter/fuchsschwanz_decke_64x16_vorschau.gif) | Winter | Mouse and hare snuggle up under the sleeping fox's tail, but the hedgehog prickles, so the fox throws his woolly hat over the spines, and everyone fits underneath |
+| [`kopf_rollt_ins_tal`](vorschau/winter/kopf_rollt_ins_tal_64x16_vorschau.gif) | Winter | The snowman sneezes so hard that his head rolls down the slope and grows huge on the way, then his little belly slides after it with the hat, and the giant head hops back on top |
+| [`wo_ist_meine_muetze`](vorschau/winter/wo_ist_meine_muetze_64x16_vorschau.gif) | Winter | The bear digs through every pile of snow for his red woolly hat, yet it is on his head the whole time, until the laughing mouse pushes a mirror over to him |
+| [`kueken_zieht_mit`](vorschau/silvester/kueken_zieht_mit_64x16_vorschau.gif) | New Year's Eve | Bear, hare and mouse tug in vain at the rope of the big bell, only when the tiny chick joins in does it swing and ring, and the fireworks burst |
 
 ## Matrix protocol
 
